@@ -6,7 +6,7 @@ import './coaching.css'
 
 const demos = [
   { id: 'first', title: '초판 ScrollFact', kind: '최초 UI 보관본', url: '/first-edition.html', text: '문단 요약·신뢰도 막대·대립 시각·글 전체 개요를 한 화면에서 살펴보던 첫 UI.', steps: '「이 페이지 맥락/신뢰도 분석」 → 이전·다음 문단 → 전체 개요', note: 'Git 241eaf9의 실제 UI 복원. 샘플 분석이며 로그인은 시연 범위에서 제외합니다.', group: '제품의 출발점' },
-  { id: 'reader', title: '원래의 문단별 리더', kind: '예상 응답 데모', url: '/index.html?preview=mock', text: '전체 반원 게이지에서 문단별 요약·점수·이유·출처로 이어지는 읽기 경험.', steps: '「이 페이지 분석하기」 → 약 12초 진행 화면 → 문단별 스크롤', note: '샘플 모드로 실행합니다. 점수와 출처는 예시이며 실제 AI 분석 결과가 아닙니다.', group: '제품의 출발점' },
+  { id: 'reader', title: '원래의 문단별 리더', kind: '예상 응답 데모', url: '/legacy.html?preview=mock', text: '전체 반원 게이지에서 문단별 요약·점수·이유·출처로 이어지는 읽기 경험.', steps: '「이 페이지 분석하기」 → 약 12초 진행 화면 → 문단별 스크롤', note: '샘플 모드로 실행합니다. 점수와 출처는 예시이며 실제 AI 분석 결과가 아닙니다.', group: '제품의 출발점' },
   { id: 'deductions', title: '원문과 근거를 함께 읽기', kind: '점수 없는 확장 수정판', url: '/deduction-site.html', text: '기사 스크롤에 맞춰 주장·자료 발췌·AI 검토 의견·미확인 부분을 구분해서 보여줍니다.', steps: '새 탭 → ScrollFact 열기 → 시연 분석 연결 → 기사 스크롤 → 연결된 자료와 해석 비교', note: '기사·자료·응답은 시연용 예시입니다. 점수·가중치·신뢰 등급을 없앴으며, 자료와 AI 해석을 구분합니다. 실제 AI·백엔드 계약은 변경하지 않았습니다.', group: '제품의 출발점' },
   { id: 'deductions-scored', title: '감점형 리더 보관본', kind: '이전 정량 평가 실험', url: '/coaching/deduction-scoring/index.html', text: '0에서 음수 감점을 누적하던 이전 UI. 현재의 점수 없는 수정판과 비교할 수 있습니다.', steps: '전체 감점 → 문단별 읽기 → 두 문서 비교', note: '이전 빌드를 보존한 화면입니다. 점수는 임의의 예시 가중치이며 검증된 신뢰도 지표가 아닙니다.', group: '제품의 출발점' },
   { id: 'journey', title: '읽기에서 쓰기로', kind: '맥락 연결 실험', url: '/journey.html', text: '원문에서 필요한 문단을 담고, 다른 페이지의 초안에 자료를 연결하는 흐름.', steps: '공지 문단 담기 → 의견 쓰기 → 이 초안에 자료 연결 → 세 예시 비교', note: '가상 사이트 사이의 이동입니다. 저장 내용은 이 브라우저에 남으며 데모 안의 초기화 버튼으로 지웁니다.', group: '방향 탐색' },

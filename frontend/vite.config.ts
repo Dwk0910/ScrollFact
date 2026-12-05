@@ -29,6 +29,7 @@ export default defineConfig(({ command, mode }) => ({
     rolldownOptions: {
       input: {
         preview: 'index.html',
+        legacy: 'legacy.html',
         coaching: 'coaching.html',
         festival: 'festival.html',
         reader: 'reader.html',
