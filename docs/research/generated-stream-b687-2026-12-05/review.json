@@ -1,0 +1,2037 @@
+{
+  "comparisonInput": "technical-http-b682-2026-12-05/input.html",
+  "events": [
+    {
+      "seconds": 0.364,
+      "status": "running",
+      "progress": null,
+      "hasPreview": false
+    },
+    {
+      "seconds": 0.467,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 2.479,
+      "status": "running",
+      "progress": {
+        "stage": "retry_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474607638,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 3.44,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 11.727,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 11.834,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 11.951,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 12.058,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 12.166,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617900,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 12.809,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617899,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 12.918,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617900,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.025,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617899,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.132,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617900,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.238,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617899,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.554,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617900,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.66,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474617965,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.767,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618066,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.875,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618167,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 13.983,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618272,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.092,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618378,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.199,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618483,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.307,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618588,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.415,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618692,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.526,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618797,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.632,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474618902,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.737,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619006,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.845,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619210,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 14.953,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619315,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 15.058,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619421,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 15.162,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619521,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 15.27,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796474619626,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 15.375,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 20.783,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 21.102,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 21.313,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 21.632,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 21.74,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 21.848,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 22.061,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 22.278,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 22.386,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 22.705,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 22.81,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.026,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.344,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.452,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.559,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.773,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 23.987,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 24.095,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 24.202,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 24.311,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 24.742,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 25.695,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 25.803,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 26.656,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 26.969,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 27.392,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 27.498,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 27.708,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 27.816,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 28.241,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 28.456,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 29.629,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 29.737,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 30.157,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 30.263,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 30.477,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 30.691,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 31.225,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 31.437,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 31.76,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 31.867,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 31.976,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 32.082,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 32.402,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 32.551,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 32.852,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 32.96,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 34.013,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 34.121,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 34.864,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 34.971,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 36.772,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 36.878,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 38.474,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 38.581,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 40.377,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 40.484,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 41.965,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664702,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 42.068,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 49.257,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 49.364,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 51.798,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 52.01,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 52.22,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 52.328,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 53.391,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 53.498,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 53.606,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 53.713,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 54.35,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 54.459,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 55.934,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 56.142,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 58.358,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 58.569,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 59.727,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 60.041,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664701,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 60.358,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796474664700,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 60.464,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 62.508,
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": false
+    }
+  ],
+  "firstBodySeconds": 12.166,
+  "firstDraftSeconds": 11.727,
+  "drafts": [
+    {
+      "seconds": 11.727,
+      "revision": 3,
+      "text": "조건식 주변 괄호 유지\n\nPrettier 1.10"
+    },
+    {
+      "seconds": 11.834,
+      "revision": 3,
+      "text": "조건식 주변 괄호 유지\n\nPrettier 1.10.2 버전에서 `--parser typescript` 설정을 사용할 때의 코드 포맷팅 문제를 다루고 있어요. 입력한 코드 `const func = (valA, valB): boolean => { return (valA && valB) ? true : false; }`에서는 조건식에 괄호가 포함되어 있지만, 포맷팅된 출력 코드 `const"
+    },
+    {
+      "seconds": 11.951,
+      "revision": 3,
+      "text": "조건식 주변 괄호 유지\n\nPrettier 1.10.2 버전에서 `--parser typescript` 설정을 사용할 때의 코드 포맷팅 문제를 다루고 있어요. 입력한 코드 `const func = (valA, valB): boolean => { return (valA && valB) ? true : false; }`에서는 조건식에 괄호가 포함되어 있지만, 포맷팅된 출력 코드 `const func = (valA, valB): boolean => { return valA && valB ? true : false; };`에서는 괄호가 사라져요. 기대하는 동작은 조건식 주변의 괄호를 그대로 유지하는"
+    },
+    {
+      "seconds": 12.058,
+      "revision": 3,
+      "text": "조건식 주변 괄호 유지\n\nPrettier 1.10.2 버전에서 `--parser typescript` 설정을 사용할 때의 코드 포맷팅 문제를 다루고 있어요. 입력한 코드 `const func = (valA, valB): boolean => { return (valA && valB) ? true : false; }`에서는 조건식에 괄호가 포함되어 있지만, 포맷팅된 출력 코드 `const func = (valA, valB): boolean => { return valA && valB ? true : false; };`에서는 괄호가 사라져요. 기대하는 동작은 조건식 주변의 괄호를 그대로 유지하는 것이에요.\n\n이와 관련해 이어지는 논의(Related discussion)가 있어요."
+    }
+  ],
+  "totalSeconds": 62.508,
+  "status": "completed",
+  "inputTokens": 74891,
+  "outputTokens": 3881
+}

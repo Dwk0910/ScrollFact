@@ -142,4 +142,4 @@ export type ReplyGuardResult =
   | { needed: true; issue: ReplyGuardIssue; draftQuote: string; sourceId: string; quote: string; reason: string; text: string }
 
 /** A validated body preview is partial, not a completed original result or external verification. */
-export interface AnalysisStreamFrame { job: JobView; preview: { readingUnits: ReadingUnit[] } | null }
+export interface AnalysisStreamFrame { job: JobView; preview: { readingUnits: ReadingUnit[] } | null; draft?: { revision: number; text: string } | null }

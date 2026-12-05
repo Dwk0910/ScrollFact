@@ -105,7 +105,7 @@
 }
 ```
 
-- 폴링은 이전 응답이 끝난 뒤 약2초 간격. 요청을 겹쳐 보내지 않는다. SSE `/events`를 지원하며 끊기거나 지원하지 않으면 같은 작업을 폴링한다. [실시간 전송 계약](streaming.md)을 따른다. 미검증 토큰 단위 스트리밍은 아니다.
+- 폴링은 이전 응답이 끝난 뒤 약2초 간격. 요청을 겹쳐 보내지 않는다. SSE `/events`를 지원하며 끊기거나 지원하지 않으면 같은 작업을 폴링한다. [실시간 전송 계약](streaming.md)을 따른다. 생성 중 해설은 검증 전 `draft`, 연결 검사를 마친 해설은 `preview`로 구분한다.
 - `progress.stage`: `extracting`, `sources`, `images`, `reading_body`, `reading_sources`, `reading_opinions`, `rate_wait`, `requesting`, `retry_wait`, `validating`, `repairing`. 새 stage는 일반 진행 문구로 처리한다.
 - `paragraphs/comments/images`: 추출 개수이며 해설 의미 단위 수나 처리 완료 비율이 아니다.
 - `imagesCompleted`는 실패 포함 처리 완료 수, `imagesFailed`는 그중 실패 수다.
