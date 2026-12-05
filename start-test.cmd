@@ -8,7 +8,11 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-docker compose up --build -d --wait --wait-timeout 180
+if exist ".env.groq" (
+  docker compose -f compose.yaml -f compose.reply-guard.yaml up --build -d --wait --wait-timeout 180
+) else (
+  docker compose up --build -d --wait --wait-timeout 180
+)
 if errorlevel 1 (
   echo Startup failed. See the output above or run: docker compose logs --tail 100
   pause

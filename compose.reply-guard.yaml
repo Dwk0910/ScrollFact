@@ -1,0 +1,5 @@
+# Optional local ReplyGuard configuration. Never commit .env.groq.
+services:
+  scrollfact:
+    env_file:
+      - .env.groq
