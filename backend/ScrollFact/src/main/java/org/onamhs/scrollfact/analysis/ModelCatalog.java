@@ -21,13 +21,10 @@ public class ModelCatalog {
         var schema = Map.of("type", "object", "properties", Map.of("ok", Map.of("type", "boolean")), "required", List.of("ok"), "additionalProperties", false);
         var body = Map.of("contents", List.of(Map.of("parts", List.of(Map.of("text", "Return a JSON object with ok set to true.")))),
             "generationConfig", Map.of("maxOutputTokens", 1024, "responseMimeType", "application/json", "responseJsonSchema", schema));
-        var request = HttpRequest.newBuilder(endpoint).timeout(Duration.ofSeconds(45)).header("x-goog-api-key", key)
-            .header("Content-Type", "application/json").POST(HttpRequest.BodyPublishers.ofByteArray(mapper.writeValueAsBytes(body))).build();
-        HttpResponse<byte[]> response;
-        try { response = client.send(request, info -> new LimitedBodySubscriber(128 * 1024)); }
-        catch (java.io.IOException e) { throw ProviderFailure.transport("Gemini", model, e); }
-        if (response.statusCode() != 200) throw ProviderFailure.response("Gemini", model, response.statusCode(), response.body());
-        var candidate = mapper.readTree(response.body()).path("candidates").path(0);
+        var caller = endpoint.getHost().equals("generativelanguage.googleapis.com") ? GeminiCaller.shared()
+            : new GeminiCaller(new GeminiCallPolicy(2, 4, 30_000, 90_000, 1000, 0, 10_000_000, 2));
+        var envelope = caller.call(model, key, endpoint, mapper.writeValueAsBytes(body), caller.budget(), p -> {});
+        var candidate = envelope.path("candidates").path(0);
         if (!candidate.path("finishReason").asText().equals("STOP")) throw new ApiFailure(502,"model_probe_incomplete","모델 연결 검사가 완료되지 않았습니다. 기존 설정을 유지합니다.");
         var json = new StringBuilder();
         for (var part : candidate.path("content").path("parts")) if (!part.path("thought").asBoolean()) json.append(part.path("text").asText());

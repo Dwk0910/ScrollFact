@@ -35,16 +35,16 @@ final class GeminiRetry {
             progress.accept(new AnalysisModels.AiProgress("requesting", attempt, 6, 0));
             var response = send.run(Duration.ofNanos(Math.min(remaining, Duration.ofSeconds(180).toNanos())));
             LoggerFactory.getLogger(GeminiRetry.class).info(
-                "AI response id={} provider=Gemini model={} attempt={} http={} elapsedMs={}",
-                requestId, model, attempt, response.statusCode(), (System.nanoTime() - started) / 1_000_000);
+                "AI response job={} id={} provider=Gemini model={} attempt={} http={} elapsedMs={}",
+                org.slf4j.MDC.get("analysisId"), requestId, model, attempt, response.statusCode(), (System.nanoTime() - started) / 1_000_000);
             if (response.statusCode() != 503) return response;
             long delay = 1000L * (1L << (attempt - 1)) + ThreadLocalRandom.current().nextLong(251);
             if (attempt == 6 || clock.getAsLong() - startedAll + Duration.ofMillis(delay).toNanos() >= budget) {
                 throw ProviderFailure.response("Gemini", model, 503, response.body(), attempt, requestId);
             }
             LoggerFactory.getLogger(GeminiRetry.class).warn(
-                "AI retry id={} provider=Gemini model={} http=503 attempt={} maxAttempts=6 delayMs={}",
-                requestId, model, attempt, delay);
+                "AI retry job={} id={} provider=Gemini model={} http=503 attempt={} maxAttempts=6 delayMs={}",
+                org.slf4j.MDC.get("analysisId"), requestId, model, attempt, delay);
             progress.accept(new AnalysisModels.AiProgress("retry_wait", attempt, 6, System.currentTimeMillis() + delay));
             sleep.run(delay);
         }
