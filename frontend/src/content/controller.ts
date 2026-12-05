@@ -1,3 +1,6 @@
+import bookmarks from '../reader/bookmarks.txt?raw'
+import bookmarkStyles from '../reader/bookmarks.css?inline'
+import { linkedContext, visibleContext, type ContextReader, type ReaderLink } from '../replyGuard/context'
 import { normalizeSource, sourceSegments, sourceText } from './sourceSegments'
 import { ParagraphTarget } from './paragraphTarget'
 import { serializeUpload } from './snapshot'
@@ -10,6 +13,7 @@ import {
 
 export type ContentHandler = (message: unknown, respond: (response: unknown) => void) => void
 export interface ContentHost {
+  setReplyContext?: (reader:ContextReader)=>void
   minimumPanelWidth?: number
   shadowMode?: ShadowRootMode
   onFrameMount?: (frame: HTMLIFrameElement) => void
@@ -44,14 +48,14 @@ export function mountContentController(host: ContentHost) {
     selectedId = null
   }
 
-  function activate(id: string | null) {
+  function activate(id: string | null, explicit = false) {
     activeId = id
     for (const element of targets.values()) element.classList.remove('scrollfact-active')
-    if (id) targets.get(id)?.classList.toggle('scrollfact-active', true)
+    if (id) targets.get(id)?.classList.toggle('scrollfact-active', !document.getElementById('scrollfact-root')?.classList.contains('collapsed'))
     if (id && snapshot) emit({
       type: MessageType.activeSectionChanged,
       snapshotId: snapshot.snapshotId,
-      sectionId: id,
+      sectionId: id, explicit,
     })
   }
 
@@ -69,6 +73,7 @@ export function mountContentController(host: ContentHost) {
   }
 
   function captureDocument(): DocumentSnapshot {
+    host.setReplyContext?.(visibleContext)
     resetSnapshot()
     const html = serializeUpload(document)
     if (new Blob([html]).size > MAX_HTML_BYTES)
@@ -305,13 +310,16 @@ export function mountContentController(host: ContentHost) {
         typeof saved.width === 'number' &&
         Number.isFinite(saved.width)
         ? saved.width
-        : 440,
+        : 420,
     )
     let collapsed = false
     const root = document.createElement('div')
     root.id = 'scrollfact-root'
     root.dataset.scrollfactRoot = 'true'
     const shadow = root.attachShadow({ mode: host.shadowMode ?? 'closed' })
+    const reader = new URL(host.panelUrl, location.href).pathname.endsWith('/reader.html')
+    let tool = 'analysis'
+    let selectClosed = false
     shadow.innerHTML = `<style>
       :host { all: initial; position: fixed !important; inset: 0 0 0 auto !important; height: 100dvh !important; z-index: 2147483646 !important; background: #ffffff !important; box-shadow: -8px 0 30px #2034280c !important; }
       .shell { display: flex; height: 100%; width: 100%; font-family: sans-serif; }
@@ -324,7 +332,14 @@ export function mountContentController(host: ContentHost) {
       :host(.collapsed) .body, :host(.collapsed) .handle { display: none; }
       :host(.collapsed) .expand { display: block; }
       button:focus-visible { outline: 2px solid #288563; outline-offset: -2px; }
-    </style><div class="shell"><button class="handle" aria-label="패널 너비 조절. 좌우 방향키로 조절할 수 있습니다."></button><div class="body"><div class="tools"><button class="collapse" aria-label="패널 접기">접기 −</button><button class="close" aria-label="패널 닫기">닫기 ×</button></div><iframe title="ScrollFact 분석 패널"></iframe></div><button class="expand" aria-label="ScrollFact 패널 펼치기">SCROLLFACT</button></div>`
+      ${reader ? bookmarkStyles : ''}
+      .bookmark-tabs { position:absolute; right:100%; transition:none; --color-accent:#2563eb; font:14px sans-serif }
+      .bookmark-tab { box-sizing:border-box; cursor:pointer }
+      :host(.night) .bookmark-tab { filter:brightness(.82) }
+      :host(.reader) .handle { width:4px; background:transparent;border-color:#e2e8f0 }
+      :host(.reader) .tools,:host(.reader) .expand { display:none }
+      @media(prefers-reduced-motion:reduce){.bookmark-tabs *{transition:none!important}}
+    </style>${reader ? '<div class="layout">'+bookmarks+'</div>' : ''}<div class="shell"><button class="handle" aria-label="패널 너비 조절. 좌우 방향키로 조절할 수 있습니다."></button><div class="body"><div class="tools"><button class="collapse" aria-label="패널 접기">접기 −</button><button class="close" aria-label="패널 닫기">닫기 ×</button></div><iframe title="ScrollFact 분석 패널"></iframe></div><button class="expand" aria-label="ScrollFact 패널 펼치기">SCROLLFACT</button></div>`
     const frame = shadow.querySelector('iframe')!
     host.onFrameMount?.(frame)
     frame.src = host.panelUrl
@@ -332,10 +347,26 @@ export function mountContentController(host: ContentHost) {
     const persist = () => {
       host.saveSettings({ width })
     }
+    root.classList.toggle('reader',reader)
+    const buttons = Array.from(shadow.querySelectorAll<HTMLButtonElement>('.bookmark-tab'))
+    const names = ['analysis','opinions','settings']
+    const sync = () => {
+      buttons.forEach((button,i)=>{
+        const active = !collapsed && names[i] === tool
+        button.classList.toggle('is-active',active)
+        button.setAttribute('aria-selected',String(active))
+        button.setAttribute('aria-controls','reader-pane')
+      })
+    }
+    frame.id = 'reader-pane'
     const apply = () => {
+      sync()
       root.classList.toggle('collapsed', collapsed)
-      root.style.setProperty('width', `${collapsed ? 44 : width}px`, 'important')
-      setPageOffset(collapsed ? 44 : width)
+      shadow.querySelector('.layout')?.classList.toggle('reader-closed',collapsed)
+      const size = collapsed ? (reader ? 0 : 44) : width
+      if (reader && activeId) targets.get(activeId)?.classList.toggle('scrollfact-active', !collapsed)
+      root.style.setProperty('width', size+'px', 'important')
+      setPageOffset(size)
     }
     shadow.querySelector('.collapse')!.addEventListener('click', () => {
       collapsed = true
@@ -347,6 +378,47 @@ export function mountContentController(host: ContentHost) {
       apply()
     })
     shadow.querySelector('.close')!.addEventListener('click', closePanel)
+    const panelUrl = new URL(host.panelUrl, location.href)
+    const origin = panelUrl.protocol === 'chrome-extension:' ? 'chrome-extension://' + panelUrl.host : panelUrl.origin
+    const sendTool = (id?:string) => frame.contentWindow?.postMessage({type:'sf-tool',tool,id},origin)
+    const show = (next:string,id?:string) => {
+      collapsed = false
+      tool = next
+      apply()
+      sendTool(id)
+    }
+    buttons.forEach((button,i)=>button.addEventListener('click',()=>{
+      if (!collapsed && tool === names[i]) { collapsed = true; apply() }
+      else show(names[i])
+    }))
+    const receive = (event:MessageEvent) => {
+      if (event.source !== frame.contentWindow || event.origin !== origin || event.data?.type !== 'sf-reader-state') return
+      tool = event.data.tool === 'about' ? 'analysis' : event.data.tool
+      selectClosed = event.data.select === true
+      root.classList.toggle('night',event.data.dark === true)
+      sync()
+    }
+    const selectSource = (event:MouseEvent) => {
+      if ((collapsed || tool !== 'analysis') && !selectClosed) return
+      if (event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey ||
+          !(event.target instanceof Element) || event.target.closest('a,button,input,textarea,select,[contenteditable],[role=button]') ||
+          !window.getSelection()?.isCollapsed) return
+      for (const [id,target] of targets) {
+        const element = target instanceof ParagraphTarget ? target.element : target
+        if (!element.contains(event.target)) continue
+        if (target instanceof ParagraphTarget && !Array.from(target.getClientRects()).some(rect =>
+          event.clientX >= rect.left && event.clientX <= rect.right && event.clientY >= rect.top && event.clientY <= rect.bottom)) continue
+        show(id.startsWith('comment-') ? 'opinions' : 'analysis',id)
+        selectedId = id
+        activate(id,true)
+        break
+      }
+    }
+    if (reader) {
+      frame.addEventListener('load',()=>sendTool())
+      window.addEventListener('message',receive)
+      document.addEventListener('click',selectSource)
+    }
     let dragging = false
     handle.addEventListener('pointerdown', (event) => {
       if (event.button !== 0) return
@@ -379,7 +451,11 @@ export function mountContentController(host: ContentHost) {
       apply()
     }
     window.addEventListener('resize', onResize)
-    detachPanel = () => window.removeEventListener('resize', onResize)
+    detachPanel = () => {
+      window.removeEventListener('resize', onResize)
+      window.removeEventListener('message',receive)
+      document.removeEventListener('click',selectSource)
+    }
     document.documentElement.append(root)
     apply()
   }
@@ -417,8 +493,26 @@ export function mountContentController(host: ContentHost) {
           })
         }
       }
-      if (message.type === MessageType.watchSections)
-        sendResponse(watchSections(message.targets, message.snapshotId))
+      if (message.type === MessageType.watchSections) {
+        const watched=watchSections(message.targets,message.snapshotId)
+        const info=message.replyAnalysis
+        if(watched.ok && host.setReplyContext && isRecord(info) && Array.isArray(message.targets)
+          && Array.isArray(info.blocks) && Array.isArray(info.perspectives)
+          && Array.isArray(info.passageIds) && Array.isArray(info.commentIds)){
+          const rows=message.targets.filter(t=>typeof t.text==='string' && targets.has(t.id))
+          const passages=new Set(info.passageIds),comments=new Set(info.commentIds)
+          const data:ReaderLink={passages:rows.filter(t=>passages.has(t.id)),comments:rows.filter(t=>comments.has(t.id)),
+            blocks:info.blocks,perspectives:info.perspectives}
+          const url=location.href
+          // Keep the analysis available after closing the panel. Recheck every source on use.
+          host.setReplyContext((field,draft)=>location.href!==url?visibleContext(field):
+            linkedContext(data,field,draft,(selector,text)=>{
+              const node=matchElement(selector,text)
+              return node?{element:node instanceof ParagraphTarget?node.element:node,text:textOf(node)}:null
+            }))
+        }
+        sendResponse(watched)
+      }
       if (message.type === MessageType.stopWatching) {
         resetSnapshot()
         sendResponse({ ok: true })

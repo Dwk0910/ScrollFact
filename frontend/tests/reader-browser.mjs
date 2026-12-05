@@ -24,7 +24,17 @@ await page.evaluate(async bundle=>{
  window.sfHandler({type:'SF_TOGGLE_PANEL'},()=>{});
 },bundle);
 const panel=page.frameLocator('iframe');
-await panel.getByRole('button',{name:'설정',exact:true}).click();
+const settings = page.getByRole('tab',{name:'설정',exact:true});
+await page.getByRole('tab',{name:'모든 관점'}).click();
+await panel.getByRole('dialog',{name:'모든 관점'}).waitFor();
+await settings.click();
+const dark = panel.getByRole('switch',{name:'다크 모드'});
+await dark.check();
+await panel.locator('html.night').waitFor();
+await dark.uncheck();
+await settings.click();
+await page.locator('#scrollfact-root.collapsed').waitFor();
+await settings.click();
 await panel.getByRole('button',{name:/고급 설정/}).click();
 await panel.getByRole('radio',{name:'페이지 전송 점검',exact:true}).check();
 if(process.env.SCROLLFACT_TEST_API_URL) { await panel.locator('#server').fill(process.env.SCROLLFACT_TEST_API_URL); await panel.getByRole('button',{name:'적용',exact:true}).click(); }
@@ -32,7 +42,7 @@ await panel.getByRole('button',{name:'닫기',exact:true}).click();
 await panel.getByRole('button',{name:'이 페이지 분석하기',exact:true}).click();
 await panel.getByText('서버 수신 완료 · 3개 문단',{exact:true}).waitFor({timeout:60000});
 await panel.getByRole('button',{name:'다음 문단',exact:true}).click();
-await panel.getByText('2 / 3 문단',{exact:true}).waitFor();
+await panel.getByText('2 / 3',{exact:true}).waitFor();
 assert.equal(await page.locator('#two.scrollfact-active').count(),1);
 if (process.env.SCROLLFACT_SCREENSHOT) await page.screenshot({path:process.env.SCROLLFACT_SCREENSHOT});
 assert.equal(await panel.locator('blockquote').textContent(), '학생회는 통로 확보를 위해 운영 공간을 조정한다고 설명했습니다.');

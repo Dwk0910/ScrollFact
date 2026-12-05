@@ -40,7 +40,8 @@ function setup(fetch) {
     CompressionStream,
     AbortSignal,
     DOMException,
-    setTimeout: (fn, ms) => setTimeout(fn, [750, 2000].includes(ms) ? 1 : ms),
+    TypeError,
+    setTimeout: (fn, ms) => setTimeout(fn, [750, 1000, 2000].includes(ms) ? 1 : ms),
     clearTimeout,
     fetch,
   })
@@ -278,8 +279,8 @@ test('reader accepts separate comments and images but rejects invented material 
  await assert.rejects(api.createReaderAnalyzer('https://api.example.com')(snapshot,new AbortController().signal),/형식/);
 });
 
-test('propagates retry details and rejects impossible progress counters',async()=>{
- const detail={stage:'retry_wait',paragraphs:17,comments:5,commentAreaDetected:true,images:2,imagesCompleted:2,imagesFailed:0,attempt:2,maxAttempts:6,retryAt:Date.now()+2000};
+for (const stage of ['retry_wait', 'rate_wait']) test(`propagates ${stage} details and rejects impossible progress counters`,async()=>{
+ const detail={stage,paragraphs:17,comments:5,commentAreaDetected:true,images:2,imagesCompleted:2,imagesFailed:0,attempt:2,maxAttempts:6,retryAt:Date.now()+2000};
  const seen=[];let count=0;
  const api=setup(async(url,init)=>url.endsWith('/result')?response(fixture):response(++count===1?{...queued,status:'running',phase:'summarizing',progress:detail}:completed,init.method==='POST'?202:200));
  await api.createApiAnalyzer('https://api.example.com')(snapshot,new AbortController().signal,p=>seen.push(p));
@@ -287,3 +288,116 @@ test('propagates retry details and rejects impossible progress counters',async()
  const bad=setup(async()=>response({...queued,progress:{...detail,imagesCompleted:3}},202));
  await assert.rejects(bad.createApiAnalyzer('https://api.example.com')(snapshot,new AbortController().signal),/형식/);
 });
+
+const originalFixtures = ['limited-service-http-b666-2026-12-05', 'actual-article-http-b670-2026-12-05', 'image-capture-b671-2026-12-05'].map(dir => JSON.parse(readFileSync(new URL(`../../docs/research/${dir}/result.json`, import.meta.url),'utf8')))
+test('original accepts saved body/comment/image results and rejects broken grounding', () => {
+  const api = setup(() => { throw new Error('no network') })
+  for (const data of originalFixtures) assert.equal(api.isOriginalResult(data), true, data.document.title)
+  const bad = structuredClone(originalFixtures[0]); bad.readingUnits[0].paragraphs[0].sourceIds = ['unknown']
+  assert.equal(api.isOriginalResult(bad),false)
+  const omitted = structuredClone(originalFixtures[0]); omitted.readingUnits.pop()
+  assert.equal(api.isOriginalResult(omitted),false)
+  const fake = structuredClone(originalFixtures[1]); fake.perspectives = [{label:'invented',entries:[{blockId:fake.passages[0].id,quote:fake.passages[0].text,reason:'invented'}]}]
+  assert.equal(api.isOriginalResult(fake),false)
+})
+test('original sends original mode, retains operation, and preserves narrative separately from source checks', async () => {
+  const data = originalFixtures[0], progress=[]
+  const snap = {...snapshot,snapshotId:data.snapshotId,url:data.document.url}
+  let polls=0
+  const api=setup(async (url,init)=>{
+    const job={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing',progress:{stage:'requesting',operation:'reading_opinions',paragraphs:4,comments:4,commentAreaDetected:true,images:0,imagesCompleted:0,imagesFailed:0,attempt:1,maxAttempts:5,retryAt:0}}
+    if(init.method==='POST') {assert.equal(JSON.parse(await init.body.get('metadata').text()).mode,'original'); return response(job,202)}
+    if(url.endsWith('/result'))return response(data)
+    polls++;return response({...job,status:'completed'})
+  })
+  const result=await api.createOriginalAnalyzer('https://api.example.test')(snap,new AbortController().signal,p=>progress.push(p))
+  assert.equal(polls,1)
+  assert.equal(progress.at(-1).detail.operation,'reading_opinions')
+  assert.equal(result.readingUnits.length,2)
+  assert.equal(api.originalReaderView(result).blocks[0].summary,result.sourceBlocks[0].summary)
+})
+test('structured failure supplies recovery advice without automatic new generation', async () => {
+  let calls=0
+  const api=setup(async()=>{calls++;return response({...queued,status:'failed',error:'provider failed',failure:{code:'provider_error',httpStatus:502,providerHttpStatus:503,action:'retry_later'}},202)})
+  await assert.rejects(api.createOriginalAnalyzer('https://api.example.test')(snapshot,new AbortController().signal),/잠시 후 다시 분석/)
+  assert.equal(calls,1)
+})
+
+
+test('transient status and result reads recover without a new POST or DELETE', async () => {
+  const methods = []; let statusReads = 0, resultReads = 0
+  const api = setup(async (url, init) => {
+    methods.push(init.method ?? 'GET')
+    if (init.method === 'POST') return response(queued, 202)
+    if (url.endsWith('/result')) {
+      if (++resultReads === 1) throw new TypeError('network disconnected')
+      return response(fixture)
+    }
+    if (++statusReads < 3) return response({ detail: 'temporarily unavailable' }, 503)
+    return response(completed)
+  })
+  assert.equal((await api.createApiAnalyzer('https://api.example.test')(snapshot, new AbortController().signal)).analysisId, fixture.analysisId)
+  assert.deepEqual(methods, ['POST', 'GET', 'GET', 'GET', 'GET', 'GET'])
+})
+
+test('exhausted read recovery leaves the server job intact', async () => {
+  const methods = []
+  const api = setup((_url, init) => {
+    methods.push(init.method ?? 'GET')
+    return init.method === 'POST' ? response(queued, 202) : response({ detail: 'temporary outage' }, 503)
+  })
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot, new AbortController().signal), /기존 분석 이어보기/)
+  assert.deepEqual(methods, ['POST', 'GET', 'GET', 'GET'])
+})
+
+test('expired reads are not retried or deleted', async () => {
+  const methods = []
+  const api = setup((_url, init) => {
+    methods.push(init.method ?? 'GET')
+    return init.method === 'POST' ? response(queued, 202) : response({ detail: 'expired job' }, 404)
+  })
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot, new AbortController().signal), /expired job/)
+  assert.deepEqual(methods, ['POST', 'GET'])
+})
+
+test('cancellation during a read retry cancels only the existing job', async () => {
+  const controller = new AbortController(), methods = []
+  const api = setup(async (_url, init) => {
+    methods.push(init.method ?? 'GET')
+    if (init.method === 'POST') return response(queued, 202)
+    if (init.method === 'DELETE') return new Response(null, {status: 204})
+    controller.abort()
+    return response({}, 503)
+  })
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot, controller.signal), {name:'AbortError'})
+  assert.deepEqual(methods, ['POST', 'GET', 'DELETE'])
+})
+
+
+test('resume reads the same job without compression, capture, or POST', async () => {
+  const calls = [], progress = []
+  const api = setup(async (url, init) => {
+    calls.push(init.method ?? 'GET')
+    return response(url.endsWith('/result') ? fixture : completed)
+  })
+  const analyze = vm.runInContext("createJobRunner('https://api.example.test', 'analysis', isAnalysisResponse)", api)
+  const result = await analyze(snapshot, new AbortController().signal, p=>progress.push(p.phase), fixture.analysisId)
+  assert.equal(result.analysisId, fixture.analysisId)
+  assert.deepEqual(calls, ['GET','GET'])
+  assert.deepEqual(progress, ['queued'])
+})
+
+test('a resumed request must match both job and snapshot identities', async () => {
+  for (const wrong of [{...completed,analysisId:'other'}, {...completed,snapshotId:'other'}]) {
+    const calls = []
+    const api = setup(async (_url, init) => { calls.push(init.method ?? 'GET'); return response(wrong) })
+    const analyze = vm.runInContext("createJobRunner('https://api.example.test', 'analysis', isAnalysisResponse)", api)
+    await assert.rejects(analyze(snapshot, new AbortController().signal, undefined, fixture.analysisId), /다른/)
+    assert.deepEqual(calls,['GET'])
+  }
+})
+
+test('exhausted result reads retain the original job ID for resume', async () => {
+  const api = setup(async (url, init) => url.endsWith('/result') ? response({},503) : response(completed,init.method==='POST'?202:200))
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal), error => error.name==='AnalysisReadInterrupted' && error.analysisId===fixture.analysisId)
+})

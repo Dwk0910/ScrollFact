@@ -154,7 +154,8 @@ export interface SourceProgress {
   failed: number
 }
 export interface WorkProgress {
-  stage: 'sources' | 'images' | 'requesting' | 'retry_wait' | 'validating'
+  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | null
+  stage: string
   paragraphs: number; comments: number; commentAreaDetected: boolean
   images: number; imagesCompleted: number; imagesFailed: number
   attempt: number; maxAttempts: number; retryAt: number
@@ -175,7 +176,7 @@ export type AnalysisJob = JobIdentity &
         sources?: SourceProgress
       }
     | { status: 'completed' }
-    | { status: 'failed'; error: string }
+    | { status: 'failed'; error: string; failure?: { code: string; httpStatus: number; providerHttpStatus?: number | null; action: 'review_settings' | 'retry_later' | 'retry_manually' | 'review_input' | 'contact_support' } }
   )
 
 export function isAnalysisJob(value: unknown): value is AnalysisJob {
@@ -187,13 +188,15 @@ export function isAnalysisJob(value: unknown): value is AnalysisJob {
     return false
   if (value.progress !== undefined && value.progress !== null) {
     const p = value.progress
-    if (!isRecord(p) || !['sources','images','requesting','retry_wait','validating'].includes(String(p.stage))
+    if (!isRecord(p) || typeof p.stage !== 'string' || (p.operation != null && !['reading_body','reading_sources','reading_opinions'].includes(String(p.operation)))
       || typeof p.commentAreaDetected !== 'boolean'
       || !['paragraphs','comments','images','imagesCompleted','imagesFailed','attempt','maxAttempts','retryAt'].every(k => Number.isSafeInteger(p[k]) && Number(p[k]) >= 0)
       || Number(p.imagesCompleted) > Number(p.images) || Number(p.imagesFailed) > Number(p.imagesCompleted) || Number(p.attempt) > Number(p.maxAttempts)) return false
   }
   if (value.status === 'completed') return true
-  if (value.status === 'failed') return nonempty(value.error)
+  if (value.status === 'failed') return nonempty(value.error) && (value.failure == null || (isRecord(value.failure)
+    && typeof value.failure.code === 'string' && Number.isSafeInteger(value.failure.httpStatus)
+    && ['review_settings','retry_later','retry_manually','review_input','contact_support'].includes(String(value.failure.action))))
   if (value.status !== 'queued' && value.status !== 'running') return false
   if (
     !['queued', 'extracting', 'checking_sources', 'summarizing'].includes(

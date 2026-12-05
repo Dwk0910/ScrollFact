@@ -1,3 +1,4 @@
+import { mountReplyGuardProxy } from './replyGuard'
 import { isRecord, MessageType } from '../types'
 
 chrome.action.onClicked.addListener((tab) => {
@@ -14,3 +15,5 @@ chrome.runtime.onMessage.addListener(
     }
   },
 )
+
+mountReplyGuardProxy()

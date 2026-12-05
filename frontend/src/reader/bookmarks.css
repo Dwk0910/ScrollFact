@@ -1,0 +1,146 @@
+    /* Bookmark Tabs Fixed Strictly at Viewport Vertical Center */
+    .bookmark-tabs {
+      position: fixed;
+      right: calc(var(--reader-width) + 10px);
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 0;
+      z-index: 30;
+      pointer-events: auto;
+      transition: right 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .layout.reader-closed .bookmark-tabs {
+      right: 0;
+    }
+    .bookmark-tab {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: 42px;
+      padding: 13px 6px;
+      background: var(--color-card);
+      color: var(--color-text);
+      border: 1px solid var(--color-border);
+      border-right: 0;
+      border-radius: 8px 0 0 8px;
+      box-shadow: -2px 2px 8px rgba(15, 23, 42, 0.08);
+      font-size: var(--font-size-small);
+      font-weight: 700;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      transform-origin: right center;
+      transition: width 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease, color 0.16s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bookmark-tabs .bookmark-tab:hover:not(:disabled) {
+      transform: scaleX(0.9);
+    }
+    .bookmark-tab svg {
+      flex-shrink: 0;
+    }
+    .bookmark-tab .tab-icon,
+    .bookmark-tab .tab-close-icon {
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    .bookmark-tab .tab-close-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.65) rotate(-45deg);
+      pointer-events: none;
+    }
+    .layout:not(.reader-closed) .bookmark-tabs .bookmark-tab.is-active:hover:not(:disabled) .tab-icon {
+      opacity: 0;
+      transform: scale(0.65) rotate(45deg);
+    }
+    .layout:not(.reader-closed) .bookmark-tabs .bookmark-tab.is-active:hover:not(:disabled) .tab-close-icon {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1) rotate(0);
+    }
+    /* Analysis bookmark tab */
+    .bookmark-tab.tab-analysis {
+      position: relative;
+      z-index: 2;
+      height: 89px;
+      padding: 17px 6px;
+      background: #92B3D6;
+      color: #28476A;
+      border: 0;
+    }
+    .bookmark-tab.tab-analysis:hover:not(:disabled) {
+      background: #83A9D0;
+      color: #28476A;
+    }
+    .bookmark-tab.tab-analysis.is-active {
+      width: 46px;
+      box-shadow: -2px 2px 8px rgba(15, 23, 42, 0.08);
+    }
+    .bookmark-tab.tab-perspectives {
+      position: relative;
+      z-index: 1;
+      height: 89px;
+      margin-top: -16px;
+      padding: 17px 6px;
+      background: #95C6B7;
+      color: #27584C;
+      border: 0;
+    }
+    .bookmark-tab.tab-perspectives:hover:not(:disabled) {
+      background: #83BBAA;
+      color: #27584C;
+    }
+    .bookmark-tab.tab-perspectives.is-active {
+      width: 46px;
+      box-shadow: -2px 2px 8px rgba(15, 23, 42, 0.08);
+    }
+    /* Settings bookmark tab */
+    .bookmark-tab.tab-settings {
+      position: relative;
+      z-index: 0;
+      margin-top: -10px;
+      height: 52px;
+      padding: 14px 4px 4px;
+      background: #D3D3D3;
+      color: #A9A9A9;
+      border: 0;
+    }
+    .bookmark-tab.tab-settings .tab-icon {
+      color: var(--color-accent);
+    }
+    .bookmark-tab.tab-settings .tab-close-icon {
+      color: var(--color-accent);
+    }
+    .bookmark-tab.tab-settings:hover:not(:disabled) {
+      background: #C2C2C2;
+      color: #A9A9A9;
+    }
+    .bookmark-tab.tab-settings.is-active {
+      background: #D3D3D3;
+      color: #A9A9A9;
+      width: 46px;
+      height: 56px;
+      box-shadow: -2px 2px 8px rgba(15, 23, 42, 0.08);
+    }
+    .layout:not(.reader-closed) .bookmark-tabs .bookmark-tab {
+      width: 34px;
+    }
+    .layout:not(.reader-closed) .bookmark-tabs .bookmark-tab.tab-settings {
+      height: 44px;
+    }
+    .layout:not(.reader-closed) .bookmark-tabs .bookmark-tab.tab-perspectives {
+      height: 89px;
+    }
+    .bookmark-tab.tab-settings .tab-icon {
+      position: relative;
+      top: -1px;
+    }
+    .bookmark-tab.tab-settings .tab-close-icon {
+      top: calc(50% + 5px);
+    }

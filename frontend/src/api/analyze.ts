@@ -79,16 +79,25 @@ function isDiagnosticResult(value: unknown): value is DiagnosticResult {
       && (s.failure === undefined || typeof s.failure === 'string'))
 }
 
+export class AnalysisReadInterrupted extends Error {
+  readonly analysisId: string
+  constructor(analysisId: string) {
+    super('서버 작업 조회가 끊겼어요. 기존 분석 이어보기를 누르면 새 분석 없이 다시 확인해요.')
+    this.name = 'AnalysisReadInterrupted'
+    this.analysisId = analysisId
+  }
+}
+
 function createJobRunner<T extends { analysisId: string; snapshotId: string; document: { url: string } }>(
   baseUrl: string,
-  mode: 'analysis' | 'diagnostic' | 'reader',
+  mode: 'analysis' | 'diagnostic' | 'reader' | 'original',
   validate: (value: unknown) => value is T,
-): (snapshot: DocumentSnapshot, signal: AbortSignal, onProgress?: (progress: AnalysisProgress) => void) => Promise<T> {
-  return async (snapshot, signal, onProgress) => {
+): (snapshot: DocumentSnapshot, signal: AbortSignal, onProgress?: (progress: AnalysisProgress) => void, resumeJobId?: string) => Promise<T> {
+  return async (snapshot, signal, onProgress, resumeJobId) => {
     if (!baseUrl.trim())
       throw new Error('분석 서버가 아직 연결되지 않았습니다.')
     const endpoint = `${baseUrl.replace(/\/$/, '')}/v1/analyses`
-    let jobId: string | undefined
+    let jobId: string | undefined = resumeJobId
     let terminal = false
     const request = (url: string, init: RequestInit = {}) =>
       fetch(url, {
@@ -96,56 +105,80 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
         signal: AbortSignal.any([signal, AbortSignal.timeout(60_000)]),
         cache: 'no-store',
       })
+    // Read-only recovery never creates another paid generation job.
+    const readRequest = async (url: string): Promise<Response> => {
+      for (let attempt = 0; ; attempt++) {
+        signal.throwIfAborted()
+        try {
+          const response = await request(url)
+          if (![502, 503, 504].includes(response.status)) return response
+          if (attempt >= 2) throw new AnalysisReadInterrupted(jobId!)
+          await response.body?.cancel()
+        } catch (error) {
+          signal.throwIfAborted()
+          if (!(error instanceof TypeError || (error instanceof DOMException && error.name === 'TimeoutError'))) throw error
+          if (attempt >= 2) throw new AnalysisReadInterrupted(jobId!)
+        }
+        await waitForPoll(1000 * (attempt + 1), signal)
+      }
+    }
 
     try {
       signal.throwIfAborted()
-      onProgress?.({ phase: 'compressing' })
-      const html = new Blob([snapshot.html], {
-        type: 'text/html;charset=utf-8',
-      })
-      if (html.size > MAX_HTML_BYTES)
-        throw new Error(
-          '페이지 HTML이 20 MiB를 초과해 분석할 수 없습니다. 원문을 잘라 보내지는 않습니다.',
-        )
-      const compressed = await new Response(
-        html.stream().pipeThrough(new CompressionStream('gzip'), { signal }),
-      ).blob()
-      signal.throwIfAborted()
-      if (compressed.size > MAX_UPLOAD_BYTES)
-        throw new Error('압축한 페이지가 5 MiB를 초과해 분석할 수 없습니다.')
+      const html = new Blob([snapshot.html], { type: 'text/html;charset=utf-8' })
+      let uploadedBytes: number | undefined
+      let job: AnalysisJob
+      if (resumeJobId) {
+        onProgress?.({ phase: 'queued' })
+        job = await readJob(await readRequest(`${endpoint}/${encodeURIComponent(resumeJobId)}`))
+        if (job.analysisId !== resumeJobId) throw new Error('다른 분석 작업이 도착했습니다.')
+      } else {
+        onProgress?.({ phase: 'compressing' })
+        if (html.size > MAX_HTML_BYTES)
+          throw new Error(
+            '페이지 HTML이 20 MiB를 초과해 분석할 수 없습니다. 원문을 잘라 보내지는 않습니다.',
+          )
+        const compressed = await new Response(
+          html.stream().pipeThrough(new CompressionStream('gzip'), { signal }),
+        ).blob()
+        signal.throwIfAborted()
+        if (compressed.size > MAX_UPLOAD_BYTES)
+          throw new Error('압축한 페이지가 5 MiB를 초과해 분석할 수 없습니다.')
 
-      const payload = new FormData()
-      payload.append(
-        'metadata',
-        new Blob(
-          [
-            JSON.stringify({
-              snapshotId: snapshot.snapshotId,
-              url: snapshot.url,
-              title: snapshot.title,
-              htmlBytes: html.size,
-              encoding: 'gzip',
-              mode,
-            }),
-          ],
-          { type: 'application/json' },
-        ),
-        'metadata.json',
-      )
-      payload.append('document', compressed, 'document.html.gz')
-      onProgress?.({
-        phase: 'uploading',
-        originalBytes: html.size,
-        uploadedBytes: compressed.size,
-      })
-      const accepted = await request(endpoint, {
-        method: 'POST',
-        body: payload,
-        headers: { 'Idempotency-Key': snapshot.snapshotId },
-      })
-      if (accepted.ok && accepted.status !== 202)
-        throw new Error('서버가 비동기 분석 접수 형식을 지원하지 않습니다.')
-      let job = await readJob(accepted)
+        const payload = new FormData()
+        payload.append(
+          'metadata',
+          new Blob(
+            [
+              JSON.stringify({
+                snapshotId: snapshot.snapshotId,
+                url: snapshot.url,
+                title: snapshot.title,
+                htmlBytes: html.size,
+                encoding: 'gzip',
+                mode,
+              }),
+            ],
+            { type: 'application/json' },
+          ),
+          'metadata.json',
+        )
+        payload.append('document', compressed, 'document.html.gz')
+        onProgress?.({
+          phase: 'uploading',
+          originalBytes: html.size,
+          uploadedBytes: compressed.size,
+        })
+        const accepted = await request(endpoint, {
+          method: 'POST',
+          body: payload,
+          headers: { 'Idempotency-Key': snapshot.snapshotId },
+        })
+        if (accepted.ok && accepted.status !== 202)
+          throw new Error('서버가 비동기 분석 접수 형식을 지원하지 않습니다.')
+        job = await readJob(accepted)
+        uploadedBytes = compressed.size
+      }
       if (job.snapshotId !== snapshot.snapshotId)
         throw new Error('다른 페이지의 분석 작업이 도착했습니다.')
       jobId = job.analysisId
@@ -156,7 +189,7 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
         if (job.status === 'completed') {
           terminal = true
           const result = await readBody(
-            await request(`${endpoint}/${encodeURIComponent(jobId)}/result`),
+            await readRequest(`${endpoint}/${encodeURIComponent(jobId)}/result`),
           )
           if (!validate(result))
             throw new Error('분석 결과의 형식이 올바르지 않습니다.')
@@ -170,23 +203,31 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
         }
         if (job.status === 'failed') {
           terminal = true
-          throw new Error(job.error)
+          const guidance = job.failure ? {
+            review_settings: '설정에서 AI 키와 모델을 확인해 주세요.',
+            retry_later: '잠시 후 다시 분석해 주세요. 자동으로 새 작업을 시작하지 않아요.',
+            retry_manually: '다시 분석 버튼으로 새 분석을 시작할 수 있어요.',
+            review_input: '원문 페이지의 본문과 댓글이 제대로 표시되는지 확인해 주세요.',
+            contact_support: '오류 내용과 번호를 보관해 문의해 주세요.',
+          }[job.failure.action] : ''
+          throw new Error([job.error, guidance].filter(Boolean).join('\n'))
         }
         onProgress?.({
           phase: job.phase,
           sources: job.sources,
           detail: job.progress,
           originalBytes: html.size,
-          uploadedBytes: compressed.size,
+          uploadedBytes,
         })
-        await waitForPoll(750, signal)
+        await waitForPoll(2000, signal)
         job = await readJob(
-          await request(`${endpoint}/${encodeURIComponent(jobId)}`),
+          await readRequest(`${endpoint}/${encodeURIComponent(jobId)}`),
         )
       }
     } finally {
+      // A lost read response is not a cancellation. Only an explicit abort cancels work.
       // Best effort, independent of the aborted polling request. Server TTL is the fallback.
-      if (jobId && !terminal) {
+      if (jobId && !terminal && signal.aborted) {
         void fetch(`${endpoint}/${encodeURIComponent(jobId)}`, {
           method: 'DELETE',
           keepalive: true,
@@ -266,4 +307,72 @@ export function isReaderResult(value: unknown): value is ReaderResult {
 }
 export function createReaderAnalyzer(baseUrl: string) {
   return createJobRunner<ReaderResult>(baseUrl, 'reader', isReaderResult)
+}
+
+
+export interface OriginalResult extends Omit<ReaderResult, 'kind' | 'schemaVersion' | 'blocks' | 'model' | 'excludedBlocks'> {
+  kind: 'original'
+  schemaVersion: '1.0'
+  comments: NonNullable<ReaderResult['comments']>
+  images: ReaderImage[]
+  sourceBlocks: ReaderResult['blocks']
+  readingUnits: { id: string; sourceIds: string[]; title: string; paragraphs: { sourceIds: string[]; text: string }[] }[]
+  opinionStatus: 'no_comments' | 'analyzed'
+  verificationStatus: 'not_requested'
+  commentInterpretations: { blockId: string; target: string; position: string; reason: string; qualification: string }[]
+  stages: { stage: 'body' | 'sources' | 'opinions'; model: string; inputTokens: number; outputTokens: number }[]
+}
+
+// View compatibility only: source summaries remain source inspections, never narrative.
+export function originalReaderView(result: OriginalResult): ReaderResult {
+  return { ...result, kind: 'reader', schemaVersion: '2.0', blocks: result.sourceBlocks,
+    model: [...new Set(result.stages.map(s => s.model))].join(' · '), excludedBlocks: 0 }
+}
+
+export function isOriginalResult(value: unknown): value is OriginalResult {
+  if (!isRecord(value) || value.kind !== 'original' || value.schemaVersion !== '1.0'
+    || value.verificationStatus !== 'not_requested' || !Array.isArray(value.comments)
+    || !Array.isArray(value.images) || !Array.isArray(value.sourceBlocks)
+    || !Array.isArray(value.readingUnits) || !Array.isArray(value.commentInterpretations)
+    || !Array.isArray(value.stages) || !value.stages.every(s => isRecord(s)
+      && ['body','sources','opinions'].includes(String(s.stage)) && typeof s.model === 'string'
+      && Number.isSafeInteger(s.inputTokens) && Number(s.inputTokens) >= 0
+      && Number.isSafeInteger(s.outputTokens) && Number(s.outputTokens) >= 0)) return false
+  if (!isReaderResult({ ...value, kind: 'reader', schemaVersion: '2.0', blocks: value.sourceBlocks, model: '', excludedBlocks: 0 })) return false
+  const data = value as unknown as OriginalResult
+  const body = new Set(data.passages.map(p => p.id)), covered = new Set<string>(), units = new Set<string>()
+  for (const unit of data.readingUnits) {
+    if (!isRecord(unit) || typeof unit.id !== 'string' || units.has(unit.id) || typeof unit.title !== 'string'
+      || !Array.isArray(unit.sourceIds) || !unit.sourceIds.length || !Array.isArray(unit.paragraphs) || !unit.paragraphs.length) return false
+    units.add(unit.id)
+    for (const id of unit.sourceIds) {
+      if (!body.has(id) || covered.has(id)) return false
+      covered.add(id)
+    }
+    const explained = new Set<string>()
+    for (const p of unit.paragraphs) {
+      if (!isRecord(p) || typeof p.text !== 'string' || !p.text.trim() || !Array.isArray(p.sourceIds)
+        || !p.sourceIds.length || !p.sourceIds.every(id => unit.sourceIds.includes(id))) return false
+      p.sourceIds.forEach(id => explained.add(id))
+    }
+    if (unit.sourceIds.some(id => !explained.has(id))) return false
+  }
+  if (covered.size !== body.size) return false
+  const comments = new Set(data.comments.map(c => c.id)), assigned = new Set<string>()
+  for (const group of data.perspectives) for (const entry of group.entries) {
+    if (!comments.has(entry.blockId) || assigned.has(entry.blockId)) return false
+    assigned.add(entry.blockId)
+  }
+  const interpreted = new Set<string>()
+  for (const c of data.commentInterpretations) {
+    if (!isRecord(c) || !comments.has(c.blockId) || interpreted.has(c.blockId)
+      || !(['target','position','reason','qualification'] as const).every(k => typeof c[k] === 'string')) return false
+    interpreted.add(c.blockId)
+  }
+  return assigned.size === comments.size && interpreted.size === comments.size
+    && data.opinionStatus === (comments.size ? 'analyzed' : 'no_comments')
+    && data.sourceBlocks.every(b => b.checks.every(c => ['needs_verification','opinion'].includes(c.status) && c.evidence.length === 0))
+}
+export function createOriginalAnalyzer(baseUrl: string) {
+  return createJobRunner<OriginalResult>(baseUrl, 'original', isOriginalResult)
 }

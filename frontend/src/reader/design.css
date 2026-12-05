@@ -1,0 +1,44 @@
+:root {
+  --font-size-large:24px; --font-size-medium:15px; --font-size-small:12px;
+  --color-bg:#f8fafc; --color-card:white; --color-text:#0f172a;
+  --color-accent:#2563eb; --color-accent-soft:#eff6ff; --color-border:#e2e8f0;
+  --color-accent-foreground:white;
+  background:var(--color-card);color:var(--color-text);font-size:15px
+}
+.reader-shell {padding:0;overflow-wrap:anywhere}
+.app-header .brand-logo-svg,.brand-logo-svg {width:auto;height:40px;max-width:45vw;object-fit:contain}
+.sheet-header .brand {transform:none}
+.sheet-header {position:sticky;top:0;z-index:2}
+.sheet[open] {animation:enter-sheet .2s ease-out}
+@keyframes enter-sheet {from {opacity:0;transform:translateX(14px)}}
+@media(prefers-reduced-motion:reduce){.sheet[open]{animation:none}}
+.opinions {padding:18px 16px}
+.opinions h2 {font-size:16px;margin-bottom:14px}
+.overview {max-height:30dvh;overflow:auto;scrollbar-width:thin}
+.overview details {padding:7px 0;border-bottom:1px solid var(--color-border)}
+.overview summary {font-size:13px;cursor:pointer}
+.section-title {cursor:pointer}
+.section-title .chevron {margin-left:auto}
+.reader-shell .context {margin-top:18px}
+.night {
+  color-scheme:dark;--color-bg:#0f172a;--color-card:#1e293b;--color-text:#f8fafc;
+  --color-accent:#93c5fd;--color-accent-soft:#1e3a5f;--color-border:#475569
+}
+.night :is(.sheet,.sheet-header,.settings-header,.settings-body,.settings-group,.settings-nav-row,.settings-toggle-row,.settings-radio-row,.app-header,.reading-context,.opinion-entry,.perspective,.check,.original,.article-evidence,.notice,input:not(.switch),select,textarea,button:not(.primary)) {
+  color:var(--color-text);background:var(--color-card);border-color:var(--color-border)
+}
+.night .reader-shell :is(h1,h2,h3,p,small,summary,blockquote,span,label,li,div:not(.opinion-gauge)) {
+  color:var(--color-text);border-color:var(--color-border)
+}
+.night .reader-shell :is(.check-label,.status,.settings-row-icon,.settings-group,.settings-panel,.settings-page,.settings-content,blockquote,.paragraph-navigation,.notice,.about-feature,.opinion-entry,.check,.reading-context,.reader-markdown mark) {
+  background:var(--color-bg);color:var(--color-text)
+}
+.night .reader-shell :is(a,.source-link,.text-button,.eyebrow,.caption,.settings-value,.narrative-scope) {color:var(--color-accent)}
+.night button:hover:not(:disabled) {background:var(--color-accent-soft)}
+.opinions > :not(summary) {margin-inline:0}
+.opinions .opinion-legend {grid-template-columns:repeat(auto-fit,minmax(85px,1fr));margin-block:8px}
+.opinion-entry,.context {scroll-margin-top:58px}
+
+.settings-header.settings-home {grid-template-columns:auto 1fr 34px;gap:8px}
+.settings-home h2 {text-align:left;font-size:15px}
+.night .reader-shell :is(.loading-counts,.loading-steps li span,.loading-source-note,.loading-elapsed,.settings-info-row,.settings-action-row,.settings-radio-group,.about-content) {background:var(--color-card);color:var(--color-text)}
