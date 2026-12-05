@@ -30,7 +30,11 @@ export default function LoadingProgress({progress,cancel}:{progress:AnalysisProg
  return <main className="loading-progress" aria-busy="true">
   <div className="loading-status" role="status" aria-live="polite"><LoaderCircle className="spinner" size={22}/><h1>{title}</h1></div>
   <p className="loading-elapsed">진행 중 · {Math.floor((now-started)/1000)}초 경과</p>
-  {progress.preview ? <details className="stream-progress-details"><summary><span>남은 분석 진행 상황</span><ChevronDown size={14} aria-hidden="true"/></summary>{progressInfo}</details> : progressInfo}
+  {progress.preview || progress.draft ? <details className="stream-progress-details"><summary><span>남은 분석 진행 상황</span><ChevronDown size={14} aria-hidden="true"/></summary>{progressInfo}</details> : progressInfo}
+  {!progress.preview && progress.draft && <section className="reading-context streaming-draft" aria-label="작성 중인 해설">
+   <h2>글의 맥락</h2><p className="caption">작성 중 · 원문과 대조한 뒤 내용이 달라질 수 있어요.</p>
+   <div key={progress.draft.revision} className="streaming-copy"><ReaderMarkdown text={progress.draft.text}/><span className="streaming-caret" aria-hidden="true"/></div>
+  </section>}
   {!!progress.preview?.readingUnits.length && <section className="reading-context" aria-busy="false">
    <h2>먼저 읽는 글의 맥락</h2><p className="caption">원문 연결 검사를 마친 해설입니다. 구절별 확인 포인트와 댓글 관점은 아직 분석 중입니다. 외부 사실 확인은 하지 않았습니다.</p>
    {progress.preview.readingUnits.map(unit=><article key={unit.id}><h3>{unit.title}</h3>{unit.paragraphs.map((p,i)=><ReaderMarkdown key={i} text={p.text}/>)}</article>)}

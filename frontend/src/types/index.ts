@@ -161,6 +161,7 @@ export interface WorkProgress {
   attempt: number; maxAttempts: number; retryAt: number
 }
 export interface AnalysisProgress {
+  draft?: { revision: number; text: string } | null
   preview?: { readingUnits: { id: string; title: string; paragraphs: { text: string }[] }[] }
   detail?: WorkProgress
   phase: AnalysisPhase

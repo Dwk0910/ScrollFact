@@ -486,3 +486,5 @@
 }
 
 .stream-progress-details>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;padding:8px 0;color:var(--muted,#64748b);font-size:13px}.stream-progress-details>summary::-webkit-details-marker{display:none}.stream-progress-details[open]>summary svg{transform:rotate(180deg)}
+
+.streaming-copy{overflow-wrap:anywhere}.streaming-caret{display:inline-block;width:6px;height:1em;margin-left:3px;background:#5071ef;border-radius:2px;vertical-align:baseline;animation:stream-caret 1s step-end infinite}@keyframes stream-caret{50%{opacity:0}}@media(prefers-reduced-motion:reduce){.streaming-caret{animation:none}}

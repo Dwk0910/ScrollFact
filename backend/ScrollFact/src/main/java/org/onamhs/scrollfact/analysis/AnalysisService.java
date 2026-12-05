@@ -23,15 +23,23 @@ public class AnalysisService {
     private final ThreadPoolExecutor workers = new ThreadPoolExecutor(2, 2, 0, TimeUnit.SECONDS, new ArrayBlockingQueue<>(8));
     private final ExecutorService sources = Executors.newFixedThreadPool(4);
     record Preview(List<ReadingNarrative.Unit> readingUnits) {}
-    record StreamFrame(JobView job, Preview preview) {}
+    record Draft(long revision,String text) {}
+    record StreamFrame(JobView job, Preview preview, Draft draft) {
+        StreamFrame(JobView job,Preview preview){this(job,preview,null);}
+    }
+    private final ConcurrentMap<String,Draft> drafts=new ConcurrentHashMap<>();
+    private synchronized void draft(String id,String text) {
+        if(Thread.currentThread().isInterrupted() || terminal(find(id)))throw new CancellationException();
+        drafts.compute(id,(key,previous)->new Draft(previous==null?1:previous.revision()+(text.isEmpty()?1:0),text));
+    }
     private final ConcurrentMap<String, Preview> previews = new ConcurrentHashMap<>();
     private synchronized void preview(String id,List<ReadingNarrative.Unit> units) {
         if(Thread.currentThread().isInterrupted() || terminal(find(id))) throw new CancellationException();
-        previews.put(id,new Preview(List.copyOf(units)));
+        previews.put(id,new Preview(List.copyOf(units))); drafts.remove(id);
     }
     public synchronized StreamFrame frame(String id) {
         var job=get(id);
-        return new StreamFrame(job, previews.get(id));
+        return new StreamFrame(job, previews.get(id),drafts.get(id));
     }
     private final ConcurrentMap<String, WorkProgress> details = new ConcurrentHashMap<>();
     private final ConcurrentMap<String, Future<?>> running = new ConcurrentHashMap<>();
@@ -77,7 +85,7 @@ public class AnalysisService {
         catch (Exception e) { throw new ApiFailure(500, "invalid_stored_result", "저장된 결과를 읽지 못했습니다."); }
     }
     public synchronized void delete(String id) {
-        details.remove(id); previews.remove(id);
+        details.remove(id); previews.remove(id); drafts.remove(id);
         Future<?> task = running.remove(id);
         if (task != null) task.cancel(true);
         workers.purge();
@@ -107,6 +115,7 @@ public class AnalysisService {
         entity.finishedAt = System.currentTimeMillis(); repository.saveAndFlush(entity);
     }
     private synchronized void fail(String id, ApiFailure failure) {
+        drafts.remove(id);
         repository.findById(id).ifPresent(entity -> {
             if (terminal(entity)) return;
             entity.status = "failed"; entity.phase = null; entity.error = failure.getMessage();
@@ -188,7 +197,7 @@ public class AnalysisService {
                 var evaluationInput = new EvaluationInput(new DocumentInfo(meta.url(), meta.title()), List.copyOf(allPassages), List.copyOf(documents), List.copyOf(imageInputs), event -> {
                     if (Thread.currentThread().isInterrupted()) throw new CancellationException();
                     details.computeIfPresent(id, (key, value) -> value.ai(event));
-                }, page.context());
+                }, page.context(),selectedOriginal==null?null:text->draft(id,text));
                 if (selectedOriginal != null) {
                     var result=selectedOriginal.analyze(evaluationInput, units -> preview(id,units), sources);
                     complete(id,new OriginalContentAnalysis.Result("1.0","original",id,meta.snapshotId(),evaluationInput.document(),

@@ -437,3 +437,27 @@ test('a broken stream resumes polling without a second POST or DELETE',async()=>
   await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal)
   assert.deepEqual(calls,['POST','GET','GET','GET'])
 })
+
+test('generated text grows before final JSON, resets on retry, then switches to verified preview', async () => {
+  const data=originalFixtures[0], progress=[]
+  const input={...snapshot,snapshotId:data.snapshotId,url:data.document.url}
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+  const frames=[
+    {job:running,preview:null,draft:{revision:1,text:'첫 문'}},
+    {job:running,preview:null,draft:{revision:1,text:'첫 문장을 쓰고 있어요.'}},
+    {job:running,preview:null,draft:{revision:2,text:''}},
+    {job:running,preview:null,draft:{revision:2,text:'다시 작성한 문장'}},
+    {job:running,preview:{readingUnits:data.readingUnits},draft:null},
+    {job:{...running,status:'completed'},preview:null,draft:null},
+  ]
+  const api=setup(async(url,init)=>{
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+    if(url.endsWith('/result'))return response(data)
+    throw new Error('unexpected request')
+  })
+  await api.createOriginalAnalyzer('https://api.example.test')(input,new AbortController().signal,p=>progress.push(p))
+  assert.deepEqual(progress.filter(p=>p.draft).map(p=>p.draft.text),['첫 문','첫 문장을 쓰고 있어요.','','다시 작성한 문장'])
+  assert.equal(progress.at(-1).draft,null)
+  assert.ok(progress.at(-1).preview)
+})

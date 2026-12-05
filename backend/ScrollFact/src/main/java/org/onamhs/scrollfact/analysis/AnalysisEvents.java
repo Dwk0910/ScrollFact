@@ -31,12 +31,12 @@ final class AnalysisEvents {
                     var previous=last.get();
                     // Re-send the body only on the first connection frame or when it changes.
                     var wire=previous!=null && java.util.Objects.equals(previous.preview(),frame.preview())
-                        ? new AnalysisService.StreamFrame(frame.job(),null) : frame;
+                        ? new AnalysisService.StreamFrame(frame.job(),null,frame.draft()) : frame;
                     emitter.send(SseEmitter.event().name("analysis").data(wire));last.set(frame);
-                }else if(ticks.incrementAndGet()%30==0)emitter.send(SseEmitter.event().comment("keepalive"));
+                }else if(ticks.incrementAndGet()%150==0)emitter.send(SseEmitter.event().comment("keepalive"));
                 if("completed".equals(frame.job().status())||"failed".equals(frame.job().status())){close.run();emitter.complete();}
             }catch(Exception error){close.run();emitter.completeWithError(error);}
-        },0,500,TimeUnit.MILLISECONDS);
+        },0,100,TimeUnit.MILLISECONDS);
         task.set(future);if(closed.get())future.cancel(false);
         return emitter;
     }

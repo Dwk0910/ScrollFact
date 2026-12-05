@@ -98,7 +98,7 @@ final class GeminiNarrativeReader {
         String stage=repair!=null?"repair":boundaryRetry!=null?"boundary-repair":"initial";
         byte[] request=request(input,repair,boundaryRetry);
         observer.accept(stage+"-request",mapper.readTree(request));
-        var response=caller.call(model,key,endpoint,request,budget,input.progress());
+        var response=caller.call(model,key,endpoint,request,budget,input.progress(),input.draft()==null?null:raw->input.draft().accept(NarrativeDraftText.extract(raw)));
         var usage=response.path("usageMetadata");
         inputTokens+=usage.path("promptTokenCount").asLong();
         outputTokens+=usage.path("candidatesTokenCount").asLong()+usage.path("thoughtsTokenCount").asLong();
@@ -116,6 +116,7 @@ final class GeminiNarrativeReader {
                 try {units=ReadingNarrative.validate(draft,passages);}
                 catch(ReaderValidationFailure failure) {
                     observer.accept(stage+"-validation",mapper.createObjectNode().put("reason",failure.reason).put("location",failure.location));
+                    if(input.draft()!=null)input.draft().accept("");
                     if(generation==maxGenerations-1)throw failure;
                     if(knownReversedBoundary(draft,passages,failure))boundaryRetry=new BoundaryRetry(List.copyOf(draft),failure.reason,failure.location);
                     else repair=ReadingNarrativeRepair.prepare(draft,passages);

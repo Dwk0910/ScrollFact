@@ -102,6 +102,7 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
     let terminal = false
     let streamAvailable: boolean
     let preview: AnalysisProgress['preview']
+    let draft: AnalysisProgress['draft']
     const request = (url: string, init: RequestInit = {}) =>
       fetch(url, {
         ...init,
@@ -201,11 +202,19 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
             if (frame.job.analysisId !== jobId || frame.job.snapshotId !== snapshot.snapshotId)
               throw new Error('Invalid stream identity')
             job = frame.job
-            if (isReadingPreview(frame.preview)) preview = frame.preview
+            if (isReadingPreview(frame.preview)) { preview = frame.preview; draft = null }
+            if ('draft' in frame) {
+              if (frame.draft === null) draft = null
+              else if (isRecord(frame.draft) && Number.isSafeInteger(frame.draft.revision) && Number(frame.draft.revision) > 0
+                && typeof frame.draft.text === 'string' && frame.draft.text.length <= 1_000_000)
+                draft = {revision: Number(frame.draft.revision), text: frame.draft.text}
+              else throw new Error('Invalid draft frame')
+            }
             if (job.status === 'completed' || job.status === 'failed') break
-            onProgress?.({phase: job.phase, sources: job.sources, detail: job.progress, preview, originalBytes: html.size, uploadedBytes})
+            onProgress?.({phase: job.phase, sources: job.sources, detail: job.progress, preview, draft, originalBytes: html.size, uploadedBytes})
           }
         } catch {
+          draft = null // A disconnected provisional draft must not look like a validated result.
           signal.throwIfAborted()
           // Resume read-only polling of this same job; never create a second generation.
         } finally { clearTimeout(idle); streamController.abort() }
@@ -245,6 +254,7 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
           sources: job.sources,
           detail: job.progress,
           preview,
+          draft,
           originalBytes: html.size,
           uploadedBytes,
         })

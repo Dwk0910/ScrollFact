@@ -117,7 +117,9 @@ public final class AnalysisModels {
     public record EvaluationInput(DocumentInfo document, List<Passage> passages, List<SourceDocument> sources,
                                   @com.fasterxml.jackson.annotation.JsonIgnore List<ImageInput> images,
                                   @com.fasterxml.jackson.annotation.JsonIgnore java.util.function.Consumer<AiProgress> progress,
-                                  @com.fasterxml.jackson.annotation.JsonIgnore DocumentContext context) {
+                                  @com.fasterxml.jackson.annotation.JsonIgnore DocumentContext context,
+                                  @com.fasterxml.jackson.annotation.JsonIgnore java.util.function.Consumer<String> draft) {
+        public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress,DocumentContext context) {this(document,passages,sources,images,progress,context,null);}
         public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress) {this(document,passages,sources,images,progress,DocumentContext.empty());}
         public EvaluationInput(DocumentInfo document, List<Passage> passages, List<SourceDocument> sources) { this(document, passages, sources, List.of(), p -> {}); }
     }

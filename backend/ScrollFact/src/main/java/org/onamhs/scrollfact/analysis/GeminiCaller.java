@@ -69,6 +69,9 @@ final class GeminiCaller {
         Thread.sleep(delay);
     }
     JsonNode call(String model, String key, URI endpoint, byte[] payload, Budget b, Consumer<AiProgress> progress) throws Exception {
+        return call(model,key,endpoint,payload,b,progress,null);
+    }
+    JsonNode call(String model, String key, URI endpoint, byte[] payload, Budget b, Consumer<AiProgress> progress, Consumer<String> stream) throws Exception {
         if (payload.length > 20 * 1024 * 1024) throw new ApiFailure(422,"gemini_request_limit","Gemini 요청 크기 상한을 초과했습니다. 입력을 자르지 않았습니다.");
         GeminiRateGate gate = gate(model);
         long estimate = GeminiTokenReservation.estimate(payload, imageReservation());
@@ -104,7 +107,8 @@ final class GeminiCaller {
                 long timeout = Math.min(policy.attemptMs(), b.remainingMs());
                 progress.accept(new AiProgress("requesting", b.calls, policy.maxCalls(), 0));
                 event(b,"attempt_start",model,0,"START",0);
-                var response = exchange(endpoint, key, payload, timeout);
+                if(stream!=null)stream.accept(""); // Replace, never append to a failed attempt.
+                var response = exchange(endpoint, key, payload, timeout, stream);
                 http = response.statusCode();
                 JsonNode envelope;
                 try { envelope = mapper.readTree(response.body()); }
@@ -153,6 +157,7 @@ final class GeminiCaller {
                 event(b,"attempt_end",model,http,classification,elapsedMs(started));
             }
             if (retry) {
+                if(stream!=null)stream.accept("");
                 long backoff = Math.min(60_000, 1000L << Math.min(attempt - 1, 10));
                 long delay = Math.max(serverWait, ThreadLocalRandom.current().nextLong(backoff / 2, backoff + 1));
                 event(b,"retry_wait",model,http,classification,elapsedMs(started));
@@ -164,14 +169,20 @@ final class GeminiCaller {
     private static Long reportedTokens(JsonNode value) {
         return value.isIntegralNumber()&&value.canConvertToLong()&&value.asLong()>=0?value.asLong():null;
     }
-    private HttpResponse<byte[]> exchange(URI endpoint, String key, byte[] body, long timeout) throws Exception {
+    private HttpResponse<byte[]> exchange(URI endpoint, String key, byte[] body, long timeout, Consumer<String> stream) throws Exception {
         if (timeout <= 0) throw new HttpTimeoutException("Gemini attempt deadline exceeded");
+        var activeStream = new java.util.concurrent.atomic.AtomicBoolean(true);
+        var streamLock = new Object();
         var observed = new AtomicInteger();
         var observedHeaders = new java.util.concurrent.atomic.AtomicReference<HttpHeaders>();
+        if(stream!=null) {
+            String path=endpoint.getPath().replace(":generateContent",":streamGenerateContent");
+            endpoint=new URI(endpoint.getScheme(),endpoint.getAuthority(),path,"alt=sse",null);
+        }
         var request = HttpRequest.newBuilder(endpoint).timeout(Duration.ofMillis(timeout))
             .header("x-goog-api-key",key).header("Content-Type","application/json")
             .POST(HttpRequest.BodyPublishers.ofByteArray(body)).build();
-        var future = client.sendAsync(request, info -> { observed.set(info.statusCode()); observedHeaders.set(info.headers()); return new LimitedBodySubscriber(4 * 1024 * 1024); });
+        var future = client.sendAsync(request, info -> { observed.set(info.statusCode()); observedHeaders.set(info.headers()); return stream!=null && info.statusCode()==200 ? new GeminiStreamSubscriber(text -> {synchronized(streamLock){if(activeStream.get())stream.accept(text);}}) : new LimitedBodySubscriber(4 * 1024 * 1024); });
         try { return future.get(timeout, TimeUnit.MILLISECONDS); }
         catch (InterruptedException e) { future.cancel(true); throw e; }
         catch (TimeoutException | ExecutionException e) {
@@ -182,7 +193,7 @@ final class GeminiCaller {
             for (Throwable t = cause; t != null; t = t.getCause()) if (t instanceof ApiFailure a) throw a;
             if (cause instanceof IOException io) throw io;
             throw new IOException("Gemini transport failure");
-        }
+        } finally {synchronized(streamLock){activeStream.set(false);}}
     }
     private static final class HeaderFailure extends IOException {
         final int status;

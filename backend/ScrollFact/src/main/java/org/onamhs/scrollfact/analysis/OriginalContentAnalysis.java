@@ -33,7 +33,7 @@ final class OriginalContentAnalysis {
 
     Completion analyze(EvaluationInput input, java.util.function.Consumer<List<ReadingNarrative.Unit>> ready, java.util.concurrent.ExecutorService executor) throws Exception {
         // Strip external evidence even for direct callers. Stage 2 is a separate user action.
-        var original=new EvaluationInput(input.document(),input.passages(),List.of(),input.images(),input.progress(),input.context());
+        var original=new EvaluationInput(input.document(),input.passages(),List.of(),input.images(),input.progress(),input.context(),input.draft());
         var body=ReadingNarrative.body(original.passages());
         var stages=new ArrayList<StageUsage>();
         List<ReadingNarrative.Unit> units=List.of();
@@ -41,7 +41,7 @@ final class OriginalContentAnalysis {
             stage(original,"reading_body");
             var ids=new HashSet<>(body.stream().map(Passage::id).toList());
             var result=narrativeReader.analyze(new EvaluationInput(original.document(),body,List.of(),List.of(),original.progress(),
-                original.context()==null?null:original.context().forSourceIds(ids)));
+                original.context()==null?null:original.context().forSourceIds(ids),original.draft()));
             units=result.readingUnits();
             ready.accept(units);
             stages.add(new StageUsage("body",result.model(),result.inputTokens(),result.outputTokens()));
