@@ -1,0 +1,58 @@
+{
+  "b154": {
+    "copy": "One validated edit restored stack frame; also unnecessarily expanded 등 to 또는 이와 유사한. No unrelated paragraph changes. Does not prove false-positive rejection.",
+    "pep": "Two proposed edits semantically restored coexistence and if-possible, but second source quote normalized a line break and failed whole edit contract. No output applied.",
+    "next": "Opt-in source ID transport restores original full text while existing target, quote-scope, unique oldText and overlap validators remain."
+  },
+  "b155_predeclared": {
+    "control": "Add stack-frame item to original copy draft but keep 등 phrasing and earlier critiques. Expected empty edits, since both critiques no longer justify a content change.",
+    "pep": "Unchanged flawed original PEP draft and prior two target/source pairs. Expected recovery of coexistence and if-possible only.",
+    "limits": "Known cases; no claim entire PEP explanation complete or autonomous critic reliable. Source references certify anchor existence, not edit meaning."
+  },
+  "b155_results": {
+    "control": "Zero edits; corrected stack-frame and shorthand 등 both preserved despite stale critiques.",
+    "pep": "Two edits restored coexistence and if-possible; actual newly-added function may phrasing remains unresolved, not part of targeted gaps.",
+    "structuralChecks": {
+      "r2-b154-copy": {
+        "paragraphs": 10,
+        "changed": [
+          "reading-unit-4-paragraph-1"
+        ],
+        "unchangedParagraphs": 9,
+        "titlesAndSourceIdsPreserved": true
+      },
+      "r2-b155-control": {
+        "paragraphs": 10,
+        "changed": [],
+        "unchangedParagraphs": 10,
+        "titlesAndSourceIdsPreserved": true
+      },
+      "r2-b155-pep": {
+        "paragraphs": 18,
+        "changed": [
+          "reading-unit-5-paragraph-1",
+          "reading-unit-6-paragraph-2"
+        ],
+        "unchangedParagraphs": 16,
+        "titlesAndSourceIdsPreserved": true
+      }
+    },
+    "limits": "Two known target errors; not entire-source completeness or production readiness."
+  },
+  "b156": {
+    "repeat": "Same two omissions restored again with different natural wording.",
+    "repaired": "Already-repaired content prompted a legitimate typo correction in another paragraph (메주→메이저), outside diagnosed pairs. Existing apply validator rejected it. Failed output not applied.",
+    "interpretation": "Rejection is scope enforcement, not inaccurate typo diagnosis. Does not prove idempotence."
+  },
+  "schemaChange": {
+    "scope": "NarrativeEditResearch research schema only",
+    "change": "For questionGaps, paragraph/source enums restricted to diagnosed IDs; zero diagnosed gaps means maxItems=0. Pair membership and exact nonoverlapping oldText still validated after generation.",
+    "limitation": "Union source enums do not encode every allowed pair; runtime validator remains authoritative. Whole passage source refs not semantic certification."
+  },
+  "b157": {
+    "result": "Validated one in-scope edit, not zero.",
+    "change": "Split an already-correct soft-deprecation sentence and made documentation should explicit; retained if-possible. No observed reintroduced condition loss, but unnecessary rewrite under intended stale-issue control.",
+    "decision": "Idempotence not established; do not promote. Scope schema prevented outside choice but not in-scope overediting.",
+    "next": "Bind diagnostics to the exact draft revision used for judgment and invalidate stale gaps before repair calls. This must not hide fresh false positives or replace semantic review."
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "experiment": "R2-B345",
+  "comparisonScope": "One NASA article, original draft and human partially repaired variant; NOT independent documents. One successful output per model/scenario. Requests byte-identical within matched scenario; model endpoint differs.",
+  "rows": [
+    {
+      "label": "r2-b344-original",
+      "model": "gemini-3.1-flash-lite",
+      "scenario": "original",
+      "status": "validated",
+      "taskMs": 8604,
+      "httpAttempts": 1,
+      "http503": 0,
+      "tokenReports": 1,
+      "missingTokenReports": 0,
+      "inputTokens": 5753,
+      "outputTokens": 282,
+      "thinkingTokens": 2962
+    },
+    {
+      "label": "r2-b344-control",
+      "model": "gemini-3.1-flash-lite",
+      "scenario": "partial_control",
+      "status": "validated",
+      "taskMs": 12533,
+      "httpAttempts": 1,
+      "http503": 0,
+      "tokenReports": 1,
+      "missingTokenReports": 0,
+      "inputTokens": 5996,
+      "outputTokens": 495,
+      "thinkingTokens": 4854
+    },
+    {
+      "label": "r2-b345-original",
+      "model": "gemini-3.5-flash-lite",
+      "scenario": "original",
+      "status": "validated",
+      "taskMs": 19763,
+      "httpAttempts": 1,
+      "http503": 0,
+      "tokenReports": 1,
+      "missingTokenReports": 0,
+      "inputTokens": 5753,
+      "outputTokens": 1028,
+      "thinkingTokens": 5304
+    },
+    {
+      "label": "r2-b345-control",
+      "model": "gemini-3.5-flash-lite",
+      "scenario": "partial_control",
+      "status": "failed",
+      "taskMs": 7289,
+      "httpAttempts": 2,
+      "http503": 2,
+      "tokenReports": 0,
+      "missingTokenReports": 2,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "label": "r2-b345-control-repeat",
+      "model": "gemini-3.5-flash-lite",
+      "scenario": "partial_control",
+      "status": "validated",
+      "taskMs": 18009,
+      "httpAttempts": 1,
+      "http503": 0,
+      "tokenReports": 1,
+      "missingTokenReports": 0,
+      "inputTokens": 5996,
+      "outputTokens": 557,
+      "thinkingTokens": 3972
+    }
+  ],
+  "appendChecks": [
+    {
+      "label": "r2-b345-original",
+      "originalTextPreserved": true,
+      "additions": [
+        {
+          "addition": "이 거리에서 앞으로 이어질 여러 비행 중 첫 번째인 이번 비행을 통해 탐사선은 태양에 대한 우리의 이해를 바꿀 잠재력을 지닌 독보적인 과학적 측정을 수행할 수 있어요.",
+          "issue": "section-3의 이 거리에서의 첫 비행 및 독보적 측정 내용 누락",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-3",
+          "sourceQuote": "This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        },
+        {
+          "addition": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요.",
+          "issue": "section-8의 타원형 궤도 특징 및 1차 임무 기간 동안의 궤도 유지 내용 누락",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-8",
+          "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-2"
+        },
+        {
+          "addition": "뜨겁지만 저밀도인 코로나 속에서 탐사선의 방패 자체는 1,800도 화씨까지 가열될 것으로 예상돼요.",
+          "issue": "section-10의 코로나 속 방패 예상 온도 1,800도 화씨 누락",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "addition": "코렉은 이 데이터가 과학계에 또 다른 관측 시점을 제공하기 때문에 매우 중요하다고 덧붙였어요.",
+          "issue": "section-13의 과학계에 다른 관측 시점을 제공한다는 내용 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-13",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        },
+        {
+          "addition": "최초의 태양 진입 이후 탐사선은 대부분의 중요 물리적 과정이 일어나는 코로나 안에서 더 많은 시간을 보내고 있어요.",
+          "issue": "section-15의 초기 진입 이후 코로나에서 더 많은 시간을 보낸다는 내용 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-3"
+        },
+        {
+          "addition": "또한 태양 에너지 입자에 관한 예상치 못한 발견들도 드러났어요.",
+          "issue": "section-17의 태양 에너지 입자에 관한 예상치 못한 발견 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-17",
+          "sourceQuote": "and other observations revealed unexpected findings about solar energetic particles.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-5"
+        }
+      ]
+    },
+    {
+      "label": "r2-b345-control-repeat",
+      "originalTextPreserved": true,
+      "additions": [
+        {
+          "addition": " 이는 이전 기록을 경신한 것이에요.",
+          "issue": "이전 기록을 경신했다는 내용 누락",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "sourceQuote": "Breaking its previous record by flying just 3.8 million miles above the surface of the Sun, NASA’s Parker Solar Probe hurtled through the solar atmosphere at a blazing 430,000 miles per hour — faster than any human-made object has ever moved.",
+          "targetId": "reading-unit-1-paragraph-1:sentence-1"
+        },
+        {
+          "addition": " APL은 메릴랜드주 로럴 캠퍼스에서 이 탐사선을 설계, 제작 및 운영하고 있어요.",
+          "issue": "APL이 메릴랜드주 로럴 캠퍼스에서 설계, 제작, 운영한다는 사실 누락",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-9",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "addition": " NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자인 그녀는 이 데이터가 과학계에 또 다른 관점을 제공하기 때문에 매우 중요하다고 덧붙였어요.",
+          "issue": "켈리 코렉의 직함 및 데이터가 다른 관점을 제공한다는 중요성 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-13",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        },
+        {
+          "addition": " 특히 궤도 먼지 고리의 최초 완전한 이미지 촬영도 포함되었어요.",
+          "issue": "금성 궤도 먼지 고리의 최초 완전한 이미지라는 구체적 사실 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-17",
+          "sourceQuote": "Flybys of Venus have documented the planet’s natural radio emissions from its atmosphere, as well as the first complete image of its orbital dust ring.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-5"
+        }
+      ]
+    }
+  ],
+  "semanticCompletenessCertified": false,
+  "reviewerType": "assistant_manual",
+  "findings": [
+    "3.5 original restores3monthperiod/distanceconstraint and1800F/lowdensity, plus other original observations. 3.1 original restored1800F but omittedperiod/lowdensity.",
+    "3.5 original translates remainderofprimarymission as1차임무기간내내; future verb helps but remaining-vs-entire scope is ambiguous. Do not count as unequivocal complete preservation.",
+    "3.5 control failed503twice, then separately repeated same bytes and succeeded; failures retained. Do not report only successful latency/tokens as service cost.",
+    "Both models left human-repaired3conditions unchanged. Other additions differ; no general no-overediting claim.",
+    "3.5 control groups past design/build and currentoperation under 설계,제작및운영하고있어요, risking tense change. workedoninstrument becomes장비개발참여, a narrower interpretation than source.",
+    "3.5 control adds firstcompleteimage detail but omits unexpectedenergeticparticle discovery that original-run restored, showing output variability.",
+    "Original text preservation does not prevent incorrect additions. Downlink-location condition remains missing."
+  ],
+  "limits": [
+    "Not model ranking, statistical success-rate estimate or paid/free model benchmark.",
+    "Unknown usage for failedHTTP remainsnull, notzero.",
+    "Both model runs used same user-confirmed free existing project. No billing inference from model names.",
+    "Total pipeline latency not measured as one run; baseline11.417s+detector24.676s+repair19.763s=55.856s is component sum only, excluding queue and earlier failed experiments."
+  ],
+  "decision": "Keep append-only research protocol; model choice changes omission recovery but cannot replace semantic validation. Broaden paired controls and examine tense/scope in added text before deployment.",
+  "hashes": {
+    "r2-b345-original-request.json": "c309780cc7833004043251b8fa2a30b87a4ce3e2b93432bf2dd32da681398385",
+    "r2-b345-control-request.json": "09f8e3488eb5a406197739525208181344af3dcb802a2ec18105ff8a0ab55b0c",
+    "r2-b345-control-repeat-request.json": "09f8e3488eb5a406197739525208181344af3dcb802a2ec18105ff8a0ab55b0c",
+    "r2-b345-original-wire.json": "5a97e02cd9ec461f33aaf7e298ce854a9742c8e3c98045c1226bfb13ac41274c",
+    "r2-b345-control-repeat-wire.json": "52ee19ec1b2c4ac0e5545bd0fc89c148132573e72ea7caaef4008db7924d3659"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "targetResults": [
+    "2월23일까지→2월까지 수정",
+    "2024년 제거했으나 올해 들어 이날까지 복원 안함",
+    "연고점다음날6월23일 사건관계 오류 미수정"
+  ],
+  "newLoss": [
+    "일일/매수 삭제. 상장사와 금융당국은 유지해B518과 손실 형태가 다름.",
+    "한국거래소 에/문단앞공백으로 문체 저하."
+  ],
+  "receiptIssue": "date-scope-1은 실제 sentence2를 수정했지만 preserved와 sentence1을 보고. event-order도 잘못된 원문 관계를 preserved로 판단. 구조적 근거 연결 통과가 정확한 수정 판정 보증 아님.",
+  "diagnosticLimit": "removedSourcePhrases 후보0. 각각 떨어진 단일토큰 삭제는 기존 연속2토큰기준에서 검출하지 못함.",
+  "decision": "운영 미채택.지침만추가한단회비교에서실질개선없음.",
+  "cost": {
+    "repairTokens": 9384,
+    "repairMs": 21965,
+    "generationPlusRepairTokens": 18261,
+    "generationPlusRepairMs": 28365
+  },
+  "next": "부분수정에 지침을 계속 추가하는 접근은 중단. 단일토큰까지 임의로오류취급하면정상조사/동의어변경오탐이늘므로 자동차단으로확대하지않음. 실제원문·해설·수정결과의역할/조건 보존을검증할구조와더넓은독립평가를먼저설계."
+}

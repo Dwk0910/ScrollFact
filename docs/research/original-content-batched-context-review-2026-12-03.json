@@ -1,0 +1,97 @@
+{
+  "scope": "Research only, stage1 original text; no external verification or production adoption.",
+  "implementation": "Optional anchorSourceIds restricts required decisions, not available context. Every selected anchor must appear once, related IDs may refer to any original passage. Missing/duplicate/unknown/empty selections rejected; evaluation fields omitted from request.",
+  "B130": {
+    "design": "26-passage Firefox split deterministically into5 contiguous anchor batches of6/6/6/6/2, plus unrelated negative control. Same candidate retrieval prompt with selection instruction.",
+    "requestAudit": [
+      {
+        "label": "r2-b130-firefox-1",
+        "fullPassageCount": 26,
+        "selectedIds": [
+          "section-1",
+          "section-2",
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-6"
+        ],
+        "linkCount": 0
+      },
+      {
+        "label": "r2-b130-firefox-2",
+        "fullPassageCount": 26,
+        "selectedIds": [
+          "section-7",
+          "section-8",
+          "section-9",
+          "section-10",
+          "section-11",
+          "section-12"
+        ],
+        "linkCount": 0
+      },
+      {
+        "label": "r2-b130-firefox-3",
+        "fullPassageCount": 26,
+        "selectedIds": [
+          "section-13",
+          "section-14",
+          "section-15",
+          "section-16",
+          "section-17",
+          "section-18"
+        ],
+        "linkCount": 0
+      },
+      {
+        "label": "r2-b130-firefox-4",
+        "fullPassageCount": 26,
+        "selectedIds": [
+          "section-19",
+          "section-20",
+          "section-21",
+          "section-22",
+          "section-23",
+          "section-24"
+        ],
+        "linkCount": 0
+      },
+      {
+        "label": "r2-b130-firefox-5",
+        "fullPassageCount": 26,
+        "selectedIds": [
+          "section-25",
+          "section-26"
+        ],
+        "linkCount": 0
+      }
+    ],
+    "outcome": "All5 batches returned no links, negative control also empty. Full-context payload and complete distinct26 anchor coverage verified. More calls did not improve recall; negative empty output alone cannot prove discrimination.",
+    "decision": "Do not adopt batching as quality improvement or raise call count further without a new hypothesis."
+  },
+  "B131": {
+    "design": "3 human-written diagnostic questions, same complete original text,2 free-project calls. Questions deliberately target known omissions; not a blind retrieval benchmark.",
+    "q1": "Both retain prerequisite language-model download before offline translation, cite section10.",
+    "q2": "Both retain needed-portions-only rather than whole-page-at-once translation, cite section11.",
+    "q3": "Both decline attributing on-device processing to Perplexity, separate translation from search. One cites6+22 and privacy prohibition, other6+20 and no local-processing statement.",
+    "interpretation": "Evidence for question/task selection weakness on this source rather than inability to answer these explicit questions. Not proof of universal comprehension or end-to-end quality.",
+    "next": "Evaluate source-grounded self-generated comprehension questions without manual target answers, then independent answering and relationship reconstruction. Keep unrelated and underdetermined controls. Do not replace user-visible context links with an unfiltered FAQ."
+  },
+  "validation": {
+    "tasks": 8,
+    "httpCalls": 9,
+    "statuses": {
+      "relations_validated": 6,
+      "qa_validated": 2
+    },
+    "regression": {
+      "tests": 275,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8
+    },
+    "bootJar": "success",
+    "retry": "B130 Firefox batch3 received HTTP503 once, then200 via existing retry; all tasks ultimately structurally validated."
+  },
+  "preserved": "Original explanation/opinion scope, not_requested stage boundary, production retry/account/key settings and frontend unchanged."
+}

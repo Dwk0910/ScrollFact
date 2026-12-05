@@ -1,0 +1,146 @@
+{
+  "experiment": "B620",
+  "decision": "not_adopted_due_to_condition_scope_regression",
+  "sameInputAndGenerationSettings": true,
+  "candidateUnchangedFrom": "B619",
+  "review": {
+    "targetImprovement": "기준선 중단(deprecated) → 후보 사용 권장되지 않음(deprecated).5.0제거 및4.x계속사용 보존.",
+    "regression": {
+      "sourceId": "section-5",
+      "source": "non-UTC time zones, and using normalize()/localize(), possibly with TIME_ZONE",
+      "baseline": "API를 사용하고 있고, 어쩌면 TIME_ZONE 설정까지 함께 사용 중",
+      "candidate": "API를 이용하고 있거나 TIME_ZONE 설정을 함께 쓰고 있다면",
+      "judgment": "가능한 부가 설정을 독립적인 OR 조건으로 읽히게 바꿈. 점검 대상 범위가 확대되어 사전 조건 보존 기준 미달."
+    },
+    "otherConcerns": [
+      "should be largely transparent를 대부분 별다른 문제 없이로 표현해 원문의 예상보다 확정적·포괄적으로 들림.",
+      "datetime 변환이 현재 시간대로 이루어진다는 목적지 세부가 후보에서 빠짐.",
+      "쉽게 마이그레이션은 원문의 assist보다 강한 평가."
+    ],
+    "preserved": [
+      "3.2/4.0/5.0 역할",
+      "Python3.9/3.8 backport",
+      "4.x 임시 설정과5.0제거",
+      "shim 작성자/가이드/점진 경로 권고"
+    ]
+  },
+  "runs": [
+    {
+      "label": "r2-b620-baseline",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796447340362,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "f3339f3d0069a8490612af8a5e965d804380398ddfb915a06392be9645e7b79d",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 8,
+      "sourceCharacters": 1542,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "4f7d72ff9603bb297ab3917c93ca3d8db4ba428ccf00a3347d22be9cb00b518e",
+      "usage": {
+        "promptTokenCount": 3200,
+        "candidatesTokenCount": 796,
+        "totalTokenCount": 5943,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3200
+          }
+        ],
+        "thoughtsTokenCount": 1947,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8883,
+          "inputTokens": 3200,
+          "outputTokens": 796,
+          "thinkingTokens": 1947
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796447349782,
+      "requestId": "37990fa8-e530-447e-9417-cb7be1967db3",
+      "elapsedMs": 9420
+    },
+    {
+      "label": "r2-b620-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796447365797,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "f3339f3d0069a8490612af8a5e965d804380398ddfb915a06392be9645e7b79d",
+      "promptSha256": "d3ea0163278d13595771d37c6c5900a1b5a3fc9e37c357ed2b189ffe708f47e7",
+      "sourceCount": 8,
+      "sourceCharacters": 1542,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "99deb16e606260fc69a70186c5e6165e17a66b207d0e4cb401490f01b4521597",
+      "usage": {
+        "promptTokenCount": 3320,
+        "candidatesTokenCount": 828,
+        "totalTokenCount": 7405,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3320
+          }
+        ],
+        "thoughtsTokenCount": 3257,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 2403,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 12559,
+          "inputTokens": 3320,
+          "outputTokens": 828,
+          "thinkingTokens": 3257
+        }
+      ],
+      "httpCalls": 2,
+      "finishedAt": 1796447381413,
+      "requestId": "2ba60f37-50cc-4431-bae1-e95442b692ba",
+      "elapsedMs": 15616
+    }
+  ],
+  "limitations": [
+    "공식 문서 한 절8문단. 전체 Django 문서나 서비스 전체 정확도 평가 아님.",
+    "각1회 생성이므로 모든 차이를 지침의 인과 효과로 단정하지 않음.",
+    "새 문서로 전이했지만 뉴스·커뮤니티 일반화는 미검증."
+  ],
+  "productionChanges": false,
+  "nextAction": "동일 원문에 맞춘 조건 문구 패치·재호출 금지. 번역 용어 개선 증거와 조건 보존 실패를 모두 남기고 운영 반영 보류."
+}

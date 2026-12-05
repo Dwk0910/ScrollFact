@@ -1,0 +1,27 @@
+{
+  "scope": "R2 through B149; provider/structural ledger, not semantic accuracy; B149 old-contract failure retained despite offline replay",
+  "tasks": 447,
+  "httpCalls": 487,
+  "statuses": {
+    "validated": 45,
+    "reader_validated": 2,
+    "narrative_validated": 86,
+    "comment_positions_validated": 68,
+    "failed": 58,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 41,
+    "position_groups_validated": 29,
+    "comment_actions_validated": 8,
+    "qa_validated": 35,
+    "relations_validated": 30,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 17,
+    "qa_plan_validated": 8,
+    "position_targets_validated": 2,
+    "fixed_target_groups_validated": 13
+  },
+  "credentials": {
+    "existing": 229,
+    "research-2": 218
+  }
+}

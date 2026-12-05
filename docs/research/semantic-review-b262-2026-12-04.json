@@ -1,0 +1,68 @@
+{
+  "rubricId": "b262-selected-relation-coverage",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "cutoff": "집계 기간과 기준일을 원문 관계로 보존",
+    "event_day": "연고점 다음날부터 종료일까지 관계 보존",
+    "evaluation": "평가받는다는 서술 귀속 연결",
+    "condition": "직접취득 조건과 주문 가능 관계 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b262-article",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-naver-1274787.json",
+      "outputFile": "r2-b262-article-relations.json",
+      "inputSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "outputSha256": "4fc377865871f20f9ce9b54783b250ae2c8d31f6bef57acfbb01d5d17bac5c72",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/2",
+            "/3"
+          ],
+          "note": "기간 및 2일 한국거래소 출처 구절을 두 관계로 추출"
+        },
+        {
+          "id": "event_day",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/9",
+            "/10"
+          ],
+          "note": "시간 관계 오른쪽에 연고점 다음 날인6월23일부터이날까지 포함"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/8"
+          ],
+          "note": "시간관계만 추출하고 평가받는다가 선택 구절에서 제외됨"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/14"
+          ],
+          "note": "원문 직접취득 조건과 주문가능 구절 연결"
+        }
+      ]
+    }
+  ]
+}

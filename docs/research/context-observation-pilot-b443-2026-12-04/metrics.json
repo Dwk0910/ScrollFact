@@ -1,0 +1,28 @@
+{
+  "scope": "selected_cases_only",
+  "modelQualityClaim": "not_generalizable",
+  "totalCases": 2,
+  "runCounts": {
+    "failed": 1,
+    "not_run": 1
+  },
+  "labelMatches": 0,
+  "falseWarnings": 0,
+  "unreviewedCompleted": 0,
+  "semanticPasses": 0,
+  "rows": [
+    {
+      "id": "b443-nps",
+      "pair": null,
+      "semanticPass": false,
+      "status": "failed"
+    },
+    {
+      "id": "38a3fe1395",
+      "pair": null,
+      "semanticPass": false,
+      "status": "not_run"
+    }
+  ],
+  "pairs": []
+}

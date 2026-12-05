@@ -1,0 +1,53 @@
+[ {
+  "case" : "naver-1274787",
+  "htmlSha256" : "e71572bd160e9e503c231d685f09376ad53592bb93ce53005d4f156c32bfcff3",
+  "elapsedMillis" : 140,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "2026-12-02 21:00:00",
+  "headings" : 0,
+  "images" : 0,
+  "passages" : 16,
+  "comments" : 0,
+  "sourceLinks" : 0,
+  "sourceCharactersUtf16" : 1149,
+  "qualityStatus" : "not_scored"
+}, {
+  "case" : "nasa-clipper",
+  "htmlSha256" : "87393ce68afb565cfc62844c6287779714b92ed852ab0e42e25daf7f03c0f7b2",
+  "elapsedMillis" : 113,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "",
+  "headings" : 34,
+  "images" : 2,
+  "passages" : 38,
+  "comments" : 0,
+  "sourceLinks" : 11,
+  "sourceCharactersUtf16" : 6602,
+  "qualityStatus" : "not_scored"
+}, {
+  "case" : "kubernetes-131",
+  "htmlSha256" : "a73171053866060a94fe613ecba87aa11c41aed1e0d3a244f6055ce2f01b7b37",
+  "elapsedMillis" : 81,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "2024-07-19T00:00:00+00:00",
+  "headings" : 41,
+  "images" : 0,
+  "passages" : 44,
+  "comments" : 0,
+  "sourceLinks" : 23,
+  "sourceCharactersUtf16" : 7351,
+  "qualityStatus" : "not_scored"
+}, {
+  "case" : "rust-184",
+  "htmlSha256" : "32f6e1b33ac5a62a32887879d68366d0984c4ffa2912a0332b04512d11e24b0a",
+  "elapsedMillis" : 32,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "",
+  "headings" : 60,
+  "images" : 0,
+  "passages" : 66,
+  "comments" : 0,
+  "sourceLinks" : 42,
+  "sourceCharactersUtf16" : 6395,
+  "qualityStatus" : "not_scored"
+} ]

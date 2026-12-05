@@ -1,0 +1,40 @@
+{
+  "scope": "B93 same existing Firefox source and B92 prompt/schema on two free-model candidates. Not a fresh-source holdout. Task timeout90s, budget210s, max2HTTP test-only; production retry unchanged.",
+  "priorFailures": "3.6 and Gemma26 mostly503/client timeouts; 2.5 returned404 twice, so not retried. 3.8 repeated503 not chosen in this batch.",
+  "flash36": {
+    "transport": "first HTTP200 after33808ms; exceeds prior30s attempt but different request/time, no claim that timeout change alone caused success",
+    "preserved": [
+      "language rollout order",
+      "offline requires model download",
+      "partial page algorithm and device-language target",
+      "Android exact Settings → Customize → App Icon",
+      "Ruud Hendriks handle and five-minute sketch origin",
+      "previous-release optional Perplexity and policy prohibition",
+      "interview invitation"
+    ],
+    "readability": "separate overview/use/mechanism paragraphs, less repeated reporting verbs than B91",
+    "remaining": [
+      "privacy paragraph still can read as narrator assurance",
+      "Momo sketch becoming icon causal wording condensed",
+      "privacy-by-default commitment and some rhetorical detail compressed"
+    ],
+    "decision": "promising single regression output only; test date/exception cases before adoption"
+  },
+  "opinionsAudit": "Current opt-in GeminiPerspectiveReader/CommentReadingContract stores one target/position per comment. Multiple-target research contracts exist but not production accepted; whole-goal includes this limitation.",
+  "gemma26": {
+    "result": "90-second timeout then503; no output quality assessment possible",
+    "httpCalls": 2
+  },
+  "flash36Followup": {
+    "naver": "503 twice",
+    "pep": "503 twice",
+    "interpretation": "No output, therefore cannot infer semantic failure or general superiority. One successful product description is insufficient for deployment."
+  },
+  "decision": "Do not change default model or prompts. Preserve successful output for comparison. Next effort should include multi-target opinion reading, not endless retries of unavailable candidates.",
+  "batch": {
+    "tasks": 4,
+    "httpCalls": 7,
+    "outputReceived": 1,
+    "transportFailureTasks": 3
+  }
+}

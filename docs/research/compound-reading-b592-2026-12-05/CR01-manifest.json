@@ -1,0 +1,23 @@
+{
+  "task": "opinion",
+  "selectedIds": [
+    "CR01"
+  ],
+  "contrastive": true,
+  "baseDigest": "41f69f3577867ce2dabed7647dab8de7d28a66f9461a7cbd8c1f4b146019c765",
+  "projectedExamplesDigest": "2310ba41c83fa3703e5d162f4a4677ee6a200ff8dbd08cc564828108351223f7",
+  "protectedSourceDigest": "6c64200db9d268688a022924ca10ebb61f8da1867f67260b9a7014ccfa8f7992",
+  "promptDigest": "1366ca469bcaae79a565c45053a924d190ef644a313536686cf0b2c32e39c096",
+  "addedCharacters": 1497,
+  "addedUtf8Bytes": 3317,
+  "tokenUsage": null,
+  "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+  "qualityStatus": "not_evaluated",
+  "leakageCheck": "exact_whitespace_normalized_sources_only",
+  "purpose": "교육용 투영 검증만 수행. 운영 프롬프트에 연결하지 않음.",
+  "protectedCases": [
+    "B401",
+    "B587 (B400에서 재사용한 자료)"
+  ],
+  "warning": "모든 미사용 평가 자료와의 충돌 검사는 아직 아님. 실제 호출 시 해당 자료를 추가해야 함."
+}

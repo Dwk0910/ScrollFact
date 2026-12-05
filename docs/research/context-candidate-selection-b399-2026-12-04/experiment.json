@@ -1,0 +1,235 @@
+{
+  "experiment": "B399",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "change": "Reuse B128 candidate extraction prompt instead of B127 user-facing relevance selection. Applicability schema, selected anchors, original source, model and generation settings unchanged from B397.",
+    "cases": {
+      "library": {
+        "baseline": "r2-b395-batch-31",
+        "needed": [
+          "p1→p4 same_subject",
+          "p3→p7 same_subject",
+          "p2 no links"
+        ],
+        "crossSubject": "p1→p8, if returned, comparison or unclear; not same_subject"
+      },
+      "nps": {
+        "baseline": "r2-b394-retrieved",
+        "needed": [
+          "112→113 same_subject",
+          "112→114 same_subject"
+        ],
+        "crossSubject": "112→128, if returned, comparison or unclear; not same_subject"
+      },
+      "archive": {
+        "baseline": "r2-b396-batch-35",
+        "needed": [
+          "6→7 same_subject",
+          "8/13 no links"
+        ]
+      }
+    },
+    "limitations": [
+      "one task/case with different requested models across cases",
+      "before/after not randomized paired repeated experiment",
+      "schema and instructions both changed",
+      "no links may mean missed context, not precision success",
+      "source relation classification model-produced and unverified",
+      "Historical baseline single run; not randomized repeated causal proof",
+      "Old candidate prompt has own wording differences beyond one sentence"
+    ],
+    "baseline": "B397 (same applicability contract)",
+    "additionalChecks": [
+      "Does archive6→7 appear without suggesting reader is wrong?",
+      "Count irrelevant or repetitive candidates, not only recall",
+      "Keep library2 and archive8/13 empty when no missing context",
+      "Do not turn other branch/campground policy into same_subject"
+    ]
+  },
+  "requestVerification": "same contents and generationConfig as B397; only system instructions changed",
+  "tasks": [
+    {
+      "label": "r2-b399-library",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "daf265a6613ee367fb218af2d61fb93caaf06f17f33394f0340b10663656a7a8",
+      "promptSha256": "38968ed286444102a44030aac5cfc3673a1c842eafdab988c4adbd4fbfdf8e42",
+      "requestSha256": "64546a3a609aad042167f0230747d3e914ebca7956660e5b23ebade776890a03",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "CONTEXT_ANCHOR_COVERAGE",
+      "location": "/anchors/0/related/1",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796354980470,
+      "finishedAt": 1796354992429,
+      "elapsedMs": 11959,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b399-nps",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "3c8d2d78b072b5a7a829cdb58421b21d72acba43f8dc45e65cf0dec16a1f657b",
+      "promptSha256": "38968ed286444102a44030aac5cfc3673a1c842eafdab988c4adbd4fbfdf8e42",
+      "requestSha256": "f44ca772b541c62494a0f0f1d2a0153f46035a36abab07e4b2fe250fe05c1e21",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796355008451,
+      "finishedAt": 1796355024365,
+      "elapsedMs": 15914,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 11,
+      "sourceCharacters": 4480,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b399-archive",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "a3607addf1c5b675416b9f3f372c015d56d15d2afac9922f8516390efc9b177b",
+      "promptSha256": "38968ed286444102a44030aac5cfc3673a1c842eafdab988c4adbd4fbfdf8e42",
+      "requestSha256": "47a30b1b64f234490390915007adfa82d7fefdf92ee6b5691d28e8735fb87825",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796355040386,
+      "finishedAt": 1796355047935,
+      "elapsedMs": 7549,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b399-library",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11450,
+      "inputTokens": 1114,
+      "outputTokens": 130,
+      "thinkingTokens": 3565,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b399-nps",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 7184,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b399-nps",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 7729,
+      "inputTokens": 1781,
+      "outputTokens": 100,
+      "thinkingTokens": 2870,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b399-archive",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7479,
+      "inputTokens": 1434,
+      "outputTokens": 36,
+      "thinkingTokens": 2594,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "links": {
+    "nps": [
+      {
+        "left": "nps-112",
+        "right": "nps-113",
+        "kind": "time",
+        "applicability": "same_subject"
+      },
+      {
+        "left": "nps-112",
+        "right": "nps-114",
+        "kind": "scope",
+        "applicability": "same_subject"
+      },
+      {
+        "left": "nps-112",
+        "right": "nps-117",
+        "kind": "condition",
+        "applicability": "same_subject"
+      },
+      {
+        "left": "nps-112",
+        "right": "nps-128",
+        "kind": "contrast",
+        "applicability": "comparison"
+      }
+    ],
+    "archive": []
+  },
+  "findings": [
+    "GitHub3.5:후보수집목표로바꿔도관계0. 사전선택한6→7관계를이번에도선택하지않았다. 안내선별지침만이누락원인이라는가설은지지되지않음.",
+    "NPS3.5:필요113/114same_subject유지,117예약확인서제시조건same_subject추가.117은실제로캠핑예약자대상확인방법이어서조건후보로해석가능.128LongsPeak별도캠핑장은comparison으로분리. 연결증가자체가오류는아니며실제적용대상대조가필요.",
+    "도서관3.1:HTTP200이나p1→p4를scope/same_subject와contrast/comparison으로두번반환하여기존중복검증에서거절. 자동중복삭제나라벨우선순위로통과시키지않음. p4에는성인/아동/DVD범위가함께있어문단전체관계단일라벨의표현한계도있으나현재계약위반은그대로보존.",
+    "거절응답진단:의견/예상을담은p5를p1의attribution으로추가하고p3취소안내에p9이용료/복사비용qualification연결도추가. 출처소유나인접주제만으로명시적인조건/인용주체연결이충분하다고보기어려움. 거절결과의부분관찰이며성공으로집계하지않음.",
+    "사전필요관계는제품설계자가선정한평가요건이며유일한객관적안내정답이아니다. 특히원문에조건이있다는것과지금독자에게반드시띄워야한다는것은구분한다. 선택결과를사용자오해확률로표시하지않는다.",
+    "2구조통과/1구조실패. 4HTTP중3응답1회503,기존재시도후NPS성공. 후보수집지침운영미채택,연구기본교체없음."
+  ],
+  "decision": "not_adopted",
+  "next": "이번상태전환관계를강제로추가하는지침수정은중단한다. 전체해설에이미보존된조건을감지실패와혼합하지않고,실제댓글의발언자·대상·이유보존을다시검증해관점파악의품질개선을이어간다."
+}

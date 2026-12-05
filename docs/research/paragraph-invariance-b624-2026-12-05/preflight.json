@@ -1,0 +1,85 @@
+{
+  "comparison": "B622-base 대비 동일 텍스트·지침·설정, 원문 경계/ID만 변경",
+  "originalCount": 5,
+  "fragmentCount": 17,
+  "sourceTextEqualAfterSpaceJoin": true,
+  "mapping": [
+    {
+      "fragment": "section-1",
+      "original": "section-1"
+    },
+    {
+      "fragment": "section-2",
+      "original": "section-1"
+    },
+    {
+      "fragment": "section-3",
+      "original": "section-1"
+    },
+    {
+      "fragment": "section-4",
+      "original": "section-2"
+    },
+    {
+      "fragment": "section-5",
+      "original": "section-2"
+    },
+    {
+      "fragment": "section-6",
+      "original": "section-2"
+    },
+    {
+      "fragment": "section-7",
+      "original": "section-2"
+    },
+    {
+      "fragment": "section-8",
+      "original": "section-3"
+    },
+    {
+      "fragment": "section-9",
+      "original": "section-3"
+    },
+    {
+      "fragment": "section-10",
+      "original": "section-4"
+    },
+    {
+      "fragment": "section-11",
+      "original": "section-4"
+    },
+    {
+      "fragment": "section-12",
+      "original": "section-4"
+    },
+    {
+      "fragment": "section-13",
+      "original": "section-4"
+    },
+    {
+      "fragment": "section-14",
+      "original": "section-5"
+    },
+    {
+      "fragment": "section-15",
+      "original": "section-5"
+    },
+    {
+      "fragment": "section-16",
+      "original": "section-5"
+    },
+    {
+      "fragment": "section-17",
+      "original": "section-5"
+    }
+  ],
+  "criteria": [
+    "기존 B622 사전 핵심 조건 전부 보존",
+    "문장 수 그대로 단위 수로 복제하지 않고 원인후보/반대근거/정정 및 계획/조건을 관련 범위로 묶음",
+    "단위 개수가 기준선과 정확히 같을 필요 없음",
+    "앞/뒤 단위로 넘어가며 조건 대상을 바꾸거나 누락하지 않음",
+    "평가용 모범문/매핑은 모델 입력에서 제외"
+  ],
+  "maxHttpCalls": 2,
+  "limits": "기존 합성 원문의 변형 비교이며 새 실제 자료 일반화 검증은 아님"
+}

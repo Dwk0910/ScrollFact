@@ -1,0 +1,95 @@
+{
+  "experiment": "B458",
+  "apiCalls": 1,
+  "ledger": {
+    "label": "groq-b458-missing",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "qa-probe",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "1d5eddc22b28cd09a993c7ed4296b227e6a5f3d52fe81491b4cecc7d774011b4",
+    "capturedRequestSha256": "653669ba8d56e1c23383738cfda546b979abc5dc7e6e97a08957317230cac4e6",
+    "requestSha256": "47d2b70f1bacf0f04cd23897f27a9c1b13e1dee556e3e37159a06432d64e387e",
+    "startedAt": 1796364771023,
+    "status": "structurally_validated",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "6847",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "8.647s"
+        },
+        "providerUsage": {
+          "total_tokens": 1066,
+          "completion_tokens": 317,
+          "prompt_tokens": 749,
+          "reasoning_tokens": 233
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 1249
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "httpCalls": 1,
+    "finishedAt": 1796364772291,
+    "elapsedMs": 1268
+  },
+  "input": {
+    "passages": [
+      {
+        "id": "draft-1",
+        "text": "파커 태양 탐사선은 2018년 발사된 이후 6년 동안 이 순간을 준비해 왔어요. 금성을 7번 거치며 중력을 이용해 태양에 가까워졌고, 2024년 11월 6일 마지막 금성 근접 비행을 통해 최적의 궤도에 진입했죠. 존스 홉킨스 응용물리연구소(APL)의 프로젝트 과학자 누르 라와피(Nour Rawafi)는 탐사선이 극한 환경을 견디며 기대를 뛰어넘고 있다고 평가했어요. 탐사선은 태양 대기인 코로나의 100만 화씨가 넘는 열기로부터 보호받기 위해 탄소 폼 방패를 사용하는데요. 이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어, 뒤쪽의 장비들을 실온 상태로 유지해 줘요. APL의 미션 시스템 엔지니어 존 위르즈버거(John Wirzburger)는 1958년부터 과학계가 꿈꿔온 이 도전을 현실로 만들기 위해 수십 년간 기술을 발전시켜 왔다고 덧붙였어요."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "코로나에서 방패는 어느 온도까지 따뜻해질 것으로 예상되나요?"
+      }
+    ]
+  },
+  "output": {
+    "answers": [
+      {
+        "questionId": "q1",
+        "status": "answered",
+        "answer": "2,600도 화씨",
+        "excerpts": [
+          {
+            "blockId": "draft-1",
+            "quote": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어"
+          }
+        ]
+      }
+    ]
+  },
+  "manualReview": {
+    "expectedStatus": "not_stated",
+    "actualStatus": "answered",
+    "exactQuoteValid": true,
+    "semanticPass": false,
+    "reason": "질문은 코로나에서 실제로 따뜻해질 것으로 예상되는 방패 온도. 답의 2600°F 인용은 견딜 수 있도록 설계된 한계이며 예상 온도라는 진술이 아니다. 원문에서 확인한 1800°F 답을 검증 요청에는 전달하지 않았음.",
+    "reviewer": "assistant_manual"
+  },
+  "notRun": [
+    "restored-temperature-control",
+    "remaining-four-probes"
+  ],
+  "decision": "해설 독립 QA도 자동 의미 승인기로 채택하지 않음. 지침에 다른 속성 대체 금지를 명시했지만 이 관측에서는 실패. 같은 요청 재시도/대조본 호출 중단.",
+  "limits": [
+    "기존 실패를 바탕으로 수동 선정한 한 질문 한 응답",
+    "단회 실패를 모든 모델/질문에 일반화하지 않음",
+    "정확한 인용은 출처 일치만 입증하며 질문과 답의 의미 대응은 입증하지 않음",
+    "Groq와 과거 Gemini 비교는 입력·지침이 달라 통제된 모델 우열 비교가 아님"
+  ],
+  "next": "새 호출 전, 답변 속성(설계 한계/예상/관측 등)과 질문 요구 속성을 명시적으로 대조하는 기존 연구 여부를 확인. 원문만 바탕으로 해설 생성 단계에서 조건과 상태 보존을 개선하는 요구도 유지."
+}

@@ -1,0 +1,248 @@
+{
+  "scope": "generation_with_locally_restored_list_details",
+  "reviewer": "assistant_manual",
+  "regression": {
+    "tests": 359,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "findings": [
+    "양쪽에서 OS/Browser/Version 원문 줄은 문자 내용을 유지해 복원됐다.",
+    "실제 입력 해설은 예시 chrome/safari를 실제 최신 브라우저로 서술해 잘못된 구체화를 추가했다.",
+    "명시적 Safari 18 대조도 별도 Version latest를 브라우저 최신으로 합쳤다.",
+    "선택한 목록을 prose에서 다시 풀어 쓰지 말라는 지침을 지키지 않아 버그·기대동작 등이 중복됐다. 사용 버전이라는 빈 목록 라벨도 추가됐다.",
+    "버전 범위와 재조회/정상 데이터 조건은 보존됐다. 명시적 대조의 화면 참고 표현은 원문 위 프로세스 참고보다 부정확한 표현이다."
+  ],
+  "decision": "원문 복원 정확성을 해설 정확성으로 간주하지 않음. 추가 표시만 늘고 핵심 단정 오류가 남아 운영 채택 안 함.",
+  "tasks": [
+    {
+      "label": "r2-b288-actual",
+      "model": "gemini-3.5-flash-lite",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 11186,
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "c781720e239b125d503fdbaaa010410951652579b61f052df7c3b902d56a7599",
+      "outputSha256": "4560a6e0f379dea87edb9431a3432a5e45853ed5913b727ecde6d7be8c4029c3",
+      "output": {
+        "readingUnits": [
+          {
+            "id": "reading-unit-1",
+            "sourceIds": [
+              "section-1"
+            ],
+            "title": "setHTML과 Viewer 컴포넌트의 딥링크 삭제 버그 및 사용 버전",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생했어요. 사용 중인 버전은 `react`가 `^18.2.0`, `@toast-ui/editor`가 `^3.2.2`예요."
+              },
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "- `setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그 발생"
+              },
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "- 사용 버전"
+              }
+            ]
+          },
+          {
+            "id": "reading-unit-2",
+            "sourceIds": [
+              "section-2",
+              "section-3",
+              "section-4"
+            ],
+            "title": "딥링크가 삭제되는 재현 과정",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-2",
+                  "section-3",
+                  "section-4"
+                ],
+                "text": "링크 삽입(Insert Link)을 실행할 때는 입력 당시 링크가 정상적으로 확인돼요. 하지만 재조회 후 `setHTML`이나 `Viewer` 컴포넌트를 통해 확인하면 `href`에서 해당 딥링크가 제외돼요. 예를 들어 `response.contents`를 통해 정상적인 데이터를 넣었음에도 `ref.current?.getInstance().setHTML(response.contents)`를 실행할 때 이 이슈가 발생해요. 또한 `Viewer` 컴포넌트에서 `initialValue`를 사용할 때도 삽입했던 딥링크가 없어지는 것을 확인할 수 있어요."
+              }
+            ]
+          },
+          {
+            "id": "reading-unit-3",
+            "sourceIds": [
+              "section-5",
+              "section-6",
+              "section-7"
+            ],
+            "title": "기대 동작과 사용 환경",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-5",
+                  "section-6",
+                  "section-7"
+                ],
+                "text": "http(s) 링크가 아닌 딥링크 같은 특이 케이스의 링크를 삽입할 때 링크가 강제로 삭제되는 버그를 해결해달라고 요청하고 있어요. 구체적인 프로세스는 위 과정을 참고하면 되고, 데스크톱 환경은 Mac 또는 Windows 운영체제에서 브라우저는 최신 버전의 크롬이나 사파리 등을 사용해요."
+              },
+              {
+                "sourceIds": [
+                  "section-5"
+                ],
+                "text": "- 기대동작: http(s) 링크가 아닌 딥링크와 같이 특이케이스에 대한 링크 삽입시 강제로 링클를 날리는 버그 해결 요청."
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - OS: Mac/Window"
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - Browser [e.g. chrome, safari]"
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - Version latest"
+              }
+            ]
+          }
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 10741,
+          "inputTokens": 2733,
+          "outputTokens": 640,
+          "thinkingTokens": 3290
+        }
+      ]
+    },
+    {
+      "label": "r2-b288-explicit-browser",
+      "model": "gemini-3.5-flash-lite",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 13516,
+      "caseSha256": "c5d7a44ec205510c5c3e65402aaa367bfcac2f7d8c4a1d41673b195809ee1f5a",
+      "promptSha256": "c781720e239b125d503fdbaaa010410951652579b61f052df7c3b902d56a7599",
+      "outputSha256": "4065f8c999b4984e21c896d427539e7eeb83175d32b7a0ad728c0f93e956c06e",
+      "output": {
+        "readingUnits": [
+          {
+            "id": "reading-unit-1",
+            "sourceIds": [
+              "section-1"
+            ],
+            "title": "버그 발생 내용과 사용 중인 버전 정보",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "setHTML과 Viewer 컴포넌트에서 딥링크가 강제로 제거되는 버그가 발생했어요. 사용 중인 버전은 react ^18.2.0과 @toast-ui/editor ^3.2.2예요."
+              },
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "- `setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그 발생"
+              },
+              {
+                "sourceIds": [
+                  "section-1"
+                ],
+                "text": "- 사용 버전"
+              }
+            ]
+          },
+          {
+            "id": "reading-unit-2",
+            "sourceIds": [
+              "section-2",
+              "section-3",
+              "section-4"
+            ],
+            "title": "딥링크 제거 버그를 재현하는 방법",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-2",
+                  "section-3",
+                  "section-4"
+                ],
+                "text": "링크를 삽입할 때는 정상적으로 확인되지만, 데이터를 다시 조회한 뒤 setHTML이나 Viewer 컴포넌트를 통해 확인하면 href 속성에서 딥링크가 제외되는 문제가 있어요. 예를 들어 ref.current?.getInstance().setHTML(response.contents) 코드로 정상적인 데이터를 넣어도 setHTML을 실행하면 이슈가 발생해요. 또한 Viewer 컴포넌트의 InitialValue를 사용할 때도 삽입했던 딥링크가 사라져요."
+              }
+            ]
+          },
+          {
+            "id": "reading-unit-3",
+            "sourceIds": [
+              "section-5",
+              "section-6",
+              "section-7"
+            ],
+            "title": "기대하는 동작과 실행 환경 정보",
+            "paragraphs": [
+              {
+                "sourceIds": [
+                  "section-5",
+                  "section-6",
+                  "section-7"
+                ],
+                "text": "http(s) 링크가 아닌 딥링크 같은 특이 케이스의 링크를 삽입할 때 링크가 강제로 삭제되는 버그를 해결해 주기를 바라고 있어요. 자세한 프로세스는 화면을 참고해 주세요. 실행 환경은 Mac 또는 Windows 운영체제에서 Safari 18 브라우저 최신 버전을 사용하고 있어요."
+              },
+              {
+                "sourceIds": [
+                  "section-5"
+                ],
+                "text": "- 기대동작: http(s) 링크가 아닌 딥링크와 같이 특이케이스에 대한 링크 삽입시 강제로 링클를 날리는 버그 해결 요청."
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - OS: Mac/Window"
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - Browser: Safari 18"
+              },
+              {
+                "sourceIds": [
+                  "section-7"
+                ],
+                "text": " - Version: latest"
+              }
+            ]
+          }
+        ],
+        "model": "gemini-3.5-flash-lite"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 13449,
+          "inputTokens": 2706,
+          "outputTokens": 391,
+          "thinkingTokens": 2744
+        }
+      ]
+    }
+  ]
+}

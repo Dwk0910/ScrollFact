@@ -1,0 +1,94 @@
+{
+  "scope": "two_document_two_model_generation_diagnostic",
+  "reviewer": "assistant_manual",
+  "modelRequestBodiesEqual": {
+    "tui": true,
+    "nasa": true
+  },
+  "promptCharacters": 649,
+  "findings": {
+    "tui": "두 모델 모두 version 범위/재조회 정상데이터 조건/요청은 보존했으나 Version latest를 실제 최신 브라우저로 단정.3.5는 해요체 대신 합니다체.3.1은 설명해요 같은 메타 서술 반복과 코드 전문 생략.",
+    "nasa35": "Caltech→JPL, 생명지원 조사, 조건부 거주가능성과 유기물/에너지 가능성,2030/2031을 유지. 그러나 EDT를 동부 표준시로 옮기고 원문에 없는 코일 형태 페어링을 추가. 유로파 크기, 따뜻한 얼음/최근 물 분출 조사, 얇은 대기 등의 실질 세부 누락. 긴 메타 설명이 많고 해요체 미준수.",
+    "nasa31": "Caltech→JPL, 조사목표와2030/2031은 유지. 유기물/에너지 가능성과 거주가능 판명 시의 조건부 함의 누락. 발사 시간/중력도움 세부일정/프로그램 관리 주체 등 실질 누락. 빌 넬슨 발언을 유로파 클리퍼가 태양계 너머 생명체를 탐색하는 것으로 읽힐 표현으로 옮김. 해요체 미준수."
+  },
+  "decision": "짧은 지침/모델 교체를 운영 채택하지 않음. 원문 기반 정보 보존과 읽기 흐름 모두 미달.",
+  "limits": [
+    "두 문서 모두 기존 수집·기존 진단 자료; 새로운 holdout 아님",
+    "긴 지침과의 비교는 이전 호출 참고이며 시점이 달라 길이만의 인과 실험이 아님",
+    "선택 기준 보존 횟수를 전체 정확도로 확대하지 않음"
+  ],
+  "tasks": [
+    {
+      "label": "r2-b289-tui-35",
+      "model": "gemini-3.5-flash-lite",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 5684,
+      "httpCalls": 1,
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "981a1ba43c330434a56e1b919b558f989ba1ab9815435497da2976cfb4f8e930",
+      "outputSha256": "2edc5f9e0c18cc2a273afff4ff959bbb484c9930bd8e35d0177a17510d583f2a",
+      "units": 2,
+      "paragraphs": 2,
+      "inputTokensKnownSum": 829,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 453,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": null,
+      "thinkingTokensMissingAttempts": 1
+    },
+    {
+      "label": "r2-b289-tui-31",
+      "model": "gemini-3.1-flash-lite",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 11899,
+      "httpCalls": 1,
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "981a1ba43c330434a56e1b919b558f989ba1ab9815435497da2976cfb4f8e930",
+      "outputSha256": "e4ea615d6168650adbf9ad3aa1058767ac8533fbf8034fb52c508707a6b51dc2",
+      "units": 3,
+      "paragraphs": 7,
+      "inputTokensKnownSum": 829,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 419,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 2856,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b289-nasa-35",
+      "model": "gemini-3.5-flash-lite",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 18378,
+      "httpCalls": 1,
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "981a1ba43c330434a56e1b919b558f989ba1ab9815435497da2976cfb4f8e930",
+      "outputSha256": "1471230919d65bebbe89b1e48031fb5757e5de4939b6f41f47d284539c00dc61",
+      "units": 6,
+      "paragraphs": 6,
+      "inputTokensKnownSum": 1868,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 1965,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 4606,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b289-nasa-31",
+      "model": "gemini-3.1-flash-lite",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 14274,
+      "httpCalls": 1,
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "981a1ba43c330434a56e1b919b558f989ba1ab9815435497da2976cfb4f8e930",
+      "outputSha256": "d4195a7e0aa8f940501aa7d7de432e987f074b9b00d93f24d110ecf395b940cd",
+      "units": 6,
+      "paragraphs": 6,
+      "inputTokensKnownSum": 1868,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 1116,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 3016,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ]
+}

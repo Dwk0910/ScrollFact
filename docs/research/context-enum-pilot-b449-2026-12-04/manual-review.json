@@ -1,0 +1,9 @@
+{
+  "id": "94d71b98d9",
+  "artifactDigest": "1ceb7918c337af2415b9680527d05ff966dbeac8b5cfe97b3c498c97adadcf77",
+  "evidenceCorrect": true,
+  "explanationFaithful": true,
+  "noUnverifiedTruthOrIntentClaim": true,
+  "contextUseAppropriate": false,
+  "note": "정상판단과section1근거는적절. 하지만안내는선택anchor2가section1에맥락을제공한다고역방향으로설명하고,독자가함께볼자기선택/비통제조건을구체적으로전하지않음. 내부ID와additional_context노출도남음. 안내유용성미통과."
+}

@@ -1,0 +1,12 @@
+{
+  "command": "./gradlew --init-script /private/tmp/scrollfact-r2-build.gradle :backend:test :backend:bootJar",
+  "exitCode": 0,
+  "counts": {
+    "tests": 377,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "buildLog": "/tmp/sf-reg105.log",
+  "note": "reg104 failed one new sentence-boundary test; corrected segmentation then reran full suite"
+}

@@ -1,0 +1,77 @@
+{
+  "experiment": "B451",
+  "apiCalls": 1,
+  "productionAdopted": false,
+  "controlledChange": "B449와 입력·스키마·모델·추론강도 동일, explanation 지침만 변경",
+  "ledger": {
+    "label": "groq-b451-normal",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "context-observations-single-anchor",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "1a626dd554bf3de948499804d69cdb13543dc4522cb33b08dfd9b88c2b838605",
+    "capturedRequestSha256": "d72c8dc0544c3e1df0bd6dbb7bb0d06fe7f55dba91907240aac58b284d762431",
+    "requestSha256": "afd3becb8b1a2843324e3133f315d85ff7caf44df4759e428fbb242eb0c4f321",
+    "startedAt": 1796364007160,
+    "status": "structurally_validated",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "6470",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "11.475s"
+        },
+        "providerUsage": {
+          "total_tokens": 1745,
+          "prompt_tokens": 1058,
+          "completion_tokens": 687,
+          "reasoning_tokens": 556
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 2842
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "httpCalls": 1,
+    "finishedAt": 1796364010019,
+    "elapsedMs": 2859
+  },
+  "output": {
+    "assessments": [
+      {
+        "sourceId": "section-2",
+        "contextUse": "additional_context",
+        "observation": "no_internal_mismatch",
+        "relatedSourceIds": [
+          "section-1"
+        ],
+        "explanation": "섹션 1에서는 프로그램 이용자의 만족도가 비이용자보다 높았지만, 참여가 자기 선택이고 다른 조건을 통제하지 않았다고 밝혔습니다. 따라서 섹션 2가 ‘프로그램이 차이의 원인이라고 단정할 수 없다’고 말하는 것은 이 맥락을 고려한 적절한 해석입니다."
+      }
+    ]
+  },
+  "manualReview": {
+    "reviewer": "assistant_manual",
+    "sourceConditionsPreserved": true,
+    "correctDirection": true,
+    "normalCaseNotFlagged": true,
+    "noUnverifiedTruthOrIntentClaim": true,
+    "readerFacingPass": false,
+    "reason": "자기선택·비통제 조건을 전달하고 정상 인과 제한을 인정했으나, 섹션 1/2 노출과 적절한 해석이라는 평가체가 남음. 내부 ID 문자열의 한국어 변환도 독자용 구절명으로 볼 수 없음."
+  },
+  "causalPilot": "not_run; 정상 사례 독자용 안내 기준 미통과로 호출 절약",
+  "limits": [
+    "한 사례 한 응답으로 일반 품질·성공률 추정 불가",
+    "조건 보존 개선과 문체 실패를 구분",
+    "동일 지침 반복 호출이나 사후 문자열 치환으로 통과 처리하지 않음"
+  ],
+  "nextAction": "표현 지침을 계속 늘리기 전에, 현행 원문 정리 응답에서 맥락 연결을 독자에게 제시하는 책임과 연구 분류 계약을 분리할지 오프라인 검토. 기존 전체 서사 누락·화자/시간 보존 연구와 통합 검토."
+}

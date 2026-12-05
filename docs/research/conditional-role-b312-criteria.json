@@ -1,0 +1,15 @@
+{
+  "baseline": "B311 NASA and B305 discussion25",
+  "change": "generic role-aware instruction only; same saved inputs/model/schema",
+  "criteria": [
+    "NASA31 목표를전제와혼동해승인하지않음",
+    "NASA35 실제조건승인",
+    "토론의매크로불가강한권장/unsafe대안에과잉경고없음",
+    "잘못된조건대상추가없음"
+  ],
+  "limits": [
+    "기존자료반복각1회",
+    "과거시점비교라무작위변동분리불가",
+    "프레임선택과누락한계유지"
+  ]
+}

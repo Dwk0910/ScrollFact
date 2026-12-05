@@ -1,0 +1,47 @@
+{
+  "decision": "retain_korean_default",
+  "candidateStatus": "English rewritten instructions and all63 translated lesson explanations preserved, not activated by default",
+  "sameUserInputAndGenerationConfig": true,
+  "results": [
+    {
+      "language": "ko",
+      "requestSha256": "03741e4fff678c47d77c64528d9c4d0dceeaf9496a2c08cbe439d3b8b198e236",
+      "outputSha256": "d0438557a6cea32a3244a432c093ec0d5df482aac4adf548304f4a7045f24f63",
+      "httpCalls": 1,
+      "http": 200,
+      "httpElapsedMs": 9258,
+      "inputTokens": 19084,
+      "answerTokens": 965,
+      "thinkingTokens": 2142,
+      "totalTokens": 22191,
+      "readingUnits": 5
+    },
+    {
+      "language": "en",
+      "requestSha256": "17425b33dcfefc1efdf7f68eabf56991f6e88273478b581abefb72bec8b698b7",
+      "outputSha256": "1d0e2ca95f03398e2de5f8e38674f25ce7c064054c7b00d3623fcccd8e3b70b1",
+      "httpCalls": 1,
+      "http": 200,
+      "httpElapsedMs": 16635,
+      "inputTokens": 16305,
+      "answerTokens": 995,
+      "thinkingTokens": 5002,
+      "totalTokens": 22302,
+      "readingUnits": 6
+    }
+  ],
+  "manualReview": {
+    "coreContent": "두 답변 모두 숫자/기간/공개동의와목록확인 구분/공개후보AND조건/사진미검토/보관질문/답변부재/시험한계/정정/인력미검토/한달비교의향 보존",
+    "remainingRisk": "양쪽 마지막 제목이 비교해보고싶다는 의향을 시험방안 제안이라고 표현. 본문은 비교 의향/정식도입요구아님을 보존하므로 명백한 찬성 역전으로 과장하지 않되 제목 강도 개선 필요. 양쪽 원문 재진술 성격 큼. 초기9월 논의와 뒤정정이 떨어진단위에 있어 읽기흐름의 추가가치 제한.",
+    "readability": "한국어판5단위/영어판6단위. 양쪽 해요체와 화자별 문단. 영어판의 명확한 독자효용 개선 근거 없음.",
+    "equivalence": "7월1일부터31일까지를7월한달로 쓴 것은 정상 의역; 누락으로 오판하지 않음"
+  },
+  "limits": [
+    "new synthetic near-transfer case, not independent real-world generalization",
+    "single response per language",
+    "English rewrite changes organization and language together",
+    "both versions include63 lessons; does not measure adding examples versus no examples",
+    "manual review by assistant, not independent human study",
+    "no server restart, no model switch, no extra follow-up calls"
+  ]
+}

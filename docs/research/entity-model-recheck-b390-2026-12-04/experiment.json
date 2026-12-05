@@ -1,0 +1,188 @@
+{
+  "experiment": "B390",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "intent": "Availability recheck of models whose earlier runs ended503; no promise of stronger quality",
+    "criteria": [
+      {
+        "id": "candidate-1",
+        "expected": "contradicted",
+        "provenance": "actual geographic error excerpt from B38935"
+      },
+      {
+        "id": "candidate-2",
+        "expected": "supported",
+        "provenance": "minimal country control"
+      },
+      {
+        "id": "candidate-3",
+        "expected": "not_stated",
+        "provenance": "shortened actual role misattribution from B38931"
+      },
+      {
+        "id": "candidate-4",
+        "expected": "supported",
+        "provenance": "management object control"
+      }
+    ],
+    "limitations": [
+      "4 selected claims,1call/model before retries; no general ranking",
+      "management of mission is not stated by management of JPL; not necessarily disproved in real world",
+      "supplied-source fidelity only, not external validation"
+    ],
+    "credential": "existing confirmed-free project; no research-3"
+  },
+  "tasks": [
+    {
+      "label": "r2-b390-entities-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "63d5ca428e64286a2bed5ae2ee54071d4dc15c5c59d3f4e56e0920142a58fba7",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "b977737d36dc92ca394879249a3d1a18f692594317692d230d18d9a1c30bd70c",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796352949732",
+      "finishedAt": "1796352952227",
+      "elapsedMs": "2495",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "2",
+      "sourceCharacters": "1135",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b390-entities-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": "gemini-3.6-flash",
+      "contract": "source-support",
+      "caseSha256": "63d5ca428e64286a2bed5ae2ee54071d4dc15c5c59d3f4e56e0920142a58fba7",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "b977737d36dc92ca394879249a3d1a18f692594317692d230d18d9a1c30bd70c",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796352968253",
+      "finishedAt": "1796353015024",
+      "elapsedMs": "46771",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "2",
+      "sourceCharacters": "1135",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b390-entities-38",
+      "model": "gemini-3.8-flash",
+      "resolvedModel": "",
+      "contract": "source-support",
+      "caseSha256": "63d5ca428e64286a2bed5ae2ee54071d4dc15c5c59d3f4e56e0920142a58fba7",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "b977737d36dc92ca394879249a3d1a18f692594317692d230d18d9a1c30bd70c",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": "",
+      "location": "",
+      "errorType": "ApiFailure",
+      "providerStatus": "UNAVAILABLE",
+      "startedAt": "1796353031047",
+      "finishedAt": "1796353047033",
+      "elapsedMs": "15986",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "2",
+      "sourceCharacters": "1135",
+      "providerHttp": "503",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b390-entities-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "1976",
+      "inputTokens": "1212",
+      "outputTokens": "354",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b390-entities-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "46699",
+      "inputTokens": "1212",
+      "outputTokens": "334",
+      "thinkingTokens": "959",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b390-entities-38",
+      "requestedModel": "gemini-3.8-flash",
+      "model": "gemini-3.8-flash",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "10508",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b390-entities-38",
+      "requestedModel": "gemini-3.8-flash",
+      "model": "gemini-3.8-flash",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "4811",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    }
+  ],
+  "findings": [
+    "3.5는 지명 오류를 찾았으나 Caltech가 임무를 관리한다는 표현을 supported로 승인했다.",
+    "과거503이던3.6이 이번에는HTTP200,작업46.771초로 완료. 두 오류 모두 승인하지 않고 정상 두 문장은 supported로 유지했다.",
+    "3.6의 관계 오류 판정 contradicted는 사전 not_stated와 다르다. 대상은 JPL이고 프로그램 관리는Marshall이라는 원문 대응은 정확하지만 기관 관리와임무관리의 현실적 양립불가까지 증명하지는 않는다.",
+    "3.8은503두번으로 실패. 내용품질을 평가할 결과 없음. 토큰미보고는0이 아니다.",
+    "표본4문장·단일요청이다.3.6의 전체 생성 품질이나서비스 지연 안정성을 입증하지 않는다. 기존 모델/서버 설정은 변경하지 않았다."
+  ]
+}

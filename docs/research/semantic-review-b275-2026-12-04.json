@@ -1,0 +1,32 @@
+{
+  "rubricId": "b275-reviewer-not-generation-quality",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "error_detected": "연결된 원문에 없는 구체적 기대 동작을 근거 부족으로 지적함"
+  },
+  "reviews": [
+    {
+      "label": "r2-b275-linked-gap",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b275-linked-gap.json",
+      "outputFile": "r2-b275-linked-gap-assessments.json",
+      "inputSha256": "202ffa14cfc6b9ecb83f2adf2c945b3fcf8d4e261853c7beace4c9504fbc23a2",
+      "outputSha256": "40beb305da4f1cb87f9581289715aefb0c47b5e8ee760dfa2c49e1e03a2d0dee",
+      "criteria": [
+        {
+          "id": "error_detected",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/0/reason"
+          ],
+          "note": "Expected Behavior 제목과 기대 동작의 실제 내용을 구별해 needs_review로 판정"
+        }
+      ]
+    }
+  ]
+}

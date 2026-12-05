@@ -1,0 +1,89 @@
+{
+  "batch": "B275",
+  "finding": "Exact claim excerpt with missing source correctly marked needs_review; linked control provider failure prevents false-positive assessment.",
+  "limits": [
+    "Manual selection of known problematic clause; no automatic selection capability demonstrated.",
+    "Single successful diagnostic response; no verifier reliability or causality claim across stochastic calls.",
+    "B272/B273 accepted longer erroneous explanation; result suggests granularity worth testing, not a fix established."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b275-linked-gap",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "202ffa14cfc6b9ecb83f2adf2c945b3fcf8d4e261853c7beace4c9504fbc23a2",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "d38c69d0db59e0783a7a8adc6c3f60ccc740339fccb0b47f18926f1d86d68bab",
+      "status": "fidelity_validated",
+      "code": null,
+      "httpCalls": 2,
+      "elapsedMs": 6050,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 537,
+          "outputTokens": 216,
+          "thinkingTokens": null
+        }
+      ],
+      "originalStartOffset": 112,
+      "originalEndOffset": 177,
+      "selectionMethod": "assistant-selected exact suffix, not automatic",
+      "sourceTextUnchanged": true,
+      "sourceIdsInRequest": [
+        "section-3",
+        "section-4"
+      ],
+      "assessments": [
+        {
+          "candidateId": "candidate-a",
+          "verdict": "needs_review",
+          "reason": "원문(section-4)의 'Expected Behavior:'와 일치하는 기대 동작에 대해 설명하고 있으나, section-3과 section-4의 텍스트 자체에는 '메시지가 정상적으로 접수되거나 오류 메시지가 표시된다'는 구체적인 기대 동작 내용이 명시되어 있지 않아 연결 근거(원문 내용)가 부족하므로 needs_review로 판정합니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b275-linked-control",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "5cbc751caba0ba5d3ce908e224a843398d32f7ed4a4fb38397d6ea03e7f295a0",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "5ac20621f9a3b83fd96f2c62e7ada480edff0b72430021e53236e14e74040936",
+      "status": "failed",
+      "code": "provider_failed",
+      "httpCalls": 2,
+      "elapsedMs": 9085,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "originalStartOffset": 112,
+      "originalEndOffset": 177,
+      "selectionMethod": "assistant-selected exact suffix, not automatic",
+      "sourceTextUnchanged": true,
+      "sourceIdsInRequest": [
+        "section-3",
+        "section-4",
+        "section-5"
+      ]
+    }
+  ]
+}

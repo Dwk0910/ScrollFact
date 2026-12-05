@@ -1,0 +1,73 @@
+[
+  {
+    "elapsedSeconds": 0.28,
+    "job": {
+      "analysisId": "f64ad999-f2d6-40ad-8f78-489a7f25a803",
+      "snapshotId": "1013d278-75a2-499a-ae9a-08faaad38567",
+      "status": "running",
+      "phase": "extracting"
+    }
+  },
+  {
+    "elapsedSeconds": 2.3,
+    "job": {
+      "analysisId": "f64ad999-f2d6-40ad-8f78-489a7f25a803",
+      "snapshotId": "1013d278-75a2-499a-ae9a-08faaad38567",
+      "status": "running",
+      "phase": "summarizing",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 4,
+        "comments": 4,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0
+      }
+    }
+  },
+  {
+    "elapsedSeconds": 20.44,
+    "job": {
+      "analysisId": "f64ad999-f2d6-40ad-8f78-489a7f25a803",
+      "snapshotId": "1013d278-75a2-499a-ae9a-08faaad38567",
+      "status": "running",
+      "phase": "summarizing",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 4,
+        "comments": 4,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0
+      }
+    }
+  },
+  {
+    "elapsedSeconds": 22.46,
+    "job": {
+      "analysisId": "f64ad999-f2d6-40ad-8f78-489a7f25a803",
+      "snapshotId": "1013d278-75a2-499a-ae9a-08faaad38567",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 4,
+        "comments": 4,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      }
+    }
+  }
+]

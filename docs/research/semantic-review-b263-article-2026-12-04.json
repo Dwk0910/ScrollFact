@@ -1,0 +1,166 @@
+{
+  "rubricId": "b263-article-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "cutoff": "집계 종료일 보존",
+    "evaluation": "평가 귀속 보존",
+    "event_day": "연고점 다음날이라는 사건순서 보존",
+    "amounts": "종목별 순매수금액 보존",
+    "ratio": "하반기 집중 비율 보존",
+    "condition": "직접취득 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b263-article-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b263-article.json",
+      "outputFile": "r2-b263-article-base-completion.json",
+      "inputSha256": "83ef1195aaccd86a86d6361f9274a458387ef208c717d19b980d17530de7e992",
+      "outputSha256": "dc30e3ed5ce82fbdd5f6a1870203467a228c4eed501d2d900a6962cd3df5f9dd",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "2일 누락"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "평가를 받아요 명시"
+        },
+        {
+          "id": "event_day",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "연고점을 기록한6월23일로변경"
+        },
+        {
+          "id": "amounts",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "각종목금액명시"
+        },
+        {
+          "id": "ratio",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "82.3%명시"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "직접취득조건명시"
+        }
+      ]
+    },
+    {
+      "label": "r2-b263-article-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b263-article.json",
+      "outputFile": "r2-b263-article-guided-completion.json",
+      "inputSha256": "83ef1195aaccd86a86d6361f9274a458387ef208c717d19b980d17530de7e992",
+      "outputSha256": "df25a13c9e658330149a6c40f40497e177635497bc69226e57ddeea04d59bd25",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "2일 누락"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "결정적 역할을 했어요 단정"
+        },
+        {
+          "id": "event_day",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "연고점 기록 다음날인6월23일 보존"
+        },
+        {
+          "id": "amounts",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "종목명만남고금액누락"
+        },
+        {
+          "id": "ratio",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "비율누락"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "직접취득조건명시"
+        }
+      ]
+    }
+  ]
+}

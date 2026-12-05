@@ -1,0 +1,88 @@
+{
+  "run": {
+    "label": "r2-b659-original-final",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796457415525,
+    "contract": "production-original",
+    "caseSha256": "67b7201eb1df360c1e90d0c1a62c2a4173c11fad870b781fbc52c6dc899734f2",
+    "promptSha256": "a40e496b2af975f926aaaf69738ec139a6772d7a970b83610ce09459179e547a",
+    "sourceCount": 8,
+    "sourceCharacters": 693,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 210000,
+    "maximumHttpCalls": 4,
+    "requestImplementation": "OriginalContentAnalysis",
+    "budgetScope": "research_shared_whole_task",
+    "status": "failed",
+    "errorType": "ApiFailure",
+    "code": "gemini_budget_exhausted",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 10506,
+        "inputTokens": 19425,
+        "outputTokens": 310,
+        "thinkingTokens": 2754
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 1732,
+        "inputTokens": 17770,
+        "outputTokens": 402,
+        "thinkingTokens": null
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 2144,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 4,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 3848,
+        "inputTokens": 17709,
+        "outputTokens": 445,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 4,
+    "finishedAt": 1796457434968,
+    "requestId": "2789fade-93b0-4d9d-9981-f209099e56a7",
+    "elapsedMs": 19443
+  },
+  "review": {
+    "body": "사용 가능: 요일·시간·표본·조건·삭제 기한·4주·미결정을 보존",
+    "commentReadings": "사용 가능: 네 입장·이유·제한을 구분하고 타인의 인용을 작성자의 의도로 바꾸지 않음",
+    "clustering": "not_reached",
+    "wholeJob": "not_completed"
+  },
+  "failureExplanation": "503한번뒤재시도성공했지만공유연구예산4HTTP소진. 마지막묶기요청미실행. 프로덕션은단계별예산이므로실서비스전체실패율로직접집계하지않음.",
+  "knownTokens": {
+    "input": 54904,
+    "answer": 1157,
+    "reportedThinking": 2754,
+    "missingUsage": "실패응답전체와일부성공응답추론미보고;0사용주장안함"
+  },
+  "decision": "추가호출없이부분품질과미완료를분리기록",
+  "limitations": [
+    "합성1건",
+    "전체API응답완료아님",
+    "관점게이지검증아님"
+  ]
+}

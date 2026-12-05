@@ -1,0 +1,38 @@
+{
+  "audit": "B617",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "findings": [
+    {
+      "hypothesis": "운영 해설 지침이 짧은 요약 또는 문장별 분석을 강제한다",
+      "result": "contradicted",
+      "evidence": [
+        "목표는 짧은 요약이 아니라 정확하고 친절한 해설이다.",
+        "함께 이해해야 하는 연속 원문들을 readingUnit으로 묶고",
+        "묶음 수나 해설 길이의 목표는 없다."
+      ]
+    },
+    {
+      "hypothesis": "현재 확장 화면이 의미 단위 해설 연구 결과를 바로 사용한다",
+      "result": "contradicted",
+      "evidence": [
+        "frontend/src/reader/main.tsx: Preferences/defaults = reader | diagnostic",
+        "frontend/src/reader/useUpload.ts: createReaderAnalyzer 호출",
+        "AnalysisService: narrative와 reader는 별도 분기"
+      ],
+      "alreadyDocumented": "frontend/docs/api-handoff/README.md는 기존 화면 미연결을 명시한다. 신규 발견이나 새 버그 수정으로 집계하지 않는다."
+    },
+    {
+      "hypothesis": "narrative 요청의 출력 길이가 연구 계획의 6000토큰으로 제한된다",
+      "result": "운영 request는 16000, gemini-3는 HIGH. plan 표시만으로 실제 설정을 판단하지 않는다.",
+      "evidence": "GeminiNarrativeReader.request generationConfig"
+    }
+  ],
+  "decision": [
+    "압축 금지 문구를 추가하는 동일한 지침 패치를 하지 않는다. 기존 지침이 이미 명시적으로 요구한다.",
+    "현재 확장을 narrative로 단순 전환하지 않는다. narrative는 댓글·이미지 결과를 포함하지 않으므로 기존 기능을 잃는다.",
+    "품질 판정과 화면 반영을 분리한다. 새 프론트 연동은 기존 current-api 계약과 범위 제약을 따른다."
+  ],
+  "remaining": "B609에서 입력이 보존되어도 예외와 반대 근거의 관계를 잃는다. 의미 보존 문제는 해결되지 않았다."
+}

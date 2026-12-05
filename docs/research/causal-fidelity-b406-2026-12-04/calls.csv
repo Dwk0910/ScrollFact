@@ -1,0 +1,4 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b406-fidelity-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,5449,,,,HTTP_503
+r2-b406-fidelity-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,2864,1419,736,,PROTOCOL_RECEIVED
+r2-b406-fidelity-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,8328,1419,941,2264,PROTOCOL_RECEIVED

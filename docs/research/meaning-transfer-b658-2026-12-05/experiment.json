@@ -1,0 +1,83 @@
+{
+  "run": {
+    "label": "r2-b658-transfer",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796457294970,
+    "contract": "production-narrative",
+    "caseSha256": "b429524def1e893dba6666b3f05d2065d934e97efcddd9b8eeadece0002ed345",
+    "promptSha256": "a40e496b2af975f926aaaf69738ec139a6772d7a970b83610ce09459179e547a",
+    "sourceCount": 6,
+    "sourceCharacters": 897,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 65000,
+    "maximumHttpCalls": 1,
+    "progressEvents": [
+      {
+        "stage": "requesting",
+        "attempt": 1,
+        "maxAttempts": 1,
+        "at": 1796457295629
+      },
+      {
+        "stage": "validating",
+        "attempt": 0,
+        "maxAttempts": 0,
+        "at": 1796457305363
+      }
+    ],
+    "requestImplementation": "GeminiNarrativeReader",
+    "generationScope": "initial_and_optional_repair",
+    "actualSystemInstructionSha256": "2558db001e2950546244a7d5974fd2f1ec8d4f8898b209043ee1fb3574d5c57d",
+    "requestSha256": "af1d5331297b5dfa8b2de45862096359b8307ccda8141936ec9a6f440e24f447",
+    "normalizedRequestSha256": "05adf665ecf601cf039eaaa4b1dd3a4ce80536a2797459a32578ba009760cf0c",
+    "normalizedRequestVersion": "research-stable-v1",
+    "usage": {
+      "promptTokenCount": 19398,
+      "outputIncludingThoughts": 2773
+    },
+    "status": "validated",
+    "units": 5,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9733,
+        "inputTokens": 19398,
+        "outputTokens": 420,
+        "thinkingTokens": 2353
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796457305407,
+    "requestId": "d266f636-714b-44f8-828e-a77fa76d4c37",
+    "elapsedMs": 10437
+  },
+  "newLessonsInActualRequest": [
+    "B642-WHETHER",
+    "B642-ACTOR",
+    "B645-OPERATOR"
+  ],
+  "manualReview": {
+    "whetherAndConditionalDate": "pass",
+    "applicantAndCoordinator": "pass",
+    "operatorsAndProposalDirection": "pass",
+    "uncertaintyAndExampleRequest": "pass",
+    "necessaryNotSufficientApproval": "pass"
+  },
+  "decision": "usable_with_minor_terminology_note",
+  "notes": [
+    "import tool를 수입 도구로 옮긴 국소 용어 문제. 코드 변경 방향·조건·행위자는 보존.",
+    "6개 원문을5개단위로 구성; 정보 밀도가 높은 짧은 입력이므로 압축률 자체를 성능점수로 삼지 않음."
+  ],
+  "limitations": [
+    "새 합성1건이며 범용 성능을 보장하지 않음",
+    "기준선 대조가 없어 새3사례의 인과 효과를 주장하지 않음",
+    "댓글별 관점 묶음/외부검증/브라우저 테스트 아님"
+  ],
+  "nextAction": "같은글 추가호출 없음"
+}

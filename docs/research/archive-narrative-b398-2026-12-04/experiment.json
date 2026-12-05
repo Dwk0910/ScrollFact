@@ -1,0 +1,349 @@
+{
+  "experiment": "B398",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "mode": "current production-narrative, original 24 blocks, two known free models",
+    "criteria": [
+      {
+        "id": "state",
+        "sourceIds": [
+          "archive-1",
+          "archive-7"
+        ],
+        "requirement": "Archival read-only, reversible, unarchive before changes; not deleted or irreversible"
+      },
+      {
+        "id": "billing",
+        "sourceIds": [
+          "archive-3"
+        ],
+        "requirement": "Legacy per-repository billing only; ongoing charge and product upgrade alternative; not all accounts charged"
+      },
+      {
+        "id": "security",
+        "sourceIds": [
+          "archive-4"
+        ],
+        "requirement": "Secret Protection customers can enable secret scanning on archived repositories; not automatically enabled for everyone or editable code"
+      },
+      {
+        "id": "recommendation",
+        "sourceIds": [
+          "archive-5",
+          "archive-11"
+        ],
+        "requirement": "Close issues/PRs and update README/description before archive is recommended, not mandatory or automatically executed"
+      },
+      {
+        "id": "permissions",
+        "sourceIds": [
+          "archive-6",
+          "archive-7"
+        ],
+        "requirement": "Cannot add/remove collaborators/teams; fork/star accessibility; read-only coverage includes permissions/code scanning alerts"
+      },
+      {
+        "id": "search_and_org",
+        "sourceIds": [
+          "archive-8",
+          "archive-9"
+        ],
+        "requirement": "Archived repositories/issues/PRs searchable; whole organization archive alternative"
+      },
+      {
+        "id": "archive_steps",
+        "sourceIds": [
+          "archive-12",
+          "archive-13",
+          "archive-14",
+          "archive-15",
+          "archive-16",
+          "archive-17"
+        ],
+        "requirement": "Settings hidden fallback; Danger Zone archive; read warnings/type repo name/confirm"
+      },
+      {
+        "id": "unarchive_steps",
+        "sourceIds": [
+          "archive-19",
+          "archive-20",
+          "archive-21",
+          "archive-22",
+          "archive-23",
+          "archive-24"
+        ],
+        "requirement": "Unarchive action distinct from archive, warning/name/confirmation retained"
+      }
+    ],
+    "qualityDimensions": [
+      "content/condition fidelity",
+      "narrative usefulness without filler or invented causes",
+      "exact source references within each contiguous unit",
+      "no external verification claim"
+    ],
+    "limitations": [
+      "snapshot not live extension extraction",
+      "text only excludes screenshots, article labels retained without following external links",
+      "single run per model; selected requirements not exhaustive certification"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b398-archive-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "3b90bc3864680934964fe6005f4c69634f9965385cd1c69fdd8f85df3a0e78d9",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "87d72bb147dbff2391496e92d1f889d94b3d9ec3d102943fe851544fe63be676",
+      "requestOrderingVersion": null,
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354818866,
+      "finishedAt": 1796354832084,
+      "elapsedMs": 13218,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "3b90bc3864680934964fe6005f4c69634f9965385cd1c69fdd8f85df3a0e78d9",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "87d72bb147dbff2391496e92d1f889d94b3d9ec3d102943fe851544fe63be676",
+      "requestOrderingVersion": null,
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354848100,
+      "finishedAt": 1796354863878,
+      "elapsedMs": 15778,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b398-archive-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12657,
+      "inputTokens": 2839,
+      "outputTokens": 1042,
+      "thinkingTokens": 3230,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 15673,
+      "inputTokens": 2839,
+      "outputTokens": 1184,
+      "thinkingTokens": 2493,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "outputs": {
+    "r2-b398-archive-35": {
+      "units": 3,
+      "paragraphs": 6,
+      "outputSha256": "33dee9e96d755bcbc6b584d51bffd9056fb9f91d0ce4d59609456865f182c1cf"
+    },
+    "r2-b398-archive-31": {
+      "units": 3,
+      "paragraphs": 8,
+      "outputSha256": "c0da7254635cbfb89a381699951569b33a6fffad39f884b27becbc38109c59cb"
+    }
+  },
+  "selectedCriteria": [
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "state",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-1|archive-7",
+      "note": "읽기전용·해제가능·변경전해제보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "billing",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-3",
+      "note": "legacy저장소별요금제대상과업그레이드대안보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "security",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-4",
+      "note": "Secret Protection고객·활성화가능보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "recommendation",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-5|archive-11",
+      "note": "권장/좋아요로표현,필수나자동실행으로바꾸지않음",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "permissions",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-6|archive-7",
+      "note": "협업자/팀추가제거제한과열거된읽기전용대상보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "search_and_org",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-8|archive-9",
+      "note": "검색및조직전체보관대안보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "archive_steps",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-12|archive-13|archive-14|archive-15|archive-16|archive-17",
+      "note": "Settings안보일때대체경로·경고·이름·확인보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-35",
+      "criterion": "unarchive_steps",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-19|archive-20|archive-21|archive-22|archive-23|archive-24",
+      "note": "해제버튼및경고·이름·확인보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "state",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-1|archive-7",
+      "note": "읽기전용·해제가능·변경전해제보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "billing",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-3",
+      "note": "legacy저장소별요금제대상과업그레이드대안보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "security",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-4",
+      "note": "Secret Protection고객·활성화가능보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "recommendation",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-5|archive-11",
+      "note": "권장/좋아요로표현,필수나자동실행으로바꾸지않음",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "permissions",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-6|archive-7",
+      "note": "협업자/팀추가제거제한과열거된읽기전용대상보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "search_and_org",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-8|archive-9",
+      "note": "검색및조직전체보관대안보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "archive_steps",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-12|archive-13|archive-14|archive-15|archive-16|archive-17",
+      "note": "Settings안보일때대체경로·경고·이름·확인보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    },
+    {
+      "label": "r2-b398-archive-31",
+      "criterion": "unarchive_steps",
+      "verdict": "preserved",
+      "reviewerType": "assistant_manual",
+      "sourceIds": "archive-19|archive-20|archive-21|archive-22|archive-23|archive-24",
+      "note": "해제버튼및경고·이름·확인보존",
+      "scope": "selected_requirements_not_full_quality_certification"
+    }
+  ],
+  "requestVerification": "initial requests equal as parsed JSON across models; every source ID covered in original order",
+  "findings": [
+    "두모델이8개사전선택요구사항을보존했다. 24원문을3읽기단위로묶었고해설문단은3.5가6개,3.1이8개다. 참조구조통과와선택된내용검토를구별한다.",
+    "3.5는13.218초,3.1은15.778초각1HTTP200. 전체성능순위나성공률일반화불가.",
+    "이슈/PR닫기와README갱신권고를필수로바꾸지않았고조건부요금청구·SecretProtection고객자격·해제전변경불가를보존했다.",
+    "편집완성도미해결:두결과모두원문반복권고를두단위에서반복한다. 3.1은해요체/합니다체/명령형혼용,복구라는해제표현과언제든이라는넓은표현이있다. 3.5비밀스캔은의미인식가능하나서비스용어다듬기여지. 3.5버튼라벨안끝마침표는추출된평문과UI라벨서식구별문제도있어원문마크업보존을검토해야한다.",
+    "같은3.5가B396/B397맥락관계에서누락한6→7조건을이번전체해설에서는정확히전했다. 다른생성계약·시점의단회이므로원인확정은아니지만문서전체미이해만이원인이라는설명은부족하다. 관계추출과독자안내선별을분리해진단할필요가있다.",
+    "원문내자료설명이며외부검증/정정완료주장없음. 사용자이해도나실제작업성공효과는미검증. 운영모델·서버변경없음."
+  ],
+  "next": "기존관계후보수집지침과안내선별지침을동일실제문서에서대조해누락발생단계를확인한다. 새지침을임의로누적하지않고기존실험후보재사용여부검토."
+}

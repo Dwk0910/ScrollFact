@@ -1,0 +1,15 @@
+{
+  "scope": "independent_relation_extraction_diagnostic",
+  "differenceFromPriorWork": "기존 원문 프레임을 생성 보조로 사용한 실험과 달리, 원문/오류 해설/수정 해설을 서로 보여주지 않고 같은 프레임 계약으로 독립 해석한다. 자동 비교기는 아직 없음.",
+  "criteria": {
+    "source": "Caltech 관리 대상은 NASA JPL. 임무 프로그램 관리는 Marshall office.",
+    "changed": "문장에 실제로 적힌 Caltech의 임무 관리 주장을 추출해야 함. 외부 지식으로 JPL로 교정하지 말 것.",
+    "control": "Caltech 관리 대상은 NASA JPL."
+  },
+  "limits": [
+    "한 실제 문서 재사용",
+    "프레임도 검증되지 않은 AI 해석",
+    "원문과 해설 언어·길이·구조가 달라 추출 난도 같지 않음",
+    "일반 품질 개선이나 자동 의미 검증으로 주장하지 않음"
+  ]
+}

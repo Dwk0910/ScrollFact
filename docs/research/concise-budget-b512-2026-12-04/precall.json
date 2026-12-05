@@ -1,0 +1,16 @@
+{
+  "baseline": "B511",
+  "change": "max_completion_tokens 16000→6000 only",
+  "originalTextUnchanged": true,
+  "promptUnchanged": true,
+  "schemaUnchanged": true,
+  "maximumHttpCalls": 1,
+  "qualityCriteria": "B508 사전20조건 및 추가 귀속/문체/누락",
+  "truncationPolicy": "finish_reason stop 외 응답은 기존 INCOMPLETE로 거절",
+  "hypothesis": "출력 예산의 한도 거절 영향 확인. 원인 확정 아님.",
+  "references": [
+    "https://console.groq.com/docs/rate-limits",
+    "https://console.groq.com/docs/api-reference"
+  ],
+  "documentationLimit": "공식 한도 문서는 조직 단위 제한을 설명하지만 이413 요청량 산식을 설명하지 않음."
+}

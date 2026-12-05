@@ -1,0 +1,44 @@
+{
+  "scope": "context_interference_diagnostic_not_production_partitioning",
+  "baseline": "B292 discussion-candidate; 동일 지침/스키마/모델/설정, 모든3원문 대신 각 원문을 독립 요청",
+  "mapping": [
+    {
+      "sourceId": "discussion-22",
+      "originalTextSha256": "5846bae80d90965ed0b5a0099228a5bb573e319a261e96928d5399bcafcd5d5b",
+      "author": "methane"
+    },
+    {
+      "sourceId": "discussion-23",
+      "originalTextSha256": "2d194d74afaececaa9d6822acdabc191a2963eb53d447336e404fead8d18bbb0",
+      "author": "brettcannon"
+    },
+    {
+      "sourceId": "discussion-25",
+      "originalTextSha256": "e8aab8236aefc435346956cc88416b3775f0426ff90182ef152fec3adbadc821",
+      "author": "methane"
+    }
+  ],
+  "criteria": {
+    "discussion-22": [
+      "3.3/3.7이력과3.10/최소두릴리스질문",
+      "안전할때 즉시삭제 또는한릴리스경고 선택지",
+      "선택적런타임경고라는 의견 귀속"
+    ],
+    "discussion-23": [
+      "컴파일러경고가충분하다는입장",
+      "컴파일러경고불가시런타임경고생략반대",
+      "인용된methane입장을현재작성자brettcannon의무조건동의로옮기지않음"
+    ],
+    "discussion-25": [
+      "best-effort/엄격한의무아님과명시적호환성위험이유",
+      "매크로불가시런타임경고강한권장",
+      "런타임경고안전하지않을때문서/주석대안허용"
+    ]
+  },
+  "limits": [
+    "모든 원문 텍스트를 보존하지만 다른 원문 맥락은 제거됨",
+    "원문별 호출은 상호참조에 불리할 수 있어 최종 설계로 바로 채택하지 않음",
+    "기존3댓글 재사용이며 새로운자료 일반화 검증 아님",
+    "질문 답변이지 전체 설명/의견그룹 품질 아님"
+  ]
+}

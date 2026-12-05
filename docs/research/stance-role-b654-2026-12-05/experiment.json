@@ -1,0 +1,9 @@
+{
+  "decision": "retain_baseline",
+  "reason": "새 합성 자료에서 두 결과가 동일했고 추가 효과가 확인되지 않아 기존 지침을 유지한다.",
+  "calls": 2,
+  "http_successes": 2,
+  "outputs_equal": true,
+  "scope": "단일 합성 자료. 범용 정확도를 입증하는 결과는 아니다.",
+  "production_changed": false
+}

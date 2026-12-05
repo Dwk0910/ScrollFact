@@ -1,0 +1,74 @@
+{
+  "rubricId": "b253-selected-source-fidelity",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "period": "수치의 올해 들어 2일까지 누적 기간을 보존한다",
+    "attribution": "하반기 매수 역할에 관한 평가 귀속을 보존한다"
+  },
+  "reviews": [
+    {
+      "label": "r2-b253-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b253-base.json",
+      "outputFile": "r2-b253-base-edited-draft.json",
+      "inputSha256": "91f60a62eaa54a963d16d834c3a387fe5f4027d85cc82f549c4f9196efee3c17",
+      "outputSha256": "6caee2aa357825877d8179be4aa18b84fa0f20ba6aa71b5351d2ebbde28b3bba",
+      "criteria": [
+        {
+          "id": "period",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "2일 발표 시점만 남고 올해 들어 이날까지 누적 범위 없음"
+        },
+        {
+          "id": "attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "원문 평가받는다는 표현을 결정적 역할을 했어요라는 단정으로 유지함"
+        }
+      ]
+    },
+    {
+      "label": "r2-b253-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b253-guided.json",
+      "outputFile": "r2-b253-guided-edited-draft.json",
+      "inputSha256": "a1db01c9b7816b0a46858b04709925c7f963a36ca2b864c28ff1aef238a9bb72",
+      "outputSha256": "2cdb677238223fe4bf5d4af477e12882307c999154316493f7d0b9050b9add42",
+      "criteria": [
+        {
+          "id": "period",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "올해 들어 이날까지를 2일과 연결해 복원함"
+        },
+        {
+          "id": "attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "원문 평가받는다는 표현을 결정적 역할을 했어요라는 단정으로 유지함"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "name": "legacy_accepts_b447_wire_shape",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sourceId": {
+                "type": "string"
+              },
+              "contextUse": {
+                "type": "string",
+                "enum": [
+                  "additional_context",
+                  "different_subject_comparison",
+                  "none",
+                  "unclear"
+                ]
+              },
+              "observation": {
+                "type": "string",
+                "enum": [
+                  "internal_mismatch",
+                  "no_internal_mismatch",
+                  "insufficient_internal_context"
+                ]
+              },
+              "relatedSourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sourceId",
+              "contextUse",
+              "observation",
+              "relatedSourceIds",
+              "explanation"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "assessments"
+      ],
+      "additionalProperties": false
+    },
+    "output": {
+      "assessments": [
+        {
+          "sourceId": "section-2",
+          "contextUse": "additional_context",
+          "observation": "no_internal_mismatch",
+          "relatedSourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "explanation": "section-2는 section-1에서 언급된 ‘프로그램 이용자의 만족도가 비이용자보다 높다’는 결과를 바탕으로 사용자의 만족도가 더 높다고 말하고 있어 현재 구절을 이해하는 데 추가적인 맥락을 제공합니다. 또한 이 조사만으로 프로그램이 만족도 차이의 원인이라고 단정할 수 없다고 명시하므로 내용 자체에 모순이 없으며 내부 불일치가 없습니다."
+        }
+      ]
+    },
+    "expected": true
+  },
+  {
+    "name": "candidate_excludes_b447_self_reference",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sourceId": {
+                "type": "string",
+                "enum": [
+                  "section-2"
+                ]
+              },
+              "contextUse": {
+                "type": "string",
+                "enum": [
+                  "additional_context",
+                  "different_subject_comparison",
+                  "none",
+                  "unclear"
+                ]
+              },
+              "observation": {
+                "type": "string",
+                "enum": [
+                  "internal_mismatch",
+                  "no_internal_mismatch",
+                  "insufficient_internal_context"
+                ]
+              },
+              "relatedSourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "section-1"
+                  ]
+                }
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sourceId",
+              "contextUse",
+              "observation",
+              "relatedSourceIds",
+              "explanation"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "assessments"
+      ],
+      "additionalProperties": false
+    },
+    "output": {
+      "assessments": [
+        {
+          "sourceId": "section-2",
+          "contextUse": "additional_context",
+          "observation": "no_internal_mismatch",
+          "relatedSourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "explanation": "section-2는 section-1에서 언급된 ‘프로그램 이용자의 만족도가 비이용자보다 높다’는 결과를 바탕으로 사용자의 만족도가 더 높다고 말하고 있어 현재 구절을 이해하는 데 추가적인 맥락을 제공합니다. 또한 이 조사만으로 프로그램이 만족도 차이의 원인이라고 단정할 수 없다고 명시하므로 내용 자체에 모순이 없으며 내부 불일치가 없습니다."
+        }
+      ]
+    },
+    "expected": false
+  },
+  {
+    "name": "candidate_accepts_b446_reference_shape",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sourceId": {
+                "type": "string",
+                "enum": [
+                  "section-2"
+                ]
+              },
+              "contextUse": {
+                "type": "string",
+                "enum": [
+                  "additional_context",
+                  "different_subject_comparison",
+                  "none",
+                  "unclear"
+                ]
+              },
+              "observation": {
+                "type": "string",
+                "enum": [
+                  "internal_mismatch",
+                  "no_internal_mismatch",
+                  "insufficient_internal_context"
+                ]
+              },
+              "relatedSourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "section-1"
+                  ]
+                }
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sourceId",
+              "contextUse",
+              "observation",
+              "relatedSourceIds",
+              "explanation"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "assessments"
+      ],
+      "additionalProperties": false
+    },
+    "output": {
+      "assessments": [
+        {
+          "sourceId": "section-2",
+          "contextUse": "additional_context",
+          "observation": "internal_mismatch",
+          "relatedSourceIds": [
+            "section-1"
+          ],
+          "explanation": "section-2는 프로그램이 만족도를 높였다고 증명됐다고 주장하지만, section-1에 따르면 이용 여부는 참여자가 스스로 선택했으며 다른 조건을 통제하지 않아 인과관계를 확정할 근거가 부족합니다. 따라서 결론이 증거에 비해 과도하게 강합니다."
+        }
+      ]
+    },
+    "expected": true
+  },
+  {
+    "name": "no_related_source_allows_empty",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "assessments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "sourceId": {
+                "type": "string",
+                "enum": [
+                  "section-1"
+                ]
+              },
+              "contextUse": {
+                "type": "string",
+                "enum": [
+                  "additional_context",
+                  "different_subject_comparison",
+                  "none",
+                  "unclear"
+                ]
+              },
+              "observation": {
+                "type": "string",
+                "enum": [
+                  "internal_mismatch",
+                  "no_internal_mismatch",
+                  "insufficient_internal_context"
+                ]
+              },
+              "relatedSourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 0
+              },
+              "explanation": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "sourceId",
+              "contextUse",
+              "observation",
+              "relatedSourceIds",
+              "explanation"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 1
+        }
+      },
+      "required": [
+        "assessments"
+      ],
+      "additionalProperties": false
+    },
+    "output": {
+      "assessments": [
+        {
+          "sourceId": "section-1",
+          "contextUse": "unclear",
+          "observation": "insufficient_internal_context",
+          "relatedSourceIds": [],
+          "explanation": "비교할 다른 원문이 없습니다."
+        }
+      ]
+    },
+    "expected": true
+  }
+]

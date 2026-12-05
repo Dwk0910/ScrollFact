@@ -1,0 +1,140 @@
+{
+  "experiment": "B428",
+  "design": "기존B416실제토론원문9개를문서로보존한case. Gemini운영초기해설요청그대로Groq변환. 중간초안/수동진단없이처음작성. Groq둘medium, Gemini기존HIGH와내부연산동등가정없음.",
+  "tasks": [
+    {
+      "label": "groq-b428-oss",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "1c49bfa68f8b56b8e2388348962a3e8251933785cdd40a36de13c52a7badffe4",
+      "capturedRequestSha256": "d77bcb5a80152e276c8ae70107a126ed8fd71374a3af1de1da7e6f346b711006",
+      "requestSha256": "c19ad50bfa7df344a36d2a7a5d6c9c246b4fef5feaefd4f9ca821db838045097",
+      "startedAt": 1796360674679,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "996",
+            "x-ratelimit-remaining-tokens": "760",
+            "x-ratelimit-reset-requests": "5m45.6s",
+            "x-ratelimit-reset-tokens": "54.3s"
+          },
+          "providerUsage": {
+            "total_tokens": 5893,
+            "prompt_tokens": 3770,
+            "completion_tokens": 2123,
+            "reasoning_tokens": 1466
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 5405
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "errorType": "ReaderValidationFailure",
+      "reason": "NARRATIVE_MISSING_REFERENCE",
+      "location": "/readingUnits/0/paragraphs",
+      "httpCalls": 1,
+      "finishedAt": 1796360680112,
+      "elapsedMs": 5433
+    },
+    {
+      "label": "groq-b428-qwen",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "1c49bfa68f8b56b8e2388348962a3e8251933785cdd40a36de13c52a7badffe4",
+      "capturedRequestSha256": "d77bcb5a80152e276c8ae70107a126ed8fd71374a3af1de1da7e6f346b711006",
+      "requestSha256": "5d6edfc1dc9de0cc40e7c0576117d887e87cedd6172f96d2a426fd87dfd9857d",
+      "startedAt": 1796360680137,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "4602",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "25.485s"
+          },
+          "providerUsage": {
+            "total_tokens": 5315,
+            "prompt_tokens": 3252,
+            "completion_tokens": 2063,
+            "reasoning_tokens": 1024
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 4556
+        }
+      ],
+      "resolvedModel": "qwen/qwen3.8-27b",
+      "httpCalls": 1,
+      "finishedAt": 1796360684723,
+      "elapsedMs": 4586
+    }
+  ],
+  "requestAudit": {
+    "groq-b428-oss": {
+      "exactPromptInputSchema": true,
+      "passages": 9,
+      "externalSources": 0
+    },
+    "groq-b428-qwen": {
+      "exactPromptInputSchema": true,
+      "passages": 9,
+      "externalSources": 0
+    }
+  },
+  "manualReview": {
+    "oss": {
+      "status": "rejected_structural",
+      "issues": [
+        "첫단위section1..5범위에서2/3/4참조누락",
+        "후속단위에이전원문참조재사용:주제별비연속재배치",
+        "제목영어",
+        "질문을제거주장으로강화하고발언자익명화",
+        "19검사자동비활성화와이전버전옵션을혼합",
+        "가정/비추천등누락"
+      ]
+    },
+    "qwen": {
+      "status": "structurally_validated_semantically_incomplete",
+      "betterPreserved": [
+        "Jimbolino질문과zettcaopt-in입장분리",
+        "React15이상AND비TS제안",
+        "19+should와이전버전opt-out분리",
+        "semver가정과OR대안",
+        "전체9원문연결"
+      ],
+      "remaining": [
+        "한국어문장에중국어/베트남어등불필요한언어혼합",
+        "predatesme를그설정을만든적없음으로강화",
+        "제목에서자동비활성화를계획으로표현",
+        "발언의취지와원문표현을혼동한의역:프로젝트팀이지저분하다고한다",
+        "독자친화적말투·전문용어정리미흡"
+      ]
+    }
+  },
+  "decision": "GPT-OSS출력미표시, Qwen도운영채택보류. 제한편집실패만으로초기해설성능판단불가확인. 원문생성경로의Qwen은추가후보이나단일영어토론사례에한정.",
+  "limitations": [
+    "1회씩이며뉴스/한국어커뮤니티전이아직미검증",
+    "Gemini는일부복구호출가능경로,Groq는초기1회이므로종단성공률직접비교불가",
+    "정확한ID범위통과는내용완전성증명아님"
+  ],
+  "next": "한국어원문및다른도메인에서Qwen초기해설을대조. 언어혼합과발언강도오류를독립평가하고원문외정보추정금지유지."
+}

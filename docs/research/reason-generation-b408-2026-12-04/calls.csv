@@ -1,0 +1,5 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b408-real-control,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,12121,3703,1056,2845,PROTOCOL_RECEIVED
+r2-b408-real-candidate,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,12627,3890,1754,3255,PROTOCOL_RECEIVED
+r2-b408-transfer-control,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,13917,2050,552,3370,PROTOCOL_RECEIVED
+r2-b408-transfer-candidate,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,10839,2237,858,2433,PROTOCOL_RECEIVED

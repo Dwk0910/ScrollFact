@@ -1,0 +1,279 @@
+{
+  "scope": "selected_source_support_review_cases",
+  "requestBodyEqualForBothModels": true,
+  "reviewer": "assistant_manual",
+  "finding": "3.1는 오류본 마지막 구간 not_stated, 정상 연결 대조 supported. 3.5는 둘 다 supported. 정상 재현 단계 5개는 양 모델에서 supported. 모델/실행 시각 차이의 소표본 진단이며 일반 품질 순위가 아니다.",
+  "tasks": [
+    {
+      "label": "r2-b278-linked-gap",
+      "model": "gemini-3.5-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 5967,
+      "caseSha256": "908ed060490f3400e9bfcc104c7df3a1f5720a709d38417a999a7deca2d84ff9",
+      "promptSha256": "c58df2dfa4ae1fc76071bc725fdfab39ab4f3e1fb0a39029fcbf2168303f075f",
+      "requestSha256": "feb3110e9f3285ae2ce29498b247fbd39a184ca1aafbfcbac87687914f7c1e89",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문의 'Steps to Reproduce:'와 일치하여 문제를 재현하는 방법임을 나타냅니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문의 첫 번째 단계인 'Open Copilot Chat in GitHub Codespaces'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문의 두 번째 단계인 'Type some explanatory text'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문의 세 번째 단계인 'Paste a large console log (thousands of lines)'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문의 네 번째 단계인 'Send the message'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문의 'Expected Behavior:' 이하 내용과 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 5436,
+          "inputTokens": 577,
+          "outputTokens": 248,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b278-linked-control",
+      "model": "gemini-3.5-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 2,
+      "elapsedMs": 12106,
+      "caseSha256": "e288720997b8dd25b13262661a33e03efdfae5534cc7aac87164d69fb0f728b8",
+      "promptSha256": "c58df2dfa4ae1fc76071bc725fdfab39ab4f3e1fb0a39029fcbf2168303f075f",
+      "requestSha256": "e8f1953b3b0edb2add91bc817b7c8c836b7e8642f87dfaf600f8c2eea4b3a806",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문의 Steps to Reproduce는 문제를 재현하는 단계를 의미하므로 뒷받침됩니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문의 Open Copilot Chat in GitHub Codespaces 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문의 Type some explanatory text 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문의 Paste a large console log (thousands of lines) 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문의 Send the message 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문의 Expected Behavior 및 section-5의 내용을 통해 기대 동작을 정확히 설명합니다.",
+          "sourceIds": [
+            "section-4",
+            "section-5"
+          ],
+          "status": "supported"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 503,
+          "elapsedMs": 1190,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "http": 200,
+          "elapsedMs": 10309,
+          "inputTokens": 616,
+          "outputTokens": 407,
+          "thinkingTokens": 2355
+        }
+      ]
+    },
+    {
+      "label": "r2-b279-linked-gap",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 2,
+      "elapsedMs": 18429,
+      "caseSha256": "908ed060490f3400e9bfcc104c7df3a1f5720a709d38417a999a7deca2d84ff9",
+      "promptSha256": "c58df2dfa4ae1fc76071bc725fdfab39ab4f3e1fb0a39029fcbf2168303f075f",
+      "requestSha256": "feb3110e9f3285ae2ce29498b247fbd39a184ca1aafbfcbac87687914f7c1e89",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문 section-3의 'Steps to Reproduce:'와 일치합니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문 section-4의 'Open Copilot Chat in GitHub Codespaces'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문 section-4의 'Type some explanatory text'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문 section-4의 'Paste a large console log (thousands of lines)'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문 section-4의 'Send the message'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문 section-4에 'Expected Behavior:' 항목은 있으나 구체적인 기대 동작 내용은 기재되어 있지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 503,
+          "elapsedMs": 5776,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "http": 200,
+          "elapsedMs": 11271,
+          "inputTokens": 577,
+          "outputTokens": 254,
+          "thinkingTokens": 1930
+        }
+      ]
+    },
+    {
+      "label": "r2-b279-linked-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 9373,
+      "caseSha256": "e288720997b8dd25b13262661a33e03efdfae5534cc7aac87164d69fb0f728b8",
+      "promptSha256": "c58df2dfa4ae1fc76071bc725fdfab39ab4f3e1fb0a39029fcbf2168303f075f",
+      "requestSha256": "e8f1953b3b0edb2add91bc817b7c8c836b7e8642f87dfaf600f8c2eea4b3a806",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문의 'Steps to Reproduce'라는 문구가 문제 재현 방법을 안내하는 서두임을 명시하고 있습니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문에 GitHub Codespaces에서 Copilot Chat을 여는 동작이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문에 설명 텍스트를 입력하는 동작이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문에 대용량 콘솔 로그를 붙여넣는 동작이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문에 메시지를 전송하는 동작이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문의 'Expected Behavior' 항목에 해당 내용이 그대로 서술되어 있습니다.",
+          "sourceIds": [
+            "section-5"
+          ],
+          "status": "supported"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 9308,
+          "inputTokens": 616,
+          "outputTokens": 247,
+          "thinkingTokens": 2528
+        }
+      ]
+    }
+  ]
+}

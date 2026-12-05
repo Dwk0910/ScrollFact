@@ -1,0 +1,27 @@
+{
+  "experiment": "B442",
+  "apiCalls": 0,
+  "implementation": "scripts/research/context_observation_metrics.py",
+  "checks": [
+    "라벨일치와설명/근거수동검토분리",
+    "미검토결과의의미통과금지",
+    "실패/미실행을전체사례수에서제외하지않음",
+    "정상사례오경고별도집계",
+    "쌍의양쪽모두의미통과여부",
+    "원문/출력변경시수동검토재사용거절",
+    "정답인용원문일치검증"
+  ],
+  "tests": {
+    "new": 6,
+    "totalPythonResearchTests": 54,
+    "failed": 0
+  },
+  "currentEvidence": "B439 14개모두미실행,실제모델품질점수없음",
+  "limitations": [
+    "수동의미판단자체의오류가능성",
+    "선택사례의결과를전체서비스정확도로전용불가",
+    "유용한정상맥락평가에는추가수동contextUseAppropriate평가필요",
+    "운영코드나공개API연결없음"
+  ],
+  "next": "이평가경로에투입할단일후보지침과소규모선별실험계획을고정. 기존실패와비교해개선가설없는후보는호출하지않음."
+}

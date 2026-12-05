@@ -1,0 +1,10 @@
+{
+  "id": "b443-nps",
+  "snapshotDigest": "a64902345d0ef675936dc3752418143ed1580120e112c06d8adb7dd375d00c03",
+  "status": "failed",
+  "model": "openai/gpt-oss-120b",
+  "startedAt": 1796362917.0679932,
+  "httpCalls": 1,
+  "http": 403,
+  "elapsedMs": 120
+}

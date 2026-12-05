@@ -1,0 +1,14 @@
+{
+  "scope": "실제 HtmlParser로 새 합성 표 추출. 같은 본문/지침/설정,context.tables유무만다름",
+  "criteria": [
+    "주민 열람실 평일무예약/주말예약",
+    "rowspan 주민이 작업실에도 적용",
+    "주민 작업실 평일 교육AND예약",
+    "주민 작업실 주말 빈칸=미정,평일규칙전이/허용발명금지",
+    "외부인 열람실 colspan으로 평일과주말 모두불가",
+    "외부인 작업실은 표밖미결정,다음달검토≠허용결정",
+    "표머리셀을독립된무의미한해설단위로만들지않음"
+  ],
+  "maxHttpCalls": 4,
+  "modelQualityNotProvenByMetadata": true
+}

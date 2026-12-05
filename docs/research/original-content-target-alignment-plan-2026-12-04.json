@@ -1,0 +1,17 @@
+{
+  "experiment": "B239",
+  "scope": "reuse B115 target alignment then B116 fixed grouping; no prompt changes",
+  "criteria": [
+    "대안허용과통합선호를함께비교할수있는대상으로정리",
+    "두규칙대응제안의세부차이는원문입장으로보존",
+    "다른작성자의미언급조건을공통제목으로만들지않음",
+    "입장4개고유댓글2개유지,내용/조건/참조서버복사",
+    "고정대상단계에서대상간입장이동/누락없음"
+  ],
+  "knownLimits": [
+    "B230입력의전제표현오류유지",
+    "같은주제전체를강제로한대상으로합치는것도통과아님",
+    "단회저장된실토론이며전체서비스완성검증아님"
+  ],
+  "reviewerType": "assistant_manual"
+}

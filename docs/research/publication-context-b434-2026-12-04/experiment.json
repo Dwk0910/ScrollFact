@@ -1,0 +1,115 @@
+{
+  "change": "표준게시메타데이터가없는경우직전형제의명시게시라벨과datetime/data-date-time조합을읽음. 사이트클래스/호스트명사용없음.",
+  "validation": "수정일/댓글/aside/무라벨날짜제외,유효달력일검사,상충하는게시시각은공란. 기존표준메타데이터우선.",
+  "actualCorpus": [
+    {
+      "case": "naver-1274787",
+      "htmlSha256": "e71572bd160e9e503c231d685f09376ad53592bb93ce53005d4f156c32bfcff3",
+      "elapsedMillis": 140,
+      "status": "extracted_not_quality_verified",
+      "publishedAt": "2026-12-02 21:00:00",
+      "headings": 0,
+      "images": 0,
+      "passages": 16,
+      "comments": 0,
+      "sourceLinks": 0,
+      "sourceCharactersUtf16": 1149,
+      "qualityStatus": "not_scored"
+    },
+    {
+      "case": "nasa-clipper",
+      "htmlSha256": "87393ce68afb565cfc62844c6287779714b92ed852ab0e42e25daf7f03c0f7b2",
+      "elapsedMillis": 113,
+      "status": "extracted_not_quality_verified",
+      "publishedAt": "",
+      "headings": 34,
+      "images": 2,
+      "passages": 38,
+      "comments": 0,
+      "sourceLinks": 11,
+      "sourceCharactersUtf16": 6602,
+      "qualityStatus": "not_scored"
+    },
+    {
+      "case": "kubernetes-131",
+      "htmlSha256": "a73171053866060a94fe613ecba87aa11c41aed1e0d3a244f6055ce2f01b7b37",
+      "elapsedMillis": 81,
+      "status": "extracted_not_quality_verified",
+      "publishedAt": "2024-07-19T00:00:00+00:00",
+      "headings": 41,
+      "images": 0,
+      "passages": 44,
+      "comments": 0,
+      "sourceLinks": 23,
+      "sourceCharactersUtf16": 7351,
+      "qualityStatus": "not_scored"
+    },
+    {
+      "case": "rust-184",
+      "htmlSha256": "32f6e1b33ac5a62a32887879d68366d0984c4ffa2912a0332b04512d11e24b0a",
+      "elapsedMillis": 32,
+      "status": "extracted_not_quality_verified",
+      "publishedAt": "",
+      "headings": 60,
+      "images": 0,
+      "passages": 66,
+      "comments": 0,
+      "sourceLinks": 42,
+      "sourceCharactersUtf16": 6395,
+      "qualityStatus": "not_scored"
+    }
+  ],
+  "naverInvariant": "기존16개원문ID·선택자·내용완전동일;게시시각2026-12-02 21:00:00복원.",
+  "regression": "145:424tests/415passed/9skipped/0failures/bootJar성공",
+  "aiComparison": {
+    "tasks": [
+      {
+        "label": "groq-b434-naver-publication",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "contract": "narrative-initial",
+        "reasoningEffort": "medium",
+        "semanticQuality": "not_scored",
+        "caseSha256": "f3b466d0f0a3cb7154643f6f550f644812ad8d25d81bcf24ac9c7ccccac32ed7",
+        "capturedRequestSha256": "aed604eaea3170f8d19e3bf4cc3f3873b7786ed2a71ed18fa7e11b4c7f931c8f",
+        "requestSha256": "c6557c11c4bbe564eb049bbc923b080e73c2d52e699bd768bafaa01df3f302e1",
+        "startedAt": 1796361593389,
+        "status": "failed",
+        "reasoningFormat": "provider_default",
+        "attempts": [
+          {
+            "number": 1,
+            "provider": "groq",
+            "model": "openai/gpt-oss-120b",
+            "http": 400,
+            "rateHeaders": {
+              "x-ratelimit-limit-requests": "1000",
+              "x-ratelimit-limit-tokens": "8000",
+              "x-ratelimit-remaining-requests": "999",
+              "x-ratelimit-remaining-tokens": "4146",
+              "x-ratelimit-reset-requests": "1m26.4s",
+              "x-ratelimit-reset-tokens": "28.905s"
+            },
+            "providerErrorCode": "json_validate_failed",
+            "classification": "HTTP_400",
+            "elapsedMs": 6783
+          }
+        ],
+        "errorType": "Failure",
+        "reason": "HTTP_400",
+        "httpCalls": 1,
+        "finishedAt": 1796361600185,
+        "elapsedMs": 6796
+      }
+    ],
+    "preflight": "첫준비request context기본빈필드누락으로HTTP전차단. 현재운영context형식으로정정후호출.",
+    "result": "HTTP400 json_validate_failed로최종해설없음. 시간맥락복원에따른품질향상은미검증."
+  },
+  "limitations": [
+    "JSON-LD및일반텍스트게시일추론은추가하지않음",
+    "NASA/Rust등명시지원표시없는자료는공란유지",
+    "지역시간에임의시간대부여없음",
+    "게시일만으로모든상대시간의적용사건을자동확정하면안됨"
+  ],
+  "decision": "게시시각추출보완은코드유지. 모델전환/검토자동승인미채택. 운영서버재시작/프론트수정/커밋없음."
+}

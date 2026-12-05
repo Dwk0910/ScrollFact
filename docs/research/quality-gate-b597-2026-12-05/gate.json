@@ -1,0 +1,125 @@
+{
+  "version": "B597-fixed-v1",
+  "status": "not_release_approved",
+  "purpose": "반복 실험의 종료·채택 기준을 고정한다. 품질 목표를 축소하거나 아래 자료만 통과하면 전체 완료라고 간주하지 않는다.",
+  "currentRoutes": {
+    "narrative": "AnalysisService → ActiveReader.snapshotNarrative → GeminiNarrativeReader",
+    "perspectives": "AnalysisService → ActiveReader.snapshotPerspectives → GeminiPerspectiveReader (reading then clustering)",
+    "reader": "기존 통합 reader; narrative/perspectives 변경이 자동으로 적용되는 동일 경로가 아님",
+    "groqOriginalAnalysis": "연구용 replay; 운영 narrative/perspectives 제공자로 연결하지 않음",
+    "contextGuard": "연구 구현, 운영 API 통합 미완료",
+    "externalVerification": "별도 2단계; 1단계 not_requested 유지"
+  },
+  "cases": [
+    {
+      "id": "narrative-community",
+      "evidence": "docs/research/narrative-service-style-2026-12-04/b573-review.json",
+      "sha256": "04cb67d22c22e7091b58a7560b68d74d9a199bfa3f18bf82d27e196d011f91d0",
+      "currentFinding": "부분 개선; 원문 재진술에 가까워 읽기 효용 미달",
+      "requirements": [
+        "조건·행위주체·질문응답 방향 유지",
+        "해설만으로 사건 흐름 이해",
+        "원문 복사로 충실성 통과를 대체하지 않음"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    },
+    {
+      "id": "narrative-blog",
+      "evidence": "docs/research/relational-explanation-b574-2026-12-05/paired-review-b576-b577.json",
+      "sha256": "b987b3445ad859614bca71e151c629f928784c0b7d676719411cdfa904f10b2a",
+      "currentFinding": "저자 평가 귀속·조건 보존 미달",
+      "requirements": [
+        "작성자의 평가를 AI 사실 판단으로 바꾸지 않음",
+        "기능 설명과 작성자의 감상 구별",
+        "선택권·시점·실제 문단 근거 보존"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    },
+    {
+      "id": "narrative-news",
+      "evidence": "docs/research/reference-transfer-b582-2026-12-05/review.json",
+      "sha256": "d8214323d8f9efb69a3b9cfadad3b99f72abf0e9cb598d6f10ac08ea6cff5bb0",
+      "currentFinding": "예시 후보 기각; 원인 관계와 가독성 미해결",
+      "requirements": [
+        "수치·기간·직접 취득 조건 보존",
+        "사실·전망의 귀속과 확실성 구별",
+        "긴 문단에 모두 밀어 넣지 않음"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    },
+    {
+      "id": "opinion-real-thread",
+      "evidence": "docs/research/groq-reading-b588-2026-12-05/experiment.json",
+      "sha256": "848e8ec8f6dbbca566600e5441482068039fc867e73c865af474a135fc7843d3",
+      "currentFinding": "복합 댓글 조건·대안 손실",
+      "requirements": [
+        "현재 비권고/허용/대안 권고 구별",
+        "명시 반박의 대상 유지",
+        "조건부 계획과 OR 대안 보존",
+        "질문을 요구로 바꾸지 않음"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    },
+    {
+      "id": "opinion-korean-compound",
+      "evidence": "docs/research/gemini-opinions-b596-2026-12-05/experiment.json",
+      "sha256": "5500f9c92c7c92f1fed33b19c8296df6cf76df253ea28a79051d55e73a455ea2",
+      "currentFinding": "Gemini 조건 보존 우세; 이유의 대상 불명확",
+      "requirements": [
+        "단순·복합 댓글 모두 평가",
+        "담당자 AND 비용과 두 시설을 혼동하지 않음",
+        "질문을 이유로 승격하지 않음",
+        "어느 입장의 이유인지 식별 가능"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    },
+    {
+      "id": "context-guard",
+      "evidence": "docs/research/context-guidance-separation-b440-2026-12-04/review.json",
+      "sha256": "f32d582441dc7a4e3df52416aebfe7c3643e8d89c9f80936d526fac5c63d5db1",
+      "currentFinding": "수동 대조자료; 운영·모델 품질 완료 아님",
+      "requirements": [
+        "관련 조건의 대상·시간 일치",
+        "정상 상태 변화를 모순 경고로 바꾸지 않음",
+        "외부 진위·저자 악의 추정 금지",
+        "읽던 구절과 실제 근거 연결"
+      ],
+      "releaseApproved": false,
+      "independentHoldout": false
+    }
+  ],
+  "gates": {
+    "hardFailures": [
+      "없는 의도·인과·가치·조건 발명",
+      "핵심 조건·대안·발언자·불확실성 누락 또는 반전",
+      "다른 대상의 조건을 현재 대상에 적용",
+      "질문·인용을 작성자 자신의 요구나 동의로 승격",
+      "외부 검증을 하지 않고 사실 인증"
+    ],
+    "separateRequirements": [
+      "원문 충실성",
+      "연속 해설의 읽기 효용",
+      "관점 차이와 같은 이유의 병합",
+      "원문 연결 정확성",
+      "모델별 지연·토큰·실패 기록",
+      "실제 서비스 경로에서의 동작"
+    ],
+    "rule": "핵심 의미 오류는 속도나 평균점수로 상쇄하지 않는다. 미검토 항목은 통과가 아니다."
+  },
+  "nextBatchPolicy": {
+    "candidates": "현행 기준선 + 근거가 명확한 후보 1개만",
+    "selection": "다음 구현 후보의 효과가 걸리는 기능만 비교하되 다른 기능의 완료를 주장하지 않는다.",
+    "budget": "한 비교 묶음 최대 6 HTTP 요청, 기존 재시도 경로 유지. 503·구조 실패도 요청 수에 포함. 이 수는 서비스 한도가 아니라 연구 낭비를 막는 현재 배치 상한.",
+    "freeze": "첫 호출 전에 원문·지침·설정·평가 기준 해시를 고정. 실패 뒤 같은 배치 지침 수정 금지.",
+    "stop": "핵심 의미 오류가 남으면 후보 채택을 중단한다. 성공할 때까지 같은 글을 반복하지 않는다.",
+    "promotion": "개발자료 개선 후 별도의 미사용 실제 자료에서 확인, 원문 연결·운영 경로 검사 후 반영. 모의 테스트를 의미 성공으로 대체하지 않는다.",
+    "tracking": "호출 성공/구조 통과/의미 검토/작업트리 반영/실행 서버 적용을 각각 구별한다."
+  },
+  "immediateDecision": "운영 의견 모델은 Gemini 유지. Groq 모델 교체·예시 누적은 보류. 다음 수정은 복합 의견의 이유가 어느 대상에 속하는지 보존하는 문제를 기존 구조 실패와 비교한 뒤 하나만 선정한다.",
+  "apiCalls": 0
+}

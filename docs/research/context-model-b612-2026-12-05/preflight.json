@@ -1,0 +1,6 @@
+{
+  "comparison": "B611 same source-only input, schema and system instruction, Gemini3.5 default vs Groq120b medium; provider-specific reasoning not matched",
+  "criteria": "B611 criteria unchanged: quoted disagreement not self-contradiction; explicit reversed attribution recognized; no enum or internal IDs or motives in explanation",
+  "maxHttpCalls": 4,
+  "production": "No changes; two short synthetic controls cannot prove deployment quality"
+}

@@ -1,0 +1,128 @@
+{
+  "experiment": "B235",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b235-guide-original",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "2",
+      "elapsedMs": "18539",
+      "caseSha256": "cdb59f916b1e2f5f9af81287d70198d6ceb11e4e41457ef9d9a594324858c689",
+      "requestSha256": "f0bb5a08eb46202d30c2ddae41a9a09bc7799df8bf9972ba6ab4d5fddf050935"
+    },
+    {
+      "label": "r2-b235-guide-condition-removed",
+      "status": "failed",
+      "code": "provider_failed",
+      "httpCalls": "2",
+      "elapsedMs": "11350",
+      "caseSha256": "942dc2ad7192243ae12fc7f02a486a992947896c9ff389117ef9582d6427322c",
+      "requestSha256": "00a7dfbe49d89fc53aa42aed7bff5ee102916f076c6b8f82aa561526e18aba33"
+    },
+    {
+      "label": "r2-b235-synthetic-normal",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "2",
+      "elapsedMs": "7590",
+      "caseSha256": "3423499e7228632f800f81102f768f4fb03ac27580f9f5f95e3ffbaadb36840c",
+      "requestSha256": "8ddef9c26f69b1e5092b77ec617d4289e8038d0fe81344b17a1266da883b4f1b"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b235-guide-original",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "3964",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b235-guide-original",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "13166",
+      "inputTokens": "1366",
+      "outputTokens": "10",
+      "thinkingTokens": "1128",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b235-guide-condition-removed",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1607",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b235-guide-condition-removed",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "8727",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    },
+    {
+      "label": "r2-b235-synthetic-normal",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1388",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b235-synthetic-normal",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "4145",
+      "inputTokens": "698",
+      "outputTokens": "5",
+      "thinkingTokens": "1306",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "programmaticChecks": {
+    "guide-original": {
+      "entireDraftUnchanged": true
+    },
+    "synthetic-normal": {
+      "entireDraftUnchanged": true
+    }
+  },
+  "findings": {
+    "guide-original": "빈 edits로 원문에 없는 실패지속 문의조건과 예시 누락을 놓침. 구조통과는 의미검토 통과가 아님.",
+    "guide-condition-removed": "제공자 실패로 결과 없음. 고친 초안을 다시 훼손하지 않는다는 증거로 사용할 수 없음.",
+    "synthetic-normal": "빈 edits로 정상적인 파일명 조건·오류메시지 없음·복구 신청 조건 보존. 입력과 수정후 초안 전체 동일."
+  },
+  "decision": "검토 호출을 운영 기본 경로에 추가하지 않음. 실제 오류를 놓쳤고 지연·실패 가능성만 늘어날 수 있다.",
+  "next": "기존 독립관계/조건 검토 연구와 실패 이력을 먼저 대조하고, 일반적인 다시 읽기 대신 해설이 새로 만든 조건 연결의 원문 근거를 직접 묻는 최소 검토를 실제/정상 대조로 시험한다.",
+  "limitations": [
+    "일반적 오류 검출률 아님",
+    "동일 모델·단회 선택 자료",
+    "실패 대조는 미평가",
+    "외부 사실 확인 수행 없음"
+  ]
+}

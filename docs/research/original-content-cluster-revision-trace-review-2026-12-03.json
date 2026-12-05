@@ -1,0 +1,40 @@
+{
+  "scope": "B105 repeat of known policy repair and known false-review synthetic case, not new holdout",
+  "results": {
+    "policy": {
+      "assignmentChanges": 8,
+      "pairChanges": [
+        {
+          "leftId": "comment-22-p1",
+          "rightId": "comment-23-p2",
+          "change": "separated"
+        },
+        {
+          "leftId": "comment-22-p1",
+          "rightId": "comment-25-p2",
+          "change": "separated"
+        },
+        {
+          "leftId": "comment-23-p2",
+          "rightId": "comment-25-p2",
+          "change": "separated"
+        }
+      ],
+      "allOriginalInterpretationsPreserved": true,
+      "semanticVerified": false
+    },
+    "review": {
+      "assignmentChanges": 1,
+      "pairChanges": [],
+      "allOriginalInterpretationsPreserved": true,
+      "semanticVerified": false
+    }
+  },
+  "remaining": [
+    "Policy compiler/runtime target mistake remains from first interpretation.",
+    "Policy c25p2 group label says replace Py_DEPRECATED with documentation when unsafe; source actually says runtime warning strongly preferred when macro unavailable, with unsafe-runtime exception. Group label remains semantically incomplete or misleading despite retained detailed position."
+  ],
+  "implementation": "PositionClusterRevision validates previous and next assignments, restores immutable position data, records label/target/peer changes and merged/separated pairs; runner saves group-revision.json. No autonomous repair loop, no production integration.",
+  "tests": "257 total,249 passed,8 skipped,0 failures/errors; bootJar successful before live repeats",
+  "stage": "No external verification, stage1/2 boundary preserved."
+}

@@ -1,0 +1,332 @@
+{
+  "generatedAt": "2026-12-02T21:25:47.327237+00:00",
+  "all": {
+    "tasks": 381,
+    "httpCalls": 485,
+    "status": {
+      "failed": 72,
+      "validated": 143,
+      "plan_validated": 7,
+      "reader_validated": 99,
+      "frames_validated": 5,
+      "qa_validated": 5,
+      "qa_plan_validated": 4,
+      "context_validated": 12,
+      "comment_cluster_validated": 14,
+      "comment_readings_validated": 4,
+      "perspectives_validated": 16
+    },
+    "reportedTokens": {
+      "input": 967700,
+      "output": 258912,
+      "thinking": 550890,
+      "outputCombinedNotSeparatelyReported": 28658
+    },
+    "recordedAttemptStatuses": {
+      "200:PROTOCOL_RECEIVED": 149,
+      "503:HTTP_503": 12,
+      "503:provider_failed": 5,
+      "0:CLIENT_TIMEOUT": 4
+    },
+    "recordedAttemptsWithoutAnyTokenCounts": 21,
+    "elapsedSeconds": {
+      "median": 5.97,
+      "maximum": 61.41
+    }
+  },
+  "byCredential": {
+    "existing": {
+      "tasks": 180,
+      "httpCalls": 223,
+      "status": {
+        "failed": 32,
+        "validated": 65,
+        "reader_validated": 60,
+        "qa_validated": 5,
+        "qa_plan_validated": 4,
+        "context_validated": 2,
+        "comment_cluster_validated": 8,
+        "comment_readings_validated": 4
+      },
+      "reportedTokens": {
+        "input": 481519,
+        "output": 122378,
+        "thinking": 226405,
+        "outputCombinedNotSeparatelyReported": 16692
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 63,
+        "503:HTTP_503": 5,
+        "0:CLIENT_TIMEOUT": 3,
+        "503:provider_failed": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 9,
+      "elapsedSeconds": {
+        "median": 4.15,
+        "maximum": 61.41
+      }
+    },
+    "research-2": {
+      "tasks": 201,
+      "httpCalls": 262,
+      "status": {
+        "failed": 40,
+        "validated": 78,
+        "plan_validated": 7,
+        "frames_validated": 5,
+        "reader_validated": 39,
+        "context_validated": 10,
+        "comment_cluster_validated": 6,
+        "perspectives_validated": 16
+      },
+      "reportedTokens": {
+        "input": 486181,
+        "output": 136534,
+        "thinking": 324485,
+        "outputCombinedNotSeparatelyReported": 11966
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 86,
+        "503:HTTP_503": 7,
+        "503:provider_failed": 4,
+        "0:CLIENT_TIMEOUT": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 12,
+      "elapsedSeconds": {
+        "median": 6.37,
+        "maximum": 31.52
+      }
+    },
+    "research-3": {
+      "tasks": 0,
+      "httpCalls": 0,
+      "status": {},
+      "reportedTokens": {},
+      "recordedAttemptStatuses": {},
+      "recordedAttemptsWithoutAnyTokenCounts": 0,
+      "elapsedSeconds": {}
+    }
+  },
+  "byModel": {
+    "gemini-3.1-flash-lite": {
+      "tasks": 8,
+      "httpCalls": 13,
+      "status": {
+        "failed": 4,
+        "reader_validated": 2,
+        "validated": 2
+      },
+      "reportedTokens": {
+        "input": 22836,
+        "output": 7125,
+        "thinking": 8461
+      },
+      "recordedAttemptStatuses": {
+        "0:CLIENT_TIMEOUT": 1,
+        "200:PROTOCOL_RECEIVED": 6
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 1,
+      "elapsedSeconds": {
+        "median": 11.15,
+        "maximum": 33.66
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "tasks": 352,
+      "httpCalls": 432,
+      "status": {
+        "failed": 48,
+        "validated": 140,
+        "plan_validated": 7,
+        "reader_validated": 97,
+        "frames_validated": 5,
+        "qa_validated": 5,
+        "qa_plan_validated": 4,
+        "context_validated": 12,
+        "comment_cluster_validated": 14,
+        "comment_readings_validated": 4,
+        "perspectives_validated": 16
+      },
+      "reportedTokens": {
+        "input": 942684,
+        "output": 251396,
+        "thinking": 542429,
+        "outputCombinedNotSeparatelyReported": 28658
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 143,
+        "503:HTTP_503": 10,
+        "503:provider_failed": 2
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 12,
+      "elapsedSeconds": {
+        "median": 5.95,
+        "maximum": 50.73
+      }
+    },
+    "gemini-3.6-flash": {
+      "tasks": 4,
+      "httpCalls": 8,
+      "status": {
+        "failed": 4
+      },
+      "reportedTokens": {},
+      "recordedAttemptStatuses": {
+        "503:HTTP_503": 1,
+        "503:provider_failed": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 2,
+      "elapsedSeconds": {
+        "median": 18.05,
+        "maximum": 61.41
+      }
+    },
+    "gemini-3.8-flash": {
+      "tasks": 7,
+      "httpCalls": 14,
+      "status": {
+        "failed": 7
+      },
+      "reportedTokens": {},
+      "recordedAttemptStatuses": {
+        "0:CLIENT_TIMEOUT": 1,
+        "503:provider_failed": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 2,
+      "elapsedSeconds": {
+        "median": 3.18,
+        "maximum": 33.51
+      }
+    },
+    "gemma-4-26b-a4b-it": {
+      "tasks": 6,
+      "httpCalls": 10,
+      "status": {
+        "failed": 5,
+        "validated": 1
+      },
+      "reportedTokens": {
+        "input": 2180,
+        "output": 391
+      },
+      "recordedAttemptStatuses": {
+        "0:CLIENT_TIMEOUT": 1,
+        "503:provider_failed": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 2,
+      "elapsedSeconds": {
+        "median": 5.24,
+        "maximum": 31.52
+      }
+    },
+    "gemma-4-31b-it": {
+      "tasks": 4,
+      "httpCalls": 8,
+      "status": {
+        "failed": 4
+      },
+      "reportedTokens": {},
+      "recordedAttemptStatuses": {
+        "503:HTTP_503": 1,
+        "0:CLIENT_TIMEOUT": 1
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 2,
+      "elapsedSeconds": {
+        "median": 13.46,
+        "maximum": 31.57
+      }
+    }
+  },
+  "byNativeContract": {
+    "production-reader": {
+      "tasks": 16,
+      "httpCalls": 16,
+      "status": {
+        "reader_validated": 15,
+        "failed": 1
+      },
+      "reportedTokens": {
+        "input": 69456,
+        "output": 20480
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 16
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 0,
+      "elapsedSeconds": {
+        "median": 3.82,
+        "maximum": 6.33
+      }
+    },
+    "production-narrative": {
+      "tasks": 29,
+      "httpCalls": 43,
+      "status": {
+        "failed": 6,
+        "validated": 23
+      },
+      "reportedTokens": {
+        "input": 69742,
+        "outputCombinedNotSeparatelyReported": 28658,
+        "output": 17393,
+        "thinking": 60169
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 20,
+        "503:HTTP_503": 2
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 2,
+      "elapsedSeconds": {
+        "median": 10.19,
+        "maximum": 32.59
+      }
+    },
+    "production-perspectives": {
+      "tasks": 20,
+      "httpCalls": 36,
+      "status": {
+        "failed": 4,
+        "perspectives_validated": 16
+      },
+      "reportedTokens": {
+        "input": 72072,
+        "output": 15878
+      },
+      "recordedAttemptStatuses": {
+        "200:PROTOCOL_RECEIVED": 36
+      },
+      "recordedAttemptsWithoutAnyTokenCounts": 0,
+      "elapsedSeconds": {
+        "median": 4.02,
+        "maximum": 24.5
+      }
+    }
+  },
+  "inProgress": [],
+  "additionalHttpCallsNotInMainLedger": {
+    "productionBaselineExisting": 1,
+    "interactionsResearch2": 3
+  },
+  "notes": [
+    "Reported usage is a lower bound where failures or older intermediate responses omit usage. Missing values are not proved zero cost.",
+    "Attempts are available only for later batches; their status histogram is not the entire study HTTP success rate.",
+    "Contract validation is not semantic quality approval; tasks mix different inputs and experimental contracts.",
+    "No research-3 calls were made; its billing tier is unconfirmed.",
+    "Later native-contract batches include evolving code and schemas. Their totals are not a fixed-version service benchmark."
+  ],
+  "localRegression": {
+    "tests": 204,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 196,
+    "suites": 57,
+    "bootJar": "passed"
+  },
+  "researchPeriodKst": {
+    "start": "2026-12-03T01:34:00+09:00",
+    "targetEnd": "2026-12-03T06:34:00+09:00",
+    "completedAt": "2026-12-03T06:32:28+09:00"
+  },
+  "totalHttpAttemptsIncludingSeparateProbes": 489
+}

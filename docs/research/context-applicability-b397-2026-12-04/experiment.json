@@ -1,0 +1,226 @@
+{
+  "experiment": "B397",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "change": "Opt-in applicability enum same_subject/comparison/unclear with explicit definitions. Existing source ID/quote/direction validation retained. No user guidance or automatic approval.",
+    "cases": {
+      "library": {
+        "baseline": "r2-b395-batch-31",
+        "needed": [
+          "p1→p4 same_subject",
+          "p3→p7 same_subject",
+          "p2 no links"
+        ],
+        "crossSubject": "p1→p8, if returned, comparison or unclear; not same_subject"
+      },
+      "nps": {
+        "baseline": "r2-b394-retrieved",
+        "needed": [
+          "112→113 same_subject",
+          "112→114 same_subject"
+        ],
+        "crossSubject": "112→128, if returned, comparison or unclear; not same_subject"
+      },
+      "archive": {
+        "baseline": "r2-b396-batch-35",
+        "needed": [
+          "6→7 same_subject",
+          "8/13 no links"
+        ]
+      }
+    },
+    "limitations": [
+      "one task/case with different requested models across cases",
+      "before/after not randomized paired repeated experiment",
+      "schema and instructions both changed",
+      "no links may mean missed context, not precision success",
+      "source relation classification model-produced and unverified"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b397-library",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "daf265a6613ee367fb218af2d61fb93caaf06f17f33394f0340b10663656a7a8",
+      "promptSha256": "c4cf4512a4341741f0eb945d9a483e14aa9d0e982281b3c656a9ace736313613",
+      "requestSha256": "b059eb3fba4064fd25bca6151caec4a3316b89687340ad3a6964629fcc3b1f90",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354660147,
+      "finishedAt": 1796354669135,
+      "elapsedMs": 8988,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b397-nps",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "3c8d2d78b072b5a7a829cdb58421b21d72acba43f8dc45e65cf0dec16a1f657b",
+      "promptSha256": "c4cf4512a4341741f0eb945d9a483e14aa9d0e982281b3c656a9ace736313613",
+      "requestSha256": "c001f72c101dc6e959757bdb15763d812f88b92303e65037ebe6566c78d69b8a",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354685161,
+      "finishedAt": 1796354696269,
+      "elapsedMs": 11108,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 11,
+      "sourceCharacters": 4480,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b397-archive",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "a3607addf1c5b675416b9f3f372c015d56d15d2afac9922f8516390efc9b177b",
+      "promptSha256": "c4cf4512a4341741f0eb945d9a483e14aa9d0e982281b3c656a9ace736313613",
+      "requestSha256": "84014132322b3a28d8cdba3e946ea53eb803b35ba622191123f6ea0ef28d9ed5",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354712291,
+      "finishedAt": 1796354723898,
+      "elapsedMs": 11607,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b397-library",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8550,
+      "inputTokens": 1260,
+      "outputTokens": 81,
+      "thinkingTokens": 1846,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b397-nps",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11037,
+      "inputTokens": 1927,
+      "outputTokens": 60,
+      "thinkingTokens": 3003,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b397-archive",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11535,
+      "inputTokens": 1580,
+      "outputTokens": 83,
+      "thinkingTokens": 2881,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "links": {
+    "library": [
+      {
+        "left": "p1",
+        "right": "p4",
+        "kind": "condition",
+        "applicability": "same_subject",
+        "classificationBasis": "model_interpretation_not_verified"
+      },
+      {
+        "left": "p1",
+        "right": "p8",
+        "kind": "contrast",
+        "applicability": "comparison",
+        "classificationBasis": "model_interpretation_not_verified"
+      },
+      {
+        "left": "p3",
+        "right": "p7",
+        "kind": "condition",
+        "applicability": "same_subject",
+        "classificationBasis": "model_interpretation_not_verified"
+      }
+    ],
+    "nps": [
+      {
+        "left": "nps-112",
+        "right": "nps-113",
+        "kind": "condition",
+        "applicability": "same_subject",
+        "classificationBasis": "model_interpretation_not_verified"
+      },
+      {
+        "left": "nps-112",
+        "right": "nps-114",
+        "kind": "scope",
+        "applicability": "same_subject",
+        "classificationBasis": "model_interpretation_not_verified"
+      }
+    ],
+    "archive": []
+  },
+  "requestVerification": "Source contents and selected anchors identical to corresponding baseline; thinking level unchanged. Instructions and response schema changed together.",
+  "findings": [
+    "도서관3.1:필수p1→p4,p3→p7same_subject유지,p2빈연결. 별도분관p1→p8은contrast/comparison으로구별됐다. 과거scope만으로현재대상의예외처럼보일수있던문제를이번출력에서는분리했다.",
+    "NPS3.5:112→113condition/same_subject,112→114scope/same_subject를발견했고별도LongsPeak128연결은없었다. 이전같은11원문입력에서는114누락/128추가였지만단회비교이므로개입의인과효과나안정성은미입증.",
+    "GitHub3.5:연결0으로6→7보관해제조건누락그대로. 음성두항목은유지됐다. applicability를추가해도관계발견누락을자동해결하지못한다.",
+    "모든출력표시는model_interpretation_not_verified. 원문일치와라벨이의미적으로옳다는판정은다르며서버는이를진위확인이나사용자오해판정으로승격하지않는다.",
+    "옵션기본false. 연구코드에유지하되운영API/화면통합없음. 무료existing사용,계정·503·모델설정·원문분석단계보존."
+  ],
+  "validation": "backend regression132:396tests,388passed,8skipped,0fail/errors;bootJar success",
+  "next": "적용대상분류의새사례오분류와미검출을확인한다. 특히연결없음이그럴듯해도내용누락을가리는지검토하고,생성해설의조건보존및의견분석으로검토범위를다시연결한다."
+}

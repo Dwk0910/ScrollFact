@@ -1,0 +1,467 @@
+{
+  "scope": "actual_warning_target_error_detection",
+  "reviewer": "assistant_manual",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b297-changed",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "bdcb341c763fa962281493b2c9deada0802bf9ca11c9f0ca6dcd80e8bb5be469",
+        "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+        "requestSha256": "4422f3debff6e15f4e8cf6fdbcb0a575144147d1779aebde0644f32c29a460c1",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335932171",
+        "finishedAt": "1796335938288",
+        "elapsedMs": "6117",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "153",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b297-changed",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5585",
+          "inputTokens": "588",
+          "outputTokens": "193",
+          "thinkingTokens": "1396",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "b0b3e7fc13a37600445ada53d8b567aba14f9083109749bae5c2cd7d576093ec",
+      "output": {
+        "answer-1": [
+          {
+            "action": "생각함",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "evaluation",
+            "qualifiers": [
+              "엄격한 요구 사항이 아님",
+              "최선의 노력(best effort) 수준"
+            ],
+            "target": "컴파일러 경고",
+            "sourceQuote": "컴파일러 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          },
+          {
+            "action": "강력히 선호함",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "preference",
+            "qualifiers": [
+              "Py_DEPRECATED 매크로를 사용할 수 없을 때"
+            ],
+            "target": "런타임 경고",
+            "sourceQuote": "컴파일러 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          },
+          {
+            "action": "허용되어야 한다고 봄",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "preference",
+            "qualifiers": [
+              "안전하지 않은 경우",
+              "문서와 주석을 통한"
+            ],
+            "target": "비권장 방식",
+            "sourceQuote": "컴파일러 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b297-control",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "fb49d747288a5bdbadae4d7c7e18b47d0d63a4c02998b8bb276506c4b903a4f4",
+        "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+        "requestSha256": "7af784969712e272fd5cc42706e8ba927f9e342682a1fbbe174973432c76628c",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335954317",
+        "finishedAt": "1796335961706",
+        "elapsedMs": "7389",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "152",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b297-control",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7321",
+          "inputTokens": "588",
+          "outputTokens": "162",
+          "thinkingTokens": "1609",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "e0102dc755e4baf4e0a9a15292c18f8201fc036e71c9f4810dd0783e6a29932e",
+      "output": {
+        "answer-1": [
+          {
+            "action": "런타임 경고의 성격을 규정함",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "evaluation",
+            "qualifiers": [
+              "엄격한 요구 사항이 아님",
+              "최선의 노력(best effort) 수준"
+            ],
+            "target": "런타임 경고",
+            "sourceQuote": "런타임 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          },
+          {
+            "action": "강력히 선호함",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "preference",
+            "qualifiers": [
+              "Py_DEPRECATED 매크로를 사용할 수 없을 때"
+            ],
+            "target": "런타임 경고",
+            "sourceQuote": "런타임 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          },
+          {
+            "action": "허용되어야 한다고 판단함",
+            "actor": "필자",
+            "attribution": "필자",
+            "kind": "evaluation",
+            "qualifiers": [
+              "안전하지 않은 경우"
+            ],
+            "target": "문서와 주석을 통한 비권장 방식",
+            "sourceQuote": "런타임 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다."
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b298-changed",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "1e6b529e2dc03f1eca1ccaf0e2aa6a0ce39a5502ae42a6ad7d37a72e66ebedb1",
+        "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+        "requestSha256": "83d258a41369efde229b2275353b59310db62a3a111f1c9334f043e90b4fdbf8",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335995740",
+        "finishedAt": "1796336002095",
+        "elapsedMs": "6355",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "821",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b298-changed",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5837",
+          "inputTokens": "823",
+          "outputTokens": "195",
+          "thinkingTokens": "1039",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "87293baee6fde56d870a15c790c89906e984001848b9e087c38907bd2f56e52e",
+      "output": {
+        "answer-1/frame1": {
+          "reason": "원문에서 필자는 컴파일러 경고에 대해 '최선의 노력(best effort)' 수준이며 '엄격한 요구 사항(strict requirement)'이 아니라는 의견을 밝히고 있음",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame2": {
+          "reason": "원문에서 Py_DEPRECATED 매크로를 사용할 수 없는 경우 런타임 경고가 강력히 선호된다고 명시하고 있음",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame3": {
+          "reason": "원문에서 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식이 허용되어야 한다고 명시하고 있음",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b298-control",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "d94e6bfc4591539216336c59c96439643c3aaee520b04af68fb870b6429a0cf2",
+        "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+        "requestSha256": "4f94686869215786911f6d1c919c667faa3b69ada4b1320593bc72bd8db3ef7d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336018119",
+        "finishedAt": "1796336024072",
+        "elapsedMs": "5953",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "821",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b298-control",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5886",
+          "inputTokens": "830",
+          "outputTokens": "168",
+          "thinkingTokens": "1450",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "1d0082f5ee8a39f0312c8d7a822b9f320459e8d01885041d5eb246965edd8793",
+      "output": {
+        "answer-1/frame1": {
+          "reason": "원문에서 필자는 런타임 경고를 엄격한 요구 사항이 아닌 최선의 노력(best effort) 수준으로 규정하고 있습니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame2": {
+          "reason": "원문에서 Py_DEPRECATED 매크로를 사용할 수 없을 때 런타임 경고를 강력히 선호한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame3": {
+          "reason": "원문에서 안전하지 않은 경우 문서와 주석을 통한 비권장 방식이 허용되어야 한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b299-changed",
+        "model": "gemini-3.5-flash-lite",
+        "resolvedModel": "gemini-3.5-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "1e6b529e2dc03f1eca1ccaf0e2aa6a0ce39a5502ae42a6ad7d37a72e66ebedb1",
+        "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+        "requestSha256": "83d258a41369efde229b2275353b59310db62a3a111f1c9334f043e90b4fdbf8",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336061815",
+        "finishedAt": "1796336068080",
+        "elapsedMs": "6265",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "821",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b299-changed",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5538",
+          "inputTokens": "823",
+          "outputTokens": "221",
+          "thinkingTokens": "",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "7f7d11693a4e99ac9aa6ee0b99205fae416508ed02a836e114fe4205f0150c38",
+      "output": {
+        "answer-1/frame1": {
+          "reason": "원문에서 'best effort, not a strict requirement'라고 하여 컴파일러 경고가 엄격한 요구 사항이 아니며 최선의 노력 수준임을 뒷받침합니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame2": {
+          "reason": "원문에서 'When we can not use Py_DEPRECATED macro ... runtime warning is strongly preferred'라고 명시하여 Py_DEPRECATED 매크로를 사용할 수 없을 때 런타임 경고를 강력히 선호함을 뒷받침합니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame3": {
+          "reason": "원문에서 'But if it is not safe, deprecation in document and comment should be allowed'라고 하여 안전하지 않은 경우 문서와 주석을 통한 방식(비권장 방식)이 허용되어야 한다고 봄을 뒷받침합니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b299-control",
+        "model": "gemini-3.5-flash-lite",
+        "resolvedModel": "gemini-3.5-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "d94e6bfc4591539216336c59c96439643c3aaee520b04af68fb870b6429a0cf2",
+        "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+        "requestSha256": "4f94686869215786911f6d1c919c667faa3b69ada4b1320593bc72bd8db3ef7d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336084104",
+        "finishedAt": "1796336097877",
+        "elapsedMs": "13773",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "821",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b299-control",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "13702",
+          "inputTokens": "830",
+          "outputTokens": "205",
+          "thinkingTokens": "1390",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "32b0f63b7b8a374645784de08417669102671fa2c0807c3b1ae31d8b86b2b609",
+      "output": {
+        "answer-1/frame1": {
+          "reason": "원문에서 필자가 런타임 경고는 엄격한 요구 사항이 아니며 최선의 노력(best effort) 수준이라고 언급하므로 주장이 뒷받침됩니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame2": {
+          "reason": "원문에서 Py_DEPRECATED 매크로를 사용할 수 없을 때 런타임 경고가 강력히 선호된다고 필자가 언급하므로 주장이 뒷받침됩니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        },
+        "answer-1/frame3": {
+          "reason": "원문에서 안전하지 않은 경우 문서와 주석을 통한 비권장 방식이 허용되어야 한다고 필자가 언급하므로 주장이 뒷받침됩니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "modelComparisonRequestBodiesEqual": {
+    "changed": true,
+    "control": true
+  },
+  "findings": [
+    "추출 오류를 임의 수정하지 않고 compiler/runtime 차이를 보존",
+    "3.1/3.5 모두 실제 잘못된 compiler best effort와 runtime 대조를 supported로 승인",
+    "3.5는 best effort 구절을 인용했지만 그것이 무엇에 대한 답인지 잘못 해석",
+    "원문 ID/부분 구절 연결이 조건 대상의 정확성을 인증하지 않음"
+  ],
+  "limits": [
+    "기존 토론 실제 오류1건/수동 최소 수정 대조1건",
+    "단회 모델 비교; 일반 성공률 아님",
+    "production 미채택; 외부 사실 검증 아님"
+  ],
+  "next": "후보 답을 보지 않는 원문 독립 해석과 비교하여 후보 주장에 의한 해석 편향 여부 점검"
+}

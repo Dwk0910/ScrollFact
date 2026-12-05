@@ -1,0 +1,72 @@
+[
+  {
+    "label": "TS 타입 강제 기능을 위해 규칙 유지 및 React 19 이상에서의 런타임 제안 금지",
+    "entries": [
+      {
+        "blockId": "comment-1",
+        "quote": "It shouldn’t be removed ever - it also enforces TS types.\r\n\r\nHowever, it shouldn’t allow or suggest/push runtime propTypes if the react version is 19+.",
+        "reason": "해당 규칙은 TS 타입도 강제하기 때문이다"
+      }
+    ]
+  },
+  {
+    "label": "React 15 이상이며 TS 미사용 시 규칙 자동 비활성화 제안",
+    "entries": [
+      {
+        "blockId": "comment-2",
+        "quote": "maybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false",
+        "reason": "신규 프로젝트에서 eslint 실행 시 불필요하게 propTypes 추가를 유도하기 때문이다"
+      }
+    ]
+  },
+  {
+    "label": "기존 프로젝트에서의 propTypes 작동을 이유로 조건부 비활성화 제안에 반대",
+    "entries": [
+      {
+        "blockId": "comment-3",
+        "quote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense.",
+        "reason": "React 15~18 버전에서는 non-TS propTypes가 정상적으로 작동하기 때문이다"
+      }
+    ]
+  },
+  {
+    "label": "Deprecated된 기능을 권장 설정(recommended)에 포함하는 것에 반대",
+    "entries": [
+      {
+        "blockId": "comment-4",
+        "quote": "on [the official react blogpost](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#removed-proptypes-and-defaultprops) they literaly say:\r\n> PropTypes were **deprecated** in [April 2017 (v15.5.0)](https://legacy.reactjs.org/blog/2017/04/07/react-v15.5.0.html#new-deprecation-warnings).\r\n\r\ni dont think **deprecated** functionality should be in the **recommended** ruleset. Since it encourages users to add depricated functionality to their project. (even though it still works, and will be silently ignored in the next version of react)",
+        "reason": "사용자에게 deprecated된 기능을 프로젝트에 추가하도록 장려하기 때문이다"
+      },
+      {
+        "blockId": "comment-6",
+        "quote": "also for people that are not using typescript?\r\ni really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+        "reason": "React 19에서 제거될 기능이기 때문이다"
+      },
+      {
+        "blockId": "comment-7",
+        "quote": "> such that it’s been 7 years and it’s still not removed\r\n\r\nThe React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\nI'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs",
+        "reason": "React의 발전과 진화에 역행하는 일이며 신규 프로젝트에 불필요한 코드를 추가하게 만들기 때문이다"
+      }
+    ]
+  },
+  {
+    "label": "7년이 지난 후에도 사용 가치가 있으므로 규칙 유지 및 추천",
+    "entries": [
+      {
+        "blockId": "comment-5",
+        "quote": "Something that adds a lot of value, such that it’s been 7 years and it’s still not removed, is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.",
+        "reason": "7년이 지난 후에도 여전히 사용 가치가 있기 때문이다"
+      }
+    ]
+  },
+  {
+    "label": "React 19 이상에서의 자동 비활성화 검토 및 권장 설정보다 외부 설정 사용 권장",
+    "entries": [
+      {
+        "blockId": "comment-8",
+        "quote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+        "reason": "해당 규칙이 propTypes 외에도 다른 기능을 검사하기 때문이다"
+      }
+    ]
+  }
+]

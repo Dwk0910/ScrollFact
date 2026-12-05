@@ -1,0 +1,8 @@
+﻿criterion,definition,sourceId,verdict,reviewer,outputPointers,note,assembledSha256
+opt_in,Edition 전환은 선택적이며 하위 호환성 위험을 관리하는 장치임,section-8,preserved,assistant_manual,/readingUnits/1/paragraphs/0/text,선택 적용 메커니즘을 유지함.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+capture_condition,use<..>가 없을 때의 기본 캡처 규칙 변경,section-11,lost_or_changed,assistant_manual,/readingUnits/1/paragraphs/1/text,use<..>가 없을 때라는 조건이 여전히 빠짐.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+migration_limit,cargo fix는 의미 보존을 위한 보수적 변환이며 추천 방식은 아님,section-42,preserved,assistant_manual,/readingUnits/2/paragraphs/1/text,보수적 의미 보존이며 권장이 아니라는 한계와 선택 대안을 설명함.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+async_borrow,기존 closure+async block의 캡처 빌림 한계와 async closure의 차이,section-46,preserved,assistant_manual,/readingUnits/3/paragraphs/1/text,클로저 캡처 값을 내부 future가 빌릴 수 없던 차이를 구체적으로 설명함.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+diagnostic_scope,진단 메시지 추천을 제어하는 속성의 범위,section-52,preserved,assistant_manual,/readingUnits/4/paragraphs/0/text,지정한 trait 구현의 진단 메시지 추천 범위를 유지함.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+tuple_range,튜플 길이1~12 범위와 기존 쌍 지원의 확장,section-60,preserved,assistant_manual,/readingUnits/5/paragraphs/0/text,단일 항목부터12개까지의 범위가 유지됨.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44
+home_timing,현재 동작 수정과 이후 릴리스의 deprecated 해제 시점 구분,section-64,lost_or_changed,assistant_manual,/readingUnits/6/paragraphs/0/text | /readingUnits/6/paragraphs/1/text,현재수정과향후해제는구분하나 원문의 이후릴리스를 다음릴리스로 좁혀 시점을 과도하게 구체화함.,ebe5de88f702ee974aab831d6f95dda093d27220d0465bd88e9eb8f97c732d44

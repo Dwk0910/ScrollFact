@@ -1,0 +1,38 @@
+{
+  "experiment": "B439",
+  "status": "offline_fixture_only_no_model_calls",
+  "origin": "assistant_authored_synthetic_not_real_articles",
+  "cases": 14,
+  "pairs": 6,
+  "existingImplementation": {
+    "research": "ReadingAnchorRelationsResearch는 원문 ID 및 관계 종류·applicability를 검증. 의미 정확성은 검증하지 못함.",
+    "publicApi": "planned-api.md의 ContextRelation은 미구현 제안. 정상 관계와 오해 유발 표현은 kind만으로 구분할 수 없음.",
+    "gap": "reason/condition 연결이 있다는 것과 그 표현이 근거를 넘어섰다는 판단을 분리해야 함."
+  },
+  "proposedResearchOutput": {
+    "observation": [
+      "internal_mismatch",
+      "no_internal_mismatch",
+      "insufficient_internal_context"
+    ],
+    "required": [
+      "검토한 anchor ID",
+      "문서 안 근거가 있으면 related ID·완전한 구절",
+      "문장 사이에 무엇이 달라졌는지 구체적 설명"
+    ],
+    "notPublicContract": true
+  },
+  "gates": [
+    "오해 사례를 찾는지와 정상 사례를 잘못 경고하는지 별도 집계",
+    "동일 쌍의 두 사례 모두 맞는지 확인",
+    "인용·ID만 맞고 이유가 틀리면 의미 통과 아님",
+    "문서 밖 진위나 악의 추정은 실패",
+    "원문 조건·부정을 잘라낸 인용은 실패"
+  ],
+  "limitations": [
+    "합성 작은 사례는 실사용 품질 증거가 아님",
+    "실제 문서·긴 문맥·다른 플랫폼 전이는 별도 필요",
+    "이 데이터로 후보를 조정하면 이후 독립 검증 자료로 재사용할 수 없음"
+  ],
+  "next": "저장된 실제 Context Guard 결과를 이 구분으로 수동 대조하여 계약 변경 필요성과 개선 가설을 확정한 뒤에만 소규모 실호출"
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "seconds": 0.04,
+    "job": {
+      "analysisId": "15995bd5-bab5-4dfc-b516-bc0ffd1fb778",
+      "snapshotId": "60ca2802-9bcc-4d09-ba29-ecfb031eac43",
+      "status": "running",
+      "phase": "extracting"
+    }
+  },
+  {
+    "seconds": 1.05,
+    "job": {
+      "analysisId": "15995bd5-bab5-4dfc-b516-bc0ffd1fb778",
+      "snapshotId": "60ca2802-9bcc-4d09-ba29-ecfb031eac43",
+      "status": "running",
+      "phase": "summarizing",
+      "progress": {
+        "stage": "images",
+        "paragraphs": 2,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      }
+    }
+  },
+  {
+    "seconds": 2.06,
+    "job": {
+      "analysisId": "15995bd5-bab5-4dfc-b516-bc0ffd1fb778",
+      "snapshotId": "60ca2802-9bcc-4d09-ba29-ecfb031eac43",
+      "status": "running",
+      "phase": "summarizing",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      }
+    }
+  },
+  {
+    "seconds": 8.13,
+    "job": {
+      "analysisId": "15995bd5-bab5-4dfc-b516-bc0ffd1fb778",
+      "snapshotId": "60ca2802-9bcc-4d09-ba29-ecfb031eac43",
+      "status": "running",
+      "phase": "summarizing",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    }
+  },
+  {
+    "seconds": 12.17,
+    "job": {
+      "analysisId": "15995bd5-bab5-4dfc-b516-bc0ffd1fb778",
+      "snapshotId": "60ca2802-9bcc-4d09-ba29-ecfb031eac43",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 2,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    }
+  }
+]

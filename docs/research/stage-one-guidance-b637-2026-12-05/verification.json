@@ -1,0 +1,36 @@
+{
+  "experiment": "B637",
+  "change": "original 구절 단계 reason을 미검증/관점 상태 안내로 고정. 별도 본문해설/댓글이유조건 생성은 유지. source wire에서 reason 제거",
+  "replay": [
+    {
+      "label": "r2-b635-source-inspection",
+      "checks": 11,
+      "sourceQuotesStatusesEvidenceUnchanged": true
+    },
+    {
+      "label": "r2-b636-base",
+      "checks": 11,
+      "sourceQuotesStatusesEvidenceUnchanged": true
+    },
+    {
+      "label": "r2-b636-candidate",
+      "checks": 11,
+      "sourceQuotesStatusesEvidenceUnchanged": true
+    }
+  ],
+  "tests": {
+    "tests": 520,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "liveApiCalls": 0,
+  "limits": [
+    "오프라인복원은모델의새스키마실호출성공검증이아님",
+    "기존오분류는고치지않음",
+    "맞춤분류이유설명이줄어드는제품상한계",
+    "원문복사나고정안내로전체해설품질목표를대체하지않음"
+  ],
+  "serverRestarted": false
+}

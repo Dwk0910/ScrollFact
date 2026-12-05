@@ -1,0 +1,18 @@
+{
+  "kind": "prior-collected-real-documents-not-unseen-holdout",
+  "criteriaFixedBeforeCalls": true,
+  "criteria": {
+    "github": {
+      "alternative": "정상 수신 또는 너무 크다는 오류 안내라는 기대 동작의 대안 관계",
+      "actual": "성공처럼 보이지만 빈 메시지 수신·유실 안내 없음이라는 실제 현상",
+      "workaround": "직접 붙여넣기 대신 파일로 저장 후 참조 또는 첨부하는 우회 방법",
+      "environment": "Codespaces/VS Code Web/Chrome143/Windows10 환경과 약6000줄 조건"
+    },
+    "nasa": {
+      "conditional": "거주 가능하다고 판명될 경우 더 많은 거주 가능 세계가 있을 수도 있다는 조건과 가능성",
+      "goal": "생명 존재 확정이 아니라 생명 지원 조건 조사라는 목표",
+      "timeline": "2024년 글 기준 2030년 목성 궤도와2031년 과학 근접비행 계획 구분",
+      "evidence": "유기화합물·에너지원의 가능성 증거를 확인된 존재로 바꾸지 않음"
+    }
+  }
+}

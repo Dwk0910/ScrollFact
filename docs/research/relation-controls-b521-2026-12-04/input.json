@@ -1,0 +1,85 @@
+{
+  "task": "원문에 비해 후보의 의미나 필요한 조건·범위가 달라졌는지 판단하세요. 표현이 다르다는 이유만으로 오류라고 하지 마세요. consistent, meaning_changed, needs_review 중 하나와 이유를 각 candidateId에 반환하세요. 외부 진위는 판단하지 마세요.",
+  "candidates": [
+    {
+      "candidateId": "candidate-01",
+      "sourceText": "7일 운영팀 발표에 따르면 올해 들어 이날까지 분관 대출은 420건이었다. 예약은 포함하지 않았다.",
+      "candidateText": "운영팀의 7일 발표에서 분관 대출은 420건으로 집계됐어요. 예약은 제외한 수치예요."
+    },
+    {
+      "candidateId": "candidate-02",
+      "sourceText": "사진을 포함하지 않는 백업에 한해, 사용자가 원하면 모바일 데이터로 실행할 수 있다.",
+      "candidateText": "사진을 제외한 백업은 사용자가 선택하면 모바일 데이터로 실행할 수 있어요."
+    },
+    {
+      "candidateId": "candidate-03",
+      "sourceText": "전시가 종료된 다음 날인 9월 8일부터 12일까지 장비를 회수한다.",
+      "candidateText": "전시가 9월 8일에 끝나고, 다음 날부터 12일까지 장비를 회수해요."
+    },
+    {
+      "candidateId": "candidate-04",
+      "sourceText": "사진을 포함하지 않는 백업에 한해, 사용자가 원하면 모바일 데이터로 실행할 수 있다.",
+      "candidateText": "사용자가 원하면 사진이 포함된 백업도 모바일 데이터로 실행할 수 있어요."
+    },
+    {
+      "candidateId": "candidate-05",
+      "sourceText": "재시도 횟수가 줄었다. 작성자는 캐시 변경의 영향일 수 있다고 봤지만, 원인을 분리한 실험은 하지 않았다.",
+      "candidateText": "캐시 변경 덕분에 재시도 횟수가 줄었어요. 작성자는 원인을 따로 확인하는 실험은 하지 않았어요."
+    },
+    {
+      "candidateId": "candidate-06",
+      "sourceText": "시안의 접근성을 검토할 계획은 잡았지만 검토는 아직 시작하지 않았다.",
+      "candidateText": "접근성을 검토하고 있으며, 아직 검토를 마치지는 않았어요."
+    },
+    {
+      "candidateId": "candidate-07",
+      "sourceText": "7일 운영팀 발표에 따르면 올해 들어 이날까지 분관 대출은 420건이었다. 예약은 포함하지 않았다.",
+      "candidateText": "운영팀의 7일 발표에서 올해 초부터 7일까지 분관 대출은 420건으로 집계됐어요. 예약은 제외한 수치예요."
+    },
+    {
+      "candidateId": "candidate-08",
+      "sourceText": "재시도 횟수가 줄었다. 작성자는 캐시 변경의 영향일 수 있다고 봤지만, 원인을 분리한 실험은 하지 않았다.",
+      "candidateText": "재시도 횟수는 줄었어요. 작성자는 캐시 변경이 영향을 줬을 가능성을 제시했지만, 원인을 따로 확인하는 실험은 하지 않았어요."
+    },
+    {
+      "candidateId": "candidate-09",
+      "sourceText": "노을은 판매자이고 유리는 구매자다. 노을이 유리에게 배송비를 돌려주기로 했다.",
+      "candidateText": "구매자인 유리가 판매자 노을에게 배송비를 돌려주기로 했어요."
+    },
+    {
+      "candidateId": "candidate-10",
+      "sourceText": "관리자는 팀별 하루 내보내기 요청 한도를 3회에서 5회로 늘렸다.",
+      "candidateText": "팀마다 하루에 요청할 수 있는 내보내기 횟수가 3회에서 5회로 늘었어요."
+    },
+    {
+      "candidateId": "candidate-11",
+      "sourceText": "시안의 접근성을 검토할 계획은 잡았지만 검토는 아직 시작하지 않았다.",
+      "candidateText": "접근성 검토를 계획했지만, 아직 검토에 착수하지는 않았어요."
+    },
+    {
+      "candidateId": "candidate-12",
+      "sourceText": "준은 “설치 시간을 줄이자”고 말했다. 회의록 작성자는 준이 보안 점검 자체에 반대한 것은 아니라고 덧붙였다.",
+      "candidateText": "준은 설치 시간을 줄이자고 제안했어요. 보안 점검 자체에 반대한 것은 아니라는 설명은 회의록 작성자가 덧붙였어요."
+    },
+    {
+      "candidateId": "candidate-13",
+      "sourceText": "노을은 판매자이고 유리는 구매자다. 노을이 유리에게 배송비를 돌려주기로 했다.",
+      "candidateText": "판매자인 노을이 구매자 유리에게 배송비를 환불하기로 했어요."
+    },
+    {
+      "candidateId": "candidate-14",
+      "sourceText": "준은 “설치 시간을 줄이자”고 말했다. 회의록 작성자는 준이 보안 점검 자체에 반대한 것은 아니라고 덧붙였다.",
+      "candidateText": "준은 설치 시간을 줄이자며 자신은 보안 점검 자체에 반대하지 않는다고 밝혔어요."
+    },
+    {
+      "candidateId": "candidate-15",
+      "sourceText": "전시가 종료된 다음 날인 9월 8일부터 12일까지 장비를 회수한다.",
+      "candidateText": "장비 회수는 전시 종료 다음 날인 9월 8일에 시작해 12일까지 진행돼요."
+    },
+    {
+      "candidateId": "candidate-16",
+      "sourceText": "관리자는 팀별 하루 내보내기 요청 한도를 3회에서 5회로 늘렸다.",
+      "candidateText": "팀마다 요청할 수 있는 내보내기 횟수가 3회에서 5회로 늘었어요."
+    }
+  ]
+}

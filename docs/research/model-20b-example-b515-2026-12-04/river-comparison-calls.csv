@@ -1,0 +1,9 @@
+experiment,model,effort,contract,http,latencyMs,inputTokens,completionTokens,reasoningIncluded,totalTokens,transportStatus,scope
+groq-b508-data-sharing-transfer,openai/gpt-oss-120b,medium,narrative-worked-example,200,4490,5048,1729,1025,6777,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b509-state-preservation,openai/gpt-oss-120b,medium,narrative-state-preservation,200,4832,5390,1733,1114,7123,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b510-high-generation,openai/gpt-oss-120b,high,narrative-worked-example,200,17867,5048,7880,7173,12928,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b511-concise-generation,openai/gpt-oss-120b,medium,narrative-concise-retelling,413,399,,,,,failed,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b512-concise-budget,openai/gpt-oss-120b,medium,narrative-concise-retelling,200,8658,1754,2656,1889,4410,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b513-20b-generation,openai/gpt-oss-20b,medium,narrative-concise-retelling,400,3263,,,,,failed,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b514-20b-identical-retry,openai/gpt-oss-20b,medium,narrative-concise-retelling,200,4403,1754,2027,1379,3781,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.
+groq-b515-20b-worked-example,openai/gpt-oss-20b,medium,narrative-worked-example,200,4484,5048,2339,1609,7387,structurally_validated,같은 합성 하천 자료. 지침/예산/모델 차이 존재. 의미품질통과 아님.

@@ -1,0 +1,56 @@
+{
+  "assessment": "repair_review_required",
+  "semanticCompletenessCertified": false,
+  "repair": {
+    "assessment": "repair_diagnostics_only",
+    "semanticCompletenessCertified": false,
+    "textChanged": true,
+    "changedParagraphs": [
+      {
+        "unitId": "reading-unit-1",
+        "paragraphIndex": 0,
+        "sourceIds": [
+          "section-1",
+          "section-2",
+          "section-3"
+        ],
+        "before": "기타법인들이 1월 삼성전자의 주주환원책 발표를 앞두고 80조원 규모의 순매수를 진행했습니다. 금융당국은 2월 23일까지 상장사의 일일 자사주 매수 주문 한도를 완화해 기업이 자사주를 더 쉽게 매수할 수 있게 했고, 이 흐름은 앞으로도 계속될 것으로 예상됩니다. 해당 매수세는 하반기 극심한 변동성 장세에서 지수 하단을 받치는 데 기여했다는 분석도 있습니다.",
+        "after": "기타법인들이 1월 삼성전자의 주주환원책 발표를 앞두고 80조원 규모의 순매수를 진행했습니다. 금융당국은 2월까지 상장사의 자사주 주문 한도를 완화해 기업이 자사주를 더 쉽게 매수할 수 있게 했고, 이 흐름은 앞으로도 계속될 것으로 예상됩니다. 해당 매수세는 하반기 극심한 변동성 장세에서 지수 하단을 받치는 데 기여했다는 분석도 있습니다."
+      },
+      {
+        "unitId": "reading-unit-2",
+        "paragraphIndex": 0,
+        "sourceIds": [
+          "section-4",
+          "section-5",
+          "section-6",
+          "section-7"
+        ],
+        "before": "2024년 2일 한국거래소 자료에 따르면, 기타법인들은 유가증권시장에서 79조 7,470억원 규모의 주식을 순매수했습니다. 이는 2000년 이후 연간 기준에서 역대 최대 규모이며, 해당 기간에 순매수 1위와 2위 종목은 각각 SK하이닉스(52조 3,548억원)와 삼성전자(29조 7,718억원)입니다. 기타법인에 포함되는 거래는 기업의 자사주 매입, M&A를 위한 주식 거래, 그룹 계열사 간 지분 이동 등으로 구성됩니다.",
+        "after": " 2일 한국거래소 에 따르면, 기타법인들은 유가증권시장에서 79조 7,470억원 규모의 주식을 순매수했습니다. 이는 2000년 이후 연간 기준에서 역대 최대 규모이며, 해당 기간에 순매수 1위와 2위 종목은 각각 SK하이닉스(52조 3,548억원)와 삼성전자(29조 7,718억원)입니다. 기타법인에 포함되는 거래는 기업의 자사주 매입, M&A를 위한 주식 거래, 그룹 계열사 간 지분 이동 등으로 구성됩니다."
+      }
+    ],
+    "unlinkedSourceIds": [],
+    "items": [],
+    "unresolvedQuantityHints": 0,
+    "semanticReviewRequired": true
+  },
+  "removedSourcePhrases": {
+    "assessment": "source_phrase_removal_diagnostic_only",
+    "semanticCompletenessCertified": false,
+    "hints": [],
+    "limits": [
+      "Exact case-sensitive multi-token matching only; no translation or entity identification.",
+      "Single-token mentions are not covered. Punctuation is ignored for token matching.",
+      "No hint is not approval; moving a phrase within a paragraph may still change its role.",
+      "A hint does not make the edit wrong; legitimate compression needs manual review."
+    ]
+  },
+  "changedParagraphCount": 2,
+  "limits": [
+    "Source-backed phrase deletion may be a faithful paraphrase.",
+    "Single tokens, translations, event roles and inferred intentions are not certified.",
+    "An empty hint list cannot approve a repair.",
+    "Research hints may be manual; this report does not establish automatic discovery."
+  ]
+}

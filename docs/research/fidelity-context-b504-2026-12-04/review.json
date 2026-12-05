@@ -1,0 +1,25 @@
+{
+  "result": {
+    "truePositive": 2,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 1,
+    "deferred": 1
+  },
+  "keyFinding": "판매자·구매자 역할이 나온 앞 문단을 추가해도 candidate-7의 환불 방향 반전을 consistent로 판정했다.",
+  "comparison": {
+    "candidate7": "B503 consistent → B504 consistent, 둘 다 오판",
+    "candidate2": "둘 다 consistent, 정상 통과",
+    "candidate6": "meaning_changed → needs_review; 해당 후보 소유 원문은 바꾸지 않았지만 판정 변동"
+  },
+  "interpretation": "역할 문맥 추가만으로 이 사례가 해결되지 않았다. 문맥이 전혀 영향을 주지 않는다는 일반 결론이나 모델 원인 확정은 아님.",
+  "reasonReview": "candidate-7 이유는 원문의 환불할 생각만 되풀이하고 후보의 환불받을 생각과의 차이를 대조하지 않는다.",
+  "decision": "운영 자동 승인 미채택",
+  "next": "기존 관계 비교 스키마를 재사용해 sourceRelations/candidateRelations를 각각 구조화한 연구 대조. 새 프롬프트 효과는 아직 미검증.",
+  "limits": [
+    "동일사례 단회 비교",
+    "앞 문단의 여러 정보가 함께 추가됨",
+    "합성 정오쌍 배치의 단서 효과 가능",
+    "이 결과는 외부 사실 검증 아님"
+  ]
+}

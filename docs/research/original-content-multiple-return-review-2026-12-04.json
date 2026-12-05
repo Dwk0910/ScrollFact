@@ -1,0 +1,60 @@
+{
+  "experiment": "B238",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b238-react",
+      "status": "position_groups_validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "15030",
+      "caseSha256": "dde28d14f6570ea07271f9c21852541f39e471bd4ebbd4e87b839f439c1cb919"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b238-react",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "14510",
+      "inputTokens": "1679",
+      "outputTokens": "337",
+      "thinkingTokens": "2572",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "programmaticChecks": {
+    "allFourPositionsPreservedExactly": true,
+    "positionCount": 4,
+    "uniqueCommentCount": 2,
+    "targetCount": 4,
+    "sumOfPerTargetCommentCounts": 4,
+    "crossTargetCommentMembership": {
+      "comment-1": [
+        0,
+        1
+      ],
+      "comment-2": [
+        2,
+        3
+      ]
+    },
+    "notPeopleOrVotes": true
+  },
+  "findings": [
+    "외부대안수용·통합선호·두규칙제안이본문/이유/조건/참조그대로보존됨.",
+    "대상4개각각한그룹으로분리되어비교관점이빈약하다. 같은댓글의병존관점을따로떼어읽어야한다.",
+    "대상내commentGroupsDisjoint는true여도대상간댓글은중복된다. 대상별댓글수를합산하여인원으로제시하면안된다.",
+    "기존B230의다른대안수용을전제라고표현한입력한계는그대로남는다.",
+    "일부그룹제목은제안이라는양태를생략하므로kind필드를보지않으면실제규칙변경처럼읽을수있다."
+  ],
+  "decision": "누락방지구조의가능성은확인했으나실사용관점게이지나HTTP의기본읽기를교체하지않는다.",
+  "next": "현재연구그룹핑의대상분할이과한지기존고정대상/의견쌍연구와비교하고,완결된관점을보여주면서원문댓글중복과개별조건을보존하는반환형식을검증한다.",
+  "limitations": [
+    "기존B230읽기산출물재사용. 신규읽기부터전체체인재실행아님",
+    "저장된실제토론2댓글단회",
+    "운영HTTP·프론트연결아님"
+  ]
+}

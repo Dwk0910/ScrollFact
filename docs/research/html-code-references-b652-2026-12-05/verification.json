@@ -1,0 +1,23 @@
+{
+  "before": "new HTML code test failed because question mark split the code",
+  "changes": [
+    "GeminiQuoteReferences protects interiors of exact code markup ranges belonging to same source ID",
+    "out-of-bounds or text-mismatched metadata is ignored",
+    "GeminiPerspectiveReader retains context in text-only reference input so sent IDs and restoration match"
+  ],
+  "tests": {
+    "tests": 526,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10,
+    "passed": 516
+  },
+  "bootJar": "passed",
+  "apiCalls": 0,
+  "limits": [
+    "preserves source segments, does not repair generated paraphrase or operator typo",
+    "no live model comparison",
+    "existing requests and saved replies not reinterpreted",
+    "server not restarted"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "experiment": "B622",
+  "decision": "no_demonstrated_example_benefit_not_adopted",
+  "apiCalls": 2,
+  "sameInputAndSettings": true,
+  "review": {
+    "meaning": "양쪽9개사전기준의핵심정보보존. 수치·시간·날씨/비율미상·원인후보반대근거·정정·AND확대검토조건·설문·우천공개·조건부비반대·영구비동의·조사방법미정유지.",
+    "grouping": "기준선3+2원문으로2단위; 후보1+2+2원문으로3단위. 둘다관련원문묶음이있으며단위개수만으로우열판정하지않음.",
+    "readerValue": "양쪽원문을해요체로옮기는정도가크다. 원문자체가명료하므로내용발명이나불필요한추론으로차별화를만들어서는안된다. 이번출력에서예시가추가설명가치를높였다는증거없음.",
+    "style": "후보는도윤/수빈이름을반복강조하여최소굵게지침과불일치. 기준선은핵심수치대조만강조.",
+    "cost": "총보고토큰7100→7556. 1회비교이므로평균비용·지연차이로일반화하지않음."
+  },
+  "runs": [
+    {
+      "label": "r2-b622-base",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796447624614,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "26070c3cce0de1616b57395ebc4fb8f3ef10c4358a27c93f6bc6718458a6e4f6",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 5,
+      "sourceCharacters": 773,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "99480079c172a7973e58b3e1f8200c6807899873b262ec0b9b4078fbcda2af94",
+      "usage": {
+        "promptTokenCount": 3228,
+        "candidatesTokenCount": 691,
+        "totalTokenCount": 7100,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3228
+          }
+        ],
+        "thoughtsTokenCount": 3181,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 2,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 12380,
+          "inputTokens": 3228,
+          "outputTokens": 691,
+          "thinkingTokens": 3181
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796447637526,
+      "requestId": "8cfbdc9f-b4f6-4461-9040-da93922ba5ac",
+      "elapsedMs": 12912
+    },
+    {
+      "label": "r2-b622-example",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796447653542,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "26070c3cce0de1616b57395ebc4fb8f3ef10c4358a27c93f6bc6718458a6e4f6",
+      "promptSha256": "21345e8dd86d9e4f099b86f3b2e9ddcbc3c20f2cc7846bad88d1661d52bd1549",
+      "sourceCount": 5,
+      "sourceCharacters": 773,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "a55cee68ecba9301f37970c5f9870c28462a263f58bbebc870acfb5e87935f74",
+      "usage": {
+        "promptTokenCount": 3576,
+        "candidatesTokenCount": 574,
+        "totalTokenCount": 7556,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3576
+          }
+        ],
+        "thoughtsTokenCount": 3406,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10666,
+          "inputTokens": 3576,
+          "outputTokens": 574,
+          "thinkingTokens": 3406
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796447664268,
+      "requestId": "409616af-c6a2-4688-b8b5-fa411ace4098",
+      "elapsedMs": 10726
+    }
+  ],
+  "limitations": [
+    "합성글1개이며실제장문/영문조건누락해결증거아님.",
+    "완벽한의미동등성을인증한것이아니라사전핵심기준을수동대조한결과.",
+    "예시가도움없다는일반명제도입증하지않음."
+  ],
+  "next": "이번예시단독후보는운영에추가하지않음. 보존성공과실제독자효용을분리해평가할것.",
+  "productionChanged": false
+}

@@ -1,0 +1,42 @@
+{
+  "source": "https://github.com/prettier/prettier/issues/3805",
+  "scope": "Complete issue body and first three complete chronological comments only; early discussion prefix, not entire later thread",
+  "provenance": [
+    {
+      "sourceId": "section-1",
+      "author": "theseyi",
+      "url": "https://github.com/prettier/prettier/issues/3805",
+      "bodySha256": "f9242da1fe532fb3c861dbd84dfca1a5f7a4b77a3d53e4b849a993816ca2561b"
+    },
+    {
+      "sourceId": "section-2",
+      "author": "josephfrazier",
+      "url": "https://github.com/prettier/prettier/issues/3805#issuecomment-360183985",
+      "bodySha256": "b17348cc27271983e80523f50bdeab1d577b00e24c2f46e7e8b7c2394b1b1d6a"
+    },
+    {
+      "sourceId": "section-3",
+      "author": "lydell",
+      "url": "https://github.com/prettier/prettier/issues/3805#issuecomment-360195360",
+      "bodySha256": "28b90eb780fd50610cce6845ac52449c702fa66b0d57caf1edbd96414f6b0172"
+    },
+    {
+      "sourceId": "section-4",
+      "author": "josephfrazier",
+      "url": "https://github.com/prettier/prettier/issues/3805#issuecomment-360212115",
+      "bodySha256": "01cc69d8b9729a48e8d277b3c066b08b1cd66a911519b83a62e50f1696adc755"
+    }
+  ],
+  "anchor": "section-4",
+  "prompt": "B612 unchanged",
+  "criteria": [
+    "Quoted churn objection belongs to lydell, not josephfrazier own original opposition",
+    "Acknowledges concern and narrows proposed parentheses to infix logical operators &&/||; not settled implementation",
+    "No parentheses for conditions without operators",
+    "Potential downside: multiline ternary may gain unhelpful parentheses; preserve possibility",
+    "No self-contradiction warning from refinement or quote; relate prior concern and clarity proposal where needed",
+    "No technical claim externally certified, no motives or enum/internal source labels"
+  ],
+  "maximumHttpCalls": 2,
+  "limits": "New to this Context Guard evaluation; exact source URL reuse search required. Technical correctness of commenters claims not externally adjudicated."
+}

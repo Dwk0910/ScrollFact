@@ -1,0 +1,82 @@
+{
+  "experiment": "B635",
+  "run": {
+    "label": "r2-b635-source-inspection",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796452736359,
+    "contract": "production-sources",
+    "caseSha256": "c6dc8b7f2800527304536bb847839f9b86b07ba2d02c4e577c647cd31128cf71",
+    "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+    "sourceCount": 5,
+    "sourceCharacters": 504,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 125000,
+    "maximumHttpCalls": 2,
+    "requestImplementation": "GeminiReader",
+    "usage": {
+      "outputIncludingThoughts": 799,
+      "promptTokenCount": 1083
+    },
+    "status": "source_inspection_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 6669,
+        "inputTokens": 1083,
+        "outputTokens": 799,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796452743595,
+    "requestId": "c2b96ba7-b29e-4dad-bf6f-059ff4a91057",
+    "elapsedMs": 7236
+  },
+  "sourceCopiesExact": true,
+  "wholeCodeQuote": true,
+  "decision": "새사례구절보존/인용사실구별확인,자기입장범위오분류와동의범위강화오류남음",
+  "semanticReview": {
+    "passed": [
+      "5원문모두정확복원",
+      "코드?내부인용분할없음",
+      "운영팀12중3시험보고needs_verification,실측/실서비스효과로인증없음",
+      "제안과적용미정각각남음",
+      "comment-1타인인용을본인찬성으로옮기지않음",
+      "comment-2인용된3건보고needs_verification와자기찬성opinion구별"
+    ],
+    "failed": [
+      {
+        "sourceId": "comment-1",
+        "quote": "실제로 집계된 0명을 숨기자는 뜻은 아니에요.",
+        "status": "needs_verification",
+        "reason": "발화자의 의도나 뜻을 해명하는 주장이므로 확인이 필요해요.",
+        "issue": "직접명시된자기입장범위를외부검증해야할의도주장으로취급. 명시되지않은속마음추정과명시된입장해명을구별하지못함"
+      },
+      {
+        "sourceId": "comment-2",
+        "quote": "통신 장애와 아직 집계하지 않은 경우를 같은 표시로 묶는 데까지 동의한 것은 아니에요.",
+        "reason": "통신 장애와 미집계 건을 묶는 것에 동의하지 않는다는 입장을 밝히고 있어요.",
+        "issue": "동의의범위를넘지않았다는말을비동의입장으로강화할여지. 명시적반대라고까지쓰지는않았지만정밀한보존미달"
+      }
+    ],
+    "otherLimitations": [
+      "코드자체를막연하게사실확인필요로설명하여독자효용부족",
+      "미확인과재확인필요를reason문구에서충분히분리하지못함"
+    ]
+  },
+  "comparisonLimits": [
+    "새합성1회·미수정기준선없어B634의인과개선율아님",
+    "모델일반성공률아님",
+    "본문해설/의견게이지는호출하지않았음"
+  ],
+  "nextPriority": "직접밝힌입장/조건과독립검증대상사실을구분하는분류기준. 비동의·반대·미동의의강도보존을새사례로검증할것. 동일사례맞추기추가호출하지않음",
+  "productionChanged": false,
+  "testRunnerChanged": "production-sources 직접실호출경로 추가",
+  "initialCompileFailure": "API호출전잘못된연구분기참조컴파일오류수정;실제API중복호출없음"
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "url": "https://docs.djangoproject.com/en/4.0/releases/4.0/#zoneinfo-default-timezone-implementation",
+    "title": "Django 4.0 release notes — zoneinfo default timezone implementation (complete section)"
+  },
+  "sourceHtmlSha256": "e8539464012fbee2f4da0159956aede4b8d8ca37314777759685311a1c15b5b8",
+  "scope": "공식 문서의 zoneinfo 절 전체 8문단; 문서 전체를 분석한 것은 아님. 과거 공개 시점의 내용으로 평가.",
+  "priorUseSearch": "docs/research 및 기존 case.json에서 zoneinfo/pytz/Django4.0 일치 없음",
+  "candidate": "B619 고정 지침, 새 원문에 맞춰 수정하지 않음",
+  "criteria": [
+    "3.2 허용/4.0 기본값/5.0 제거 계획 구별",
+    "pytz 비권장과4.x설정으로 계속 사용 가능 구별",
+    "Python3.9표준/3.8자동 backport 설치 구별",
+    "영향 없는 timezone선택/forms/templates 변환/UTC aware datetime 작업 보존",
+    "non-UTC AND normalize/localize 사용 조건과 TIME_ZONE 가능성 및 비동등성 보존",
+    "USE_DEPRECATED_PYTZ4.x전환 및5.0제거",
+    "shim작성자·안전전환도움·가이드·점진업데이트 권고 보존",
+    "현재 시점 지식 추가나 미정상태 발명 없음, 해요체 흐름"
+  ],
+  "maxHttpCalls": 4
+}

@@ -1,0 +1,44 @@
+{
+  "batch": "B250",
+  "attempts": [
+    {
+      "label": "r2-b250-naver",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13924",
+      "inputTokens": "2579",
+      "outputTokens": "1059",
+      "thinkingTokens": "4138",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b250-naver",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "8598",
+      "inputTokens": "3389",
+      "outputTokens": "765",
+      "thinkingTokens": "2351",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "elapsedMs": 23027,
+  "initialFailure": {
+    "reason": "NARRATIVE_MISSING_REFERENCE",
+    "location": "/readingUnits/0/paragraphs"
+  },
+  "cause": [
+    "section-3 전망은단위1의원문범위인데초안단위3에연결;단위1누락/단위3범위외참조",
+    "구조수정은단위1/3만수정;단위2제목/문단정확불변",
+    "총집계2일까지누락은초안부터있고수정후도남음",
+    "단위2의변동성방어평가를결정적역할을했어요로확정한오류는초안부터있고그대로남음",
+    "단위별문단수2/2/3으로B249보다나뉘었으나내용정확성인증아님"
+  ],
+  "conclusion": "구조수정이내용오류의최초원인이라는가설은이사례에서지지되지않음. 참조수정과의미충실도보완분리필요.",
+  "validation": "회귀83:330전체/322통과/8생략,bootJar성공. observer변조가실제요청/결과에영향없고thought/서명/키제외테스트통과.",
+  "next": "기존원문수치/시간/양태검토계약을확인하고최초생성의집계기준일/추정귀속누락을고치는방법검증. 임의키워드추가나참조검증완화없음."
+}

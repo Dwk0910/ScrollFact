@@ -1,0 +1,36 @@
+{
+  "experiment": "B589",
+  "apiCalls": 0,
+  "problem": "CommentExtractor used Element.text(), flattening paragraph/list/br boundaries in real HTML comments before interpretation.",
+  "reproduction": "Two new CommentLayoutTest cases failed before change because no newline survived.",
+  "change": [
+    "Preserve block and br boundaries inside each existing comment; inline markup does not insert breaks.",
+    "Keep comment IDs and selectors; do not count paragraphs as additional commenters.",
+    "Use the same comment formatter for quotation metadata so multiline exact substring references survive.",
+    "Keep nested-reply exclusion and quoted-comment context from B583."
+  ],
+  "validation": {
+    "tests": 488,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10,
+    "passed": 478,
+    "bootJar": "passed",
+    "checks": [
+      "paragraph/list/br",
+      "inline emphasis and q",
+      "multiline quote and nested reply ownership",
+      "normalized text agrees with original clean DOM",
+      "two-stage provider transport preservation via existing integration test"
+    ]
+  },
+  "sourceLinkReview": "frontend sourceSegments.normalizeSource collapses whitespace; inspected controller comparison, but no live browser confirmation.",
+  "limits": [
+    "CSS-only display structure is not inferred",
+    "plain source-code indentation collapses as before; HTML boundaries only",
+    "known GitHub research snapshots already contained newlines, so this change does not explain or fix B588 omissions",
+    "no model quality improvement measured",
+    "server not restarted"
+  ],
+  "decision": "Keep concrete input-preservation fix; no extra LLM call. Do not substitute input structure preservation for complete semantic quality."
+}

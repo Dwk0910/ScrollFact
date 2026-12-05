@@ -1,0 +1,3 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b352-original,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,11054,6122,729,4083,PROTOCOL_RECEIVED
+r2-b352-control,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,18275,6365,512,5359,PROTOCOL_RECEIVED

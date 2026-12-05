@@ -1,0 +1,22 @@
+{
+  "problem": "본문과댓글original은정상4HTTP가필요하지만이전러너가작업당1/2/4만허용해전체4한도에서503재시도여유가없었다.",
+  "changes": [
+    "작업당1..8 범위의명시한도를허용하되전체1..30및전체한도이하강제",
+    "original의본문/댓글유무에따른최소호출계산",
+    "정상단계조차완료불가능한설정은호출전거절",
+    "원장에minimumStageHttpCalls/additionalCallAllowance기록"
+  ],
+  "notChanged": [
+    "기존실험한도자동증액하지않음",
+    "프로덕션정책/키/재시도/서버불변",
+    "실제추가API호출없음"
+  ],
+  "tests": {
+    "tests": 530,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "apiCalls": 0
+}

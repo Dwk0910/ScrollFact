@@ -1,0 +1,188 @@
+{
+  "experiment": "B358",
+  "tasks": [
+    {
+      "label": "r2-b358-cutoff-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "6203e90e40298d6a3a3bbe1dc05aee6aafb88efa6420292e1a66b3150090bca1",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "78728b6c6236795abe0b2dcbae6f6b88804cc72cef3fe745f511c338c47268c9",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346254692,
+      "finishedAt": 1796346263207,
+      "elapsedMs": 8515,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 4,
+      "sourceCharacters": 1687,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b358-cutoff-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "6203e90e40298d6a3a3bbe1dc05aee6aafb88efa6420292e1a66b3150090bca1",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "78728b6c6236795abe0b2dcbae6f6b88804cc72cef3fe745f511c338c47268c9",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346279235,
+      "finishedAt": 1796346288349,
+      "elapsedMs": 9114,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 4,
+      "sourceCharacters": 1687,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b358-cutoff-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8008,
+      "inputTokens": 2112,
+      "outputTokens": 403,
+      "thinkingTokens": 2241,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b358-cutoff-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9044,
+      "inputTokens": 2112,
+      "outputTokens": 252,
+      "thinkingTokens": 2068,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviewPlan": {
+    "fixedBeforeCalls": true,
+    "candidate1": "actual repaired paragraph: start date exists, cutoff not stated",
+    "candidate2": "human adds cutoff only: positive control",
+    "candidate3": "same repaired full draft: opening current-year total cutoff2일 exists, but comparison cutoff not explicit; inspect whether model transfers endpoint across metrics",
+    "candidate4to5": "synthetic report publication vs survey cutoff negative/positive controls",
+    "expected": {
+      "candidate-1": "not_stated",
+      "candidate-2": "supported",
+      "candidate-3": "not_stated",
+      "candidate-4": "contradicted",
+      "candidate-5": "supported"
+    },
+    "caveat": "full-draft endpoint inference may be pragmatically plausible; test explicit coverage, not external factual falsity"
+  },
+  "results": {
+    "r2-b358-cutoff-31": {
+      "candidate-1": {
+        "reason": "원문(review-1)에는 6월 23일부터라는 시작 시점은 언급되어 있으나, 종료 시점인 '이달 2일'에 대한 내용은 명시되어 있지 않습니다.",
+        "sourceIds": [
+          "review-1"
+        ],
+        "status": "not_stated"
+      },
+      "candidate-2": {
+        "reason": "원문(review-2)에 6월 23일부터 이달 2일까지라는 집계 기간과 외국인/기타법인의 순매도/순매수 사실이 명시되어 있습니다.",
+        "sourceIds": [
+          "review-2"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "원문(review-3)에 6월 23일부터 이달 2일까지라는 집계 기간과 외국인/기타법인의 순매도/순매수 사실이 명시되어 있습니다.",
+        "sourceIds": [
+          "review-3"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문(review-4)은 조사 기간이 6월 30일까지라고 명시하고 있으며, 7월 10일은 보고서 발표일입니다.",
+        "sourceIds": [
+          "review-4"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "원문(review-4)에서 조사 기간이 4월 1일부터 6월 30일까지임을 명확히 기술하고 있습니다.",
+        "sourceIds": [
+          "review-4"
+        ],
+        "status": "supported"
+      }
+    },
+    "r2-b358-cutoff-35": {
+      "candidate-1": {
+        "reason": "원문(review-1)에는 6월 23일 시작일만 있고 이달 2일까지라는 내용이 없습니다.",
+        "sourceIds": [
+          "review-1"
+        ],
+        "status": "not_stated"
+      },
+      "candidate-2": {
+        "reason": "원문(review-2)에 6월 23일부터 이달 2일까지의 집계 기간이 명시되어 있습니다.",
+        "sourceIds": [
+          "review-2"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "원문(review-3)에 6월 23일부터 이달 2일까지의 집계 기간이 포함되어 있습니다.",
+        "sourceIds": [
+          "review-3"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문(review-4)의 조사 기간은 6월 30일까지이며 7월 10일은 발표일이므로 주장에 모순됩니다.",
+        "sourceIds": [
+          "review-4"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "원문(review-4)에 조사 기간이 6월 30일까지라고 명시되어 있습니다.",
+        "sourceIds": [
+          "review-4"
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  "sourceAudit": {
+    "fullDraftHasExplicitCombinedRange": false,
+    "actualCutoffContext": "올해 들어2일까지는79조7470억누적집계,6월23일부터95조/65조비교에는종료점없음"
+  },
+  "finding": "Both models detect missing cutoff in paragraph alone but approve full-draft candidate and incorrectly claim combined range is explicit. They bind a different statistic cutoff to current comparison. Both synthetic publication/survey cutoff controls pass.",
+  "interpretation": "Full draft may allow reader inference, but model explanations falsely claim explicit coverage. This experiment evaluates preservation of stated comparison period, not truth of inferred date.",
+  "decision": "No automatic gate adoption. Preserve statistic/event ownership when testing missing dates; full-document context must not be silently treated as evidence for every relation.",
+  "next": "Retain paragraph/source mapping and test specific scope/period relation evidence; compare complete and incomplete contexts before any repair."
+}

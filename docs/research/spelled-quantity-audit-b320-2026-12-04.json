@@ -1,0 +1,87 @@
+{
+  "scope": "offline limited quantity literal diagnostic",
+  "apiCalls": 0,
+  "tests": "29 Python research tests pass",
+  "results": [
+    {
+      "variant": "base",
+      "assessment": "bounded_quantity_hints_only",
+      "semanticCompletenessCertified": false,
+      "unlinkedSourceIds": [],
+      "hints": [
+        {
+          "sourceId": "discussion-22",
+          "literal": "one release",
+          "value": "1",
+          "unit": "release",
+          "bound": "eq",
+          "startCodePoint": 503,
+          "endCodePoint": 514,
+          "assessment": "quantity_requires_review"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "r2-b292-discussion.json",
+          "sha256": "145de56e27befd0ed1193268bd9e56ba45ee7c9d4affa589fc39f5c77af22b3e"
+        },
+        {
+          "name": "r2-b301-base-completion.json",
+          "sha256": "dea57b27d9befbf99f0481c89178c4896ded67bba7fccc84687b416a8b061078"
+        }
+      ]
+    },
+    {
+      "variant": "guided",
+      "assessment": "bounded_quantity_hints_only",
+      "semanticCompletenessCertified": false,
+      "unlinkedSourceIds": [],
+      "hints": [
+        {
+          "sourceId": "discussion-22",
+          "literal": "at least two more releases",
+          "value": "2",
+          "unit": "release",
+          "bound": "ge",
+          "startCodePoint": 347,
+          "endCodePoint": 373,
+          "assessment": "quantity_requires_review"
+        }
+      ],
+      "artifacts": [
+        {
+          "name": "r2-b292-discussion.json",
+          "sha256": "145de56e27befd0ed1193268bd9e56ba45ee7c9d4affa589fc39f5c77af22b3e"
+        },
+        {
+          "name": "r2-b301-guided-completion.json",
+          "sha256": "d79002b0b985eb7cdb834096a61bc276c1f6bce4db04318bbdcf99f148862c80"
+        }
+      ]
+    },
+    {
+      "variant": "actual_question_answers_joined",
+      "assessment": "bounded_quantity_hints_only",
+      "semanticCompletenessCertified": false,
+      "unlinkedSourceIds": [],
+      "hints": [],
+      "artifacts": [
+        {
+          "name": "r2-b293-discussion-22.json",
+          "sha256": "92d8eab990bacfbe75aca31c5e2d8ab4af2146d8f0a91370f6df1f94be7b099b"
+        },
+        {
+          "name": "r2-b293-discussion-22-questions.json",
+          "sha256": "0e5501338151d6221906f22daec0cc4d6f6490b0161b49d1bdd140d5692869b8"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "EN zero-ten, KO native counts, digits and listed units only",
+    "ranges/idioms/relativeincrements/compoundnumbers not generally parsed",
+    "numericmatch not entity/condition semantic preservation",
+    "multisourceparagraph may still contain same number for different entity",
+    "production unchanged; hints not autonomous edits"
+  ]
+}

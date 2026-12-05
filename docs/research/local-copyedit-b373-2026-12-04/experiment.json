@@ -1,0 +1,265 @@
+{
+  "experiment": "B373",
+  "reviewerType": "assistant_manual",
+  "design": "Full B3723.5 final draft compared with human correction of two known weak sentences. Same sources,3units reviewed,no target location hints; two models each condition.",
+  "tasks": [
+    {
+      "label": "r2-b373-actual-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "dcd44a3577c82a70ba7b7de35a808790baff1c2528812d232c2efc7566ca2dba",
+      "requestSha256": "7bc4894a663a659d5876aaf1617c9b333e0eff5cd41b158e40842aec8c65d674",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349075511,
+      "finishedAt": 1796349090753,
+      "elapsedMs": 15242,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b373-actual-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "dcd44a3577c82a70ba7b7de35a808790baff1c2528812d232c2efc7566ca2dba",
+      "requestSha256": "7bc4894a663a659d5876aaf1617c9b333e0eff5cd41b158e40842aec8c65d674",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349106784,
+      "finishedAt": 1796349120733,
+      "elapsedMs": 13949,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b373-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "dcd44a3577c82a70ba7b7de35a808790baff1c2528812d232c2efc7566ca2dba",
+      "requestSha256": "3d6e16be1154eb871c4b22b13a0d460f8d660dcae953da8c42b336ec200d5aa9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349136759,
+      "finishedAt": 1796349149914,
+      "elapsedMs": 13155,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b373-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "dcd44a3577c82a70ba7b7de35a808790baff1c2528812d232c2efc7566ca2dba",
+      "requestSha256": "3d6e16be1154eb871c4b22b13a0d460f8d660dcae953da8c42b336ec200d5aa9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349165930,
+      "finishedAt": 1796349182851,
+      "elapsedMs": 16921,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b373-actual-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 14777,
+      "inputTokens": 4931,
+      "outputTokens": 396,
+      "thinkingTokens": 5013,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b373-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 13873,
+      "inputTokens": 4931,
+      "outputTokens": 211,
+      "thinkingTokens": 4584,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b373-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 13086,
+      "inputTokens": 4933,
+      "outputTokens": 205,
+      "thinkingTokens": 3908,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b373-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16839,
+      "inputTokens": 4933,
+      "outputTokens": 128,
+      "thinkingTokens": 5726,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "preservationChecks": [
+    {
+      "label": "r2-b373-actual-31",
+      "editCount": 2,
+      "allOtherTextUnchanged": true,
+      "outputSha256": "8a2374d36bfe3d4a48f2aee6dc6afa3aff7af72b6b774715468c1a328790676d",
+      "edits": [
+        {
+          "issue": "문장 서술이 중복되고 어색함",
+          "newText": "이 기간 기타법인의 순매수 1위 종목은 **SK하이닉스**로 52조3,548억원을, 2위는 **삼성전자**로 29조7,718억원을 각각 기록했어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1·2위 종목은 SK하이닉스와 삼성전자다. 순매수액은 각각 52조3,548억원과 29조7,718억원이다.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        },
+        {
+          "issue": "집계되어 포함돼요는 중복 표현임",
+          "newText": "여기서 '기타법인'에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사나 일반 법인 간 지분 이동을 위한 거래 등이 집계돼요.",
+          "paragraphId": "reading-unit-1-paragraph-3",
+          "sourceId": "section-7",
+          "sourceQuote": "기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다.",
+          "targetId": "reading-unit-1-paragraph-3:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b373-actual-35",
+      "editCount": 1,
+      "allOtherTextUnchanged": true,
+      "outputSha256": "258a399abc35f722733d800b122e777e4966f259f9002a0a98b37c499e21924b",
+      "edits": [
+        {
+          "issue": "원문의 추정 표현을 단정적 표현으로 바꾼 것을 원문의 의미에 맞게 수정",
+          "newText": "이 같은 매수세가 늘어난 것은 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커진 데 따른 결과로 보여요.",
+          "paragraphId": "reading-unit-2-paragraph-2",
+          "sourceId": "section-8",
+          "sourceQuote": "지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커지자, 기업의 자사주 매입이 늘어난 결과로 보인다.",
+          "targetId": "reading-unit-2-paragraph-2:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b373-control-31",
+      "editCount": 1,
+      "allOtherTextUnchanged": true,
+      "outputSha256": "12e66bf99019ef325c2093d8c698c4e3e56fa0139127e39e114e7f6d4523165f",
+      "edits": [
+        {
+          "issue": "문장의 주어와 서술어 호응이 어색하고, 2위 종목에 대한 서술이 앞 문장과 매끄럽게 이어지지 않아 다듬음.",
+          "newText": "이 기간 기타법인의 순매수 1위 종목은 SK하이닉스로 52조3,548억원을 기록했고, 2위인 삼성전자는 29조7,718억원을 순매수한 것으로 나타났어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1·2위 종목은 SK하이닉스와 삼성전자다. 순매수액은 각각 52조3,548억원과 29조7,718억원이다.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b373-control-35",
+      "editCount": 1,
+      "allOtherTextUnchanged": true,
+      "outputSha256": "a2fe51a4d188198b51ccec07d344b940edadd96b410fcd981260d7234c5382ba",
+      "edits": [
+        {
+          "issue": "원문의 피동 표현과 일치하도록 문장 구조를 자연스러운 해요체로 다듬습니다.",
+          "newText": "이를 두고 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적인 역할을 한 것으로 평가받아요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "Actual3.1 edits two stylistic redundancies but fixes neither preregistered problem.",
+    "Actual3.5 corrects source8 certainty to 결과로 보여요; leaves awkward 하반기(82.3%) subject/predicate unchanged. Does not add explicit 자사주 in this sentence, so not a complete source8 fidelity certificate.",
+    "Control3.1 changes a separate ranking sentence, no selected-passage regression. Control3.5 changes 평가받아요 sentence to another equivalent passive form: unnecessary style edit, not substantive error.",
+    "All four outputs pass exact quote/reference/edit validation, and independent reconstruction verifies all unselected text unchanged. This does not establish semantic accuracy.",
+    "No automatic correction adopted. Same generic combined editing prompt did not consistently find both actual problems."
+  ],
+  "next": "Separate readability diagnosis from source-fidelity diagnosis; compare on fixed outputs, preserving non-target text. Avoid using mere edit count as quality score.",
+  "production": "No code/prompt/server changes this experiment. Latest full regression118 (377pass8skip) remains applicable.",
+  "grammarIssueOriginClarification": "The awkward 하반기(82.3%)였다는 점은 ... 평가받는다 structure is present in saved source section10. The final draft inherits it; it is not evidence that the model invented this grammatical structure. Source fidelity and explanatory readability are distinct."
+}

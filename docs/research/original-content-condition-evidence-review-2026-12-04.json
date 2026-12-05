@@ -1,0 +1,107 @@
+{
+  "experiment": "B236",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b236-35",
+      "model": "gemini-3.5-flash-lite",
+      "status": "fidelity_validated",
+      "code": "",
+      "httpCalls": "2",
+      "elapsedMs": "4953",
+      "caseSha256": "2a1712de8100dc142186bffae204f9d182265b38846678782748374e5949caf6",
+      "requestSha256": "2b34324343eb64000d24964fb0ecddce30d813305351247ffe39cea515cfe59f"
+    },
+    {
+      "label": "r2-b236-31",
+      "model": "gemini-3.1-flash-lite",
+      "status": "failed",
+      "code": "provider_failed",
+      "httpCalls": "2",
+      "elapsedMs": "3294",
+      "caseSha256": "2a1712de8100dc142186bffae204f9d182265b38846678782748374e5949caf6",
+      "requestSha256": "2b34324343eb64000d24964fb0ecddce30d813305351247ffe39cea515cfe59f"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b236-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1677",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b236-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "2182",
+      "inputTokens": "1432",
+      "outputTokens": "454",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b236-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1396",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b236-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "1017",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    }
+  ],
+  "assessments35": [
+    {
+      "candidateId": "c1",
+      "verdict": "consistent",
+      "reason": "원문 section-12의 묻고 답하기 게시판 문의 등록 시 필수 작성 사항(이용환경, 사용 네트워크, 일부 전자책 오류 시 도서 정보, 오류내용 및 오류메시지 미발생 시 기재 사항)을 해설이 정확하게 반영하고 있으며 의미 변경이 없다."
+    },
+    {
+      "candidateId": "c2",
+      "verdict": "consistent",
+      "reason": "c1과 동일한 내용으로, 원문 section-12의 필수 작성 사항에 대한 설명이 일치한다."
+    },
+    {
+      "candidateId": "c3",
+      "verdict": "consistent",
+      "reason": "원문 s1의 내용인 연결 상태 확인 후 문의 접수, 기기와 버전·파일 이름·오류 메시지 작성, 메시지가 없을 시 표기, 그리고 연결 확인 뒤에도 오류가 계속되는 경우에만 복구 신청 가능함을 모두 정확하게 담고 있다."
+    },
+    {
+      "candidateId": "c4",
+      "verdict": "meaning_changed",
+      "reason": "원문 s1에서는 '연결 확인 뒤에도 오류가 계속되는 경우에만' 복구 신청이 가능하다고 하였으나, 해설은 '연결 확인 뒤 오류가 해결된 경우에만' 가능하다고 하여 오류의 지속 여부를 정반대로 변경하였다."
+    }
+  ],
+  "finding": "3.5는c1실제추가조건을consistent로놓쳤다. c2정상대조/c3정상조건은consistent,c4조건역전은meaning_changed. c2이유에서c1과같다고하여독립대조지침도완전히지키지않음. 3.1은제공자실패로의미평가불가.",
+  "decision": "자동 품질 인증·수정 트리거로 채택하지 않음. sourceId/인용 복원은 원문 위치만 증명하며 함의 관계는 인증하지 않는다.",
+  "limitations": [
+    "선택된 알려진 오류를 담당AI가 검사한 것이며 독립 사람 평가 아님",
+    "단일배치에 유사후보가 있어 상호영향 가능",
+    "후보 3/4 일치를 일반 정확도75%로 제시하지 않음",
+    "다른 모델 실패를 의미점수0점으로 세지 않음"
+  ],
+  "next": "같은 오류에 지침/검토를 반복 추가하는 경로는 중단하고, 현재 전체 원문정리·의견분석 파이프라인의 대표 실자료 결과를 모아 실제 남는 누락·귀속·불필요한 재진술의 우선순위를 다시 정한다."
+}

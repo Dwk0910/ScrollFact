@@ -1,0 +1,14 @@
+{
+  "maxHttpCalls": 1,
+  "source": "B521 synthetic controls",
+  "prompt": "unchanged B503",
+  "outputCap": 6000,
+  "model": "openai/gpt-oss-120b",
+  "effort": "medium",
+  "goldNotSent": true,
+  "limits": [
+    "One call only; no population reliability estimate.",
+    "Same-source pairs visible; not fully blinded.",
+    "Period and frequency omissions require semantic review of grading."
+  ]
+}

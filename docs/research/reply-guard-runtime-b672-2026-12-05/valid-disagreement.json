@@ -1,0 +1,26 @@
+{
+  "case": "valid-disagreement",
+  "input": {
+    "draft": "소음이 걱정되신다는 점은 이해하지만 저는 화요일과 목요일 저녁 연장에 찬성합니다.",
+    "style": 0,
+    "previous": [],
+    "sources": [
+      {
+        "id": "comment-2",
+        "kind": "상대 댓글",
+        "text": "화요일과 목요일 연장안에는 반대해요. 저희 집이 출입구 옆이라 저녁 소음이 걱정돼요. 그렇다고 낮 대여까지 중단하라는 뜻은 아니에요."
+      }
+    ]
+  },
+  "status": 200,
+  "seconds": 0.873,
+  "answer": {
+    "needed": false,
+    "issue": "",
+    "draftQuote": "",
+    "sourceId": "",
+    "quote": "",
+    "reason": "",
+    "text": ""
+  }
+}

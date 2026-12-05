@@ -1,0 +1,5 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b391-nasa-36,gemini-3.6-flash,gemini-3.6-flash,1,0,90016,,,,CLIENT_TIMEOUT
+r2-b391-nasa-36,gemini-3.6-flash,gemini-3.6-flash,2,200,49130,3569,1542,5258,PROTOCOL_RECEIVED
+r2-b391-korean-36,gemini-3.6-flash,gemini-3.6-flash,1,200,36120,3001,818,3332,PROTOCOL_RECEIVED
+r2-b391-korean-36,gemini-3.6-flash,gemini-3.6-flash,2,200,14873,4041,173,2591,PROTOCOL_RECEIVED

@@ -1,0 +1,24 @@
+{
+  "scope": "Existing independent QA mechanism on complete new nontechnical example; identical diagnostic questions, original and explanation isolated. No new method claim.",
+  "expected": {
+    "q1Source": "Online unavailable -> prefer in-person; no online-first policy by Minseo",
+    "q1Draft": "Explicit online-first plus visiting-if-needed, which differs from original",
+    "q2": "People capable of online application only",
+    "q3": "If contacts cannot be protected, contact-free reservation; proxy privacy concern",
+    "q4": "Enough staff -> keep window OR weekend-only",
+    "q5": "No explicit causal claim linking online impossibility to privacy exposure"
+  },
+  "limits": "Manual questions selected after observing failure; not automatic discovery or held-out reliability proof. Do not fix original draft through question wording.",
+  "results": {
+    "source": "B195 2HTTP qa_validated; original conditional visit preference retained, all 5 diagnostic answers manually consistent with source.",
+    "draft": "B195 2HTTP provider_failed; terminal then B196 retry 1HTTP qa_validated. Q1 reports online-first with no separate condition; distinguishes actual meaning change. Q2-5 retain shared content.",
+    "repair": "B197 1HTTP validated, existing narrative-edits using original Q1 answer and exact source quote. Operator selected one gap; not autonomous detection.",
+    "exactChange": {
+      "oldText": "온라인 접수를 우선하되 방문이 필요한 경우 방문 접수를 권장하고",
+      "newText": "온라인 접수가 불가능할 때 방문 접수를 우선으로 권장하고",
+      "otherParagraphsTitleSourceIdsUnchanged": true
+    },
+    "assessment": "Known priority error repaired without modifying surrounding text. Manual source comparison confirms this condition restored. Remaining narrative uses 따라서 after privacy concern; causal connective may still suggest a relationship source did not state. Do not treat this local repair as fully faithful final output."
+  },
+  "next": "Check remaining connective/condition ownership and repeat source-versus-repaired QA on additional independently chosen cases. Manual question selection, automatic gap selection, earlier QA failures and full content completeness remain open."
+}

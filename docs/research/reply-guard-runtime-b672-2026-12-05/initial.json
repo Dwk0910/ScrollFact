@@ -1,0 +1,12 @@
+{
+  "status": 503,
+  "seconds": 0.021,
+  "response": {
+    "type": "urn:scrollfact:problem:reply_guard_not_configured",
+    "title": "Service Unavailable",
+    "status": 503,
+    "detail": "ReplyGuard 전용 Groq 키가 서버에 설정되지 않았습니다.",
+    "instance": "/v1/reader/reply-guard",
+    "code": "reply_guard_not_configured"
+  }
+}

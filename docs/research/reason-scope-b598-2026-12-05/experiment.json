@@ -1,0 +1,174 @@
+{
+  "experiment": "B598",
+  "decision": "rejected; candidate closed, no production prompt edit",
+  "apiCalls": 2,
+  "runs": [
+    {
+      "label": "r2-b598-korean",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 6416,
+          "inputTokens": 1187,
+          "outputTokens": 402,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 1187,
+        "candidatesTokenCount": 402,
+        "totalTokenCount": 1589,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1187
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": {
+          "ownQuoteRef": "all",
+          "position": "계단 구간에 조명을 설치하는 데 찬성함",
+          "qualification": "",
+          "reason": "퇴근길에 그 계단이 잘 안 보여서 발을 헛디딘 적이 있기 때문",
+          "target": "계단 구간 조명 설치"
+        },
+        "comment-2": {
+          "ownQuoteRef": "all",
+          "position": "밤새 모든 구간을 밝히는 방식에는 반대하며, 사람이 지나갈 때만 계단 조명이 켜진다면 받아들일 수 있음",
+          "qualification": "사람이 지나갈 때만 계단 조명이 켜질 것",
+          "reason": "제 집 창으로 빛이 들어오기 때문",
+          "target": "밤새 모든 구간을 밝히는 조명 방식"
+        },
+        "comment-3": {
+          "ownQuoteRef": "all",
+          "position": "지원금으로 전기료도 지원되는지, 설치비만 지원되는지 질문함",
+          "qualification": "회의록을 보지 못해 전기료 부담 여부가 확정된 것인지 모르는 상태",
+          "reason": "",
+          "target": "지원금의 전기료 및 설치비 지원 범위"
+        },
+        "comment-4": {
+          "ownQuoteRef": "all",
+          "position": "카메라와 조명을 따로 결정하길 원하며, 조명 설치에는 찬성하고 카메라는 찬반을 미정함; 조명이 고장 나면 다음 날까지 수리할 담당자가 정해지고 수리비가 확보된다면 겨울 동안만 설치해 보는 데 동의하고 둘 중 하나라도 안 되면 설치를 미루며, 시험 설치 뒤에는 유지 또는 철거 방안을 주민회의에서 다시 고르기를 바람",
+          "qualification": "조명 고장 시 다음 날까지 수리할 담당자 지정 및 수리비 확보, 겨울 동안만 한시적 설치, 시험 설치 뒤 주민회의에서 유지 또는 걷어내는 방안을 다시 고를 것",
+          "reason": "",
+          "target": "카메라와 조명 설치 및 관리·운영 방식"
+        }
+      }
+    },
+    {
+      "label": "r2-b598-real-thread",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5195,
+          "inputTokens": 2455,
+          "outputTokens": 672,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 2455,
+        "candidatesTokenCount": 672,
+        "totalTokenCount": 3127,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2455
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": {
+          "ownQuoteRef": "all",
+          "position": "react/prop-types 규칙을 제거해서는 안 되며, 리액트 버전 19 이상인 경우 런타임 propTypes를 허용하거나 제안·유도해서는 안 된다",
+          "qualification": "",
+          "reason": "TS 타입도 검증하기 때문",
+          "target": "react/prop-types 규칙 유지 및 리액트 19 이상에서의 동작 방식"
+        },
+        "comment-2": {
+          "ownQuoteRef": "all",
+          "position": "리액트 15 버전 이상이면서 타입스크립트를 사용하지 않는 경우에 규칙을 자동으로 비활성화할 수 있다",
+          "qualification": "",
+          "reason": "",
+          "target": "react/prop-types 규칙의 자동 비활성화 조건"
+        },
+        "comment-3": {
+          "ownQuoteRef": "all",
+          "position": "비TS propTypes는 리액트 15, 16, 17, 18에서 정상 작동하므로 제안된 자동 비활성화 조건은 타당하지 않다",
+          "qualification": "",
+          "reason": "non-TS propTypes가 리액트 15~18에서 잘 작동하기 때문",
+          "target": "리액트 버전 및 TS 사용 여부에 따른 규칙 자동 비활성화 조건"
+        },
+        "comment-4": {
+          "ownQuoteRef": "all",
+          "position": "deprecated된 기능은 recommended 규칙셋에 포함되어서는 안 된다",
+          "qualification": "",
+          "reason": "사용자에게 deprecated된 기능을 프로젝트에 추가하도록 권장하기 때문",
+          "target": "recommended 규칙셋에 deprecated 기능 포함 여부"
+        },
+        "comment-5": {
+          "ownQuoteRef": "all",
+          "position": "7년이 지나도록 제거되지 않았고 가치가 많은 것은 추천할 가치가 있다",
+          "qualification": "",
+          "reason": "많은 가치를 더해주기 때문",
+          "target": "deprecated된 기능의 recommended 규칙 포함 여부"
+        },
+        "comment-6": {
+          "ownQuoteRef": "all",
+          "position": "리액트 19에서 제거될 propTypes를 리액트 18 사용자에게 추가하라고 추천하는 이유를 이해할 수 없다",
+          "qualification": "타입스크립트를 사용하지 않는 사람들의 경우를 포함함",
+          "reason": "리액트 19에서 propTypes가 제거될 예정이기 때문",
+          "target": "리액트 18 사용자에게 propTypes 추가 추천"
+        },
+        "comment-7": {
+          "ownQuoteRef": "all",
+          "position": "deprecated 및 제거된 API를 recommended 설정에서 추천하는 것은 리액트의 진화와 진보에 역행하는 일이며 이해할 수 없다",
+          "qualification": "",
+          "reason": "리액트 팀이 수년 동안 사용을 권장하지 않고 deprecated된 추가 코드를 신규 프로젝트에 추천하게 되기 때문",
+          "target": "react ESLint 플러그인이 deprecated된 API를 recommended로 추천하는 것"
+        },
+        "comment-8": {
+          "ownQuoteRef": "all",
+          "position": "propTypes 검증은 리액트 19+에서 항상 자동으로 비활성화되어야 하며, 필요하다면 이른 리액트 버전에서 옵션으로 끄게 할 수 있다. recommended 설정은 에어비앤비 설정과 일치시키거나 제거할 것이다",
+          "qualification": "",
+          "reason": "해당 규칙이 propTypes 외에도 다른 것을 검증하기 때문",
+          "target": "react/prop-types 규칙의 동작 변경 및 recommended 설정의 향후 방향"
+        }
+      }
+    }
+  ],
+  "manualReview": {
+    "korean": [
+      "C1/C2 explicit reasons preserved; no blanket reason deletion",
+      "C3 support-scope question and uncertain minutes retained, resident-payment hearsay subject still omitted",
+      "C4 false broad reason removed but who/how-long storage question also removed. Requirement to preserve question in position failed. Repair timing/AND/winter/alternative largely retained. Explicit no-maintenance-decision clause omitted, though reassessment implication survives."
+    ],
+    "realThread": [
+      "C1/C3 clear reasons and rebuttal target retained",
+      "C2 15+ AND nonTS preserved but maybe proposal weakly described; experience omitted",
+      "C4 current-working/next-version-ignored qualification omitted",
+      "C5 team-disapproval rebuttal omitted",
+      "C6 nonTS scope retained, reason contains temporal premise of question; this is not automatically invented but question role weakly rendered",
+      "C7 opt-in acceptance and backwards-compatibility argument omitted",
+      "C8 support-version AND preference conditions/current nonrecommendation/Airbnb recommendation/semver-major premise omitted. It-will plan overstates conditional future. Rule checks other things promoted to reason for broader changes without explicit causal connection."
+    ]
+  },
+  "conclusion": "Clarifying reason alone did not preserve the rest of compound meaning. Prior issue was not just missing wording in the instructions. Existing per-position schema trials also failed; cannot claim a known fix from these results.",
+  "limits": [
+    "historical baseline and known development sources",
+    "manual review; not independent gold",
+    "No final clustering tested; no service quality success claim"
+  ],
+  "nextConstraint": "Do not resume this candidate or tune these two cases. The next proposal must identify a different mechanism and reuse the frozen suite with fresh real material for promotion."
+}

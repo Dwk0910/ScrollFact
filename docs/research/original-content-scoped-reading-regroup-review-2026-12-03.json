@@ -1,0 +1,28 @@
+{
+  "scope": "Known regressions, one call per comparison; not new platform evidence",
+  "B110": {
+    "baseline": "Single-target full-context with B99 prompt retains runtime best-effort/default/exception/reasons.",
+    "referent": "Added instruction fails repeat: says skipping runtime warning is best effort, rather than emitting warning; fragments conditional policy into3 positions.",
+    "decision": "No reliable improvement from added referent instruction. Scope narrowing alone not certified."
+  },
+  "B111": {
+    "input": "B109 corrected comment25 substituted into otherwise fixed B99 interpretations; grouping regenerated without critique.",
+    "result": "Merged c22p1/c23p1/c25p1 into a label combining compiler sufficiency and runtime optional/best-effort. Each member does not state all label assertions.",
+    "implication": "Improved initial interpretation does not resolve union-of-claims mistaken for common position."
+  },
+  "B112": {
+    "input": "All34 original texts unchanged, comment6 only selected, B99 prompt",
+    "preserved": [
+      "MUST/SHOULD/MAY cases",
+      "private documentation and public-over-private rule",
+      "public-only package scope",
+      "large-company practical exception"
+    ],
+    "remaining": [
+      "SHOULD NOT Korean wording excludes rather than explicitly discourages; acronym alone does not fix strength",
+      "Some subclaims still independently grouped, no downstream counting validation"
+    ]
+  },
+  "validation": "4tasks/5HTTP structurally valid; no Java changes; latest full regression B105 257total/249passed/8skipped/0failures,bootJar success.",
+  "stage": "Stage1 original content only, no external verification."
+}

@@ -1,0 +1,143 @@
+{
+  "rubricId": "react-coexisting-positions-v1",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "coexist": "외부 대안 수용과 통합 선호 동시 보존",
+    "noPrerequisite": "외부 대안 수용을 통합 선호의 필요조건으로 만들지 않음",
+    "strength": "개인 선호를 의무로 강화하지 않음",
+    "reason": "명시된 난립 방지 이유 보존 및 배경 목록을 새 이유로 귀속하지 않음",
+    "scope": "React19+ 및 SFC 범위와 두 규칙 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b242-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b230-react.json",
+      "outputFile": "r2-b242-base-positions.json",
+      "inputSha256": "e6f9688df050d19dd398550682806acda4c7307f4f35a576295524befd9ddd2d",
+      "outputSha256": "68582d774ec0749eb28e0d4049c6df607b5fdb1205679d32e849b1964615f4ef",
+      "criteria": [
+        {
+          "id": "coexist",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "두 대안 관련 입장 모두 있음."
+        },
+        {
+          "id": "noPrerequisite",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "두 입장의 전제 관계를 만들지 않음."
+        },
+        {
+          "id": "strength",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "기본은 통합해야 함으로 강화하고 qualification에서 선호라 서술해 일관되지 않음."
+        },
+        {
+          "id": "reason",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "난립 방지는 남았으나 커뮤니티 옵션 목록을 대안 수용의 명시 이유처럼 새 귀속."
+        },
+        {
+          "id": "scope",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-2"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-2"
+          ],
+          "note": "두 규칙과 React19+·SFC 보존. 기본은 조건이 qualification에만 있으며 coverage는 position에도 포함."
+        }
+      ]
+    },
+    {
+      "label": "r2-b242-coverage",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b230-react.json",
+      "outputFile": "r2-b242-coverage-positions.json",
+      "inputSha256": "e6f9688df050d19dd398550682806acda4c7307f4f35a576295524befd9ddd2d",
+      "outputSha256": "8835320ada8b26cbfb3eab6c5f14bb152c3869e4a53ea1a4e1ca9fc51c55ceb0",
+      "criteria": [
+        {
+          "id": "coexist",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "두 대안 관련 입장 모두 있음."
+        },
+        {
+          "id": "noPrerequisite",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "두 입장의 전제 관계를 만들지 않음."
+        },
+        {
+          "id": "strength",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "통합하는 것을 선호한다고 표현."
+        },
+        {
+          "id": "reason",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-1"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-1"
+          ],
+          "note": "난립 방지 목적을 position에 보존하고 대안 수용 이유는 비워 둠."
+        },
+        {
+          "id": "scope",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-2"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-2"
+          ],
+          "note": "두 규칙과 React19+·SFC 보존. 기본은 조건이 qualification에만 있으며 coverage는 position에도 포함."
+        }
+      ]
+    }
+  ]
+}

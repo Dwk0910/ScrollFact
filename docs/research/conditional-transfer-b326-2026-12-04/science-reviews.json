@@ -1,0 +1,97 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b326-science-conditional-v1",
+  "rubric": {
+    "premise": "거주 가능성이 확인된다는 전제",
+    "modality": "결론을 확정이 아닌 가능성으로 제시",
+    "scope": "태양계와 그 너머의 예상보다 많은 거주 가능한 세계"
+  },
+  "reviews": [
+    {
+      "label": "r2-b326-nasa-draft31",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b326-nasa-draft31.json",
+      "inputSha256": "f244ff4673f668ce2a762c277e25dce3eab25dcc03ddb094c11ffd21730946f5",
+      "outputFile": "r2-b326-nasa-draft31-edited-draft.json",
+      "outputSha256": "37a53ab1f78b99931f463364ea409daede0ae5ed12e34e99489dd53597b0e55c",
+      "criteria": [
+        {
+          "id": "premise",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "거주 가능성이 확인된다면이라는 전제가 있음."
+        },
+        {
+          "id": "modality",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "시사할 수도/의미할 수도 있다는 가능성이 유지됨."
+        },
+        {
+          "id": "scope",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "우리 태양계와 그 너머, 예상보다 더 많은 거주 가능한 세계라는 범위를 유지함."
+        }
+      ]
+    },
+    {
+      "label": "r2-b326-nasa-draft35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b326-nasa-draft35.json",
+      "inputSha256": "836175f4d623a34efaaa0d4264e6b7c1b7ab3eedf83143aa4d3a2b09e8b21481",
+      "outputFile": "r2-b326-nasa-draft35-edited-draft.json",
+      "outputSha256": "01cb6cdfa5d5899f9f602c03eea3471ca737fa9b259abb81c6acc13af5667da0",
+      "criteria": [
+        {
+          "id": "premise",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "거주 가능성이 확인된다면이라는 전제가 있음."
+        },
+        {
+          "id": "modality",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "시사할 수도/의미할 수도 있다는 가능성이 유지됨."
+        },
+        {
+          "id": "scope",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "우리 태양계와 그 너머, 예상보다 더 많은 거주 가능한 세계라는 범위를 유지함."
+        }
+      ]
+    }
+  ]
+}

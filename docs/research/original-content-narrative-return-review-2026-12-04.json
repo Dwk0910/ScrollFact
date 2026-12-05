@@ -1,0 +1,56 @@
+{
+  "batch": "B249",
+  "path": "actual opt-in GeminiNarrativeReader",
+  "taskMs": 43545,
+  "httpCalls": 3,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 4,
+      "at": 1796326223305
+    },
+    {
+      "stage": "retry_wait",
+      "attempt": 1,
+      "maxAttempts": 4,
+      "at": 1796326228581
+    },
+    {
+      "stage": "requesting",
+      "attempt": 2,
+      "maxAttempts": 4,
+      "at": 1796326229376
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796326250915
+    },
+    {
+      "stage": "repairing",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796326250937
+    },
+    {
+      "stage": "requesting",
+      "attempt": 3,
+      "maxAttempts": 4,
+      "at": 1796326250948
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796326266286
+    }
+  ],
+  "sourcePassages": 16,
+  "readingUnits": 3,
+  "completeSourceIdCoverage": true,
+  "quality": "선택9기준7보존2변경. 전체정확도아님. 긴문단/원문평가증폭/집계일누락으로완성품질미달.",
+  "next": "전체의미단위는유지하면서집계기준일/추정양태보존과단위내문단구성을개선. 기존관련지침후보실험을먼저대조.",
+  "limitations": "원문웹수집/확장DOM/외부사실확인검증이아님. production경로는연구정렬변경미적용."
+}

@@ -1,0 +1,172 @@
+{
+  "scope": "의견 쌍 연구. 운영 미연결. 외부 검증 아님.",
+  "criteria": "backend/ScrollFact/src/test/resources/quality/r2-b51-pair-controls.json",
+  "runs": [
+    {
+      "label": "r2-b51-pairs-1",
+      "structural": "pass",
+      "criteriaMatches": 10,
+      "total": 12,
+      "errors": [
+        "actual-22-23: 조건 차이를 지움",
+        "actual-23-25: 미언급 절충안을 공통 입장으로 창작"
+      ]
+    },
+    {
+      "label": "r2-b51-pairs-2",
+      "structural": "pass",
+      "criteriaMatches": 12,
+      "total": 12
+    },
+    {
+      "label": "r2-b52-pairs-1",
+      "structural": "fail",
+      "criteriaMatches": 12,
+      "total": 12,
+      "error": "원문 인용 줄바꿈/문자 변형"
+    },
+    {
+      "label": "r2-b52-pairs-2",
+      "structural": "fail",
+      "criteriaMatches": 12,
+      "total": 12,
+      "error": "원문 인용 줄바꿈/문자 변형"
+    },
+    {
+      "label": "r2-b53-pairs-1",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 10,
+      "total": 12,
+      "errors": [
+        {
+          "pair": "actual-22-23",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "두 발화 모두 C API에서 런타임 DeprecationWarning은 필수가 아니며 컴파일러 경고로 충분하다는 입장에 동의합니다."
+        },
+        {
+          "pair": "actual-23-25",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "컴파일러 경고가 불가능한 경우 런타임 경고가 필요하다는 점과, 런타임 경고 발생도 엄격한 요구사항이 아닌 최선(best effort)이라는 점에 대해 의견을 같이합니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b53-pairs-2",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 12,
+      "total": 12,
+      "errors": []
+    },
+    {
+      "label": "r2-b53-new",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 8,
+      "total": 8,
+      "errors": []
+    },
+    {
+      "label": "r2-b54-pairs-1",
+      "model": "gemini-3.1-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 10,
+      "total": 12,
+      "errors": [
+        {
+          "pair": "actual-31-32",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "두 사람 모두 자신의 컴파일러 외에도 확인해야 한다는 best practice 추가를 지지하며, 이것이 특정 컴파일러를 공식 지원 목록으로 지정하는 것으로 오해받지 않아야 한다는 점에 동의함."
+        },
+        {
+          "pair": "actual-22-23",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "두 의견 모두 컴파일러 경고가 가능한 경우에는 그것으로 충분하지만, 불가능한 경우에는 런타임 경고가 필요하다는 동일한 조건을 전제로 함."
+        }
+      ]
+    },
+    {
+      "label": "r2-b54-pairs-2",
+      "model": "gemini-3.1-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 11,
+      "total": 12,
+      "errors": [
+        {
+          "pair": "actual-31-32",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "양측 모두 'Making Incompatible Changes' 섹션에 '자신의 컴파일러 외의 것도 체크하라'는 지침을 추가하는 것에 동의하고 있음."
+        }
+      ]
+    },
+    {
+      "label": "r2-b55-pairs-1",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 11,
+      "total": 12,
+      "errors": [
+        {
+          "pair": "actual-23-25",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "동일 작성자가 C API의 폐기 경고가 필수가 아닌 'best-effort'이며 안전하지 않을 경우 문서/주석으로 대체할 수 있다는 동일한 입장을 보완하여 설명하고 있다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b55-pairs-2",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 11,
+      "total": 12,
+      "errors": [
+        {
+          "pair": "actual-23-25",
+          "actual": "merge",
+          "expected": "separate",
+          "reason": "양쪽 모두 컴파일러 경고가 불가능한 경우 런타임 경고를 생략하면 안 되며 최선(best effort)을 다해야 한다는 동일한 입장을 공유합니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b56-pairs-1",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 12,
+      "total": 12,
+      "errors": []
+    },
+    {
+      "label": "r2-b56-pairs-2",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 12,
+      "total": 12,
+      "errors": []
+    },
+    {
+      "label": "r2-b57-author-controls",
+      "model": "gemini-3.5-flash-lite",
+      "structural": "pass",
+      "criteriaMatches": 8,
+      "total": 8,
+      "errors": []
+    }
+  ],
+  "limitations": [
+    "사전 고정 12쌍 각 2회이며 전체 의견 생성 품질을 나타내지 않는다.",
+    "B52는 구조 실패 원본 출력에서 decision만 수동 대조했으며 성공 결과로 세지 않는다.",
+    "B51 대비 B52의 차이는 이전 AI 해석을 제거한 것이지만 표본이 작아 인과 효과 확정 불가.",
+    "쌍별 동등성만으로 전체 그룹의 일관성/다중 입장/이유 보존은 해결되지 않는다.",
+    "B53~57은 구절 ID와 일부 입력 메타데이터의 연구 비교다. 실제 운영 전체 관점 분석 경로의 개선을 증명하지 않는다.",
+    "B56 두 회12/12 및 B57 한 회8/8은 제한된 비교이며 새 전체 토론과 복수 입장 추출을 검증해야 한다."
+  ],
+  "next": "원본 인용/작성자 메타데이터를 보존한 전체 토론 경로를 비교한다. 한 댓글의 복수 입장, 이유·조건 누락, 그룹의 일관성 및 본문 해설은 별도 미해결이다. 작은 쌍 검사에 프롬프트를 계속 맞추지 않는다."
+}

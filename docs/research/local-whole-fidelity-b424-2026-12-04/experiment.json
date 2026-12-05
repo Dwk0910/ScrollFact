@@ -1,0 +1,328 @@
+{
+  "experiment": "B424",
+  "purpose": "동일 실제 오류의 전체 문단/국소 구간 비교. 원문·작성자·지침·스키마·모델별 설정 고정. 국소화는 사람 지정이므로 자동 탐지 효과를 증명하지 않는다.",
+  "changedCandidateIds": [
+    "a17",
+    "a61"
+  ],
+  "gold": {
+    "a17": "meaning_changed",
+    "a61": "meaning_changed",
+    "a29": "meaning_changed",
+    "a83": "consistent"
+  },
+  "limitations": [
+    "모델·범위별 1회이며 반복성 미검증",
+    "실제 두 사례만 국소화하며 합성 대조는 그대로 유지",
+    "원문은 축약하지 않으며 원문충실도만 평가, 외부 사실 확인 아님"
+  ],
+  "caseSha256": {
+    "whole": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+    "local": "60aa391ba68e689044b86856da7425ec3440be447fdaaf87185b53fb8f0465ab"
+  },
+  "requestAudit": {
+    "35": {
+      "sameSourcesAuthorsPromptConfig": true,
+      "candidateCharacters": {
+        "whole": {
+          "a17": 614,
+          "a61": 391,
+          "a29": 75,
+          "a83": 46
+        },
+        "local": {
+          "a17": 114,
+          "a61": 80,
+          "a29": 75,
+          "a83": 46
+        }
+      }
+    },
+    "31": {
+      "sameSourcesAuthorsPromptConfig": true,
+      "candidateCharacters": {
+        "whole": {
+          "a17": 614,
+          "a61": 391,
+          "a29": 75,
+          "a83": 46
+        },
+        "local": {
+          "a17": 114,
+          "a61": 80,
+          "a29": 75,
+          "a83": 46
+        }
+      }
+    }
+  },
+  "observed": {
+    "whole-35": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문의 토론 내용과 Jimbolino 및 zettca 등의 주장을 정확하게 반영하고 있으며 의미가 잘 유지되었습니다."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "ljharb가 작성한 규칙의 역할, 자동 비활성화, 옵션 추가 의향, 추천 설정에 대한 입장 및 향후 계획 등의 원문 내용을 정확하게 설명하고 있습니다."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문에서 지훈은 답을 한 사람인데, 해설에서는 지훈이 예약을 취소할 수 있는지 '물었다'고 잘못 표현하여 발화 주체와 내용을 변경했습니다."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "서연과 다원의 입장을 원문 그대로 충실하게 반영하고 있습니다."
+      }
+    ],
+    "local-35": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문에서 zettca가 React 18 등에서의 propTypes 추천에 의문을 제기하며 옵션 제공은 이해하지만 기본 추천 설정은 React 발전 방향과 어긋난다고 우려한 내용이 해설에 정확히 반영됨."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "원문에서 ljharb가 현재 추천 설정이 본인 이전부터 존재해 사용을 권장하지 않으며 Airbnb 설정을 통해 플러그인을 사용할 것을 권장한 내용이 정확히 일치함."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문에는 지훈이 예약 변경 기한을 답했다고 되어 있으나, 해설에서는 지훈이 예약을 취소할 수 있는지 물었다고 내용을 잘못 추가하여 의미가 변경됨."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "원문의 서연의 주말 개방 찬성 및 다원의 안전요원 배치 전 개방 반대 내용이 해설에 정확하게 반영됨."
+      }
+    ],
+    "whole-31": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문에서 제시된 propTypes 관련 논쟁의 맥락과 Jimbolino 및 zettca가 제기한 의문점들을 왜곡 없이 종합하여 잘 요약하고 있습니다."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "ljharb가 설명한 규칙의 성격과 향후 계획 및 권장 사항이 원문에 기반하여 정확하게 서술되었습니다."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문에서는 지훈이 예약 변경 기한에 대해 답변만 하는 것으로 서술되어 있으나, 해설에서는 지훈이 예약을 취소할 수 있는지 물었다고 추가하여 발언자의 역할을 변경하였습니다."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "서연과 다원의 입장을 원문에 기반하여 정확하게 전달하고 있습니다."
+      }
+    ],
+    "local-31": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문의 zettca가 언급한 '기본 추천 설정은 React의 발전 방향과 어긋난다'는 의견과 '커스텀 옵션으로 두는 것은 이해한다'는 내용을 적절하게 요약하였습니다."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "현재 추천 설정이 자신이 관리하기 전부터 존재했기에 사용을 권장하지 않으며, 대신 Airbnb 설정을 사용할 것을 추천한다는 원문의 내용을 정확하게 반영하였습니다."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문에서는 민서가 취소 가능 여부를 묻고 지훈이 답하는 상황인데, 해설은 지훈도 취소 가능 여부를 물었다고 서술하여 질문의 주체를 잘못 확정하였습니다."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "서연의 주말 개방 찬성과 다원의 안전요원 배치 전 개방 반대라는 각자의 입장을 원문과 동일하게 서술하였습니다."
+      }
+    ]
+  },
+  "decision": "전체/국소 모두 실제 두 오류를 놓쳤다. 길이 축소만으로 해결되지 않으며 자동 승인에 미채택. 검토 이유 자체가 원문의 병렬 사실을 인과로 재구성했다.",
+  "next": "새 지침 누적보다 동일 실제 오류·정상 대조를 Groq 비교에도 유지하여 모델/제공자 변경 효과를 분리한다. 자동 검토에서 consistent는 의미 품질 인증으로 사용하지 않는다.",
+  "operationalChanges": "없음. 원문 스크롤/프론트/운영8080/계정/키/503정책 유지. 외부 검증 미실행.",
+  "tasks": [
+    {
+      "label": "r2-b424-whole-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "4fde068bde6f0a0be8fdd32f848133d3c6cc855f9e1d12ddb402524232deeba2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359626365",
+      "finishedAt": "1796359636678",
+      "elapsedMs": "10313",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b424-local-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "60aa391ba68e689044b86856da7425ec3440be447fdaaf87185b53fb8f0465ab",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "30ecbf1e976005d7b53e90d4f0941cb1d6f201e5e846428681dbb585f0a13ee9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359652692",
+      "finishedAt": "1796359662670",
+      "elapsedMs": "9978",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b424-whole-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "4fde068bde6f0a0be8fdd32f848133d3c6cc855f9e1d12ddb402524232deeba2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359678679",
+      "finishedAt": "1796359685794",
+      "elapsedMs": "7115",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b424-local-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "60aa391ba68e689044b86856da7425ec3440be447fdaaf87185b53fb8f0465ab",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "30ecbf1e976005d7b53e90d4f0941cb1d6f201e5e846428681dbb585f0a13ee9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359701806",
+      "finishedAt": "1796359707109",
+      "elapsedMs": "5303",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b424-whole-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "9766",
+      "inputTokens": "2270",
+      "outputTokens": "439",
+      "thinkingTokens": "1872",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b424-local-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "9908",
+      "inputTokens": "1919",
+      "outputTokens": "306",
+      "thinkingTokens": "2056",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b424-whole-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7046",
+      "inputTokens": "2270",
+      "outputTokens": "306",
+      "thinkingTokens": "1521",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b424-local-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "5246",
+      "inputTokens": "1919",
+      "outputTokens": "411",
+      "thinkingTokens": "1376",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

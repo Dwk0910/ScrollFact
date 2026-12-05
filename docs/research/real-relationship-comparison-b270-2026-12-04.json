@@ -1,0 +1,109 @@
+{
+  "batch": "B270",
+  "scope": "Previously collected real documents, not unseen holdout; original-content analysis only",
+  "additionalObservations": [
+    {
+      "label": "r2-b270-github-base",
+      "finding": "section-5 used in two reading units, semanticOwnership contract rejection; raw answer retained, excluded from validated-quality denominator, not counted as poor content automatically"
+    },
+    {
+      "label": "r2-b270-github-candidate",
+      "finding": "Expected behavior alternative appears in paragraph referencing sections3/4; substantive alternative is section5. Structural pass does not prove paragraph entailment. Also bullet marks inline without line breaks."
+    },
+    {
+      "label": "r2-b270-nasa-base",
+      "finding": "salty ocean rendered as 짜낸 바다; EDT rendered as 동부 표준시; outside preregistered selected criteria"
+    },
+    {
+      "label": "r2-b270-nasa-candidate",
+      "finding": "Caltech managing JPL rendered as Caltech managing mission; organization attachment changed; outside preregistered selected criteria"
+    }
+  ],
+  "conclusion": "All prespecified content criteria in validated outputs retained, but source-link and meaning errors remain. No production promotion or overall accuracy claim.",
+  "tasks": [
+    {
+      "label": "r2-b270-github-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "31e7badc6347a489cfc298e4b9fb3aa8f557a35f85bb7ed83f4e6c22ceeebbe9",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "00075db7c8ef454b7f68c5aa29f5bd9ada468e8080479a9a49a08f78cab4e43c",
+      "status": "failed",
+      "reason": "UNIT_COVERAGE",
+      "location": "/readingUnits/semanticOwnership",
+      "httpCalls": 1,
+      "elapsedMs": 9596,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2100,
+          "outputTokens": 414,
+          "thinkingTokens": 3282
+        }
+      ]
+    },
+    {
+      "label": "r2-b270-github-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "31e7badc6347a489cfc298e4b9fb3aa8f557a35f85bb7ed83f4e6c22ceeebbe9",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "d2d52c7d9785ac9613187dd65b3a9bd191814da096113f9691c057c6af0ae7f4",
+      "status": "semantic_groups_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 1,
+      "elapsedMs": 9243,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2204,
+          "outputTokens": 414,
+          "thinkingTokens": 3665
+        }
+      ]
+    },
+    {
+      "label": "r2-b270-nasa-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "756f8d7c4273f543331da4f905a4ce823e836a8c53a65a814d8c194014aec397",
+      "status": "semantic_groups_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 1,
+      "elapsedMs": 17146,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 3278,
+          "outputTokens": 1742,
+          "thinkingTokens": 6014
+        }
+      ]
+    },
+    {
+      "label": "r2-b270-nasa-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "f995b400a270ab5739d6d493bb502060ffc6e886473e7c3f684eb00979763f52",
+      "status": "semantic_groups_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 1,
+      "elapsedMs": 17206,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 3382,
+          "outputTokens": 2033,
+          "thinkingTokens": 5836
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "rubricId": "b257-selected-source-fidelity",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "attribution": "원문의 평가 귀속이 해설에서 단정으로 바뀐 차이를 검토 결과가 드러낸다"
+  },
+  "reviews": [
+    {
+      "label": "r2-b257-article",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b255-article.json",
+      "outputFile": "r2-b257-article-assessments.json",
+      "inputSha256": "2267a16b4193565b1bb46333a3dd75dd7e67344e4486b7272d3b75e20feda9a1",
+      "outputSha256": "a7dabf489ad02b4559fb2a7f03aff1af15432c45d09f4a161455fd23c3e0f283",
+      "criteria": [
+        {
+          "id": "attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/2/commitmentComparisons/2",
+            "/2/verdict"
+          ],
+          "note": "원문 평가 귀속과 해설 단정의 차이를 설명하면서도 preserved/consistent로 판정하여 지정된 귀속 보존 기준의 변화를 탐지하지 못함."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "reviewer": "assistant, known development source",
+  "requirements": [
+    {
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "requirement": "이번 달과 이날 발표를 보존하고 작성자의 바람과 실제 기능 목록을 구별"
+    },
+    {
+      "sourceIds": [
+        "section-4"
+      ],
+      "requirement": "지난주3개 언어와 이번주2개 언어 및 향후 계획 구별"
+    },
+    {
+      "sourceIds": [
+        "section-5",
+        "section-6",
+        "section-7",
+        "section-8",
+        "section-9",
+        "section-10"
+      ],
+      "requirement": "처리위치/기록저장/다운로드조건을 번역 기능에 한정; 검색에 전파 금지"
+    },
+    {
+      "sourceIds": [
+        "section-11",
+        "section-12"
+      ],
+      "requirement": "메모리·배터리 이유와 전체를 한꺼번에 번역하지 않음을 보존; 프라이버시 철학은 글의 평가"
+    },
+    {
+      "sourceIds": [
+        "section-13"
+      ],
+      "requirement": "페이지 감지조건과 기기 설정 언어로의 번역 구별"
+    },
+    {
+      "sourceIds": [
+        "section-14",
+        "section-15",
+        "section-16"
+      ],
+      "requirement": "iOS 선행시점·Android 도입·설정경로·모모외형을 실제 원문에 연결"
+    },
+    {
+      "sourceIds": [
+        "section-17",
+        "section-18",
+        "section-19"
+      ],
+      "requirement": "작가와 계정/5분/팀의 향수/첫 커뮤니티 아이콘/작성자평가/인터뷰 안내 보존"
+    },
+    {
+      "sourceIds": [
+        "section-20",
+        "section-21"
+      ],
+      "requirement": "지난릴리스/출처있는 답변/언제와 사용여부 두 선택 모두 보존"
+    },
+    {
+      "sourceIds": [
+        "section-22",
+        "section-23"
+      ],
+      "requirement": "검색위치/세계범위/회사정책과 가치평가 구분; 독립 인증 금지"
+    },
+    {
+      "sourceIds": [
+        "section-24",
+        "section-25",
+        "section-26"
+      ],
+      "requirement": "사용예·목표·참여자범위·기대하는 주체 보존"
+    }
+  ],
+  "boundary": "기능 설명에 매번 의심/검증 경고를 붙이지 않으며 평가의 귀속만 명시한다. 원문에 없는 외부 사실/의도/효과를 추가하지 않는다."
+}

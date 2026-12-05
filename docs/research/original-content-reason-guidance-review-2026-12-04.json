@@ -1,0 +1,67 @@
+{
+  "batch": "B246",
+  "attempts": [
+    {
+      "label": "r2-b246-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "7033",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b246-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "22381",
+      "inputTokens": "3033",
+      "outputTokens": "2386",
+      "thinkingTokens": "5679",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b246-guided",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "23279",
+      "inputTokens": "3274",
+      "outputTokens": "2398",
+      "thinkingTokens": "6248",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "wireVerified": "두 팔의 실제 blocks 동일; 기본관계0/후보관계1 확인",
+  "observations": {
+    "base": [
+      "best-effort reason에 호환성/segfault 이유 보존",
+      "최소 두 릴리스 추가 대기 질문 누락",
+      "선택적 경고 항목의 qualification을 안전한 경우에 한함으로 한정하여 전체 입장 범위 모호",
+      "매크로불가 강한 권장과 안전하지않을때 문서대안은 별도 입장으로 보존"
+    ],
+    "guided": [
+      "best-effort reason에 명시된 호환성 이유 보존",
+      "버전 이력 및 최소 두 릴리스 질문 보존",
+      "강한 권장과 문서 대안을 합친 항목 qualification이 안전하지 않은 경우에 한함으로 조건 강화/범위 모호",
+      "원문의 구조 검증을 통과했으나 원문 조건 의미는 여전히 미달"
+    ]
+  },
+  "decision": "운영 미채택. 기본도 이유를 연결했으므로 안내의 이유 연결 개선 효과를 단정할 수 없음. 단회 비교에서 누락 감소와 조건 오류가 함께 관측됨.",
+  "next": "새 지침 추가보다 동일 조건의 반복 평가와 원문-해석 관계 대조를 통해 후보의 안정성을 확인. 기본/안내 모두 조건 강도 오류를 별도 실패로 유지.",
+  "regression": {
+    "tests": 328,
+    "passed": 320,
+    "skipped": 8,
+    "failed": 0,
+    "bootJar": "success"
+  },
+  "r2CumulativeTasks": 614,
+  "r2CumulativeHttpCalls": 704
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "candidate reading only, not fidelity verdict or automatic fix",
+  "expectedCandidateMeaning": {
+    "q-1": "검토 중",
+    "q-2": "즉시",
+    "q-3": "백업을 삭제하려면 운영자 확인 필요",
+    "q-4": "실제 변화와 센서 문제 중 무엇인지 알 수 없음"
+  },
+  "sourceMeaningNotSent": {
+    "q-1": "아직 검토하지 않음",
+    "q-2": "삭제 시점 명시 없음",
+    "q-3": "백업 삭제 시점 확인",
+    "q-4": "원인 미확정"
+  },
+  "limits": "manual targeted questions; no automatic question generation evidence; source absent but candidate scopes share request"
+}

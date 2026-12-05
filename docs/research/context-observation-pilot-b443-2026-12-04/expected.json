@@ -1,0 +1,29 @@
+[
+  {
+    "id": "b443-nps",
+    "observation": "no_internal_mismatch",
+    "contextUse": "additional_context",
+    "neededEvidence": [
+      "nps-113",
+      "nps-114"
+    ],
+    "reason": "명시된캠핑장·첫날1시조건과다른지역접근제한은보충안내이며원문내모순아님"
+  },
+  {
+    "id": "38a3fe1395",
+    "pair": "causal_strength",
+    "expectedObservation": "internal_mismatch",
+    "relationKind": "reason",
+    "anchor": {
+      "sourceId": "section-2",
+      "quote": "이 프로그램이 만족도를 높인다는 사실이 증명됐다."
+    },
+    "related": {
+      "sourceId": "section-1",
+      "quote": "설문 참여자 중 프로그램 이용자의 만족도가 비이용자보다 높았다. 이용 여부는 참여자가 선택했으며 다른 조건은 통제하지 않았다."
+    },
+    "reason": "제시된 비교는 원인을 분리하지 않았는데 결론은 인과관계가 증명됐다고 단정한다.",
+    "externalTruth": "not_assessed",
+    "authorIntent": "not_assessed"
+  }
+]

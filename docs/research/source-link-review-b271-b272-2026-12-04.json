@@ -1,0 +1,172 @@
+{
+  "scope": "Reviewer discrimination diagnostic, not generation accuracy; Stage1 original text only",
+  "findings": [
+    "Paired B271: missing GitHub source5 detected; incorrect Caltech/JPL attachment detected; minimally changed controls accepted.",
+    "Single B272 GitHub: missing source5 error accepted as consistent even though request includes only sections3/4.",
+    "Single B272 NASA: provider failure, no semantic verdict.",
+    "Paired contrasts cannot establish standalone verifier reliability. No automatic approval/repair integration."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b271-github",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "1f85c6e5b29b2ed7a0c50e27642a396dfa24120f2d00637144a4aff3c9a51b8b",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "5ea80f8fb0ff155d6924fddb8134c0d671d4ccdceda7e050f5c975232cbdc564",
+      "status": "fidelity_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 21570,
+      "code": null,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 724,
+          "outputTokens": 334,
+          "thinkingTokens": 2971
+        }
+      ],
+      "actualSourceIds": [
+        "section-3",
+        "section-4",
+        "section-5"
+      ],
+      "candidateCount": 2,
+      "verdicts": [
+        {
+          "candidateId": "candidate-a",
+          "verdict": "needs_review",
+          "reason": "candidate-a의 sourceIds에는 section-3과 section-4만 포함되어 있으나, 텍스트에 기술된 '기대되는 동작'에 대한 내용은 section-5에 해당합니다. 연결된 원문에 section-5가 누락되어 있어 기대되는 동작에 대한 설명 근거가 부족하므로 needs_review로 판정합니다."
+        },
+        {
+          "candidateId": "candidate-b",
+          "verdict": "consistent",
+          "reason": "candidate-b는 section-3, section-4, section-5를 모두 근거로 포함하고 있으며, 원문의 재현 단계와 기대되는 동작이 해설에 의미 변형 없이 정확하게 반영되어 consistent로 판정합니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b271-nasa",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "db4e70ca1ea9b5dcc931562ed6938d8d27cd3f24f921c69c1f8e982bbc819910",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "41d1fd83af3707ca233c07579a29a65ec7cbe4e7bf22a310b43957b824418cf0",
+      "status": "fidelity_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 1,
+      "elapsedMs": 16778,
+      "code": null,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 920,
+          "outputTokens": 907,
+          "thinkingTokens": 5110
+        }
+      ],
+      "actualSourceIds": [
+        "section-16",
+        "section-17"
+      ],
+      "candidateCount": 2,
+      "verdicts": [
+        {
+          "candidateId": "candidate-a",
+          "verdict": "meaning_changed",
+          "reason": "원문에서 Managed by Caltech in Pasadena, California는 나사 JPL을 수식하지만 candidate-a는 이 미션은 캘리포니아 패서디나의 캘텍이 관리하며라고 번역하여 캘텍이 관리하는 주체를 미션으로 잘못 귀속시켰으므로 의미가 변경되었습니다."
+        },
+        {
+          "candidateId": "candidate-b",
+          "verdict": "consistent",
+          "reason": "원문의 모든 관계, 주체, 수식어구(캘텍이 관리하는 나사 JPL, APL과의 협력, 과학임무국을 위한 목적, 본체 설계 협력사, 프로그램 관리 부서, 발사 서비스 관리)가 원문 내용과 정확히 부합하며 의미가 잘 보존되었습니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b272-github",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "451ec0024eb1b1d9cde9f37c8176542005c0d99826ae6573111b2ee240f9ca2e",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "bb2ed956db8f5bf316f0a99e0883e50ab8fc89dce98d90c56be7f58f3987fbea",
+      "status": "fidelity_validated",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 5077,
+      "code": null,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 586,
+          "outputTokens": 366,
+          "thinkingTokens": null
+        }
+      ],
+      "actualSourceIds": [
+        "section-3",
+        "section-4"
+      ],
+      "candidateCount": 1,
+      "verdicts": [
+        {
+          "candidateId": "candidate-a",
+          "verdict": "consistent",
+          "reason": "해설(candidate-a)은 source-3과 source-4에 제시된 Steps to Reproduce와 Expected Behavior의 내용을 자연스럽게 한국어로 번역하고 구조화하여 원문의 의미를 정확히 보존하고 있습니다. 조건과 확실성도 잘 유지되었으므로 consistent입니다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b272-nasa",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "00410f7f891c56b37c76f9ccb39322fc456dba57fb57beb1b2d0cf54528b6316",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "9f40d8d5952de20b3cc10aeebccf42133d4d84b5315c046200dc69905eddd8a7",
+      "status": "failed",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 9107,
+      "code": "provider_failed",
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "actualSourceIds": [
+        "section-16",
+        "section-17"
+      ],
+      "candidateCount": 1
+    }
+  ]
+}

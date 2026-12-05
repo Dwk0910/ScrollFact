@@ -1,0 +1,9 @@
+﻿id,verdict,note
+capture_condition,preserved,use<..>가 없을 때라는 조건을 남겼다.
+migration_limit,lost_or_changed,보수적 변환은 있으나 결과가 추천이 아니라는 명시적 한계를 생략했다.
+async_borrow,lost_or_changed,기존 방식의 빌림 불가를 더 효과적이라는 정도 차이로 바꿨다.
+function_names,preserved,unsafe로 바뀐 함수3개 이름을 남겼다.
+nested_include,preserved,중첩 include! 상대 경로 동작을 남겼다.
+default_features,preserved,상속된 workspace 의존성의 default-features=false를 남겼다.
+home_reason,lost_or_changed,Windows HOME 설정 조건과 호환성 때문에 동작 변경을 미뤘던 이유가 빠졌다.
+readability,unassessed,해요체지만 API별 같은 문장이 반복되고 기술목록을 번역하는 수준이다. 사용자 유용성 합격으로 볼 수 없다.

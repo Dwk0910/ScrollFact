@@ -1,0 +1,65 @@
+{
+  "run": {
+    "label": "r2-b661-cluster-only",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796457688411,
+    "contract": "perspective-cluster-replay",
+    "caseSha256": "ad9fc3931a61a6dd851389a93efaf0d72c60b9b4846e4fa84bc7714d2fad2ca4",
+    "promptSha256": "1431bcbe1eb7df35976ad8289306a965a56296857fc56be6c307ae9a42b7962a",
+    "sourceCount": 8,
+    "sourceCharacters": 693,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 65000,
+    "maximumHttpCalls": 1,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "1a950d9ef368fab811b7852ebc20cbc663086694878dc871af6fd7eef98d6224",
+    "usage": {
+      "promptTokenCount": 18023,
+      "candidatesTokenCount": 283,
+      "totalTokenCount": 18306,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 18023
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "resolvedModel": "gemini-3.5-flash-lite",
+    "status": "cluster_replay_structurally_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 2943,
+        "inputTokens": 18023,
+        "outputTokens": 283,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796457691855,
+    "requestId": "26216a27-0a7d-4589-846a-46658455de66",
+    "elapsedMs": 3444
+  },
+  "checks": {
+    "everyCommentExactlyOnce": true,
+    "quotesExact": true,
+    "positionsAndConditionsPreserved": true,
+    "questionNotOpposition": true,
+    "quotedIntentNotAttributedToAuthor": true
+  },
+  "decision": "사용가능;제목길이는경미메모",
+  "limitations": [
+    "연구용저장단계재생,운영전체작업완료로소급하지않음",
+    "B659와합쳐본문·댓글읽기·묶기각각확인;단일실행성공률아님",
+    "생성조건부동의이유는별도동기미명시로보존",
+    "새합성자료1건"
+  ],
+  "apiCalls": 1
+}

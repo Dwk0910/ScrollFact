@@ -1,0 +1,37 @@
+{
+  "readingUnits" : [ {
+    "endSourceId" : "section-1",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-1" ],
+      "text" : "**Arkellys**가 이 이슈를 열었다. React 19 업그레이드 가이드에 따르면 React 19에서는 `propType` 검사 기능이 React 패키지에서 제거되고, 기존 `propTypes` 사용은 조용히 무시된다. React 팀은 `propTypes`를 쓰고 있다면 TypeScript나 다른 타입 검사 도구로 이전할 것을 권고한다. Arkellys는 이 변경 사항이 공식 릴리스를 기다려도 될 것 같지만, 상황이 이렇다면 [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) 규칙을 recommend 설정에서 제거하는 것이 맞지 않느냐고 제안했다."
+    } ],
+    "title" : "React 19에서 propTypes가 제거되면서 recommend 설정에서 규칙을 빼야 되나"
+  }, {
+    "endSourceId" : "section-4",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-2" ],
+      "text" : "**ljharb**는 이 규칙을 절대 제거해야 할理由是 없다고 답했다. `react/prop-types` 규칙이 propTypes runtime 검사를 하는 것 외에도 **TypeScript 타입에 기반한 검사도 수행**하기 때문이다. 다만 React 버전이 19 이상 thì runtime propTypes를 허용하거나 권유해서는 안 된다는 점은 인정했다."
+    }, {
+      "sourceIds" : [ "section-3", "section-4" ],
+      "text" : "**Jimbolino**는 새로 만든 React 프로젝트에서 ESLint를 처음 돌린 뒤 모든 컴포넌트에 propTypes을 추가하게 되었다고 말했다. 만약 React 15 이상이고 TypeScript가 안 쓰이는 경우 규칙이 자동으로 꺼지면 좋겠다는 제안을 했다. 하지만 ljharb는 TypeScript가 아닌 경우의 propTypes는 React 15, 16, 17, 18에서 모두 정상적으로 동작하므로 그런 조건으로 자동 비활성화하는 것은 성립하지 않는다고 반박했다."
+    } ],
+    "title" : "규칙을 아예 지우면 안 되는 이유와 자동 비활성화 조건 논쟁"
+  }, {
+    "endSourceId" : "section-8",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-5", "section-6" ],
+      "text" : "Jimbolino는 React 공식 블로그를 인용해, PropTypes은 **2017년 4월 v15.5.0**에서 비추천(deprecated) 상태가 되었다고 짚었다. 여전히 동작하고 다음 버전에서 조용히 무시될 뿐이지만, 비추천된 기능이 **recommend**规则 세트에 있는 것은 프로젝트에 비추천 기능을 추가하도록 유도하는 것이라고 주장했다. ljharb는 7년째 제거되지 않은 것은 그만큼 가치가 있다는 뜻이고, \"프로젝트 팀이 지저분하다고 한다\"는 것만으로는 recommend에서 빼는 이유가 되지 않는다고 대응했다."
+    }, {
+      "sourceIds" : [ "section-7", "section-8" ],
+      "text" : "Jimbolino는 TypeScript를 안 쓰는 사용자를 염두에 두고, React 18에서 추가해 놓고 React 19에서 사라지는 propTypes을 왜 권하는지 이해가 안 간다고 다시 물었다. **zettca**는 ljharb의 \"7년째 안 지워졌으니 가치가 있다\"는 논리를 물었다. React 팀은 후방 호환성을 진지하게 대하는 팀이고, 다음 major 버전에서 바로 안 지운다고 해서 비추천 정도가 낮아지는 것은 아니라는 점 때문이다. zettca는 새로운 프로젝트들에게 React 팀이 수년간 비추천이라고 해온 API를 사용하는 코드를 추가하도록 recommend 설정이 권유하는 것이React 진化和 발전에 반대되는 것이 아닌가 하고 의문을 제기했다. 규칙 자체가 존재하는 것은 opt-in으로 이해할 수 있지만, recommend 설정에 있는 것은 납득하기 어렵다는 것이다."
+    } ],
+    "title" : "'비추推荐된지는 7년'이지만 recommend에 있어야 하는가"
+  }, {
+    "endSourceId" : "section-9",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-9" ],
+      "text" : "ljharb는 최종적으로 이 규칙이 **propTypes 검사를 넘어선 내용도 확인**한다고 명확히 하면서, React 19 이상에서는 propTypes 관련 검사가 자동으로 비활성화되어야 한다고 답했다. propTypes를 지원하지만 그 혜택을 원하지 않는 이전 React 버전을 쓰는 팀을 위해, 해당 검사를 opt-out할 수 있는 옵션을 넣는 것도 괜찮다고 밝혔다. recommend 설정 자체에 대해서는 스스로가 그 설정을 만들어본 적도 없고 사용자들에게 쓰라고 권유하지도 않는다고 말했다. 실제로는 airbnb 설정을 통해 이 플러그인을 쓰는 것을 권하고 있다. semver major를 내게 되면 recommend 설정은 아예 제거되거나 airbnb 설정의 react 부분과 동일한 구성이 될 계획이라고 덧붙였다."
+    } ],
+    "title" : "ljharb의 설명: 규칙의 범위, 자동 비활성화 계획, recommend 설정의 미래"
+  } ]
+}

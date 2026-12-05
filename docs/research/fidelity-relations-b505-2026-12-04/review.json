@@ -1,0 +1,31 @@
+{
+  "result": {
+    "truePositive": 3,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 1,
+    "deferred": 0
+  },
+  "criticalFailure": "candidate-7 sourceRelations도 환불받다로 바뀌어 후보 오류를 원문 관계에 복사했다. candidate-2의 같은 원문은 환불로 추출했다.",
+  "additionalReasonFailure": "candidate-8은 오류라는 라벨은 맞으나 여울의 침묵 대신 가람의 제품상태 동의부정을 sourceRelations로 골라 관련없는 두 명제를 대조했다. 라벨 정확성과 이유의 타당성을 분리해야 한다.",
+  "decision": "관계구조화 검토 미채택: 핵심 거짓승인 잔존, 비용 증가",
+  "costVersusB504": {
+    "tokens": {
+      "before": 4268,
+      "after": 5832,
+      "increasePercent": 36.6
+    },
+    "latencyMs": {
+      "before": 6182,
+      "after": 8664,
+      "increasePercent": 40.1
+    }
+  },
+  "interpretation": "한 요청 안에서 원문과 후보 관계를 따로 적으라는 지시만으로 독립된 원문 해석을 확보하지 못함. 후보 영향이라는 관찰과 내부 원인 확정은 구별한다.",
+  "next": "기존 ClaimFrameResearch를 재사용해 후보/정답을 전송하지 않는 원문 전용 추출을 우선 검증. 추출 정확성이 확인되기 전에 그 결과를 검토의 정답으로 취급하지 않음.",
+  "limits": [
+    "동일합성대조8개 단회",
+    "관계 구조 검증 통과는 의미/이유 검증 아님",
+    "독립 추출은 호출 비용을 추가하므로 재사용/캐시 가능성과 총시간을 평가해야 함"
+  ]
+}

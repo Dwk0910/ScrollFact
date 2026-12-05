@@ -1,0 +1,6 @@
+﻿label,model,scenario,status,taskMs,httpAttempts,http503,tokenReports,missingTokenReports,inputTokens,outputTokens,thinkingTokens
+r2-b344-original,gemini-3.1-flash-lite,original,validated,8604,1,0,1,0,5753,282,2962
+r2-b344-control,gemini-3.1-flash-lite,partial_control,validated,12533,1,0,1,0,5996,495,4854
+r2-b345-original,gemini-3.5-flash-lite,original,validated,19763,1,0,1,0,5753,1028,5304
+r2-b345-control,gemini-3.5-flash-lite,partial_control,failed,7289,2,2,0,2,,,
+r2-b345-control-repeat,gemini-3.5-flash-lite,partial_control,validated,18009,1,0,1,0,5996,557,3972

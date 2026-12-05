@@ -1,0 +1,22 @@
+{
+  "verificationStatus" : "not_requested",
+  "semanticQuality" : "not_assessed",
+  "assessments" : [ {
+    "contextUse" : "additional_context",
+    "explanation" : "삼항 연산자 조건에 괄호를 추가하는 방안에 대해, 연산자가 없는 조건에는 괄호를 넣지 않고 &&나 || 같은 이중 논리 연산자가 포함된 조건에만 괄호를 제한적으로 적용하는 대안이 제시되었습니다.",
+    "observation" : "no_internal_mismatch",
+    "relatedSourceIds" : [ "section-3" ],
+    "sourceId" : "section-4",
+    "anchor" : {
+      "sourceId" : "section-4",
+      "quote" : "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that?\r\n\r\nThat's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)?\r\n\r\nA potential downside is that ternaries which would otherwise format like\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return valA && valB_longlonglonglonglonglonglonglonglonglonglong\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\nmight then format like:\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return (valA && valB_longlonglonglonglonglonglonglonglonglonglong)\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\n(including the parens even though the code isn't as confusing without them)",
+      "sourceAuthor" : "josephfrazier"
+    },
+    "related" : [ {
+      "sourceId" : "section-3",
+      "quote" : "Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that?\r\n\r\nI'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't.\r\n\r\nI'm :-1: on this.",
+      "sourceAuthor" : "lydell"
+    } ],
+    "classificationBasis" : "model_interpretation_not_verified"
+  } ]
+}

@@ -1,0 +1,99 @@
+{
+  "experiment": "B427",
+  "tasks": [
+    {
+      "label": "groq-b427-oss-repeat",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "5ffc1f544b6cdcf4eb8d1241595ad784fe1d6f05b5b4c0c9f6ee20342816d391",
+      "startedAt": 1796360513711,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "996",
+            "x-ratelimit-remaining-tokens": "698",
+            "x-ratelimit-reset-requests": "5m45.6s",
+            "x-ratelimit-reset-tokens": "54.765s"
+          },
+          "providerUsage": {
+            "total_tokens": 7483,
+            "prompt_tokens": 4013,
+            "completion_tokens": 3470,
+            "reasoning_tokens": 2639
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 8098
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796360521825,
+      "elapsedMs": 8114
+    },
+    {
+      "label": "groq-b427-qwen",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "5bca86cecd60d1db8740faa5f8c2b56b4d285c077e9757777bd34471b3cb97f5",
+      "startedAt": 1796360521844,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 400,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "4147",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "28.897s"
+          },
+          "providerErrorCode": "json_validate_failed",
+          "classification": "HTTP_400",
+          "elapsedMs": 2586
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_400",
+      "httpCalls": 1,
+      "finishedAt": 1796360524439,
+      "elapsedMs": 2595
+    }
+  ],
+  "requestAudit": {
+    "ossMediumRepeatExactRequestMatch": true,
+    "qwenOnlyModelFieldDiffers": true
+  },
+  "manualReview": {
+    "oss": "경험/AND 조건은 복원했지만 zettca의 opt-in 수용·추천 반대까지 Jimbolino에게 잘못 귀속. should를 자동 비활성화될 것이라는 예측으로 바꾸고 구현 약속은 아니라는 설명을 덧붙임. 이전 버전 조건은 복원했지만 비추천·미래 가정은 미복원. 문체 혼합과 부자연스러운 연결.",
+    "qwen": "HTTP400 json_validate_failed. 최종 답변이 없어 의미 품질 평가 불가."
+  },
+  "decision": "속도는재현됐지만의미개선미확인. GPT-OSS운영전환미채택. Qwen한번의형식실패를지능평가로해석하지않음.",
+  "limitations": [
+    "같은영어개발토론→한국어해설사례1개",
+    "수동진단을준수정실험으로자동오류탐지와다름",
+    "model별medium내부연산량동등가정불가",
+    "실패사용량미보고"
+  ],
+  "next": "원문부터새로작성하는해설과수정작업을분리평가해야함. 제한편집만으로전체모델품질을판정하지않음."
+}

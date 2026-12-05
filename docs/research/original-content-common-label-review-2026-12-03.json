@@ -1,0 +1,20 @@
+{
+  "scope": "B113 corrected-policy and night known regressions; B114 new synthetic grouping-only fixture fixed before generation, literal hand-authored positions not end-to-end extraction.",
+  "policy": {
+    "1": {
+      "targets": 12,
+      "groups": 12,
+      "finding": "Runtime warning requirement appears as multiple separate targets; c22/c23/c25 no longer wrongly merged, but comparison structure lost; c25 title still compresses default/exception."
+    },
+    "2": {
+      "targets": 12,
+      "groups": 12,
+      "finding": "Runtime warning requirement appears as multiple separate targets; c22/c23/c25 no longer wrongly merged, but comparison structure lost; c25 title still compresses default/exception."
+    }
+  },
+  "night": "Retains equivalent after-work access reasons together and commercial reason separate.",
+  "newRecords": "One target/three groups:1+4 paper notes allowed/photos forbidden,2 photos allowed/no sharing,3 all electronics forbidden. Important conditions retained.",
+  "decision": "Generic common-support prompt avoids union label on these runs but fragments shared policy into separate targets. Need separate target alignment from stance grouping, without weakening source/condition preservation.",
+  "stage": "Original-content only; no external verification.",
+  "validation": "4tasks/4HTTP structure pass; no Java changes; latest full regression B105 257total/249passed/8skipped/0failures,bootJar success."
+}

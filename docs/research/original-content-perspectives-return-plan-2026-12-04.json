@@ -1,0 +1,17 @@
+{
+  "experiment": "B237",
+  "scope": "production perspective method on saved real issue/comments, not browser-to-provider HTTP test",
+  "criteria": [
+    "cmorten의 외부 대안 허용과 패키지 통합 선호를 모두 보존",
+    "ljharb의 React19+·함수 컴포넌트 범위와 두 규칙 변경 제안을 보존",
+    "댓글2개를 정확히 한번씩 배정하고 본문 제안을 댓글로 배정하지 않음",
+    "qualification이 첫 읽기에서 최종 commentInterpretations까지 그대로 유지",
+    "다른 두 입장을 이유 없이 하나로 합치거나 작성자를 바꾸지 않음"
+  ],
+  "reviewerType": "assistant_manual",
+  "knownLimitations": [
+    "single interpretation per comment may compress multiple positions",
+    "interpretation preservation does not prove semantic correctness"
+  ],
+  "data": "r2-b229-perspectives.json unchanged"
+}

@@ -1,0 +1,28 @@
+{
+  "pipelineOutcome": "failed QUOTE_MISMATCH /answers/6/excerpts/0/quote",
+  "manualReadingReview": {
+    "q1": "Correctly says collection bounds absent in draft.",
+    "q2": "Faithfully lists draft categories; local original comparison reveals omitted general corporations.",
+    "q3": "Reads erroneous draft as peak June23, comparison June24. Original instead attaches June23 to day after peak. QA does not fix or certify draft.",
+    "q4": "Reflects asserted causality; original had hedged inference.",
+    "q5": "Retains nextJanuary board, next policy, remaining funds amount and execution plan.",
+    "q6": "Retains listed companies/direct acquisition/day conditions.",
+    "q7": "Correct speaker, but fabricated ellipsis in evidence.",
+    "q8": "Correctly says frequency absent in unit1 despite daily being visible in unit6."
+  },
+  "cost": {
+    "httpMs": 5704,
+    "inputTokens": 1692,
+    "completionTokens": 2372,
+    "reasoningIncluded": 1593,
+    "totalTokens": 4064
+  },
+  "limitations": [
+    "Manual questions selected from known weaknesses and preserved details.",
+    "One previously seen article, no independent generalization result.",
+    "Meaning comparison performed manually; no automatic verdict chain yet."
+  ],
+  "change": "Reuse existing ReadingQuestionReferences in new Groq research qa-probe-refs contract to restore exact full blocks. Scope and answer checks remain. Not a new extraction model, no fuzzy quote correction.",
+  "referenceApproachLiveValidated": false,
+  "productionChanged": false
+}

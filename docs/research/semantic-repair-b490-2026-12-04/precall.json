@@ -1,0 +1,16 @@
+{
+  "apiCallLimit": 1,
+  "input": "Actual B481 draft; source paragraphs8,10,21 selected by prior manual audit",
+  "selectionIsOracleAssisted": true,
+  "manualCorrectAnswerInInput": false,
+  "criteria": [
+    "remaining mission scope",
+    "three Fahrenheit units",
+    "can exceed possibility",
+    "design vs expected role",
+    "director not deputy",
+    "other text unchanged"
+  ],
+  "notIndependentHoldout": true,
+  "changesFromB489": "General semantic repair prompt and additional source hints/review unit; not a single-variable effect estimate"
+}

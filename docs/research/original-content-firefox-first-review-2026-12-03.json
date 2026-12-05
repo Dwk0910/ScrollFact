@@ -1,0 +1,48 @@
+{
+  "source": "https://www.firefox.com/en-US/blog/firefox-146/",
+  "scope": "26 original text blocks, headings retained, first unseen source before B89 then regression. Manual researcher extraction excludes figures/linked pages. Not a test of extension extraction or opinions.",
+  "predeclaredCriteria": "backend/ScrollFact/src/test/resources/quality/r2-b89-firefox-criteria.json",
+  "repeats": 2,
+  "result": "Both five reading units, contiguous original references validated; key platform and offline download condition preserved.",
+  "differences": [
+    {
+      "run": 1,
+      "preserved": [
+        "language rollout sequence",
+        "device-language target",
+        "partial page processing resource reason",
+        "Android setting path and Momo author/sketch/community origin",
+        "Perplexity optionality and previous release"
+      ],
+      "concerns": [
+        "privacy and product-value claims delivered in assertive narrator voice",
+        "content not leaving device expressed as no leakage, potentially reads as stronger general security promise",
+        "translated product enthusiasm retained rather than clearly attributed"
+      ]
+    },
+    {
+      "run": 2,
+      "preserved": [
+        "language rollout sequence",
+        "device-language target",
+        "offline download prerequisite",
+        "platform distinction",
+        "Momo creator and origin",
+        "optional Perplexity"
+      ],
+      "missing": [
+        "Perplexity previous release timing",
+        "years of research background",
+        "linked creator interview invitation"
+      ],
+      "concerns": [
+        "intro says today disclosed but search section omits previous release, leaves temporal ambiguity",
+        "awkward 이제 그럴 필요가 없어졌어요 follows absence of translation feature",
+        "product value protection claim sounds endorsed",
+        "ending title generic 마무리하며"
+      ]
+    }
+  ],
+  "limits": "Not all concerns are factual contradictions; distinguish source omission, scope strengthening, attribution clarity and awkward prose. No external factual validation.",
+  "next": "B90 same soft narrative research contract control vs generic voice attribution instruction; source is now a known regression."
+}

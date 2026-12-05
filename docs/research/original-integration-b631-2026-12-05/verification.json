@@ -1,0 +1,30 @@
+{
+  "experiment": "B631",
+  "productionMode": "original",
+  "tests": {
+    "tests": 511,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "liveApiCalls": 0,
+  "verified": [
+    "gzip multipart부터 result까지 통합 모드",
+    "원문 selector와 본문 의미 단위 별도 보존",
+    "구절 판단/댓글 원문/댓글 조건/이미지 실패 보존",
+    "댓글 없으면 기사 인용 게이지 생성 안 함",
+    "외부 자료 미전달/미수집",
+    "계정 변경 후 접수 시점 설정 유지",
+    "분석 단계 실패 전파/부분완료로 위장하지 않음",
+    "성공 단계별 토큰 합산"
+  ],
+  "notVerified": [
+    "통합 실제 AI 호출의 의미 품질/지연/비용",
+    "브라우저 표시",
+    "Context Guard 통합",
+    "원문별 사실/가치 오분류 해결"
+  ],
+  "tradeoff": "현재 기존 구절 분석과 본문 해설/의견 분석을 순차 구성해 중복 생성과 최대4기본 생성 호출이 남음; default reader 전환하지 않음",
+  "serverRestarted": false
+}

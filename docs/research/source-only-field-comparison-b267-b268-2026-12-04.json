@@ -1,0 +1,91 @@
+{
+  "batches": [
+    "B267",
+    "B268"
+  ],
+  "scope": "Two source-only cases per prompt; one actual TUI issue and one synthetic explicit-browser control. No existing draft supplied.",
+  "findings": [
+    "B267 misattributes separate Version latest to the browser in both cases. Error therefore occurs during source-only generation too; differing generation/edit tasks prevent a causal claim about draft priming.",
+    "B268 adds field-list presentation instruction. Actual case separates OS, unspecified Browser examples and Version latest correctly, but does not render a Markdown list.",
+    "B268 explicit-browser control still calls Safari 18 latest. Also introduces three reproduction methods where source describes a sequence.",
+    "Two cases do not establish robustness or prompt superiority. Neither prompt promoted to production."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b267-actual",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "4dec8cafb69f416d52b067955bd3ffde0bb9c12552b2fa1d4cb66b12c109ffc0",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 7535,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2239,
+          "outputTokens": 418,
+          "thinkingTokens": 2450
+        }
+      ]
+    },
+    {
+      "label": "r2-b267-explicit-browser",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "c5d7a44ec205510c5c3e65402aaa367bfcac2f7d8c4a1d41673b195809ee1f5a",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "c2b69dad2e72e11fc3c5c2c2ddc2e270beb2fa51d7168166b9d4c6db26b37db1",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 7630,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2216,
+          "outputTokens": 624,
+          "thinkingTokens": 2851
+        }
+      ]
+    },
+    {
+      "label": "r2-b268-actual",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "39089ed8bfae9ed9776f7d621f14f9691335d2bba8541f19686209a1a467f1f7",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 9853,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2343,
+          "outputTokens": 430,
+          "thinkingTokens": 3146
+        }
+      ]
+    },
+    {
+      "label": "r2-b268-explicit-browser",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "c5d7a44ec205510c5c3e65402aaa367bfcac2f7d8c4a1d41673b195809ee1f5a",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "13489e066d6a3a98ba9c31074eb89f8128afc280ca527c4e585c63b370397889",
+      "status": "semantic_groups_validated",
+      "httpCalls": 1,
+      "elapsedMs": 5965,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2320,
+          "outputTokens": 571,
+          "thinkingTokens": 1739
+        }
+      ]
+    }
+  ]
+}

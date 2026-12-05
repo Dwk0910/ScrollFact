@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "status": "manual_design_not_model_validated",
+  "apiCalls": 0,
+  "examples": [
+    {
+      "id": "N11",
+      "task": "narrative",
+      "origin": "assistant_authored_synthetic",
+      "title": "검토 구절 밖에 연결된 발언자 보존",
+      "source": [
+        "윤하진",
+        "도시기록관 자료관리팀장",
+        "윤하진 도시기록관 자료관리팀장은 “정리가 끝나면 공개할 수 있다”고 말했다."
+      ],
+      "exemplar": "윤하진 도시기록관 자료관리팀장은 자료 정리가 끝나면 공개할 수 있다고 말했어요.",
+      "counterexample": "이름이 직책 구절에 없으므로 삭제한다. 도시기록관 자료관리 부팀장은 정리가 끝나면 공개한다고 말했어요.",
+      "teachingPoint": "검토 기준 구절이 직책 한 줄이어도 연결 원문 전체에 이름이 있으면 삭제하지 않는다. 팀장을 부팀장으로 바꾸지 않고 공개 가능성을 확정으로 바꾸지 않는다. 검토 구절은 유일한 근거라는 뜻이 아니다. 다만 주변에 다른 이름이 있다는 이유만으로 발언자라고 추정하지 말고 발언 연결이 명시된 세 번째 문장을 근거로 삼는다.",
+      "externalVerification": "not_requested"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "result": "HTTP429 TPD; no quality output",
+  "limit": 200000,
+  "used": 199208,
+  "requested": 2570,
+  "retryAfterSeconds": 769,
+  "actualTokens": null,
+  "additionalCalls": 0,
+  "codeChange": "Research qa-probe supports optional question.blockIds. Clean input preserves declared scope; exact quotes from other blocks rejected. Empty/duplicate/foreign scope rejected. Legacy behavior unchanged when absent.",
+  "limits": "The failed B529 request had no structured blockIds. New enforcement has local tests only, not a model result. It rejects wrong citations but does not guarantee semantic independence or full information coverage.",
+  "productionChanged": false
+}

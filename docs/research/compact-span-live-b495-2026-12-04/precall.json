@@ -1,0 +1,14 @@
+{
+  "maximumHttpCalls": 1,
+  "sourceAndDraftUnchanged": true,
+  "onlyCompactTableAndFormatInstructionChanged": true,
+  "criteria": [
+    "source scope",
+    "possibility",
+    "temperature units and roles",
+    "speaker attribution and title",
+    "steel comparison preserved",
+    "no unrelated change"
+  ],
+  "noIndependentHoldout": true
+}

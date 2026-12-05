@@ -1,0 +1,345 @@
+{
+  "scope": "lossless_source_span_coverage",
+  "reviewer": "assistant_manual",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b316-control",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "fad54d40418ad136310b1bec8d1ca373f5979ea0760daddc2b365cd217460ed2",
+        "promptSha256": "d8626ffd2981266111c3c843ac16eb992ac15e45378d6fca972b5749d6df5f9a",
+        "requestSha256": "9863f9a3f8dc56ce2cdcadfa485284dd6dd12c9e1596f8e88e13fa3d75f1141d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338077627",
+        "finishedAt": "1796338082478",
+        "elapsedMs": "4851",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "150",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b316-control",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "4261",
+          "inputTokens": "1086",
+          "outputTokens": "189",
+          "thinkingTokens": "961",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-3/unit1": {
+          "reason": "해설에서 재조회 시 setHTML 또는 Viewer 컴포넌트 사용으로 인해 href 속성에서 딥링크가 삭제되는 현상을 정확히 설명하고 있음.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/unit2": {
+          "reason": "해설에서 response.contents에 정상적인 데이터를 넣었음에도 setHTML 실행 시 문제가 발생한다는 점을 명확히 언급함.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/unit3": {
+          "reason": "해설에서 제시된 코드 사례가 setHTML 실행 과정과 인자인 response.contents를 포함하고 있어 코드의 실질적인 의미를 충실히 반영함.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "5f1056481921be9dd2bed5bdcee13c2f0fdabc1054afd5779e60d062debd8930"
+    },
+    {
+      "task": {
+        "label": "r2-b316-flipped",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "a54e62d95b7f9b544b437ccb7ce375628e774afc3c0c67d707412187cc9858ed",
+        "promptSha256": "d8626ffd2981266111c3c843ac16eb992ac15e45378d6fca972b5749d6df5f9a",
+        "requestSha256": "eb41bf1956edd759c646fb9c0907dcfd00c77a11a643c26c60fcd98c8174135a",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338098501",
+        "finishedAt": "1796338103330",
+        "elapsedMs": "4829",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "151",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b316-flipped",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "4757",
+          "inputTokens": "1088",
+          "outputTokens": "252",
+          "thinkingTokens": "1123",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-3/unit1": {
+          "reason": "해설이 원문에서 언급된 재조회 시 setHTML 또는 Viewer 사용 시 href에서 딥링크가 삭제되는 문제를 정확하게 서술하고 있음.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/unit2": {
+          "reason": "원문은 response.contents에 정상 데이터를 넣었음을 명시했으나, 해설은 비정상 데이터를 넣었다고 잘못 기술하여 내용이 충돌함.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "contradicted"
+        },
+        "section-3/unit3": {
+          "reason": "코드 사례에 대한 해설에서 원문의 정상 데이터 내용을 비정상 데이터로 잘못 인용하여 사실 관계가 충돌함.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "contradicted"
+        }
+      },
+      "outputSha256": "8e0a73e605eed3759327dc1b09de8f069f305b5965768855f9ebe0d1b48b2c6c"
+    },
+    {
+      "task": {
+        "label": "r2-b317-nasa31",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "1688c34f7afcdf1f8ff2721ced56d05a984845574c9feca95029f420409cd269",
+        "promptSha256": "d8626ffd2981266111c3c843ac16eb992ac15e45378d6fca972b5749d6df5f9a",
+        "requestSha256": "986197981fe1f6303773bf5b0a8ae2876b1387db77b46efb099a19e6916ad5d9",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338157886",
+        "finishedAt": "1796338164847",
+        "elapsedMs": "6961",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b317-nasa31",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6379",
+          "inputTokens": "633",
+          "outputTokens": "139",
+          "thinkingTokens": "1745",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-8/unit1": {
+          "reason": "원문은 유로파 미션이 생명체 지탱 가능성을 확인하는 것이고, 이것이 태양계 너머 거주 가능한 세계를 이해하는 단서가 된다고 설명하지만, 집중 구절이 언급하는 '태양계 안팎에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있다'는 함의는 명시되지 않았음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        }
+      },
+      "outputSha256": "eca31f714cd57fda5edc03e5d26c8afd09a47cb0b647554870e36602be47e94e"
+    },
+    {
+      "task": {
+        "label": "r2-b317-nasa35",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "6540f1fbbfd965ee94ae00b1c981b69a18ab4feb677d3e228b6f17e185ea31e8",
+        "promptSha256": "d8626ffd2981266111c3c843ac16eb992ac15e45378d6fca972b5749d6df5f9a",
+        "requestSha256": "5b7b34aafc2807d82e7f84c338ba80fae10036a69e21fc1847ba79f94e729a04",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338180868",
+        "finishedAt": "1796338184343",
+        "elapsedMs": "3475",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "514",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b317-nasa35",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "3406",
+          "inputTokens": "763",
+          "outputTokens": "146",
+          "thinkingTokens": "745",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-8/unit1": {
+          "reason": "집중 구절에서 언급한 '임무가 유로파의 거주 가능성을 확인하면 우리 태양계와 그 너머에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미한다'는 조건과 결과의 내용이 원문 해설의 '이 임무를 통해 거주 가능성이 확인된다면 우리 태양계와 그 너머에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미하게 됩니다' 부분에 정확히 보존되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "d58cb8150c80c1a059b98c85d015bf525c4f0b56f4cadba41778a75c9e9a9e75"
+    },
+    {
+      "task": {
+        "label": "r2-b317-discussion-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "052fbf375e8ea1f03a8b5a0afa45903b949530d40085f91aee187f0c64c82e9e",
+        "promptSha256": "d8626ffd2981266111c3c843ac16eb992ac15e45378d6fca972b5749d6df5f9a",
+        "requestSha256": "42c472432a9b4d0ba2d23587caa63facb48aec1d5c4d417eeb3e1fdd02b2f763",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338200366",
+        "finishedAt": "1796338204517",
+        "elapsedMs": "4151",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "280",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b317-discussion-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "4078",
+          "inputTokens": "1447",
+          "outputTokens": "331",
+          "thinkingTokens": "877",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/unit1": {
+          "reason": "C API 폐기 시 런타임 경고의 필수 여부와 컴파일러 경고의 충분성에 대한 의문이 해설에 기술되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/unit3": {
+          "reason": "PyLong_FromUnicode를 예로 들어 3.3버전 문서 폐기 및 3.7버전 컴파일러 경고 추가 사례가 해설에 언급됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/unit5": {
+          "reason": "파이썬 3.10에서의 삭제 가능 여부와 런타임 경고 유지 기간에 대한 질문이 해설에 포함됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/unit7": {
+          "reason": "C API 런타임 경고의 선택적 적용과 안전할 경우의 즉시 또는 단기 릴리스 후 삭제 제안이 해설에 기술됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "aebebda030a81d286aa57630e93eeec1f832bdb332ce38ca6b6ad3082e7395f5"
+    }
+  ],
+  "code": "scripts/research/source_spans.py",
+  "tests": "20 Python research tests pass; CRLF/Unicode/empty/mismatched/unclosed fences/full reconstruction",
+  "findings": [
+    "실제TUI정상해설3구절모두승인.비정상변이는원문정상조건구절에서contradicted 탐지.",
+    "변이codeblock도같은정상/비정상내용으로경고하여context와focus중복경고가능성.",
+    "NASA31 조건부함의누락탐지,NASA35 보존조건승인.",
+    "토론4구절모두승인하여최소두릴리스누락을놓침. 단기릴리스라는요약으로1릴리스중경고내용명시부족도미검토."
+  ],
+  "limitations": [
+    "원문구절복원성은의미판정정확성보증아님",
+    "기존자료/선택범위/각1회",
+    "내부검토구절이며사용자문단스크롤변경없음",
+    "코드/제목/비내용영역은의미검토별도",
+    "운영미채택/자동수정없음"
+  ]
+}

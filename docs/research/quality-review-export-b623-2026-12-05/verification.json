@@ -1,0 +1,13 @@
+{
+  "apiCalls": 0,
+  "matchedObservations": 10,
+  "tests": {
+    "tests": 502,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "scope": "Gemini 연구 러너의 기존 자동 집계에 연결. Groq 품질 검토 통합은 미지원.",
+  "qualityClaim": "집계 개선이며 답변 자체의 품질 개선은 아님."
+}

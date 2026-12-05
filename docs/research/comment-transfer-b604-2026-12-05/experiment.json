@@ -1,0 +1,63 @@
+{
+  "experiment": "B604",
+  "decision": "Do not promote explanation-first candidate; fresh source has material exception and control omissions",
+  "httpCalls": 1,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 3011,
+      "inputTokens": 1958,
+      "outputTokens": 579,
+      "thinkingTokens": null
+    }
+  ],
+  "usage": {
+    "promptTokenCount": 1958,
+    "candidatesTokenCount": 579,
+    "totalTokenCount": 2537,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1958
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "output": {
+    "comment-1": "작성자는 본문의 설정이 올바르고 수동 실행이나 액션 활성화 상태가 정상이라고 인정하면서, 마지막 테스트로 크론 주기를 정시에서 벗어난 시간(예: 7,17,27,37,47,57분)으로 변경해 메인 브랜치에 커밋하고 지켜보라고 제안한다. 그럼에도 예약 실행이 전혀 나타나지 않으면 레포지토리 이름, 워크플로 ID, 누락된 UTC 트리거 시간을 적어 깃허브 지원팀에 신고하라고 조언하며, workflow_dispatch는 정상 작동하지만 schedule 이벤트가 등록되지 않는 유사한 사례들이 있었다고 덧붙인다.",
+    "comment-2": "작성자는 티켓을 열기 전에 문서화된 두 가지 행동 양식을 확인해 보라고 제안한다. 첫째로, 예약 실행은 최선 노력(best-effort) 방식으로 제공되며 부하가 클 때(특히 정시) 대기 중인 작업이 누락될 수 있고 UI에는 흔적이 남지 않는다고 설명한다. 본문의 5분 단위 테스트는 정확히 부하 시에 가장 먼저 드롭되는 타이밍이라 최악의 조건이었다고 지적한다. 둘째로, 크론은 별도 지정이 없으면 UTC 기준이므로 CEST 기준 시간과 차이가 있을 수 있음을 언급한다. 60일 비활동으로 인한 자동 비활성화 규칙은 공개 레포지토리 대상이므로 현재 비공개 레포지토리인 본문에는 해당하지 않는다고 본다. 따라서 다음 단계로 UI 대신 API를 통해 워크플로 상태, 일정 이벤트 실행 총 횟수, 레포지토리 설정을 조회해 state가 active인지, disabled_manually나 archived: true 등이 아닌지 확인하라고 안내한다. 그 후 대안으로 크론 주기를 정시에서 비껴난 드문 시간(예: 17 */2 * * *)으로 변경하고 커밋하여(이 커밋이 비활성화된 예약을 재활성화하는 더 강력한 재설정 역할레을 함) 24시간 동안 지켜보며, 그래도 총 횟수가 0이면 레포지토리 이름, 워크플로 파일 경로, 예상된 UTC 타임스탬프를 포함해 깃허브 측에 깔끔하게 티켓을 접수하라고 제안한다. 추가로 9월 24일 무렵의 액션 장애 여부를 나타내는 githubstatus.com과 청구 설정의 지출 한도를 가볍게 확인해 보라고 덧붙인다."
+  },
+  "review": {
+    "comment-1": {
+      "preserved": [
+        "speaker assessment, off-hour change, main commit, monitor, conditional support escalation and evidence, similar reports"
+      ],
+      "issue": "looks correct becomes 올바르고 정상이라고 인정: somewhat stronger certainty, though attributed"
+    },
+    "comment-2": {
+      "preserved": [
+        "load/drop claim attributed, private/public exclusion, API state and count checks, sparse cron, commit,24h before escalation, support evidence"
+      ],
+      "materialLosses": [
+        "UTC explanation drops the explicit exception that all-day five-minute test rules out that timing explanation",
+        "manual workflow_dispatch control omitted from controlled test",
+        "billing suspicion loses the counterevidence of only4/2000 minutes used"
+      ],
+      "readability": [
+        "long single paragraph, awkward literal translation 최선 노력, typo 역할레"
+      ],
+      "attribution": "Most assertions remain under speaker explanation; parenthetical reset claim attribution weaker. Source technical claims not externally verified."
+    }
+  },
+  "limits": [
+    "One fresh public thread, two human replies only, bot excluded",
+    "No baseline on this fresh case; no quantified improvement claim",
+    "Source fetched directly and text-extracted; not production parser benchmark",
+    "No semantic automatic validator; manual source comparison",
+    "No production change or restart"
+  ],
+  "next": "Do not patch prompt for these exact exceptions. Candidate is useful as a retention observation but cannot replace current reading. Inspect whether explicit source-linked qualification display can preserve exceptions without relying on generated compression; first compare prior span/frame failures before designing."
+}

@@ -1,0 +1,108 @@
+{
+  "experiment": "B474",
+  "status": "completed_not_adopted",
+  "maximumHttpCalls": 1,
+  "candidate": "B437 fixed narrative prompt plus two distinct-topic manual examples with bad answer explanations; no article-specific answers",
+  "criteria": [
+    "Preserve all transaction categories including ordinary corporations",
+    "Preserve direct-acquisition prerequisite",
+    "Preserve next-day temporal relation",
+    "Retain researcher attribution and who can buy, not replace with vague role",
+    "Keep evaluation attribution, natural connected 해요체",
+    "Check all sixteen passages for newly introduced omissions"
+  ],
+  "limits": [
+    "Fixed grouping already supplied; does not test AI grouping",
+    "Known development article, not held-out generalization",
+    "Historical one-sample comparisons cannot isolate example effects conclusively"
+  ],
+  "apiCalls": 1,
+  "usage": {
+    "promptTokenCount": 4807,
+    "candidatesTokenCount": 842,
+    "totalTokenCount": 8286,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4807
+      }
+    ],
+    "thoughtsTokenCount": 2637,
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 11215,
+      "inputTokens": 4807,
+      "outputTokens": 842,
+      "thinkingTokens": 2637
+    }
+  ],
+  "elapsedMs": 11740,
+  "manualReview": [
+    {
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3"
+      ],
+      "finding": "Plans/forecast remain but section2 evaluation becomes asserted supported-market-bottom fact; title-rounded 80조 is repeated before precise next unit.",
+      "verdict": "partial"
+    },
+    {
+      "sourceIds": [
+        "section-4",
+        "section-5",
+        "section-6"
+      ],
+      "finding": "Amounts, date and order retained; annual-basis qualifier omitted from largest-since-2000 claim. Mixed 입니다 ending.",
+      "verdict": "partial"
+    },
+    {
+      "sourceIds": [
+        "section-7"
+      ],
+      "finding": "ordinary-corporation share transfers omitted; M&A share transactions generalized to M&A.",
+      "verdict": "failed"
+    },
+    {
+      "sourceIds": [
+        "section-8",
+        "section-9",
+        "section-10"
+      ],
+      "finding": "82.3% and 2024 retained, but shareholder-return scale expansion compressed into share-repurchase increase; volatility stabilization described as preventing market decline, which is not identical.",
+      "verdict": "failed"
+    },
+    {
+      "sourceIds": [
+        "section-11"
+      ],
+      "finding": "Next-day June23 and ending date retained; foreign net selling replaced with sold-off wording without net qualifier.",
+      "verdict": "failed"
+    },
+    {
+      "sourceIds": [
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15"
+      ],
+      "finding": "Future announcement, regulator, period and direct-acquisition condition retained.",
+      "verdict": "passed_selected_meanings"
+    },
+    {
+      "sourceIds": [
+        "section-16"
+      ],
+      "finding": "Speaker retained but who can buy more changed into who will buy; capability/scope and prediction are not identical.",
+      "verdict": "failed"
+    }
+  ],
+  "productionChanges": false,
+  "decision": "Stop further calls. Two generic teaching examples do not repair the known article omissions in this trial. Retain baseline and candidate for comparison; do not append more general guidance reflexively."
+}

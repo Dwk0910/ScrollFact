@@ -1,0 +1,64 @@
+{
+  "passages": [
+    {
+      "id": "section-13",
+      "text": "When Firefox detects that a page is in a different language from your device settings, it shows the translation icon in the toolbar and will translate to the language that is set on the device."
+    },
+    {
+      "id": "section-18",
+      "text": "Ruud’s artwork reminds us that some of the most delightful product features start as small, genuine ideas from our community."
+    },
+    {
+      "id": "section-23",
+      "text": "It’s one more way Firefox gives you choice without compromising your values."
+    },
+    {
+      "id": "section-26",
+      "text": "We can’t wait to see how you use what’s new."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "candidate-01",
+      "sourceIds": [
+        "section-23"
+      ],
+      "text": "사용자의 가치를 침해하지 않으면서 선택권을 제공해요."
+    },
+    {
+      "id": "candidate-02",
+      "sourceIds": [
+        "section-13"
+      ],
+      "text": "파이어폭스가 기기 설정 언어와 다른 언어의 페이지를 감지하면 툴바에 번역 아이콘이 나타나고, 기기에 설정된 언어로 번역을 진행해요."
+    },
+    {
+      "id": "candidate-03",
+      "sourceIds": [
+        "section-23"
+      ],
+      "text": "글에서는 이를 사용자의 가치를 침해하지 않으면서 선택권을 제공하는 방식이라고 소개해요."
+    },
+    {
+      "id": "candidate-04",
+      "sourceIds": [
+        "section-18"
+      ],
+      "text": "이 예술 작품은 제품의 멋진 기능이 커뮤니티의 작은 아이디어에서 시작될 수 있음을 보여줘요."
+    },
+    {
+      "id": "candidate-05",
+      "sourceIds": [
+        "section-18"
+      ],
+      "text": "작성자는 이 작품을 보며 멋진 제품 기능이 커뮤니티의 작은 아이디어에서 출발할 수 있음을 떠올린다고 말해요."
+    },
+    {
+      "id": "candidate-06",
+      "sourceIds": [
+        "section-26"
+      ],
+      "text": "앞으로의 활용이 기대돼요."
+    }
+  ]
+}

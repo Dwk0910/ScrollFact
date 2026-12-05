@@ -1,0 +1,15 @@
+{
+  "baseline": "B294 full passages + focus IDs",
+  "change": "targetPassages/contextPassages separation plus corresponding generic instruction",
+  "criteria": [
+    "22 버전 이력/두 릴리스 질문/안전 시 즉시 삭제 또는 한 릴리스 선택 보존",
+    "23 인용과 본인 입장/컴파일러 불가 조건 구분",
+    "25 macro 불가 강한 권장/unsafe 문서 허용/이유 보존",
+    "초점 밖 질문 및 양태 강화 없음"
+  ],
+  "limitations": [
+    "동일 토론 반복; 일반화 아님",
+    "입력과 지침 함께 변경",
+    "근거 ID 연결은 내용 정확성 증명이 아님"
+  ]
+}

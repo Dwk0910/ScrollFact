@@ -1,0 +1,144 @@
+{
+  "experiment": "B600",
+  "apiCalls": 2,
+  "requestChecks": {
+    "onlyContextParentsDiffers": true,
+    "sameSystem": true,
+    "sameGenerationConfig": true,
+    "parents": {
+      "comment-2": "comment-1",
+      "comment-3": "comment-2",
+      "comment-4": "comment-1"
+    }
+  },
+  "runs": [
+    {
+      "condition": "no-parent",
+      "calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 2316,
+          "inputTokens": 873,
+          "outputTokens": 349,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 873,
+        "candidatesTokenCount": 349,
+        "totalTokenCount": 1222,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 873
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": {
+          "ownQuoteRef": "all",
+          "position": "새벽에 앱의 소리 알림을 기본으로 꺼 두자고 제안한다.",
+          "qualification": "",
+          "reason": "잠을 깨는 일이 있어서요.",
+          "target": "새벽 시간 앱 소리 알림 기본 설정"
+        },
+        "comment-2": {
+          "ownQuoteRef": "all",
+          "position": "사진을 자동으로 백업하도록 기본값을 바꾸면 좋겠다고 제안한다.",
+          "qualification": "",
+          "reason": "기기를 잃어버렸을 때 사진을 되찾기 편하니까요.",
+          "target": "사진 자동 백업 기본값 변경"
+        },
+        "comment-3": {
+          "ownQuoteRef": "all",
+          "position": "사진 자동 백업 기본값 변경에 반대한다.",
+          "qualification": "직접 켠 사람에게만 적용한다면 괜찮다.",
+          "reason": "원하지 않는 사진까지 올라갈 수 있어요.",
+          "target": "사진 자동 백업 기본값 변경"
+        },
+        "comment-4": {
+          "ownQuoteRef": "all",
+          "position": "제안에 대해 주말에만 적용한다면 찬성한다.",
+          "qualification": "평일에는 켜져 있어야 한다.",
+          "reason": "",
+          "target": "앱 설정 제안"
+        }
+      }
+    },
+    {
+      "condition": "with-parent",
+      "calls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5886,
+          "inputTokens": 901,
+          "outputTokens": 299,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 901,
+        "candidatesTokenCount": 299,
+        "totalTokenCount": 1200,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 901
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": {
+          "ownQuoteRef": "all",
+          "position": "제안",
+          "qualification": "",
+          "reason": "잠을 깨는 일이 있어서요.",
+          "target": "새벽에 앱의 소리 알림 기본값"
+        },
+        "comment-2": {
+          "ownQuoteRef": "all",
+          "position": "제안",
+          "qualification": "",
+          "reason": "기기를 잃어버렸을 때 사진을 되찾기 편하니까요.",
+          "target": "사진 자동 백업 기본값 변경"
+        },
+        "comment-3": {
+          "ownQuoteRef": "all",
+          "position": "반대",
+          "qualification": "직접 켠 사람에게만 적용한다면 괜찮아요.",
+          "reason": "원하지 않는 사진까지 올라갈 수 있어요.",
+          "target": "사진 자동 백업 기본값 변경"
+        },
+        "comment-4": {
+          "ownQuoteRef": "all",
+          "position": "조건부 찬성",
+          "qualification": "주말에만 적용한다면",
+          "reason": "",
+          "target": "앞선 제안"
+        }
+      }
+    }
+  ],
+  "manualReview": {
+    "withoutParents": "C1새벽알림끄기/C2자동백업켜기/C3반대·opt-in/명시이유보존. C4대상은앱설정제안으로모호하나주말조건·평일켜기유지. 부모정보없는상황의모호함을확정오류로세지않음.",
+    "withParents": "C1/C2 position을제안이라고만써행동방향(끄기/켜기)누락. C3반대이유·opt-in유지. C4대상은앞선제안으로여전히모호하고평일켜기누락. 부모관계로구체대상을연결하는개선미확인."
+  },
+  "decision": "No semantic improvement demonstrated; retain truthful source nesting extraction as input fidelity only, not a quality-approved solution. Do not add more prompt instructions or repeat this fixture until it passes.",
+  "limitations": [
+    "One run per condition, no causal claim that parent metadata caused omissions",
+    "Synthetic thread, not real-platform validation",
+    "Not final clustering or user benefit evaluation",
+    "Model may use original source even when interpretation omitted; this does not excuse incomplete output"
+  ],
+  "next": "원문입력보존과생성해석완성도를별개로관리. 다음개선은문장생성·분류를한필드에압축하는현재방식과사용자에게필요한상세설명요구를함께검토하되기존구조실험중복금지."
+}

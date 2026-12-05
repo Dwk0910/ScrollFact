@@ -1,0 +1,5 @@
+﻿label,model,status,elapsedMs,httpCalls,inputTokens,outputTokens,thinkingTokens
+r2-b318-guided,gemini-3.1-flash-lite,support_review_validated,6301,1,2767,655,986
+r2-b318-answers,gemini-3.1-flash-lite,support_review_validated,6269,1,2801,593,1475
+r2-b319-guided,gemini-3.5-flash-lite,support_review_validated,11778,1,2767,707,1600
+r2-b319-answers,gemini-3.5-flash-lite,support_review_validated,5437,1,2801,754,1270

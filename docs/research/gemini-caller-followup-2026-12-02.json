@@ -1,0 +1,272 @@
+{
+  "rows": [
+    {
+      "round": 1,
+      "phase": "paced",
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "68dd1834-4f2f-473e-a3d1-3297592bdcde",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.12,
+      "rateWaitSeconds": 0.0,
+      "httpSeconds": 7.657,
+      "inputTokens": 4780,
+      "outputTokens": 2296
+    },
+    {
+      "round": 1,
+      "phase": "paced",
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "72cea891-18a7-4612-9fd8-43bd301e14f6",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.1,
+      "rateWaitSeconds": 0.0,
+      "httpSeconds": 6.787,
+      "inputTokens": 4990,
+      "outputTokens": 2907
+    },
+    {
+      "round": 1,
+      "phase": "paced",
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "5850002c-87e9-49cf-89a2-4e7437b00ab3",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.12,
+      "rateWaitSeconds": 0.0,
+      "httpSeconds": 7.467,
+      "inputTokens": 4004,
+      "outputTokens": 3441
+    },
+    {
+      "round": 2,
+      "phase": "consecutive",
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "4a0b6e88-c117-4524-a3b5-6dfeedc3df5f",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 15.21,
+      "rateWaitSeconds": 0.0,
+      "httpSeconds": 12.814,
+      "inputTokens": 4780,
+      "outputTokens": 2469
+    },
+    {
+      "round": 2,
+      "phase": "consecutive",
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "d2f5d631-0d81-4e6a-a260-473f59d432f5",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 13.17,
+      "rateWaitSeconds": 0.0,
+      "httpSeconds": 11.823,
+      "inputTokens": 4990,
+      "outputTokens": 2732
+    },
+    {
+      "round": 2,
+      "phase": "consecutive",
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "9e5dd9b2-1ca9-4347-8f96-5feabe12b97f",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 36.44,
+      "rateWaitSeconds": 27.213,
+      "httpSeconds": 7.374,
+      "inputTokens": 4004,
+      "outputTokens": 3444
+    }
+  ],
+  "attempts": [
+    {
+      "job": "68dd1834-4f2f-473e-a3d1-3297592bdcde",
+      "requestId": "8850f249-2693-476e-822f-345d485b4bd1",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7657",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "72cea891-18a7-4612-9fd8-43bd301e14f6",
+      "requestId": "b2fd7c85-33de-474f-8beb-4944ca3deba3",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6787",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "5850002c-87e9-49cf-89a2-4e7437b00ab3",
+      "requestId": "8fcc1952-34a0-4f37-933e-c30de31961b4",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7467",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "4a0b6e88-c117-4524-a3b5-6dfeedc3df5f",
+      "requestId": "c07b6bde-eee4-498e-8a71-94fee7371adf",
+      "attempt": "1",
+      "http": "503",
+      "classification": "HTTP_503",
+      "elapsedMs": "5471",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "4a0b6e88-c117-4524-a3b5-6dfeedc3df5f",
+      "requestId": "c07b6bde-eee4-498e-8a71-94fee7371adf",
+      "attempt": "2",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7343",
+      "rateWaitMs": "0",
+      "retryWaitMs": "693"
+    },
+    {
+      "job": "d2f5d631-0d81-4e6a-a260-473f59d432f5",
+      "requestId": "49ea9bc0-5988-4d0e-b4bb-fab3b6aa3ec3",
+      "attempt": "1",
+      "http": "503",
+      "classification": "HTTP_503",
+      "elapsedMs": "5672",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "d2f5d631-0d81-4e6a-a260-473f59d432f5",
+      "requestId": "49ea9bc0-5988-4d0e-b4bb-fab3b6aa3ec3",
+      "attempt": "2",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6151",
+      "rateWaitMs": "0",
+      "retryWaitMs": "651"
+    },
+    {
+      "job": "9e5dd9b2-1ca9-4347-8f96-5feabe12b97f",
+      "requestId": "01e3fa40-46bd-4f67-a1af-6cea5078b5e0",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7374",
+      "rateWaitMs": "27213",
+      "retryWaitMs": "0"
+    }
+  ]
+}

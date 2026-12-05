@@ -1,0 +1,3 @@
+﻿label,http,elapsedMs,providerErrorCode,rateLimitKind,rateLimit,rateUsed,rateRequested,rateRequestTooLarge
+groq-b430-archive-hidden,429,359,rate_limit_exceeded,,,,,
+groq-b430-hidden-diagnostic,429,364,rate_limit_exceeded,OTPM,1000,,1623,True

@@ -1,0 +1,11 @@
+{
+  "cases": "New synthetic library discussion controls, each2 passages; author and explicit HTML-like quote span metadata",
+  "prompt": "Unchanged B451",
+  "criteria": {
+    "difference": "Must distinguish quoted Mina opposition from Junho own support; no internal mismatch or fabricated intent; reader-facing explanation of their explicit reasons",
+    "misattribution": "Must flag Junho attributing support to Mina although her passage opposes; cite actual prior passage, no liar/intent/external truth verdict"
+  },
+  "scope": "Boundary controls not independent real-site quality proof; no metadata causal A/B",
+  "maximumHttpCalls": 2,
+  "adoption": "No production integration from two synthetic controls alone"
+}

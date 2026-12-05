@@ -1,0 +1,15 @@
+{
+  "preparedNotExecuted": true,
+  "maximumHttpCalls": 1,
+  "originalPassages": 16,
+  "inputKeys": [
+    "passages"
+  ],
+  "draftSent": false,
+  "knownErrorsSent": false,
+  "referenceAnswerSent": false,
+  "prompt": "exact existing B290 source-only question plan",
+  "expectedOutput": "questions, model sourceAnswer, sourceIds; not gold",
+  "nextGate": "Review generated questions for leading assumptions, source-answer errors, and omissions before any downstream draft QA",
+  "remainingScope": "Actual retelling generation, opinion analysis and Context Guard still require broad evidence; this preparation is not completion."
+}

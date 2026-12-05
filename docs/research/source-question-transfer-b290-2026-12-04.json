@@ -1,0 +1,151 @@
+{
+  "scope": "source_only_question_selection",
+  "reviewer": "assistant_manual",
+  "findings": [
+    "TUI는3질문으로 버전/증상/InitialValue만 다룸. 환경과 재조회/정상 데이터 조건은 별도 질문 및 답에서 빠짐.",
+    "NASA6질문은 시간/경로/목표/장비/크기/기관을 선택하지만 생명지원 가능성/조건부 함의/유기물·에너지 증거를 묻지 않음.",
+    "NASA관리 답변은 Caltech과JPL이 임무를 관리한다고 잘못 결합. 원문만 읽는 질문 단계에서도 관계 오류가 생김.",
+    "원문 문자열 복원 통과는 답변 정확도를 의미하지 않음."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b290-tui",
+      "status": "qa_plan_validated",
+      "elapsedMs": 24205,
+      "httpCalls": 1,
+      "model": "gemini-3.1-flash-lite",
+      "caseSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "promptSha256": "73fbb431e75bcc48166d326f41e07bff23aeabb97a7c3adbfb07f86631d18e57",
+      "questionCount": 3,
+      "outputSha256": "295be833f912bac1d458861cc7e2ce1c72c70ca48d452f4356288771ab777a8b",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "사용자가 사용하는 react의 버전은 ^18.2.0이며, @toast-ui/editor의 버전은 ^3.2.2입니다.",
+          "text": "사용자가 보고한 버그에서 사용 중인 react와 @toast-ui/editor의 버전은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-1",
+              "quote": "## Describe the bug\n- `setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그 발생\n- 사용 버전\n    ```ts\n    \"react\": \"^18.2.0\"\n    \"@toast-ui/editor\": \"^3.2.2\"\n    ```"
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "http(s) 링크가 아닌 딥링크와 같은 특이 케이스의 링크를 삽입했을 때, 해당 링크가 강제로 삭제되는 현상이 발생합니다.",
+          "text": "setHTML 메서드와 Viewer 컴포넌트에서 발생하는 버그의 핵심 증상은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-1",
+              "quote": "## Describe the bug\n- `setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그 발생\n- 사용 버전\n    ```ts\n    \"react\": \"^18.2.0\"\n    \"@toast-ui/editor\": \"^3.2.2\"\n    ```"
+            },
+            {
+              "blockId": "section-5",
+              "quote": "## Expected behavior\n- 기대동작: http(s) 링크가 아닌 딥링크와 같이 특이케이스에 대한 링크 삽입시 강제로 링클를 날리는 버그 해결 요청."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "Viewer 컴포넌트의 InitialValue를 통해 데이터를 삽입했을 때 삽입했던 딥링크가 없어지는 것을 확인할 수 있습니다.",
+          "text": "Viewer 컴포넌트에서는 딥링크가 삭제되는 현상을 어떻게 확인할 수 있습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-4",
+              "quote": "### 3. `Viewr` 컴포넌트에서 `InitialValue`를 통해서도 삽입했던 딥링크가 없어짐을 확인 할 수 있음."
+            }
+          ]
+        }
+      ],
+      "inputKeys": [
+        "passages"
+      ]
+    },
+    {
+      "label": "r2-b290-nasa",
+      "status": "qa_plan_validated",
+      "elapsedMs": 8959,
+      "httpCalls": 1,
+      "model": "gemini-3.1-flash-lite",
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "73fbb431e75bcc48166d326f41e07bff23aeabb97a7c3adbfb07f86631d18e57",
+      "questionCount": 6,
+      "outputSha256": "14197641d913db21a21704caa011f189272d2cd7348ea6846586e3fcbd08d571",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "Europa Clipper는 월요일 오후 12시 6분(EDT)에 발사되었으며, 오후 1시 13분에 지상 관제소와 양방향 통신이 확립되었습니다.",
+          "text": "Europa Clipper는 언제 발사되었으며, 지상 관제소와의 양방향 통신은 언제 확립되었는가?",
+          "excerpts": [
+            {
+              "blockId": "section-2",
+              "quote": "NASA’s Europa Clipper has embarked on its long voyage to Jupiter, where it will investigate Europa, a moon with an enormous subsurface ocean that may have conditions to support life. The spacecraft launched at 12:06 p.m. EDT Monday aboard a SpaceX Falcon Heavy rocket from Launch Pad 39A at NASA’s Kennedy Space Center in Florida."
+            },
+            {
+              "blockId": "section-5",
+              "quote": "Approximately five minutes after liftoff, the rocket’s second stage fired up and the payload fairing, or the rocket’s nose cone, opened to reveal Europa Clipper. About an hour after launch, the spacecraft separated from the rocket. Ground controllers received a signal soon after, and two-way communication was established at 1:13 p.m. with NASA’s Deep Space Network facility in Canberra, Australia. Mission teams celebrated as initial telemetry reports showed Europa Clipper is in good health and operating as expected."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "18억 마일(29억 킬로미터)을 이동하며, 4개월 후 화성으로 향하는 중력 보조를 받고, 2026년 지구에서 다시 한번 중력 보조 비행을 한 뒤 2030년 4월 목성 궤도를 돌기 시작합니다.",
+          "text": "Europa Clipper가 목성 궤도에 진입하기까지 거치는 이동 경로는 어떠한가?",
+          "excerpts": [
+            {
+              "blockId": "section-3",
+              "quote": "The largest spacecraft NASA ever built for a mission headed to another planet, Europa Clipper also is the first NASA mission dedicated to studying an ocean world beyond Earth. The spacecraft will travel 1.8 billion miles (2.9 billion kilometers) on a trajectory that will leverage the power of gravity assists, first to Mars in four months and then back to Earth for another gravity assist flyby in 2026. After it begins orbiting Jupiter in April 2030, the spacecraft will fly past Europa 49 times."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "달의 얼음 껍질 두께와 그 아래 바다와의 상호작용을 결정하고, 구성 성분을 조사하며, 지질학적 특성을 규명하는 것입니다.",
+          "text": "Europa Clipper 임무의 세 가지 주요 과학적 목표는 무엇인가?",
+          "excerpts": [
+            {
+              "blockId": "section-15",
+              "quote": "Europa Clipper’s three main science objectives are to determine the thickness of the moon’s icy shell and its interactions with the ocean below, to investigate its composition, and to characterize its geology. The mission’s detailed exploration of Europa will help scientists better understand the astrobiological potential for habitable worlds beyond our planet."
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "sourceAnswer": "얼음 관통 레이더, 카메라, 따뜻한 얼음 영역과 최근의 물 분출을 찾기 위한 열 장비 등을 포함하여 총 9개의 과학 기기와 중력 실험 장치를 탑재하고 있습니다.",
+          "text": "Europa Clipper는 과학 탐사를 위해 어떤 장비들을 탑재하고 있는가?",
+          "excerpts": [
+            {
+              "blockId": "section-10",
+              "quote": "In 2031, the spacecraft will begin conducting its science-dedicated flybys of Europa. Coming as close as 16 miles (25 kilometers) to the surface, Europa Clipper is equipped with nine science instruments and a gravity experiment, including an ice-penetrating radar, cameras, and a thermal instrument to look for areas of warmer ice and any recent eruptions of water. As the most sophisticated suite of science instruments NASA has ever sent to Jupiter, they will work in concert to learn more about the moon’s icy shell, thin atmosphere, and deep interior."
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "sourceAnswer": "NASA가 행성 간 임무에 사용한 것 중 가장 큰 태양광 배열판을 사용하여 동력을 얻으며, 태양광 배열판을 펼쳤을 때 폭은 100피트(30.5미터)이고 연료를 채운 상태에서 무게는 약 13,000파운드(5,900킬로그램)입니다.",
+          "text": "Europa Clipper의 동력원과 규모(크기 및 무게)에 관한 정보는 무엇인가?",
+          "excerpts": [
+            {
+              "blockId": "section-11",
+              "quote": "To power those instruments in the faint sunlight that reaches Jupiter, Europa Clipper also carries the largest solar arrays NASA has ever used for an interplanetary mission. With arrays extended, the spacecraft spans 100 feet (30.5 meters) from end to end. With propellant loaded, it weighs about 13,000 pounds (5,900 kilograms)."
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "sourceAnswer": "캘텍(Caltech)과 NASA JPL이 임무를 관리하며, 우주선 본체는 Johns Hopkins APL이 NASA JPL, Goddard 우주 비행 센터, Marshall 우주 비행 센터, Langley 연구 센터와 협력하여 설계했습니다.",
+          "text": "Europa Clipper 임무의 관리 주체와 본체 설계에 참여한 기관은 어디인가?",
+          "excerpts": [
+            {
+              "blockId": "section-16",
+              "quote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+            }
+          ]
+        }
+      ],
+      "inputKeys": [
+        "passages"
+      ]
+    }
+  ]
+}

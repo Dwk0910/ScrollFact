@@ -1,0 +1,6 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b365-issue-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,7434,2552,514,1714,PROTOCOL_RECEIVED
+r2-b365-notice-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,9886,2504,320,2869,PROTOCOL_RECEIVED
+r2-b365-issue-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,793,,,,HTTP_503
+r2-b365-issue-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,6870,2552,433,2047,PROTOCOL_RECEIVED
+r2-b365-notice-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,8839,2504,253,2430,PROTOCOL_RECEIVED

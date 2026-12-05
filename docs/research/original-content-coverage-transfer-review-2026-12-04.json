@@ -1,0 +1,31 @@
+{
+  "batch": "B242",
+  "tasks": 2,
+  "httpCalls": 2,
+  "result": "둘 다 구조 통과. 선택된5기준 수동 평가 기본3보존/2변경, coverage5보존. 전체 품질 점수나 일반 정확도 아님.",
+  "coverageAudit": "s5 대안수용, s6/s7 통합선호·난립방지, comment-2:s1 두규칙·버전·SFC는 연결 입장에 실제 표현됨. s1~s4 URL목록은background로 분류.",
+  "remaining": [
+    "다른 사용자들의 선호도 반영할 수 있다는 추측성 부연은 coverage 결과에서 생략됨.",
+    "두 규칙을 한 입장으로 묶어 후속 대상별 그룹화와 대조 필요.",
+    "과거 다른 실제 토론에서 represented인데 조건이 누락된 반례가 존재함.",
+    "단회 같은 사례 개선이며 운영 채택/성능 일반화 불가."
+  ],
+  "metrics": {
+    "base": {
+      "elapsedMs": 13634,
+      "inputTokens": 2601,
+      "outputTokens": 327,
+      "thinkingTokens": 2972
+    },
+    "coverage": {
+      "elapsedMs": 14262,
+      "inputTokens": 2901,
+      "outputTokens": 435,
+      "thinkingTokens": 3974
+    }
+  },
+  "sourceLinks": "새 자동 source-links 파일이 실제 두 호출에서 생성됨. 기본4입장9참조,coverage3입장4참조. 참조 개수는 의미 품질 아님.",
+  "next": "지침 변경 없이 Python 실제 정책 토론에 전이하여 양태·조건·발언자·이유 보존 확인. 기존 해당 토론의 baseline 및 중간명제 실패를 대조.",
+  "r2CumulativeTasks": 607,
+  "r2CumulativeHttpCalls": 695
+}

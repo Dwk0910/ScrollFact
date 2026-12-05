@@ -1,0 +1,58 @@
+{
+  "batch": "B643",
+  "type": "retrospective_manual_review",
+  "apiCalls": 0,
+  "reviewer": "assistant_not_independent_human",
+  "productionChanged": false,
+  "policy": "User requests practical usefulness, significant-error focus, finish within 24h total research; no unlimited research.",
+  "cases": [
+    {
+      "case": "B640 Korean",
+      "artifact": "english-guidance-b640-2026-12-05/ko-output.json",
+      "disposition": "usable_with_notes",
+      "reason": "공개 조건·허락 범위·질문과 답변 부재·시험 한계·정정과 미정을 보존해 핵심 이해 가능.",
+      "notes": [
+        "비교 의향을 시험 방안 제안으로 표현한 제목은 본문의 정확한 한정과 함께 읽으면 실질적 동의 역전은 아님.",
+        "정정이 뒤 단위에 있어 흐름 개선 여지는 있으나 전체 실패 사유로 삼지 않음."
+      ]
+    },
+    {
+      "case": "B641 all63",
+      "artifact": "failure-lessons-transfer-b641-2026-12-05/lessons-output.json",
+      "disposition": "usable_with_notes",
+      "reason": "주요 신청 절차·기간 합의·거절 사유·철회 조건과 통지를 전달함.",
+      "notes": [
+        "이메이나 오타·긴 절차 문단·강조 과다는 사용을 막지 않는 표현 품질 문제.",
+        "일반적인 내용 이해 기준이며 법률상 의무를 검증한 안내문으로 승인한 것은 아님."
+      ]
+    },
+    {
+      "case": "B642 integrated",
+      "artifact": "original-lessons-live-b642-2026-12-05/original-output.json",
+      "disposition": "important_local_issue",
+      "reason": "기본 흐름과 원문 연결은 작동하지만 신청 이력 여부를 이력이 있을 때만 적도록 좁혀 실제 작성 행동이 달라질 수 있음.",
+      "issues": [
+        {
+          "sourceId": "section-15",
+          "severity": "important",
+          "impact": "이전 신청이 없다는 진술까지 필요한 원문의 조건 범위가 달라짐."
+        },
+        {
+          "sourceId": "section-17",
+          "severity": "ambiguous_actor",
+          "impact": "고용주 주어 뒤 직원 불참 주체가 생략됨. 발언자 반전으로 확정하지 않되 철회 조건의 주체를 오해할 수 있어 개선 필요."
+        }
+      ],
+      "notes": [
+        "나머지 단위까지 전부 무용하거나 원문 연결이 실패했다고 판정하지 않음.",
+        "같은 답변을 반복 생성하여 통과시키지 않음."
+      ]
+    }
+  ],
+  "limits": [
+    "기존3개 응답의 사후 수동 재평가이며 독립 표본이나 서비스 품질 성공률이 아님.",
+    "새 지침 효과나 영어/한국어 모델 우열을 측정하지 않음.",
+    "코드 자동검증이나 운영 서버 상태를 변경하지 않음."
+  ],
+  "next": "Freeze prompt/model; finish missing integration checks and handoff, no stylistic prompt-tuning loop."
+}

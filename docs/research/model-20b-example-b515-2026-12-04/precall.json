@@ -1,0 +1,11 @@
+{
+  "baseline": "B514 20B concise-retelling",
+  "change": "기존 B508 worked-example 전체 지침으로 교체, 평가 정답 추가 없음",
+  "model": "openai/gpt-oss-20b",
+  "effort": "medium",
+  "outputCap": 6000,
+  "maximumHttpCalls": 1,
+  "criteria": "B508 사전20기준 + 귀속·문체·의미단위·원문복사 여부",
+  "knownCase": true,
+  "caveat": "예시만의 효과가 아니라 전체 지침 차이. B508120B와는 출력 상한도 다름."
+}

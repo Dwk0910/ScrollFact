@@ -1,0 +1,6 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b369-issue-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,5806,2697,457,1304,PROTOCOL_RECEIVED
+r2-b369-issue-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,7642,2697,490,2367,PROTOCOL_RECEIVED
+r2-b369-korean-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,10307,3329,759,2359,PROTOCOL_RECEIVED
+r2-b369-korean-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,10352,3329,1114,3342,PROTOCOL_RECEIVED
+r2-b369-korean-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,14222,4466,1182,5380,PROTOCOL_RECEIVED

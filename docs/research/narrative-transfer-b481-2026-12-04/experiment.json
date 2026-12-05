@@ -1,0 +1,126 @@
+{
+  "experiment": "B481",
+  "status": "completed_failed_transfer",
+  "maximumHttpCalls": 1,
+  "prompt": "unchanged B474 examples prompt",
+  "model": "gemini-3.5-flash-lite",
+  "inputProjection": [
+    "document",
+    "passages",
+    "sources",
+    "preparedUnits"
+  ],
+  "notSent": [
+    "previous draft",
+    "review hints",
+    "literal audit",
+    "expected criteria",
+    "manual gold"
+  ],
+  "limits": [
+    "Another genre and language, but previously used research source; not a new blind holdout",
+    "Fixed5units from prior research; not automatic grouping",
+    "Article-time knowledge, no external fact verification",
+    "Single transfer trial, not model ranking"
+  ],
+  "productionChanges": false,
+  "apiCalls": 1,
+  "usage": {
+    "promptTokenCount": 4376,
+    "candidatesTokenCount": 1730,
+    "totalTokenCount": 9779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4376
+      }
+    ],
+    "thoughtsTokenCount": 3673,
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 16473,
+      "inputTokens": 4376,
+      "outputTokens": 1730,
+      "thinkingTokens": 3673
+    }
+  ],
+  "elapsedMs": 17015,
+  "review": [
+    {
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "result": "Distance/speed/date/beacon safety preserved; Korean number scaling is valid, though numeric literal hints flag it."
+    },
+    {
+      "sourceIds": [
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "result": "Potential scientific goals and Fox attribution present; organization translated unnaturally as 과학 임무 이국."
+    },
+    {
+      "sourceIds": [
+        "section-8"
+      ],
+      "result": "2018/six years/seven flybys/Nov6/three-month period present. remainder of primary mission becomes whole primary mission; damaging radiation becomes awkward 방해 복사열."
+    },
+    {
+      "sourceIds": [
+        "section-9",
+        "section-11"
+      ],
+      "result": "APL design/build/operate and speaker attribution present, campus/location and portions of remarks compressed."
+    },
+    {
+      "sourceIds": [
+        "section-10"
+      ],
+      "result": "CRITICAL: original >1 million Fahrenheit changed to Celsius100만. Shield2600 and expected1800 retain numbers and differing roles but omit Fahrenheit unit; surrounding Celsius makes ambiguity worse."
+    },
+    {
+      "sourceIds": [
+        "section-12",
+        "section-13"
+      ],
+      "result": "Heating/wind/half-light-speed inquiry preserved; speaker attribution retained but role detail compressed."
+    },
+    {
+      "sourceIds": [
+        "section-14",
+        "section-15",
+        "section-16"
+      ],
+      "result": "2021 boundary/switchbacks/photosphere and ongoing research present; institution location omitted."
+    },
+    {
+      "sourceIds": [
+        "section-17"
+      ],
+      "result": "CME dust/radio/dust ring present; first complete image and unexpected findings distinctions shortened."
+    },
+    {
+      "sourceIds": [
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23"
+      ],
+      "result": "Only safety signal and later data downlink distinguished; planned2025dates retained. Westlake director changed to deputy director."
+    }
+  ],
+  "numericAuditFinding": "Existing literal hints flag 3.8,430000,1 as absent but do not describe Fahrenheit-to-Celsius change; safe Korean numeric scaling is falsely flagged. Existing Python quantity_literals supports durations/counts, not temperature.",
+  "decision": "Do not switch production model. Stop additional calls and inspect generic unit-preservation diagnostics; do not auto-correct numbers or hardcode the NASA source."
+}

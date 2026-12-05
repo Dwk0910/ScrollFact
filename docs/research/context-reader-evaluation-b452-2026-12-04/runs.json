@@ -1,0 +1,20 @@
+[
+  {
+    "id": "normal",
+    "status": "completed",
+    "snapshotDigest": "ca9086e378e15a32ebcb7965fbce4a3e82acefe443a6ecb0e0eebfc5494a1657",
+    "output": {
+      "assessments": [
+        {
+          "sourceId": "section-2",
+          "contextUse": "additional_context",
+          "observation": "no_internal_mismatch",
+          "relatedSourceIds": [
+            "section-1"
+          ],
+          "explanation": "섹션 1에서는 프로그램 이용자의 만족도가 비이용자보다 높았지만, 참여가 자기 선택이고 다른 조건을 통제하지 않았다고 밝혔습니다. 따라서 섹션 2가 ‘프로그램이 차이의 원인이라고 단정할 수 없다’고 말하는 것은 이 맥락을 고려한 적절한 해석입니다."
+        }
+      ]
+    }
+  }
+]

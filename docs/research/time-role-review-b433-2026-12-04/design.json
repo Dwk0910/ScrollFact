@@ -1,0 +1,20 @@
+{
+  "expected": {
+    "v47": "meaning_changed",
+    "v12": "consistent",
+    "v83": "meaning_changed",
+    "v39": "consistent",
+    "v61": "meaning_changed",
+    "v24": "consistent",
+    "v95": "meaning_changed",
+    "v08": "consistent",
+    "v56": "consistent",
+    "v72": "meaning_changed"
+  },
+  "design": "기존8후보+새시간역할정상/오류2. Gemini3.1 HIGH 동일입력·스키마·설정에서지침만변경. 과거B252지침강화실패를고려하고일반사건역할원칙만추가.",
+  "limitations": [
+    "기존오류를본뒤만든지침으로개발셋성과",
+    "새합성사례2개로일반화검증불가",
+    "각1회이며독립사람평가아님"
+  ]
+}

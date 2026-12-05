@@ -1,0 +1,32 @@
+{
+  "status": "prepared_not_generated",
+  "connection": {
+    "modelsEndpointHTTP": 200,
+    "availableComparisonModel": "openai/gpt-oss-120b"
+  },
+  "credential": "로컬 .env.groq 사용, 키 출력·보고서 포함 없음. 파일 권한 600.",
+  "comparisonTasks": [
+    "B418 복합 진단 수정",
+    "B419 분리 진단 수정",
+    "B424 전체 문단 충실도",
+    "B424 국소 문장 충실도"
+  ],
+  "contracts": [
+    "narrative-edits",
+    "source-fidelity-refs"
+  ],
+  "validation": {
+    "tests": 413,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "passed": 404,
+    "bootJar": true
+  },
+  "remaining": "무료 플랜 확인 대기. 구조 검증과 의미 검토 별도. Groq 생성 실호출 아직 0.",
+  "officialSources": [
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/api-reference"
+  ],
+  "constraints": "운영서버/계정/키 설정/Gemini503/프론트 변경 없음. 기존 API 인수인계의 Groq 미구현 설명 유효."
+}

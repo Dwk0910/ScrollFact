@@ -1,0 +1,18 @@
+{
+  "task": "narrative",
+  "selectedIds": [
+    "N02",
+    "N03"
+  ],
+  "contrastive": true,
+  "baseDigest": "a257bf19ee5039b84f0382246b581d54f08066e785a77502855806671f8d51f3",
+  "projectedExamplesDigest": "9d60e4185b1fb77d5ba8eb28b714d1341f20a5d90accf4ed36ff0cdd85f83255",
+  "protectedSourceDigest": "a803df7366d6c340b55522f7a7bde71ce6ec7faa0160b13951759d0884bde563",
+  "promptDigest": "8adc1f4f3ed2e43d1329431b837b3790aedb24dce9e0515746d3afbb0d97aea5",
+  "addedCharacters": 916,
+  "addedUtf8Bytes": 1944,
+  "tokenUsage": null,
+  "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+  "qualityStatus": "not_evaluated",
+  "leakageCheck": "exact_whitespace_normalized_sources_only"
+}

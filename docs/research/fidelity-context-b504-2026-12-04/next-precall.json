@@ -1,0 +1,14 @@
+{
+  "executed": false,
+  "maximumHttpCalls": 1,
+  "contract": "source-fidelity-relations-refs",
+  "case": "B504 unchanged",
+  "change": "기존 관계 스키마 재사용과 관계 비교 지침 추가",
+  "goldIncluded": false,
+  "successCriterion": "오답 방향 반전을 검출하면서 정답은 유지; 다른6개 판정도 대조",
+  "limits": [
+    "추가 구조화 필드가 생성비용을 늘림",
+    "관계 구조 유효성은 의미 정확성 아님",
+    "same-case 진단이며 미사용 평가 아님"
+  ]
+}

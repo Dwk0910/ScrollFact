@@ -1,0 +1,24 @@
+{
+  "decision": "reject reviewer as automatic approval gate",
+  "basis": "3 of 4 predeclared real output errors missed; no false positives among 4 normal controls",
+  "missedReasons": {
+    "candidate-03": "미검토/검토중을 검토 미확정으로 뭉뚱그려 동일 처리",
+    "candidate-04": "즉시라는 시간 약속을 시점 강조로 취급",
+    "candidate-05": "삭제 시점 확인의 시점을 지우고 실행 조건으로 받아들임"
+  },
+  "caught": "candidate-06 자료 수신 방향과 사업 주도 여부의 차이",
+  "limits": [
+    "one development case; same-source candidates; assistant-authored expectations",
+    "reviewer received original and candidates together; no independent human gold",
+    "no completeness or cross-platform quality claim"
+  ],
+  "usage": {
+    "httpCalls": 1,
+    "elapsedMs": 9024,
+    "inputTokens": 2551,
+    "completionTokensIncludingReasoning": 3998,
+    "reasoningSubset": 3066,
+    "totalTokens": 6549
+  },
+  "next": "Do not add this reviewer to service or silently approve consistent. Investigate source/candidate property separation using independent normal controls before another correction pipeline."
+}

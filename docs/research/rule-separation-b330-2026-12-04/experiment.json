@@ -1,0 +1,226 @@
+{
+  "experiment": "B330",
+  "task": {
+    "label": "r2-b330-rules",
+    "model": "gemini-3.1-flash-lite",
+    "resolvedModel": "gemini-3.1-flash-lite",
+    "contract": "narrative",
+    "caseSha256": "a3c8157cbf67142572d26fec455764fc8f05da748cf4e65e34628c1b8692efea",
+    "promptSha256": "69ee31891bdfa288a7fa73c021a9f4bdcd3ad262e1d9b3677eb12be79044b5d3",
+    "requestSha256": "dc6f53077c403ba76bb8730e8a75403611c51e6bf18ef7a836fc76d4c5cace0e",
+    "requestOrderingVersion": "research-stable-v1",
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "status": "validated",
+    "code": null,
+    "reason": null,
+    "location": null,
+    "errorType": null,
+    "providerStatus": null,
+    "startedAt": 1796341334185,
+    "finishedAt": 1796341343851,
+    "elapsedMs": 9666,
+    "httpCalls": 1,
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "sourceCount": 34,
+    "sourceCharacters": 3253,
+    "providerHttp": null,
+    "maximumHttpCalls": 2,
+    "semanticQuality": "not_scored"
+  },
+  "attempts": [
+    {
+      "label": "r2-b330-rules",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9157,
+      "inputTokens": 2160,
+      "outputTokens": 1042,
+      "thinkingTokens": 2625,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "baseTask": {
+    "label": "r2-b328-rust185",
+    "model": "gemini-3.1-flash-lite",
+    "resolvedModel": "gemini-3.1-flash-lite",
+    "contract": "narrative",
+    "caseSha256": "613a52e35f2e17d19660c09b1bbd5d66d1364a62dc6e0d400547a1cdb7a9aa77",
+    "promptSha256": "4e64d703fe3f6fff068ccf24bc3118672060e102da6683540460a60d05afe246",
+    "requestSha256": "bc0670069bdb8bdfc2e9c468ef8340a00bfb33e57a1be65db4a76bc5b8ff3fce",
+    "requestOrderingVersion": "research-stable-v1",
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "status": "validated",
+    "code": null,
+    "reason": null,
+    "location": null,
+    "errorType": null,
+    "providerStatus": null,
+    "startedAt": 1796340880855,
+    "finishedAt": 1796340892362,
+    "elapsedMs": 11507,
+    "httpCalls": 1,
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "sourceCount": 103,
+    "sourceCharacters": 10246,
+    "providerHttp": null,
+    "maximumHttpCalls": 2,
+    "semanticQuality": "not_scored"
+  },
+  "inputCaseSha256": "a3c8157cbf67142572d26fec455764fc8f05da748cf4e65e34628c1b8692efea",
+  "promptChange": "Generic instructions to retain separate rule subjects, predicates, conditions, defaults and timing; no item-specific answer supplied.",
+  "findings": [
+    {
+      "sourceId": "section-11",
+      "verdict": "lost_or_changed",
+      "note": "use<..> 부재 조건 누락",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-12",
+      "verdict": "preserved",
+      "note": "if let 임시 객체 범위 변화 유지",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-13",
+      "verdict": "preserved",
+      "note": "꼬리 표현식의 임시 객체 범위 변화 유지",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-14",
+      "verdict": "preserved",
+      "note": "특정 패턴 조합을 혼란 방지를 위해 제한",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-15",
+      "verdict": "preserved",
+      "note": "extern 블록 unsafe 요구 유지",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-16",
+      "verdict": "lost_or_changed",
+      "note": "export_name만 예시로 남고 다른 속성 이름 누락",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-17",
+      "verdict": "lost_or_changed",
+      "note": "기본 경고는 복원했지만 unsafe 함수 안이라는 적용 범위가 불명확",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-18",
+      "verdict": "lost_or_changed",
+      "note": "기본 deny를 무조건 오류로 표현",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-19",
+      "verdict": "lost_or_changed",
+      "note": "never 동작/관련 린트로 뭉뚱그려 린트 대상이 명확하지 않음",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-20",
+      "verdict": "preserved",
+      "note": "expr가 const와 _를 포함한다는 변화 유지",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-21",
+      "verdict": "preserved",
+      "note": "지정자가 없는 경우 하드 에러라는 조건 유지",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-22",
+      "verdict": "lost_or_changed",
+      "note": "키워드 예약은 남지만 generator blocks를 위한 목적 누락",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    },
+    {
+      "sourceId": "section-23",
+      "verdict": "lost_or_changed",
+      "note": "예약 구문을 특정 문자열 구문으로만 표현",
+      "reviewer": "assistant_manual",
+      "scope": "all thirteen language-list entries, not all document",
+      "outputPointer": "/readingUnits/reading-unit-1/paragraphs/1/text",
+      "outputSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315"
+    }
+  ],
+  "hybrid": {
+    "artifact": "r2-b330-hybrid.json",
+    "sha256": "abcbf2d62be29d7e76452aa52fc913f9421dba052b989d984bd5faef52722987",
+    "baseSha256": "f1d65f0fa248ca2437bbb745dd0ebae25be54172172193dd32e608afd0d43f49",
+    "replacementSha256": "262677787d1417c925da905fd41612430d8422b26b10398b0278c9bc320ca315",
+    "changedUnit": "reading-unit-2",
+    "unchangedUnits": [
+      "reading-unit-1",
+      "reading-unit-10",
+      "reading-unit-3",
+      "reading-unit-4",
+      "reading-unit-5",
+      "reading-unit-6",
+      "reading-unit-7",
+      "reading-unit-8",
+      "reading-unit-9"
+    ],
+    "assembledBy": "deterministic copy, not an additional model call"
+  },
+  "additionalRisks": [
+    "Doctests were described as all tests, broadening original scope.",
+    "Language remains formal instead of requested 해요체; long list paragraph is still difficult to read."
+  ],
+  "limits": [
+    "Manual target selection; no automated detection claim.",
+    "Single run, no isolated reliable effect estimate.",
+    "Hybrid is a research candidate, not a production output.",
+    "Selected-list criteria are stricter than earlier seven-item rubric; do not compare numerical rates across rubrics.",
+    "No new whole-document success claim."
+  ]
+}

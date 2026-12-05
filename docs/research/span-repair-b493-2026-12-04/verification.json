@@ -1,0 +1,26 @@
+{
+  "apiCalls": 0,
+  "regression": {
+    "tests": 449,
+    "skipped": 9,
+    "failures": 0,
+    "errors": 0
+  },
+  "bootJar": "passed",
+  "scope": "Research-only explicit narrative-span-references contract",
+  "actualDraftControl": "Manually selected three temperature spans in saved B481 output reproduce B485 corrected candidate exactly, retaining steel-melting detail and all other text. Not model-produced span selection.",
+  "checks": [
+    "negative/reversed/out-of-range/fractional/overlapping indices rejected",
+    "source quotes and ownership still validated",
+    "Unicode whitespace and supplementary-plane characters preserve exact substrings",
+    "captured Groq input/schema compared before call",
+    "wire input immutable"
+  ],
+  "limits": [
+    "Whitespace token spans, not semantic units; selected replacement still can be wrong",
+    "Model can select an unnecessarily broad span; no arbitrary maximum used to conceal that limitation",
+    "Possibility/role/conditions require semantic review",
+    "No live span-contract call yet"
+  ],
+  "productionChanges": false
+}

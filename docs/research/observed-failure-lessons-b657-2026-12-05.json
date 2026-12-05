@@ -1,0 +1,26 @@
+{
+  "change": "실제 관측 오류3개를 한국어/영어 오답 교육자료에 추가",
+  "exampleIds": [
+    "B642-WHETHER",
+    "B642-ACTOR",
+    "B645-OPERATOR"
+  ],
+  "totalExamples": 66,
+  "whyNew": "기존 일반 조건/화자/코드 경계 원칙과 달리 whether의 조건화, 행동주체 생략, 연산자 문자 변형을 직접 설명한다.",
+  "tests": {
+    "tests": 527,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "apiCalls": 0,
+  "semanticImprovement": "not_measured",
+  "limitations": [
+    "추가 입력 비용 발생",
+    "기존실응답은 변경하지 않음",
+    "예시 포함 테스트는 실제 재발 방지 증거가 아님",
+    "한국어 운영 유지; 영어판은 비교 후보 유지",
+    "서버 재시작하지 않음"
+  ]
+}

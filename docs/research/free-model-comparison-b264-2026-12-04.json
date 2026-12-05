@@ -1,0 +1,219 @@
+{
+  "batch": "B264",
+  "scope": "2 documents x 3 models; one task per cell; no model quality ranking",
+  "freeTierPricingSource": "https://aistudio.google.com/docs/pricing",
+  "conditions": {
+    "thinkingLevel": "HIGH",
+    "maxOutputTokens": 16000,
+    "maximumCallsPerTask": 2,
+    "relationGuidance": false
+  },
+  "notes": [
+    "HTTP success and schema validation do not measure factual fidelity.",
+    "503 and client timeout outputs are unassessed, not zero-quality answers.",
+    "Provider-unreported tokens remain null.",
+    "HIGH is a provider setting, not a guarantee of equal reasoning compute across models.",
+    "Article 3.5 output preserves 5 of 6 selected requirements, TUI 1 of 3; limited assistant manual review, not overall accuracy.",
+    "Article output still omits the reporting cutoff and end of the comparison period; TUI loses caret version ranges and interprets latest as browser version."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b264-article-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "semantic-groups",
+      "caseSha256": "83ef1195aaccd86a86d6361f9274a458387ef208c717d19b980d17530de7e992",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "ac775cad10f7a3c068a314e8581e27ccd727c54ca0c0d0a55a211418061a220b",
+      "thinkingLevel": "HIGH",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 15433,
+      "httpCalls": 1,
+      "code": null,
+      "providerStatus": null,
+      "attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 14728,
+          "inputTokens": 2129,
+          "outputTokens": 1117,
+          "thinkingTokens": 4730
+        }
+      ]
+    },
+    {
+      "label": "r2-b264-article-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "semantic-groups",
+      "caseSha256": "83ef1195aaccd86a86d6361f9274a458387ef208c717d19b980d17530de7e992",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "ac775cad10f7a3c068a314e8581e27ccd727c54ca0c0d0a55a211418061a220b",
+      "thinkingLevel": "HIGH",
+      "status": "failed",
+      "elapsedMs": 7904,
+      "httpCalls": 2,
+      "code": "provider_failed",
+      "providerStatus": "UNAVAILABLE",
+      "attempts": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 1588,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 5338,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b264-article-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": null,
+      "contract": "semantic-groups",
+      "caseSha256": "83ef1195aaccd86a86d6361f9274a458387ef208c717d19b980d17530de7e992",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "ac775cad10f7a3c068a314e8581e27ccd727c54ca0c0d0a55a211418061a220b",
+      "thinkingLevel": "HIGH",
+      "status": "failed",
+      "elapsedMs": 130050,
+      "httpCalls": 2,
+      "code": "provider_failed",
+      "providerStatus": "UNAVAILABLE",
+      "attempts": [
+        {
+          "model": "gemini-3.6-flash",
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT",
+          "elapsedMs": 90006,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 39410,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b264-tui-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "semantic-groups",
+      "caseSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "e2e642471df46d91e96a0781bbbc70078810563779698ad502c895323d9d08e5",
+      "thinkingLevel": "HIGH",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 7483,
+      "httpCalls": 1,
+      "code": null,
+      "providerStatus": null,
+      "attempts": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7418,
+          "inputTokens": 1657,
+          "outputTokens": 343,
+          "thinkingTokens": 2593
+        }
+      ]
+    },
+    {
+      "label": "r2-b264-tui-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "semantic-groups",
+      "caseSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "e2e642471df46d91e96a0781bbbc70078810563779698ad502c895323d9d08e5",
+      "thinkingLevel": "HIGH",
+      "status": "failed",
+      "elapsedMs": 11884,
+      "httpCalls": 2,
+      "code": "provider_failed",
+      "providerStatus": "UNAVAILABLE",
+      "attempts": [
+        {
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 9022,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 2039,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b264-tui-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": null,
+      "contract": "semantic-groups",
+      "caseSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "promptSha256": "a89f431513ba142182649764d2efde7dec20e50ca0d1aebf5c94de3988a02893",
+      "requestSha256": "e2e642471df46d91e96a0781bbbc70078810563779698ad502c895323d9d08e5",
+      "thinkingLevel": "HIGH",
+      "status": "failed",
+      "elapsedMs": 5063,
+      "httpCalls": 2,
+      "code": "provider_failed",
+      "providerStatus": "UNAVAILABLE",
+      "attempts": [
+        {
+          "model": "gemini-3.6-flash",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 2992,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "model": "gemini-3.6-flash",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 1278,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    }
+  ],
+  "validation": {
+    "tests": 340,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  }
+}

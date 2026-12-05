@@ -1,0 +1,19 @@
+{
+  "outcome": "429 TPD; no generated response; semantic evaluation unavailable",
+  "sameWireRequestHash": true,
+  "waitAfterPreviousCompletionSeconds": 596.659,
+  "previousRetryAfterSeconds": 481,
+  "newRetryAfterSeconds": 88,
+  "reportedUsedBefore": 198554,
+  "reportedUsedNow": 197169,
+  "reportedRequestedBefore": 2558,
+  "reportedRequestedNow": 3033,
+  "actualGeneratedTokens": null,
+  "conclusions": [
+    "Retry-After elapsed does not guarantee admission.",
+    "The same request hash produced different provider requested-token estimates. The cause is not established.",
+    "Minute token headers showing 8000 remaining do not establish daily capacity.",
+    "Do not count either call as a semantic-quality failure or assume absent usage means zero."
+  ],
+  "action": "Stop further calls in this turn; retain same key/model/production retry settings."
+}

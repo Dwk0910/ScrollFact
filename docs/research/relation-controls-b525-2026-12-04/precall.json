@@ -1,0 +1,9 @@
+{
+  "maxHttpCalls": 1,
+  "requestFile": "r2-b522-request.json",
+  "caseFile": "r2-b522-input.json",
+  "change": "label only; exact same request after Retry-After",
+  "localScoringGold": "docs/research/coverage-axis-b523-2026-12-04/gold-with-axes.json",
+  "expectedLabelsChanged": false,
+  "goldSent": false
+}

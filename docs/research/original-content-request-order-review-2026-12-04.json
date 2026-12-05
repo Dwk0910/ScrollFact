@@ -1,0 +1,25 @@
+{
+  "change": "연구 요청 직렬화 research-stable-v1",
+  "scope": "QualityResearchRunnerTest의 비운영 직접 연구 요청. 운영 GeminiReader/production 계열 요청은 기존 구현으로 별도 기록.",
+  "rules": [
+    "JSON객체키정렬",
+    "generationConfig responseJsonSchema/responseSchema의required배열정렬",
+    "contents.parts.text의JSON객체키정렬",
+    "일반배열/문단/인용/enum/문자열공백과줄바꿈보존"
+  ],
+  "validation": {
+    "tests": 330,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 322
+  },
+  "bootJar": "success",
+  "offlineReplay": "컴파일된 실제 ResearchRequestOrder로 B246/B247 base/guided 요청 각각 처리. 두쌍정규화후바이트동일 확인; 기존파일불변.",
+  "newApiCalls": 0,
+  "limits": [
+    "정렬순서가 모델에 영향없다는 보장은 아님. 새방식은이전직렬화와구분해야함.",
+    "결정적요청이결정적모델답변이나정확한답변을뜻하지않음.",
+    "운영 경로의 자동 계측과 직접 연구 경로를 혼동하지 않음."
+  ]
+}

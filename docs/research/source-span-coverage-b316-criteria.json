@@ -1,0 +1,14 @@
+{
+  "change": "AI paraphrased frames replaced by deterministic physical lines and intact code fences with complete original context",
+  "checks": [
+    "all raw units concatenate exactly to original; no semantic selection",
+    "normal-control source meaning preserved",
+    "mutated abnormal-data line is rejected",
+    "code/heading handling does not claim full accuracy"
+  ],
+  "limits": [
+    "sameTUIactual+syntheticmutation",
+    "line boundaries are not semantic or reading units",
+    "unclear noncontent units must not become success"
+  ]
+}

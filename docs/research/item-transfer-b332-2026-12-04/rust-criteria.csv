@@ -1,0 +1,14 @@
+﻿sourceId,verdict,note,reviewer,outputPointer,outputSha256
+section-11,preserved,use<..> 부재 조건과 기본 캡처 변화가 복원됨,assistant_manual,/readingUnits/reading-unit-1/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-12,preserved,if let 임시 객체 범위를 유지함,assistant_manual,/readingUnits/reading-unit-2/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-13,preserved,블록 마지막 표현식 범위를 유지함,assistant_manual,/readingUnits/reading-unit-3/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-14,preserved,특정 조합 금지와 혼란 방지/향후 개선 목적 유지,assistant_manual,/readingUnits/reading-unit-4/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-15,preserved,extern unsafe 요구 유지,assistant_manual,/readingUnits/reading-unit-5/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-16,preserved,세 속성 이름과 unsafe 표시 요구 유지,assistant_manual,/readingUnits/reading-unit-6/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-17,preserved,기본 경고와 unsafe 함수 안의 명시 블록 요구 유지,assistant_manual,/readingUnits/reading-unit-7/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-18,unassessed,deny-by-default는 유지했지만 앞 문장의 더 이상 허용하지 않음과 결합하면 절대 금지로 오해할 수 있어 별도 검토 필요.,assistant_manual,/readingUnits/reading-unit-8/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-19,preserved,never 변환과 정확한 린트 이름/deny 유지,assistant_manual,/readingUnits/reading-unit-9/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-20,preserved,macro_rules! expr의 const/_ 확장 유지,assistant_manual,/readingUnits/reading-unit-10/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-21,preserved,지정자 종류 없는 메타 변수와 하드 에러 유지,assistant_manual,/readingUnits/reading-unit-11/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-22,preserved,제너레이터 블록으로 번역해 이전 생성자 오역을 수정함.,assistant_manual,/readingUnits/reading-unit-12/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04
+section-23,preserved,예약 문자열/토큰과 향후 변경 가능성을 유지함.,assistant_manual,/readingUnits/reading-unit-13/paragraphs/0/text,f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04

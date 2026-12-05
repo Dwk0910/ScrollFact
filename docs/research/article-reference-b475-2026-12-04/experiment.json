@@ -1,0 +1,23 @@
+{
+  "experiment": "B475",
+  "apiCalls": 0,
+  "origin": "manual reference for actual fixed-plan article",
+  "sourcePassages": 16,
+  "referenceUnits": 6,
+  "referenceParagraphs": 11,
+  "referenceCharacters": 1257,
+  "sourceCharacters": 1149,
+  "validation": [
+    "all 16 source IDs covered",
+    "references remain inside prepared unit ranges",
+    "manual required-meaning checklist for each original passage"
+  ],
+  "notProven": [
+    "model quality improvement",
+    "automatic coverage detection",
+    "independent annotation quality",
+    "reader comprehension improvement"
+  ],
+  "productionChanges": false,
+  "next": "Use this reference to assess omission/modality without requiring exact wording. Build a different-topic exemplar with the same fidelity principles only if a new candidate is justified; do not send this answer with its source in evaluation."
+}

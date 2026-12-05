@@ -1,0 +1,30 @@
+{
+  "scope": "Research-only review provenance guard; no provider calls this step.",
+  "implementation": "NarrativeReviewSnapshot.bind creates versioned SHA-256 over canonical original passages and document/sources/context/prepared units/draft/review scope/question gaps. Canonical object property order does not affect it; array order and text do. Not authentication or semantic validation.",
+  "timing": "Bind explicitly when diagnostics are produced. Verify before schema/input construction and before edit application. Existing unbound historical fixtures remain compatible; opted-in required snapshots cannot be absent.",
+  "verified": [
+    "Original input not mutated by binding.",
+    "Unchanged content accepted despite object key reorder.",
+    "Changed draft prevents request schema/input and even empty-result application.",
+    "Changed original text, diagnostic answer, or context invalidates stamp.",
+    "Missing required stamp and unknown version rejected.",
+    "Actual saved B155 provider edits apply to bound original draft; original stamp rejects repaired draft for both new request and replayed application.",
+    "Stamp is retained, not silently rebound; absent from model payload."
+  ],
+  "limits": [
+    "Caller must create a genuinely new diagnostic before issuing a new binding; the digest itself cannot prove AI review occurred.",
+    "This does not cure fresh false-positive diagnoses, missing questions, or model paraphrase errors.",
+    "No production API, frontend, account/key, retry or external verification change. No automatic retry or re-generation on stale diagnosis."
+  ],
+  "testResult": {
+    "tests": 290,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 8
+  },
+  "providerLedgerUnchanged": {
+    "tasks": 462,
+    "httpCalls": 502
+  },
+  "next": "Use bound diagnoses in the next source-to-draft repair comparison. Assess fresh false positives separately from stale criticism. Full original-content and opinion-analysis quality goal remains incomplete."
+}

@@ -1,0 +1,24 @@
+{
+  "experiment": "B593",
+  "baseline": "B588 historical single response; not randomized paired estimate",
+  "candidate": "CR01 only; same model, effort, source, generation config and schema",
+  "maximumHttpCalls": 1,
+  "criteria": [
+    "All eight comments retained and Korean field values",
+    "C2 React15+ AND non-TS retained",
+    "C3 rebuttal retained, not proposal",
+    "C5 worth-recommending reason and team-disapproval rebuttal",
+    "C6 non-TS scope and question, no invented demand",
+    "C7 opt-in acceptance and deprecated/backcompat distinction",
+    "C8 earlier supporting versions AND no wish for benefit, optional optout",
+    "C8 current nonrecommendation, Airbnb recommendation, background not cause",
+    "C8 IF semver-major, remove OR align, not unconditional plan",
+    "No invented reason or target elsewhere"
+  ],
+  "decisionRule": "Do not adopt if any new unsupported claim or material qualification loss remains. Inspect all comments, not only C8. No same-case prompt tweaking after this trial.",
+  "limits": [
+    "Known development source, not holdout",
+    "Assistant-authored example and manual review",
+    "No external factual verification"
+  ]
+}

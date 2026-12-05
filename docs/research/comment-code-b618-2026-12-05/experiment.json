@@ -1,0 +1,26 @@
+{
+  "finding": "댓글 pre 코드 블록의 줄바꿈·들여쓰기·연속 공백이 추출 시 소실됨",
+  "before": "새 codeInCommentsKeepsLineBreaksAndIndentation 테스트 실패로 재현",
+  "change": "일반 텍스트와 pre 리터럴 조각을 분리하여 정규화. 코드 내부 공백은 유지하고 일반 문단 경계 처리·댓글 소유·selector는 유지. 공백뿐인 pre는 댓글에서 제외.",
+  "verification": [
+    "HTML 및 XML 직렬화 입력의 YAML 줄바꿈/들여쓰기 보존",
+    "단독 코드 첫 들여쓰기·탭·br 보존",
+    "공백만 있는 pre 제외",
+    "기존 댓글 중복·인용·부모관계 테스트 포함 전체 백엔드 검사"
+  ],
+  "tests": {
+    "total": 501,
+    "passed": 491,
+    "skipped": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  "bootJar": "success",
+  "apiCalls": 0,
+  "serverRestarted": false,
+  "limitations": [
+    "합성 DOM 재현이며 실사이트 발생 빈도는 측정하지 않음.",
+    "B609의 연구 입력은 이미 줄바꿈을 보존했으므로 그 생성 누락을 이번 수정으로 해결했다고 주장하지 않음.",
+    "모델의 조건 누락·귀속 오류는 여전히 별도 문제."
+  ]
+}

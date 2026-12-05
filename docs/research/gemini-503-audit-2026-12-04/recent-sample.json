@@ -1,0 +1,60 @@
+[
+  {
+    "model": "gemini-3.5-flash-lite",
+    "tasks": 20,
+    "firstHttp200": 16,
+    "anyHttp200": 17,
+    "validatedTasks": 15,
+    "labels": [
+      "r2-b401-perspectives-35",
+      "r2-b402-positions-35",
+      "r2-b403-positions-35",
+      "r2-b404-fidelity-35",
+      "r2-b405-fidelity-35",
+      "r2-b406-fidelity-35",
+      "r2-b407-fidelity-35",
+      "r2-b412-pairs-35",
+      "r2-b414-stances-35",
+      "r2-b415-discussion-35",
+      "r2-b416-discussion-35",
+      "r2-b420-35",
+      "r2-b423-review-35",
+      "r2-b424-whole-35",
+      "r2-b424-local-35",
+      "r2-b480-narrative-35",
+      "r2-b481-nasa-35",
+      "r2-b485-temperature-repair",
+      "r2-b487-temperature-references",
+      "r2-b546-gemini-relation-retelling"
+    ]
+  },
+  {
+    "model": "gemini-3.1-flash-lite",
+    "tasks": 20,
+    "firstHttp200": 20,
+    "anyHttp200": 20,
+    "validatedTasks": 20,
+    "labels": [
+      "r2-b422-receipts",
+      "r2-b423-review-31",
+      "r2-b424-whole-31",
+      "r2-b424-local-31",
+      "r2-b432-korean-review",
+      "r2-b433-control",
+      "r2-b433-roles",
+      "r2-b435-publication-without",
+      "r2-b435-publication-with",
+      "r2-b437-fixed-naver",
+      "r2-b438-control",
+      "r2-b438-span",
+      "r2-b459-gemini-missing",
+      "r2-b460-gemini-restored",
+      "r2-b462-condition",
+      "r2-b464-condition-list",
+      "r2-b469-exemplar-cluster",
+      "r2-b471-contrastive-cluster",
+      "r2-b474-narrative-exemplars",
+      "r2-b478-net-review"
+    ]
+  }
+]

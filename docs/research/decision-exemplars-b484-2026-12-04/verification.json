@@ -1,0 +1,86 @@
+{
+  "apiCalls": 0,
+  "modelQuality": "not_evaluated",
+  "syntheticExamples": 8,
+  "anchorsVerifiedAgainstSource": true,
+  "sourceReuseRejected": true,
+  "heldoutSourceNotInCompiledPrompt": true,
+  "pythonRegression": {
+    "tests": 77,
+    "passed": 77
+  },
+  "packs": [
+    {
+      "task": "narrative",
+      "selectedIds": [
+        "N07",
+        "N08"
+      ],
+      "contrastive": true,
+      "baseDigest": "66a0a691b83342c35733c18699369b118fde8c779ac1d63dfd487486508431cd",
+      "projectedExamplesDigest": "5f53bb5506c7b1c7d6aa07b394db483173fea028e59858714640941487e4b98a",
+      "protectedSourceDigest": "fe28e65621a1cd08963eb3af9175c208e3c2c3cb829155a5bb2ddddaff1809b8",
+      "promptDigest": "8f623c3d25239eb2c7ccb56ce971fa81095752c27f54ed71f2d2fd1040729feb",
+      "addedCharacters": 727,
+      "addedUtf8Bytes": 1493,
+      "tokenUsage": null,
+      "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+      "qualityStatus": "not_evaluated",
+      "leakageCheck": "exact_whitespace_normalized_sources_only"
+    },
+    {
+      "task": "narrative",
+      "selectedIds": [
+        "N09",
+        "N10"
+      ],
+      "contrastive": true,
+      "baseDigest": "66a0a691b83342c35733c18699369b118fde8c779ac1d63dfd487486508431cd",
+      "projectedExamplesDigest": "f73f14a0409b8340535c20a2c13ef01a72c40f905e8271e71e11d275cf9643de",
+      "protectedSourceDigest": "fe28e65621a1cd08963eb3af9175c208e3c2c3cb829155a5bb2ddddaff1809b8",
+      "promptDigest": "0f3f3d0d58cff8096634ed0ce73973e9a5b205c3f146b65c74b2ead3b2e5c317",
+      "addedCharacters": 765,
+      "addedUtf8Bytes": 1589,
+      "tokenUsage": null,
+      "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+      "qualityStatus": "not_evaluated",
+      "leakageCheck": "exact_whitespace_normalized_sources_only"
+    },
+    {
+      "task": "opinion",
+      "selectedIds": [
+        "O04",
+        "O05"
+      ],
+      "contrastive": true,
+      "baseDigest": "66a0a691b83342c35733c18699369b118fde8c779ac1d63dfd487486508431cd",
+      "projectedExamplesDigest": "1a0b189cae36e3af1eb2552ffb568ddd107011ba020477884016bd8b732c7906",
+      "protectedSourceDigest": "fe28e65621a1cd08963eb3af9175c208e3c2c3cb829155a5bb2ddddaff1809b8",
+      "promptDigest": "8c32d470c0a1a20dda0841acff447c47bdefe24d589f725e0842fbd6b931f139",
+      "addedCharacters": 676,
+      "addedUtf8Bytes": 1403,
+      "tokenUsage": null,
+      "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+      "qualityStatus": "not_evaluated",
+      "leakageCheck": "exact_whitespace_normalized_sources_only"
+    },
+    {
+      "task": "context_guard",
+      "selectedIds": [
+        "C04",
+        "C05"
+      ],
+      "contrastive": true,
+      "baseDigest": "66a0a691b83342c35733c18699369b118fde8c779ac1d63dfd487486508431cd",
+      "projectedExamplesDigest": "ba22a5852b0340fe9011fbaa3ea2902b7f9fbbccb162b8d2dd0d7ea52096bc25",
+      "protectedSourceDigest": "fe28e65621a1cd08963eb3af9175c208e3c2c3cb829155a5bb2ddddaff1809b8",
+      "promptDigest": "7b8a1120ee49cd0d3aca8c021a2c1e7a0471f15e4c4702f8c22cb36e361549de",
+      "addedCharacters": 930,
+      "addedUtf8Bytes": 1997,
+      "tokenUsage": null,
+      "tokenUsageNote": "Must measure provider usage; characters are not tokens",
+      "qualityStatus": "not_evaluated",
+      "leakageCheck": "exact_whitespace_normalized_sources_only"
+    }
+  ]
+}

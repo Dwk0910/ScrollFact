@@ -1,0 +1,23 @@
+{
+  "scope": "source_only_question_selection_with_opinion_preservation",
+  "design": "동일 두 원문에서 같은3.1-lite HIGH/coverage 계약으로 기존 지침과 의견 포함 지침 비교",
+  "nasa": [
+    "인용4/6/9/13의 발언자·요지·명시적 이유를 보존하고 인용이라는 이유만으로 제외하지 않는가",
+    "과학조사 목표/조건부함의/유기물에너지원가능성도 함께 보존하는가",
+    "Caltech관리 대상JPL을 임무와 혼동하지 않는가"
+  ],
+  "discussion": [
+    "methane의3.3/3.7이력과3.10/최소두릴리스 질문",
+    "안전할때 즉시삭제 또는1릴리스 경고 선택지",
+    "brettcannon의 컴파일러 경고 충분과 불가능시 런타임경고 생략 반대",
+    "methane의 best effort 입장과 호환성/임의코드/멀티스레드 위험 이유",
+    "매크로사용불가→런타임경고 강한권장과 안전하지않음→문서대안허용 조건을 별도 유지",
+    "작성자와 인용 화자를 구분하고 원문없는 이유를 추가하지 않음"
+  ],
+  "inputMetadata": "discussion 원문의 context.sourceAuthors를 기존 입력계약의 top-level sourceAuthors로 복사. 원문 텍스트/quotedTexts는 유지. 양조건 동일.",
+  "limits": [
+    "질문·답은 완성 서사가 아님",
+    "선택된 원문ID가 완전한 내용보존을 보장하지 않음",
+    "이전에 사용한 실제 두 문서이며 새로운holdout 아님"
+  ]
+}

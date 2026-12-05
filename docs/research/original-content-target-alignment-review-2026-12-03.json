@@ -1,0 +1,14 @@
+{
+  "scope": "Known policy and synthetic meeting regressions; one call each, target alignment only",
+  "implementation": "Research PositionTargetResearch schema only label/positionIds; restores immutable positions using existing complete-assignment validator. targetId is local ordinal, not cross-run identity. stanceGroupingComplete=false. No opinion counts or agreement inference.",
+  "policy": "7 targets;5 C API warning positions together under warning method/requirement target; public/PyPI positions comparable under same package-collision target. Earlier12-target fragmentation avoided.",
+  "meeting": "5 targets:recording yes/no,real-name disclosure,eligibility relation,record format,external sharing. Conditional/undecided/changed recording stances share target; no forced agreement.",
+  "remaining": [
+    "No second-step stance grouping yet, so no whole pipeline quality claim.",
+    "Existing interpretation inaccuracies remain.",
+    "Target labels sometimes retain clumsy wording, e.g. private API target includes exception phrasing.",
+    "Single sample per input, no stability or broad generalization proof."
+  ],
+  "validation": "259total/251passed/8skipped/0failures/errors,bootJar success;2live tasks structurally valid.",
+  "stage": "Stage1 only; no external verification."
+}

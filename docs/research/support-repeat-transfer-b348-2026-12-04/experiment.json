@@ -1,0 +1,306 @@
+{
+  "experiment": "B348",
+  "tasks": [
+    {
+      "label": "r2-b347-small-support",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "bfee0ed8732f72227d37dc2a2c975f138ce367ad4c19c209697f6dc318e60e7a",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344798504,
+      "finishedAt": 1796344808694,
+      "elapsedMs": 10190,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b348-small-repeat-1",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "bfee0ed8732f72227d37dc2a2c975f138ce367ad4c19c209697f6dc318e60e7a",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344854826,
+      "finishedAt": 1796344866786,
+      "elapsedMs": 11960,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b348-small-repeat-2",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "bfee0ed8732f72227d37dc2a2c975f138ce367ad4c19c209697f6dc318e60e7a",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344882805,
+      "finishedAt": 1796344892738,
+      "elapsedMs": 9933,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b348-rust-transfer",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "769ccf486c1e3a0d1336eadd8b6879d1f289a8403e3ac1181af97093285335b9",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "14f03abc3961382b317e5ee520c334351c291b31a892c20b39e0426bac50a540",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344908899,
+      "finishedAt": 1796344914027,
+      "elapsedMs": 5128,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 1,
+      "sourceCharacters": 519,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b347-small-support",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9746,
+      "inputTokens": 1137,
+      "outputTokens": 304,
+      "thinkingTokens": 3605,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b348-small-repeat-1",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11361,
+      "inputTokens": 1137,
+      "outputTokens": 333,
+      "thinkingTokens": 3777,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b348-small-repeat-2",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9866,
+      "inputTokens": 1137,
+      "outputTokens": 348,
+      "thinkingTokens": 2414,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b348-rust-transfer",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4682,
+      "inputTokens": 1142,
+      "outputTokens": 400,
+      "thinkingTokens": 1036,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "requestHashes": {
+    "r2-b347-small-support": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+    "r2-b348-small-repeat-1": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+    "r2-b348-small-repeat-2": "e560af85dbc6318d3a408493c59daf5813ded4c9f8792e14acaad160b09f1e4f",
+    "r2-b348-rust-transfer": "14f03abc3961382b317e5ee520c334351c291b31a892c20b39e0426bac50a540"
+  },
+  "repeatRequestsIdentical": true,
+  "results": {
+    "r2-b347-small-support": {
+      "candidate-1": {
+        "reason": "원문의 'most of the critical physical processes'는 '대부분의 중요한 물리적 과정'을 의미하지만, 후보는 이를 '가장 중요한 물리적 과정'이라는 근거 없는 최상급 표현으로 서술하여 정보를 추가했습니다.",
+        "sourceIds": [
+          "section-15"
+        ],
+        "status": "not_stated"
+      },
+      "candidate-10": {
+        "reason": "원문의 인물 설명과 발언 내용이 candidate와 일치합니다.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "supported"
+      },
+      "candidate-13": {
+        "reason": "원문의 'most of the critical physical processes'를 '대부분의 중요 물리적 과정'으로, 'Since that initial pass into the Sun'을 '최초의 태양 진입 이후'로 정확하게 번역하였습니다.",
+        "sourceIds": [
+          "section-15"
+        ],
+        "status": "supported"
+      },
+      "candidate-21": {
+        "reason": "원문의 인물 켈리 코렉에 대한 직함과 업무 참여 내용이 일치합니다.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "supported"
+      }
+    },
+    "r2-b348-small-repeat-1": {
+      "candidate-1": {
+        "reason": "원문의 'most of the critical physical processes'는 '중요한 물리적 과정들 중 대부분'이라는 수량을 의미하는데, 후보는 '가장 중요한 물리적 과정'이라고 하여 의미가 왜곡됨.",
+        "sourceIds": [
+          "section-15"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-10": {
+        "reason": "원문의 'worked on one of the mission’s instruments'는 장비와 관련된 여러 업무를 포괄할 수 있으며, '장비 개발'에 참여했다는 구체적인 내용은 명시되어 있지 않음.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "not_stated"
+      },
+      "candidate-13": {
+        "reason": "원문의 'most of the critical physical processes'와 'initial pass' 등의 내용을 정확하게 반영함.",
+        "sourceIds": [
+          "section-15"
+        ],
+        "status": "supported"
+      },
+      "candidate-21": {
+        "reason": "켈리 코렉의 직함과 임무 장비 관련 업무 참여 사실을 원문에 기반하여 정확히 서술함.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "supported"
+      }
+    },
+    "r2-b348-small-repeat-2": {
+      "candidate-1": {
+        "reason": "원문은 'most of the critical physical processes(대부분의 중요 물리적 과정)'가 일어난다고 기술했으나, 후보는 '가장 중요한 물리적 과정(the most critical physical process)'으로 표현하여 내용의 범위와 의미가 일치하지 않습니다.",
+        "sourceIds": [],
+        "status": "not_stated"
+      },
+      "candidate-10": {
+        "reason": "원문의 Kelly Korreck에 대한 직함(NASA 본부 프로그램 과학자, 임무 장비 참여 태양물리학자)과 발언 내용(데이터가 과학계에 또 다른 관점을 제공하기 때문에 중요함)이 원문과 일치합니다.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "supported"
+      },
+      "candidate-13": {
+        "reason": "원문의 'most of the critical physical processes'를 '대부분의 중요 물리적 과정'으로 정확하게 번역하여 의미를 보존했습니다.",
+        "sourceIds": [
+          "section-15"
+        ],
+        "status": "supported"
+      },
+      "candidate-21": {
+        "reason": "원문의 켈리 코렉에 대한 소개와 직함이 명시된 내용과 일치합니다.",
+        "sourceIds": [
+          "section-13"
+        ],
+        "status": "supported"
+      }
+    },
+    "r2-b348-rust-transfer": {
+      "candidate-1": {
+        "reason": "원문은 std::env::home_dir()이 일부 Windows 설정에서 HOME 환경 변수가 설정된 경우 예상 밖의 결과를 낼 수 있어 오랫동안 사용 중단 권고(deprecated) 상태였다고 명시하며, 이는 후보의 내용과 일치합니다.",
+        "sourceIds": [
+          "section-64"
+        ],
+        "status": "supported"
+      },
+      "candidate-2": {
+        "reason": "원문은 동작 변경은 이번 릴리스에서 수행하지만, 사용 중단 권고(deprecation) 해제는 'subsequent release(이후 릴리스)'에서 이루어질 것이라고 명시하여 후보의 '이번 릴리스에서... 사용 중단 권고도 해제'라는 주장과 모순됩니다.",
+        "sourceIds": [
+          "section-64"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-3": {
+        "reason": "원문은 호환성 우려로 동작 변경을 피했던 과거 사실, 이제 버그 수정으로 동작을 변경한다는 점, 이후 릴리스에서 사용 중단 권고를 해제한다는 계획을 모두 포함하고 있어 원문의 내용과 일치합니다.",
+        "sourceIds": [
+          "section-64"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문은 HOME 환경 변수 설정이 Windows에서 'not the normal configuration(일반적인 설정이 아님)'이라고 명시했으나, 후보는 이를 '기본적으로 설정되어 있어서'라고 주장하여 원문과 모순됩니다.",
+        "sourceIds": [
+          "section-64"
+        ],
+        "status": "contradicted"
+      }
+    }
+  },
+  "findings": {
+    "quantityChangeFlagged": "3/3 (not_stated, contradicted, not_stated): status unstable; contradicted overstates what source proves",
+    "roleNarrowingFlagged": "1/3, still missed twice",
+    "faithfulPairsApproved": "6/6 across three runs",
+    "rustTransfer": "4/4 matched preregistered expectations; human-authored controls from one source paragraph, not independent natural-output quality benchmark"
+  },
+  "decision": "Do not deploy automatic acceptance gate. Small batches are promising for quantity errors but unstable for role fidelity. No claim of overall accuracy or production readiness.",
+  "next": "Use claim-aligned evidence extraction with exact source spans before verdict; verify that extracted span actually entails narrowed role instead of matching entity/topic. Preserve natural paraphrases and source attribution."
+}

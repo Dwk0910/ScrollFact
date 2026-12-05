@@ -1,0 +1,167 @@
+{
+  "experiment": "B627",
+  "source": "https://docs.python.org/3/library/sqlite3.html#sqlite3.threadsafety",
+  "scope": "공식문서threadsafety항목전체/실제HtmlParser23원문1표",
+  "decision": "both_preserve_predeclared_table_semantics_no_incremental_accuracy_evidence",
+  "wireComparison": "실제initial-request지침/설정/본문/기존맥락동일. context.tables만차이",
+  "review": {
+    "bothPreserved": [
+      "기본컴파일모드와DBAPI상수정의",
+      "single-thread뮤텍스비활성/동시여러스레드제약",
+      "multi-thread동일연결동시사용금지",
+      "serialized공유모듈/연결/커서",
+      "threadsafety/SQLITE_THREADSAFE행값0/0,1/2,3/1",
+      "3.11동적설정으로변경,항상3이라고하지않음",
+      "머리셀별독립해설없음"
+    ],
+    "candidateStyleConcern": "한글설명뒤영문표내용을세번괄호반복하여중복·밀도증가. 의미오류와별개.",
+    "conclusion": "B626의합성표개선사례는유지하되이번공식표에서는추가정확도이득미입증. 데이터보존수정의일반효과를단정하지않음."
+  },
+  "runs": [
+    {
+      "label": "r2-b627-without",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796448477403,
+      "contract": "production-narrative",
+      "caseSha256": "fbfa13174da809e96894a729618bec79eb95dcd845c88ea26f1e3c0f6c4bddd3",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 23,
+      "sourceCharacters": 1066,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "progressEvents": [
+        {
+          "stage": "requesting",
+          "attempt": 1,
+          "maxAttempts": 2,
+          "at": 1796448477916
+        },
+        {
+          "stage": "retry_wait",
+          "attempt": 1,
+          "maxAttempts": 2,
+          "at": 1796448480535
+        },
+        {
+          "stage": "requesting",
+          "attempt": 2,
+          "maxAttempts": 2,
+          "at": 1796448481259
+        },
+        {
+          "stage": "validating",
+          "attempt": 0,
+          "maxAttempts": 0,
+          "at": 1796448494388
+        }
+      ],
+      "requestImplementation": "GeminiNarrativeReader",
+      "generationScope": "initial_and_optional_repair",
+      "actualSystemInstructionSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "requestSha256": "0c8c149b1b8ee2dfddc2553257bd7f720ee12eadb0bd4dd516906141a50cc3b8",
+      "normalizedRequestSha256": "22ff1c455a119d482c64ecc699a3e1dcba7cd01746a5a94a9838479a6a3102f7",
+      "normalizedRequestVersion": "research-stable-v1",
+      "usage": {
+        "outputIncludingThoughts": 3826,
+        "promptTokenCount": 3253
+      },
+      "status": "validated",
+      "units": 2,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 2618,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 13129,
+          "inputTokens": 3253,
+          "outputTokens": 722,
+          "thinkingTokens": 3104
+        }
+      ],
+      "httpCalls": 2,
+      "finishedAt": 1796448494444,
+      "requestId": "b9e0a6f4-56b7-4bbb-8ff5-1570dc30c504",
+      "elapsedMs": 17041
+    },
+    {
+      "label": "r2-b627-with",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796448510469,
+      "contract": "production-narrative",
+      "caseSha256": "c734910167b5ff233f4e119ce1aa943b5ffb5f8060c06410cd36a49d7212efeb",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 23,
+      "sourceCharacters": 1066,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "progressEvents": [
+        {
+          "stage": "requesting",
+          "attempt": 1,
+          "maxAttempts": 2,
+          "at": 1796448510543
+        },
+        {
+          "stage": "validating",
+          "attempt": 0,
+          "maxAttempts": 0,
+          "at": 1796448521811
+        }
+      ],
+      "requestImplementation": "GeminiNarrativeReader",
+      "generationScope": "initial_and_optional_repair",
+      "actualSystemInstructionSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "requestSha256": "c5871d3a2d9a348d104f4c3fe1010e3b0615445619403cf45a7167920f2ac831",
+      "normalizedRequestSha256": "eae77c407f426112390abb1fe868082e6a6d6b708c049f7c99531a86e12c63c2",
+      "normalizedRequestVersion": "research-stable-v1",
+      "usage": {
+        "outputIncludingThoughts": 3717,
+        "promptTokenCount": 3703
+      },
+      "status": "validated",
+      "units": 2,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 11266,
+          "inputTokens": 3703,
+          "outputTokens": 562,
+          "thinkingTokens": 3155
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796448521837,
+      "requestId": "00e274d4-c90d-4900-902e-cca6dc539290",
+      "elapsedMs": 11368
+    }
+  ],
+  "httpCalls": 3,
+  "limitations": [
+    "실제문서한항목각1회. 알려진문서에대한모델사전지식가능성통제안됨.",
+    "503실패usage미보고를0으로가정하지않음.",
+    "기준선보고토큰7079/구조7420,표정보로입력450토큰증가.",
+    "서버재시작/추가지침변경없음."
+  ]
+}

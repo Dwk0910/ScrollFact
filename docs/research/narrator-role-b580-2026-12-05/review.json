@@ -1,0 +1,58 @@
+{
+  "assessment": "reject_role_prefix_candidate",
+  "reviewer": "assistant manual known development case non-blind",
+  "changed": "first role paragraph only; no task/source-specific example",
+  "positive": [
+    "도입 글에서는 귀속 표시",
+    "마지막 기대한다고 전해요 간접전달",
+    "언어별 출시시점/오프라인 다운로드 조건/설정 경로 보존"
+  ],
+  "remainingErrors": [
+    {
+      "sourceIds": [
+        "section-12"
+      ],
+      "issue": "프라이버시 약속을 보여주는 예시라는 작성자 평가를 단정"
+    },
+    {
+      "sourceIds": [
+        "section-18"
+      ],
+      "issue": "작품에 대한 작성자 평가를 해설자의 가치평가로 재진술"
+    },
+    {
+      "sourceIds": [
+        "section-23"
+      ],
+      "issue": "가치를 훼손하지 않는다는 홍보성 평가를 단정"
+    },
+    {
+      "sourceIds": [
+        "section-21"
+      ],
+      "issue": "when or whether를 언제 어떻게로 바꾸어 미사용 선택 상실"
+    },
+    {
+      "sourceIds": [
+        "section-1"
+      ],
+      "issue": "이번 달 시점 누락"
+    },
+    {
+      "sourceIds": [
+        "section-17"
+      ],
+      "issue": "향수를 느낀 Firefox 팀의 주체와 계정명 누락"
+    }
+  ],
+  "decision": "restore prior prompt, no more micro-prefix experiments on same case",
+  "scope": "not a full fidelity certification; source metadata patch B579 is kept",
+  "usage": {
+    "httpCalls": 1,
+    "input": 4305,
+    "visibleOutput": 1387,
+    "thinking": 4139,
+    "total": 9831,
+    "latencyMs": 18347
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "purpose": "B644에서 미도달한 댓글 처리만 확인",
+  "productionPath": "GeminiPerspectiveReader",
+  "sourceCase": "r2-b633-case.json",
+  "maximumHttpCalls": 2,
+  "budgetMs": 120000,
+  "acceptance": [
+    "가독성 때문에 괄호 유지 제안",
+    "전체 삼항조건 괄호 추가 반대",
+    "인용 반대와 자기 논리연산자 조건부 제안 구별",
+    "댓글3개 원문연결·외부검증 없음"
+  ],
+  "promptChanges": false,
+  "noRepeatedBodyOrSourceCalls": true,
+  "planCorrection": "3회 예산은 러너가 지원하지 않아 API 전 로컬 거절. 허용된 2회로 축소; 프로덕션 코드 변경 없음."
+}

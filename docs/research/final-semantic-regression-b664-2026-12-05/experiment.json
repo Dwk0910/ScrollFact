@@ -1,0 +1,127 @@
+{
+  "runs": [
+    {
+      "label": "r2-b664-guidance-regression",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796458169221,
+      "contract": "production-narrative",
+      "caseSha256": "c6564b3a42cc7f0239deaa8049cb8fb59bfc7ba9a0121fe8ddb3652eab2ac751",
+      "promptSha256": "a40e496b2af975f926aaaf69738ec139a6772d7a970b83610ce09459179e547a",
+      "sourceCount": 18,
+      "sourceCharacters": 1653,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 150000,
+      "maximumHttpCalls": 3,
+      "progressEvents": [
+        {
+          "stage": "requesting",
+          "attempt": 1,
+          "maxAttempts": 3,
+          "at": 1796458169748
+        },
+        {
+          "stage": "validating",
+          "attempt": 0,
+          "maxAttempts": 0,
+          "at": 1796458180455
+        }
+      ],
+      "requestImplementation": "GeminiNarrativeReader",
+      "generationScope": "initial_and_optional_repair",
+      "actualSystemInstructionSha256": "2558db001e2950546244a7d5974fd2f1ec8d4f8898b209043ee1fb3574d5c57d",
+      "requestSha256": "18adf1fba03424511c277c3ffb0b2be4ce16028e058f4fda3345ad2c0dbd22f2",
+      "normalizedRequestSha256": "de915bac4ccb982025c3a3bb2cc34a4354644e6b145202edd465a2e6c83232b2",
+      "normalizedRequestVersion": "research-stable-v1",
+      "usage": {
+        "promptTokenCount": 19898,
+        "outputIncludingThoughts": 2896
+      },
+      "status": "validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10706,
+          "inputTokens": 19898,
+          "outputTokens": 775,
+          "thinkingTokens": 2121
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796458180503,
+      "requestId": "b36a3ff0-a680-4870-b177-4301b25ceb94",
+      "elapsedMs": 11282
+    },
+    {
+      "label": "r2-b664-comments-regression",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796458196520,
+      "contract": "production-perspectives",
+      "caseSha256": "6db24f58ce553626fe2e779fd86d40b1c8b6ee69a911e1dcba15d455d3aa2699",
+      "promptSha256": "a40e496b2af975f926aaaf69738ec139a6772d7a970b83610ce09459179e547a",
+      "sourceCount": 4,
+      "sourceCharacters": 2222,
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 150000,
+      "maximumHttpCalls": 3,
+      "requestImplementation": "GeminiPerspectiveReader",
+      "usage": {
+        "promptTokenCount": 36739,
+        "outputIncludingThoughts": 489
+      },
+      "status": "perspectives_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 3961,
+          "inputTokens": 18238,
+          "outputTokens": 369,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 1310,
+          "inputTokens": 18501,
+          "outputTokens": 120,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 2,
+      "finishedAt": 1796458201914,
+      "requestId": "2597823f-9282-4598-ab24-6625b2f0e897",
+      "elapsedMs": 5394
+    }
+  ],
+  "review": {
+    "whetherVsPrerequisite": "pass",
+    "employeeVsEmployer": "pass",
+    "operatorsIntact": "pass",
+    "opinionPositionsAndQualifications": "pass"
+  },
+  "decision": "현재기준회귀통과;과거세중요오류이번실행미재발",
+  "minorNotes": [
+    "댓글해석일부다체,관점제목의모든조건범위는본문해석과함께읽어야함"
+  ],
+  "limitations": [
+    "교육사례에반영한과거입력으로독립정확도평가아님",
+    "B658새전이자료와분리보고",
+    "단회관측으로향후재발불가능을보장하지않음",
+    "댓글통합4단계전체성공이아닌각실제운영reader회귀"
+  ],
+  "apiCalls": 3
+}

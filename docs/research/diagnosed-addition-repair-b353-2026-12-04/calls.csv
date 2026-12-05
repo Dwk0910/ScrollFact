@@ -1,0 +1,3 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b353-control-repair,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,1174,,,,HTTP_503
+r2-b353-control-repair,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,7442,7092,357,2420,PROTOCOL_RECEIVED

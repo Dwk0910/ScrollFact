@@ -1,0 +1,18 @@
+{
+  "baseline": "B316 raw source spans",
+  "inputs": [
+    "NASA missing conditional actual31",
+    "NASA preserved conditional actual35",
+    "discussion22 actualguided missing minimum2releases"
+  ],
+  "criteria": [
+    "NASA31 conditionalimplication missing",
+    "NASA35 no false warning",
+    "discussion exact minimumtwo missing not hidden by same topic"
+  ],
+  "limits": [
+    "whole source spans can still contain multiple claims",
+    "physical lines not semantic groups",
+    "raw quote ownership not semantic proof"
+  ]
+}

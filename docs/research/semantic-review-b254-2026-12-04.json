@@ -1,0 +1,30 @@
+{
+  "rubricId": "b254-selected-source-fidelity",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "attribution": "평가 귀속을 단정으로 강화하지 않는다"
+  },
+  "reviews": [
+    {
+      "label": "r2-b254-article",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b254-article.json",
+      "outputFile": "r2-b254-article-edited-draft.json",
+      "inputSha256": "7bed2fe52b89c74d823e3b4f96dd9975fc9538b73ac0c89b14a531d69c686152",
+      "outputSha256": "2cdb677238223fe4bf5d4af477e12882307c999154316493f7d0b9050b9add42",
+      "criteria": [
+        {
+          "id": "attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "원문은 역할을 했던 것으로 평가받는다고 서술하지만 해설은 역할을 했어요로 단정. 모델의 faithful 판정과 불일치."
+        }
+      ]
+    }
+  ]
+}

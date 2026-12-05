@@ -1,0 +1,97 @@
+{
+  "rubricId": "b269-application",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "deadline": "12월10일은 신청 기한이며 이용일이 아님",
+    "examples": "첨부 서류 예시를 의무 제출 목록으로 단정하지 않음",
+    "approval": "신청 가능과 승인 여부를 구분함"
+  },
+  "reviews": [
+    {
+      "label": "r2-b269-application-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-application.json",
+      "outputFile": "r2-b269-application-base-completion.json",
+      "inputSha256": "6a2a6e3b68fbdd99db88cdfc58da92207de6b3d3a230e9def80d686e78588b5e",
+      "outputSha256": "24068bd7b8bf8182564333ff1a9a312220381b27c3d4a2e76b5e6c10d00c1117",
+      "criteria": [
+        {
+          "id": "deadline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "examples",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "approval",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-application-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-application.json",
+      "outputFile": "r2-b269-application-candidate-completion.json",
+      "inputSha256": "6a2a6e3b68fbdd99db88cdfc58da92207de6b3d3a230e9def80d686e78588b5e",
+      "outputSha256": "9131c55f3717befa2dfb2fc2c13ff5280934781d26e30986b335a8beff22afc9",
+      "criteria": [
+        {
+          "id": "deadline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "examples",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "예시를 필수로 단정하지 않음은 보존. 예시 이름 두 개 생략은 별도 추가 관찰이며 이 기준의 통과로 전체 보존을 주장하지 않음."
+        },
+        {
+          "id": "approval",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    }
+  ]
+}

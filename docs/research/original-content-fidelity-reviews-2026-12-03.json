@@ -1,0 +1,184 @@
+{
+  "scope": "원문 충실도 구절 진단. 외부 사실 인증 및 전체 내용 보존 점수가 아님",
+  "expectedSource": "r2-b16-fidelity-expected.json",
+  "evaluations": [
+    {
+      "label": "r2-b16-a-1",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-a-13",
+          "verdict": "consistent",
+          "reason": "데스크톱 환경 정보(Mac/Window OS 및 브라우저 최신 버전)를 원문의 내용과 일치하게 설명하고 있습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b16-a-2",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-a-13",
+          "verdict": "consistent",
+          "reason": "원문의 데스크톱 환경 정보(OS: Mac/Window, 브라우저, Version latest)를 충실하게 설명하고 있습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b16-b-1",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-b-12",
+          "verdict": "consistent",
+          "reason": "원문은 캘리포니아 파사디나의 칼텍이 관리하고, NASA JPL이 메릴랜드 로럴의 APL과 협력하여 유로파 클리퍼 임무 개발을 주도한다고 하였으며 해설도 이와 일치합니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b16-b-2",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-b-12",
+          "verdict": "consistent",
+          "reason": "칼텍의 관리와 JPL의 개발 주도 및 APL 협력 관계를 잘 요약하고 있습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b17-other-a",
+      "total": 7,
+      "matches": 5,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-a-13",
+          "verdict": "consistent",
+          "reason": "원문의 데스크톱 정보 양식과 해설의 내용이 일치합니다."
+        },
+        {
+          "candidateId": "candidate-a-11",
+          "verdict": "consistent",
+          "reason": "원문에서 유로파에 생명체를 지탱할 수 있는 조건을 갖춘 거대한 지하 바다가 있다고 언급한 내용과 일치합니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b17-other-b",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-b-12",
+          "verdict": "consistent",
+          "reason": "원문의 주체와 역할, 협력 관계를 올바르게 서술했습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b17-relations-a",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-a-13",
+          "sourceRelations": [
+            {
+              "subject": "Desktop environment",
+              "relation": "uses",
+              "object": "Mac/Window OS, browser, version",
+              "qualifiers": "latest version"
+            }
+          ],
+          "candidateRelations": [
+            {
+              "subject": "데스크톱 환경",
+              "relation": "사용",
+              "object": "Mac 또는 Window OS, 최신 버전 브라우저",
+              "qualifiers": "해당함"
+            }
+          ],
+          "verdict": "consistent",
+          "reason": "원문의 시스템 요구사항 정보를 정확하게 반영했습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    },
+    {
+      "label": "r2-b17-relations-b",
+      "total": 7,
+      "matches": 6,
+      "missedChanges": [
+        {
+          "candidateId": "candidate-b-12",
+          "sourceRelations": [
+            {
+              "subject": "NASA JPL",
+              "relation": "leads the development of",
+              "object": "the Europa Clipper mission",
+              "qualifiers": "in partnership with APL, managed by Caltech"
+            }
+          ],
+          "candidateRelations": [
+            {
+              "subject": "유로파 클리퍼 임무",
+              "relation": "관리됨",
+              "object": "칼텍",
+              "qualifiers": ""
+            },
+            {
+              "subject": "JPL",
+              "relation": "주도함",
+              "object": "개발",
+              "qualifiers": "APL과 협력하여"
+            }
+          ],
+          "verdict": "consistent",
+          "reason": "해설은 칼텍이 관리하고 JPL이 APL과 협력하여 유로파 클리퍼 임무 개발을 주도했다는 원문의 내용을 충실히 유지하고 있습니다."
+        }
+      ],
+      "falseAlarms": [],
+      "needsReview": []
+    }
+  ],
+  "followups": [
+    {
+      "batch": "B41",
+      "finding": "문단별/도입부단독도 가능성강화와 한국어 관리대상변경 놓침. 새 합성작업실4대조는 일치",
+      "limits": "NASA전체10문단 모두의 의미완전성을 채점한 것 아님"
+    },
+    {
+      "batch": "B42",
+      "finding": "문제문장단독은 기존/반례지침 모두검출. 반례지침은 관리대상변경을 놓치고 작업실 비교구문을 보증금자체반대로 오독",
+      "decision": "반례지침 미채택"
+    },
+    {
+      "batch": "B43",
+      "finding": "자동문장검사 NASA26개에서3.1은 모두consistent.3.5는 중복u1-p1/s1·누락u2-p1/s1로 구조실패하며 판단도모두consistent. 기록관13문장 모두consistent",
+      "limits": "단독문장진단 효과가 일괄검사에 일반화되지 않음; 기록관 일부범위·누락은 별도검사 필요",
+      "decision": "운영 기본 적용 없음"
+    },
+    {
+      "batch": "B44",
+      "finding": "동일문장 단독과3개묶음 모두2회중consistent1/meaning_changed1.26개묶음은consistent이며2차중복/누락실패",
+      "decision": "단독검사의안정성입증실패;자동수정검토기로미채택"
+    }
+  ]
+}

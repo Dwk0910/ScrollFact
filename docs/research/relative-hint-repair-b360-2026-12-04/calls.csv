@@ -1,0 +1,3 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b360-no-hint,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,8372,4386,273,2269,PROTOCOL_RECEIVED
+r2-b360-with-hint,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,18852,4622,258,7673,PROTOCOL_RECEIVED

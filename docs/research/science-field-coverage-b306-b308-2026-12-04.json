@@ -1,0 +1,1062 @@
+{
+  "scope": "science_transfer_of_field_coverage",
+  "reviewer": "assistant_manual",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b306-source",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "6573b3ea70cdbe86862fc6fa2e2532fa284bf581309dbd0f7f7aae3ce6b38b9f",
+        "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+        "requestSha256": "1afd1172202c0ae047c0047ae404d4c6e6893bebe5dddb2c77f27fd81b605f66",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336995224",
+        "finishedAt": "1796337003125",
+        "elapsedMs": "7901",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "2",
+        "sourceCharacters": "604",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b306-source",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7375",
+          "inputTokens": "705",
+          "outputTokens": "288",
+          "thinkingTokens": "1723",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "c98ed302edb54cc0442ca7efd426c0e211677160da6580bd3e62847bfc136624",
+      "output": {
+        "section-7": [
+          {
+            "action": "결정",
+            "actor": "유로파 클리퍼 미션",
+            "attribution": "",
+            "kind": "plan",
+            "qualifiers": [
+              "주요 목표"
+            ],
+            "target": "유로파의 생명체 거주 가능 조건",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "묘사",
+            "actor": "유로파",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "지구의 달과 유사한 크기",
+              "내부 구조는 상이함"
+            ],
+            "target": "유로파의 특성",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 제시",
+            "actor": "NASA 갈릴레오 미션",
+            "attribution": "1990년대 데이터",
+            "kind": "reported_event",
+            "qualifiers": [
+              "유로파 얼음 아래 거대한 염수 바다 존재",
+              "지구의 모든 바다를 합친 것보다 많은 물"
+            ],
+            "target": "지표 아래 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 발견",
+            "actor": "과학자들",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "표면 아래",
+              "유기 화합물 및 에너지원 존재 가능성"
+            ],
+            "target": "유로파의 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          }
+        ],
+        "section-8": [
+          {
+            "action": "의미",
+            "actor": "유로파 클리퍼 미션",
+            "attribution": "",
+            "kind": "uncertain",
+            "qualifiers": [
+              "미션이 유로파의 거주 가능성을 확인할 경우",
+              "태양계 및 그 너머",
+              "상상했던 것보다 더 많은 행성"
+            ],
+            "target": "거주 가능 세계의 존재",
+            "sourceQuote": "If the mission determines Europa is habitable, it may mean there are more habitable worlds in our solar system and beyond than imagined."
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b307-31-section-7",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "afd3fab43193dae6996f2d6f053c7ce83493cd60671a4bd0f02e93995cdbd419",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "25bf77f15884d2af337b725a5fe4ba3abed96874bf3db2e7d3f2a935c8e352db",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337036972",
+        "finishedAt": "1796337052597",
+        "elapsedMs": "15625",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b307-31-section-7",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "15210",
+          "inputTokens": "2694",
+          "outputTokens": "821",
+          "thinkingTokens": "3979",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "8831d666eba3a39b41256b6ad2fc267318094dba22ce9729acb391ad78dff562",
+      "output": {
+        "section-7/frame1/action": {
+          "reason": "원문은 미션의 핵심 목적을 '확인하는 것'으로 서술하며, '결정'이라는 행동을 명시하지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame1/qualifiers/0": {
+          "reason": "원문에서 미션의 '핵심 목적'을 언급하고 있어 '주요 목표'와 의미가 부합합니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame1/target": {
+          "reason": "원문에 유로파가 생명체를 지탱할 수 있는 환경인지 확인하는 것이 목적이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/action": {
+          "reason": "원문은 유로파의 크기 및 특징을 기술하고 있어 묘사하는 내용을 포함합니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/qualifiers/0": {
+          "reason": "원문에 달과 비슷한 크기라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/qualifiers/1": {
+          "reason": "원문에 유로파의 내부 구조가 달과 상이하다는 비교 언급은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame2/target": {
+          "reason": "원문에 유로파의 크기 및 지질학적 특성 등 유로파의 특성이 기술되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/action": {
+          "reason": "원문에 NASA 갈릴레오 미션이 증거를 제시했다는 언급은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame3/qualifiers/0": {
+          "reason": "원문은 얼음 아래 물이 존재한다고 언급할 뿐, '염수'라는 성분을 명시하지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame3/qualifiers/1": {
+          "reason": "원문에 지구 전체 바다를 합친 것보다 많은 물이 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/target": {
+          "reason": "원문에서 얼음 아래 환경을 기술하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/action": {
+          "reason": "원문은 미래의 과학 조사를 언급할 뿐, 과거에 과학자들이 증거를 발견했다는 내용은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame4/qualifiers/0": {
+          "reason": "원문에 '얼음 아래'라고 기술되어 있어 '표면 아래'와 동일한 의미로 판단됩니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/qualifiers/1": {
+          "reason": "원문에 유기 화합물 및 에너지원 존재 가능성에 대한 언급은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame4/target": {
+          "reason": "원문에서 유로파의 환경(물, 지질학적 특성 등)을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b307-31-section-8",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "06fac9119304d130db906fd25bc65e683c993cb7388bf6dd7d2ee52b503df675",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "d7527bc69cda0201c421d301928b507a1b46d8a63b381233b3257b7709c9ffb1",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337068621",
+        "finishedAt": "1796337077838",
+        "elapsedMs": "9217",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b307-31-section-8",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "9150",
+          "inputTokens": "1535",
+          "outputTokens": "440",
+          "thinkingTokens": "2456",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "2fa296f33a7f525e686078c1fdfa220e72923e19d772b601d69ca7b8979cb5cb",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문은 해당 조사가 거주 가능한 세계를 이해하는 데 중요한 단서가 된다고 기술할 뿐, 미션이 이를 '의미'한다고 서술하지 않습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문은 미션의 목적이 유로파의 거주 가능성을 확인하는 것이라고 기술할 뿐, 이를 어떤 결과에 대한 전제 조건('확인하는 경우')으로 서술하지 않습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문은 '우리 태양계 너머'를 언급할 뿐, '태양계 및 그 너머'와 같이 태양계를 포함하는 표현을 사용하지 않았습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문에서 '상상했던 것보다 더 많은 행성'에 대한 내용은 언급되지 않습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문은 거주 가능한 세계를 이해하는 단서를 제공한다는 내용을 담고 있을 뿐, '거주 가능 세계의 존재'라는 대상을 미션이 의미한다고 명시하지 않습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b307-35-section-7",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "78374755c50b04ffc8d6d9c3ad0ac182c2310b94f0e4990835bb65466f739aa8",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "ea58cf9f06c71550a3be2ef0cd9e2106648be31047f7592b0f0777f28f7f08e7",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337093866",
+        "finishedAt": "1796337101984",
+        "elapsedMs": "8118",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "514",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b307-35-section-7",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8048",
+          "inputTokens": "2824",
+          "outputTokens": "1029",
+          "thinkingTokens": "1656",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "1576960a586af870b6ed8aaeb3b1e294ba15bd450224f38421eb9a2aa0546c00",
+      "output": {
+        "section-7/frame1/action": {
+          "reason": "임무의 주된 목적이 유로파의 생명체 거주 가능 조건을 확인하는 것임이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame1/qualifiers/0": {
+          "reason": "원문에 해당 임무의 주된 목적이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame1/target": {
+          "reason": "임무의 주된 목적이 유로파의 생명체 거주 가능 조건을 확인하는 것임이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/action": {
+          "reason": "원문에서 유로파의 크기나 내부 구조에 대한 묘사를 찾을 수 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame2/qualifiers/0": {
+          "reason": "원문에서 유로파의 크기에 대한 묘사를 찾을 수 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame2/qualifiers/1": {
+          "reason": "원문에서 유로파의 내부 구조에 대한 묘사를 찾을 수 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame2/target": {
+          "reason": "원문에서 유로파의 특성에 대한 묘사를 찾을 수 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-7/frame3/action": {
+          "reason": "1990년대 나사 갈릴레오 임무 데이터를 통해 증거가 발견되었음이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/qualifiers/0": {
+          "reason": "유로파 얼음 아래 거대한 염수 바다가 존재한다는 증거가 발견되었음이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/qualifiers/1": {
+          "reason": "지구의 모든 바다를 합친 것보다 많은 물을 담고 있음이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/target": {
+          "reason": "얼음 아래 바다의 존재는 유로파의 지표 아래 환경에 해당합니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/action": {
+          "reason": "유기 화합물과 에너지원 존재 가능성에 대한 증거가 제시됨이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/qualifiers/0": {
+          "reason": "표면 아래에 유기 화합물과 에너지원을 보유할 수 있다고 원문에 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/qualifiers/1": {
+          "reason": "유기 화합물과 에너지원을 보유할 수 있다는 증거가 있음이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/target": {
+          "reason": "유기 화합물과 에너지원 존재 가능성에 관한 내용은 유로파의 환경에 관한 것입니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b307-35-section-8",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "e6b024c205cf04a7d26699018ead3375bda863ea9e1afecfed0a8c13eca4ca7c",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "ff1d40d62135ef982e54f7b6ce49b049ade002de319ab1eb302a11efc73d779a",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337118002",
+        "finishedAt": "1796337127009",
+        "elapsedMs": "9007",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "514",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b307-35-section-8",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8935",
+          "inputTokens": "1665",
+          "outputTokens": "382",
+          "thinkingTokens": "2472",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "d4de62f7a2a72ddcd6346278e2f1c91ef2f1694b8d3ce0898de9074717a05703",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "본문에서 해당 임무를 통해 거주 가능성이 확인되는 경우, 거주 가능한 세계의 존재를 의미하게 된다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "본문에서 '이 임무를 통해 거주 가능성이 확인된다면'이라는 조건이 명확히 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "본문에서 해당 가능성의 범위로 '우리 태양계와 그 너머'를 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "본문은 '거주 가능한 세계'가 존재할 수 있음을 언급할 뿐, '행성'이라는 단어로 구체화하여 명시하지 않았습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "본문에서 해당 임무가 거주 가능한 세계의 존재 가능성을 의미한다는 내용이 기술되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b308-source-7",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "0f71ca19bc0955d3ac54013ac998d3d18b391938602f17be39d76a9197fc9c19",
+        "promptSha256": "6c8794f607732b633d2747f3b8cd8c75ff0ae84629f0fa2616c75ce2c3cf4422",
+        "requestSha256": "c65b78e2745993c4b1dae8358b94755b4687e24ad3913d32b3a5519d573e1c1c",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337164154",
+        "finishedAt": "1796337170958",
+        "elapsedMs": "6804",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "468",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b308-source-7",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6274",
+          "inputTokens": "2434",
+          "outputTokens": "1017",
+          "thinkingTokens": "938",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "67b7e7347667b83cf93dd127b6371d1602b537f7b41d087a8fc97c5fdd11748f",
+      "output": {
+        "section-7/frame1/action": {
+          "reason": "원문에서 미션의 주된 목표가 유로파의 생명체 거주 가능 조건을 결정하는 것이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame1/qualifiers/0": {
+          "reason": "원문에서 유로파의 생명체 거주 가능 조건을 결정하는 것이 'main goal'(주요 목표)이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame1/target": {
+          "reason": "원문에서 미션의 목표가 'conditions that could support life'에 대한 결정이라고 언급되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/action": {
+          "reason": "원문은 유로파의 크기와 내부 구조를 언급하며 유로파를 묘사하고 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/qualifiers/0": {
+          "reason": "원문에서 유로파가 'about the size of our own Moon'이라고 언급되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/qualifiers/1": {
+          "reason": "원문에서 유로파의 'interior is different'라고 언급되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame2/target": {
+          "reason": "원문은 유로파의 크기와 내부 구조 등 유로파의 특성을 설명하고 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/action": {
+          "reason": "원문에서 나사의 갈릴레오 미션이 정보를 통해 'showed strong evidence'라고 기술되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/qualifiers/0": {
+          "reason": "원문에서 유로파의 얼음 아래 거대한 염수 바다가 존재한다는 증거가 제시되었습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/qualifiers/1": {
+          "reason": "원문에서 해당 바다에 'more water than all of Earth’s oceans combined'가 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame3/target": {
+          "reason": "원문에서 유로파의 얼음 아래 바다에 대해 다루고 있으므로 지표 아래 환경에 대한 증거 제시가 맞습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/action": {
+          "reason": "원문에서 과학자들이 증거를 발견했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/qualifiers/0": {
+          "reason": "원문에서 유기 화합물 및 에너지원 존재 가능성이 'under its surface'에 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/qualifiers/1": {
+          "reason": "원문에서 'Europa may host organic compounds and energy sources'라고 언급되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "section-7/frame4/target": {
+          "reason": "원문은 유로파의 표면 아래 유기 화합물 및 에너지원 존재 가능성을 언급하며 유로파의 환경을 설명하고 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b308-source-8",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "9d6b35f54489375c8337e0f0366dc0dfe23fb52499e899da96f3c6e17b313e7a",
+        "promptSha256": "6c8794f607732b633d2747f3b8cd8c75ff0ae84629f0fa2616c75ce2c3cf4422",
+        "requestSha256": "eb0958c0e3b27a4ffd2988126dcedfcb86d53a21c77879ef504c9b3e3801d824",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337186982",
+        "finishedAt": "1796337195876",
+        "elapsedMs": "8894",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "136",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b308-source-8",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8828",
+          "inputTokens": "1246",
+          "outputTokens": "354",
+          "thinkingTokens": "2339",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "a8a043d5f1a01e75a1ea0c29836e09598b447fb2133ade7d895dc143f7cc574e",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문에 'it may mean'이라는 표현이 있어 '의미'라는 동작과 일치합니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문에 'If the mission determines Europa is habitable'이라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문에 'in our solar system and beyond'라는 장소적 범위가 명시되어 있습니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문은 'more habitable worlds'라고 기술했으나, 해당 항목은 '더 많은 행성'으로 표현하여 원문에 명시되지 않은 범위를 다루고 있습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문의 'more habitable worlds'라는 표현을 통해 '거주 가능 세계의 존재'라는 대상과 일치함을 확인할 수 있습니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "joinedDiagnostic": {
+    "31": [
+      {
+        "id": "section-7/frame1/action",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame1/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame1/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame2/action",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame2/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame2/qualifiers/1",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame2/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame3/action",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame3/qualifiers/0",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame3/qualifiers/1",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame3/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/action",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame4/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/qualifiers/1",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame4/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-8/frame1/action",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/0",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/1",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/2",
+        "state": "obligation_unresolved",
+        "sourceVerdict": "not_stated",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-8/frame1/target",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      }
+    ],
+    "35": [
+      {
+        "id": "section-7/frame1/action",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame1/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame1/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame2/action",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame2/qualifiers/0",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame2/qualifiers/1",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame2/target",
+        "state": "possible_gap_needs_review",
+        "sourceVerdict": "supported",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-7/frame3/action",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame3/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame3/qualifiers/1",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame3/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/action",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/qualifiers/1",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-7/frame4/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-8/frame1/action",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/0",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/1",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      },
+      {
+        "id": "section-8/frame1/qualifiers/2",
+        "state": "obligation_unresolved",
+        "sourceVerdict": "not_stated",
+        "draftVerdict": "not_stated"
+      },
+      {
+        "id": "section-8/frame1/target",
+        "state": "included_model_judgment",
+        "sourceVerdict": "supported",
+        "draftVerdict": "supported"
+      }
+    ]
+  },
+  "findings": [
+    "NASA 실제 원문7/8 독립 추출은 조건/유기물가능성을 보존했으나 worlds를행성으로좁힘.",
+    "실제31해설 유기물에너지가능성/조건부함의 누락을탐지.",
+    "실제35해설의해당가능성/전제/범위는승인. 달크기비교누락도탐지.",
+    "31의결정vs확인 과잉경고:표현차이를내용누락으로읽음.",
+    "B308 원문대조는행성항목을거절하여잘못된수정요구로전파하지않을수있음. 해당항목은미해결로남기며완전성통과불가."
+  ],
+  "limits": [
+    "기존NASA자료/선택원문2개/각1회",
+    "원문프레임누락 및actor/attribution검사범위 한계",
+    "두검토모델판정이독립정답이아님",
+    "자동수정및운영미채택",
+    "35전체해설의다른오류는이번범위밖"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "experiment": "B240",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b240-fixed",
+      "status": "fixed_target_groups_validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "15525",
+      "caseSha256": "9397fb8a4abd049ece5595a82921332d4a79f0c17c11405f9ba0ed1c8f6ebeec"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b240-fixed",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "15013",
+      "inputTokens": "2060",
+      "outputTokens": "187",
+      "thinkingTokens": "1790",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "positionFieldsUnchanged": true,
+    "positions": 4,
+    "uniqueComments": 2,
+    "targetMemberships": 3,
+    "groupMemberships": 4
+  },
+  "findings": [
+    "3대상고정유지,모든입장본문/이유/조건/참조불변.",
+    "대안수용과통합선호가동일대상안두그룹으로유지되며동일댓글중복을commentGroupsDisjoint=false로표시. 가짜반대발언은생성하지않음.",
+    "두규칙제안제목은규칙업데이트필요와React19조건을보존.",
+    "제목이길고한댓글의병존입장을별개그룹으로보여주므로단순배타적찬반게이지로는부적합.",
+    "입력B230전제표현한계는미수정."
+  ],
+  "decision": "대상정리→고정묶기는실자료에서보존되었으나서비스기본경로채택은아님. 전체고유댓글과대상/그룹별멤버십을구분해기록한다.",
+  "limitations": [
+    "기존읽기산출물재사용",
+    "단회실토론2댓글",
+    "운영HTTP/프론트연결미검증"
+  ]
+}

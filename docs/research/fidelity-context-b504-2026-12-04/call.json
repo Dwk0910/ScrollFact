@@ -1,0 +1,42 @@
+{
+  "label": "groq-b504-fidelity-context",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "contract": "source-fidelity-refs",
+  "reasoningEffort": "medium",
+  "semanticQuality": "not_scored",
+  "caseSha256": "f3fe4def96ed18437ec1452f1f5ced1cfb2c1ef593171a863aff7efe9da4747e",
+  "capturedRequestSha256": "cb913090473f79270d036f1d136b60ba9deb3d3d64c3935816c5958c267d15c9",
+  "requestSha256": "d463347a49a548021c0e59b0bb6242907d279aa16d6205d4eb9739010c3f1389",
+  "startedAt": 1796374921549,
+  "status": "structurally_validated",
+  "reasoningFormat": "provider_default",
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "http": 200,
+      "rateHeaders": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "5859",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "16.057s"
+      },
+      "providerUsage": {
+        "completion_tokens": 2530,
+        "total_tokens": 4268,
+        "prompt_tokens": 1738,
+        "reasoning_tokens": 1931
+      },
+      "classification": "HTTP_200",
+      "elapsedMs": 6182
+    }
+  ],
+  "resolvedModel": "openai/gpt-oss-120b",
+  "httpCalls": 1,
+  "finishedAt": 1796374927756,
+  "elapsedMs": 6207
+}

@@ -1,0 +1,266 @@
+{
+  "experiment": "B417",
+  "plan": {
+    "source": "B416 same saved3.1 initial draft",
+    "arms": [
+      "production partial repair replay",
+      "existing research invalid-unit replacement"
+    ],
+    "criteria": [
+      "unchanged unit1 exact equality",
+      "repair units2/3 all source references local and covered",
+      "no duplicated debate introduction/claims",
+      "recover React15+nonTS proposal and rebuttal, utility reason, question speaker, opt-in nuance",
+      "unit3 previous-version willingness, no invented age-cause, semver IF/OR",
+      "do not certify unchanged unit1 semantic completeness"
+    ],
+    "limits": [
+      "different schema and instructions, not isolated patch of production",
+      "one run per arm, 503 retry preserved",
+      "whole-unit replacement may introduce regressions"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b417-partial",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "f5af08f5aeff20f88cf971766ad2ada4df9dff76373ec89b32e1fe1305a78ed4",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "c7f878968ed590c3fedd5054e158544df1170dcab61be6895a7a8d187890e2e3",
+      "requestOrderingVersion": "",
+      "generationScope": "repair_only_saved_draft",
+      "replayDraftSha256": "e376138c6fb56e50eae6967f0a671bb1ccfbea65b202264b3104cefc590f9b4b",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357577134",
+      "finishedAt": "1796357595911",
+      "elapsedMs": "18777",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b417-whole-unit",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "unit-repair",
+      "caseSha256": "b686ae93d12b721ae3292abca9c8e8d7ad5b7af0be892f5c8196c9a5d3a532e5",
+      "promptSha256": "599672920a5b4b2cc52748ceff2630887ee4767c7e46c9e4a5207442f21844bb",
+      "requestSha256": "9b21856f9b3670e4f811ca5011457027a2d5b3ad8672c338791ff9c1fb102f44",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357611943",
+      "finishedAt": "1796357626204",
+      "elapsedMs": "14261",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b417-partial",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "2366",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b417-partial",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "15295",
+      "inputTokens": "4346",
+      "outputTokens": "384",
+      "thinkingTokens": "4964",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b417-whole-unit",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "14190",
+      "inputTokens": "2558",
+      "outputTokens": "728",
+      "thinkingTokens": "2994",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "partialUnit1Unchanged": true,
+    "wholeUnit1Unchanged": true,
+    "partialProtectedUnit2ParagraphUnchanged": true
+  },
+  "findings": [
+    "동일 B416 저장초안으로 production 부분복구와 기존 연구용 unit-repair를 비교했다. 다른지침/스키마이므로수정범위만의인과비교는아니다.",
+    "부분복구는이번에section6의유용성반박만추가해유사문단반복이없었다. B416반복이매번발생하는것은아니다. 원래보호문단의화자혼동/15+제안누락은남았다.",
+    "부분복구unit3은비활성화되어야한다를구현할예정으로바꿨다. 원문규범과구현계획을혼동하는새오류다. semver IF ever 불확실성도충분히드러나지않는다.",
+    "전체문제단위재작성은React15+AND비TS제안/반박을복원하고중복을피했다.그러나원래초안에있던opt-in수용단서를삭제했고Jimbolino질문을zettca로귀속하는오류를유지했다. 최초ESLint경험도빠졌다.",
+    "양쪽unit1제목/문단/ID는원본과정확히동일. 이불변성은의미완전성인증이아니며원래unit1의공식출시를기다릴수있음누락도남는다.",
+    "부분복구2HTTP/whole1HTTP이며구조통과. 비용·시간은calls.csv를참조하며동일모델1회결과로우열을일반화하지않는다.",
+    "전체단위재작성운영미채택. 단순유사도삭제나원문ID추가로의미누락을숨기지않는다."
+  ],
+  "partialCompletion": {
+    "readingUnits": [
+      {
+        "id": "reading-unit-1",
+        "sourceIds": [
+          "section-1",
+          "section-2"
+        ],
+        "title": "React 19 변경사항과 react/prop-types 규칙 유지 여부 제안",
+        "paragraphs": [
+          {
+            "sourceIds": [
+              "section-1",
+              "section-2"
+            ],
+            "text": "Arkellys는 React 19에서 propTypes 검증 기능이 제거되어 해당 검사가 무시될 예정임을 언급하며, eslint-plugin-react의 기본 추천 설정(recommended config)에서 react/prop-types 규칙을 제거하자고 제안했어요. React 팀은 TypeScript나 다른 타입 체킹 솔루션으로의 이전을 권장하고 있어요. 이에 대해 ljharb는 해당 규칙이 TypeScript 타입도 강제하므로 완전히 제거해서는 안 된다는 입장을 보였어요. 다만, React 19 이상 버전에서는 런타임 propTypes 검사를 제안하거나 허용하지 않도록 조정해야 한다고 덧붙였어요."
+          }
+        ]
+      },
+      {
+        "id": "reading-unit-2",
+        "sourceIds": [
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-6",
+          "section-7",
+          "section-8"
+        ],
+        "title": "사용 중단된 기능의 추천 설정 포함에 대한 논쟁",
+        "paragraphs": [
+          {
+            "sourceIds": [
+              "section-3",
+              "section-4",
+              "section-5",
+              "section-7",
+              "section-8"
+            ],
+            "text": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+          },
+          {
+            "sourceIds": [
+              "section-6"
+            ],
+            "text": "한편 **ljharb**는 해당 규칙이 7년간 유지되어 왔음에도 여전히 삭제되지 않았다는 점을 들며, 그만큼 유용한 가치가 있으므로 추천할 만하다고 반박했어요. 단순히 프로젝트 팀이 해당 기능을 달갑지 않게 여긴다는 이유만으로는 추천을 중단할 근거가 부족하다는 입장이에요."
+          }
+        ]
+      },
+      {
+        "id": "reading-unit-3",
+        "sourceIds": [
+          "section-9"
+        ],
+        "title": "유지보수 관리자의 입장과 추천 설정의 향후 방향",
+        "paragraphs": [
+          {
+            "sourceIds": [
+              "section-9"
+            ],
+            "text": "**ljharb**는 `react/prop-types` 규칙이 단순히 `propTypes` 검사 이상의 역할을 한다고 설명했어요. React 19 버전부터는 관련 검사를 자동으로 비활성화하는 기능을 구현할 예정이며, 이전 버전에서도 사용자가 원치 않으면 선택적으로 검사를 해제할 수 있는 옵션을 추가할 의향이 있다고 밝혔어요. 현재의 추천 설정은 본인이 관리하기 이전부터 존재해 온 것으로, 사용자에게는 이 플러그인을 직접 사용하는 것보다 Airbnb 설정을 통해 활용할 것을 권장했어요. 향후 주 버전 업데이트 시에는 현재의 추천 설정을 완전히 제거하거나 Airbnb의 설정과 동일하게 맞출 계획이에요."
+          }
+        ]
+      }
+    ],
+    "model": "gemini-3.1-flash-lite",
+    "inputTokens": 4346,
+    "outputTokens": 5348
+  },
+  "wholeCompletion": {
+    "reading-unit-1": {
+      "title": "React 19 변경사항과 react/prop-types 규칙 유지 여부 제안",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "text": "Arkellys는 React 19에서 propTypes 검증 기능이 제거되어 해당 검사가 무시될 예정임을 언급하며, eslint-plugin-react의 기본 추천 설정(recommended config)에서 react/prop-types 규칙을 제거하자고 제안했어요. React 팀은 TypeScript나 다른 타입 체킹 솔루션으로의 이전을 권장하고 있어요. 이에 대해 ljharb는 해당 규칙이 TypeScript 타입도 강제하므로 완전히 제거해서는 안 된다는 입장을 보였어요. 다만, React 19 이상 버전에서는 런타임 propTypes 검사를 제안하거나 허용하지 않도록 조정해야 한다고 덧붙였어요."
+        }
+      ]
+    },
+    "reading-unit-2": {
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "text": "react/prop-types 규칙을 두고 의견이 갈렸어요. 한 사용자는 React 15 이상이면서 TypeScript를 쓰지 않는 환경이라면 이 규칙을 자동으로 비활성화할 수 있는지 제안했어요. 이에 대해 관리자 ljharb는 비(非) TypeScript 환경의 React 15부터 18까지는 propTypes가 여전히 잘 작동하므로, 단순히 특정 환경이라 해서 규칙을 비활성화하는 것은 타당하지 않다고 답변했어요."
+        },
+        {
+          "sourceIds": [
+            "section-5",
+            "section-6"
+          ],
+          "text": "Jimbolino는 propTypes가 2017년 4월(v15.5.0)부터 이미 **deprecated**(사용 중단) 상태임을 공식 블로그를 근거로 지적했어요. 그는 사용 중단된 기능을 **recommended**(추천) 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 셈이라고 주장했어요. 반면 ljharb는 7년 동안 제거되지 않고 유지될 만큼 가치가 있다면 여전히 추천할 만하며, 단순히 '별로'라는 이유만으로 규칙을 배제해서는 안 된다는 입장을 고수했어요."
+        },
+        {
+          "sourceIds": [
+            "section-7",
+            "section-8"
+          ],
+          "text": "zettca는 React 19에서 삭제될 기능을 왜 굳이 추천해야 하는지 이해하기 어렵다며 의문을 제기했어요. 그는 React 팀이 하위 호환성을 중요시할 뿐 deprecated 상태라는 사실은 변함이 없다고 강조했어요. 또한 eslint-plugin-react가 공식적으로 **deprecated**된 API를 **recommended** 설정으로 권장하는 것은 React의 발전 방향과 어긋난다고 비판했어요."
+        }
+      ],
+      "title": "사용 중단된 기능의 추천 설정 포함에 대한 논쟁"
+    },
+    "reading-unit-3": {
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-9"
+          ],
+          "text": "ljharb는 해당 규칙이 단순 propTypes 검사 이상의 기능을 수행한다고 설명했어요. 그는 React 19 이상에서는 관련 검사를 자동으로 비활성화하고, 이전 버전이라도 사용자가 원한다면 관련 검사를 선택적으로 해제할 수 있는 옵션을 추가할 의향이 있다고 밝혔어요."
+        },
+        {
+          "sourceIds": [
+            "section-9"
+          ],
+          "text": "현재의 **recommended** 설정은 본인이 관리하기 이전부터 존재한 것으로, 그는 사용자들에게 플러그인을 직접 설정하기보다 Airbnb 설정을 통해 사용할 것을 권장했어요. 향후 주 버전(major version) 업데이트 시에는 해당 설정을 완전히 제거하거나 Airbnb의 React 설정과 동일하게 맞출 계획이라고 덧붙였어요."
+        }
+      ],
+      "title": "유지보수 관리자의 입장과 추천 설정의 향후 방향"
+    }
+  },
+  "next": "기존 초안에서 원문에 부합하게 보존된 조건을 유지하면서 진단된 누락만 수정하는 제한 편집 연구와 비교한다. 전체 재작성은 정답으로 취급하지 않는다."
+}

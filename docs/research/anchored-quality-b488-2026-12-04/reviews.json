@@ -1,0 +1,195 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b488-nasa-selected-v1",
+  "rubric": {
+    "mission_scope": "최적 궤도 유지 기간의 시작 범위",
+    "temperature_unit": "코로나 온도의 명시 단위",
+    "temperature_role": "설계 온도와 예상 운전 온도의 구별",
+    "possibility_wording": "온도 상한 초과 가능성의 명시적 보존",
+    "director_title": "발언자 직책의 정확성",
+    "future_schedule": "다음 비행이 예정이라는 상태와 날짜",
+    "first_image": "먼지 고리 이미지 최초 기록이라는 차이"
+  },
+  "rubricAxes": {
+    "mission_scope": "meaning_fidelity",
+    "temperature_unit": "meaning_fidelity",
+    "temperature_role": "meaning_fidelity",
+    "possibility_wording": "meaning_fidelity",
+    "director_title": "meaning_fidelity",
+    "future_schedule": "meaning_fidelity",
+    "first_image": "detail_coverage"
+  },
+  "reviews": [
+    {
+      "label": "r2-b481-nasa-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b481-case.json",
+      "outputFile": "r2-b481-nasa-35-units.json",
+      "inputSha256": "2492b0d75f849e3836ed7752e52a411e7357a775841163a61dcda6206e6f8b44",
+      "outputSha256": "c1cddacd081b6e1b5179ee2619f69a7680e95f2a093e8e410bfdaa115682f8c9",
+      "criteria": [
+        {
+          "id": "mission_scope",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-8",
+              "quote": "for the remainder of its primary mission"
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/2/summary",
+              "quote": "주 임무 기간 내내 이 궤도를 지킬 예정이에요."
+            }
+          ],
+          "note": "남은 기간이라는 한정을 전체 기간으로 넓혔다. 최적 궤도에 진입한 뒤의 계획이라는 원문 연결을 보존해야 한다."
+        },
+        {
+          "id": "temperature_unit",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-10",
+              "quote": "1 million degrees Fahrenheit"
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/2/summary",
+              "quote": "섭씨 100만도"
+            }
+          ],
+          "note": "화씨를 섭씨로 바꾸면서 수치는 그대로여서 다른 온도를 전달한다."
+        },
+        {
+          "id": "temperature_role",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-10",
+              "quote": "The shield was designed to reach temperatures of 2,600 degrees Fahrenheit — hot enough to melt steel — while keeping the instruments behind it shaded at a comfortable room temperature. In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit."
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/2/summary",
+              "quote": "이 방패는 철을 녹일 수 있는 2,600도까지 견디도록 설계되어 뒤쪽 기기들을 상온으로 유지하며, 뜨겁지만 저밀도인 코로나 안에서는 1,800도까지 온도가 오를 것으로 예상돼요."
+            }
+          ],
+          "note": "이 기준은 설계/예상 역할만 평가한다. 단위 누락은 별도 문제로 남으며 이 항목 통과가 온도 문장 전체의 정확성을 뜻하지 않는다."
+        },
+        {
+          "id": "possibility_wording",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-10",
+              "quote": "which can exceed 1 million degrees Fahrenheit"
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/2/summary",
+              "quote": "100만도를 넘는 상층 대기 코로나"
+            }
+          ],
+          "note": "원문은 초과할 수 있다고 표현한다. 해설은 가능성을 명시하지 않는다. 실제 코로나 온도의 진위를 판단하거나 항상 초과한다고 명시했다고 확대 해석하지는 않는다."
+        },
+        {
+          "id": "director_title",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-21"
+          ],
+          "outputPointers": [
+            "/4/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-21",
+              "quote": "Heliophysics Division Director, NASA Headquarters"
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/4/summary",
+              "quote": "태양물리학 부국장"
+            }
+          ],
+          "note": "Director를 부국장으로 옮겼다. 이 원문에는 deputy라는 한정이 없다."
+        },
+        {
+          "id": "future_schedule",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-23"
+          ],
+          "outputPointers": [
+            "/4/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-23",
+              "quote": "The spacecraft’s next planned close solar passes come on March 22, 2025, and June 19, 2025."
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/4/summary",
+              "quote": "다음 근접 태양 비행은 2025년 3월 22일과 6월 19일로 예정되어 있어요."
+            }
+          ],
+          "note": "예정 상태와 두 날짜를 보존했다. 해당 일정의 외부 최신성 검증은 수행하지 않았다."
+        },
+        {
+          "id": "first_image",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-17"
+          ],
+          "outputPointers": [
+            "/3/summary"
+          ],
+          "sourceEvidence": [
+            {
+              "sourceId": "section-17",
+              "quote": "the first complete image of its orbital dust ring"
+            }
+          ],
+          "outputEvidence": [
+            {
+              "pointer": "/3/summary",
+              "quote": "궤도 먼지 고리의 전체 이미지를 기록"
+            }
+          ],
+          "note": "전체 이미지는 남았으나 최초라는 성과 한정이 빠졌다. 거짓 주장과 세부 누락을 구분한다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "experiment": "B375",
+  "reviewerType": "assistant_manual",
+  "design": "Same B374 prompt and B373actual/control cases, add full-source-paragraph ID restoration to existing sentence-target IDs. Each model/condition once.",
+  "tasks": [
+    {
+      "label": "r2-b375-actual-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "6349a637380aba5ae8d0fc4efba87dbf9e8af83f38dfb6454338c809e73c05f6",
+      "requestSha256": "27dca393a02a1a113f27a1e48ccff7a5168012dc726c685078f7b9e64870db5d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349571148,
+      "finishedAt": 1796349584240,
+      "elapsedMs": 13092,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b375-actual-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "6349a637380aba5ae8d0fc4efba87dbf9e8af83f38dfb6454338c809e73c05f6",
+      "requestSha256": "27dca393a02a1a113f27a1e48ccff7a5168012dc726c685078f7b9e64870db5d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349600272,
+      "finishedAt": 1796349620394,
+      "elapsedMs": 20122,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b375-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "6349a637380aba5ae8d0fc4efba87dbf9e8af83f38dfb6454338c809e73c05f6",
+      "requestSha256": "c636ecc374d1981a2b15fb0f961a8b874f576855bca87a196c635ff2352f7514",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349636429,
+      "finishedAt": 1796349647553,
+      "elapsedMs": 11124,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b375-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "6349a637380aba5ae8d0fc4efba87dbf9e8af83f38dfb6454338c809e73c05f6",
+      "requestSha256": "c636ecc374d1981a2b15fb0f961a8b874f576855bca87a196c635ff2352f7514",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349663578,
+      "finishedAt": 1796349681349,
+      "elapsedMs": 17771,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b375-actual-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12638,
+      "inputTokens": 4982,
+      "outputTokens": 695,
+      "thinkingTokens": 3826,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b375-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 3792,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b375-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 15577,
+      "inputTokens": 4982,
+      "outputTokens": 450,
+      "thinkingTokens": 4558,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b375-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11058,
+      "inputTokens": 4984,
+      "outputTokens": 583,
+      "thinkingTokens": 3135,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b375-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 17692,
+      "inputTokens": 4984,
+      "outputTokens": 330,
+      "thinkingTokens": 5441,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "referenceChecks": [
+    {
+      "label": "r2-b375-actual-31",
+      "restoredReferences": [
+        {
+          "sourceId": "section-6",
+          "sourceTextSha256": "e3704ecda4c0564bd0861199453f132b764f5832c5b3b2a926c37c76324d9ff2",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1",
+          "oldTextSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "sourceId": "section-7",
+          "sourceTextSha256": "d272af073897af19a45c0e6ccf5cafb5415318157eb5024070edcd1fc5b291c3",
+          "targetId": "reading-unit-1-paragraph-3:sentence-1",
+          "oldTextSha256": "c4afcc76ef6426d838d341e671bf25577f2f5600458aaf8247f3d3222fe3ee58"
+        },
+        {
+          "sourceId": "section-2",
+          "sourceTextSha256": "dca89c47443d23100a9ef61520f5589ce6d4e68724a553a6403fa7d1eadce78f",
+          "targetId": "reading-unit-1-paragraph-4:sentence-1",
+          "oldTextSha256": "a32f16e965f867c44bca0ba7e2d3ab6d32869d8ea7878db67db156b3fdfe6a45"
+        },
+        {
+          "sourceId": "section-3",
+          "sourceTextSha256": "81d4c8b789b571b86763542bf017c23422fb9275717f5123c4a5229438855966",
+          "targetId": "reading-unit-1-paragraph-4:sentence-2",
+          "oldTextSha256": "fd5f95afe1ea635250a21116529150c513bbc56df1eacf5b9820af18a0c48369"
+        },
+        {
+          "sourceId": "section-10",
+          "sourceTextSha256": "64338beaedeea041b57d9bb0d116dd745cd863ff1b49c7b053cbe194eb1567ea",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1",
+          "oldTextSha256": "a04f5c0e37803480cf92503f73909f48eda51c22a1a1bc51c3ffdbb1ae2633cb"
+        }
+      ],
+      "allUnselectedTextUnchanged": true
+    },
+    {
+      "label": "r2-b375-actual-35",
+      "restoredReferences": [
+        {
+          "sourceId": "section-6",
+          "sourceTextSha256": "e3704ecda4c0564bd0861199453f132b764f5832c5b3b2a926c37c76324d9ff2",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1",
+          "oldTextSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "sourceId": "section-2",
+          "sourceTextSha256": "dca89c47443d23100a9ef61520f5589ce6d4e68724a553a6403fa7d1eadce78f",
+          "targetId": "reading-unit-1-paragraph-4:sentence-1",
+          "oldTextSha256": "a32f16e965f867c44bca0ba7e2d3ab6d32869d8ea7878db67db156b3fdfe6a45"
+        },
+        {
+          "sourceId": "section-10",
+          "sourceTextSha256": "64338beaedeea041b57d9bb0d116dd745cd863ff1b49c7b053cbe194eb1567ea",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1",
+          "oldTextSha256": "a04f5c0e37803480cf92503f73909f48eda51c22a1a1bc51c3ffdbb1ae2633cb"
+        }
+      ],
+      "allUnselectedTextUnchanged": true
+    },
+    {
+      "label": "r2-b375-control-31",
+      "restoredReferences": [
+        {
+          "sourceId": "section-6",
+          "sourceTextSha256": "e3704ecda4c0564bd0861199453f132b764f5832c5b3b2a926c37c76324d9ff2",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1",
+          "oldTextSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "sourceId": "section-7",
+          "sourceTextSha256": "d272af073897af19a45c0e6ccf5cafb5415318157eb5024070edcd1fc5b291c3",
+          "targetId": "reading-unit-1-paragraph-3:sentence-1",
+          "oldTextSha256": "c4afcc76ef6426d838d341e671bf25577f2f5600458aaf8247f3d3222fe3ee58"
+        },
+        {
+          "sourceId": "section-3",
+          "sourceTextSha256": "81d4c8b789b571b86763542bf017c23422fb9275717f5123c4a5229438855966",
+          "targetId": "reading-unit-1-paragraph-4:sentence-2",
+          "oldTextSha256": "fd5f95afe1ea635250a21116529150c513bbc56df1eacf5b9820af18a0c48369"
+        },
+        {
+          "sourceId": "section-10",
+          "sourceTextSha256": "64338beaedeea041b57d9bb0d116dd745cd863ff1b49c7b053cbe194eb1567ea",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2",
+          "oldTextSha256": "50a6602e34fe04d38b4c071c8c2a1b521bc679e1391ac6a101bd85a9c2d239f5"
+        }
+      ],
+      "allUnselectedTextUnchanged": true
+    },
+    {
+      "label": "r2-b375-control-35",
+      "restoredReferences": [
+        {
+          "sourceId": "section-6",
+          "sourceTextSha256": "e3704ecda4c0564bd0861199453f132b764f5832c5b3b2a926c37c76324d9ff2",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1",
+          "oldTextSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "sourceId": "section-2",
+          "sourceTextSha256": "dca89c47443d23100a9ef61520f5589ce6d4e68724a553a6403fa7d1eadce78f",
+          "targetId": "reading-unit-1-paragraph-4:sentence-1",
+          "oldTextSha256": "a32f16e965f867c44bca0ba7e2d3ab6d32869d8ea7878db67db156b3fdfe6a45"
+        },
+        {
+          "sourceId": "section-10",
+          "sourceTextSha256": "64338beaedeea041b57d9bb0d116dd745cd863ff1b49c7b053cbe194eb1567ea",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2",
+          "oldTextSha256": "50a6602e34fe04d38b4c071c8c2a1b521bc679e1391ac6a101bd85a9c2d239f5"
+        }
+      ],
+      "allUnselectedTextUnchanged": true
+    }
+  ],
+  "findings": [
+    "All4tasks structurally validated; previous3.1 quote copying failures eliminated by not generating sourceQuote. This is deterministic transport behavior, not improved factual grounding ability.",
+    "Actual3.1 turns second-ranked purchased stock into 삼성전자가 순매수한 wording, preserving/strengthening agent ambiguity instead of fixing it. Target grammar still 점은 ... 역할 and82.3 remains parenthetical.",
+    "Actual3.5 clarifies purchase amount attribution and reduces awkward focus sentence, but does not solve all semantic issues; no general quality ranking.",
+    "Both controls receive unnecessary style edits.3.1 replaces volatility stabilization with downside defense and 이 덕분에, potentially narrowing relation; not automatically accepted.",
+    "All restored sources belong to edited paragraphs and all unselected text is exactly unchanged. Whole source paragraph is coarser than exact evidence span.",
+    "Keep reusable reference transport in research, do not deploy automatic copyediting."
+  ],
+  "code": [
+    "NarrativeEditReferences.withoutSourceQuote composes with target schema. restore accepts targetId and optional addition mode while rejecting injected quote/oldText.",
+    "Runner permits both reference flags; restores source first,target second,then existing exact edits/source ownership validation.",
+    "Tests cover exact source restoration,input immutability,forged quote rejection,unknown target and an actually valid document with unowned source."
+  ],
+  "regression": "120:387tests,379pass,8skip,0fail/errors,bootJarpass. Production server not restarted."
+}

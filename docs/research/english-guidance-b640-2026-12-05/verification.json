@@ -1,0 +1,16 @@
+{
+  "tests": 522,
+  "passed": 512,
+  "skipped": 10,
+  "failures": 0,
+  "errors": 0,
+  "bootJar": "passed",
+  "defaultLanguage": "ko",
+  "serverRestarted": false,
+  "examples": 63,
+  "resourceHashes": {
+    "failure-lessons.ko.json": "9bcc473f889f88bdea87330481059e03a278559b5a07e97c5ba88def114cd9de",
+    "failure-lessons.en.json": "d81abcebd684cc80e462806f6a245de43939fe745428d5a441a30fca1d2a232c",
+    "reading-narrative.en.txt": "c5f3b1cd6304303d43ae554d881f70b1e281b9235944550ba10d857abd8d8c44"
+  }
+}

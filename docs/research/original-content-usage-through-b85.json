@@ -1,0 +1,25 @@
+{
+  "scope": "R2 B01-B85 연구 호출; 의미정확도나 서비스SLA아님",
+  "tasks": 285,
+  "httpCalls": 308,
+  "statuses": {
+    "validated": 24,
+    "reader_validated": 2,
+    "narrative_validated": 72,
+    "comment_positions_validated": 53,
+    "failed": 37,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 29,
+    "position_groups_validated": 14,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 12,
+    "qa_plan_validated": 4
+  },
+  "credentials": {
+    "existing": 149,
+    "research-2": 136
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "experiment": "B469",
+  "apiCalls": 1,
+  "model": "gemini-3.1-flash-lite",
+  "usage": {
+    "promptTokenCount": 3337,
+    "candidatesTokenCount": 405,
+    "totalTokenCount": 3742,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3337
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 2749,
+      "inputTokens": 3337,
+      "outputTokens": 405,
+      "thinkingTokens": null
+    }
+  ],
+  "elapsedMs": 3171,
+  "comparison": {
+    "sameOriginalAndFirstReadings": true,
+    "sameGenerationSettings": true,
+    "schemaMeaningEqual": true,
+    "schemaOrderingDifference": "ResearchRequestOrder changes root required order from perspectiveGroups/commentAssignments to commentAssignments/perspectiveGroups; serialized order also normalized. Not byte-identical historical comparison.",
+    "promptChange": "Original instructions plus B468 opinion examples O01-O03",
+    "limitations": [
+      "One sample versus historical baseline; stochastic/temporal/order differences are confounders",
+      "Known development source, not independent evaluation",
+      "First readings reused, not certified semantically correct"
+    ]
+  },
+  "manualReview": [
+    {
+      "commentId": "comment-3",
+      "finding": "Proposal and rebuttal now separated; label adds existing-project scope not explicit in original comment.",
+      "pass": false
+    },
+    {
+      "commentId": "comment-6",
+      "finding": "Question still assigned to recommended-inclusion opposition group; non-TS scope not shown.",
+      "pass": false
+    },
+    {
+      "commentId": "comment-8",
+      "finding": "Label says automatic-disable review and configuration guidance; conditional earlier-version opt-out, current-config non-recommendation and future-major alternatives not represented adequately. Full original quote retained, not a label-quality substitute.",
+      "pass": false
+    }
+  ],
+  "structuralValidation": "passed; semantic quality not certified",
+  "decision": "Do not adopt; no further calls. Offline improve exemplars for conditional alternatives and actual grouping output before another proposal.",
+  "productionChanges": false
+}

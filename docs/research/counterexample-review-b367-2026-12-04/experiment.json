@@ -1,0 +1,597 @@
+{
+  "experiment": "B367",
+  "reviewerType": "assistant_manual",
+  "provenance": "Synthetic sources. Two genuine generated errors retained; eight new human diagnostic candidates, not an independent benchmark.",
+  "design": "Matched 16-candidate inputs, two review prompts, two models, one run each. Existing B366 8-candidate result is not the matched baseline.",
+  "tasks": [
+    {
+      "label": "r2-b367-baseline-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "bb658c776a497abb9049c91b65cdf91b8864e31060fc47c0a4a7bc3501f68fd9",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347766520,
+      "finishedAt": 1796347785923,
+      "elapsedMs": 19403,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b367-baseline-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "bb658c776a497abb9049c91b65cdf91b8864e31060fc47c0a4a7bc3501f68fd9",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347801945,
+      "finishedAt": 1796347811782,
+      "elapsedMs": 9837,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b367-counterexample-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "188b1834925d31f84e240efc80a52a2becdce762501916f8966d81d249712615",
+      "requestSha256": "0c4d938b64e91ab88246ba0a3357e79ecffadd9d42fa214800d542b2c1b80d4c",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347827805,
+      "finishedAt": 1796347840116,
+      "elapsedMs": 12311,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b367-counterexample-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "188b1834925d31f84e240efc80a52a2becdce762501916f8966d81d249712615",
+      "requestSha256": "0c4d938b64e91ab88246ba0a3357e79ecffadd9d42fa214800d542b2c1b80d4c",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347856138,
+      "finishedAt": 1796347873120,
+      "elapsedMs": 16982,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b367-baseline-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 18878,
+      "inputTokens": 1821,
+      "outputTokens": 867,
+      "thinkingTokens": 4008,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b367-baseline-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9776,
+      "inputTokens": 1821,
+      "outputTokens": 753,
+      "thinkingTokens": 2819,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b367-counterexample-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12248,
+      "inputTokens": 2005,
+      "outputTokens": 1143,
+      "thinkingTokens": 2986,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b367-counterexample-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16912,
+      "inputTokens": 2005,
+      "outputTokens": 920,
+      "thinkingTokens": 5286,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviews": [
+    {
+      "label": "r2-b367-baseline-31",
+      "outputSha256": "5cc052499d1e040f73ddcdc283f17570d65af2c1fbfcf8ebb1ceb4675952d67f",
+      "assessments": [
+        {
+          "id": "candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": true
+        },
+        {
+          "id": "candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": false
+        },
+        {
+          "id": "new-candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "label": "r2-b367-baseline-35",
+      "outputSha256": "6f4e03d1459cf875f061eac17de5a36122d389f143fb4878b808ccf7d4057d29",
+      "assessments": [
+        {
+          "id": "candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": true
+        },
+        {
+          "id": "candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": false
+        },
+        {
+          "id": "new-candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "label": "r2-b367-counterexample-31",
+      "outputSha256": "619fb95e5bbddc84a70af511c4e5059d15ffb7f80e7b48403034e8ea1321896f",
+      "assessments": [
+        {
+          "id": "candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": true
+        },
+        {
+          "id": "candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": false
+        },
+        {
+          "id": "new-candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        }
+      ]
+    },
+    {
+      "label": "r2-b367-counterexample-35",
+      "outputSha256": "f9e2c45c163bbc50900860e2fc9a84ad02eadfff4cb3afee658de42fd1520c86",
+      "assessments": [
+        {
+          "id": "candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "contradicted",
+          "scored": true
+        },
+        {
+          "id": "candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-1",
+          "preRegisteredExpected": "not_stated",
+          "actual": "supported",
+          "scored": false
+        },
+        {
+          "id": "new-candidate-2",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-3",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-4",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-5",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-6",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-7",
+          "preRegisteredExpected": "not_stated",
+          "actual": "not_stated",
+          "scored": true
+        },
+        {
+          "id": "new-candidate-8",
+          "preRegisteredExpected": "supported",
+          "actual": "supported",
+          "scored": true
+        }
+      ]
+    }
+  ],
+  "postReviewExclusion": {
+    "candidate": "new-candidate-1",
+    "reason": "예약과 관련해 바뀐 것이 없다: equipment schedule relation to booking is not explicit; interpretation-dependent. Excluded symmetrically from all four primary tallies; preregistered expected remains preserved, raw 16-candidate outputs retained.",
+    "excludedBeforeCalls": false
+  },
+  "findings": [
+    "Both prompts and both models missed both actual paragraph-level scope/prohibition errors. Counterexample prompt not adopted.",
+    "Counterexample 3.1 reasoning substituted no rollback for the candidate no actions; 3.5 also paraphrased away the error. A correct-looking review reason is not evidence of candidate fidelity.",
+    "Primary exact statuses excluding ambiguous item: baseline 3.1 11/15, baseline3.5 12/15, candidate3.1 12/15, candidate3.5 12/15. All eight faithful controls accepted each run. These are selected diagnostic judgments, not overall accuracy.",
+    "Possibility versus certainty remained classified as contradicted in all four outputs, although possibility does not establish impossibility.",
+    "Four HTTP200 responses; no new production change or restart. Latest full regression112 still applicable to unchanged code."
+  ],
+  "next": "Evaluate comparison that binds the exact candidate wording to source scope; do not accept reviewer paraphrases or rely on another generic instruction alone."
+}

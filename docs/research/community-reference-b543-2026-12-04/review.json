@@ -1,0 +1,45 @@
+{
+  "status": "manual_baseline_review_not_new_model_test",
+  "findings": [
+    {
+      "sourceIds": [
+        "section-1"
+      ],
+      "bad": "자료를 받는 사업이 아님에도 불구하고",
+      "reason": "수신/송신 방향 설명에 불필요한 역접을 추가해 제안을 이례적 행동처럼 보이게 함",
+      "severity": "framing"
+    },
+    {
+      "sourceIds": [
+        "section-3"
+      ],
+      "bad": "이는 자료 제공 자체를 거부한다는 의미는 아니라고 전했다",
+      "reason": "원문 서술자의 범위 설명을 도윤이 직접 전한 내용으로 귀속",
+      "severity": "attribution"
+    },
+    {
+      "sourceIds": [
+        "section-4"
+      ],
+      "bad": "아직 검토 중",
+      "reason": "검토 미착수를 검토 진행으로 바꿈",
+      "severity": "state_change"
+    },
+    {
+      "sourceIds": [
+        "section-9"
+      ],
+      "bad": "안내도 없다고 전했다",
+      "reason": "게시글에서 확인되는 부재를 은재의 발언처럼 연결",
+      "severity": "attribution"
+    }
+  ],
+  "preserved": [
+    "외부 전송 방향",
+    "공개 동의 조건",
+    "내부 사본 삭제와 백업 확인 구분",
+    "채원의 수신자와 전송 보류"
+  ],
+  "style": "긴 간접화법·과도한 쉼표·했다고 한다 반복을 줄이고 문장을 짧게 분리. 원문 부재정보는 서술자 문장으로 유지.",
+  "contamination": "이 reference를 같은 사례 입력 프롬프트에 넣고 개선 효과를 주장하지 않는다. 예시로 쓰면 해당 사례는 평가 세트에서 제외한다."
+}

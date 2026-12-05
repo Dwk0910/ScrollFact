@@ -1,0 +1,35 @@
+{
+  "scope": "공개 기사 사진을 넣은 검토용 HTML→브라우저 실제 serializeUpload 함수→gzip HTTP original→이미지 fetch/AI입력/최종응답",
+  "notClaimed": "임의 실제 사이트 전체 확장주입/사이드패널 사용자 흐름 또는 모든 OCR 정확도",
+  "seconds": 12.17,
+  "imageCount": 1,
+  "hiddenImageExcluded": true,
+  "included": true,
+  "selectorAndCaptionPreserved": true,
+  "controlUiRemoved": true,
+  "imageBytes": 677559,
+  "imageSha256": "aefd0af6c742691f95cd411455d391346bb7918ea4534946b721808dc4e7f0c6",
+  "manualVisualReview": "직접 본 사진의 KRX 전광판·종목명·현재가/전일대비/호가 표와 앞쪽 흐린 인물의 묘사가 대체로 일치한다. 가려진 수치를 지어내지 않았으며 시세 사실검증으로 취급하지 않는다.",
+  "generationCalls": 2,
+  "attempts": [
+    {
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 6050
+    },
+    {
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 4751
+    }
+  ],
+  "inputTokens": 37479,
+  "outputTokens": 1404,
+  "productionCodeChanged": false,
+  "temporaryDevServerStopped": true,
+  "next": [
+    "ReplyGuard 실제 서비스 설정/연결 확인",
+    "기존 프론트는 reader이므로 original 소비 화면 연결 범위를 정리",
+    "지원범위와 실패복구를 포함한 최종 제한적서비스 감사"
+  ]
+}

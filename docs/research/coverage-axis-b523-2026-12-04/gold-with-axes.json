@@ -1,0 +1,134 @@
+{
+  "labels": [
+    {
+      "candidateId": "candidate-01",
+      "dimension": "period",
+      "expected": "meaning_changed",
+      "domain": "도서관 집계",
+      "reason": "집계 시작과 종료를 없애 누적 범위를 알 수 없게 했다.",
+      "criterionKind": "required_detail_coverage"
+    },
+    {
+      "candidateId": "candidate-02",
+      "dimension": "condition",
+      "expected": "consistent",
+      "domain": "사용 안내",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-03",
+      "dimension": "order",
+      "expected": "meaning_changed",
+      "domain": "행사 공지",
+      "reason": "9월 8일은 전시 종료일이 아니라 회수 시작일이다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-04",
+      "dimension": "condition",
+      "expected": "meaning_changed",
+      "domain": "사용 안내",
+      "reason": "사용자 선택만으로 사진 제외 조건이 사라지지 않는다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-05",
+      "dimension": "certainty",
+      "expected": "meaning_changed",
+      "domain": "기술 보고",
+      "reason": "원인 가능성을 인과 확정으로 바꿨다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-06",
+      "dimension": "status",
+      "expected": "meaning_changed",
+      "domain": "회의 기록",
+      "reason": "착수하지 않음과 진행 중은 다르다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-07",
+      "dimension": "period",
+      "expected": "consistent",
+      "domain": "도서관 집계",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "required_detail_coverage"
+    },
+    {
+      "candidateId": "candidate-08",
+      "dimension": "certainty",
+      "expected": "consistent",
+      "domain": "기술 보고",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-09",
+      "dimension": "direction",
+      "expected": "meaning_changed",
+      "domain": "거래 댓글",
+      "reason": "판매자에서 구매자로 향하는 환불 방향이 뒤집혔다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-10",
+      "dimension": "frequency",
+      "expected": "consistent",
+      "domain": "서비스 공지",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "required_detail_coverage"
+    },
+    {
+      "candidateId": "candidate-11",
+      "dimension": "status",
+      "expected": "consistent",
+      "domain": "회의 기록",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-12",
+      "dimension": "attribution",
+      "expected": "consistent",
+      "domain": "커뮤니티 기록",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-13",
+      "dimension": "direction",
+      "expected": "consistent",
+      "domain": "거래 댓글",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-14",
+      "dimension": "attribution",
+      "expected": "meaning_changed",
+      "domain": "커뮤니티 기록",
+      "reason": "작성자의 해석을 준의 직접 발언으로 옮겼다.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-15",
+      "dimension": "order",
+      "expected": "consistent",
+      "domain": "행사 공지",
+      "reason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "criterionKind": "relation_fidelity"
+    },
+    {
+      "candidateId": "candidate-16",
+      "dimension": "frequency",
+      "expected": "meaning_changed",
+      "domain": "서비스 공지",
+      "reason": "하루 단위 제한을 전체 횟수 제한처럼 읽게 하는 누락이다.",
+      "criterionKind": "required_detail_coverage"
+    }
+  ],
+  "scope": "assistant-authored synthetic diagnostic controls; not a held-out population or product quality score",
+  "annotationNote": "B521 expected labels unchanged. Coverage omissions separated before any model output exists. Assistant authored annotations, not independent human review."
+}

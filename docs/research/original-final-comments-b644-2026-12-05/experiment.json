@@ -1,0 +1,83 @@
+{
+  "run": {
+    "label": "r2-b644-original-comments-final",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796455264195,
+    "contract": "production-original",
+    "caseSha256": "6db24f58ce553626fe2e779fd86d40b1c8b6ee69a911e1dcba15d455d3aa2699",
+    "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+    "sourceCount": 4,
+    "sourceCharacters": 2222,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 210000,
+    "maximumHttpCalls": 4,
+    "requestImplementation": "OriginalContentAnalysis",
+    "budgetScope": "research_shared_whole_task",
+    "status": "failed",
+    "errorType": "ApiFailure",
+    "code": "provider_failed",
+    "providerHttp": 503,
+    "providerStatus": "UNAVAILABLE",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 8867,
+        "inputTokens": 19006,
+        "outputTokens": 123,
+        "thinkingTokens": 1912
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 759,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "provider_failed",
+        "elapsedMs": 1467,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 3,
+    "finishedAt": 1796455276631,
+    "requestId": "09401715-d65d-4762-b19f-9f4ca7ba8088",
+    "elapsedMs": 12436
+  },
+  "integration": "incomplete_provider_failure_before_opinions",
+  "qualityReview": {
+    "body": "usable",
+    "reason": "Prettier 버전·설정, 괄호 제거 동작, 유지 요구를 구별해 한국어로 전달함.",
+    "notes": [
+      "조건식이라고 더 정확히 표현할 여지는 있으나 주요 의미를 바꾸는 문제는 관찰되지 않음.",
+      "코드 전체를 해설에 복사하지 않은 것을 실패로 세지 않음."
+    ]
+  },
+  "knownUsage": {
+    "inputTokens": 19006,
+    "answerTokens": 123,
+    "thinkingTokens": 1912,
+    "failedRequestsUsage": "not_reported"
+  },
+  "limits": [
+    "댓글 단계에 도달하지 않아 현재63예시 적용 댓글 품질은 이번에 검증하지 못함.",
+    "과거 자료 재사용 통합 검사이며 독립 일반화 비교가 아님.",
+    "Gradle 성공은 연구 러너가 실패를 기록하고 종료했다는 뜻이며 API 작업 성공이 아님.",
+    "운영 재시도·키·모델·지침과 서버 상태 변경 없음."
+  ],
+  "decision": "반복 전체 재호출 없음. 성공한 본문과 실패 단계·오류번호 보존. 통합 댓글 검증은 미완료로 인수인계."
+}

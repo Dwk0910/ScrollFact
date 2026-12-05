@@ -1,0 +1,126 @@
+{
+  "experiment": "B636",
+  "decision": "candidate_rejected_do_not_change_production_prompt",
+  "runs": [
+    {
+      "label": "r2-b636-base",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796452905218,
+      "contract": "production-sources",
+      "caseSha256": "b37c455aa549d1dd7e79e2218ace823fa69129893e53e363188fa575d3ddfc7c",
+      "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+      "sourceCount": 4,
+      "sourceCharacters": 375,
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "sourceInstructionsSha256": "d351f47595ffa6b6f1b88ee23649b59f6412c354bcfebc26d9bb550347b64dfb",
+      "requestImplementation": "GeminiReader",
+      "usage": {
+        "outputIncludingThoughts": 525,
+        "promptTokenCount": 944
+      },
+      "status": "source_inspection_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5544,
+          "inputTokens": 944,
+          "outputTokens": 525,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796452911913,
+      "requestId": "158a94ec-b0aa-490c-bb18-a39a7f3fa1d2",
+      "elapsedMs": 6695
+    },
+    {
+      "label": "r2-b636-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796452927925,
+      "contract": "production-sources",
+      "caseSha256": "b37c455aa549d1dd7e79e2218ace823fa69129893e53e363188fa575d3ddfc7c",
+      "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+      "sourceCount": 4,
+      "sourceCharacters": 375,
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "sourceInstructionsSha256": "c195c248a32953bf6c904d55647eefbd757e3eea4d5c33c99c173eb516a0e786",
+      "requestImplementation": "GeminiReader",
+      "usage": {
+        "outputIncludingThoughts": 563,
+        "promptTokenCount": 1124
+      },
+      "status": "source_inspection_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 2311,
+          "inputTokens": 1124,
+          "outputTokens": 563,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796452930320,
+      "requestId": "2e27f89a-fcd4-4e9d-a681-c8e50f94a5a2",
+      "elapsedMs": 2395
+    }
+  ],
+  "classificationReview": {
+    "improved": [
+      "comment-1의자기찬성답변과찬반미정을opinion으로구분",
+      "comment-2의자기질문범위를opinion으로구분"
+    ],
+    "preserved": [
+      "30/18집계·문항부재·설명회안내경험은needs_verification",
+      "행사장찬성/얼굴사진반대명시입장유지"
+    ]
+  },
+  "explanationReview": {
+    "regressions": [
+      {
+        "quote": "제 얼굴 사진까지 올려도 된다는 허락은 아니에요.",
+        "baselineReason": "얼굴 사진 공개를 허락한 것이 아니라는 발언자의 의도와 입장에 대한 진술이에요.",
+        "candidateReason": "얼굴 사진 공개를 허락한 적이 없다는 발언자의 입장과 동의 범위의 한계를 나타내므로 의견으로 다뤄요.",
+        "issue": "현재말의허락범위→과거일체허락없음으로확대"
+      },
+      {
+        "quote": "작가 이름을 표시하지 않는다면 작품 온라인 공개에 반대하지 않아요.",
+        "baselineReason": "작가 이름을 표시하지 않는다면 작품 온라인 공개에 반대하지 않는다는 조건부 입장에 대한 진술이에요.",
+        "candidateReason": "작가 이름 미표시를 조건으로 작품 온라인 공개에 반대하지 않는다는 발언자의 조건부 동의 입장이므로 의견으로 다뤄요.",
+        "issue": "조건부비반대→조건부동의로강화"
+      }
+    ]
+  },
+  "limits": [
+    "각1성공응답합성사례여서일반우열아님",
+    "입장분류의정답기준은서비스용해석기준이며모든발화에유일한논리분류가있다는뜻아님",
+    "기존지침정확성확보를의미하지않음"
+  ],
+  "nextDecision": "지침추가만으로분류와설명의미를동시에개선했다고주장하지않음. 분류labels와reason재서술을별도검토하여후자에서생기는무근거강화의예방방식을기존연구와대조할것.",
+  "sameCaseAdditionalCalls": 0,
+  "productionPromptChanged": false,
+  "verification": {
+    "tests": 519,
+    "passed": 509,
+    "skipped": 10,
+    "failures": 0,
+    "errors": 0,
+    "bootJar": "passed"
+  }
+}

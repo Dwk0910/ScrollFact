@@ -1,0 +1,90 @@
+{
+  "decision": "품질 연구·개선 목표 완료; 모든 입력에서 무오류 또는 유료 서비스 준비 완료라는 판정은 아님",
+  "acceptance": "사용자 최신 지시: 주요 흐름·관점·원문 연결 우선, 경미한 표현은 비차단. 알려진 중요 오류 회귀와 새자료를 구분해 확인.",
+  "requirements": [
+    {
+      "requirement": "의미 단위 본문 해설과 흐름",
+      "assessment": "운영 구현 및 공개 자료/새 자료 확인",
+      "evidence": [
+        "paragraph-invariance-b624-2026-12-05/experiment.json",
+        "final-semantic-regression-b664-2026-12-05/guidance.json",
+        "meaning-transfer-b658-2026-12-05/experiment.json"
+      ]
+    },
+    {
+      "requirement": "조건·행동 주체·추정 표현·원문 연결 보존 개선",
+      "assessment": "중요 회귀3건 미재발 및 새로운 자료 핵심 기준 통과",
+      "evidence": [
+        "markup-transfer-b629-2026-12-05/experiment.json",
+        "final-semantic-regression-b664-2026-12-05/experiment.json",
+        "meaning-transfer-b658-2026-12-05/experiment.json",
+        "html-code-references-b652-2026-12-05/verification.json"
+      ]
+    },
+    {
+      "requirement": "댓글 입장·이유·조건 구별",
+      "assessment": "실제 공개 토론과 새 토론에서 확인",
+      "evidence": [
+        "final-semantic-regression-b664-2026-12-05/perspectives.json",
+        "saved-opinion-cluster-b661-2026-12-05/experiment.json"
+      ]
+    },
+    {
+      "requirement": "Context Guard 원문 맥락 연결 연구·개선",
+      "assessment": "동일대상/비교 구분 연구와 정확 원문 참조 개선; 운영 경고 기능으로 미승격",
+      "evidence": [
+        "context-applicability-b397-2026-12-04/experiment.json",
+        "html-code-references-b652-2026-12-05/verification.json"
+      ]
+    },
+    {
+      "requirement": "1단계 미검증 상태와 외부 근거 판단 분리",
+      "assessment": "운영 계약/HTTP 통합 회귀 확인",
+      "evidence": [
+        "original-response-roundtrip-b656-2026-12-05.json",
+        "original-image-contract-b647-2026-12-05/verification.json"
+      ]
+    },
+    {
+      "requirement": "쉬운 지침·영어 후보·실패 사례 교육 비교",
+      "assessment": "영어 추가이득 미입증으로 한국어 유지;66사례 실제요청과빌드확인",
+      "evidence": [
+        "english-guidance-b640-2026-12-05/experiment.json",
+        "observed-failure-lessons-b657-2026-12-05.json",
+        "meaning-transfer-b658-2026-12-05/experiment.json"
+      ]
+    },
+    {
+      "requirement": "무료 자원 절약·사용량 기록",
+      "assessment": "제한된 호출/성공단계 재사용/토큰미보고분리;기존Groq비교원장포함",
+      "evidence": [
+        "research-call-budget-b660-2026-12-05.json",
+        "saved-opinion-cluster-b661-2026-12-05/experiment.json"
+      ]
+    },
+    {
+      "requirement": "코드 반영·계정과 키 보존·검증",
+      "assessment": "전체 회귀/빌드/최신 로컬 서버 교체 및 설정 복원 확인",
+      "evidence": [
+        "replay-code-context-b662-2026-12-05.json",
+        "runtime-upgrade-b663-2026-12-05.json"
+      ]
+    }
+  ],
+  "runtimeJarContains66Lessons": true,
+  "runtimeJarHashMatchesVerifiedBuild": true,
+  "remainingLimitations": [
+    "Context Guard 후보의 일부 조건 누락과 운영API 미통합은 명시적으로 연구 결과/미출시 기능으로 남김",
+    "새2단계 외부검증 API는 후속 구현;이번목표는분리",
+    "프론트original연결은별도담당;기존reader자동변경없음",
+    "최신본문+댓글통합 단일실호출은연구한도중단;단계별실호출과HTTP재생회귀가완료증거의범위",
+    "66교육사례는입력토큰비용이큼;보편정확도나제공자성공률보장안함",
+    "과거오류회귀는교육자료에사용된입력으로독립정확도시험아님"
+  ],
+  "requiredResearchWorkRemaining": [],
+  "followupImplementation": [
+    "프론트original연결",
+    "외부검증2단계API",
+    "Context Guard운영승격전추가검증"
+  ]
+}

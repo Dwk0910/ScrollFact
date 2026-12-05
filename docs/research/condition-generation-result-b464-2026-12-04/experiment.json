@@ -1,0 +1,162 @@
+{
+  "experiment": "B464",
+  "apiCalls": 1,
+  "ledger": {
+    "label": "r2-b464-condition-list",
+    "model": "gemini-3.1-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796365329067,
+    "contract": "narrative",
+    "caseSha256": "19961d7a2f2aef46fdb38dbf9f932a7793d6e7bf11dd61dede32b97a89b1b138",
+    "promptSha256": "0262ff28a3c1d7c6d9b9306c8c0385769862cc4fc551ba4d67f1ec6ef1f2be63",
+    "sourceCount": 16,
+    "sourceCharacters": 1149,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "maximumHttpCalls": 1,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "735ca2a2b497c614c1028c68a629317214e4c3e41877ca5112f0b9b190ac2231",
+    "usage": {
+      "promptTokenCount": 4334,
+      "candidatesTokenCount": 1079,
+      "totalTokenCount": 5413,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4334
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "resolvedModel": "gemini-3.1-flash-lite",
+    "numericReviewHints": 4,
+    "status": "validated",
+    "units": 6,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.1-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 5124,
+        "inputTokens": 4334,
+        "outputTokens": 1079,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796365334721,
+    "requestId": "5dad3fac-d91b-4724-a76f-604f657f9154",
+    "elapsedMs": 5654
+  },
+  "output": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3"
+      ],
+      "title": "하반기 증시를 지탱한 '기타법인'의 매수세",
+      "summary": "올해 하반기 극심한 변동성 장세에서 '기타법인'의 기록적인 매수세가 주식 시장의 지수 하단을 받치는 역할을 했습니다. 이러한 흐름은 삼성전자의 주주환원책 발표가 예정되어 있고, 금융당국이 상장사의 일일 자사주 매수 주문 한도를 완화하는 등 관련 정책적 요인이 맞물리면서 당분간 이어질 것으로 보입니다."
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-4",
+        "section-5",
+        "section-6"
+      ],
+      "title": "역대 최대 규모의 순매수 기록",
+      "summary": "한국거래소에 따르면 올해 들어 12월 2일까지 기타법인은 유가증권시장에서 총 79조 7,470억 원 규모의 주식을 순매수했습니다. 이는 통계 확인이 가능한 2000년 이후 연간 기준 역대 최대 규모입니다. 이 기간 기타법인이 가장 많이 순매수한 종목은 **SK하이닉스**(52조 3,548억 원)와 **삼성전자**(29조 7,718억 원)입니다."
+    },
+    {
+      "id": "reading-unit-3",
+      "sourceIds": [
+        "section-7",
+        "section-8",
+        "section-9",
+        "section-10"
+      ],
+      "title": "매수세의 배경과 시장 영향",
+      "summary": "기타법인의 거래에는 기업의 자사주 매입, 인수합병(M&A), 계열사 간 지분 이동 등이 포함됩니다. 이러한 매수세는 2024년부터 시작된 밸류업(기업가치 제고) 정책에 따른 주주환원 요구 확대와, 삼성전자·SK하이닉스가 역대급 실적을 바탕으로 주주환원 규모를 대폭 늘린 것이 주요 원인으로 분석됩니다. 특히 전체 순매수액의 82.3%가 하반기에 집중되었는데, 이는 시장 변동성이 컸던 시기에 지수 하락을 방어하는 결정적인 역할을 했다고 평가받습니다."
+    },
+    {
+      "id": "reading-unit-4",
+      "sourceIds": [
+        "section-11"
+      ],
+      "title": "외국인과 대조적인 기타법인의 움직임",
+      "summary": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 12월 2일까지 외국인이 95조 원 넘게 순매도한 것과 대조적으로, 같은 기간 기타법인은 65조 원대를 순매수하며 차별화된 행보를 보였습니다."
+    },
+    {
+      "id": "reading-unit-5",
+      "sourceIds": [
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15"
+      ],
+      "title": "주주환원 정책과 자사주 매수 한도 완화",
+      "summary": "향후 시장에 대한 기대감도 높습니다. 우선 삼성전자가 내년 1월 이사회에서 차기 주주환원 정책과 올해 잔여 재원의 최종 환원 규모 및 실행 방안을 확정해 발표할 예정입니다. 또한 금융위원회는 증시 변동성 대응을 위해 2026년 11월 24일부터 내년 2월 23일까지 3개월간 상장사의 자사주 1일 매수 주문 한도를 완화했습니다. 이 조치로 상장사는 자사주를 직접 취득할 때 신고한 주식 수 전체를 하루 만에 매수 주문할 수 있게 되었습니다."
+    },
+    {
+      "id": "reading-unit-6",
+      "sourceIds": [
+        "section-16"
+      ],
+      "title": "전문가 전망",
+      "summary": "이경영 대신증권 연구원은 올해 한국 시장에서 매도세가 강할 때 이를 받아낸 주체가 상장기업들이라고 분석하며, 향후에도 매수 주체로서 기업의 역할이 지속될 것으로 전망했습니다."
+    }
+  ],
+  "controlledAgainst": "B438 control: parsed input, generation config/schema identical; one preservation paragraph changed. Historical trials, not repeated randomized comparison.",
+  "manualReview": [
+    {
+      "criterion": "transaction_scope",
+      "status": "fail",
+      "unit": "reading-unit-3",
+      "note": "일반 법인 간 지분 이동 누락, 인수합병을 위한 주식 거래를 인수합병으로 압축."
+    },
+    {
+      "criterion": "direct_acquisition",
+      "status": "pass",
+      "unit": "reading-unit-5",
+      "note": "직접 취득할 때와 매수 주문 가능을 명시. 실제 매수 완료로 바꾸지 않음."
+    },
+    {
+      "criterion": "date_relation",
+      "status": "pass",
+      "unit": "reading-unit-4",
+      "note": "연고점 다음 날인 6월23일 관계 유지, 종료12월2일은 발행 맥락에 부합."
+    },
+    {
+      "criterion": "speaker_forecast",
+      "status": "changed",
+      "unit": "reading-unit-6",
+      "note": "발언자 보존하지만 앞으로 누가 더 살 수 있는가에 대한 판단을 기업 역할 지속 전망으로 재해석."
+    },
+    {
+      "criterion": "reported_assessment",
+      "status": "needs_review",
+      "unit": "reading-unit-1,3",
+      "note": "평가받는다는 표현은 일부 유지되나 도입은 역할을 했다고 직접 서술하고 관련 정책적 요인을 덧붙임. 원문과의 확신/귀속 차이 재검토 필요."
+    },
+    {
+      "criterion": "reader_voice",
+      "status": "fail",
+      "unit": "all",
+      "note": "지침의 해요체 대신 합니다체. 각 단위를 한 해설 문단으로 압축한 결과도 연결성과 가독성 평가 필요."
+    }
+  ],
+  "decision": "운영 미채택. 추가 호출 중단. 조건/목록 지침 추가가 일부 조건에 도움을 주었을 가능성은 있으나 단회여서 효과를 확정하지 않음. 기존 누락과 새 의미 이동이 남음.",
+  "limitations": [
+    "같은 알려진 기사/고정6단위 계획, 범용성 미검증",
+    "묶음 계획 생성비용 제외",
+    "추론 토큰 필드 미제공을 추론0으로 해석하지 않음",
+    "HTTP/구조 통과는 원문 완전성 성공이 아님"
+  ],
+  "next": "추가 지침을 누적하기 전에 현재 생성 입력/지침 길이와 응답 압축의 관계를 저장 결과에서 대조. 원문 정보 보존과 독자가 얻는 이해라는 전체 요구를 유지하며 더 많은 QA 호출로 우회하지 않음.",
+  "followupB465": "직접취득은 B437/B438control에서도 보존. B464 보존을 추가 지침의 개선 효과로 주장할 근거 없음. B438span 대비로만 보면 복원이지만 비교 지침 변화가 복수다."
+}

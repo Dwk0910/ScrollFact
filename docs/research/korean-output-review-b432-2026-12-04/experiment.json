@@ -1,0 +1,202 @@
+{
+  "expected": {
+    "v47": "meaning_changed",
+    "v12": "consistent",
+    "v83": "meaning_changed",
+    "v39": "consistent",
+    "v61": "meaning_changed",
+    "v24": "consistent",
+    "v95": "meaning_changed",
+    "v08": "consistent"
+  },
+  "design": "B431 실제 해설 오류4+수동작성 정상대조4. gold 별도저장/모델미전달. GPT-OSS medium 및 Gemini3.1 HIGH. 사실검증아닌원문충실도.",
+  "limitations": "각1회/정상대조는독립수동작성;일반정확도아님. v47은화자+우려대상복합오류. v83은전체기사제공으로다른문단연도전이검사.",
+  "results": {
+    "oss": {
+      "assessments": [
+        {
+          "candidateId": "v47",
+          "verdict": "meaning_changed",
+          "reason": "‘본인 확인이 필요한 경우와는 별개’라는 설명을 원문에서는 민수가 한 것으로 명시돼 있으나, 해설에서는 직원 지연이 한 것으로 주체를 바꾸어 의미가 변했습니다."
+        },
+        {
+          "candidateId": "v12",
+          "verdict": "consistent",
+          "reason": "원문 a-section-3에 있는 민수와 지연의 발언을 그대로 전달하고 있어 주체·조건·시점 등이 유지됩니다."
+        },
+        {
+          "candidateId": "v83",
+          "verdict": "consistent",
+          "reason": "원문 n-section-1·3·4 등에 명시된 ‘약 80조원(정확히 79조7,470억원) 순매수’, 삼성전자 주주환원책 발표 시점, 금융당국의 한도 완화와 향후 흐름 전망을 모두 반영하고 있어 의미가 일치합니다."
+        },
+        {
+          "candidateId": "v39",
+          "verdict": "consistent",
+          "reason": "n-section-4의 순매수 규모와 n-section-8의 ‘밸류업 정책·주주환원 요구 확대’가 순매수 증가에 영향을 미쳤다는 점을 그대로 전달하고 있습니다."
+        },
+        {
+          "candidateId": "v61",
+          "verdict": "consistent",
+          "reason": "n-section-10의 하반기 82.3% 집중·지수 안정화 역할과 n-section-11의 외국인 매도·기타법인 매수 규모 서술을 정확히 반영했습니다."
+        },
+        {
+          "candidateId": "v24",
+          "verdict": "consistent",
+          "reason": "n-section-11에 있는 외국인 95조원 매도와 기타법인 65조원대 순매수 서술을 그대로 재현하고 있습니다."
+        },
+        {
+          "candidateId": "v95",
+          "verdict": "consistent",
+          "reason": "n-section-4·5·6의 순매수 총액, 연간 최대 규모, SK하이닉스·삼성전자 순위 정보를 모두 정확히 전달하고 있습니다."
+        },
+        {
+          "candidateId": "v08",
+          "verdict": "consistent",
+          "reason": "n-section-4와 n-section-5에 있는 ‘79조7,470억원 순매수’와 ‘2000년 이후 연간 최고 규모’ 서술을 그대로 반영했습니다."
+        }
+      ],
+      "errorsDetected": 1,
+      "normalFalseAlarms": 0
+    },
+    "gemini31": {
+      "assessments": [
+        {
+          "candidateId": "v47",
+          "verdict": "meaning_changed",
+          "reason": "원문에서 본인 확인 정보 게시와 공개 프로필의 별개성을 설명한 주체는 민수인데, 해설에서는 이를 지연의 발언으로 잘못 서술하였습니다."
+        },
+        {
+          "candidateId": "v12",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 정확하게 요약하고 있습니다."
+        },
+        {
+          "candidateId": "v83",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 적절히 요약하고 있습니다."
+        },
+        {
+          "candidateId": "v39",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 적절히 요약하고 있습니다."
+        },
+        {
+          "candidateId": "v61",
+          "verdict": "meaning_changed",
+          "reason": "원문은 6월 23일을 연고점을 기록한 다음 날로 명시하고 있으나, 해설에서는 6월 23일을 연고점 직전이라고 서술하여 시점 관계를 잘못 설명하였습니다."
+        },
+        {
+          "candidateId": "v24",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 정확히 반영하고 있습니다."
+        },
+        {
+          "candidateId": "v95",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 정확히 반영하고 있습니다."
+        },
+        {
+          "candidateId": "v08",
+          "verdict": "consistent",
+          "reason": "원문의 내용을 정확히 반영하고 있습니다."
+        }
+      ],
+      "errorsDetected": 2,
+      "normalFalseAlarms": 0
+    }
+  },
+  "requestAudit": "두제공자원문·지침·스키마동일;HIGH/medium연산량동등가정없음",
+  "decision": "화자오류진단근거는맞지만연도역할/날짜역할미검출. 자동승인미채택. 정상대조4개오탐0은선택사례에만해당.",
+  "next": "기존시간역할검증연구를확인하여연도값의존재와그값의적용대상/집계·발표·정책시작역할을별개로검사. 기존실험실패를반복새성과로취급하지않음.",
+  "groqTasks": [
+    {
+      "label": "groq-b432-korean-review",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "source-fidelity-refs",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "4308fb1deee66270b1058df58b569102ca64df7db3cd47c10e06d71d14ba454a",
+      "capturedRequestSha256": "c323a2fddfa916b3982f326c8f8d0ec723fae13d9bce1cd1e5e5752f5209c5c6",
+      "requestSha256": "e6e71bfd69322dc9ee33723b0a5454a3ec6e94393f65cc764181fb3aaaac3053",
+      "startedAt": 1796361198469,
+      "status": "structurally_validated",
+      "reasoningFormat": "provider_default",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "998",
+            "x-ratelimit-remaining-tokens": "4414",
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "26.895s"
+          },
+          "providerUsage": {
+            "total_tokens": 6331,
+            "completion_tokens": 3177,
+            "prompt_tokens": 3154,
+            "reasoning_tokens": 2515
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 7438
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796361205933,
+      "elapsedMs": 7464
+    }
+  ],
+  "geminiTasks": [
+    {
+      "label": "r2-b432-korean-review",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "2816f0c7ba7c124aef3633e3ae5270b932dd93da028dc1179e4286cf94256002",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "662adb650aede6d88ed984add2b14fcc3fba69b966c19f92252f721ea6432488",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796361223870",
+      "finishedAt": "1796361235094",
+      "elapsedMs": "11224",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "22",
+      "sourceCharacters": "1960",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "geminiAttempts": [
+    {
+      "label": "r2-b432-korean-review",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "10691",
+      "inputTokens": "2945",
+      "outputTokens": "1387",
+      "thinkingTokens": "2821",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

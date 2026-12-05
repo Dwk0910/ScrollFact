@@ -1,0 +1,82 @@
+{
+  "status": "integration_completed_semantic_quality_not_approved",
+  "httpCalls": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 13136,
+      "inputTokens": 19218,
+      "outputTokens": 800,
+      "thinkingTokens": 3895
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 5562,
+      "inputTokens": 17420,
+      "outputTokens": 1094,
+      "thinkingTokens": null
+    }
+  ],
+  "elapsedMs": 19363,
+  "sourceBlocks": 18,
+  "readingUnits": 3,
+  "checks": 16,
+  "noCommentsNoPerspectives": true,
+  "exactSourceCopies": true,
+  "exactQuotes": true,
+  "noExternalEvidenceOrCertification": true,
+  "serverGuidanceOnly": true,
+  "stageUsageSumMatches": true,
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 19218,
+      "outputTokens": 4695
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 17420,
+      "outputTokens": 1094
+    }
+  ],
+  "inputTokens": 36638,
+  "outputIncludingReportedThinking": 5789,
+  "meaningReview": [
+    {
+      "source": "a statement saying if and when they’ve made a previous application",
+      "answer": "과거 신청 이력이 있다면 그 여부와 이전 신청일",
+      "issue": "신청이력 여부를 말하라는 요건을 이력이있을때만 기재하는조건으로 좁힘. 원문은 이력없음여부도 명시하게함."
+    },
+    {
+      "source": "if the employee misses 2 meetings",
+      "answer": "고용주는 ... 회의에 두 번 참석하지 않으면 ... 처리할 수 있어요.",
+      "issue": "고용주를 주어로 시작한 뒤 불참 주체인 직원을 생략해 주어가 모호해짐. 원문은 직원 불참이 조건. 의도적으로 고용주불참을뜻한다고 확정하지않되독자오해위험."
+    }
+  ],
+  "schemaAudit": "SourceInspectionContract만보면5단계가능성의심했으나 실제HTTPmock요청과GeminiQuoteReferences 130~132행에서sources없음시needs_verification/opinion 제한확인. 프로덕션수정없고회귀assert추가. 의심을수정성과로집계하지않음.",
+  "limits": [
+    "not HTTP upload/browser/parser run",
+    "no comments/images in this case",
+    "verificationStatus not in coordinator completion; AnalysisService result construction keeps not_requested, separate existing HTTP tests",
+    "same source reused for integration, no new prompt tuning",
+    "missing thought usage on source stage remains unknown, not claimed zero"
+  ],
+  "decision": "생성구조/통합작동확인과의미품질미달분리. 조건과행위자누락을남긴채완성승인하지않음. 동일글추가호출없음.",
+  "localVerification": {
+    "tests": 522,
+    "passed": 512,
+    "skipped": 10,
+    "failures": 0,
+    "bootJar": "passed",
+    "productionCodeChanged": false,
+    "newAssertion": "source-only HTTP request allows needs_verification and opinion only"
+  }
+}

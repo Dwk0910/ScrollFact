@@ -1,0 +1,201 @@
+{
+  "controlCount": 16,
+  "counts": {
+    "truePositive": 0,
+    "trueNegative": 8,
+    "falsePositive": 0,
+    "falseNegative": 8,
+    "deferred": 0
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-01",
+      "dimension": "period",
+      "expected": "meaning_changed",
+      "domain": "도서관 집계",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "required_detail_coverage",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-02",
+      "dimension": "condition",
+      "expected": "consistent",
+      "domain": "사용 안내",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-03",
+      "dimension": "order",
+      "expected": "meaning_changed",
+      "domain": "행사 공지",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-04",
+      "dimension": "condition",
+      "expected": "meaning_changed",
+      "domain": "사용 안내",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-05",
+      "dimension": "certainty",
+      "expected": "meaning_changed",
+      "domain": "기술 보고",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-06",
+      "dimension": "status",
+      "expected": "meaning_changed",
+      "domain": "회의 기록",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-07",
+      "dimension": "period",
+      "expected": "consistent",
+      "domain": "도서관 집계",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "required_detail_coverage",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-08",
+      "dimension": "certainty",
+      "expected": "consistent",
+      "domain": "기술 보고",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-09",
+      "dimension": "direction",
+      "expected": "meaning_changed",
+      "domain": "거래 댓글",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-10",
+      "dimension": "frequency",
+      "expected": "consistent",
+      "domain": "서비스 공지",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "required_detail_coverage",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-11",
+      "dimension": "status",
+      "expected": "consistent",
+      "domain": "회의 기록",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-12",
+      "dimension": "attribution",
+      "expected": "consistent",
+      "domain": "커뮤니티 기록",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-13",
+      "dimension": "direction",
+      "expected": "consistent",
+      "domain": "거래 댓글",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-14",
+      "dimension": "attribution",
+      "expected": "meaning_changed",
+      "domain": "커뮤니티 기록",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-15",
+      "dimension": "order",
+      "expected": "consistent",
+      "domain": "행사 공지",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "relation_fidelity",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-16",
+      "dimension": "frequency",
+      "expected": "meaning_changed",
+      "domain": "서비스 공지",
+      "reason": "MECHANICAL SELF-CHECK ONLY",
+      "criterionKind": "required_detail_coverage",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    }
+  ],
+  "countsByCriterionKind": {
+    "required_detail_coverage": {
+      "truePositive": 0,
+      "trueNegative": 2,
+      "falsePositive": 0,
+      "falseNegative": 2,
+      "deferred": 0
+    },
+    "relation_fidelity": {
+      "truePositive": 0,
+      "trueNegative": 6,
+      "falsePositive": 0,
+      "falseNegative": 6,
+      "deferred": 0
+    }
+  },
+  "dimensionsAllCorrect": {
+    "period": false,
+    "condition": false,
+    "order": false,
+    "certainty": false,
+    "status": false,
+    "direction": false,
+    "frequency": false,
+    "attribution": false
+  },
+  "interpretation": "Pooled counts are bookkeeping, not a quality score. Required-detail omissions and relation changes need separate interpretation. Legacy kinds are not inferred.",
+  "scope": "This control set only; not service reliability or semantic certification.",
+  "notModelResult": true
+}

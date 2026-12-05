@@ -1,0 +1,25 @@
+{
+  "scope": "R2 B01-B77 연구 호출, 의미 정확도나 SLA 아님",
+  "tasks": 271,
+  "httpCalls": 291,
+  "statuses": {
+    "validated": 16,
+    "reader_validated": 2,
+    "narrative_validated": 70,
+    "comment_positions_validated": 53,
+    "failed": 33,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 29,
+    "position_groups_validated": 14,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 12,
+    "qa_plan_validated": 4
+  },
+  "credentials": {
+    "existing": 142,
+    "research-2": 129
+  }
+}

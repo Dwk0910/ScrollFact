@@ -1,0 +1,4 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b380-nasa-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,0,90014,,,,CLIENT_TIMEOUT
+r2-b380-nasa-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,2,200,7184,1508,374,1930,PROTOCOL_RECEIVED
+r2-b380-nasa-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,3313,1508,706,,PROTOCOL_RECEIVED

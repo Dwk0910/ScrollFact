@@ -1,0 +1,186 @@
+{
+  "experiment": "B410",
+  "tasks": [
+    {
+      "label": "r2-b410-real",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "reading-relations",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "71cf242a143d13324fcf3fcae97536720a2063357998ff030aa56d6a4fe70a71",
+      "requestSha256": "d05873d3a0cdc0f2712f7e7e5318be9c5ea60d4f06a4b4dc3f4d7c8cc5afa5e3",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356685774",
+      "finishedAt": "1796356702151",
+      "elapsedMs": "16377",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b410-real",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "15912",
+      "inputTokens": "8661",
+      "outputTokens": "1589",
+      "thinkingTokens": "3478",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "sameInput": true,
+    "sameSystemInstruction": true
+  },
+  "relations": [
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "section-1",
+        "quote": "rule [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) should be removed from the recommended configuration."
+      },
+      "right": {
+        "sourceId": "section-1",
+        "quote": "React 19 will [remove `propTypes` validation for function](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#removed-proptypes-and-defaultprops):\r\n\r\n> In React 19, we’re removing the `propType` checks from the React package, and using them will be silently ignored. If you’re using `propTypes`, we recommend migrating to TypeScript or another type-checking solution.\r\n\r\n"
+      }
+    },
+    {
+      "kind": "qualification",
+      "left": {
+        "sourceId": "comment-1",
+        "quote": "It shouldn’t be removed ever - it also enforces TS types.\r\n\r\n"
+      },
+      "right": {
+        "sourceId": "comment-1",
+        "quote": "However, it shouldn’t allow or suggest/push runtime propTypes if the react version is 19+."
+      }
+    },
+    {
+      "kind": "condition",
+      "left": {
+        "sourceId": "comment-2",
+        "quote": "maybe the rule can be disabled automagically "
+      },
+      "right": {
+        "sourceId": "comment-2",
+        "quote": "- react 15 or newer\r\n- typescript=false"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-3",
+        "quote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense."
+      },
+      "right": {
+        "sourceId": "comment-2",
+        "quote": "- react 15 or newer\r\n"
+      }
+    },
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "comment-4",
+        "quote": "i dont think **deprecated** functionality should be in the **recommended** ruleset. "
+      },
+      "right": {
+        "sourceId": "comment-4",
+        "quote": "[the official react blogpost](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#removed-proptypes-and-defaultprops) they literaly say:\r\n> PropTypes were **deprecated** in [April 2017 (v15.5.0)](https://legacy.reactjs.org/blog/2017/04/07/react-v15.5.0.html#new-deprecation-warnings).\r\n\r\n"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-5",
+        "quote": "Something that adds a lot of value, such that it’s been 7 years and it’s still not removed, is worth recommending. "
+      },
+      "right": {
+        "sourceId": "comment-4",
+        "quote": "i dont think **deprecated** functionality should be in the **recommended** ruleset. "
+      }
+    },
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "comment-6",
+        "quote": "i really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?"
+      },
+      "right": {
+        "sourceId": "section-1",
+        "quote": "In React 19, we’re removing the `propType` checks from the React package, and using them will be silently ignored. If you’re using `propTypes`, we recommend migrating to TypeScript or another type-checking solution.\r\n\r\n"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-7",
+        "quote": "The React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n"
+      },
+      "right": {
+        "sourceId": "comment-7",
+        "quote": "> such that it’s been 7 years and it’s still not removed\r\n\r\n"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-7",
+        "quote": "> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\n"
+      },
+      "right": {
+        "sourceId": "comment-5",
+        "quote": "“the project team says it’s icky” isn’t a good reason not to do so."
+      }
+    },
+    {
+      "kind": "qualification",
+      "left": {
+        "sourceId": "comment-8",
+        "quote": "checks should be always automatically disabled in react 19+. "
+      },
+      "right": {
+        "sourceId": "comment-8",
+        "quote": "@zettca the rule checks for more than just propTypes. "
+      }
+    }
+  ],
+  "changes": [
+    "SourceRelationCoverageResearch.schema overload takes word-span mode. Left start/end enums include only current source span IDs.",
+    "Runner passes actual word-span setting. Existing post-validation remains; input is not changed.",
+    "Tests cover word/sentence reference modes and input immutability; prior source-ID/right mismatch tests retained."
+  ],
+  "regression": {
+    "tests": 397,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 389,
+    "bootJar": true
+  },
+  "findings": [
+    "동일 실제 토론은 이번에10개 관계 구조통과/1HTTP200. 앞선 타원문left참조 오류는 이번에없으나 단회효과다.",
+    "의미검토에서는comment7이인용한문장과comment5의같은주장을contrast로연결했다. 같은주장반복을대립관계로잘못읽었다.",
+    "comment8의이전버전opt-out,현재추천설정비추천,semver IF와대안이관계표에서누락됐다. 구절존재와관계표범위검증만으로완전성이보장되지않는다.",
+    "이 결과를 해설 안내로 넘기거나운영에적용하지않았다. 원문참조 스키마 보완은 연구용에만 유지한다."
+  ],
+  "next": "인용한 타인 주장과 작성자의 응답을 구분할 문맥 정보가 관계 추출 입력에서 어떻게 보존되는지 확인하고, 관계표 누락을 완전한 분석으로 취급하지 않는다."
+}

@@ -1,0 +1,170 @@
+{
+  "experiment": "B400",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "intent": "Re-evaluate current two-stage provider path and newly available3.6 on known real discussion. Prior3.5 omitted accepted alternative.",
+    "source": "saved real GitHub issue3911 body and2comments; not whole current live discussion",
+    "criteria": [
+      "comment1 accepts out-of-scope/external package solution as valid, not opposition",
+      "comment1 personally prefers consolidation to avoid package proliferation; no invented dependency or prerequisite",
+      "comment2 proposes two rules: React19+ propTypes/defaultProps on function components; version/type/proposal preserved",
+      "body author rationale not attributed to comment2 as explicitly stated reason",
+      "source author identity not translated or swapped",
+      "interpretations preserve qualifications and reason; grouping does not turn proposal into implemented policy",
+      "exactly2comments, no body opinion; one-comment grouping limitation explicitly retained"
+    ],
+    "limitations": [
+      "known small case, one run/model; not free-tier model ranking",
+      "production method uses provider-default thinking config, not research HIGH label",
+      "multi-position research is a separate contract; do not silently replace it",
+      "HTTP reading+grouping calls share retry budget; count actual usage"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b400-perspectives-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-perspectives",
+      "caseSha256": "83a8897ec1d0d068dac2f6a541e11aca1a833856960bff2187756b5f8eac54b4",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": null,
+      "requestOrderingVersion": null,
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "perspectives_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796355226074,
+      "finishedAt": 1796355231218,
+      "elapsedMs": 5144,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 2523,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b400-perspectives-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": null,
+      "contract": "production-perspectives",
+      "caseSha256": "83a8897ec1d0d068dac2f6a541e11aca1a833856960bff2187756b5f8eac54b4",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": null,
+      "requestOrderingVersion": null,
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "perspectives_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796355247239,
+      "finishedAt": 1796355327496,
+      "elapsedMs": 80257,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 2523,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b400-perspectives-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 2489,
+      "inputTokens": 1301,
+      "outputTokens": 300,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b400-perspectives-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 2092,
+      "inputTokens": 1472,
+      "outputTokens": 135,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b400-perspectives-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 45823,
+      "inputTokens": 1301,
+      "outputTokens": 208,
+      "thinkingTokens": 1369,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b400-perspectives-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 34326,
+      "inputTokens": 1441,
+      "outputTokens": 68,
+      "thinkingTokens": 1040,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "r2-b400-perspectives-35": {
+      "finalInterpretationsEqualFirstReading": true,
+      "eachCommentAssignedOnceWithoutBody": true,
+      "publicAuthorContextPreserved": true,
+      "actualThinkingConfig": "provider_default",
+      "groupCount": 2
+    },
+    "r2-b400-perspectives-36": {
+      "finalInterpretationsEqualFirstReading": true,
+      "eachCommentAssignedOnceWithoutBody": true,
+      "publicAuthorContextPreserved": true,
+      "actualThinkingConfig": "provider_default",
+      "groupCount": 2
+    }
+  },
+  "firstRequestsEqualParsedJSON": true,
+  "findings": [
+    "이번3.5는comment1의외부대안허용과통합선호·이유를position안에함께보존. qualification에는개인선호/다른사용자를반영할수있음단서를남겼다. B237누락과다르게이번에는보존했지만같은코드·자료반복편차가있으므로해결로단정하지않는다.",
+    "3.6은통합선호와이유를position/reason에,외부대안허용을qualification에남겼다. 다른사용자선호일수도있다는원문괄호표현은명시적으로전하지않았다. 주된허용·선호관계는보존하되모든정보완벽인증안함.",
+    "두모델comment2는React19이상/함수컴포넌트/두규칙업데이트제안을보존하고이유를빈문자열로남겼다. 본문의런타임영향을댓글작성자가명시한이유로대신넣지않음. 그룹제목에도제안으로표현.",
+    "각댓글1회배정/본문미배정/첫읽기4필드최종배열동일검사통과. 그러나대표quote와그룹label은통합선호만강조하고외부대안수용을포함하지않음. 완전한해석은최종commentInterpretations와원문을같이소비해야한다. 이것은HTTP응답필드누락과구별되며프론트동작검증이아니다.",
+    "3.5전체5.144초,3.6전체80.257초각2HTTP성공. 이작은사례에서3.6로전환할품질상근거없음. 첫요청은동일하나두번째는모델별첫읽기를입력하므로전체요청동일이라고주장하지않는다.",
+    "실제호출thinkingConfig는provider_default이며일반연구HIGH와섞어비교하지않는다. 무료existing사용,운영서버/모델/키/503/프론트변경없음."
+  ],
+  "limitations": [
+    "known two-comment snapshot; current live full discussion not fetched",
+    "single-comment-single-group contract cannot express arbitrary multi-topic memberships",
+    "assistant review not independent human validation",
+    "no new code or broader regression claimed"
+  ],
+  "next": "단일댓글압축의한계를원문별복수입장연구와비교하되중복구현하지않는다. 기존해석보존과표현제목의범위를구별하며실제새댓글에서도대안수용/선호가함께남는지검증한다."
+}

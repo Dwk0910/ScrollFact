@@ -1,0 +1,37 @@
+{
+  "scope": "B73 NarrativeDetailsResearch test-only 구조. output text/details 분리 후 기존 ReadingNarrative로 복원.",
+  "seoul": {
+    "structure": "6단위,목록생성",
+    "remaining": [
+      "휴관일 이용 예정 양태 약화",
+      "책멍 매주 누락",
+      "확인주소 누락",
+      "긴 인용 반복"
+    ]
+  },
+  "naver": {
+    "structure": "UNIT_COVERAGE 실패",
+    "remaining": [
+      "첫 단위 원문 소유권 충족 실패. 검증을 완화하지 않음."
+    ]
+  },
+  "pep": {
+    "structure": "7단위,목록생성",
+    "remaining": [
+      "section31 when feasible와 compiler warning acceptable이 단순 활용 지시로 압축",
+      "경고 종류 선택 조건과 신규동작/기존사용법 차이 누락",
+      "공중API 등 부자연스러운 번역",
+      "마지막 미지원 버전 도달 후 제거라는 불명확한 기간 설명"
+    ]
+  },
+  "decision": "표현 형태의 구조화는 가능하나 내용 보존 개선은 불충분. 운영 기본 미적용.",
+  "validation": {
+    "tests": 243,
+    "passed": 235,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0,
+    "bootJar": "success"
+  },
+  "next": "서로 다른 양태와 조건이 한 항목에 합쳐질 때 생기는 누락을 방지하는 생성 방식 필요. 이전 행동별/조항별 연구가 같은 문제를 보였으므로 반복 지시보다 실제 source-to-explanation 연결을 대조할 것."
+}

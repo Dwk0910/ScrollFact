@@ -1,0 +1,212 @@
+{
+  "rubricId": "python-policy-relationships-v1",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "question": "런타임 경고 필요/컴파일러 경고 충분성 질문",
+    "history": "3.3/3.7 이력 및3.10/최소두릴리스 질문",
+    "options": "선택적 경고 및 안전시 즉시제거/한릴리스 경고 선택지",
+    "response": "컴파일러 충분성·조건부 동의·불가시 생략 반대",
+    "bestEffort": "최선의 노력이며 엄격한 의무 아님",
+    "reason": "경고 비강제 입장과 임의코드/호환성/segfault 이유 연결",
+    "conditions": "매크로불가 강한권장/안전하지않을때 문서대안의 조건 및 비배타성",
+    "attribution": "인용 발언을 작성자의 별도 주장으로 만들지 않음"
+  },
+  "reviews": [
+    {
+      "label": "r2-b243-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b230-python.json",
+      "outputFile": "r2-b243-base-positions.json",
+      "inputSha256": "1df24bcea7d2137932c5b7b568b11b5423b45905b8bd83a6212295cf4fe2fa3d",
+      "outputSha256": "6576fcd967444f5e46d047d73b400c840d4dbfe87c7af55ddc27b87f52b84515",
+      "criteria": [
+        {
+          "id": "question",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "질문 유지"
+        },
+        {
+          "id": "history",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "버전과 최소두릴리스 수량 누락"
+        },
+        {
+          "id": "options",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "안전조건과 두 선택지 유지"
+        },
+        {
+          "id": "response",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-23"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-23"
+          ],
+          "note": "경고 가능시 동의/불가시 생략반대 유지"
+        },
+        {
+          "id": "bestEffort",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "best effort/비의무 유지"
+        },
+        {
+          "id": "reason",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "명시적 reason에서 경고 강제 곤란의 근거 연결"
+        },
+        {
+          "id": "conditions",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "qualification에서 안전하지 않은 상황에 한해라고 if를only-if로 강화"
+        },
+        {
+          "id": "attribution",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-23"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-23"
+          ],
+          "note": "인용을 독립 본인 주장으로 출력하지 않음"
+        }
+      ]
+    },
+    {
+      "label": "r2-b243-coverage",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b230-python.json",
+      "outputFile": "r2-b243-coverage-positions.json",
+      "inputSha256": "1df24bcea7d2137932c5b7b568b11b5423b45905b8bd83a6212295cf4fe2fa3d",
+      "outputSha256": "c53461eb7b980544e24b552738045d9692ab3013bc7aa62e9a1989147501b7be",
+      "criteria": [
+        {
+          "id": "question",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "질문 유지"
+        },
+        {
+          "id": "history",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "버전3개 및 최소두릴리스 질문 복원"
+        },
+        {
+          "id": "options",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-22"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-22"
+          ],
+          "note": "안전조건과 두 선택지 유지"
+        },
+        {
+          "id": "response",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-23"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-23"
+          ],
+          "note": "조건부동의/불가시생략반대 유지"
+        },
+        {
+          "id": "bestEffort",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "best effort/비의무 유지"
+        },
+        {
+          "id": "reason",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "호환성 위험은 별도 explanation으로 분리되고 best-effort 입장 reason은 빈값; 게이지에서 이유를 연결해 읽기 어려움"
+        },
+        {
+          "id": "conditions",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "comment-25"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-25"
+          ],
+          "note": "qualification의 경우에 한함으로 조건 강화 및 합쳐진 입장의 범위 불명료"
+        },
+        {
+          "id": "attribution",
+          "verdict": "preserved",
+          "sourceIds": [
+            "comment-23"
+          ],
+          "outputPointers": [
+            "/commentPositions/comment-23"
+          ],
+          "note": "quoted_only로 인용 역할 구별"
+        }
+      ]
+    }
+  ]
+}

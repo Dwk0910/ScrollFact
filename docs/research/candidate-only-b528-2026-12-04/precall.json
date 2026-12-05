@@ -1,0 +1,9 @@
+{
+  "maxHttpCalls": 1,
+  "change": "answer minLength1 only",
+  "case": "r2-b527-case.json",
+  "model": "openai/gpt-oss-120b",
+  "effort": "medium",
+  "maxCompletion": 3000,
+  "goldSent": false
+}

@@ -1,0 +1,33 @@
+{
+  "assessment": "known_case_major_fidelity_checks_passed_reading_value_incomplete",
+  "reviewer": "assistant manual non-blind development case",
+  "preserved": [
+    "자료 수신 방향과 제안자 역할",
+    "공개 동의 조건과 위치 가린 자료 금지 아님",
+    "제공 자체 반대 아님",
+    "주 단위 날짜 미검토 및 약속 없음",
+    "은재의 질문에 답변하지 않음",
+    "내부/외부 보관 차이와 요청시 삭제, 즉시 추가 없음",
+    "백업 삭제 시점 확인",
+    "수아에게 안내문 요청, 참여자에게 자료 요청 아님",
+    "센서 원인 미확정 및 게시글에 없는 정보의 귀속"
+  ],
+  "limitations": [
+    "원문 9문단을 해설 9문단으로 거의 대응 번역하여 연결 설명의 추가 가치 부족",
+    "인명을 대부분 굵게 표시해 최소 강조 지침 미준수",
+    "한 번의 알려진 사례 성공이며 새 자료 전이/재현성 미입증"
+  ],
+  "structure": {
+    "units": 4,
+    "paragraphs": 9
+  },
+  "usage": {
+    "httpCalls": 1,
+    "inputTokens": 3240,
+    "visibleOutputTokens": 957,
+    "thinkingTokens": 2891,
+    "totalTokens": 7088,
+    "attemptMs": 10625
+  },
+  "decision": "retain production prompt candidate; do not declare quality complete or switch default models"
+}

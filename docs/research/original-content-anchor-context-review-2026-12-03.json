@@ -1,0 +1,41 @@
+{
+  "scope": "Stage1 original-source context links only. No external verification, user notices, UI changes or measured misunderstanding reduction.",
+  "implementation": "Research-only context-anchors contract requires exactly one decision for every input passage; empty related allowed. Unknown, missing, duplicate anchors, self links and duplicate targets rejected. Exact original passages restored by server. Completeness of decisions does not certify completeness of semantic review.",
+  "B127": {
+    "pepBaseline": "3 links:21→29,32→24,4→19. Finds provisional exclusion and SC exception, not a complete explanation of all qualifiers.",
+    "pepAnchorRuns": [
+      "1 link:21→29",
+      "0 links despite42 anchor decisions"
+    ],
+    "unrelated": "0 links",
+    "mixed": "p1→p4 condition and p4→p1 scope. Current winter hospital exception retained; other course, unanswered moving question and prior-year policy excluded. Reverse link may be useful navigation but is not a second distinct insight.",
+    "decision": "Full anchor coverage alone did not improve semantic recall in these runs."
+  },
+  "B128": {
+    "pep": "33 links. Minimum/preferred period, soft/hard distinctions and policy exceptions appear as pairs. Provisional exclusion is19→4 and SC exception24→21: discovery as unordered pairs does not mean correct display at the general-rule anchor. Many list expansion and procedural links.23→24 and35→23 labelled attribution though not speaker attribution; latter repeats warning consultation rule.",
+    "unrelated": "0 links",
+    "mixed": "Same current-rule exception pair both directions; no foreign scope imported.",
+    "decision": "Candidate retrieval can expose additional relations, but no selection/notice pipeline implemented and33 links must not all become user warnings."
+  },
+  "B129": {
+    "source": "Existing Firefox146 fixture, newly used for context-link task, not unseen project source.",
+    "baseline": "3 links:3→4 rollout time,3→13 translation trigger,6→11 local processing scope. Missed first-download prerequisite section10.",
+    "candidate": "All26 anchor decisions empty. No scope contamination observed because there are no links; not evidence of successful reasoning.",
+    "decision": "PEP improvement failed to generalize. Do not promote broad retrieval prompt. Next compare bounded subsets of anchor IDs while retaining complete source context; assess missing conditions and extraneous links together."
+  },
+  "validation": {
+    "tasks": 10,
+    "httpCalls": 10,
+    "statuses": {
+      "relations_validated": 10
+    },
+    "regression": {
+      "tests": 274,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8
+    },
+    "bootJar": "success"
+  },
+  "limits": "Single baseline per source, two narrow-anchor PEP runs, one broad-candidate run per source. Not a semantic accuracy rate, controlled latency benchmark or service readiness proof."
+}

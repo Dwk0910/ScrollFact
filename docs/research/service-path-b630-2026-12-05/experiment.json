@@ -1,0 +1,77 @@
+{
+  "experiment": "B630",
+  "decision": "reader 계약의 원문/해설/발언 단위 분리 우선",
+  "run": {
+    "label": "r2-b630-production-reader",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796449137688,
+    "contract": "production-reader",
+    "caseSha256": "7adb3fb49fba929f42ecea62a7a64273ad18e6d13bb91a737b556dca11886382",
+    "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+    "sourceCount": 17,
+    "sourceCharacters": 761,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 125000,
+    "maximumHttpCalls": 2,
+    "requestImplementation": "GeminiReader",
+    "usage": {
+      "promptTokenCount": 3981,
+      "outputIncludingThoughts": 2745
+    },
+    "status": "reader_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 10589,
+        "inputTokens": 3981,
+        "outputTokens": 2745,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796449148998,
+    "requestId": "5d94ed9d-a1b4-4aea-9349-c52eaa211117",
+    "elapsedMs": 11310
+  },
+  "observations": {
+    "blocks": 17,
+    "narrativeComparisonUnits": 5,
+    "perspectiveEntries": [
+      3,
+      3
+    ],
+    "meaningPreserved": [
+      "120→72, 집계 시간과 우천 차이",
+      "우천 원인 후보와 월~목 감소라는 반대 근거",
+      "방문자 수 미집계/대기 비율 미상",
+      "수빈 해석과 도윤 정정",
+      "AND 확대 검토 조건/설문 후 결정",
+      "조건부 2주 연장 비반대와 영구 시행 비동의"
+    ],
+    "qualityFailures": [
+      "17개 조각 각각에 제목과 거의 원문과 같은 해설: 해설 의미 단위 묶음 없음",
+      "section-5의 비가 없는 요일 대기 인원 감소라는 보고를 주관적 의견으로 설명: 발언자 귀속과 사실/가치 성격 혼동",
+      "같은 도윤의 발언이 관점 entries 3개, 수빈 3개로 분산: 사람 수/독립 의견 수로 사용할 수 없음",
+      "section-15는 그 수라는 지시어가 남아 단독 선택시 조사 대상이 불명확"
+    ]
+  },
+  "limits": [
+    "합성 동일 원문 1회, 일반 오류율 아님",
+    "B624와 지침/스키마/설정이 다르므로 모델 추론 수준만의 효과가 아님",
+    "본문은 인간 댓글 수집 데이터가 아니므로 실제 댓글 집계 버그를 입증하지 않음",
+    "기존 UI가 실제로 사람 수로 표시하는지는 이번에 검사하지 않음"
+  ],
+  "nextImplementationRequirements": [
+    "기존 DOM passage ID는 보존하되 읽기 단위를 별도 구조로 반환",
+    "본문 해설을 바꾸면서 댓글/이미지/확인 상태를 소실시키지 않을 것",
+    "발언 귀속과 사실/가치 분류를 분리하고 동일 발언 조각을 여러 독립 의견으로 세지 않을 것",
+    "같은 사례 통과를 위한 지침 재호출보다 해당 계약의 통합 회귀를 우선"
+  ],
+  "productionChanged": false
+}

@@ -1,0 +1,17 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 1,
+  "allowedModels": [
+    "openai/gpt-oss-120b"
+  ],
+  "tasks": [
+    {
+      "label": "groq-b522-relation-controls",
+      "model": "openai/gpt-oss-120b",
+      "contract": "source-fidelity-refs",
+      "case": "r2-b522-input.json",
+      "request": "r2-b522-request.json",
+      "reasoningEffort": "medium"
+    }
+  ]
+}

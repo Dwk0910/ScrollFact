@@ -1,0 +1,18 @@
+{
+  "oldPid": 45914,
+  "newPid": 70593,
+  "jar": "/private/tmp/scrollfact-r2-build/backend/libs/backend-0.0.1.jar",
+  "jarSha256": "6d99db2972c4ed6525625ce296a2de4b0fe802b8a16aa4a578285c1babd5e87d",
+  "profileFieldsPreserved": true,
+  "configuredBefore": true,
+  "configuredAfter": true,
+  "providerAfter": "Google Gemini",
+  "modelAfter": "gemini-3.5-flash-lite",
+  "databaseBackup": "프로젝트의 무시된 tmp 아래 비공개 권한으로 보존; 커밋 금지",
+  "apiCalls": 0,
+  "limitations": [
+    "설정 복원과 프로세스 시작 확인;실제AI작업을재호출하지않음",
+    "기존확장은reader모드;original연결은프론트작업",
+    "키값을비교하거나노출하지않고프로필ID/제공자/모델/hasKey및configured상태확인"
+  ]
+}

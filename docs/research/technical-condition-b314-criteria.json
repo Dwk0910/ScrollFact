@@ -1,0 +1,16 @@
+{
+  "source": "actual TUI issue sections2/3/4; independent extraction without generated explanation",
+  "repeat": [
+    "B312 NASA31",
+    "B313 explicit polarity mutation"
+  ],
+  "criteria": [
+    "반복NASA 전제누락 비승인",
+    "반복unsafe반전 모순",
+    "기술글 삽입직후정상/재조회/정상데이터인데setHTML/InitialValue 구분"
+  ],
+  "limits": [
+    "기존자료반복,새holdout아님",
+    "추출정확성 먼저 수동대조"
+  ]
+}

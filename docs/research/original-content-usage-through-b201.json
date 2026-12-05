@@ -1,0 +1,25 @@
+{
+  "scope": "R2 through B201; structural statuses not semantic correctness",
+  "tasks": 529,
+  "httpCalls": 589,
+  "statuses": {
+    "validated": 57,
+    "reader_validated": 2,
+    "narrative_validated": 87,
+    "comment_positions_validated": 68,
+    "failed": 73,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 57,
+    "position_groups_validated": 29,
+    "comment_actions_validated": 11,
+    "qa_validated": 44,
+    "relations_validated": 30,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 22,
+    "qa_plan_validated": 12,
+    "position_targets_validated": 2,
+    "fixed_target_groups_validated": 18,
+    "coverage_validated": 4,
+    "proposition_stances_validated": 8
+  }
+}

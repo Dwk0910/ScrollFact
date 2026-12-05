@@ -1,0 +1,182 @@
+{
+  "experiment": "R2-B338",
+  "taskScope": "Full original and production draft review; no hand-selected fault locations supplied; existing mechanical literal hints enabled",
+  "requestBytesIdenticalAcrossModels": true,
+  "tasks": [
+    {
+      "label": "r2-b338-review-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "d98c2a695c01516e13b6fbe30c666e134572ba3aa5a75599dd9366d1d49b5f18",
+      "promptSha256": "67a29d9cb104936964e53706140251dd8337bd53b00e6e879169146e3cdfa901",
+      "requestSha256": "df347739ca3546e9fcff6e984c627e1ffdb12b220397d00cb0ea9228b37c87de",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796343042328,
+      "finishedAt": 1796343059405,
+      "elapsedMs": 17077,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b338-review-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "d98c2a695c01516e13b6fbe30c666e134572ba3aa5a75599dd9366d1d49b5f18",
+      "promptSha256": "67a29d9cb104936964e53706140251dd8337bd53b00e6e879169146e3cdfa901",
+      "requestSha256": "df347739ca3546e9fcff6e984c627e1ffdb12b220397d00cb0ea9228b37c87de",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "EDIT_OLD_TEXT_MISSING",
+      "location": "/edits/1/oldText",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796343075447,
+      "finishedAt": 1796343117616,
+      "elapsedMs": 42169,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b338-review-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16569,
+      "inputTokens": 4038,
+      "outputTokens": 502,
+      "thinkingTokens": 6648,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b338-review-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 21589,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b338-review-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 19927,
+      "inputTokens": 4038,
+      "outputTokens": 607,
+      "thinkingTokens": 8175,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "records": [
+    {
+      "label": "r2-b338-review-31",
+      "edits": [
+        {
+          "issue": "온도 표기법 오류를 수정하고, 예상 온도 정보 누락을 보완함.",
+          "newText": "코로나의 화씨 100만 도가 넘는 열기로부터 보호받기 위해 탄소 폼 방패를 사용하는데요. 이 방패는 철을 녹일 만큼 뜨거운 화씨 2,600도까지 견딜 수 있도록 설계되었으며, 이번 비행에서는 화씨 1,800도까지 가열될 것으로 예상되지만 뒤쪽의 장비들은 실온 상태로 유지해 줘요.",
+          "oldText": "코로나의 100만 화씨가 넘는 열기로부터 보호받기 위해 탄소 폼 방패를 사용하는데요. 이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어, 뒤쪽의 장비들을 실온 상태로 유지해 줘요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "The shield was designed to reach temperatures of 2,600 degrees Fahrenheit — hot enough to melt steel — while keeping the instruments behind it shaded at a comfortable room temperature. In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit."
+        },
+        {
+          "issue": "'zig-zag'을 '구불구불한'으로 오역하여 의미를 왜곡함.",
+          "newText": "태양풍의 지그재그 모양 구조인 스위치백의 기원을 태양 표면인 광구에서 찾아냈죠.",
+          "oldText": "태양풍의 구불구불한 구조인 스위치백의 기원을 태양 표면인 광구에서 찾아냈죠.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-14",
+          "sourceQuote": "Parker Solar Probe also pinpointed the origin of important zig-zag-shaped structures in the solar wind, called switchbacks"
+        }
+      ]
+    },
+    {
+      "label": "r2-b338-review-35",
+      "edits": [
+        {
+          "issue": "인류 최초의 별 탐사 임무라는 단일 임무 안의 역사적인 순간을 여러 개의 역사적인 임무 중 하나로 잘못 변경했다.",
+          "newText": "이번 비행은 인류 최초의 별 탐사 임무에 있어 역사적인 순간이에요.",
+          "oldText": "이번 비행은 인류 최초로 별에 다가가는 역사적인 임무 중 하나예요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-4",
+          "sourceQuote": "Flying this close to the Sun is a historic moment in humanity’s first mission to a star."
+        },
+        {
+          "issue": "코로나 속에서 방패가 1,800도 화씨까지 가열될 것으로 예상된다는 구체적 설명이 누락되었다.",
+          "newText": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견디도록 설계되었으며, 뜨겁지만 밀도가 낮은 코로나 속에서는 1,800도 화씨까지 가열될 것으로 예상되는 한편, 뒤쪽의 장비들을 실온 상태로 유지해 줘요.",
+          "oldText": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견디도록 설계되어, 뒤쪽의 장비들을 실온 상태로 유지해 줘요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit."
+        },
+        {
+          "issue": "이번 접근이 더 가까운 곳에서의 가속 원리를 이해하기 위한 자료를 제공한다는 목적이 누락되었다.",
+          "newText": "또한 아담 사보(Adam Szabo) 연구원은 이제 태양풍과 그 가속 원리를 이해하게 되었으며, 이번 접근으로 더 가까운 곳에서 어떻게 가속되는지 이해할 수 있는 더 많은 자료를 얻을 것이라고 설명했어요.",
+          "oldText": "또한 아담 사보(Adam Szabo) 연구원은 이제 태양풍과 그 가속 원리를 이해하게 되었으며, 이번 접근으로 더 많은 자료를 얻을 것이라고 설명했어요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-16",
+          "sourceQuote": "This close approach will give us more data to understand how it’s accelerated closer in."
+        }
+      ]
+    }
+  ],
+  "changedParagraphs31": [
+    {
+      "unitId": "reading-unit-3",
+      "paragraphIndex": 0
+    },
+    {
+      "unitId": "reading-unit-4",
+      "paragraphIndex": 0
+    }
+  ],
+  "unchangedParagraphCount31": 3,
+  "semanticCompletenessCertified": false,
+  "findings": [
+    "3.1 restores expected1800F while preserving design2600F/currentcorona1millionF/instrumentroomtemperature. Low-density qualifier still absent.",
+    "3.1 makes zigzag terminology more precise; it is not counted as finding an additional major content omission.",
+    "Both leave3monthorbit/remainingprimarymission and data-transmission-location conditions uncorrected.",
+    "3.5 finds the first-mission-vs-one-of-many ambiguity and the expectedtemperature/lowdensity omission, but oldText changes 견딜 수 있도록 into 견디도록. Exact validator rejects entire edit set.",
+    "HTTP success is not edit application success. No fuzzy replacement performed.",
+    "Mechanical hints flag3.8asversion_like although it is a distance number; hints are not semantic verdicts."
+  ],
+  "decision": "Introduce research-only sentence target IDs to avoid retyping oldText; preserve existing ownership/source/ambiguity validation. Do not deploy review as a completeness guarantee.",
+  "hashes": {
+    "r2-b338-case.json": "d98c2a695c01516e13b6fbe30c666e134572ba3aa5a75599dd9366d1d49b5f18",
+    "r2-b338-review-31-request.json": "df347739ca3546e9fcff6e984c627e1ffdb12b220397d00cb0ea9228b37c87de",
+    "r2-b338-review-35-request.json": "df347739ca3546e9fcff6e984c627e1ffdb12b220397d00cb0ea9228b37c87de",
+    "r2-b338-review-31-edited-draft.json": "61774b778af33054a17181fa32c07c61cbe073e8d93d553a4de53921c625f4e6"
+  }
+}

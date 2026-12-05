@@ -1,0 +1,5 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b400-perspectives-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,2489,1301,300,,PROTOCOL_RECEIVED
+r2-b400-perspectives-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,2092,1472,135,,PROTOCOL_RECEIVED
+r2-b400-perspectives-36,gemini-3.6-flash,gemini-3.6-flash,1,200,45823,1301,208,1369,PROTOCOL_RECEIVED
+r2-b400-perspectives-36,gemini-3.6-flash,gemini-3.6-flash,2,200,34326,1441,68,1040,PROTOCOL_RECEIVED

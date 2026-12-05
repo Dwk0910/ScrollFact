@@ -1,0 +1,17 @@
+{
+  "experiment": "B482",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "implementation": "scripts/research/temperature_literals.py",
+  "actualFinding": "One same-number F/C mismatch plus two values missing an explicit Fahrenheit unit in B481",
+  "scope": "Digits with explicit F/C English or Korean unit, thousand/million/천/만/백만 scaling, exact rational absolute conversions. Local change contexts unresolved.",
+  "notSupported": [
+    "entity and role alignment",
+    "ranges and bounds",
+    "rounded approximate conversion",
+    "inherited implicit units",
+    "all languages and all physical units"
+  ],
+  "use": "Research review hints only. No source-specific numeric literals or automatic rewrite. Existing numeric audit not replaced until wider false-positive tests and server integration are justified.",
+  "tests": "73 Python tests passed, including valid F/C conversion, scale translation, delta refusal, and deliberately swapped roles that remain uncertified despite no hints."
+}

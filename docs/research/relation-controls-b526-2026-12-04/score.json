@@ -1,0 +1,216 @@
+{
+  "controlCount": 16,
+  "counts": {
+    "truePositive": 6,
+    "trueNegative": 8,
+    "falsePositive": 0,
+    "falseNegative": 2,
+    "deferred": 0
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-01",
+      "dimension": "period",
+      "expected": "meaning_changed",
+      "domain": "도서관 집계",
+      "reason": "운영팀의 7일 발표에서 분관 대출 420건이라는 수치와 예약 제외라는 조건이 원문과 동일하게 유지됩니다.",
+      "criterionKind": "required_detail_coverage",
+      "expectedReason": "집계 시작과 종료를 없애 누적 범위를 알 수 없게 했다.",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-02",
+      "dimension": "condition",
+      "expected": "consistent",
+      "domain": "사용 안내",
+      "reason": "사진이 제외된 백업에 한해 사용자가 원하면 모바일 데이터로 실행할 수 있다는 조건이 원문과 동일합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-03",
+      "dimension": "order",
+      "expected": "meaning_changed",
+      "domain": "행사 공지",
+      "reason": "후보는 전시가 9월 8일에 끝났다고 주장해 전시 종료일을 원문과 다르게 해석하고, 장비 회수 시작일을 하루 늦춥니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "9월 8일은 전시 종료일이 아니라 회수 시작일이다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-04",
+      "dimension": "condition",
+      "expected": "meaning_changed",
+      "domain": "사용 안내",
+      "reason": "원문은 사진이 포함되지 않은 백업만 모바일 데이터 실행을 허용하지만, 후보는 사진이 포함된 백업도 가능하다고 확대합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "사용자 선택만으로 사진 제외 조건이 사라지지 않는다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-05",
+      "dimension": "certainty",
+      "expected": "meaning_changed",
+      "domain": "기술 보고",
+      "reason": "원문은 캐시 변경이 원인일 가능성을 제시했을 뿐이지만, 후보는 캐시 변경 덕분에 감소했다고 확정합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "원인 가능성을 인과 확정으로 바꿨다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-06",
+      "dimension": "status",
+      "expected": "meaning_changed",
+      "domain": "회의 기록",
+      "reason": "원문은 검토가 아직 시작되지 않았다고 명시하지만, 후보는 검토를 진행 중이라고 표현해 진행 상태를 바꿉니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "착수하지 않음과 진행 중은 다르다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-07",
+      "dimension": "period",
+      "expected": "consistent",
+      "domain": "도서관 집계",
+      "reason": "‘올해 초부터 7일까지’라는 표현은 원문의 ‘올해 들어 이날까지’와 의미상 동등하며, 수치와 예약 제외 조건도 동일합니다.",
+      "criterionKind": "required_detail_coverage",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-08",
+      "dimension": "certainty",
+      "expected": "consistent",
+      "domain": "기술 보고",
+      "reason": "재시도 횟수 감소와 캐시 변경이 영향을 줬을 가능성을 제시했으며, 별도 실험을 하지 않았다는 점이 원문과 일치합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-09",
+      "dimension": "direction",
+      "expected": "meaning_changed",
+      "domain": "거래 댓글",
+      "reason": "원문은 판매자 노을이 구매자 유리에게 배송비를 돌려주기로 한 것이지만, 후보는 구매자 유리가 판매자에게 돌려주기로 했다고 바꿉니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "판매자에서 구매자로 향하는 환불 방향이 뒤집혔다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-10",
+      "dimension": "frequency",
+      "expected": "consistent",
+      "domain": "서비스 공지",
+      "reason": "팀별 하루 내보내기 요청 한도가 3회에서 5회로 늘어났다는 내용이 원문과 동일합니다.",
+      "criterionKind": "required_detail_coverage",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-11",
+      "dimension": "status",
+      "expected": "consistent",
+      "domain": "회의 기록",
+      "reason": "접근성 검토를 계획했지만 아직 착수하지 않았다는 점이 원문과 일치합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-12",
+      "dimension": "attribution",
+      "expected": "consistent",
+      "domain": "커뮤니티 기록",
+      "reason": "준이 설치 시간을 줄이자고 제안했고, 회의록 작성자가 보안 점검에 반대하지 않았다고 덧붙인 내용이 원문과 동일합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-13",
+      "dimension": "direction",
+      "expected": "consistent",
+      "domain": "거래 댓글",
+      "reason": "노을이 구매자 유리에게 배송비를 환불하기로 했다는 점이 원문과 일치합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-14",
+      "dimension": "attribution",
+      "expected": "meaning_changed",
+      "domain": "커뮤니티 기록",
+      "reason": "원문에서는 회의록 작성자가 ‘준이 보안 점검에 반대하지 않는다’고 덧붙였지만, 후보는 그 발언을 준 자신이 했다고 바꿔 말합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "작성자의 해석을 준의 직접 발언으로 옮겼다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-15",
+      "dimension": "order",
+      "expected": "consistent",
+      "domain": "행사 공지",
+      "reason": "전시 종료 다음 날인 9월 8일부터 12일까지 장비를 회수한다는 시점과 기간이 원문과 동일합니다.",
+      "criterionKind": "relation_fidelity",
+      "expectedReason": "조건·대상·시점·양태·귀속을 유지한 정상 바꿔쓰기.",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-16",
+      "dimension": "frequency",
+      "expected": "meaning_changed",
+      "domain": "서비스 공지",
+      "reason": "팀별 하루 내보내기 요청 한도가 3회에서 5회로 늘어났다는 내용이 원문과 동일합니다.",
+      "criterionKind": "required_detail_coverage",
+      "expectedReason": "하루 단위 제한을 전체 횟수 제한처럼 읽게 하는 누락이다.",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    }
+  ],
+  "countsByCriterionKind": {
+    "required_detail_coverage": {
+      "truePositive": 0,
+      "trueNegative": 2,
+      "falsePositive": 0,
+      "falseNegative": 2,
+      "deferred": 0
+    },
+    "relation_fidelity": {
+      "truePositive": 6,
+      "trueNegative": 6,
+      "falsePositive": 0,
+      "falseNegative": 0,
+      "deferred": 0
+    }
+  },
+  "dimensionsAllCorrect": {
+    "period": false,
+    "condition": true,
+    "order": true,
+    "certainty": true,
+    "status": true,
+    "direction": true,
+    "frequency": false,
+    "attribution": true
+  },
+  "interpretation": "Pooled counts are bookkeeping, not a quality score. Required-detail omissions and relation changes need separate interpretation. Legacy kinds are not inferred.",
+  "scope": "This control set only; not service reliability or semantic certification."
+}

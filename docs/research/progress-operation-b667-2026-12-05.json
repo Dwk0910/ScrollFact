@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "change": "WorkProgress.operation retains original body/sources/opinions operation during provider events",
+  "backend": {
+    "tests": 533,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "apiContract": "15 routes / 6 examples / strict TypeScript passed",
+  "clientTests": 12,
+  "aiCalls": 0,
+  "runtimeUpdated": false,
+  "runningJarPreserved": true,
+  "uiUpdated": false,
+  "limitations": [
+    "프론트에서 operation을 표시하도록 연결 필요",
+    "실행 서버는 아직 B663 빌드"
+  ]
+}

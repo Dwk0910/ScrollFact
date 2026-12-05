@@ -1,0 +1,7 @@
+﻿label,status,elapsedMs,httpCalls,reason,location,manualFinding
+r2-b295-discussion-22,failed,10961,1,QUESTION_OUTSIDE_FOCUS,/questions/2,첫 두 질문은 버전 이력/최소 두 릴리스/안전 시 즉시 또는 한 릴리스 선택을 복원. q3/q4는 참고 발언 독립 내용으로 초점 위반. 전체 결과 거절.
+r2-b295-discussion-23,failed,10167,1,QUESTION_OUTSIDE_FOCUS,/questions/1,q1은 입장을 정확히 담으나 영어이며 q2/q3가 참고 발언 독립 내용. 전체 결과 거절.
+r2-b295-discussion-25,qa_plan_validated,8251,1,,,영어 출력. best-effort와 위험/unsafe 대안은 유지하나 매크로 불가 시 runtime strongly preferred 누락. q1 technically difficult로 안전 우려보다 넓게 정리.
+r2-b296-discussion-22,failed,8860,1,QUESTION_OUTSIDE_FOCUS,/questions/2,영어 출력. 버전/선택 대안 복원하나 q3/q4가 다른 발언 독립 내용. 범위 위반 거절.
+r2-b296-discussion-23,qa_plan_validated,5351,1,,,한국어 두 질문. 컴파일러 경고 충분/불가능 시 런타임 경고 생략 반대 조건 보존.
+r2-b296-discussion-25,qa_plan_validated,5021,1,,,한국어. q1이 runtime best effort를 compiler best effort로 바꿈. macro 불가/unsafe 대안/기술 위험은 보존하나 핵심 대상 변경으로 품질 실패.

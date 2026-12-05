@@ -1,0 +1,69 @@
+{
+  "edits": [
+    {
+      "issue": "날짜 및 기관 표현 과다",
+      "paragraphId": "reading-unit-1-paragraph-1",
+      "replacements": [
+        {
+          "startToken": 0,
+          "endToken": 23,
+          "text": "당국은 2월까지 자사주 주문 한도를 완화해 기업이 자사주를 더 쉽게 매수할 수 있게 했고, 이 흐름은 앞으로도 계속될 것으로 예상됩니다."
+        }
+      ],
+      "sourceId": "section-1",
+      "sourceQuote": "기타법인, '역대최대' 80조원 순매수 삼성전자 1월 주주환원책 발표 앞둬 당국, 2월까지 자사주 주문 한도 완화",
+      "targetId": "reading-unit-1-paragraph-1:sentence-2"
+    },
+    {
+      "issue": "날짜·범위 표현 부정확",
+      "paragraphId": "reading-unit-2-paragraph-1",
+      "replacements": [
+        {
+          "startToken": 0,
+          "endToken": 11,
+          "text": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인은 유가증권시장에서 79조 7,470억원의 주식을 순매수했다."
+        }
+      ],
+      "sourceId": "section-4",
+      "sourceQuote": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인은 유가증권시장에서 79조7,470억원의 주식을 순매수했다.",
+      "targetId": "reading-unit-2-paragraph-1:sentence-1"
+    },
+    {
+      "issue": "날짜·구문 불일치",
+      "paragraphId": "reading-unit-4-paragraph-1",
+      "replacements": [
+        {
+          "startToken": 0,
+          "endToken": 18,
+          "text": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다."
+        }
+      ],
+      "sourceId": "section-11",
+      "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다.",
+      "targetId": "reading-unit-4-paragraph-1:sentence-1"
+    }
+  ],
+  "hintReviews": {
+    "date-scope-1": {
+      "reason": "해설의 구체적 날짜가 연결 원문에 있는지 확인한다. 다른 단위의 날짜로 이 단위의 설명을 구체화하지 않는다. 표면 후보이며 수정 필요 여부는 원문과 대조한다.",
+      "status": "repaired",
+      "targetIds": [
+        "reading-unit-1-paragraph-1:sentence-2"
+      ]
+    },
+    "date-scope-2": {
+      "reason": "해설의 연도와 집계 시작·종료가 이 원문에 명시되어 있는지 확인한다. 다른 사건의 날짜를 가져오지 않는다.",
+      "status": "repaired",
+      "targetIds": [
+        "reading-unit-2-paragraph-1:sentence-1"
+      ]
+    },
+    "event-order": {
+      "reason": "원문에서 날짜가 어떤 사건에 붙는지, 그 사건의 전후와 집계 기간을 해설과 대조한다. 날짜가 등장한다는 것만으로 일치한다고 보지 않는다.",
+      "status": "repaired",
+      "targetIds": [
+        "reading-unit-4-paragraph-1:sentence-1"
+      ]
+    }
+  }
+}

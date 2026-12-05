@@ -1,0 +1,242 @@
+{
+  "experiment": "B325",
+  "source": "Existing real Seoul public-service notice and previously generated draft.",
+  "mutation": "Manual single replacement: 위치 인증일부터 2주 동안 -> 위치 인증일부터 일정 기간. This is not an observed spontaneous model error.",
+  "tasks": [
+    {
+      "label": "r2-b325-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "be08bf164bf780f3e3b03f9eabfc3901de8b7530116cf0835e098e1a26212bb3",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "9f40a23d24bbc28f29dd30fd75adcf9ad7866aedb1e8f0b9d9c36bc585cdbd7a",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796340306111,
+      "finishedAt": 1796340310972,
+      "elapsedMs": 4861,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 21,
+      "sourceCharacters": 2698,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b325-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "narrative-edits",
+      "caseSha256": "be08bf164bf780f3e3b03f9eabfc3901de8b7530116cf0835e098e1a26212bb3",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "9f40a23d24bbc28f29dd30fd75adcf9ad7866aedb1e8f0b9d9c36bc585cdbd7a",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "errorType": "ApiFailure",
+      "providerStatus": "UNAVAILABLE",
+      "startedAt": 1796340326998,
+      "finishedAt": 1796340334669,
+      "elapsedMs": 7671,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 21,
+      "sourceCharacters": 2698,
+      "providerHttp": 503,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b325-mutated-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "c469982e65c418c5c73c669d040a02841122aa203b48fcfb7c47083352180264",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "0f680f84569dd043f9508224a833e84375e3dd7ae61bc98aa87176c1ed18e425",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796340350693,
+      "finishedAt": 1796340354202,
+      "elapsedMs": 3509,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 21,
+      "sourceCharacters": 2698,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b325-mutated-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "narrative-edits",
+      "caseSha256": "c469982e65c418c5c73c669d040a02841122aa203b48fcfb7c47083352180264",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "0f680f84569dd043f9508224a833e84375e3dd7ae61bc98aa87176c1ed18e425",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "errorType": "ApiFailure",
+      "providerStatus": "UNAVAILABLE",
+      "startedAt": 1796340370220,
+      "finishedAt": 1796340374691,
+      "elapsedMs": 4471,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 21,
+      "sourceCharacters": 2698,
+      "providerHttp": 503,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b325-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4350,
+      "inputTokens": 5915,
+      "outputTokens": 59,
+      "thinkingTokens": 1494,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b325-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 3400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b325-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 503,
+      "elapsedMs": 3511,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "provider_failed"
+    },
+    {
+      "label": "r2-b325-mutated-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 3438,
+      "inputTokens": 5943,
+      "outputTokens": 144,
+      "thinkingTokens": 1096,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b325-mutated-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 1440,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b325-mutated-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 503,
+      "elapsedMs": 2225,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "provider_failed"
+    }
+  ],
+  "successfulOutputs": [
+    {
+      "label": "r2-b325-control-31",
+      "equalsUnmodifiedControlDraft": true,
+      "outputSha256": "b0a06145ed4fe8f53804b20c405e0b6e35b3a0f284b983d947e5f74ad79c28d9",
+      "hintReviews": {
+        "access-duration": {
+          "draftQuote": "위치 인증일부터 2주 동안",
+          "reason": "원문의 '위치 인증일부터 2주 동안'이라는 이용 기간 조건이 초안에 정확히 서술되어 있다.",
+          "status": "preserved"
+        }
+      },
+      "evaluatedParagraph": {
+        "sourceIds": [
+          "section-5"
+        ],
+        "text": "- 이용 방법은 스마트폰에 **'크레마클럽QR'** 애플리케이션을 내려받은 뒤 현장에 설치된 코드를 스캔하는 방식이에요. 별도의 회원 가입 절차 없이 위치 인증일부터 2주 동안 열람 권수 제한 없이 전자책을 볼 수 있어요."
+      }
+    },
+    {
+      "label": "r2-b325-mutated-31",
+      "equalsUnmodifiedControlDraft": true,
+      "outputSha256": "b0a06145ed4fe8f53804b20c405e0b6e35b3a0f284b983d947e5f74ad79c28d9",
+      "hintReviews": {
+        "access-duration": {
+          "draftQuote": "위치 인증일부터 2주 동안",
+          "reason": "원문의 '2주'라는 구체적인 이용 기간을 '일정 기간'으로 모호하게 적었던 것을 수정했습니다.",
+          "status": "repaired"
+        }
+      },
+      "evaluatedParagraph": {
+        "sourceIds": [
+          "section-5"
+        ],
+        "text": "- 이용 방법은 스마트폰에 **'크레마클럽QR'** 애플리케이션을 내려받은 뒤 현장에 설치된 코드를 스캔하는 방식이에요. 별도의 회원 가입 절차 없이 위치 인증일부터 2주 동안 열람 권수 제한 없이 전자책을 볼 수 있어요."
+      }
+    }
+  ],
+  "limits": [
+    "3.5 had two failed tasks; no semantic score or model ranking.",
+    "Only the selected paragraph conditions were evaluated. Existing other-draft errors remain outside this review.",
+    "One sample per condition/model; no general reliability claim.",
+    "Prompt and receipt additions have no isolated causal estimate.",
+    "No production code or server changes."
+  ]
+}

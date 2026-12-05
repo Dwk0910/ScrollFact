@@ -1,0 +1,141 @@
+{
+  "scope": "R2 B01-B14, 연구 전용 경로; 의미 정답률 및 서비스 SLA 아님",
+  "tasks": 76,
+  "httpCalls": 88,
+  "statuses": {
+    "validated": 4,
+    "reader_validated": 2,
+    "narrative_validated": 32,
+    "comment_positions_validated": 24,
+    "failed": 10,
+    "semantic_groups_validated": 4
+  },
+  "credentials": {
+    "existing": 41,
+    "research-2": 35
+  },
+  "batches": [
+    {
+      "batch": "b01",
+      "tasks": 6,
+      "httpCalls": 7,
+      "statuses": {
+        "validated": 4,
+        "reader_validated": 2
+      }
+    },
+    {
+      "batch": "b02",
+      "tasks": 7,
+      "httpCalls": 7,
+      "statuses": {
+        "narrative_validated": 3,
+        "comment_positions_validated": 4
+      }
+    },
+    {
+      "batch": "b03",
+      "tasks": 6,
+      "httpCalls": 7,
+      "statuses": {
+        "narrative_validated": 4,
+        "comment_positions_validated": 2
+      }
+    },
+    {
+      "batch": "b04",
+      "tasks": 6,
+      "httpCalls": 6,
+      "statuses": {
+        "comment_positions_validated": 2,
+        "narrative_validated": 3,
+        "failed": 1
+      }
+    },
+    {
+      "batch": "b05",
+      "tasks": 3,
+      "httpCalls": 3,
+      "statuses": {
+        "comment_positions_validated": 2,
+        "failed": 1
+      }
+    },
+    {
+      "batch": "b06",
+      "tasks": 2,
+      "httpCalls": 2,
+      "statuses": {
+        "comment_positions_validated": 2
+      }
+    },
+    {
+      "batch": "b07",
+      "tasks": 6,
+      "httpCalls": 11,
+      "statuses": {
+        "failed": 3,
+        "comment_positions_validated": 3
+      }
+    },
+    {
+      "batch": "b08",
+      "tasks": 5,
+      "httpCalls": 6,
+      "statuses": {
+        "comment_positions_validated": 4,
+        "failed": 1
+      }
+    },
+    {
+      "batch": "b09",
+      "tasks": 5,
+      "httpCalls": 6,
+      "statuses": {
+        "comment_positions_validated": 5
+      }
+    },
+    {
+      "batch": "b10",
+      "tasks": 3,
+      "httpCalls": 6,
+      "statuses": {
+        "failed": 3
+      }
+    },
+    {
+      "batch": "b11",
+      "tasks": 9,
+      "httpCalls": 9,
+      "statuses": {
+        "failed": 1,
+        "narrative_validated": 8
+      }
+    },
+    {
+      "batch": "b12",
+      "tasks": 6,
+      "httpCalls": 6,
+      "statuses": {
+        "semantic_groups_validated": 4,
+        "narrative_validated": 2
+      }
+    },
+    {
+      "batch": "b13",
+      "tasks": 6,
+      "httpCalls": 6,
+      "statuses": {
+        "narrative_validated": 6
+      }
+    },
+    {
+      "batch": "b14",
+      "tasks": 6,
+      "httpCalls": 6,
+      "statuses": {
+        "narrative_validated": 6
+      }
+    }
+  ]
+}

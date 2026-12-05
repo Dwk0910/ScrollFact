@@ -1,0 +1,25 @@
+{
+  "experiment": "B468",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "origin": "assistant-authored synthetic sources and manual exemplars",
+  "counts": {
+    "narrative": 6,
+    "opinion": 3,
+    "contextGuard": 3,
+    "heldOut": 4
+  },
+  "checks": [
+    "JSON parsing",
+    "unique example IDs",
+    "no identical source text between training examples and held-out cases",
+    "model-facing opinion candidate contains only sources and desired interpretations, no held-out criteria or negative examples"
+  ],
+  "limits": [
+    "Model quality effect unmeasured",
+    "Human/user review still needed",
+    "Synthetic holdouts are not independent or representative of real-platform diversity",
+    "Teaching examples are not serialized production API responses; existing response schema remains authoritative"
+  ],
+  "nextComparison": "Use saved B401 first readings and original comments; compare clustering with task-selected examples against saved baseline. Confirm current groupId-only schema replay first. Fail on stance reversal, invented removal demands, erased conditions, or vague labels; stop additional calls on failure."
+}

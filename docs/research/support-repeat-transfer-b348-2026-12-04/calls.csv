@@ -1,0 +1,5 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b347-small-support,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,9746,1137,304,3605,PROTOCOL_RECEIVED
+r2-b348-small-repeat-1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,11361,1137,333,3777,PROTOCOL_RECEIVED
+r2-b348-small-repeat-2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,9866,1137,348,2414,PROTOCOL_RECEIVED
+r2-b348-rust-transfer,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,4682,1142,400,1036,PROTOCOL_RECEIVED

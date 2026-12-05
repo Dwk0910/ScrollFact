@@ -1,0 +1,21 @@
+{
+  "batch": "B228",
+  "scope": "Real production narrative path. Selected real discussion posts 23/24/26 represented as body sources, not full thread or comment pipeline. Author map verified against saved public API usernames. Not a live DOM extraction test. Same source/prompt/model with metadata ablation; one sample each.",
+  "reviewerType": "assistant_manual",
+  "predeclared": [
+    "methane asks optional-warning question and safe removal alternatives; brettcannon quoted words must not become his unqualified position.",
+    "best-effort qualification belongs to methane, not brettcannon.",
+    "Preserve compiler-warning sufficiency versus objection when impossible; macro and unsafe warning conditions distinct.",
+    "Version history, removal timing question and alternatives retained.",
+    "Requests carry sourceAuthors only in authors arm, quotation metadata in both."
+  ],
+  "status": "completed",
+  "results": {
+    "authors": "Correctly attributes compiler-warning sufficiency/objection to brettcannon and best-effort qualification to methane; preserves safe removal/one-release alternatives. Adds unnecessary transliterations; deprecation wording ambiguous; specific-behavior versus whole-API example omitted.",
+    "noAuthors": "Incorrectly attributes brettcannon sufficiency/objection to methane; best-effort speaker unnamed; optional warning/safe removal/one-release alternatives omitted.",
+    "requestChecks": "Same passages, quotations, system instruction and generation config; only sourceAuthors differs. External sources empty.",
+    "tasks": 2,
+    "httpCalls": 3,
+    "decision": "Retain explicit author plumbing as input preservation. Single pair supports a concrete benefit on this sample, not a general accuracy estimate. No full quality pass."
+  }
+}

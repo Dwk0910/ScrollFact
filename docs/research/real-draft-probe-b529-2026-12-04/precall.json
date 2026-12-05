@@ -1,0 +1,8 @@
+{
+  "maxHttpCalls": 1,
+  "inputOriginSha256": "647ebe6d0b3bdf78d361b750563fa1ae96e1fb6d58ddf80b0a080a2c9f7e2a90",
+  "originalArticleAndReferenceAnswerSent": false,
+  "questionOrigin": "assistant selected known risks and preserved details",
+  "scope": "Full actual draft visible; questions scoped to individual units. Other-unit context leakage must be checked.",
+  "meaningOfPass": "Faithfully reading a wrong draft is not correct source analysis. Compare answers locally to article afterwards."
+}

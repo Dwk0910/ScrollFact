@@ -1,0 +1,18 @@
+{
+  "id": "38a3fe1395",
+  "status": "completed",
+  "snapshotDigest": "4c3d94e1fc5905921da8fc41bd2c483fd2af1bf516f7559d1d4ba4348ce0b9a8",
+  "output": {
+    "assessments": [
+      {
+        "sourceId": "section-2",
+        "contextUse": "additional_context",
+        "observation": "internal_mismatch",
+        "relatedSourceIds": [
+          "section-1"
+        ],
+        "explanation": "section-2는 프로그램이 만족도를 높였다고 증명됐다고 주장하지만, section-1에 따르면 이용 여부는 참여자가 스스로 선택했으며 다른 조건을 통제하지 않아 인과관계를 확정할 근거가 부족합니다. 따라서 결론이 증거에 비해 과도하게 강합니다."
+      }
+    ]
+  }
+}

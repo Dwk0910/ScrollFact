@@ -1,0 +1,75 @@
+{
+  "reviewer": "assistant_manual",
+  "notForModelInput": true,
+  "coverage": "23 supplied source blocks; not full web-page extraction verification",
+  "criteria": [
+    {
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "required": "Dec24 2024 closest approach, 3.8million miles,430000mph; Dec26 beacon confirms safe normal operation, not completed science downlink"
+    },
+    {
+      "sourceIds": [
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "required": "first of further same-distance passes; potential scientific understanding; Nicky Fox attribution, technology Earth/space and stars/habitable-world motivation without upgrading potential to proof"
+    },
+    {
+      "sourceIds": [
+        "section-8"
+      ],
+      "required": "2018launch/sixyears/sevenVenusflybys/Nov6 2024 optimal orbit/every3months/heat-radiation tradeoff/remainder primary mission"
+    },
+    {
+      "sourceIds": [
+        "section-9",
+        "section-11"
+      ],
+      "required": "Rawafi/APL design-build-operate and evaluation attribution; Wirzburger/1958 technology challenge attribution"
+    },
+    {
+      "sourceIds": [
+        "section-10"
+      ],
+      "required": "corona >1millionF; shield design2600F vs expected1800F in hot low-density corona; carbonfoam shield/instruments roomtemperature"
+    },
+    {
+      "sourceIds": [
+        "section-12",
+        "section-13"
+      ],
+      "required": "coronal heating, solar-wind origin and half-light-speed particles remain inquiry goals; Korreck attribution for data value"
+    },
+    {
+      "sourceIds": [
+        "section-14",
+        "section-15",
+        "section-16"
+      ],
+      "required": "2021 first entry wrinkled corona spikes/valleys; switchbacks originphotosphere; longer corona residence; Szabo attribution and future closer-in acceleration data"
+    },
+    {
+      "sourceIds": [
+        "section-17"
+      ],
+      "required": "CME dust clearing, unexpected energetic particles, Venus atmospheric radio and first complete orbital dust ring image"
+    },
+    {
+      "sourceIds": [
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23"
+      ],
+      "required": "at article time only safety transmitted, data downlink later; Joe Westlake attributed expectation; planned March22/June19 2025 not current confirmed schedule"
+    }
+  ]
+}

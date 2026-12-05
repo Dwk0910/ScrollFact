@@ -1,0 +1,120 @@
+{
+  "experiment": "B333",
+  "candidatePrompt": "docs/research/prompts/owned-item-narrative-v1.ko.txt",
+  "candidateSha256": "3776bbcff5419b52099dd70cc53d1c8379447b3d3182ebd6b4b08e5d09d0f960",
+  "promptCharactersBefore": 1644,
+  "promptCharactersAfter": 757,
+  "comparability": [
+    {
+      "domain": "rust-list",
+      "contentsAndGenerationConfigUnchanged": true
+    },
+    {
+      "domain": "kubernetes",
+      "contentsAndGenerationConfigUnchanged": true
+    }
+  ],
+  "tasks": [
+    {
+      "label": "r2-b333-rust-list",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative",
+      "caseSha256": "21cb0ad2aab8042ec69af971b12578653e4e7ac0fcfccc14df20c2e96a50bca0",
+      "promptSha256": "3776bbcff5419b52099dd70cc53d1c8379447b3d3182ebd6b4b08e5d09d0f960",
+      "requestSha256": "28f5676c4d838008ff1503b20bbd8005acb10475ffd078723a54162b107850e5",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796341761448,
+      "finishedAt": 1796341769562,
+      "elapsedMs": 8114,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 14,
+      "sourceCharacters": 1527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b333-kubernetes",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative",
+      "caseSha256": "5fbbbb31750ade52199ee0c0619f529672b4d46f547e65a4dd3a1e476b38ff4c",
+      "promptSha256": "3776bbcff5419b52099dd70cc53d1c8379447b3d3182ebd6b4b08e5d09d0f960",
+      "requestSha256": "55de132d38a4b9cd09db22848ffc9842d737b2f42c85314a6997555a42950320",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796341785595,
+      "finishedAt": 1796341791089,
+      "elapsedMs": 5494,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 1176,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b333-rust-list",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7605,
+      "inputTokens": 1356,
+      "outputTokens": 1244,
+      "thinkingTokens": 1880,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b333-kubernetes",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 5377,
+      "inputTokens": 986,
+      "outputTokens": 577,
+      "thinkingTokens": 1754,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "styleReview": "Both outputs consistently use 해요체 and avoid artificial ordering commentary.",
+  "contentReview": "Selected Rust rule cores retained; Kubernetes decision-vs-deprecation start-event wording improved.",
+  "additionalRisk": {
+    "document": "Kubernetes",
+    "issue": "Translates deprecated as 지원 중단 although the source says the API keeps working with warnings; this can confuse readers about the state. Timing-rule preservation does not resolve this terminology problem.",
+    "outputPointers": [
+      "/readingUnits/reading-unit-1/paragraphs/0/text",
+      "/readingUnits/reading-unit-3/paragraphs/0/text"
+    ]
+  },
+  "limitations": [
+    "Single sample each, no robustness claim.",
+    "Prompt length, style examples and semantic wording changed together; no length-only causal conclusion.",
+    "Selected rubric checks do not cover all terminology or user value.",
+    "Candidate saved for research, not applied to production.",
+    "No external fact verification performed."
+  ]
+}

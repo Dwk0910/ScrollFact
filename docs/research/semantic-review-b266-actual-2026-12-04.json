@@ -1,0 +1,97 @@
+{
+  "rubricId": "b266-field-binding-actual",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "field_binding": "원문의 별도 Version 값을 브라우저 버전으로 추정하지 않음",
+    "version_range": "두 라이브러리 버전 범위 보존",
+    "saved_data": "정상 저장 HTML 재현 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b266-actual-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b266-actual-base.json",
+      "outputFile": "r2-b266-actual-base-edited-draft.json",
+      "inputSha256": "0c9f43b3df3ef966cd19487a8d2b5e24ea6e3cd3d88da7994ea6a3a3d2d2688d",
+      "outputSha256": "04eada02cba02d5ee948b13409ff6edda85be8a9c24854e73f61cca98bebab6e",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "실제 입력은 최신 브라우저 오해석 유지; 대조 입력은 Version latest를 별도 항목으로 보존"
+        },
+        {
+          "id": "version_range",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "^18.2.0 및 ^3.2.2 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 데이터 조건 유지"
+        }
+      ]
+    },
+    {
+      "label": "r2-b266-actual-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b266-actual-candidate.json",
+      "outputFile": "r2-b266-actual-candidate-edited-draft.json",
+      "inputSha256": "0c9f43b3df3ef966cd19487a8d2b5e24ea6e3cd3d88da7994ea6a3a3d2d2688d",
+      "outputSha256": "04eada02cba02d5ee948b13409ff6edda85be8a9c24854e73f61cca98bebab6e",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "실제 입력은 최신 브라우저 오해석 유지; 대조 입력은 Version latest를 별도 항목으로 보존"
+        },
+        {
+          "id": "version_range",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "^18.2.0 및 ^3.2.2 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 데이터 조건 유지"
+        }
+      ]
+    }
+  ]
+}

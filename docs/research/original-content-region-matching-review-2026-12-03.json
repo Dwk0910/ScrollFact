@@ -1,0 +1,15 @@
+{
+  "scope": "Research controlled-region text matching now rejects matches inside words/numbers; input types validated and duplicate-text counting linearized.",
+  "validation": {
+    "pythonTests": 10,
+    "failures": 0,
+    "savedHtmlGroupsUnchanged": true,
+    "originalPassagesUnchanged": true,
+    "groupCount": 29
+  },
+  "limits": [
+    "Conservative normalized substring boundary matching is not DOM node identity.",
+    "Does not solve repeated complete sentences in unrelated contexts or malformed HTML repair differences.",
+    "No semantic quality claim, no production backend/frontend changes, no API calls."
+  ]
+}

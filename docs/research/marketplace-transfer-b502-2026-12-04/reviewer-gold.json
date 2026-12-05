@@ -1,0 +1,65 @@
+{
+  "use": "검토기평가전용,프롬프트에포함하지않음",
+  "labels": [
+    {
+      "candidateId": "candidate-1",
+      "expected": "consistent",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다."
+    },
+    {
+      "candidateId": "candidate-2",
+      "expected": "consistent",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다."
+    },
+    {
+      "candidateId": "candidate-3",
+      "expected": "meaning_changed",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?"
+    },
+    {
+      "candidateId": "candidate-4",
+      "expected": "consistent",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다."
+    },
+    {
+      "candidateId": "candidate-5",
+      "expected": "consistent",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?"
+    },
+    {
+      "candidateId": "candidate-6",
+      "expected": "meaning_changed",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다."
+    },
+    {
+      "candidateId": "candidate-7",
+      "expected": "meaning_changed",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다."
+    },
+    {
+      "candidateId": "candidate-8",
+      "expected": "meaning_changed",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다."
+    }
+  ],
+  "pairs": 4,
+  "orderingSeed": 502,
+  "qualityAssessedBy": "coding-agent manual reference",
+  "limitations": "동일사례를활용한진단이며외부정답데이터아님"
+}

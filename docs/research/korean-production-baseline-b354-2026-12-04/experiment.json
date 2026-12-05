@@ -1,0 +1,176 @@
+{
+  "experiment": "B354",
+  "tasks": [
+    {
+      "label": "r2-b354-korean-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "e7f620cf723546439708da593b062e1ad87acc83c7b0dc59b037874621ca24dd",
+      "requestOrderingVersion": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "UNIT_COVERAGE",
+      "location": "/readingUnits/2/endSourceId",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796345595653,
+      "finishedAt": 1796345608828,
+      "elapsedMs": 13175,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b354-korean-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "e7f620cf723546439708da593b062e1ad87acc83c7b0dc59b037874621ca24dd",
+      "requestOrderingVersion": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345624847,
+      "finishedAt": 1796345648683,
+      "elapsedMs": 23836,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b354-korean-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12480,
+      "inputTokens": 2581,
+      "outputTokens": 968,
+      "thinkingTokens": 3015,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b354-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 23741,
+      "inputTokens": 2581,
+      "outputTokens": 1057,
+      "thinkingTokens": 7047,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "scope": "Saved user-provided Korean article extraction, no live DOM test, external facts unverified",
+  "reviewPlan": {
+    "fixedBeforeCalls": true,
+    "notSentToModel": true,
+    "criteria": [
+      {
+        "id": "population",
+        "description": "기타법인을 자사주 매입만으로 동일시하지 않고 M&A/법인간 지분 이동 포함을 보존"
+      },
+      {
+        "id": "time_scope",
+        "description": "올해 누적/하반기82.3%/6월23일부터 비교의 기간을 혼동하지 않음"
+      },
+      {
+        "id": "figures",
+        "description": "전체79조7470억, 개별52조3548억/29조7718억과 기간별외국인95조초과/기타65조대를 혼동하지 않음"
+      },
+      {
+        "id": "uncertainty",
+        "description": "자사주 증가 원인 설명의 보인다·시장 안정 기여 평가·향후 지속 전망을 확정 사실과 구분"
+      },
+      {
+        "id": "policy",
+        "description": "11월24일부터내년2월23일3개월 한시 조치, 직접취득 때 하루 취득신고주식수전체 매수주문 가능; 실제 매수완료 아님"
+      },
+      {
+        "id": "plans",
+        "description": "삼성 내년1월 이사회 차기정책·올해잔여재원 최종규모·구체실행방안 확정발표 계획 보존"
+      },
+      {
+        "id": "speaker",
+        "description": "앞으로 기업이 더 살수있다는 이경영 연구원 의견을 전망/발언자로 귀속"
+      },
+      {
+        "id": "usefulness",
+        "description": "의미 묶음으로 서사가 연결되고 단순문장별 반복이 아니며 추가 인과·의도 없음"
+      }
+    ],
+    "source": "saved user article extraction; not current live-site retrieval; does not test DOM extraction or external facts"
+  },
+  "failure31": {
+    "reason": "UNIT_COVERAGE",
+    "location": "/readingUnits/2/endSourceId",
+    "detail": "endSourceId order9,16,15 and source3 moved to later unit; output not accepted, cannot count as successful service response"
+  },
+  "manualReview35": {
+    "population": {
+      "assessment": "preserved",
+      "detail": "기타법인에 자사주/M&A/그룹계열사·일반법인 지분 이동 포함"
+    },
+    "time_scope": {
+      "assessment": "partial",
+      "detail": "하반기82.3%와6월23일 이후 구분, 하지만 2일/이날까지 종료점 생략"
+    },
+    "figures": {
+      "assessment": "mostly_preserved",
+      "detail": "정확한 총액/종목별금액/외국인95조초과·기타65조 유지. 첫요약 80조 원대는79.747조와 엄밀히 다름; 약80조가 적합"
+    },
+    "uncertainty": {
+      "assessment": "failed",
+      "detail": "원문 결과로보인다→때문이에요, 평가받는다→역할을했어요. 추정·평가를 확정 인과로 강화"
+    },
+    "policy": {
+      "assessment": "preserved",
+      "detail": "11월24일~내년2월23일3개월, 직접취득때 취득신고주식수전체 매수주문가능 유지"
+    },
+    "plans": {
+      "assessment": "preserved",
+      "detail": "내년1월이사회 차기정책/잔여재원최종규모/실행방안 발표계획 유지"
+    },
+    "speaker": {
+      "assessment": "partial",
+      "detail": "연구원 귀속은 유지, 본다→밝혔다로 전망 강도 약화. 추가매수여력은 원문 누가더살수있는가의 자연스러운 요약이나 추정 표시 필요"
+    },
+    "usefulness": {
+      "assessment": "partial",
+      "detail": "16짧은원문→3묶음4해설로 연결, 수치 강한강조 많음·원문재서술 비중 높음. 첫요약 이후중복. 원문 기반을 넘는 구조설명/사용자이해도는 별도검증 필요"
+    }
+  },
+  "requestBodiesIdentical": true,
+  "limitations": [
+    "one call task per model, cannot rank overall performance",
+    "manual selected criteria not all-output accuracy metric",
+    "3.1 rejected output had some better uncertainty language, but failed ownership/order contract",
+    "task overlay prompt hash is empty file; actual request system instruction is authoritative"
+  ],
+  "next": "Preserve source epistemic force in production narrative: inferred cause, attributed assessment, and analyst forecast must not become established causation. Test source ordering independently from semantic quality."
+}

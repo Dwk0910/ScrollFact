@@ -1,0 +1,14 @@
+{
+  "apiCallLimit": 1,
+  "onlyChanged": "speaker-review sourceId/sourceQuote from title-only section21 to name/title/quotation section22",
+  "same": "all original text, draft, other hints, prompt, schema, model and settings",
+  "criteria": [
+    "retain Joe Westlake attribution",
+    "director not deputy",
+    "receipt source ownership and edit-status valid",
+    "no new unrelated deletions",
+    "scope and possibility issues evaluated separately"
+  ],
+  "selection": "manual diagnostic selection, not automatic detector",
+  "causalityLimit": "Single pair cannot isolate stochastic variation; no universal conclusion"
+}

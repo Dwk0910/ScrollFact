@@ -1,0 +1,24 @@
+{
+  "experiment": "B607",
+  "change": "Preserve immediate enclosing extracted HTML list as optional parentListId in SourceList; immutable context projection clears dangling parent IDs.",
+  "validation": {
+    "tests": 496,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "checks": [
+    "Three-level nested list and independent list remain distinct",
+    "Filtering out immediate parent does not connect grandparent",
+    "Legacy JSON without field reads and empty field omitted",
+    "Actual GeminiNarrativeReader request includes relationship",
+    "Passage text/order retained"
+  ],
+  "apiCalls": 0,
+  "limitations": [
+    "List-level DOM relation, not exact parent item attribution or semantic condition proof",
+    "Generated explanation quality effect not measured",
+    "No frontend behavior change or server restart"
+  ]
+}

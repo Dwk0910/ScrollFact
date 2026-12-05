@@ -1,0 +1,45 @@
+{
+  "assessments" : [ {
+    "candidateId" : "candidate-01",
+    "verdict" : "consistent",
+    "reason" : "원문과 해설 모두 '사용자의 가치를 침해하지 않으면서 선택권을 제공한다'는 의미와 주체(Firefox)·대상·조건을 동일하게 유지하고 있어 의미가 보존됩니다.",
+    "evidence" : [ {
+      "sourceId" : "section-23"
+    } ]
+  }, {
+    "candidateId" : "candidate-02",
+    "verdict" : "consistent",
+    "reason" : "원문에서 페이지 언어가 기기 설정과 다를 때 툴바에 번역 아이콘을 표시하고 기기 언어로 번역한다는 내용이 해설에 그대로 전달되었습니다.",
+    "evidence" : [ {
+      "sourceId" : "section-13"
+    } ]
+  }, {
+    "candidateId" : "candidate-03",
+    "verdict" : "consistent",
+    "reason" : "원문의 'Firefox가 가치를 침해하지 않으면서 선택권을 제공한다'는 핵심 의미를 '글에서는 이를 … 소개해요'라는 서술 형태로 바꾸었지만, 주체·대상·조건·시점·정도는 동일하게 유지됩니다.",
+    "evidence" : [ {
+      "sourceId" : "section-23"
+    } ]
+  }, {
+    "candidateId" : "candidate-04",
+    "verdict" : "consistent",
+    "reason" : "원문에서 Ruud의 작품이 '작은 커뮤니티 아이디어에서 시작된 멋진 제품 기능'을 상기시킨다는 의미를 해설이 그대로 전달하고 있습니다.",
+    "evidence" : [ {
+      "sourceId" : "section-18"
+    } ]
+  }, {
+    "candidateId" : "candidate-05",
+    "verdict" : "meaning_changed",
+    "reason" : "원문은 작품 자체가 그 사실을 상기시킨다고 서술하지만, 해설은 '작성자는 … 떠올린다'라고 주체를 작성자로 바꾸어 의미가 달라졌습니다.",
+    "evidence" : [ {
+      "sourceId" : "section-18"
+    } ]
+  }, {
+    "candidateId" : "candidate-06",
+    "verdict" : "meaning_changed",
+    "reason" : "원문은 '우리는 여러분이 새롭게 나온 기능을 어떻게 사용하는지 기대한다'는 구체적 대상과 내용을 포함하지만, 해설은 단순히 '앞으로의 활용이 기대돼요'라며 대상·구체성이 빠져 의미 범위가 확대되었습니다.",
+    "evidence" : [ {
+      "sourceId" : "section-26"
+    } ]
+  } ]
+}

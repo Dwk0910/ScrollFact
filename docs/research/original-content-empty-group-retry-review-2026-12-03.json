@@ -1,0 +1,15 @@
+{
+  "scope": "Known policy input; one run per condition. Research preconstructed feedback from actual B120 deterministic validator failure, not automatic repair loop.",
+  "B121": {
+    "baseline": "Exact-target-label echo rejected at /targets/target-1/groups.",
+    "feedback": "Passes echo guard, but merges c22p1/c23p1 into optional-runtime plus compiler-sufficient union title."
+  },
+  "B122": {
+    "setting": "temperature=0 explicitly passed; no claim of deterministic outputs",
+    "baseline": "Question kept separate, but c22p1/c25p1 share label importing safety/fallback detail; c23 same-comment clauses merged.",
+    "feedback": "Question c22p2 merged with claims c22p1/c25p1; echo guard passed but meaning still wrong."
+  },
+  "decision": "No temperature default change and no automatic repair adoption. Output validation for empty titles works; semantic errors persist. Investigate keeping question/stance kind from earlier interpretation instead of discarding it, with provenance and original-source review.",
+  "validation": "4tasks/4HTTP;1local-validation failure/3structural passes. No Java changes;latest full regression B120 266total/258passed/8skipped/0failures,bootJar success.",
+  "stage": "Stage1 only, no external verification."
+}

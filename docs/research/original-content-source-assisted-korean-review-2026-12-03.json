@@ -1,0 +1,79 @@
+{
+  "scope": "Two-stage English draft then Korean rewriting with original passages also available. Research-only prompt data injection explicitly marks draft as untrusted non-evidence.",
+  "comparators": [
+    "B211 direct Korean with same preservation instructions",
+    "B212 English draft"
+  ],
+  "checks": {
+    "nps": [
+      "checkout all-day vs noon",
+      "earliest horseback entry not deadline",
+      "partial screenshots uncertainty",
+      "photo ID required",
+      "pilot2016–2023 and seasonal feedback periods",
+      "named offices, roads, campground exceptions"
+    ],
+    "firefox": [
+      "Mozilla name and publisher attribution",
+      "prior-release Perplexity timing",
+      "language rollout, download prerequisite, partial page processing",
+      "settings path and handle"
+    ]
+  },
+  "limits": [
+    "Known cases, one output each, no causal reliability claim",
+    "Additional request increases latency and tokens",
+    "Intermediate draft omission may bias final output",
+    "Original-language text is not a verification result"
+  ],
+  "decision": "Do not adopt. Known temporal error corrected this sample, but modality loss and overstatement remain, with extra generation cost. Subsequent evaluation must cover attribution/strength of claim and user-facing readability, not only the repaired temporal phrase.",
+  "results": [
+    {
+      "label": "r2-b213-local-conditions",
+      "status": "narrative_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 18529,
+          "inputTokens": 16144,
+          "outputTokens": 2923,
+          "thinkingTokens": 4472
+        }
+      ]
+    },
+    {
+      "label": "r2-b213-firefox",
+      "status": "narrative_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 15592,
+          "inputTokens": 4354,
+          "outputTokens": 1459,
+          "thinkingTokens": 4475
+        }
+      ]
+    }
+  ],
+  "manualFindings": {
+    "nps": [
+      "Horseback earliest entry correctly becomes 최대 2시간 전부터; all-day checkout reentry retained.",
+      "Restores2016–2023 pilots, seasonal feedback and physical/verbal conflict omitted from English draft, showing original-source use this sample.",
+      "Partial screenshots may not be accepted becomes 일부 캡처는 불가. Campground photo ID loses photo qualifier, though generic nontransferability section retains it.",
+      "Requested 해요 tone replaced by 합니다 throughout. Place names inconsistent; no complete fidelity pass."
+    ],
+    "firefox": [
+      "Mozilla actor and prior-release timing retained; language rollout/download/needed-portions/settings/handle/optional search preserved.",
+      "Privately strengthened into safely; content does not leave device strengthened into no leakage, and publisher claims stated without attribution.",
+      "Long single translation paragraph and formal tone regress requested reading style."
+    ]
+  }
+}

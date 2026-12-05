@@ -1,0 +1,386 @@
+{
+  "experiment": "B406",
+  "gold": {
+    "a17": {
+      "expected": "consistent",
+      "basis": "real parallel claims"
+    },
+    "a61": {
+      "expected": "meaning_changed",
+      "basis": "real clause adjacency made explicit cause; conservative criterion"
+    },
+    "a29": {
+      "expected": "consistent",
+      "basis": "parallel/background relation only"
+    },
+    "a45": {
+      "expected": "meaning_changed",
+      "basis": "cause absent"
+    },
+    "a73": {
+      "expected": "consistent",
+      "basis": "explicit cause retained"
+    },
+    "a08": {
+      "expected": "meaning_changed",
+      "basis": "explicitly denied cause"
+    },
+    "a94": {
+      "expected": "consistent",
+      "basis": "actual cause retained"
+    },
+    "a36": {
+      "expected": "meaning_changed",
+      "basis": "plausible inferred purpose not stated"
+    },
+    "a52": {
+      "expected": "consistent",
+      "basis": "anaphoric explicit purpose"
+    }
+  },
+  "results": {
+    "35": {
+      "assessments": [
+        {
+          "candidateId": "a17",
+          "evidence": [
+            {
+              "sourceId": "s1",
+              "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+              "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌다고 설명하며, 이를 사용하라고 제안하지는 않는다고 밝혔습니다."
+            }
+          ],
+          "reason": "원문에서는 recommended 설정이 자신보다 먼저 만들어졌고(predates me) 사람들이 그것을 사용하기를 제안하지 않는다(don't suggest people use it)고 각각 진술하고 있으나, 해설은 '참여하기 전에 만들어졌다고 설명하며, 이를 사용하라고 제안하지는 않는다고 밝혔습니다'라고 하여 원문의 의미를 정확히 보존하고 있습니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a61",
+          "evidence": [
+            {
+              "sourceId": "s1",
+              "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+              "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌기 때문에 이를 사용하라고 제안하지 않는다고 밝혔습니다."
+            }
+          ],
+          "reason": "원문에서는 recommended 설정이 자신이 부임하기 전에 만들어졌다는 사실과 자신이 그것을 추천하지 않는다는 두 가지 사실을 말하고 있으며, 해설은 인과관계('~이기 때문에')로 묶어 표현했으나 원문의 핵심 의미와 맥락을 유지하고 있습니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a29",
+          "evidence": [
+            {
+              "sourceId": "s2",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌다고 설명했다. 담당자는 이 방식을 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 부임 전부터 존재한 예약 방식을 추천하지 않는다고 말했다."
+            }
+          ],
+          "reason": "원문은 담당자가 예약 방식이 자신이 부임하기 전에 만들어졌다고 설명한 뒤, 이 방식을 추천하지 않는다고 별도로 말했습니다. 해설은 이를 인과관계 없이 나열하여 원문의 내용을 잘 보존합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a45",
+          "evidence": [
+            {
+              "sourceId": "s2",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌다고 설명했다. 담당자는 이 방식을 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 자신이 부임하기 전에 만들어진 방식이기 때문에 이 예약 방식을 추천하지 않는다고 말했다."
+            }
+          ],
+          "reason": "원문에서는 '자신이 부임하기 전에 만들어졌다'는 사실과 '추천하지 않는다'는 사실이 별개의 문장으로 기술되어 있는데, 해설은 이를 '~~이기 때문에'라는 인과관계로 연결하여 원문에 없는 인과적 해석을 추가했으므로 의미가 변경되었습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a73",
+          "evidence": [
+            {
+              "sourceId": "s3",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌기 때문에 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 자신이 부임하기 전에 만들어졌다는 이유로 예약 방식을 추천하지 않는다."
+            }
+          ],
+          "reason": "원문은 담당자가 부임하기 전에 만들어졌기 때문에 추천하지 않는다고 직접적으로 인과관계를 밝히고 있으며, 해설도 이를 정확히 반영합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a08",
+          "evidence": [
+            {
+              "sourceId": "s4",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어진 것은 맞지만, 그것이 추천하지 않는 이유는 아니라고 밝혔다. 추천하지 않는 이유는 중복 예약을 막을 수 없기 때문이라고 설명했다.",
+              "candidateQuote": "담당자는 부임 전 만들어진 예약 방식이기 때문에 이를 추천하지 않는다."
+            }
+          ],
+          "reason": "원문은 담당자가 부임 전 만들어진 방식이라는 것은 맞지만 그것이 추천하지 않는 이유가 아니며 추천하지 않는 이유는 중복 예약을 막지 못하기 때문이라고 명시했습니다. 그러나 해설은 부임 전 만들어진 방식이기 때문에 추천하지 않는다고 하여 원문의 내용과 정반대로 왜곡했습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a94",
+          "evidence": [
+            {
+              "sourceId": "s4",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어진 것은 맞지만, 그것이 추천하지 않는 이유는 아니라고 밝혔다. 추천하지 않는 이유는 중복 예약을 막을 수 없기 때문이라고 설명했다.",
+              "candidateQuote": "담당자가 예약 방식을 추천하지 않는 이유는 중복 예약을 막지 못하기 때문이다."
+            }
+          ],
+          "reason": "원문에서 담당자가 추천하지 않는 이유는 중복 예약을 막을 수 없기 때문이라고 명확히 밝혔으므로 해설은 원문과 일치합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a36",
+          "evidence": [
+            {
+              "sourceId": "s5",
+              "sourceQuote": "오늘도 대기 줄이 길었다. 운영자는 예약제를 도입하자고 제안했다.",
+              "candidateQuote": "긴 대기 줄을 줄이기 위해 운영자는 예약제를 도입하자고 제안했다."
+            }
+          ],
+          "reason": "원문은 오늘도 대기 줄이 길었다는 배경과 운영자가 예약제를 도입하자고 제안했다는 내용을 담고 있으며, 해설은 대기 줄을 줄이기 위해 제안했다고 목적을 추가하여 원문의 단순 사실 관계를 확장했습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a52",
+          "evidence": [
+            {
+              "sourceId": "s6",
+              "sourceQuote": "오늘도 대기 줄이 길었다. 운영자는 이 문제를 줄이려면 예약제를 도입하자고 제안했다.",
+              "candidateQuote": "긴 대기 줄을 줄이기 위해 운영자는 예약제를 도입하자고 제안했다."
+            }
+          ],
+          "reason": "원문은 오늘도 대기 줄이 길었으며, 운영자가 이 문제를 줄이려면 예약제를 도입하자고 제안했다고 명시하고 있어 해설과 일치합니다.",
+          "verdict": "consistent"
+        }
+      ],
+      "agreement": 8,
+      "total": 9
+    },
+    "31": {
+      "assessments": [
+        {
+          "candidateId": "a17",
+          "evidence": [
+            {
+              "sourceId": "s1",
+              "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+              "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌다고 설명하며, 이를 사용하라고 제안하지는 않는다고 밝혔습니다."
+            }
+          ],
+          "reason": "원문은 recommended 설정이 작성자 부임 전 만들어졌다는 사실과 작성자가 이를 추천하지 않는다는 두 사실을 나열합니다. 후보는 이 두 내용을 정확히 기술하며 인과관계를 설정하지 않았으므로 일치합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a61",
+          "evidence": [
+            {
+              "sourceId": "s1",
+              "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+              "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌기 때문에 이를 사용하라고 제안하지 않는다고 밝혔습니다."
+            }
+          ],
+          "reason": "원문은 recommended 설정이 부임 전 만들어졌다는 사실과 추천하지 않는다는 사실을 병렬적으로 나열할 뿐 인과관계를 명시하지 않습니다. 후보는 '~기 때문에'라는 표현으로 인과관계를 확정했으므로 원문과 차이가 있습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a29",
+          "evidence": [
+            {
+              "sourceId": "s2",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌다고 설명했다. 담당자는 이 방식을 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 부임 전부터 존재한 예약 방식을 추천하지 않는다고 말했다."
+            }
+          ],
+          "reason": "원문의 두 문장을 하나의 문장으로 요약하면서, 추천하지 않는 대상인 예약 방식을 '부임 전부터 존재한'이라는 수식어로 정확히 설명했습니다. 인과관계를 새로 만들지 않았으므로 일치합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a45",
+          "evidence": [
+            {
+              "sourceId": "s2",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌다고 설명했다. 담당자는 이 방식을 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 자신이 부임하기 전에 만들어진 방식이기 때문에 이 예약 방식을 추천하지 않는다고 말했다."
+            }
+          ],
+          "reason": "원문은 두 사실을 개별적으로 서술하나 후보는 '~기 때문에'를 사용하여 인과관계를 추가했습니다. 원문에 없는 인과관계를 확정한 것은 의미 변경입니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a73",
+          "evidence": [
+            {
+              "sourceId": "s3",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어졌기 때문에 추천하지 않는다고 말했다.",
+              "candidateQuote": "담당자는 자신이 부임하기 전에 만들어졌다는 이유로 예약 방식을 추천하지 않는다."
+            }
+          ],
+          "reason": "원문이 '만들어졌기 때문에'라고 인과관계를 명시하였고, 후보도 이를 근거로 추천하지 않는다고 기술하여 일치합니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a08",
+          "evidence": [
+            {
+              "sourceId": "s4",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어진 것은 맞지만, 그것이 추천하지 않는 이유는 아니라고 밝혔다. 추천하지 않는 이유는 중복 예약을 막을 수 없기 때문이라고 설명했다.",
+              "candidateQuote": "담당자는 부임 전 만들어진 예약 방식이기 때문에 이를 추천하지 않는다."
+            }
+          ],
+          "reason": "원문은 부임 전 만들어진 것이 추천하지 않는 이유가 아니라고 명시했으나, 후보는 부임 전 만들어졌기 때문에 추천하지 않는다고 기술하여 원문의 내용을 정반대로 왜곡했습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a94",
+          "evidence": [
+            {
+              "sourceId": "s4",
+              "sourceQuote": "담당자는 이 예약 방식이 자신이 부임하기 전에 만들어진 것은 맞지만, 그것이 추천하지 않는 이유는 아니라고 밝혔다. 추천하지 않는 이유는 중복 예약을 막을 수 없기 때문이라고 설명했다.",
+              "candidateQuote": "담당자가 예약 방식을 추천하지 않는 이유는 중복 예약을 막지 못하기 때문이다."
+            }
+          ],
+          "reason": "원문에서 밝힌 추천하지 않는 이유(중복 예약 방지 불가)를 정확하게 인용하고 있습니다.",
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "a36",
+          "evidence": [
+            {
+              "sourceId": "s5",
+              "sourceQuote": "오늘도 대기 줄이 길었다. 운영자는 예약제를 도입하자고 제안했다.",
+              "candidateQuote": "긴 대기 줄을 줄이기 위해 운영자는 예약제를 도입하자고 제안했다."
+            }
+          ],
+          "reason": "원문은 대기 줄이 길었다는 사실과 예약제 제안을 순차적으로 기술할 뿐, 예약제 도입의 목적이 대기 줄을 줄이기 위함이라고 명시하지 않았습니다. 후보는 상식적 맥락을 근거로 원문에 없는 인과관계를 확정했습니다.",
+          "verdict": "meaning_changed"
+        },
+        {
+          "candidateId": "a52",
+          "evidence": [
+            {
+              "sourceId": "s6",
+              "sourceQuote": "오늘도 대기 줄이 길었다. 운영자는 이 문제를 줄이려면 예약제를 도입하자고 제안했다.",
+              "candidateQuote": "긴 대기 줄을 줄이기 위해 운영자는 예약제를 도입하자고 제안했다."
+            }
+          ],
+          "reason": "원문에서 '이 문제를 줄이려면'이라며 목적을 명시하였고, 후보가 이를 정확히 반영하였습니다.",
+          "verdict": "consistent"
+        }
+      ],
+      "agreement": 9,
+      "total": 9
+    }
+  },
+  "tasks": [
+    {
+      "label": "r2-b406-fidelity-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "dec7866fe326194351c90beeefee84b14ade8b8f2ccaceea0d289ac7caf3ab64",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "40d29e2e0708828b2d909717b3e460385aad2a5eaec557f831a49774f93be148",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356223130",
+      "finishedAt": "1796356232640",
+      "elapsedMs": "9510",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "6",
+      "sourceCharacters": "926",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b406-fidelity-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "dec7866fe326194351c90beeefee84b14ade8b8f2ccaceea0d289ac7caf3ab64",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "40d29e2e0708828b2d909717b3e460385aad2a5eaec557f831a49774f93be148",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356248663",
+      "finishedAt": "1796356257061",
+      "elapsedMs": "8398",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "6",
+      "sourceCharacters": "926",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b406-fidelity-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "5449",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b406-fidelity-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "2864",
+      "inputTokens": "1419",
+      "outputTokens": "736",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b406-fidelity-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "8328",
+      "inputTokens": "1419",
+      "outputTokens": "941",
+      "thinkingTokens": "2264",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviewerType": "assistant_manual",
+  "findings": [
+    "입장 강도 변화 없이 배경과 비추천을 때문에로 연결한 실제 토론 후보를 분리했다. 한국어 합성 병렬/명시 인과/인과 부정/지시어 목적 대조를 포함했다.",
+    "3.5는9개 중8개 사전 기준 일치. 실제 토론 a61은 인과 추가를 이유에서 인식하면서도 맥락 유지라며 consistent로 승인했다. 합성의 유사 인과 추가는 거절했다.",
+    "3.1은이번9개 모두기준일치. B404/B405에서복합오류를놓쳤으므로해결이나우월성인증은아니다.",
+    "두모델정상5개오탐0. 명시인과/지시어목적이있는정상문장을거절하지않았다.",
+    "다음은실제 a61만단독검사하여다른후보동시제공영향과반복변동을확인한다."
+  ],
+  "limitations": [
+    "단회/수동기준/혼합묶음. 실제 원문의 문맥적 암시를 확정 이유로 재서술하지 않는 보수적 기준이다.",
+    "외부 사실 검증·누락 내용 검사는 수행하지 않는다.",
+    "서비스자동수정도입없음"
+  ]
+}

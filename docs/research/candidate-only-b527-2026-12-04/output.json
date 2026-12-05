@@ -1,0 +1,29 @@
+{
+  "answers" : [ {
+    "questionId" : "q-a",
+    "status" : "not_stated",
+    "answer" : "",
+    "excerpts" : [ ]
+  }, {
+    "questionId" : "q-b",
+    "status" : "answered",
+    "answer" : "주",
+    "excerpts" : [ {
+      "blockId" : "draft-b",
+      "quote" : "연구실 예약 변경은 계정마다 한 주에 최대 두 번까지 가능해요."
+    } ]
+  }, {
+    "questionId" : "q-c",
+    "status" : "not_stated",
+    "answer" : "",
+    "excerpts" : [ ]
+  }, {
+    "questionId" : "q-d",
+    "status" : "answered",
+    "answer" : "4월 3일부터 4월 9일까지",
+    "excerpts" : [ {
+      "blockId" : "draft-d",
+      "quote" : "전시 관람객 860명은 4월 3일부터 9일까지 방문한 인원을 합한 수치예요."
+    } ]
+  } ]
+}

@@ -1,0 +1,4 @@
+﻿label,model,selectedPositiveRequirementPreserved,negativeAnchorsReviewed,negativeAnchorsWithNoLinks,elapsedMs,httpCalls,scope,inputTokensKnownSum,inputTokensMissingAttempts,outputTokensKnownSum,outputTokensMissingAttempts,thinkingTokensKnownSum,thinkingTokensMissingAttempts
+r2-b396-batch-35,gemini-3.5-flash-lite,False,2,2,8198,1,selected_requirements_assistant_manual_not_overall_accuracy,1442,0,36,0,1991,0
+r2-b396-single-35,gemini-3.5-flash-lite,False,0,0,4632,1,selected_requirements_assistant_manual_not_overall_accuracy,1433,0,15,0,1393,0
+r2-b396-batch-31,gemini-3.1-flash-lite,True,2,2,5363,1,selected_requirements_assistant_manual_not_overall_accuracy,1442,0,47,0,1880,0

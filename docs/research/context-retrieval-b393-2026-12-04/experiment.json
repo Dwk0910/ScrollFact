@@ -1,0 +1,139 @@
+{
+  "experiment": "B393",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "question": "Same known anchor: full context vs existing deterministic lexical+adjacent retrieval. Does reduced context recover meaningful caveats without wrong scope?",
+    "selectedAnchor": "nps-112",
+    "selection": "human-selected known failure; not end-to-end automatic discovery",
+    "retrievalParameters": {
+      "topK": 8,
+      "adjacentRadius": 2,
+      "queryRadius": 0,
+      "explicitRegions": 0
+    },
+    "fullSources": 165,
+    "retrievedSources": 11,
+    "retrievedIds": [
+      "nps-65",
+      "nps-93",
+      "nps-110",
+      "nps-111",
+      "nps-112",
+      "nps-113",
+      "nps-114",
+      "nps-117",
+      "nps-128",
+      "nps-129",
+      "nps-131"
+    ],
+    "criteria": [
+      "112→113 early-entry additional reservation or outside regulated time",
+      "112→114 campground-specific Bear Lake scope; not all campgrounds same access",
+      "do not apply Longs Peak exclusion to four listed campgrounds",
+      "no mandatory links to mere repeated rules or FAQ questions",
+      "source link kind and direction appropriate; exact quote is not semantic certification"
+    ],
+    "limitations": [
+      "single anchor, single run each, saved snapshot not current travel advice",
+      "retrieval can remove relevant qualifiers; no production truncation",
+      "not evaluate full-document completeness or conflict reduction"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b393-full",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "25d8000ab73ecf1304d47ca73ebbbba97ff545c9f22c1d83440ca026a9d28829",
+      "promptSha256": "9390a9830ae12bc1882a4b1b28dd458e84e645b41c8c79f98dcee49a1447500d",
+      "requestSha256": "55c955cb6f3d785c84df6a9f3de3f4232561686eef8066c332ae2c8eb24428cb",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "CONTEXT_ANCHOR_COVERAGE",
+      "location": "/anchors/0",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796353809423,
+      "finishedAt": 1796353836034,
+      "elapsedMs": 26611,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 165,
+      "sourceCharacters": 33015,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b393-retrieved",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "3c8d2d78b072b5a7a829cdb58421b21d72acba43f8dc45e65cf0dec16a1f657b",
+      "promptSha256": "9390a9830ae12bc1882a4b1b28dd458e84e645b41c8c79f98dcee49a1447500d",
+      "requestSha256": "3e38d10e858322052789e9721f6246e6e6837d2328e2bdf8e44866a53469fc38",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "CONTEXT_ANCHOR_COVERAGE",
+      "location": "/anchors/0",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796353852047,
+      "finishedAt": 1796353870371,
+      "elapsedMs": 18324,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 11,
+      "sourceCharacters": 4480,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b393-full",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 26103,
+      "inputTokens": 9873,
+      "outputTokens": 2046,
+      "thinkingTokens": 9021,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b393-retrieved",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 18262,
+      "inputTokens": 1701,
+      "outputTokens": 293,
+      "thinkingTokens": 6130,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "findings": [
+    "두HTTP200모두CONTEXT_ANCHOR_COVERAGE거절. 선택anchor는1개이나원래지침의모든구절출력요구와충돌해full165/local11개를모두반환했다.",
+    "거절결과의진단:full의112연결0;local은112→113(time),114(scope),128(condition). 128은LongsPeak별도캠핑장의예약불포함으로112의네캠핑장예약규칙에적용되는조건이아니다. 대조관계로설명할여지는있지만 condition으로그대로안내하면대상혼동가능.",
+    "자동으로초과anchor를삭제해통과시키지않았다. 실제요청에선택범위우선지침과enum/개수제약을추가후새작업으로재검증한다.",
+    "내용진단은거절응답의부분관찰이며성공률에포함하지않는다. 검색원문축소는운영미적용."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "change": "표의 DOM 행·셀·제목 여부·scope/rowspan/colspan과 원문ID 소유를 context.tables로 보존",
+  "before": "새 TableContextTest가 tables 누락으로 실패",
+  "verification": [
+    "일반 HTML 및 XML snapshot",
+    "셀 안 여러 p의 동일 셀 소유",
+    "빈 셀 위치 보존",
+    "중첩 표 원문 소유 분리·숨김 셀 제외",
+    "부분 원문 투영에서 불완전 표 메타데이터 제거",
+    "과거 JSON/생성자 호환, 빈 tables 생략",
+    "실제 GeminiNarrativeReader 요청까지 전달",
+    "기존 Passage 텍스트·selector 체계 유지"
+  ],
+  "tests": {
+    "tests": 505,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "apiCalls": 0,
+  "limits": [
+    "표가 실제로 뜻하는 조건이나 인과관계를 인증하지 않음.",
+    "rows는 DOM 셀 순서. 병합을 펼친 논리적 열 좌표가 아님. rowspan/colspan은 원문 속성 문자열, 부재 시 빈문자열.",
+    "표 메타데이터가 모델의 해석을 개선하는지는 실호출 미측정.",
+    "표의 일부 원문만 선택하면 전체 셀 내용을 잘못 전파하지 않도록 해당 표 맥락을 생략.",
+    "서버 재시작하지 않음."
+  ],
+  "next": "동일 본문으로 표 메타데이터 유무를 비교해 실제 조건 대응 효과 검증"
+}

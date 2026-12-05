@@ -1,0 +1,45 @@
+{
+  "predeclared": {
+    "source": "https://docs.python.org/3/library/copy.html",
+    "capture": "r2-b150-copy.html",
+    "scope": "Main body paragraphs/list items/signatures, excludes source-code link and see-also navigation. Captured page identifies Python 3.15.2; not assumed timeless.",
+    "checks": [
+      "Assignment binds rather than copying. Mutable objects may require a copy.",
+      "copy vs deepcopy vs replace; replace creates same-type object with changed fields and added in 3.13.",
+      "Shallow/deep distinction applies to compound objects; shallow inserts references, deep recursively copies.",
+      "Recursive loops and excessive copying of intentionally shared data; current-pass memo and user overrides address these.",
+      "Unsupported types vs functions/classes returned unchanged, both shallow and deep.",
+      "Collection method/slicing can return base type for subclasses; copy.copy normally retains same type, not always.",
+      "copyreg/pickle customization connection.",
+      "__copy__ no additional argument vs __deepcopy__ memo argument.",
+      "When copying a component in __deepcopy__, component is first and same memo second; memo treated opaque.",
+      "replace limited to namedtuple-created tuples, dataclasses, and classes defining __replace__.",
+      "__replace__ same-type new object and field changes, 3.13."
+    ],
+    "limits": "Independent question coverage is evaluated against original body, not against question count alone; word overlap or correct IDs are not semantic guarantees."
+  },
+  "b150": {
+    "sourcePassages": 32,
+    "narrative": "6 reading units, structurally valid. Main distinctions and replacement limitations preserved. stack frame omitted from unsupported list; collection examples dict.copy/set.copy/bytearray omitted. Explicit first/second component-memo argument order less precise. Generic opaque remains unexplained. Same-type replacement preserved later, not initial summary.",
+    "questions": "6 valid questions, but subclass base-type difference, memo detail/opacity, copyreg, release version absent as explicit questions.",
+    "importantDistinction": "Mostly faithful narrative with local incompleteness; do not label every shortened example as meaning distortion. Preserve original user requirement for full informative explanation."
+  },
+  "b151": {
+    "status": "both source and draft independently validated",
+    "observed": "All six answered. Source q3 includes stack frame; draft q3 does not. q5 broad question allows both to omit memo behavior without failing.",
+    "limits": "answered and matching broad answers do not prove all details are preserved."
+  },
+  "b152": {
+    "followup": "Computed reviewSourceIds as original IDs not referenced by initial questions. Sent all original passages plus previous question ID/text only. Generated 4 questions adding copy.Error, subclass/base-type distinction, component/memo argument order, replace role.",
+    "limits": "Referenced paragraph p28 still has opaque memo requirement not addressed by q9. Versions and copyreg also not explicitly tested. Source ID coverage cannot certify proposition coverage.",
+    "comparison": "Correctly identified missing stack-frame item. Also falsely called similar-types scope missing despite draft ending with 등의 타입. All other question answers represented.",
+    "interpretation": "An explicit omitted named item and a broader category phrase must be scored separately; the second flag is a likely paraphrase false positive."
+  },
+  "b153": {
+    "change": "Added generic instruction distinguishing broad category paraphrases from omitted specific named items; no source-specific strings.",
+    "copy": "Still correctly flags stack frame and incorrectly flags similar-types versus 등. No observed reduction of this false positive.",
+    "pep": "Retained detection of coexistence and if-possible omissions while accepting the faithful use guidance.",
+    "decision": "No promotion. Cross-case detection works for some local omissions but reviewer can still generate unjustified warnings. Do not automatically repair based on all flags.",
+    "next": "Verify disagreements against original source spans before selective repair. Keep paraphrase-negative controls and missing-condition positives; full question discovery remains incomplete."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "B476",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "code": "scripts/research/teaching_pack.py",
+  "purpose": "Explicit task-specific selection, no automatic accumulation, wrong answers always paired with explanation when selected, projected input without evaluation metadata",
+  "limits": [
+    "Only exact whitespace-normalized source reuse detected; paraphrases and semantic leakage require review",
+    "Caller must supply all protected sources",
+    "Provider tokens remain unknown until measured",
+    "No quality improvement claimed"
+  ],
+  "candidate": "Existing N02/N03 compiled for inspection only; not called. Do not rerun an already failed idea just because transport is new."
+}

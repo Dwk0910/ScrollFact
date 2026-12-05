@@ -1,0 +1,10 @@
+{
+  "apiCalls": 0,
+  "pythonTestsPassed": 93,
+  "changedParagraphCount": 3,
+  "sourceRemovalHints": 1,
+  "finding": "기존 진단이 section3의 상장사의 일일 삭제를 탐지. 단일 토큰 매수 삭제와 금융당국 조사 변형은 검출 범위 밖.",
+  "implementation": "evaluate_span_repair.py가 준비된 연속 경계와 draft map을 검사하고 기존 수량/문구손실 진단을 함께 실행. CLI 연구 경로이며 운영·실호출 runner 자동실행에는 연결하지 않음.",
+  "limits": "정상 의역도 후보가 되어 자동차단/교정 불가. 무힌트는 의미 통과가 아님.",
+  "next": "부분수정 후보의 원문 근거가 하나여도 같은 문장의 다른 연결원문 내용은 보존해야 한다. 기존 문구손실 후보를 검토 입력으로 전달할 때 정상 의역 대조와 새 손실 재검토가 필요."
+}

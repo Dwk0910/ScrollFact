@@ -1,0 +1,231 @@
+{
+  "experiment": "B594",
+  "apiCalls": 0,
+  "audit": [
+    {
+      "label": "groq-b588-initial-opinions",
+      "systemPreserved": true,
+      "userPreserved": true,
+      "koreanInstructionPresent": true,
+      "sourceChecks": [
+        {
+          "id": "section-1",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 626,
+          "sentCharacters": 626
+        },
+        {
+          "id": "comment-1",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 151,
+          "sentCharacters": 151
+        },
+        {
+          "id": "comment-2",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 210,
+          "sentCharacters": 210
+        },
+        {
+          "id": "comment-3",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 84,
+          "sentCharacters": 84
+        },
+        {
+          "id": "comment-4",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 543,
+          "sentCharacters": 543
+        },
+        {
+          "id": "comment-5",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 182,
+          "sentCharacters": 182
+        },
+        {
+          "id": "comment-6",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 169,
+          "sentCharacters": 169
+        },
+        {
+          "id": "comment-7",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 991,
+          "sentCharacters": 991
+        },
+        {
+          "id": "comment-8",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 626,
+          "sentCharacters": 626
+        }
+      ],
+      "schemaLengthCaps": [],
+      "maxCompletionTokens": 16000,
+      "usage": {
+        "prompt_tokens": 3042,
+        "completion_tokens": 2598,
+        "total_tokens": 5640,
+        "reasoning_tokens": 2126
+      },
+      "completionBelowLimit": true,
+      "outputAcceptedOnlyOnStop": "GroqResearchContract.output rejects any finish_reason other than stop. Raw response not retained; status structurally_validated supplies indirect evidence.",
+      "hangulPresence": [
+        {
+          "id": "comment-1",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-2",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-3",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-4",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-5",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-6",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-7",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-8",
+          "hasHangulSyllable": false
+        }
+      ]
+    },
+    {
+      "label": "groq-b593-compound-example",
+      "systemPreserved": true,
+      "userPreserved": true,
+      "koreanInstructionPresent": true,
+      "sourceChecks": [
+        {
+          "id": "section-1",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 626,
+          "sentCharacters": 626
+        },
+        {
+          "id": "comment-1",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 151,
+          "sentCharacters": 151
+        },
+        {
+          "id": "comment-2",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 210,
+          "sentCharacters": 210
+        },
+        {
+          "id": "comment-3",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 84,
+          "sentCharacters": 84
+        },
+        {
+          "id": "comment-4",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 543,
+          "sentCharacters": 543
+        },
+        {
+          "id": "comment-5",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 182,
+          "sentCharacters": 182
+        },
+        {
+          "id": "comment-6",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 169,
+          "sentCharacters": 169
+        },
+        {
+          "id": "comment-7",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 991,
+          "sentCharacters": 991
+        },
+        {
+          "id": "comment-8",
+          "exactSegmentReconstruction": true,
+          "sourceCharacters": 626,
+          "sentCharacters": 626
+        }
+      ],
+      "schemaLengthCaps": [],
+      "maxCompletionTokens": 16000,
+      "usage": {
+        "total_tokens": 7036,
+        "completion_tokens": 3241,
+        "prompt_tokens": 3795,
+        "reasoning_tokens": 2744
+      },
+      "completionBelowLimit": true,
+      "outputAcceptedOnlyOnStop": "GroqResearchContract.output rejects any finish_reason other than stop. Raw response not retained; status structurally_validated supplies indirect evidence.",
+      "hangulPresence": [
+        {
+          "id": "comment-1",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-2",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-3",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-4",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-5",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-6",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-7",
+          "hasHangulSyllable": false
+        },
+        {
+          "id": "comment-8",
+          "hasHangulSyllable": false
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "두 실험에서 모든 블록은 전송된 segments를 이어 붙이면 원문과 정확히 일치한다. CRLF와 조건 문구도 유지된다.",
+    "한국어 지시가 system 메시지로 그대로 전달됐다. 각 댓글의 네 해석 필드에는 한글 음절이 없다. 언어 비준수는 확인되지만 원인은 아직 확정하지 못했다.",
+    "출력 길이를 제한하는 maxLength/maxItems가 없고 16000 상한에 비해 completion 사용량이 낮다. 처리 코드가 문자열을 자르지 않고 최종 JSON을 파싱한다.",
+    "commentReadings에 댓글별 한 객체라는 구조가 복수 입장을 압축하도록 유도할 가능성은 가설이다. 문자열에 여러 입장을 담는 것은 허용되므로 형식상 불가능하다고 단정할 수 없다.",
+    "기존 복수입장 B473 의미실패 및 B591 형식실패가 있어 단순 배열화 재도입도 해결로 간주하지 않는다."
+  ],
+  "decision": "출력 한도 증가·입력 재전송·언어지침 단순 반복은 근거가 없어 보류. 이후 다른 후보는 미사용 원문에서 단일/복합 입장과 한국어 출력 여부를 따로 평가한다.",
+  "limitations": [
+    "저장된 두 개발 사례 요청에 대한 감사이며 모든 경로를 보증하지 않는다.",
+    "한글 음절 유무는 언어 진단일 뿐 번역 품질이나 의미 완전성 점수가 아니다.",
+    "모델의 내부 원인이나 구조화 출력의 인과 영향은 이 감사로 알 수 없다."
+  ]
+}

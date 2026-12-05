@@ -1,0 +1,343 @@
+{
+  "experiment": "B368",
+  "reviewerType": "assistant_manual",
+  "design": "Existing lossless Java sentenceInput used with source-support; B367 mixed16 candidates and B347 prompt; no human target selection. Two models, single run each.",
+  "tasks": [
+    {
+      "label": "r2-b368-sentence-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "269dc22ea7e08f835e2ee9dbe0bae11e321ad774303ccb23d741fbe8d613f6c2",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347970456,
+      "finishedAt": 1796347983163,
+      "elapsedMs": 12707,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b368-sentence-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "069312988517738ad2f6fb306e17934fa1bc033205643803c306f0a84a3668de",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "269dc22ea7e08f835e2ee9dbe0bae11e321ad774303ccb23d741fbe8d613f6c2",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347999198,
+      "finishedAt": 1796348006135,
+      "elapsedMs": 6937,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 404,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b368-sentence-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12200,
+      "inputTokens": 1966,
+      "outputTokens": 1302,
+      "thinkingTokens": 3242,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b368-sentence-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 6872,
+      "inputTokens": 1966,
+      "outputTokens": 1740,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "summary": [
+    {
+      "label": "r2-b368-sentence-31",
+      "model": "gemini-3.1-flash-lite",
+      "elapsedMs": 12707,
+      "httpCalls": 1,
+      "sliceCount": 21,
+      "actualErrorParentsFlagged": 0,
+      "actualErrorParentsTotal": 2,
+      "normalParentsAccepted": 8,
+      "normalParentsTotal": 8,
+      "inputTokensObserved": 1966,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensObserved": 1302,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensObserved": 3242,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b368-sentence-35",
+      "model": "gemini-3.5-flash-lite",
+      "elapsedMs": 6937,
+      "httpCalls": 1,
+      "sliceCount": 21,
+      "actualErrorParentsFlagged": 0,
+      "actualErrorParentsTotal": 2,
+      "normalParentsAccepted": 8,
+      "normalParentsTotal": 8,
+      "inputTokensObserved": 1966,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensObserved": 1740,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensObserved": null,
+      "thinkingTokensMissingAttempts": 1
+    }
+  ],
+  "coverage": {
+    "inputSha256": "ba6fd70fcc98eb5959b20f9f6931c79a2fe703debab212033bf7e5a7af4e235e",
+    "parents": [
+      {
+        "parent": "candidate-1",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-1/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 31
+          },
+          {
+            "id": "candidate-1/s2",
+            "startCodePoint": 31,
+            "endCodePoint": 113
+          }
+        ]
+      },
+      {
+        "parent": "candidate-2",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-2/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 41
+          },
+          {
+            "id": "candidate-2/s2",
+            "startCodePoint": 41,
+            "endCodePoint": 87
+          }
+        ]
+      },
+      {
+        "parent": "candidate-3",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-3/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 45
+          },
+          {
+            "id": "candidate-3/s2",
+            "startCodePoint": 45,
+            "endCodePoint": 87
+          },
+          {
+            "id": "candidate-3/s3",
+            "startCodePoint": 87,
+            "endCodePoint": 167
+          }
+        ]
+      },
+      {
+        "parent": "candidate-4",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-4/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 51
+          },
+          {
+            "id": "candidate-4/s2",
+            "startCodePoint": 51,
+            "endCodePoint": 99
+          }
+        ]
+      },
+      {
+        "parent": "candidate-5",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-5/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 16
+          }
+        ]
+      },
+      {
+        "parent": "candidate-6",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-6/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 26
+          }
+        ]
+      },
+      {
+        "parent": "candidate-7",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-7/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 31
+          }
+        ]
+      },
+      {
+        "parent": "candidate-8",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "candidate-8/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 36
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-1",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-1/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 23
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-2",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-2/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 32
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-3",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-3/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 24
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-4",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-4/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 41
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-5",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-5/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 20
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-6",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-6/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 40
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-7",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-7/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 22
+          }
+        ]
+      },
+      {
+        "parent": "new-candidate-8",
+        "exactlyRestored": true,
+        "spans": [
+          {
+            "id": "new-candidate-8/s1",
+            "startCodePoint": 0,
+            "endCodePoint": 39
+          }
+        ]
+      }
+    ],
+    "note": "Offsets are Python Unicode code points. This checks text coverage, not semantic correctness."
+  },
+  "findings": [
+    "All16 original candidates reconstruct exactly from21 slices with unchanged source ownership; all21 received judgments.",
+    "Both models still accept all slices belonging to actual generated error parents1 and3. No deployment of automatic approval.",
+    "All8 faithful parent controls remain accepted in each run. One ambiguous synthetic negative new-candidate-1 remains excluded from semantic scoring as in B367.",
+    "3.1 calls no-report/no-error contradicted;3.5 approves no-error. Unsupported versus contradicted remains unstable.",
+    "Sentence splitting preserves characters, not independent-claim scope. Candidate1/s2 still combines no-action claim with plan. Candidate3/s1 is already standalone but still incorrectly approved. Thus not merely a segmentation issue."
+  ],
+  "codeChanges": "Research runner sentenceFidelity option also accepts source-support. No production prompt, UI, server, account, or retry change.",
+  "next": "Need contrastive evidence on exact relation and negation scope rather than more sentence-splitting; standalone instruction-versus-request error shows model reasoning limitation."
+}

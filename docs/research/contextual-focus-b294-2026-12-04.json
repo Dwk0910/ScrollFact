@@ -1,0 +1,193 @@
+{
+  "scope": "full_context_focused_question_diagnostic",
+  "reviewer": "assistant_manual",
+  "tasks": [
+    {
+      "task": {
+        "label": "r2-b294-discussion-22",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "af4bdc515604564de00e14b308d69621a317120e90d47eb740a4896c704d0007",
+        "promptSha256": "e0868324fbee750bc38b72b0fb67cd25aeb62a4cb6142320eea7256dd15c436c",
+        "requestSha256": "622cd25ad0937bd6cc2fd24c63069ca6dd2da4c5e8a41faf48bdae04d9a20ae6",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "qa_plan_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335279673",
+        "finishedAt": "1796335290730",
+        "elapsedMs": "11057",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b294-discussion-22",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "10597",
+          "inputTokens": "1200",
+          "outputTokens": "640",
+          "thinkingTokens": "2129",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "contextVerified": true,
+      "authors": [
+        "methane",
+        "brettcannon",
+        "methane"
+      ],
+      "quoteCounts": [
+        0,
+        2,
+        1
+      ],
+      "finding": "초점 발언의 버전 이력과 안전 시 즉시 삭제/한 릴리스 대안 누락. 다른 발언 조건 혼합, 허용을 의무로 강화함.",
+      "responseSha256": "c9b4a107922335bd6ce65aadb32cc9d1df1f30613aa80ae70d8376454a6084bb"
+    },
+    {
+      "task": {
+        "label": "r2-b294-discussion-23",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "51cacab72ec9f59a6b103f65b59a1afe526184fb2b1754179232841c5b8806c8",
+        "promptSha256": "e0868324fbee750bc38b72b0fb67cd25aeb62a4cb6142320eea7256dd15c436c",
+        "requestSha256": "34888b67fd00260f27d35dce4485f57da206b411e5f6285d707ada07da0d0bc0",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "invalid_reader_output",
+        "reason": "REPAIR_CONTRACT",
+        "location": "/answers",
+        "errorType": "ReaderValidationFailure",
+        "providerStatus": "",
+        "startedAt": "1796335306754",
+        "finishedAt": "1796335314777",
+        "elapsedMs": "8023",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b294-discussion-23",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7945",
+          "inputTokens": "1200",
+          "outputTokens": "538",
+          "thinkingTokens": "2203",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "contextVerified": true,
+      "authors": [
+        "methane",
+        "brettcannon",
+        "methane"
+      ],
+      "quoteCounts": [
+        0,
+        2,
+        1
+      ],
+      "finding": "초점 밖 질문을 생성하여 검증 거절. HTTP 성공을 분석 성공으로 집계하지 않음.",
+      "responseSha256": "1e387070cbfb8a5a06a5be28dc38267d3b2f2b9a6802cc905b123c3c5ba15555"
+    },
+    {
+      "task": {
+        "label": "r2-b294-discussion-25",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "b02658b9e085dce7260b2a3d614e9530961a5b3c87c07b0089cbb5e0aa30d5a6",
+        "promptSha256": "e0868324fbee750bc38b72b0fb67cd25aeb62a4cb6142320eea7256dd15c436c",
+        "requestSha256": "96adbe78474106f122189e48b72e5719ad2eec450c8b1d7a5935f47a06048191",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "qa_plan_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335330797",
+        "finishedAt": "1796335340753",
+        "elapsedMs": "9956",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b294-discussion-25",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "9885",
+          "inputTokens": "1200",
+          "outputTokens": "592",
+          "thinkingTokens": "1659",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "contextVerified": true,
+      "authors": [
+        "methane",
+        "brettcannon",
+        "methane"
+      ],
+      "quoteCounts": [
+        0,
+        2,
+        1
+      ],
+      "finding": "매크로 불가 시 런타임 경고 강한 권장과 unsafe 시 문서/주석 허용 복원. 단회 관찰.",
+      "responseSha256": "aa15115300449794a1b622387ebaa392cbd79cdb4659e5867bbca1c04d2c27f5"
+    }
+  ],
+  "regression101": {
+    "tests": 366,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 358
+  },
+  "limitations": [
+    "동일 기존 토론 재사용, 새 holdout 아님",
+    "원문 ID 연결은 의미 보존 증명이 아님",
+    "운영 미채택",
+    "과거 실패 로그는 그대로 보존; 새 진단 코드는 QUESTION_OUTSIDE_FOCUS와 질문 위치 제공"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "apiCalls": 1,
+  "httpStatus": 200,
+  "pipelineStatus": "rejected",
+  "reason": "HINT_REVIEW_CONTRACT",
+  "usage": {
+    "promptTokenCount": 4358,
+    "candidatesTokenCount": 404,
+    "totalTokenCount": 7815,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4358
+      }
+    ],
+    "thoughtsTokenCount": 3053,
+    "serviceTier": "standard"
+  },
+  "httpElapsedMs": 10896,
+  "offlineApplicationOnly": true,
+  "unchangedTextOutsideTwoSentences": true,
+  "titlesAndSourceIdsUnchanged": true,
+  "remainingTemperatureHints": 0,
+  "manualSemanticReview": {
+    "temperatureUnits": "All three Fahrenheit units restored",
+    "roles": "2600 design and 1800 expected preserved",
+    "residualIssue": "can exceed becomes exceeds; source modality not fully preserved. temperature scanner does not check modality.",
+    "receipt": "repaired receipt draftQuote is a concatenation, not a contiguous quote in the corrected draft",
+    "otherKnownErrors": "Remaining mission duration and director title errors untouched; outside this limited repair"
+  },
+  "adopt": false,
+  "next": "Derive repair receipt evidence from server-owned edited spans rather than ask model to copy a second free-text quote; preserve role/modality evaluation separately. Do not accept an invalid receipt silently."
+}

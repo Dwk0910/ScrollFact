@@ -1,0 +1,44 @@
+{
+  "passages": [
+    {
+      "id": "example-20",
+      "text": "Search should feel flexible, something you can shape based on what you need. That’s why in our last release we introduced Perplexity, an AI-powered answer engine, as an optional search tool on mobile."
+    },
+    {
+      "id": "example-21",
+      "text": "Perplexity provides conversational answers with citations, making it easier to get quick summaries without sifting through multiple pages. And, as always, you choose when or whether to use it."
+    },
+    {
+      "id": "example-22",
+      "text": "You’ll find Perplexity in the search bar. It’s available globally and Perplexity maintains strict prohibitions against selling or sharing personal data."
+    },
+    {
+      "id": "example-23",
+      "text": "It’s one more way Firefox gives you choice without compromising your values."
+    }
+  ],
+  "answer": {
+    "readingUnits": [
+      {
+        "endSourceId": "example-23",
+        "title": "Perplexity 검색: 출처가 있는 답변과 사용 여부의 선택",
+        "paragraphs": [
+          {
+            "sourceIds": [
+              "example-20",
+              "example-21"
+            ],
+            "text": "글은 필요에 맞게 검색 방식을 바꿀 수 있어야 한다는 생각에서, 지난 릴리스에 AI 답변 엔진 Perplexity를 모바일의 선택적 검색 도구로 추가했다고 설명해요. Perplexity는 출처를 붙인 대화형 답변을 제공해 여러 페이지를 살피지 않고 빠르게 요약을 얻도록 돕는다고 소개해요. **언제 쓸지뿐 아니라 아예 사용할지 여부도 사용자가 선택해요.**"
+          },
+          {
+            "sourceIds": [
+              "example-22",
+              "example-23"
+            ],
+            "text": "Perplexity는 검색창에서 찾을 수 있고 전 세계에서 이용할 수 있어요. 글에 따르면 Perplexity는 개인 데이터의 판매와 공유를 엄격히 금지하고 있어요. 글에서는 이를 사용자의 가치를 훼손하지 않으면서 선택권을 제공하는 방법이라고 평가해요."
+          }
+        ]
+      }
+    ]
+  }
+}

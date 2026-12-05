@@ -1,0 +1,15 @@
+{
+  "scope": "Known B105 label failures with fixed positive/negative controls. Not new real-world holdout.",
+  "B106": {
+    "repeat1": "4/6 expected verdicts; incorrectly accepts label2 and label3; uses comment23 to justify candidate restricted to comment25, and confuses original author name",
+    "repeat2": "6/6 expected verdicts; detects best-effort addition, compiler/runtime mismatch and macro-vs-runtime substitution"
+  },
+  "B107": {
+    "isolatedLabel2": "meaning_changed, expected; explanation focuses on omitted condition rather than all target errors",
+    "isolatedLabel3": "meaning_changed, expected; correctly identifies macro-unavailable then runtime-warning-unsafe relationship",
+    "limitation": "One call per isolated candidate; source partition effect not established by repetitions."
+  },
+  "decision": "Do not use fidelity checker as acceptance certificate. Source-isolated review may reduce cross-member justification, but label correction and upstream interpretation remain unsolved.",
+  "validation": "4tasks/4HTTP structurally validated; no Java changes. Latest full regression B105:257 total/249passed/8skipped/0failures,bootJar success.",
+  "stage": "Comparing wording with supplied original only, not external fact verification. not_requested unchanged."
+}

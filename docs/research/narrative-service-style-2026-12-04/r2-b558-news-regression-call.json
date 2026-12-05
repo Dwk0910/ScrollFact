@@ -1,0 +1,49 @@
+{
+  "label": "r2-b558-news-regression",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "research-2",
+  "startedAt": 1796395324111,
+  "contract": "list-boundary-narrative-soft",
+  "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+  "promptSha256": "8e4275d5588aae626a142979f9648bf98817d0a9ae14079832c819d37b98d36d",
+  "sourceCount": 16,
+  "sourceCharacters": 1149,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "requestOrderingVersion": "research-stable-v1",
+  "requestSha256": "67262c08593d27902bff8ae84eb12abcabca3d17dfa4d2a3f28e0a1b69fe23d1",
+  "status": "failed",
+  "errorType": "ApiFailure",
+  "code": "provider_failed",
+  "providerHttp": 503,
+  "providerStatus": "UNAVAILABLE",
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 1891,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "provider_failed",
+      "elapsedMs": 2950,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    }
+  ],
+  "httpCalls": 2,
+  "finishedAt": 1796395329997,
+  "requestId": "0a81622e-5ef4-44b5-be64-e57ce0c5c885",
+  "elapsedMs": 5886
+}

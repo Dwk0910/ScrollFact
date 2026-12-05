@@ -1,0 +1,152 @@
+{
+  "batches": [
+    "B273",
+    "B274"
+  ],
+  "findings": [
+    "Before change, Java BreakIterator generated only one review slice for actual Korean paragraph with inline list markers. Error was accepted as consistent; control failed at provider.",
+    "Added conservative Hangul-ending punctuation boundaries for text without backticks, retaining all characters and source ownership. Frontend paragraph navigation unchanged.",
+    "After change requests each have two losslessly reconstructable slices, but both model calls failed at provider, so semantic benefit unassessed.",
+    "Two slices do not guarantee atomic claims: the second still contains steps and expected behavior. No automatic verification certification."
+  ],
+  "validation": {
+    "tests": 346,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "tasks": [
+    {
+      "label": "r2-b273-linked-gap",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "451ec0024eb1b1d9cde9f37c8176542005c0d99826ae6573111b2ee240f9ca2e",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "8cc51d6800ac913b2df16b14b22012e3d45fcbf9237057e0f0d6f2bb43dcbf9b",
+      "status": "fidelity_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "httpCalls": 1,
+      "elapsedMs": 2865,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 589,
+          "outputTokens": 560,
+          "thinkingTokens": null
+        }
+      ],
+      "sliceCount": 1,
+      "losslessTextVerified": true,
+      "sourceOwnershipPreserved": true,
+      "textSha256": "c903732ebec64f77ec5edee83e7a6762c205409746892800b74770e59789bc67",
+      "assessments": [
+        {
+          "candidateId": "candidate-a/s1",
+          "verdict": "consistent",
+          "reason": "해설은 원문인 section-3과 section-4의 'Steps to Reproduce:'와 각 단계(Open Copilot Chat in GitHub Codespaces, Type some explanatory text, Paste a large console log, Send the message) 및 'Expected Behavior:' 내용을 충실히 번역하고 의미를 잘 보존하여 설명하고 있으므로 consistent로 판정한다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b273-linked-control",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "8d8cca8b676090cf076e9e7b245227e400a271d93a48d193cb88417e60271a1e",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "6a1eee70a2bb7bac32a30ea216024a5443a64d6138887198529a9ef09f32c9c3",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 6723,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "sliceCount": 1,
+      "losslessTextVerified": true,
+      "sourceOwnershipPreserved": true,
+      "textSha256": "c903732ebec64f77ec5edee83e7a6762c205409746892800b74770e59789bc67"
+    },
+    {
+      "label": "r2-b274-linked-gap",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "451ec0024eb1b1d9cde9f37c8176542005c0d99826ae6573111b2ee240f9ca2e",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "37a3f072663951b16426e390dfc96c23713d29d6cbf80aa00dd45b2b00ce9f2f",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 3210,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "sliceCount": 2,
+      "losslessTextVerified": true,
+      "sourceOwnershipPreserved": true,
+      "textSha256": "c903732ebec64f77ec5edee83e7a6762c205409746892800b74770e59789bc67"
+    },
+    {
+      "label": "r2-b274-linked-control",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "8d8cca8b676090cf076e9e7b245227e400a271d93a48d193cb88417e60271a1e",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "7e124a7c70489490356ac4ea20714c23261168d0317ba1c157b9771362728504",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "httpCalls": 2,
+      "elapsedMs": 11810,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "sliceCount": 2,
+      "losslessTextVerified": true,
+      "sourceOwnershipPreserved": true,
+      "textSha256": "c903732ebec64f77ec5edee83e7a6762c205409746892800b74770e59789bc67"
+    }
+  ]
+}

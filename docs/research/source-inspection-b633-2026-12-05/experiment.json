@@ -1,0 +1,128 @@
+{
+  "experiment": "B633",
+  "run": {
+    "label": "r2-b633-original-prettier",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796452290678,
+    "contract": "production-original",
+    "caseSha256": "6db24f58ce553626fe2e779fd86d40b1c8b6ee69a911e1dcba15d455d3aa2699",
+    "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+    "sourceCount": 4,
+    "sourceCharacters": 2222,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 210000,
+    "maximumHttpCalls": 4,
+    "requestImplementation": "OriginalContentAnalysis",
+    "budgetScope": "research_shared_whole_task",
+    "stages": [
+      {
+        "stage": "body",
+        "model": "gemini-3.5-flash-lite",
+        "inputTokens": 3241,
+        "outputTokens": 1553
+      },
+      {
+        "stage": "sources",
+        "model": "gemini-3.5-flash-lite",
+        "inputTokens": 1798,
+        "outputTokens": 1139
+      },
+      {
+        "stage": "opinions",
+        "model": "gemini-3.5-flash-lite",
+        "inputTokens": 3732,
+        "outputTokens": 451
+      }
+    ],
+    "usage": {
+      "outputIncludingThoughts": 3143,
+      "promptTokenCount": 8771
+    },
+    "status": "original_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9633,
+        "inputTokens": 3241,
+        "outputTokens": 271,
+        "thinkingTokens": 1282
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 6879,
+        "inputTokens": 1798,
+        "outputTokens": 1139,
+        "thinkingTokens": null
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 1641,
+        "inputTokens": 1751,
+        "outputTokens": 250,
+        "thinkingTokens": null
+      },
+      {
+        "number": 4,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 4909,
+        "inputTokens": 1981,
+        "outputTokens": 201,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 4,
+    "finishedAt": 1796452314429,
+    "requestId": "8d9b66a7-a750-44e9-b9a9-ff1129a88054",
+    "elapsedMs": 23751
+  },
+  "decision": "통합 실행 성공/중복 생성 제거 구현, 의미 품질 미달로 기본 전환 보류",
+  "sourceCopiesExact": true,
+  "commentAssignments": [
+    "comment-1",
+    "comment-2",
+    "comment-3"
+  ],
+  "semanticReview": {
+    "preserved": [
+      "본문버전1.10.2/parser typescript/괄호제거전후/유지요구",
+      "가독성제안과전체변경반대의서로다른입장",
+      "댓글3의인용반대와자신의&&/||조건부제안구별",
+      "댓글3의불필요괄호단점은qualification에존재",
+      "50/50은검증된여론으로인증하지않음"
+    ],
+    "failures": [
+      "본문sourceBlocks.checks빈배열: 입력/출력동작보고및유지요구판단누락",
+      "BreakIterator가인라인/코드펜스의?와영문약어등에서참조분할: valA > valB ?와true : false를별개needs_verification으로선택",
+      "구절reason일부에서변경후괄호있는코드를괄호없는형태로설명",
+      "댓글해석의이유에선호50/50분산우려누락;원문/구절check에남았지만한국어입장설명에는없음",
+      "본문/댓글source복사는해설품질성공이아님"
+    ]
+  },
+  "nextAction": "먼저 코드/인라인표현을 훼손하는 참조 분할 경계를 재현하고 수정; 같은자료 지침맞추기 재호출 금지",
+  "limits": [
+    "동일실제자료의다른경로검증으로새독립일반화검증아님",
+    "이미지실호출없음",
+    "최종품질/지연개선율/503전체성공률주장금지"
+  ],
+  "productionChanges": [
+    "SourceInspectionContract와analyzeSources를통합original에연결",
+    "본문/댓글summary는서버원문복원,이미지설명만생성",
+    "본문해설과댓글관점은각전용경로에서만생성",
+    "구절유효성/외부근거불가검증보존"
+  ],
+  "serverRestarted": false
+}

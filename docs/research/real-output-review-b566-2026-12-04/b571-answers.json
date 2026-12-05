@@ -1,0 +1,46 @@
+[
+  {
+    "questionId": "q-1",
+    "status": "answered",
+    "answer": "아직 검토되지 않은 상태",
+    "excerpts": [
+      {
+        "blockId": "draft-1",
+        "quote": "아직 검토하지 않았으며"
+      }
+    ]
+  },
+  {
+    "questionId": "q-2",
+    "status": "answered",
+    "answer": "참여자가 삭제를 요청하면 내부 사본도 즉시 삭제한다",
+    "excerpts": [
+      {
+        "blockId": "draft-2",
+        "quote": "참여자가 삭제를 요청하면 내부 사본도 지우며"
+      }
+    ]
+  },
+  {
+    "questionId": "q-3",
+    "status": "answered",
+    "answer": "백업 사본을 삭제하려면 운영자의 확인이 필요하다",
+    "excerpts": [
+      {
+        "blockId": "draft-3",
+        "quote": "백업 사본의 삭제 시점은 운영자 확인이 필요하다고 했다"
+      }
+    ]
+  },
+  {
+    "questionId": "q-4",
+    "status": "answered",
+    "answer": "원인은 아직 알 수 없으며, 실제 수온 변화인지 센서 문제인지 확인되지 않았다",
+    "excerpts": [
+      {
+        "blockId": "draft-4",
+        "quote": "기기 점검이 끝나지 않아 실제 수온 변화인지 센서 문제인지는 알 수 없다"
+      }
+    ]
+  }
+]

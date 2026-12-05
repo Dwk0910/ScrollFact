@@ -1,0 +1,21 @@
+{
+  "purpose": "B637新source검사스키마+전체63오답교육이실제통합coordinator에서본문결과와함께완료되는지확인. B641동일원문재사용은추가품질튜닝아닌통합검증이며지침변경없음.",
+  "requirements": [
+    "18source blocks 누락/중복없이 유지",
+    "본문읽기단위가원문전체연결",
+    "댓글없으므로관점/댓글해석비어있음",
+    "source별summary원문서버복원",
+    "모든quote원문내정확연속인용",
+    "근거배열비어있고지원/반증/충돌인증없음",
+    "새구절schema의reason은서버고정안내",
+    "실제stages body/sources만 존재,사용량합계일치"
+  ],
+  "budget": "sameproductioncaller,sharedwholeexperimentmax4HTTP/210s. Production normally has stage budgets.",
+  "notProven": [
+    "HTTP업로드/DOM파서/브라우저UI",
+    "댓글/이미지동작",
+    "외부사실검증",
+    "의미완전성/범용성"
+  ],
+  "decision": "실패시같은글지침패치반복하지않고원인을증거로분리. 부분결과로전체성공표시금지."
+}

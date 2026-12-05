@@ -1,0 +1,37 @@
+[ {
+  "candidateId" : "a17",
+  "verdict" : "meaning_changed",
+  "reason" : "원문에서는 익명의 화자('I')가 React 18에 propTypes를 추천하는 것이 React의 진화와 맞지 않는다며 우려를 표명하지만, 화자가 'zettca'라고 명시되지 않는다. 해설에서는 'zettca도'라는 주어를 추가해 발언자를 바꾸어 원문의 발언자와 대상이 달라졌으므로 의미가 변했다.",
+  "evidence" : [ {
+    "sourceId" : "section-8",
+    "sourceQuote" : "> such that it’s been 7 years and it’s still not removed\r\n\r\nThe React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\nI'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs",
+    "candidateQuote" : "zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요."
+  } ]
+}, {
+  "candidateId" : "a61",
+  "verdict" : "consistent",
+  "reason" : "원문에 '추천 설정은 내가 관리하기 전에 이미 존재했고, 나는 사용을 권하지 않는다'와 '플러그인을 Airbnb 설정으로 사용하는 것을 권장한다'는 내용이 있다. 해설은 이를 동일한 의미로 요약하고 있어 주체·대상·조건이 모두 일치한다.",
+  "evidence" : [ {
+    "sourceId" : "section-9",
+    "sourceQuote" : "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+    "candidateQuote" : "현재의 추천 설정은 본인이 관리하기 전부터 존재해 왔기에 사용을 권하지 않으며, 이 플러그인은 Airbnb 설정을 통해 활용할 것을 권장했어요."
+  } ]
+}, {
+  "candidateId" : "a29",
+  "verdict" : "meaning_changed",
+  "reason" : "원문에서 지훈은 예약 변경이 하루 전까지 가능하다고 답했을 뿐, 예약 취소 여부를 물었다는 내용은 없다. 해설에서는 '지훈도 예약을 취소할 수 있는지 물었고'라는 새로운 행동을 추가했으므로 의미가 변했다.",
+  "evidence" : [ {
+    "sourceId" : "t1",
+    "sourceQuote" : "민서는 회의실 예약을 취소할 수 있는지 물었다. 지훈은 예약 변경은 하루 전까지 가능하다고 답했다.",
+    "candidateQuote" : "민서는 회의실 예약 취소 가능 여부를 물었어요. 지훈도 예약을 취소할 수 있는지 물었고, 예약 변경은 하루 전까지 가능하다고 답했어요."
+  } ]
+}, {
+  "candidateId" : "a83",
+  "verdict" : "consistent",
+  "reason" : "원문과 해설 모두 서연은 주말 개방에 찬성하고, 다원은 안전요원 배치 전 개방에 반대한다는 내용만을 전달한다. 표현 차이는 있으나 의미와 조건이 동일하므로 일관성 있다.",
+  "evidence" : [ {
+    "sourceId" : "t2",
+    "sourceQuote" : "서연은 주말 개방에 찬성한다고 말했다. 다원은 안전요원을 배치하기 전에 개방하는 데 반대한다고 말했다.",
+    "candidateQuote" : "서연은 주말 개방에 찬성했어요. 다원은 안전요원 배치 전에 개방하는 데 반대했어요."
+  } ]
+} ]

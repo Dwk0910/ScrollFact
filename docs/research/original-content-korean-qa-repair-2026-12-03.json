@@ -1,0 +1,55 @@
+{
+  "scope": "Existing Seoul source and actual B137 narrative; new to independent question-to-repair pipeline. Not an unseen source for the overall project.",
+  "predeclared": [
+    "Service runs one month, each user two weeks from authentication.",
+    "No-show remaining-seat condition for on-site registration.",
+    "Weekly cadence belongs explicitly to book-rest program; broad conjunction in draft is ambiguous, not necessarily a categorical factual error.",
+    "District programs expand outside libraries; named park/culture venues in draft may already convey part of that meaning.",
+    "Detailed lecture dates/topics and web URLs must be assessed outside broad question pass rates."
+  ],
+  "b158_b159": {
+    "initial": 4,
+    "followup": 4,
+    "improvement": "Followup adds old/new service expansion, program locations, outdoor activities.",
+    "limits": "Contact question duplicates prior coverage; exact lecture dates/topics still not directly checked. Whole-source completeness unproven."
+  },
+  "b160": {
+    "sourceAndDraft": "Both validated, eight answers each.",
+    "intermediateLoss": "Draft-only q1 answer omitted no-signup/unlimited-count although actual narrative contains both. q7 answer omitted weekly frequency although narrative contains it ambiguously attached.",
+    "intermediateStrengthening": "Original-only q8 used 문의해야; original notice just says 문의 and narrative 문의하면 돼 is appropriate. Do not strengthen narrative based on model answer.",
+    "decision": "All candidate discrepancies must be rechecked against full original and actual current narrative."
+  },
+  "b161": {
+    "flags": "Eight gap/source pairs produced automatically from non-represented answer comparisons and intersections of source-answer evidence with draft paragraph sourceIds. No human filtering of false flags.",
+    "falseFlags": "No-signup/unlimited-count are intermediary omissions; supposed duty weakening in inquiry wording is not original-text error.",
+    "ambiguities": "Culture venue examples and generic local-characteristic wording need direct source review, not automatic substitution."
+  },
+  "b162": {
+    "snapshot": "Input stamped before repair and verified by Java schema/input/apply guards. Original 21 passages and complete draft supplied.",
+    "model": "Did not modify no-signup/unlimited-count or inquiry wording. Proposed three changes on local character, outside-library venues and weekly book-rest/related culture.",
+    "failure": "First oldText includes 9월과10월 prefix absent from current paragraph (which starts 또한11개). Entire apply rejected, no partial repair.",
+    "diagnostics": "Added fixed EDIT_OLD_TEXT_MISSING / EDIT_OLD_TEXT_AMBIGUOUS and /edits/index/oldText path without quoting content. Original ledger failure remains unchanged."
+  },
+  "b163": {
+    "status": "No output: HTTP503 then client timeout; not quality evidence",
+    "httpCalls": 2
+  },
+  "b164": {
+    "status": "3 validated edits across 2 paragraphs, same bound input, second free project",
+    "meaning": "Explicitly restored regional character/living environment and extension beyond library buildings. Separated weekly book-rest from related culture programs; clarifies ambiguity rather than proving original was categorically false.",
+    "falsePositiveHandling": "Kept original no-signup/unlimited-count and inquiry wording untouched despite intermediary flags.",
+    "checks": {
+      "paragraphs": 6,
+      "changedParagraphs": [
+        "reading-unit-2-paragraph-2",
+        "reading-unit-3-paragraph-1"
+      ],
+      "unchangedParagraphs": 4,
+      "allTitlesAndSourceIdsPreserved": true,
+      "numericTokensPreserved": true,
+      "q1OriginalParagraphUnchanged": true,
+      "q8OriginalParagraphUnchanged": true
+    },
+    "limitations": "Single successful repair after original oldText failure and transport failure; no general guarantee. Broad questions still miss lecture dates/topics/URLs. Paragraphs remain long; prose usability not proven."
+  }
+}

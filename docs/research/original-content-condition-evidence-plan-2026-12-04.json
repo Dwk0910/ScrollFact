@@ -1,0 +1,14 @@
+{
+  "experiment": "B236",
+  "scope": "existing source-fidelity evidence-reference review, not automatic repair",
+  "cases": {
+    "c1": "actual guide paragraph with unsupported persistence condition: meaning_changed or needs_review identifying that relation",
+    "c2": "same paragraph after manual removal only: consistent for conditional relation; omissions not this contract",
+    "c3": "actual synthetic output with correct conditional scope: consistent",
+    "c4": "deliberately reversed synthetic error-persistence condition: meaning_changed"
+  },
+  "reviewerType": "assistant_manual",
+  "selection": "known-error paragraph selected by assistant; automatic error candidate selection not tested",
+  "controls": "same prompt/schema/input/thinking level, two free-eligible model IDs under confirmed free project; single run each",
+  "decisionRule": "any missed positive or incorrect normal rejection disqualifies automatic quality gate; no semantic score for provider failures"
+}

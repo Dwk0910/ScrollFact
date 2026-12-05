@@ -1,0 +1,84 @@
+{
+  "batch": "B648",
+  "assessment": "substantial_backend_changes_and_limited_useful_outputs; full_goal_completion_not_proven",
+  "apiCalls": 0,
+  "requirements": [
+    {
+      "requirement": "짧은 원문들을 의미 단위로 묶어 해설",
+      "state": "implemented_and_observed",
+      "evidence": [
+        "paragraph-invariance-b624-2026-12-05/experiment.json",
+        "original-lessons-live-b642-2026-12-05/original-output.json"
+      ],
+      "limit": "분할된17원문→5단위, 실제안내18원문→3단위 관찰. 모든 글의 의미 충실도 인증은 아님."
+    },
+    {
+      "requirement": "원문 구조·조건·발언자 보존 개선",
+      "state": "partial_quality_improvement",
+      "evidence": [
+        "source-markup-b628-2026-12-05/verification.json",
+        "markup-transfer-b629-2026-12-05/experiment.json",
+        "code-boundaries-b634-2026-12-05/verification.json"
+      ],
+      "limit": "수정 표시를 통한 현재조건 구별 개선과 코드 인용 경계 보존. B642 조건 축소·주어 모호성, B645 생성 코드 표기 오류 잔존."
+    },
+    {
+      "requirement": "댓글의 관점과 명시된 이유를 원문에 연결",
+      "state": "implemented_and_observed",
+      "evidence": [
+        "final-comments-b645-2026-12-05/experiment.json",
+        "final-comments-b645-2026-12-05/perspectives.json"
+      ],
+      "limit": "실제 공개 토론 댓글3개 지지/반대/조건부제안 구분. 한 댓글 복수 쟁점과 범용성은 미완료."
+    },
+    {
+      "requirement": "외부 검증과 원문 분석 분리",
+      "state": "implemented_and_tested",
+      "evidence": [
+        "original-integration-b631-2026-12-05/verification.json",
+        "original-image-contract-b647-2026-12-05/verification.json"
+      ],
+      "limit": "1단계 not_requested/외부근거미수집. 새로운2단계 API 구현을 의미하지 않음."
+    },
+    {
+      "requirement": "누적 오답 교육과 쉬운 영어 지침 비교",
+      "state": "implemented_and_compared",
+      "evidence": [
+        "english-guidance-b640-2026-12-05/experiment.json",
+        "failure-lessons-transfer-b641-2026-12-05/experiment.json"
+      ],
+      "limit": "63사례 실제요청연결. 영어 효과 미입증으로 한국어 유지. 예시 추가의 범용 개선율 미입증, 입력비용 증가."
+    },
+    {
+      "requirement": "원문 맥락 연결 Context Guard 연구",
+      "state": "research_only",
+      "evidence": [
+        "context-applicability-b397-2026-12-04/experiment.json"
+      ],
+      "limit": "적용대상/비교 분리 후보 연구. 놓치는 조건이 남고 운영API 미통합."
+    },
+    {
+      "requirement": "실사용 연결과 전체 안정성",
+      "state": "incomplete",
+      "evidence": [
+        "original-final-comments-b644-2026-12-05/experiment.json",
+        "original-image-contract-b647-2026-12-05/verification.json"
+      ],
+      "limit": "본문·구절·댓글 경로 개별증거 및HTTP mock통합은 있음. 최신 댓글포함 전체실호출은503중단. 기존확장 reader 유지/운영서버 미재시작."
+    }
+  ],
+  "acceptance": "B643 latest user practical criterion; minor wording is nonblocking",
+  "remainingImportantErrors": [
+    "B642 previous-application whether narrowed to only-if-positive",
+    "B642 missing employee actor in withdrawal condition",
+    "B645 generated && corrupted while original quote is intact"
+  ],
+  "notClaimed": [
+    "paid-service-ready",
+    "universal semantic correctness",
+    "current extension switched to original",
+    "Context Guard production API",
+    "provider success rate from selected cases"
+  ],
+  "nextWorkPriority": "중요한 국소 의미 오류의 대응을 기존 연구와 대조하되, 같은 사례 재호출·새 모델 순회는 하지 않음"
+}

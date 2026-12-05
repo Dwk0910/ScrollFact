@@ -1,0 +1,139 @@
+{
+  "experiment": "B588",
+  "reviewer": "assistant_manual",
+  "contract": "production original-comment reading prompt/input/schema through Groq research transport",
+  "output": {
+    "commentReadings": {
+      "comment-1": {
+        "target": "removal of react/prop-types rule from the recommended configuration",
+        "position": "opposes removal; rule should not be removed",
+        "reason": "it also enforces TypeScript types",
+        "qualification": "but it should not allow or suggest runtime propTypes for React 19+",
+        "ownQuoteRef": "all"
+      },
+      "comment-2": {
+        "target": "automatic disabling of react/prop-types rule",
+        "position": "suggests the rule be disabled automatically under certain conditions",
+        "reason": "",
+        "qualification": "if React version is 15 or newer and TypeScript is not used",
+        "ownQuoteRef": "all"
+      },
+      "comment-3": {
+        "target": "automatic disabling of rule for React 15-18",
+        "position": "disagree that disabling makes sense",
+        "reason": "non-TS propTypes work fine in React 15, 16, 17, and 18",
+        "qualification": "",
+        "ownQuoteRef": "s1"
+      },
+      "comment-4": {
+        "target": "including deprecated propTypes rule in the recommended ruleset",
+        "position": "should not be in the recommended ruleset",
+        "reason": "it encourages users to add deprecated functionality",
+        "qualification": "even though it still works and will be silently ignored in the next React version",
+        "ownQuoteRef": "all"
+      },
+      "comment-5": {
+        "target": "recommendation of the prop-types rule in the config",
+        "position": "the rule is worth recommending",
+        "reason": "it adds a lot of value and has persisted for 7 years without being removed",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "comment-6": {
+        "target": "recommendation to add propTypes in React 18",
+        "position": "question",
+        "reason": "doesn't understand why recommend adding propTypes now if they will be removed in React 19",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "comment-7": {
+        "target": "including deprecated APIs in the recommended ESLint config",
+        "position": "opposes recommending deprecated APIs",
+        "reason": "it works against React's evolution and progress",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "comment-8": {
+        "target": "propTypes checks and the recommended config",
+        "position": "propTypes checks should be automatically disabled in React 19+, and recommended config should be removed or align with Airbnb config",
+        "reason": "the rule checks more than just propTypes and for future compatibility",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      }
+    }
+  },
+  "requestChecks": {
+    "sameSystemInstruction": true,
+    "koreanInstructionPresent": true,
+    "sourceOnlyInput": "validated by GroqResearchReplay; no saved interpretations/expected answers forwarded"
+  },
+  "usage": {
+    "prompt_tokens": 3042,
+    "completion_tokens": 2598,
+    "total_tokens": 5640,
+    "reasoning_tokens": 2126
+  },
+  "httpCalls": 1,
+  "httpElapsedMs": 6033,
+  "review": [
+    {
+      "commentId": "comment-1",
+      "finding": "規칙 유지/TS 타입 이유/React19+ runtime 예외 모두 유지.",
+      "verdict": "main_relation_preserved"
+    },
+    {
+      "commentId": "comment-2",
+      "finding": "React15+ AND non-TS 조건 유지. 첫 eslint 후 propTypes 추가 경험은 해석에서 생략. reason 빈값은 그 경험을 명시 인과로 만들지 않아 오류로 단정하지 않음.",
+      "verdict": "condition_preserved_experience_omitted"
+    },
+    {
+      "commentId": "comment-3",
+      "finding": "15~18 정상 동작을 이유로 자동 비활성화 제안에 반대함을 유지.",
+      "verdict": "main_relation_preserved"
+    },
+    {
+      "commentId": "comment-4",
+      "finding": "추천 포함 반대/추가 유도 이유/현재 작동과다음버전무시 단서 유지. 인용된2017날짜는 생략되어 전체내용완비는 아님.",
+      "verdict": "main_relation_preserved"
+    },
+    {
+      "commentId": "comment-5",
+      "finding": "가치/7년미제거를 추천이유로 유지. 팀의 부정평가만으로 비추천할 이유가 안 된다는 반론은 생략.",
+      "verdict": "partial"
+    },
+    {
+      "commentId": "comment-6",
+      "finding": "질문임은 유지하지만 비TypeScript 사용자라는 적용대상이 어떤 필드에도 없음. position=question만으로는 질문내용이 빈약하고 reason에 질문이 들어감.",
+      "verdict": "scope_omitted"
+    },
+    {
+      "commentId": "comment-7",
+      "finding": "recommended 반대는 유지. opt-in 규칙 존재수용, 호환성 유지가deprecated상태를 없애지않는다는 반론은 누락.",
+      "verdict": "qualification_omitted"
+    },
+    {
+      "commentId": "comment-8",
+      "finding": "이전버전optout수용 조건/현재설정비권고/airbnb사용권고/semver major 조건 누락. 조건부향후계획을 should로 변형. for future compatibility는 원문명시이유가 아님.",
+      "verdict": "failed"
+    }
+  ],
+  "languageFinding": "English field values despite Korean instruction. B586 clustering omission is not the only possible language cause.",
+  "decision": "Do not switch full perspective pipeline to Groq. Grouping result B586 cannot be generalized to extraction accuracy. Do not repeat calls until this exact case passes.",
+  "productionChanges": false,
+  "researchChanges": "original-reading replay adapter validates original-only input, exact schema and quote ownership; preserves output without mutation",
+  "tests": {
+    "total": 485,
+    "passed": 475,
+    "skipped": 10,
+    "failed": 0,
+    "bootJar": "passed",
+    "setupFailure": "test JSON node mutation needed ObjectNode cast; fixed before any API call"
+  },
+  "limits": [
+    "one known development thread",
+    "manual review not independent gold",
+    "does not assess factual truth of React claims",
+    "reasoning tokens are included in completion_tokens"
+  ],
+  "next": "Evaluate explicit source-anchored coverage for compound comments against both normal short replies and long replies. Reuse existing multi-position/coverage tools; no assumption extra fields solve omissions. Keep source interpretation and external verification separate."
+}

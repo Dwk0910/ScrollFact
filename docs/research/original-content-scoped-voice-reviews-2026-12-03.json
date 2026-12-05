@@ -1,0 +1,48 @@
+{
+  "scope": "B92 known-source regression; Firefox/Naver comparison against previous B91 run, PEP paired in this batch. Not single-variable proof.",
+  "candidate": "B91 compact prompt + unit-opening attribution + paragraph-role separation + exact identifier/path preservation example",
+  "firefox": {
+    "improved": [
+      "exact Settings → Customize → App Icon",
+      "author handle restored",
+      "translation section split into three paragraphs",
+      "neutral functional titles"
+    ],
+    "remaining": [
+      "reporting verbs still repeated",
+      "privacy wording becomes no leakage",
+      "long block and promotional framing remain partly"
+    ]
+  },
+  "naver": {
+    "improved": [
+      "closing-price criterion restored",
+      "planned decision and direct-acquisition scope preserved"
+    ],
+    "regressed": [
+      "explicit 2일 becomes dangling 이날 again",
+      "article interpretation partly in narrator voice"
+    ],
+    "reasonNotAdopted": "known critical date missing despite fluent wording"
+  },
+  "pep": {
+    "candidatePreserved": [
+      "public API details",
+      "special name exception",
+      "minimum two years vs preferred five years",
+      "soft deprecation retains tests/no removal schedule",
+      "exact macro/decorator and history URLs"
+    ],
+    "candidateMissingOrChanged": [
+      "undocumented does not automatically mean private omitted",
+      "writing PEP possibility becomes procedural step",
+      "new function may be added becomes definite addition",
+      "C compiler warning alternative compressed into action",
+      "deprecated translated as support ended in places can imply stronger lifecycle status"
+    ],
+    "control": "Undocumented exception and compiler-warning allowance preserved but dense repeated reporting verbs and condition compression remain."
+  },
+  "decision": "No default deployment. Exact surface preservation improved but completeness still unstable. Record per-requirement tradeoffs instead of aggregate success.",
+  "stage": "No external validation; unchanged not_requested.",
+  "prompt": "backend/ScrollFact/src/test/resources/quality/prompts/r2-b92-scoped-voice-candidate.ko.txt"
+}

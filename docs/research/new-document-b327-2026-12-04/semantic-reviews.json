@@ -1,0 +1,127 @@
+{
+  "tasks": [
+    {
+      "label": "r2-b327-rust185",
+      "model": "gemini-3.1-flash-lite",
+      "contract": "semantic-groups",
+      "caseSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "promptSha256": "07aeba61f6b5f50d265f17e162ee5bfe2c64a0c19f711879c227cb042f7ea78f",
+      "requestSha256": "ffa563bdde1685291a9b2496510f039cee11d1ba126df00c5c6b28cd4629f597",
+      "elapsedMs": 12148,
+      "httpCalls": 1,
+      "rubricId": "b327-new-source-conditions-v1",
+      "reviewerType": "assistant_manual",
+      "preserved": 1,
+      "lost_or_changed": 6,
+      "unassessed": 0,
+      "coverageScope": "selected_requirements",
+      "recordedAttempts": 1,
+      "inputTokensKnownSum": 4175,
+      "inputTokensReportedAttempts": 1,
+      "outputTokensKnownSum": 2635,
+      "outputTokensReportedAttempts": 1,
+      "thinkingTokensKnownSum": 2780,
+      "thinkingTokensReportedAttempts": 1
+    }
+  ],
+  "criteria": [
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "opt_in",
+      "definition": "Edition 전환은 선택적이며 하위 호환성 위험을 관리하는 장치임",
+      "reviewerType": "assistant_manual",
+      "verdict": "preserved",
+      "sourceIds": "section-8",
+      "outputPointers": "/readingUnits/1/paragraphs/0/text",
+      "note": "선택적으로 적용하는 호환성 관리라는 의미가 남음.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "capture_condition",
+      "definition": "use<..>가 없을 때의 기본 캡처 규칙 변경",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-11",
+      "outputPointers": "/readingUnits/1/paragraphs/0/text",
+      "note": "규칙 이름만 남고 use<..>가 없을 때라는 적용 조건이 빠짐.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "migration_limit",
+      "definition": "cargo fix는 의미 보존을 위한 보수적 변환이며 추천 방식은 아님",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-42",
+      "outputPointers": "/readingUnits/1/paragraphs/0/text",
+      "note": "보수적인 도구는 남지만 결과가 추천이 아니라는 한계와 새 의미를 선택할 수 있다는 대안이 빠짐.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "async_borrow",
+      "definition": "기존 closure+async block의 캡처 빌림 한계와 async closure의 차이",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-46",
+      "outputPointers": "/readingUnits/3/paragraphs/0/text",
+      "note": "캡처한 값에서 빌릴 수 있다는 차이를 단순히 로컬 값 캡처 가능 여부로 바꿈.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "diagnostic_scope",
+      "definition": "진단 메시지 추천을 제어하는 속성의 범위",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-52",
+      "outputPointers": "/readingUnits/3/paragraphs/0/text",
+      "note": "불필요한 정보를 숨긴다는 포괄어만 남고 지정한 trait 구현의 진단 추천을 제어하는 범위가 흐려짐.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "tuple_range",
+      "definition": "튜플 길이1~12 범위와 기존 쌍 지원의 확장",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-60",
+      "outputPointers": "/readingUnits/4/paragraphs/0/text",
+      "note": "최대12는 남았지만 최소1개부터라는 범위가 빠짐.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    },
+    {
+      "label": "r2-b327-rust185",
+      "rubricId": "b327-new-source-conditions-v1",
+      "criterion": "home_timing",
+      "definition": "현재 동작 수정과 이후 릴리스의 deprecated 해제 시점 구분",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "section-64",
+      "outputPointers": "/readingUnits/4/paragraphs/0/text",
+      "note": "현재 버그 수정은 남지만 deprecated 해제는 이후 릴리스라는 시점이 빠짐.",
+      "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+      "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21"
+    }
+  ],
+  "notes": [
+    "Selected requirements only; all preserved is not whole-output correctness.",
+    "Assistant review is not independent human evaluation. Unknown is not pass or fail.",
+    "No ranking across different inputs, prompts, contracts or rubrics.",
+    "Tokens are per reviewed task, not repeated on each criterion row. Missing usage is not zero.",
+    "Hashes bind annotations to files; pointer existence does not validate semantic judgments."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "decision": "do not use model-generated source answers as gold; exact quotation validation does not certify paraphrase",
+  "pairedResults": [
+    {
+      "questionId": "q-1",
+      "sourceAnswer": "아직 검토되지 않은 상태",
+      "candidateAnswer": "아직 검토 중이다",
+      "sourceExcerpts": [
+        {
+          "blockId": "draft-1",
+          "quote": "아직 검토하지 않았으며"
+        }
+      ],
+      "candidateExcerpts": [
+        {
+          "blockId": "draft-1",
+          "quote": "주 단위 날짜로 바꾸어도 되는지는 아직 검토 중이라고 했고"
+        }
+      ]
+    },
+    {
+      "questionId": "q-2",
+      "sourceAnswer": "참여자가 삭제를 요청하면 내부 사본도 즉시 삭제한다",
+      "candidateAnswer": "즉시",
+      "sourceExcerpts": [
+        {
+          "blockId": "draft-2",
+          "quote": "참여자가 삭제를 요청하면 내부 사본도 지우며"
+        }
+      ],
+      "candidateExcerpts": [
+        {
+          "blockId": "draft-2",
+          "quote": "참여자가 삭제를 요청하면 내부 사본도 즉시 지우지만"
+        }
+      ]
+    },
+    {
+      "questionId": "q-3",
+      "sourceAnswer": "백업 사본을 삭제하려면 운영자의 확인이 필요하다",
+      "candidateAnswer": "백업 사본을 삭제하려면 운영자의 확인이 필요하다",
+      "sourceExcerpts": [
+        {
+          "blockId": "draft-3",
+          "quote": "백업 사본의 삭제 시점은 운영자 확인이 필요하다고 했다"
+        }
+      ],
+      "candidateExcerpts": [
+        {
+          "blockId": "draft-3",
+          "quote": "백업 사본을 삭제하려면 운영자의 확인이 필요하다고 했어요."
+        }
+      ]
+    },
+    {
+      "questionId": "q-4",
+      "sourceAnswer": "원인은 아직 알 수 없으며, 실제 수온 변화인지 센서 문제인지 확인되지 않았다",
+      "candidateAnswer": "기기 점검이 아직 끝나지 않아 실제 수온 변화인지 센서 문제인지는 알 수 없다",
+      "sourceExcerpts": [
+        {
+          "blockId": "draft-4",
+          "quote": "기기 점검이 끝나지 않아 실제 수온 변화인지 센서 문제인지는 알 수 없다"
+        }
+      ],
+      "candidateExcerpts": [
+        {
+          "blockId": "draft-4",
+          "quote": "기기 점검이 아직 끝나지 않아 실제 수온 변화인지 센서 문제인지는 알 수 없어요."
+        }
+      ]
+    }
+  ],
+  "manualFindings": {
+    "q-1": "correctly distinguishes not-started and in-progress",
+    "q-2": "source answer invents immediately absent from exact quote; masks actual draft error",
+    "q-3": "source answer changes timing confirmation into action prerequisite despite exact quote; masks draft error",
+    "q-4": "normal uncertainty preserved"
+  },
+  "remaining": "manual questions and original expected answers; no automatic correction or broad quality claim",
+  "reportedSuccessfulPairTokens": 4344,
+  "sourceCallMs": 2948,
+  "candidateCallMs": 3404,
+  "failedAttempt": "B570 network failure usage unknown; not zero; wall time not inference duration"
+}

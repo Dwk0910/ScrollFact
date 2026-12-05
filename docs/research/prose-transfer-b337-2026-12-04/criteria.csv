@@ -1,0 +1,17 @@
+﻿label,id,definition,verdict,note
+r2-b337-production,timeline,12월24접근과26늦게수신한상태신호를구분,preserved,24일 접근과26일 늦은 신호 수신 구분
+r2-b337-production,pending_data,"현재안전확인만전송,과학자료는향후위치에서전송예정",lost_or_changed,안전 신호만 수신했고 데이터는 미래임을 보존했으나 전송 가능한 위치에 도달해야 한다는 조건 생략
+r2-b337-production,heat,코로나100만F초과/설계2600F/예상1800F/실온유지구분,lost_or_changed,100만/2600/실온 유지하나 예상1800F와 저밀도 조건 생략
+r2-b337-production,orbit,금성7회/최종11월6일/3개월주기/주임무잔여기간유지,lost_or_changed,"금성7회와11월6일 보존,3개월 주기와 주임무 잔여기간 유지 생략"
+r2-b337-production,attribution,"태양풍가속이해발언은Szabo의말로,추가자료기대구분",preserved,Szabo의 현재 이해 발언과 이번 접근의 추가 자료 기대를 발언으로 전함
+r2-b337-production,origin,2021코로나경계돌출과골짜기/스위치백광구기원,preserved,2021 경계의 불규칙함과 스위치백 광구 기원 보존
+r2-b337-production,plans,2025년3월22일6월19일은작성당시예정,preserved,두 날짜를 예정으로 유지
+r2-b337-production,rationale,지구우주기술영향및거주가능세계탐색/고온원인태양풍기원입자가속연구목적,preserved,Fox의 기술 영향/거주 가능 행성 목적과 코로나 고온·태양풍·입자 가속 연구 이유 보존
+r2-b337-corrected,timeline,12월24접근과26늦게수신한상태신호를구분,lost_or_changed,24일/26일 구분은 있으나 늦은 시간이라는 세부 정보 생략
+r2-b337-corrected,pending_data,"현재안전확인만전송,과학자료는향후위치에서전송예정",lost_or_changed,미래 전송은 유지하나 안전 신호만 수신한 상태와 위치 조건을 명확히 남기지 않음
+r2-b337-corrected,heat,코로나100만F초과/설계2600F/예상1800F/실온유지구분,lost_or_changed,100만/2600/실온 유지하나 예상1800F와 저밀도 조건 생략
+r2-b337-corrected,orbit,금성7회/최종11월6일/3개월주기/주임무잔여기간유지,preserved,7회·11월6일·3개월·남은 주임무 기간 유지 보존
+r2-b337-corrected,attribution,"태양풍가속이해발언은Szabo의말로,추가자료기대구분",lost_or_changed,향후 근접 자료로 더 이해할 것이라는 기대를 더 가까이서 파악할 수 있게 되었다는 성과로 전함
+r2-b337-corrected,origin,2021코로나경계돌출과골짜기/스위치백광구기원,lost_or_changed,기원을 찾았다고만 하고 광구를 누락
+r2-b337-corrected,plans,2025년3월22일6월19일은작성당시예정,preserved,두 날짜를 예정으로 유지
+r2-b337-corrected,rationale,지구우주기술영향및거주가능세계탐색/고온원인태양풍기원입자가속연구목적,preserved,각 연구 목적은 유지. 광속 절반 수치는 별도 누락이며 이 기준의 보존을 전체 내용 보존으로 해석하지 않음

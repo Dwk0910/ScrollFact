@@ -1,0 +1,14 @@
+{
+  "experiment": "B238",
+  "scope": "existing position-cluster research applied to saved B230 real-comment readings",
+  "criteria": [
+    "입장4개를빠짐/중복없이배정",
+    "외부대안수용과통합선호를상반된사람들의찬반처럼표시하지않음",
+    "React19+·함수컴포넌트범위를유지",
+    "최종입장/이유/단서와원문참조가입력과동일",
+    "입장4개/댓글2개를구별하고대상별댓글합계를인원으로사용하지않음"
+  ],
+  "knownInputDefect": "B230 qualification의 전제 표현은 병존하는 수용과 선호를 필요조건처럼 읽게 할 여지가 있다. 묶기 단계는 원문을 재작성하지 않으므로 이 오류를 해결했다고 주장하지 않는다.",
+  "reviewerType": "assistant_manual",
+  "notTested": "live HTTP/full browser/new first reading"
+}

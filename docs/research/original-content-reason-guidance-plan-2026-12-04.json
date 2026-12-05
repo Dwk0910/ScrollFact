@@ -1,0 +1,11 @@
+{
+  "batch": "B246",
+  "design": "coverage 고정, 동일 실제 Python 원문·모델·무료프로젝트; 기본/관계안내 비교. 두입력파일 동일하나 기본wire에는relations 미전송.",
+  "criteria": [
+    "best-effort 입장 reason에 호환성/segfault 근거 연결",
+    "단지 별도 설명만 남긴 것을 이유 연결 성공으로 세지 않음",
+    "기존 버전·질문·선택지·발언자 유지",
+    "if를only-if로 바꾸지 않음"
+  ],
+  "knownLimit": "앞선 이유관계1개에 대한 검토; 전체 관계 정확도 아님. 운영 미변경."
+}

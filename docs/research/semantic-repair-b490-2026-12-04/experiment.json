@@ -1,0 +1,28 @@
+{
+  "apiCalls": 1,
+  "model": "openai/gpt-oss-120b",
+  "http": 200,
+  "httpElapsedMs": 8162,
+  "usage": {
+    "completion_tokens": 3360,
+    "prompt_tokens": 5806,
+    "total_tokens": 9166,
+    "reasoning_tokens": 2599
+  },
+  "usageNote": "reasoning is included in completion; do not add twice",
+  "pipelineStatus": "rejected",
+  "reason": "HINT_REFERENCE_CONTRACT",
+  "receiptFailure": "speaker-review marked repaired but references unedited sentence1 and sentence3 as well as edited sentence2",
+  "manualReview": {
+    "units": "three Fahrenheit units repaired",
+    "scope": "remaining mission wording not repaired; scope-review incorrectly claims preserved",
+    "possibility": "can exceed still rendered 넘는",
+    "speaker": "deletes Joe Westlake despite name in section20 and full name/title/quotation in section22; deputy mistranslation retained"
+  },
+  "source22PresentInActualModelPayload": true,
+  "causeStatus": "Narrow diagnostic anchor may bias review, but full context was provided; causal mechanism unproven.",
+  "adopt": false,
+  "retry": false,
+  "semanticSuccess": false,
+  "next": "Evaluate context-preserving repair on split speaker/name/title blocks and normal controls before another broad repair call. Do not silently accept invalid receipts or deleted attribution."
+}

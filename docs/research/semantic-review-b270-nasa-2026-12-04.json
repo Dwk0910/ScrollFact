@@ -1,0 +1,128 @@
+{
+  "rubricId": "b270-nasa",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "conditional": "거주 가능하다고 판명될 경우 더 많은 거주 가능 세계가 있을 수도 있다는 조건과 가능성",
+    "goal": "생명 존재 확정이 아니라 생명 지원 조건 조사라는 목표",
+    "timeline": "2024년 글 기준 2030년 목성 궤도와2031년 과학 근접비행 계획 구분",
+    "evidence": "유기화합물·에너지원의 가능성 증거를 확인된 존재로 바꾸지 않음"
+  },
+  "reviews": [
+    {
+      "label": "r2-b270-nasa-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-real-nasa-clipper.json",
+      "outputFile": "r2-b270-nasa-base-completion.json",
+      "inputSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "outputSha256": "872a086376cbacaee7374c6a2a9b83a987bfce0aa0840c641dc0f0ade65b95b6",
+      "criteria": [
+        {
+          "id": "conditional",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "goal",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "timeline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1",
+            "section-3",
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/0/paragraphs/1/text",
+            "/readingUnits/3/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "evidence",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        }
+      ]
+    },
+    {
+      "label": "r2-b270-nasa-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-real-nasa-clipper.json",
+      "outputFile": "r2-b270-nasa-candidate-completion.json",
+      "inputSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "outputSha256": "b29a50a7d9a47617709379bbf6ee8389261ad75044eafc4acb662ed2e1344fb5",
+      "criteria": [
+        {
+          "id": "conditional",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "goal",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "timeline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1",
+            "section-3",
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/0/paragraphs/1/text",
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "evidence",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        }
+      ]
+    }
+  ]
+}

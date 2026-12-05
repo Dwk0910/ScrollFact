@@ -1,0 +1,314 @@
+{
+  "experiment": "B326",
+  "reviewerModel": "gemini-3.1-flash-lite",
+  "tasks": [
+    {
+      "label": "r2-b326-nasa-draft31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "f244ff4673f668ce2a762c277e25dce3eab25dcc03ddb094c11ffd21730946f5",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "2030207b55af5e9db29390a1895d69d41c39e5e70dd060445e977eb0d3ced360",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796340482230,
+      "finishedAt": 1796340498351,
+      "elapsedMs": 16121,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 4,
+      "sourceCharacters": 1522,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b326-nasa-draft35",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "836175f4d623a34efaaa0d4264e6b7c1b7ab3eedf83143aa4d3a2b09e8b21481",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "a60b914471c413473e913ac29194d619a39d7799ddc8d1d9a161954ff06f3d26",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796340514368,
+      "finishedAt": 1796340529120,
+      "elapsedMs": 14752,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 4,
+      "sourceCharacters": 1522,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "6457f8387c5b8ffad4884487006bbd11fa461108629ca380767879eeb512a91d",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796340545141,
+      "finishedAt": 1796340557774,
+      "elapsedMs": 12633,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 1795,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b326-nasa-draft31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 15437,
+      "inputTokens": 1886,
+      "outputTokens": 259,
+      "thinkingTokens": 6864,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b326-nasa-draft35",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 14675,
+      "inputTokens": 1983,
+      "outputTokens": 323,
+      "thinkingTokens": 6387,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12576,
+      "inputTokens": 2415,
+      "outputTokens": 270,
+      "thinkingTokens": 5084,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "results": [
+    {
+      "label": "r2-b326-nasa-draft31",
+      "inputSha256": "f244ff4673f668ce2a762c277e25dce3eab25dcc03ddb094c11ffd21730946f5",
+      "outputSha256": "37a53ab1f78b99931f463364ea409daede0ae5ed12e34e99489dd53597b0e55c",
+      "hintReviews": {
+        "conditional-implication": {
+          "draftQuote": "만약 유로파가 거주 가능한 환경으로 확인된다면 이는 우리 태양계와 그 너머에 예상보다 더 많은 거주 가능한 세계가 존재함을 시사할 수도 있습니다.",
+          "reason": "조건부 가능성을 단정적으로 표현했던 원문을 수정하여, 원문의 조건부 의미와 예상 범위를 정확히 보존했습니다.",
+          "status": "repaired"
+        }
+      },
+      "before": {
+        "reading-unit-1": {
+          "title": "탐사의 핵심 목표와 과학적 기대",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-7",
+                "section-8",
+                "section-10",
+                "section-15"
+              ],
+              "text": "이번 미션의 핵심 목적은 유로파가 생명체를 지탱할 수 있는 환경인지 확인하는 것입니다. 유로파는 달과 비슷한 크기지만 얼음 아래에 지구 전체 바다를 합친 것보다 많은 물이 있다고 추정됩니다. 2031년부터는 유로파 표면 16마일(25km) 거리까지 접근해 본격적인 과학 조사를 수행합니다. 9개의 과학 장비와 중력 실험 장치를 동원하여 얼음층의 두께와 바다와의 상호작용, 위성의 구성 성분 및 지질학적 특성을 파악할 것입니다. 이러한 조사는 우리 태양계 너머 거주 가능한 세계를 이해하는 데 중요한 단서가 됩니다."
+            }
+          ]
+        }
+      },
+      "after": {
+        "reading-unit-1": {
+          "title": "탐사의 핵심 목표와 과학적 기대",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-7",
+                "section-8",
+                "section-10",
+                "section-15"
+              ],
+              "text": "이번 미션의 핵심 목적은 유로파가 생명체를 지탱할 수 있는 환경인지 확인하는 것입니다. 유로파는 달과 비슷한 크기지만 얼음 아래에 지구 전체 바다를 합친 것보다 많은 물이 있다고 추정됩니다. 2031년부터는 유로파 표면 16마일(25km) 거리까지 접근해 본격적인 과학 조사를 수행합니다. 9개의 과학 장비와 중력 실험 장치를 동원하여 얼음층의 두께와 바다와의 상호작용, 위성의 구성 성분 및 지질학적 특성을 파악할 것입니다. 이러한 조사는 태양계 너머 거주 가능한 세계를 이해하는 단서가 될 것이며, 만약 유로파가 거주 가능한 환경으로 확인된다면 이는 우리 태양계와 그 너머에 예상보다 더 많은 거주 가능한 세계가 존재함을 시사할 수도 있습니다."
+            }
+          ]
+        }
+      },
+      "scope": "Four original source passages belonging to the actual draft unit; not entire article",
+      "hintSelection": "manual source-8 selection, not automatic condition discovery"
+    },
+    {
+      "label": "r2-b326-nasa-draft35",
+      "inputSha256": "836175f4d623a34efaaa0d4264e6b7c1b7ab3eedf83143aa4d3a2b09e8b21481",
+      "outputSha256": "01cb6cdfa5d5899f9f602c03eea3471ca737fa9b259abb81c6acc13af5667da0",
+      "hintReviews": {
+        "conditional-implication": {
+          "draftQuote": "이 임무를 통해 거주 가능성이 확인된다면 우리 태양계와 그 너머에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미할 수도 있습니다.",
+          "reason": "원문의 조건부 가능성('it may mean')을 '의미할 수도 있습니다'로 수정하여 확정적 표현을 보정함.",
+          "status": "repaired"
+        }
+      },
+      "before": {
+        "reading-unit-1": {
+          "title": "탐사의 과학적 배경과 주요 목표",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-7",
+                "section-8",
+                "section-10",
+                "section-15"
+              ],
+              "text": "우주선의 발사와 초기 비행 확인에 이어, 이번 임무가 왜 수행되는지 그 핵심적인 과학적 배경과 구체적인 탐구 목표가 이어서 설명됩니다. 임무의 주된 목적은 유로파가 생명체를 지탱할 조건을 갖추고 있는지 확인하는 것으로, 1990년대 나사의 갈릴레오 임무 데이터를 통해 유로파의 얼음 아래에 지구의 모든 바다를 합친 것보다 많은 물을 담은 거대하고 염도가 높은 바다가 존재한다는 강한 증거가 발견된 바 있습니다. 아울러 유로파가 표면 아래에 유기 화합물과 에너지원을 보유할 수 있다는 증거도 제시되며, 이 임무를 통해 거주 가능성이 확인된다면 우리 태양계와 그 너머에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미하게 됩니다. 나아가 2031년부터 시작되는 과학 전용 비행에서는 표면에 16마일(25킬로미터)까지 접근하여 얼음 관통 레이더, 카메라, 열화상 기기 등을 포함한 9개의 과학 장비와 중력 실험을 통해 얼음 껍질의 두께와 바다와의 상호작용, 구성 성분, 지질학적 특성을 자세히 조사할 예정입니다."
+            }
+          ]
+        }
+      },
+      "after": {
+        "reading-unit-1": {
+          "title": "탐사의 과학적 배경과 주요 목표",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-7",
+                "section-8",
+                "section-10",
+                "section-15"
+              ],
+              "text": "우주선의 발사와 초기 비행 확인에 이어, 이번 임무가 왜 수행되는지 그 핵심적인 과학적 배경과 구체적인 탐구 목표가 이어서 설명됩니다. 임무의 주된 목적은 유로파가 생명체를 지탱할 조건을 갖추고 있는지 확인하는 것으로, 1990년대 나사의 갈릴레오 임무 데이터를 통해 유로파의 얼음 아래에 지구의 모든 바다를 합친 것보다 많은 물을 담은 거대하고 염도가 높은 바다가 존재한다는 강한 증거가 발견된 바 있습니다. 아울러 유로파가 표면 아래에 유기 화합물과 에너지원을 보유할 수 있다는 증거도 제시되며, 이 임무를 통해 거주 가능성이 확인된다면 우리 태양계와 그 너머에 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미할 수도 있습니다. 나아가 2031년부터 시작되는 과학 전용 비행에서는 표면에 16마일(25킬로미터)까지 접근하여 얼음 관통 레이더, 카메라, 열화상 기기 등을 포함한 9개의 과학 장비와 중력 실험을 통해 얼음 껍질의 두께와 바다와의 상호작용, 구성 성분, 지질학적 특성을 자세히 조사할 예정입니다."
+            }
+          ]
+        }
+      },
+      "scope": "Four original source passages belonging to the actual draft unit; not entire article",
+      "hintSelection": "manual source-8 selection, not automatic condition discovery"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "hintReviews": {
+        "quantity-1-reading-unit-1-1": {
+          "draftQuote": "파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 시 최소 2개 릴리스를 기다려야 하는지 의문을 제기합니다.",
+          "reason": "원문에서 질문한 정책상 의무 여부인 '최소 2개 릴리스 대기'를 추가하여 런타임 경고 유지 기간에 관한 내용을 보완했습니다.",
+          "status": "repaired"
+        }
+      },
+      "after": {
+        "reading-unit-1": {
+          "title": "C API 폐기 시 런타임 경고의 필수 여부",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-22"
+              ],
+              "text": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 시 최소 2개 릴리스를 기다려야 하는지 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다."
+            }
+          ]
+        },
+        "reading-unit-2": {
+          "title": "컴파일러 경고와 런타임 경고의 활용 기준",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-23"
+              ],
+              "text": "Brettcannon은 C API 폐기 시 컴파일러 경고가 발생한다면 그것만으로도 충분한 폐기 고지가 된다는 점에 동의합니다. 다만, 컴파일러 경고를 사용할 수 없는 상황이라면 런타임 경고를 생략해서는 안 된다는 입장을 밝힙니다."
+            }
+          ]
+        },
+        "reading-unit-3": {
+          "title": "C API 환경의 제약과 런타임 경고 정책",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-25"
+              ],
+              "text": "런타임 경고 정책은 엄격한 요구사항이 아닌 '베스트 에포트' 방식으로 해석됩니다. C API에서 런타임 경고를 발생시키는 일은 경고 필터 등 임의의 코드가 실행되는 과정에서 역호환성 문제나 멀티스레드 환경의 세그폴트 위험을 초래할 수 있어 파이썬 환경보다 훨씬 어렵습니다. 따라서 Py_DEPRECATED 매크로 사용이 불가능한 경우 런타임 경고가 강력히 선호되지만, 안전하지 않다고 판단되는 상황에서는 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장합니다."
+            }
+          ]
+        }
+      },
+      "diagnostic": {
+        "assessment": "repair_diagnostics_only",
+        "semanticCompletenessCertified": false,
+        "textChanged": true,
+        "changedParagraphs": [
+          {
+            "unitId": "reading-unit-1",
+            "paragraphIndex": 0,
+            "sourceIds": [
+              "discussion-22"
+            ],
+            "before": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 유지 기간에 대해 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다.",
+            "after": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 시 최소 2개 릴리스를 기다려야 하는지 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다."
+          }
+        ],
+        "unlinkedSourceIds": [],
+        "items": [
+          {
+            "state": "remaining",
+            "hint": {
+              "sourceId": "discussion-22",
+              "literal": "at least two more releases",
+              "value": "2",
+              "unit": "release",
+              "bound": "ge",
+              "quantityRole": "additional",
+              "startCodePoint": 347,
+              "endCodePoint": 373,
+              "assessment": "quantity_requires_review"
+            }
+          }
+        ],
+        "unresolvedQuantityHints": 1,
+        "semanticReviewRequired": true
+      },
+      "interpretation": "Remaining literal additional-marker hint is not a proven semantic error; contextual starting point needs independent review. Other prior attribution/one-release warning issues remain."
+    }
+  ],
+  "limitations": [
+    "Selected conditions only; no full-output certification.",
+    "NASA draft35 had a pre-existing conditional and received a modal wording edit, so not a no-edit control success.",
+    "All tasks used model3.1; draft31/draft35 describe input provenance, not reviewer model.",
+    "Manual NASA hint selection is not automatic extraction coverage.",
+    "Receipt reasons can misdescribe the original error; actual changes were reviewed.",
+    "No production changes."
+  ]
+}

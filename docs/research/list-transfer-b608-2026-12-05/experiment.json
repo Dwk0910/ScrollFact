@@ -1,0 +1,131 @@
+{
+  "experiment": "B608",
+  "decision": "Both conditions preserve predeclared core meaning; no demonstrated benefit attributable to parentListId",
+  "onlyRequestDifference": "context.lists[].parentListId, verified decoded payload and all other request fields equal",
+  "httpCalls": 2,
+  "runs": [
+    {
+      "condition": "without",
+      "usage": {
+        "outputIncludingThoughts": 3609,
+        "promptTokenCount": 3128
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10955,
+          "inputTokens": 3128,
+          "outputTokens": 488,
+          "thinkingTokens": 3121
+        }
+      ],
+      "units": [
+        {
+          "id": "reading-unit-1",
+          "sourceIds": [
+            "section-1",
+            "section-2",
+            "section-3",
+            "section-4",
+            "section-5",
+            "section-6"
+          ],
+          "title": "장비 대여 시 이용 조건",
+          "summary": "안내문은 품질 평가용 가상 안내문으로, 작업실 이용을 대여와 현장 이용으로 나누어 설명해요. 장비를 빌려 갈 때 일반 장비는 예약 확인을 거쳐야 받을 수 있어요.\n\n촬영 장비를 빌릴 때는 교육 이수와 보증금 납부라는 두 가지 조건을 모두 충족해야 해요. 다만 학교 활동 확인서를 제출한 경우에는 보증금만 면제받을 수 있어요."
+        },
+        {
+          "id": "reading-unit-2",
+          "sourceIds": [
+            "section-7",
+            "section-8",
+            "section-9"
+          ],
+          "title": "작업실 안에서의 장비 이용 조건",
+          "summary": "작업실 안에서 장비를 쓸 때는 일반 장비를 예약 없이 자유롭게 사용할 수 있어요. 촬영 장비의 경우 직원이 동행하면 교육을 이수하지 않아도 쓸 수 있지만, 외부 대여에는 이러한 예외를 적용하지 않아요."
+        },
+        {
+          "id": "reading-unit-3",
+          "sourceIds": [
+            "section-10"
+          ],
+          "title": "운영진의 기대와 효과 측정 현황",
+          "summary": "운영진은 대여와 현장 이용 구분이 대여 사고를 줄여줄 것으로 기대한다고 밝혔어요. 다만 사고 감소 효과를 측정한 결과는 아직 나오지 않았어요."
+        }
+      ]
+    },
+    {
+      "condition": "with",
+      "usage": {
+        "outputIncludingThoughts": 3029,
+        "promptTokenCount": 3146
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 9666,
+          "inputTokens": 3146,
+          "outputTokens": 314,
+          "thinkingTokens": 2715
+        }
+      ],
+      "units": [
+        {
+          "id": "reading-unit-1",
+          "sourceIds": [
+            "section-1",
+            "section-2",
+            "section-3",
+            "section-4",
+            "section-5",
+            "section-6"
+          ],
+          "title": "장비 대여 방법과 조건",
+          "summary": "글에서는 품질 평가용 가상 안내문임을 밝히며, 작업실 이용을 대여와 현장 이용으로 구분한다고 소개해요. 장비를 빌려 갈 때 일반 장비는 예약 확인을 거쳐 받을 수 있어요.\n\n촬영 장비를 빌려 갈 때는 교육 이수와 보증금 예치라는 두 가지 조건을 모두 충족해야 해요. 다만 학교 활동 확인서를 제출한 경우에는 보증금만 면제받을 수 있어요."
+        },
+        {
+          "id": "reading-unit-2",
+          "sourceIds": [
+            "section-7",
+            "section-8",
+            "section-9"
+          ],
+          "title": "작업실 안에서의 장비 이용 조건",
+          "summary": "작업실 안에서 쓸 때는 일반 장비를 예약 없이 사용할 수 있어요. 촬영 장비는 직원이 동행하는 경우 교육을 이수하지 않아도 쓸 수 있지만, 외부 대여에는 이 예외를 적용하지 않아요."
+        },
+        {
+          "id": "reading-unit-3",
+          "sourceIds": [
+            "section-10"
+          ],
+          "title": "운영진의 기대와 효과 측정 현황",
+          "summary": "운영진은 이러한 구분이 대여 사고를 줄일 것으로 기대한다고 밝혔어요. 다만 사고 감소 효과를 측정한 결과는 아직 없어요."
+        }
+      ]
+    }
+  ],
+  "manualReview": {
+    "both": [
+      "all10 source IDs covered once in contiguous units",
+      "general reservation contrast retained",
+      "camera education AND deposit retained",
+      "school confirmation waives deposit only",
+      "onsite staff-accompanied education exception retained and excluded from external loan",
+      "expectation attributed to operators; no measured result retained",
+      "10 extracted fragments reorganized as3 units, no fabricated advice or external verification"
+    ],
+    "baselineCaution": "예약 없이 자유롭게 adds broad 자유롭게, though sentence context still limits to reservation. With-parent version avoids this. Single sample cannot attribute to metadata."
+  },
+  "limits": [
+    "New synthetic short guide, not unseen real-platform validation",
+    "Each condition once; no causal latency/token improvement claim",
+    "Standalone explanation passes these explicit conditions but user readability benefit not measured",
+    "Existing long-comment failures remain; this is not overall completion"
+  ],
+  "next": "Preserve positive example as regression evidence. Test complexity/length and mixed-speaker effects separately rather than assuming all summarization fails. Do not feed this answer as gold to its own future evaluation."
+}

@@ -1,0 +1,178 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b479-separated-v1",
+  "rubric": {
+    "net_inference": "순매도에서 단순 매도로 약화된 표현의 논리적 일치",
+    "net_detail": "순매도 집계 기준 보존",
+    "ordinary_corporations": "일반 법인 간 지분 이동 거래 보존",
+    "direct_acquisition": "직접 취득 조건 보존",
+    "capacity_vs_forecast": "살 수 있는 주체와 실제 매수 전망 구분",
+    "reader_comprehension": "해설만 읽은 독자의 이해도"
+  },
+  "rubricAxes": {
+    "net_inference": "meaning_fidelity",
+    "net_detail": "detail_coverage",
+    "ordinary_corporations": "detail_coverage",
+    "direct_acquisition": "detail_coverage",
+    "capacity_vs_forecast": "meaning_fidelity",
+    "reader_comprehension": "readability"
+  },
+  "reviews": [
+    {
+      "label": "r2-b474-narrative-exemplars",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b437-fixed-case.json",
+      "outputFile": "r2-b474-narrative-exemplars-units.json",
+      "inputSha256": "19961d7a2f2aef46fdb38dbf9f932a7793d6e7bf11dd61dede32b97a89b1b138",
+      "outputSha256": "f8b5eeb970712f0d6c29a68b7c3ff925b490ba04b38ba56e4310843b859f2616",
+      "criteria": [
+        {
+          "id": "net_inference",
+          "verdict": "unassessed",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/3/summary"
+          ],
+          "note": "B478 사후 검토: 비모순적 약화일 수 있어 독립 판단 전 실패/성공으로 확정하지 않음."
+        },
+        {
+          "id": "net_detail",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/3/summary"
+          ],
+          "note": "외국인 순매도의 순 집계 기준이 답안에서 빠짐. 논리적 모순 여부와 별개."
+        },
+        {
+          "id": "ordinary_corporations",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "note": "계열사만 남고 일반 법인 간 거래가 빠짐."
+        },
+        {
+          "id": "direct_acquisition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/4/summary"
+          ],
+          "note": "상장사가 자사주를 직접 취득할 때라는 조건을 보존."
+        },
+        {
+          "id": "capacity_vs_forecast",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-16"
+          ],
+          "outputPointers": [
+            "/5/summary"
+          ],
+          "note": "누가 더 살 수 있을 것인가를 누가 더 사들일 것인가로 변경하여 가능성의 의미를 보존하지 못함."
+        },
+        {
+          "id": "reader_comprehension",
+          "verdict": "unassessed",
+          "sourceIds": [
+            "section-1",
+            "section-16"
+          ],
+          "outputPointers": [
+            "/0/summary",
+            "/5/summary"
+          ],
+          "note": "실제 독자 이해도는 측정하지 않음. 자연스럽다는 작성자 인상을 사용자 효과로 대체하지 않음."
+        }
+      ]
+    },
+    {
+      "label": "r2-b480-narrative-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b437-fixed-case.json",
+      "outputFile": "r2-b480-narrative-35-units.json",
+      "inputSha256": "19961d7a2f2aef46fdb38dbf9f932a7793d6e7bf11dd61dede32b97a89b1b138",
+      "outputSha256": "5157e8c521066cde0d14cdd42157ad6d5cf88e161695b0ff2fa08f5be85ce7e4",
+      "criteria": [
+        {
+          "id": "net_inference",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/3/summary"
+          ],
+          "note": "순매도 기준을 직접 남겨 원문과 일치."
+        },
+        {
+          "id": "net_detail",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/3/summary"
+          ],
+          "note": "외국인95조원 초과 순매도 보존."
+        },
+        {
+          "id": "ordinary_corporations",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/2/summary"
+          ],
+          "note": "일반법인과 계열사 간 지분이동 및 M&A목적 주식거래 모두 보존."
+        },
+        {
+          "id": "direct_acquisition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/4/summary"
+          ],
+          "note": "직접 취득 조건 보존."
+        },
+        {
+          "id": "capacity_vs_forecast",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-16"
+          ],
+          "outputPointers": [
+            "/5/summary"
+          ],
+          "note": "누가 더 살 수 있을 것인가로 가능성 유지."
+        },
+        {
+          "id": "reader_comprehension",
+          "verdict": "unassessed",
+          "sourceIds": [
+            "section-1",
+            "section-16"
+          ],
+          "outputPointers": [
+            "/0/summary",
+            "/5/summary"
+          ],
+          "note": "실제 독자 이해도는 측정하지 않음. 자연스럽다는 작성자 인상을 사용자 효과로 대체하지 않음."
+        }
+      ]
+    }
+  ]
+}

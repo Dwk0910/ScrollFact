@@ -1,0 +1,15 @@
+{
+  "scope": "candidate-only interpretation, not original/candidate paired validation",
+  "manualComparison": "All four answers reflect candidate text; three known changed expressions exposed, one normal uncertainty preserved",
+  "sourceProbe": "network failure, no original-only model answers",
+  "automaticDetection": "not established; questions manually targeted from known errors",
+  "next": "resume saved source-only request once, unchanged questions; never replace missing source model answers with manual gold and claim pipeline success",
+  "usage": {
+    "candidateHttp200": 1,
+    "candidateElapsedMs": 3404,
+    "reportedTokens": 2303,
+    "sourceNetworkFailureAttempts": 1,
+    "sourceProviderUsage": "not reported"
+  },
+  "latencyCaveat": "source failure attempt elapsed828ms vs task wall969934ms; cause of difference not established; do not label as provider inference time"
+}

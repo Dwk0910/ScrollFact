@@ -1,0 +1,201 @@
+{
+  "scope": "PEP 387 전체 토론 원문 기반 복수 입장 분석. 작업 AI 수동 대조이며 독립 인간 평가나 외부 사실검증 아님.",
+  "source": "https://discuss.python.org/t/4421",
+  "fixedRequirements": {
+    "comment-6": [
+      "문서화 예외 MUST, EAFP 예외 SHOULD, 기타 미문서화 예외 MAY, 우발적 예외 SHOULD NOT 구별",
+      "비공개 문서화의 효력과 단순 코드 주석의 차이; 공개/비공개 문서 충돌 시 공개 우선",
+      "이름 충돌은 공개된 제3자 패키지 대상, 비공개 조사 불가능 이유"
+    ],
+    "comment-9": [
+      "복수 질문의 답변 대상을 합치지 않음",
+      "같은 내용의 반복을 이유로 만들지 않음",
+      "deprecation 기간을 이미 지원 중단한 기간으로 바꾸지 않음"
+    ],
+    "comment-25": [
+      "런타임 경고 선호와 안전하지 않을 때 문서/주석 허용을 함께 보존",
+      "일부 C API의 성질을 모든 C API로 확대하지 않음",
+      "감사 인사를 독립 찬반 입장으로 만들지 않음"
+    ]
+  },
+  "runs": [
+    {
+      "label": "r2-b58-control",
+      "model": "gemini-3.5-flash-lite",
+      "status": "failed",
+      "httpCalls": 1,
+      "elapsedMs": 1630,
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 400,
+          "classification": "provider_failed",
+          "elapsedMs": 1112
+        }
+      ],
+      "manualReview": "내용 결과 없음"
+    },
+    {
+      "label": "r2-b58-authors-1",
+      "model": "gemini-3.5-flash-lite",
+      "status": "failed",
+      "httpCalls": 1,
+      "elapsedMs": 881,
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 400,
+          "classification": "provider_failed",
+          "elapsedMs": 872
+        }
+      ],
+      "manualReview": "내용 결과 없음"
+    },
+    {
+      "label": "r2-b58-authors-2",
+      "model": "gemini-3.5-flash-lite",
+      "status": "failed",
+      "httpCalls": 1,
+      "elapsedMs": 867,
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 400,
+          "classification": "provider_failed",
+          "elapsedMs": 799
+        }
+      ],
+      "manualReview": "내용 결과 없음"
+    },
+    {
+      "label": "r2-b59-control",
+      "model": "gemini-3.5-flash-lite",
+      "status": "comment_positions_validated",
+      "httpCalls": 1,
+      "elapsedMs": 28983,
+      "code": null,
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 28377
+        }
+      ],
+      "manualReview": "33댓글/32입장. c6 독립 제안 축약, c22 질문을 이유로 바꿈, c33 이유 추측."
+    },
+    {
+      "label": "r2-b59-authors-1",
+      "model": "gemini-3.5-flash-lite",
+      "status": "comment_positions_validated",
+      "httpCalls": 2,
+      "elapsedMs": 59884,
+      "code": null,
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT",
+          "elapsedMs": 30002
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 29155
+        }
+      ],
+      "manualReview": "33댓글/46입장. c6 MAY 누락과 SHOULD 강화, c25 안전 예외 누락 및 감사 입장 생성."
+    },
+    {
+      "label": "r2-b59-authors-2",
+      "model": "gemini-3.5-flash-lite",
+      "status": "failed",
+      "httpCalls": 2,
+      "elapsedMs": 60913,
+      "code": "provider_transport",
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT",
+          "elapsedMs": 30001
+        },
+        {
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT",
+          "elapsedMs": 30007
+        }
+      ],
+      "manualReview": "내용 결과 없음"
+    },
+    {
+      "label": "r2-b60-focus-1",
+      "model": "gemini-3.5-flash-lite",
+      "status": "comment_positions_validated",
+      "httpCalls": 1,
+      "elapsedMs": 15732,
+      "code": null,
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 15632
+        }
+      ],
+      "manualReview": "5댓글/12입장. c25 안전 예외 복원. c6 MAY 누락/SHOULD 강화, 독스트링 자체를 비공개처럼 표현."
+    },
+    {
+      "label": "r2-b60-focus-2",
+      "model": "gemini-3.5-flash-lite",
+      "status": "comment_positions_validated",
+      "httpCalls": 1,
+      "elapsedMs": 18413,
+      "code": null,
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 17929
+        }
+      ],
+      "manualReview": "5댓글/15입장. c25 안전 예외 복원. c6 양태 누락, 일부 C API를 전체로 확대, c9 독립 대상 합침."
+    },
+    {
+      "label": "r2-b61-focus-strong",
+      "model": "gemini-3.8-flash",
+      "status": "failed",
+      "httpCalls": 2,
+      "elapsedMs": 4351,
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 1855
+        },
+        {
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 1542
+        }
+      ],
+      "manualReview": "내용 결과 없음"
+    }
+  ],
+  "decision": "운영 미채택. 구조적 전달 성공과 의미 완전성은 별개. 상세 출력 분담도 규칙 양태 누락과 범위 확대를 해결하지 못함."
+}

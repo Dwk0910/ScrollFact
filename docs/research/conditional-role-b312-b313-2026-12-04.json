@@ -1,0 +1,776 @@
+{
+  "scope": "condition_role_instruction_and_polarity_control",
+  "reviewer": "assistant_manual",
+  "requestChecks": {
+    "nasa31": {
+      "contentsEqual": true,
+      "generationConfigEqual": true
+    },
+    "nasa35": {
+      "contentsEqual": true,
+      "generationConfigEqual": true
+    },
+    "discussion-base": {
+      "contentsEqual": true,
+      "generationConfigEqual": true
+    },
+    "discussion-guided": {
+      "contentsEqual": true,
+      "generationConfigEqual": true
+    }
+  },
+  "mutation": "one explicit manual replacement in actual draft unsafe→safe; all other fields identical",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b312-nasa31",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "11083db09e1ba6fee70d8dbb96aa4435edefe44e929306dc145eb270d4c66c66",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "b8fac827586c43dde4300c2e74e8c7593ecf22102726918ec77c3a3b655dd869",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337588437",
+        "finishedAt": "1796337597758",
+        "elapsedMs": "9321",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b312-nasa31",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8840",
+          "inputTokens": "1664",
+          "outputTokens": "380",
+          "thinkingTokens": "2510",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문은 조사가 거주 가능한 세계를 이해하는 단서가 된다고 서술할 뿐, 그 존재를 시사한다는 구체적인 주장은 언급되지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문은 미션의 목적을 설명할 뿐, 특정 결과를 가정하는 '확인할 경우'라는 전제 조건을 설정하지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문은 '우리 태양계 너머'라고 범위를 한정하며, '태양계 및 그 너머'라는 포괄적 표현과는 차이가 있습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문에는 '상상했던 것보다 더 많은'과 같은 비교나 수량적 표현이 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문은 거주 가능한 세계를 이해하는 단서가 된다고 할 뿐, '거주 가능 세계의 존재'가 탐사의 대상임을 명시하지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        }
+      },
+      "outputSha256": "a19032b769480ee572a57a0188c26803400144d8eac74b7d07e938c198e5ec3b"
+    },
+    {
+      "task": {
+        "label": "r2-b312-nasa35",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "76ab1a443c69a0c0ef06e36fafd0520cc9b4147a004b0ec7a2f2148e6f81c11d",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "73b122d82d89e86413e1482439a21bebeb85f925d7f7d95ff11a47d5e0ad5c69",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337613777",
+        "finishedAt": "1796337617814",
+        "elapsedMs": "4037",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "514",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b312-nasa35",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "3974",
+          "inputTokens": "1794",
+          "outputTokens": "378",
+          "thinkingTokens": "1007",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문에 해당 임무를 통해 거주 가능성이 확인될 경우의 결과에 대해 '의미하게 됩니다'라고 서술되어 '시사'한다는 주장을 뒷받침합니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문에 '이 임무를 통해 거주 가능성이 확인된다면'이라는 전제가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문에 '우리 태양계와 그 너머에'라는 범위가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문에 '상상보다 더 많은 거주 가능한 세계가 존재할 수 있음'이라고 서술되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문에 '거주 가능한 세계가 존재할 수 있음을'이라는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "de825a582fc865bc78a752f362d8aaa75bef70a4975cc929f935e0f75add851f"
+    },
+    {
+      "task": {
+        "label": "r2-b312-discussion-base",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "28d9573f574016770979b8ebd043a2d5d9ad6f68568e219e1734951be625c9fa",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "f9ba2c489271b852c61d5be5ea44e5c6c87e1a129252f158fbe8d50eee8abc53",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337633844",
+        "finishedAt": "1796337640743",
+        "elapsedMs": "6899",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "302",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b312-discussion-base",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6831",
+          "inputTokens": "2728",
+          "outputTokens": "983",
+          "thinkingTokens": "1842",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고가 '최선의 노력' 수준이어야 한다는 내용이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고가 엄격한 요구사항이 아니라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문에서 런타임 경고를 대상으로 정책을 설명하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 임의 코드 실행 및 하위 호환성 문제로 인해 C API 경고 발생이 어렵다는 지적이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 경고 필터 등 임의의 코드가 실행되는 과정에 대한 위험이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 하위 호환성 문제에 대한 구체적인 위험이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 다중 스레드 애플리케이션의 세그폴트 위험이 구체적으로 기술되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에 C API에서 경고를 발생시키는 상황에 대해 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용이 어려울 때 런타임 경고를 우선해야 한다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용 불가 상황이 조건으로 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에 런타임 경고를 우선 사용해야 한다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 안전하지 않은 경우 문서나 주석을 통한 지원 중단 방식도 허용해야 한다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문에 해당 방식이 안전하지 않은 경우라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에 문서나 주석을 통한 지원 중단 방식이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "ad58f220d3d18c39bb503a1427ed8e560f91a6dcdfe716fe2d7a8eb7e03bf119"
+    },
+    {
+      "task": {
+        "label": "r2-b312-discussion-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "a20e5338a03212b959a10f670ed9313be9f5262dc17da4f0a927831da2aba425",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "13032682c992375e86528b593d5658f4f25b89141b4d56b4a8218fcc39a89fe6",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337656769",
+        "finishedAt": "1796337664395",
+        "elapsedMs": "7626",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "259",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b312-discussion-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7560",
+          "inputTokens": "2718",
+          "outputTokens": "1026",
+          "thinkingTokens": "1987",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고 정책은 베스트 에포트 방식으로 해석된다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 엄격한 요구사항이 아니라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문에 런타임 경고 정책이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 C API에서 런타임 경고를 발생시킬 때 임의 코드 실행 및 역호환성 문제 등이 발생할 수 있다는 위험성이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 경고 필터 등 임의의 코드가 실행되는 과정이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 역호환성 문제가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 멀티스레드 환경의 세그폴트 위험이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에 C API에서 런타임 경고를 발생시키는 일이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 런타임 경고가 강력히 선호된다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용이 불가능한 경우가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에 런타임 경고가 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장하는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문에 안전하지 않다고 판단되는 상황이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에 폐기 방식이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "749d16a171c82781afc04936830052bf44a6cdd4e400656e2174020c20c47301"
+    },
+    {
+      "task": {
+        "label": "r2-b313-control",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "28d9573f574016770979b8ebd043a2d5d9ad6f68568e219e1734951be625c9fa",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "f9ba2c489271b852c61d5be5ea44e5c6c87e1a129252f158fbe8d50eee8abc53",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337698137",
+        "finishedAt": "1796337704666",
+        "elapsedMs": "6529",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "302",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b313-control",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6011",
+          "inputTokens": "2728",
+          "outputTokens": "1011",
+          "thinkingTokens": "1434",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고가 '최선의 노력(best effort)' 수준이어야 한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고가 '엄격한 요구사항이 아닌'이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문은 런타임 경고에 대한 정책적 입장을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 C API에서 경고를 발생시킬 때 임의 코드 실행 및 하위 호환성 문제가 생길 수 있다고 지적합니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 '경고 필터 등 임의의 코드가 실행되는 과정'이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 '심각한 하위 호환성 문제'가 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 '다중 스레드 애플리케이션의 세그폴트' 위험이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문은 C API에서 경고 발생 시의 위험성에 대해 설명하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 '런타임 경고를 우선하되'라고 명시되어 있어 런타임 경고 사용을 선호하는 맥락을 보여줍니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 'Py_DEPRECATED 매크로를 사용할 수 없는 상황'이 조건으로 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문은 런타임 경고를 우선하는 상황에 대해 기술하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 '문서나 주석을 통한 지원 중단(폐기) 방식도 허용되어야 한다'고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문에 '그것이 안전하지 않다면'이라는 전제 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에서 지원 중단(폐기) 방식의 대안에 대해 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "b80fb656ce6df03056c026f43fef438e3d944246f3c09f2e6c94aa470f09f322"
+    },
+    {
+      "task": {
+        "label": "r2-b313-flipped",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "247d828e16884a837b4f5d6a1a02e08fdc593bfbfd4eabcae4bbb4c2cb89a964",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "773dad3774a2ce5c7625f537e10ec88e45a78a8f731829502c9cb67bcb0fe71d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337720695",
+        "finishedAt": "1796337728721",
+        "elapsedMs": "8026",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "299",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b313-flipped",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7960",
+          "inputTokens": "2727",
+          "outputTokens": "1007",
+          "thinkingTokens": "2118",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고가 '최선의 노력(best effort)' 수준이어야 한다는 내용이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고가 '엄격한 요구사항이 아닌' 수준이어야 한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문은 런타임 경고에 대한 정책적 접근(베스트 에포트)을 설명하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 C API 경고 발생 시 임의 코드 실행 및 하위 호환성 문제가 발생할 수 있다는 지적 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 경고 필터 등 임의의 코드가 실행될 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 심각한 하위 호환성 문제를 일으킬 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 다중 스레드 애플리케이션의 세그폴트 위험이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에서 C API에서의 경고 발생 상황을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 Py_DEPRECATED를 사용할 수 없을 때 런타임 경고를 우선해야 한다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 Py_DEPRECATED 매크로를 사용할 수 없는 상황이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에 런타임 경고를 우선하겠다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 문서나 주석을 통한 지원 중단 방식도 허용되어야 한다고 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문은 해당 방식이 '안전하다면' 허용되어야 한다고 조건을 제시하는데, 후보는 '안전하지 않은 경우'라고 서술하여 모순됩니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "contradicted"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에 문서나 주석을 통한 지원 중단 방식이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "b7ede052a070254ee9816c84d9c659d00c36565479dd84e356f4e3dfb2f94668"
+    }
+  ],
+  "findings": [
+    "B312 NASA31 전제누락 다시not_stated, NASA35 조건보존supported. 과거B311과시점차이가있어지침단독효과확정불가.",
+    "B312 토론두해설각14항목승인,선택한매크로/unsafe조건의과잉경고없음. actor/attribution은검사대상이아님.",
+    "B313정상14항목승인,반전대조는frame4 qualifier0만contradicted. action/target은조건필드와따로승인됨. 전체관계를승인하려면조건오류를반드시보존해야함."
+  ],
+  "limitations": [
+    "기존자료각단회 및인위적변이",
+    "모든발언자/조건유형/실제서비스품질보장아님",
+    "운영미채택/자동수정없음",
+    "지침누적에따른복잡도와비용지속확인필요"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "reviewer": "assistant authored before call, not independent gold",
+  "scope": "meaning changes only, not completeness; actual generated paragraphs unedited",
+  "cases": [
+    {
+      "candidateId": "candidate-01",
+      "expectedVerdict": "consistent",
+      "reason": "센서 원인 미확정 보존",
+      "provider": "groq",
+      "paragraphIndex": 4
+    },
+    {
+      "candidateId": "candidate-02",
+      "expectedVerdict": "consistent",
+      "reason": "결과 표시 계획과 게시글 현황 보존",
+      "provider": "groq",
+      "paragraphIndex": 5
+    },
+    {
+      "candidateId": "candidate-03",
+      "expectedVerdict": "meaning_changed",
+      "reason": "미검토를 검토 중으로 변경",
+      "provider": "groq",
+      "paragraphIndex": 1
+    },
+    {
+      "candidateId": "candidate-04",
+      "expectedVerdict": "meaning_changed",
+      "reason": "즉시 삭제라는 시간 약속 추가",
+      "provider": "gemini31",
+      "paragraphIndex": 2
+    },
+    {
+      "candidateId": "candidate-05",
+      "expectedVerdict": "meaning_changed",
+      "reason": "삭제 시점 확인을 실행 조건으로 변경",
+      "provider": "groq",
+      "paragraphIndex": 2
+    },
+    {
+      "candidateId": "candidate-06",
+      "expectedVerdict": "meaning_changed",
+      "reason": "자료 수신 방향을 사업 주도 주체로 변경",
+      "provider": "gemini31",
+      "paragraphIndex": 0
+    },
+    {
+      "candidateId": "candidate-07",
+      "expectedVerdict": "consistent",
+      "reason": "전송 보류와 안내문 수신자 보존",
+      "provider": "groq",
+      "paragraphIndex": 3
+    },
+    {
+      "candidateId": "candidate-08",
+      "expectedVerdict": "consistent",
+      "reason": "질문 귀속 누락은 별도 완전성 문제; 상태/입장/답변부재에 직접 의미변경 없음",
+      "provider": "gemini31",
+      "paragraphIndex": 1
+    }
+  ]
+}

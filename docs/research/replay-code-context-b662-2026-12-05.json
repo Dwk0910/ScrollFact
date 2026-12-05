@@ -1,0 +1,15 @@
+{
+  "change": "PerspectiveClusterReplay의textInput에원문context보존",
+  "reproduced": "수정전새회귀에서원문코드구간의물음표로전송구절이분리되어운영참조표와불일치",
+  "verification": "수정후전송blocks와GeminiQuoteReferences(input)표일치,context.markup보존",
+  "tests": {
+    "tests": 531,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "apiCalls": 0,
+  "scope": "연구용재생경로;운영은B652에서수정됨",
+  "pastImpact": "B661입력에는해당HTML코드메타데이터없으므로이불일치가그실험에영향줬다는증거없음"
+}

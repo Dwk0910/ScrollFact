@@ -1,0 +1,16 @@
+{
+  "apiCalls": 1,
+  "http": 413,
+  "providerErrorCode": "rate_limit_exceeded",
+  "rateLimitKind": "TPM",
+  "providerReportedLimit": 8000,
+  "providerReportedRequested": 8556,
+  "tokenUsage": null,
+  "quality": "not_assessed_no_answer",
+  "retry": false,
+  "compactCandidate": "prepared, not called",
+  "beforePayloadUtf8Bytes": 26122,
+  "compactPayloadUtf8Bytes": 22182,
+  "compactTokenCount": null,
+  "note": "Byte reduction is measured; compact token count and provider acceptance are not verified. Entire source and draft retained; only redundant token index/text object fields removed."
+}

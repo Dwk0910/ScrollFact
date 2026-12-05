@@ -1,0 +1,189 @@
+{
+  "experiment": "B233",
+  "date": "2026-12-04",
+  "reviewerType": "assistant_manual",
+  "scope": "fixed-unit diagnostic pairs; excerpts and synthetic control, not whole-document production grouping",
+  "tasks": [
+    {
+      "label": "r2-b233-guide-base",
+      "status": "failed",
+      "code": "provider_failed",
+      "httpCalls": "2",
+      "elapsedMs": "19665",
+      "caseSha256": "2cdc9433c7e5492d1f72d402a7b091450f10ca9bb49a4945cd1dc5871152136e",
+      "requestSha256": "eeb6f1b2bd5a396231dda3acf314dcd70356699f1e88573cd31401bfecaa7e1d"
+    },
+    {
+      "label": "r2-b233-guide-relations",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "21192",
+      "caseSha256": "2cdc9433c7e5492d1f72d402a7b091450f10ca9bb49a4945cd1dc5871152136e",
+      "requestSha256": "7196de849407bf75395e3ba98caad691b7d907632f1c278a0cb526dd636a4060"
+    },
+    {
+      "label": "r2-b233-firefox-base",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "14084",
+      "caseSha256": "146e73e7a64f0196014c057699a2e2bdab224e9d6180fa87874d5cdf0e44458a",
+      "requestSha256": "e5bb85f8fa2553aac30afc05ecd4632d079ef97bf599cd5be6608fa87fd5ab2c"
+    },
+    {
+      "label": "r2-b233-firefox-relations",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "16308",
+      "caseSha256": "146e73e7a64f0196014c057699a2e2bdab224e9d6180fa87874d5cdf0e44458a",
+      "requestSha256": "afc576bbf7ae7f48ea18873c3b6e0f900c5b314ecdffaa5862286af15bec3f97"
+    },
+    {
+      "label": "r2-b233-synthetic-base",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "13578",
+      "caseSha256": "ecce7ee6cd9aef8ef5eb5ff0bbe656ee25e45a0c3987085012899909ecc6e6c0",
+      "requestSha256": "1de0bae1c4c3b3d9c8c54817646a94515a6c429e95d41a6e5d5c9b49720b9105"
+    },
+    {
+      "label": "r2-b233-synthetic-relations",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "4782",
+      "caseSha256": "ecce7ee6cd9aef8ef5eb5ff0bbe656ee25e45a0c3987085012899909ecc6e6c0",
+      "requestSha256": "ae33c5589875ce89c32cba8b469fa0660363d35f5cfb028d10d2e8010151e380"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b233-guide-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "15544",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b233-guide-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "3063",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    },
+    {
+      "label": "r2-b233-guide-relations",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "21102",
+      "inputTokens": "2099",
+      "outputTokens": "329",
+      "thinkingTokens": "1556",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b233-firefox-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "14021",
+      "inputTokens": "1717",
+      "outputTokens": "187",
+      "thinkingTokens": "1613",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b233-firefox-relations",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "16241",
+      "inputTokens": "1834",
+      "outputTokens": "115",
+      "thinkingTokens": "1606",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b233-synthetic-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13510",
+      "inputTokens": "1708",
+      "outputTokens": "135",
+      "thinkingTokens": "1622",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b233-synthetic-relations",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4719",
+      "inputTokens": "1825",
+      "outputTokens": "123",
+      "thinkingTokens": "1178",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "pairControls": [
+    {
+      "case": "guide",
+      "sameInput": true,
+      "sameGenerationConfig": true
+    },
+    {
+      "case": "firefox",
+      "sameInput": true,
+      "sameGenerationConfig": true
+    },
+    {
+      "case": "synthetic",
+      "sameInput": true,
+      "sameGenerationConfig": true
+    }
+  ],
+  "findings": {
+    "guide": {
+      "base": "2HTTP503 제공자 실패로 평가 불가",
+      "candidate": "구조 통과하나 문제가 해결되지 않아 문의한다는 원문에 없는 조건을 여전히 추가. 특정 책 오류라면 도서 정보와 상세 오류 내용을 적는다고 연결하여 항상 필요한 오류 정보의 조건 범위도 모호해짐. 기기/OS/해외 네트워크 예시는 유지.",
+      "effect": "비교군 미완료이며 개선 입증 불가. 후보 자체의 오류는 확인됨."
+    },
+    "firefox": {
+      "base": "다운로드 이후 오프라인 및 기기 언어와 다를 때 감지/번역 조건 보존",
+      "candidate": "같은 조건 보존",
+      "effect": "선택 기준에서 차이 없음"
+    },
+    "synthetic": {
+      "base": "단순 순서에 실패조건 추가 없음; 오류 지속 시에만 및 예약 시 불가 보존",
+      "candidate": "동일 조건 보존",
+      "effect": "선택 기준에서 차이 없음. 후보 문체가 더 간결하나 단회 주관 검토임."
+    }
+  },
+  "decision": "운영 지침에 채택하지 않음. 일반적인 관계 구분 문단 추가만으로 실제 오류를 막지 못했다.",
+  "next": "실제 안내의 평탄화된 번호/하위 목록 구조와 문의 필드별 조건 범위를 보존하는 입력 표현을 먼저 대조한다. 새 규칙을 반복 추가하거나 조건을 일괄 삭제하지 않는다.",
+  "limitations": [
+    "실패는 의미 품질0점으로 세지 않음",
+    "동일 모델의 단회 대조이며 모델 순위/일반 정확도 자료가 아님",
+    "B232와 입력 범위·스키마가 달라 직접적인 효과 비교가 아님"
+  ]
+}

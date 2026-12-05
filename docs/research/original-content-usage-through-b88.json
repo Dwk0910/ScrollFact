@@ -1,0 +1,25 @@
+{
+  "scope": "R2 B01-B88; 연구계약 구조검증이며 의미정확도 아님",
+  "tasks": 304,
+  "httpCalls": 329,
+  "statuses": {
+    "validated": 43,
+    "reader_validated": 2,
+    "narrative_validated": 72,
+    "comment_positions_validated": 53,
+    "failed": 37,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 29,
+    "position_groups_validated": 14,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 12,
+    "qa_plan_validated": 4
+  },
+  "credentials": {
+    "existing": 158,
+    "research-2": 146
+  }
+}

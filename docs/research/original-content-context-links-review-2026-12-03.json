@@ -1,0 +1,63 @@
+{
+  "scope": "Context Guard original-source link retrieval research; no notices, external verification, UI changes or measured user benefit.",
+  "B124": {
+    "cases": {
+      "scope": "p1→p3 scope and p3→p4 exception found; unrelated construction p2 excluded.",
+      "attribution": "Quoted exclusion and writer opposition connected p1→p3.",
+      "denominator": "80% connected to 40/50 respondent denominator, p1→p3; excerpt omits explicit unmeasured-nonrespondents sentence.",
+      "unrelated": "No links between different institutions; empty result.",
+      "unknown": "Unanswered exception question not asserted as a condition; empty result.",
+      "pep": "Local quote validation failed: generated quotation removed original line breaks. Two returned candidates included general policy/provisional exclusion and release rule/SC exception, but exception excerpt omitted extreme-situation conditions."
+    },
+    "limit": "Each synthetic case once; simple fixtures designed for this task, not holdouts or generality proof."
+  },
+  "B125": {
+    "implementation": "Research-only line-range source references with exact server restoration. Three unit tests; original input/output immutable.",
+    "scope": "Both links retained with whole line text.",
+    "unrelated": "Empty.",
+    "pep": "CONTEXT_REFERENCE at /relations/0/left/refs: invented section-4/2 although source has only one nonblank line. Strictly rejected, not repaired by guessing."
+  },
+  "B126": {
+    "implementation": "Optional whole-passage selection: sourceId only, server returns original entire passage. Extra model boundary fields rejected.",
+    "pep1": "Empty relations, missing decision-relevant policy exemptions and minimum/preferred-duration distinctions.",
+    "pep2": {
+      "pairs": [
+        [
+          "section-21",
+          "section-29"
+        ],
+        [
+          "section-23",
+          "section-31"
+        ],
+        [
+          "section-35",
+          "section-31"
+        ],
+        [
+          "section-28",
+          "section-25"
+        ]
+      ],
+      "assessment": "Some procedural relationships exist, but no links to provisional exclusion section19 or constrained SC exceptions section24, nor minimum-vs-preferred duration section32. Repeated 23/35 warning guidance links may add noise. No source fabrication; utility and sufficiency not proven."
+    },
+    "denominator": "p1→p3 exact complete paragraphs preserve denominator and unmeasured nonrespondents."
+  },
+  "decision": "Whole passage mode prevents model-generated quotation boundaries, but does not solve useful relation selection. No production adoption. Next compare explicit per-anchor candidate coverage with free whole-document retrieval, retaining abstention, negative controls, original context and distinct semantic review. Avoid converting all co-topic paragraphs into alerts.",
+  "validation": {
+    "tasks": 12,
+    "httpCalls": 12,
+    "structuralStatuses": {
+      "relations_validated": 10,
+      "failed": 2
+    },
+    "regression": {
+      "tests": 271,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8
+    },
+    "bootJar": "success /tmp/sf-r2-regression37.log"
+  },
+  "preserved": "Existing stage1 explanation/opinion scope remains; not_requested unchanged; frontend/8080/account/key/503 settings untouched."
+}

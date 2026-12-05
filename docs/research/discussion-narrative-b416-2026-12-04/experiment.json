@@ -1,0 +1,286 @@
+{
+  "experiment": "B416",
+  "provenance": {
+    "original": "r2-b401-case.json",
+    "mapping": {
+      "section-1": "section-1",
+      "comment-1": "section-2",
+      "comment-2": "section-3",
+      "comment-3": "section-4",
+      "comment-4": "section-5",
+      "comment-5": "section-6",
+      "comment-6": "section-7",
+      "comment-7": "section-8",
+      "comment-8": "section-9"
+    },
+    "textsIdentical": true,
+    "scope": "research discussion-as-document, not production comment routing change",
+    "metadata": "author and quotation source IDs remapped, quotes and author strings unchanged"
+  },
+  "tasks": [
+    {
+      "label": "r2-b416-discussion-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "f5af08f5aeff20f88cf971766ad2ada4df9dff76373ec89b32e1fe1305a78ed4",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "d77bcb5a80152e276c8ae70107a126ed8fd71374a3af1de1da7e6f346b711006",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357376683",
+      "finishedAt": "1796357397257",
+      "elapsedMs": "20574",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b416-discussion-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "f5af08f5aeff20f88cf971766ad2ada4df9dff76373ec89b32e1fe1305a78ed4",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "d77bcb5a80152e276c8ae70107a126ed8fd71374a3af1de1da7e6f346b711006",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357413273",
+      "finishedAt": "1796357431896",
+      "elapsedMs": "18623",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b416-discussion-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "20087",
+      "inputTokens": "3532",
+      "outputTokens": "903",
+      "thinkingTokens": "5537",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b416-discussion-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "10606",
+      "inputTokens": "3532",
+      "outputTokens": "798",
+      "thinkingTokens": "2599",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b416-discussion-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "7878",
+      "inputTokens": "4346",
+      "outputTokens": "609",
+      "thinkingTokens": "1852",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "completions": {
+    "35": {
+      "readingUnits": [
+        {
+          "id": "reading-unit-1",
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "title": "리액트 19의 propTypes 제거와 ESLint 규칙 제외 제안",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-1",
+                "section-2"
+              ],
+              "text": "아켈리스는 리액트 19에서 함수형 컴포넌트의 propTypes 검사가 리액트 패키지에서 제거되며 사용하더라도 조용히 무시될 것이라고 전한다. 리액트 19 업그레이드 가이드에 따르면 propTypes를 사용 중인 경우 타입스크립트나 다른 타입 검사 솔루션으로 마이그레이션하는 것이 권장된다. 이에 따라 공식 v19 출시까지 기다릴 수도 있겠지만 이 변경 사항으로 인해 react/prop-types 규칙을 추천(recommended) 설정에서 제거해야 한다고 주장한다. 이에 대해 ljharb는 이 규칙이 타입스크립트 타입도 강제하므로 절대 제거해서는 안 된다고 반박하면서도, 리액트 버전이 19 이상일 경우 런타임 propTypes를 허용하거나 제안·추동해서는 안 된다고 덧붙인다."
+            }
+          ]
+        },
+        {
+          "id": "reading-unit-2",
+          "sourceIds": [
+            "section-3",
+            "section-4",
+            "section-5",
+            "section-6",
+            "section-7",
+            "section-8"
+          ],
+          "title": "폐기된 기능의 기본 추천 설정 유지 여부를 둘러싼 논쟁",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-3",
+                "section-4",
+                "section-5"
+              ],
+              "text": "짐볼리노는 새로운 리액트 프로젝트에서 첫 ESLint 실행 후 모든 컴포넌트에 propTypes를 추가하기 시작했다고 언급하며, 리액트 15 이상이고 typescript가 false인 경우 이 규칙이 자동으로 비활성화될 수 있는지 제안한다. 하지만 ljharb는 비-TS propTypes가 리액트 15, 16, 17, 18에서 정상적으로 동작하므로 그러한 자동 비활성화는 타당하지 않다고 지적한다. 이어 짐볼리노는 공식 리액트 블로그를 인용해 propTypes가 2017년 4월 v15.5.0에서 폐기(deprecated)되었다고 지적하며, 비록 여전히 동작하고 다음 버전에서 무시되더라도 폐기된 기능을 프로젝트에 추가하도록 권장하는 것은 부적절하다고 주장한다."
+            },
+            {
+              "sourceIds": [
+                "section-6",
+                "section-7",
+                "section-8"
+              ],
+              "text": "반면 ljharb는 7년이 지난 지금까지도 제거되지 않았을 정도로 큰 가치가 있는 기능은 추천할 가치가 있으며, 프로젝트 팀이 마음에 들어하지 않는다는 점은 추천하지 않을 타당한 이유가 되지 않는다고 반박한다. 그러나 짐볼리노와 zettca는 타입스크립트를 사용하지 않는 사람들을 위해, 리액트 19에서 제거될 기능을 왜 리액트 18 사용자에게 추천하는지 이해하기 어렵다고 반문한다. zettca는 리액트 팀이 하위 호환성을 중요하게 여겨 당장 제거하지 않는다고 해서 기능이 덜 폐기된 것은 아니며, 리액트 플러그인이 폐기된 API를 적극 추천하고 리액트 팀이 수년간 반대해 온 코드를 새 프로젝트에 추가하도록 유도하는 것은 리액트의 진화와 발전에 역행한다고 비판한다."
+            }
+          ]
+        },
+        {
+          "id": "reading-unit-3",
+          "sourceIds": [
+            "section-9"
+          ],
+          "title": "유지관리자의 규칙 운영 방침과 향후 계획",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-9"
+              ],
+              "text": "ljharb는 react/prop-types 규칙이 propTypes 검사뿐만 아니라 더 많은 항목을 검사한다고 설명한다. 리액트 19 이상에서는 propTypes 검사가 항상 자동으로 비활성화되어야 하며, propTypes를 지원하는 이전 리액트 버전을 사용하면서 검사 혜택을 원하지 않는 팀을 위해 옵트아웃 옵션을 추가하는 것에는 찬성한다고 밝혔다. 추천 설정에 대해서는 자신이 맡기 이전부터 존재했기에 사람들에게 사용을 권장하지 않으며, 대안으로 airbnb 설정을 통해 이 플러그인을 사용할 것을 권장한다고 전한다. 또한 향후 메이저 버전 업데이트를 진행하게 된다면 추천 설정은 완전히 제거되거나 airbnb 설정의 리액트 설정과 일치시키게 될 것이라고 밝혔다."
+            }
+          ]
+        }
+      ],
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 3532,
+      "outputTokens": 6440
+    },
+    "31": {
+      "readingUnits": [
+        {
+          "id": "reading-unit-1",
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "title": "React 19 변경사항과 react/prop-types 규칙 유지 여부 제안",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-1",
+                "section-2"
+              ],
+              "text": "Arkellys는 React 19에서 propTypes 검증 기능이 제거되어 해당 검사가 무시될 예정임을 언급하며, eslint-plugin-react의 기본 추천 설정(recommended config)에서 react/prop-types 규칙을 제거하자고 제안했어요. React 팀은 TypeScript나 다른 타입 체킹 솔루션으로의 이전을 권장하고 있어요. 이에 대해 ljharb는 해당 규칙이 TypeScript 타입도 강제하므로 완전히 제거해서는 안 된다는 입장을 보였어요. 다만, React 19 이상 버전에서는 런타임 propTypes 검사를 제안하거나 허용하지 않도록 조정해야 한다고 덧붙였어요."
+            }
+          ]
+        },
+        {
+          "id": "reading-unit-2",
+          "sourceIds": [
+            "section-3",
+            "section-4",
+            "section-5",
+            "section-6",
+            "section-7",
+            "section-8"
+          ],
+          "title": "사용 중단된 기능의 추천 설정 포함에 대한 논쟁",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-3",
+                "section-4",
+                "section-5",
+                "section-7",
+                "section-8"
+              ],
+              "text": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+            },
+            {
+              "sourceIds": [
+                "section-3",
+                "section-4",
+                "section-5",
+                "section-6",
+                "section-7",
+                "section-8"
+              ],
+              "text": "propTypes를 추천 설정에서 제거할지를 두고 논쟁이 벌어졌어요. Jimbolino는 해당 기능이 2017년 4월(v15.5.0)부터 사용 중단(deprecated)되었음을 들어, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전과 어긋난다고 우려했어요. 반면, ljharb는 7년 동안 제거되지 않고 유지될 만큼 가치가 있다면 추천할 만하며, 단순히 '프로젝트 팀이 좋아하지 않는다'는 이유로 추천을 멈출 수는 없다고 반박했어요. 한편, 실무적으로는 non-TS 환경의 React 15~18에서는 여전히 기능이 유효하다는 의견과, 이 규칙이 단순히 propTypes 검사 이상의 역할을 수행하므로 TS 타입 강화 등에도 쓰여 완전히 제거해서는 안 된다는 의견도 함께 제시되었어요."
+            }
+          ]
+        },
+        {
+          "id": "reading-unit-3",
+          "sourceIds": [
+            "section-9"
+          ],
+          "title": "유지보수 관리자의 입장과 추천 설정의 향후 방향",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "section-9"
+              ],
+              "text": "유지보수 관리자인 ljharb는 해당 규칙이 단순히 propTypes 검사 이상의 역할을 수행한다고 설명했어요. 그는 React 19 이상에서는 propTypes 관련 검사를 자동으로 비활성화하고, 이전 버전이라도 관련 기능을 원치 않는 사용자를 위해 검사를 선택적으로 해제할 수 있는 옵션을 추가할 의향이 있다고 밝혔어요. 한편, 현재의 추천(recommended) 설정은 본인이 관리하기 이전부터 존재한 것이라며, 사용자에게는 이 플러그인을 직접 사용하기보다 Airbnb 설정을 통해 사용할 것을 권장했어요. 향후 주 버전(major version) 업데이트 시에는 현재의 추천 설정을 완전히 제거하거나 Airbnb의 React 설정과 동일하게 맞출 계획이에요."
+            }
+          ]
+        }
+      ],
+      "model": "gemini-3.1-flash-lite",
+      "inputTokens": 7878,
+      "outputTokens": 5858
+    }
+  },
+  "findings": [
+    "입력 ID만 본문 형태로 재매핑한 연구 토론 문서다. 텍스트·작성자·인용은 보존했다. 운영 댓글 라우팅 변경이 아니다.",
+    "3.5는 제안→반박→후속계획 흐름과 React15+AND비TS, semver IF/OR를 보존했다. 그러나 opt-in 수용을 누락하고 Jimbolino 질문을 zettca도 함께한 것처럼 귀속했다. 연혁 때문에 추천하지 않는다는 인과를 추가했다.",
+    "3.1은 최초 NARRATIVE_MISSING_REFERENCE 후 부분 복구 1회를 거쳐 구조 통과했다. 두번째 단위 additions가 기존 설명과 유사한 내용을 반복한다. 원문 ID 연결 복구가 읽기 품질 개선을 뜻하지 않는다.",
+    "3.1은 최초 ESLint 경험과 React15+비TS 자동 비활성화 제안을 제대로 전달하지 못했고 질문 발언자도 혼동했다. semver IF ever 불확실성이 약해졌다. opt-in 수용은 일부 보존했다.",
+    "두 모델 모두 유지관리자 역할을 원문보다 단정하거나 닉네임을 번역하는 표현에 주의가 필요하다.",
+    "3HTTP200/두 작업 구조 성공이나 의미 완전성 미달. 운영에 새 변경 없음."
+  ],
+  "next": "저장된 초안·복구 출력을 이용해 누락 복구의 유사 문단 반복을 진단한다. 단순 유사도로 문장을 지우지 않는다.",
+  "checks": {
+    "35": {
+      "actualPassageCount": 9,
+      "externalSources": 0
+    },
+    "31": {
+      "actualPassageCount": 9,
+      "externalSources": 0
+    }
+  }
+}

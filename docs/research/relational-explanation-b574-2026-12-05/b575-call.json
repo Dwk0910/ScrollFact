@@ -1,0 +1,71 @@
+{
+  "label": "r2-b575-relational-explanation-firefox",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "existing",
+  "startedAt": 1796430048257,
+  "contract": "production-narrative",
+  "caseSha256": "2b314994c5658404d5e573019993a004f9580f9c5d4441e6ffdfeb97bf01c3f9",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 26,
+  "sourceCharacters": 3983,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796431069480
+    },
+    {
+      "stage": "retry_wait",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796431072806
+    },
+    {
+      "stage": "requesting",
+      "attempt": 2,
+      "maxAttempts": 2,
+      "at": 1796431073791
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "actualSystemInstructionSha256": "b1578b4ca8b5be08f861e14ab3107d084a889698d7913814e7ea061963a786bb",
+  "requestSha256": "21fbfd25b130dab56ce4e6450fd93885dd1b6fbf19afb1ae863fce47f915a5d3",
+  "normalizedRequestSha256": "9da645afc98adbfa74598a008de86594f31ac7dd9cfcd4fbd50997e9bb0775e7",
+  "normalizedRequestVersion": "research-stable-v1",
+  "status": "failed",
+  "errorType": "ApiFailure",
+  "code": "provider_transport",
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 3326,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 0,
+      "classification": "CLIENT_TIMEOUT",
+      "elapsedMs": 60020,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    }
+  ],
+  "httpCalls": 2,
+  "finishedAt": 1796433752248,
+  "requestId": "54d653f4-c4a3-4fcc-8a5d-7ba6f90cb730",
+  "elapsedMs": 3703991
+}

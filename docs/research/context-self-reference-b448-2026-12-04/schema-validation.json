@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "name": "legacy_accepts_b447_wire_shape",
+      "valid": true,
+      "expected": true
+    },
+    {
+      "name": "candidate_excludes_b447_self_reference",
+      "valid": false,
+      "expected": false
+    },
+    {
+      "name": "candidate_accepts_b446_reference_shape",
+      "valid": true,
+      "expected": true
+    },
+    {
+      "name": "no_related_source_allows_empty",
+      "valid": true,
+      "expected": true
+    }
+  ],
+  "apiCalls": 0,
+  "semanticQuality": "not_evaluated"
+}

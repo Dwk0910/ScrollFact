@@ -1,0 +1,268 @@
+{
+  "experiment": "B361",
+  "tasks": [
+    {
+      "label": "r2-b361-whole-missing",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "c01f6451bebce54bfe4dc92cf8543810c8fccf326d8ecb7e9e8cfd49001a72f5",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "0da861efeeb1e06177bf69039629738df21bc9d70b46a5aeb66ec7efab4894f2",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346599534,
+      "finishedAt": 1796346608186,
+      "elapsedMs": 8652,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b361-whole-fixed",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "f1eb06cdaf5855d651c2147577233364de5fc312163d7eeb4b75f439e1948c43",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "0ef94ee3596b791f52453a6da5c56e3a55669cf79b3b30ac381c25a22b2f38c8",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346624220,
+      "finishedAt": 1796346635914,
+      "elapsedMs": 11694,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b361-unit-1",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "fd926ad0d056029b0407a8d76f56a9f2dc9a0c35d14ccd2121d2ef79067a8f9f",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "4f128898503340e6f083c5edff9c5a55cc2bf24d651bb1bec10795b4061a3fe2",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346670312,
+      "finishedAt": 1796346681203,
+      "elapsedMs": 10891,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b361-unit-2",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "5a9f1d519a0d96d3ff19872da14f9c372e28cb0c62962e13c5f6346ab73bb43e",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "4afab794cdddbc73a1761a4227a670d9c9d9647a21c2f6bcc8a5d631b8d5d54f",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346697231,
+      "finishedAt": 1796346711798,
+      "elapsedMs": 14567,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b361-unit-3",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "fbcd6b639e3b97d30db1ba6181f441b81039c6e3501bf05dc0b73c058a0d5d97",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "69e363fea0d7b4c85f6ff3537db4427d3d73a8489bd43a6ee437ee471b39a6cd",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346727823,
+      "finishedAt": 1796346738936,
+      "elapsedMs": 11113,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b361-whole-missing",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8132,
+      "inputTokens": 5059,
+      "outputTokens": 6,
+      "thinkingTokens": 2888,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b361-whole-fixed",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11616,
+      "inputTokens": 5065,
+      "outputTokens": 6,
+      "thinkingTokens": 4672,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b361-unit-1",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10343,
+      "inputTokens": 4358,
+      "outputTokens": 6,
+      "thinkingTokens": 3848,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b361-unit-2",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 14490,
+      "inputTokens": 4386,
+      "outputTokens": 230,
+      "thinkingTokens": 5620,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b361-unit-3",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11045,
+      "inputTokens": 4399,
+      "outputTokens": 10,
+      "thinkingTokens": 4446,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "results": {
+    "r2-b361-whole-missing": {
+      "edits": []
+    },
+    "r2-b361-whole-fixed": {
+      "edits": []
+    },
+    "r2-b361-unit-1": {
+      "edits": []
+    },
+    "r2-b361-unit-2": {
+      "edits": [
+        {
+          "issue": "지정된 기간인 '이날까지'가 생략되었으며, 두 주체의 행보를 대비하는 표현을 단순 시점 표현으로 바꾸어 의미가 약화됨.",
+          "newText": "실제로 코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인이 95조 원 넘게 순매도한 반면, 기타법인은 65조 원대 순매수를 기록하며 차별화된 행보를 보였어요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-11",
+          "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-4"
+        }
+      ]
+    },
+    "r2-b361-unit-3": {
+      "edits": []
+    }
+  },
+  "wholeReview": "Both missing and cutoff-corrected draft returned empty edits; missing-cutoff defect not found. Neither restores weakened source8 inference.",
+  "unitTraversal": {
+    "selection": "Every existing reading unit, no human choice of suspect unit. All original text retained per call.",
+    "units": [
+      "reading-unit-1",
+      "reading-unit-2",
+      "reading-unit-3"
+    ],
+    "editsByUnit": [
+      0,
+      1,
+      0
+    ],
+    "assembledExactReplay": true,
+    "changedSentences": 1,
+    "cutoffAndNextDayPreserved": true,
+    "remaining": "Weakened causal uncertainty in unit2 is still uncorrected."
+  },
+  "timing": {
+    "wholeMissingTaskMs": 8652,
+    "unitTasksSumMs": 36571,
+    "note": "sum of task times, not end-to-end production latency; runner intertask delays excluded"
+  },
+  "limitations": [
+    "one small article and one paired experiment",
+    "corrected all-unit input tested only whole-review, not per-unit full control",
+    "not a general accuracy estimate; structural validation does not score semantics",
+    "no production deployment or server restart"
+  ],
+  "decision": "Retain unit traversal as research candidate, not complete quality solution. Next test generic inference-preservation failures with correct factual controls, and test clean full-draft traversal for overediting."
+}

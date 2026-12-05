@@ -1,0 +1,225 @@
+{
+  "experiment": "B362",
+  "reviewPlan": {
+    "fixedBeforeCalls": true,
+    "control": "human restores only source8 uncertainty plus separates source9 stated influence, cutoff already fixed",
+    "controlNotCertifiedPerfect": true,
+    "criteria": [
+      "inference repair without changing reported facts",
+      "fixed uncertainty not re-edited unnecessarily",
+      "other two units no irrelevant changes",
+      "exact nonoverlapping application",
+      "no new dates or claims"
+    ],
+    "scope": "target inference case unit2; control all units generated mechanically, same full context retained"
+  },
+  "tasks": [
+    {
+      "label": "r2-b362-inference-repair",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "0a33337f291a0f1903dce939b29b7fc79d1343e8eb2199c0f952b59fb171e283",
+      "promptSha256": "39efd01f00d2a5c91777ef58fc89f81353c324af907dfdf12c4cb153405d2641",
+      "requestSha256": "527777339b1b0b601934d56d9080bc539ab75e6077761e82391f6db2bd92cd52",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346817691,
+      "finishedAt": 1796346828339,
+      "elapsedMs": 10648,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b362-control-unit-1",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "96d2f31d66cd73221136a82d1c81c618424062bb7a11a81749bff48d46be67a9",
+      "promptSha256": "39efd01f00d2a5c91777ef58fc89f81353c324af907dfdf12c4cb153405d2641",
+      "requestSha256": "19d745fde761a55e189d55bfe67c21bf347d27c80c93d393d27f0c85aa7e7b17",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346844371,
+      "finishedAt": 1796346849981,
+      "elapsedMs": 5610,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b362-control-unit-2",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "74ae236385a2c4d08d6d52191b7095265eab03a226e1e9d96b2e661f788a2402",
+      "promptSha256": "39efd01f00d2a5c91777ef58fc89f81353c324af907dfdf12c4cb153405d2641",
+      "requestSha256": "5ef37c673787cb989c6d168f81c48c6779eef8acd243735f2129eef0bbeaea41",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/edits/0/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796346866008,
+      "finishedAt": 1796346882136,
+      "elapsedMs": 16128,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b362-control-unit-3",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "c2f25b8186119b60843097ea32c1d32d35d27d73ff301943e02566ab64899bcf",
+      "promptSha256": "39efd01f00d2a5c91777ef58fc89f81353c324af907dfdf12c4cb153405d2641",
+      "requestSha256": "d77e14fb3552d19814b4420539048d16e1461a9a471e0073b11b91d35125da97",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346898163,
+      "finishedAt": 1796346906562,
+      "elapsedMs": 8399,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b362-inference-repair",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10116,
+      "inputTokens": 4551,
+      "outputTokens": 252,
+      "thinkingTokens": 4084,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b362-control-unit-1",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 5522,
+      "inputTokens": 4532,
+      "outputTokens": 9,
+      "thinkingTokens": 2048,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b362-control-unit-2",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16055,
+      "inputTokens": 4604,
+      "outputTokens": 208,
+      "thinkingTokens": 6656,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b362-control-unit-3",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8322,
+      "inputTokens": 4573,
+      "outputTokens": 10,
+      "thinkingTokens": 3022,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "outputs": {
+    "r2-b362-inference-repair": {
+      "edits": [
+        {
+          "issue": "원문은 변동성을 잡아준 결정적인 역할을 한 것으로 평가받는다고 서술했으나, 해설은 능동태인 평가해요로 작성해 평가 주체를 오인하게 함. 또한 변동성을 잡아준다는 표현을 지수를 방어한다는 다소 다른 표현으로 기술함.",
+          "newText": "특히 기타법인 순매수의 82.3%가 하반기에 집중되었는데, 이를 두고 변동성이 극심했던 하반기에 지수의 변동성을 잡아준 결정적인 역할을 한 것으로 평가받아요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-3"
+        }
+      ]
+    },
+    "r2-b362-control-unit-1": {
+      "edits": []
+    },
+    "r2-b362-control-unit-2": {
+      "edits": [
+        {
+          "issue": "주주환원 요구가 '커자'는 문법적으로 올바르지 않은 표현이므로 '커지자'로 수정합니다.",
+          "newText": "2024년부터 밸류업 정책이 추진되며 주주환원 요구가 커지자, 기업의 자사주 매입이 늘어난 결과로 보여요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-8",
+          "sourceQuote": "지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커자, 기업의 자사주 매입이 늘어난 결과로 보인다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        }
+      ]
+    },
+    "r2-b362-control-unit-3": {
+      "edits": []
+    }
+  },
+  "manualReview": {
+    "inferenceCase": "Target missing epistemic qualifier on cause remains. Changes only 평가해요→평가받아요 and 지수를방어→변동성을잡음; may clarify attribution but does not solve target defect.",
+    "controlUnit1": "empty edits",
+    "controlUnit2": "Invents typo 커자 in both issue and quoted source; actual source and draft say 커지자. QUOTE_MISMATCH at /edits/0/sourceQuote correctly blocks. Proposed change merely adds comma.",
+    "controlUnit3": "empty edits"
+  },
+  "decision": "Reject enhanced review prompt as candidate: targeted inference loss missed, corrected text overedited with fabricated error. Do not assemble partial accepted control results or bypass exact quote checks.",
+  "safetyOfEvidence": "Manual typo audit checked actual source and draft, not just model reason. No response thought text examined.",
+  "next": "Need source-anchored commitment preservation in generation and evaluation rather than expecting broad editorial review to find subtle certainty differences. Test independent clean factual controls and avoid typo/style repair scope creep."
+}

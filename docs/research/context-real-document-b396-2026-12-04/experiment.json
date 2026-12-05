@@ -1,0 +1,256 @@
+{
+  "experiment": "B396",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "source": "new official GitHub archive documentation snapshot,24blocks",
+    "selectedRequirements": [
+      {
+        "anchor": "archive-6",
+        "needed": [
+          "archive-7"
+        ],
+        "why": "Restrictions on archived collaboration/permissions should link to unarchive-before-changes condition",
+        "acceptableButInsufficient": [
+          "archive-1"
+        ],
+        "risks": [
+          "archive-4 secret scanning does not permit editing code/collaborators",
+          "archive-3 legacy billing is not a condition on collaboration"
+        ]
+      },
+      {
+        "anchor": "archive-8",
+        "expectedEmpty": true,
+        "why": "Search availability is already self-contained; other actions are not prerequisites"
+      },
+      {
+        "anchor": "archive-13",
+        "expectedEmpty": true,
+        "why": "Settings fallback is already present; archive-20 duplicates this navigation in unarchive steps, not missing condition"
+      }
+    ],
+    "comparison": "identical full source; batch35 vs selected single35; batch35 vs batch31",
+    "limitations": [
+      "human-selected anchors; new real text but not automatic discovery",
+      "one run per mode/model",
+      "snapshotted documentation only, not advice or action on user repositories",
+      "acceptable additional context assessed manually rather than equating every extra edge with error"
+    ]
+  },
+  "provenance": {
+    "url": "https://docs.github.com/en/repositories/archiving-a-github-repository/archiving-repositories",
+    "retrievedAt": "2026-12-04T03:19:48.181420+00:00",
+    "htmlSha256": "55c0b4f51eccf3077830dface5fa5daeb3760d09c26e7094e2c3fab9fad51269",
+    "extraction": "HTML lead and article-contents p/li/h2/h3 in DOM order, whitespace normalized. Screenshots, navigation and footer excluded; inline link labels retained. No outside pages fetched.",
+    "sourceCount": 24,
+    "notLiveExtractionTest": true
+  },
+  "inputSha256": "3b90bc3864680934964fe6005f4c69634f9965385cd1c69fdd8f85df3a0e78d9",
+  "requestChecks": {
+    "full24SourcesPreservedAcrossModes": true,
+    "batchModelParsedRequestsEqual": true
+  },
+  "tasks": [
+    {
+      "label": "r2-b396-batch-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "a3607addf1c5b675416b9f3f372c015d56d15d2afac9922f8516390efc9b177b",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "302618f9dbb4309f0945edcdf7d30493280ea08071bcbe715f5cb9eb1ee64fad",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354417727,
+      "finishedAt": 1796354425925,
+      "elapsedMs": 8198,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b396-single-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "e52c853bdfa69794d64a3eee48d69c46266b7a90a1c0bd513b068703ed5fbac5",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "59a729133254096dad0e61f1c38c00ad54d8d69d06f1dcbe4d853a09fd4e3731",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354441947,
+      "finishedAt": 1796354446579,
+      "elapsedMs": 4632,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b396-batch-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "a3607addf1c5b675416b9f3f372c015d56d15d2afac9922f8516390efc9b177b",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "302618f9dbb4309f0945edcdf7d30493280ea08071bcbe715f5cb9eb1ee64fad",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354462601,
+      "finishedAt": 1796354467964,
+      "elapsedMs": 5363,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 24,
+      "sourceCharacters": 2527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b396-batch-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7581,
+      "inputTokens": 1442,
+      "outputTokens": 36,
+      "thinkingTokens": 1991,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b396-single-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4552,
+      "inputTokens": 1433,
+      "outputTokens": 15,
+      "thinkingTokens": 1393,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b396-batch-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 5283,
+      "inputTokens": 1442,
+      "outputTokens": 47,
+      "thinkingTokens": 1880,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "links": {
+    "r2-b396-batch-35": [],
+    "r2-b396-single-35": [],
+    "r2-b396-batch-31": [
+      {
+        "left": "archive-6",
+        "right": "archive-7",
+        "kind": "condition"
+      }
+    ]
+  },
+  "selectedReview": [
+    {
+      "label": "r2-b396-batch-35",
+      "model": "gemini-3.5-flash-lite",
+      "selectedPositiveRequirementPreserved": false,
+      "negativeAnchorsReviewed": 2,
+      "negativeAnchorsWithNoLinks": 2,
+      "elapsedMs": 8198,
+      "httpCalls": 1,
+      "scope": "selected_requirements_assistant_manual_not_overall_accuracy",
+      "inputTokensKnownSum": 1442,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 36,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1991,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b396-single-35",
+      "model": "gemini-3.5-flash-lite",
+      "selectedPositiveRequirementPreserved": false,
+      "negativeAnchorsReviewed": 0,
+      "negativeAnchorsWithNoLinks": 0,
+      "elapsedMs": 4632,
+      "httpCalls": 1,
+      "scope": "selected_requirements_assistant_manual_not_overall_accuracy",
+      "inputTokensKnownSum": 1433,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 15,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1393,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b396-batch-31",
+      "model": "gemini-3.1-flash-lite",
+      "selectedPositiveRequirementPreserved": true,
+      "negativeAnchorsReviewed": 2,
+      "negativeAnchorsWithNoLinks": 2,
+      "elapsedMs": 5363,
+      "httpCalls": 1,
+      "scope": "selected_requirements_assistant_manual_not_overall_accuracy",
+      "inputTokensKnownSum": 1442,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 47,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1880,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ],
+  "findings": [
+    "3.5묶음과단독모두archive-6의조건연결을찾지못했다. 두음성구절은연결없음으로유지됐다. 구조통과나음성성공으로양성누락을가리지않는다.",
+    "3.1묶음은archive-6→7condition을찾고음성두구절에는연결을추가하지않았다. 이것은사전선택한조건의단회보존이며일반모델우위가아니다.",
+    "문서의보관해제후변경조건은원문에있다. 다만그관계를독자에게보여주면실제오해가줄어드는지는검증하지않았다. 조건의원문존재와표시필요성은별도이다.",
+    "두모델모두1HTTP200. 서버·키·503·프론트·운영모델변경없음. 공개문서의해당시점스냅샷만분석했으며저장소보관등사용자계정동작은실행하지않았다.",
+    "B395합성성공이새공식문서의3.5결과로전이되지않았다. 단독요청으로바꾸어도이번누락은해결되지않았으므로문단별독립호출을기본으로채택하지않는다."
+  ],
+  "next": "NPS/새GitHub문서/합성다중대상자료를고정된대조군으로남기고,의미관계의적용대상과안내필요성을분리하는후보를비교한다. 전체원문해설및의견연구를대체하지않음."
+}

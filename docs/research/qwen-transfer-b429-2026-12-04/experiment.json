@@ -1,0 +1,91 @@
+{
+  "experiment": "B429",
+  "design": "기존한국어합성기록관/영어합성이전논의/한국어실제기사3개계획. 원문은기존그대로,현재운영지침과스키마로통일. 과거Gemini지침과다르므로동일조건모델비교아님.",
+  "tasks": [
+    {
+      "label": "groq-b429-archive",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "7a896739d07f89dfc51f9aa53e7d90f54da5014673b2e5f45c69468240d52541",
+      "capturedRequestSha256": "e17b05b90e051307a4f45f8ec092266460ab1edd4e4873f0614c21110166e347",
+      "requestSha256": "4709d39a87f18ddb3eed40ec1180db1c7ec4e912ffaa93104e40d0d51c212893",
+      "startedAt": 1796360778805,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 400,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "5471",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "18.967s"
+          },
+          "providerErrorCode": "json_validate_failed",
+          "classification": "HTTP_400",
+          "elapsedMs": 6822
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_400",
+      "httpCalls": 1,
+      "finishedAt": 1796360785637,
+      "elapsedMs": 6832
+    },
+    {
+      "label": "groq-b429-naver",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "28d16932c3a3ee691c843f9431679ce04060a6f94ad59547bd701214d9faf460",
+      "capturedRequestSha256": "1c8347000096487b9a2cc52d5056e5b2e7f2dff8953ea7d4ed8b2bf476671b6e",
+      "requestSha256": "2b2cfb8d32041875b118c67e841b63c3085d40bdedca41f65d446ea35db11f64",
+      "startedAt": 1796360817165,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 400,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "998",
+            "x-ratelimit-remaining-tokens": "5053",
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "22.102s"
+          },
+          "providerErrorCode": "json_validate_failed",
+          "classification": "HTTP_400",
+          "elapsedMs": 2882
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_400",
+      "httpCalls": 1,
+      "finishedAt": 1796360820057,
+      "elapsedMs": 2892
+    }
+  ],
+  "notExecuted": [
+    "groq-b429-migration"
+  ],
+  "observed": "실행한한국어합성·실제기사모두HTTP400 json_validate_failed. 최종답변없어언어/의미품질평가불가.",
+  "decision": "Qwen의B428단일성공을다른원문으로일반화불가. 운영미채택. 미실행작업을실패분모에넣지않음.",
+  "documentationReview": {
+    "url": "https://console.groq.com/docs/reasoning",
+    "finding": "Qwen은reasoning_format hidden/parsed/raw를지원하며JSON모드와명시raw조합은400. 기존요청은raw명시없으므로이번실패원인으로확정할수없음.",
+    "nextExperiment": "추론반환형식만hidden으로명시한대조를분리해확인. hidden은추론계산을끄는옵션이아님. 원시추론/실패생성본문은저장하지않음."
+  },
+  "scope": "외부사실검증없음. 운영서버/프론트/계정/Gemini503보존."
+}

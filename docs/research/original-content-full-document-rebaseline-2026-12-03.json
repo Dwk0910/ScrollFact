@@ -1,0 +1,134 @@
+{
+  "scope": "Current production-narrative code path, new NPS textual snapshot plus reused Firefox source. No operational deployment; images not assessed.",
+  "npsChecks": [
+    "Two permit types preserve area/hours/date scope separately",
+    "Two-hour initial entry window not maximum stay",
+    "Bear Lake reentry restrictions distinct from general park",
+    "Processing fee distinct from entrance fee/pass",
+    "Release schedule dates/timezone and next-evening availability",
+    "Reservations do not guarantee parking",
+    "Camping/backpacking/horseback/Longs Peak exceptions retain conditions",
+    "Motorcycles, bicycles and shuttle ticket rules not merged",
+    "Do not repair apparent original tensions with invented policy"
+  ],
+  "firefoxChecks": [
+    "Download prerequisite vs automatic translation trigger",
+    "Platform/version rollout and availability",
+    "Local processing scope not extended to other search features",
+    "Android icon selection path and options retained"
+  ],
+  "limitations": "Fresh NPS extraction excludes media and footer, FAQ text retained. Semantic review must follow whole outputs and source, not ID coverage. Firefox reused regression, not new holdout.",
+  "provenance": {
+    "url": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm",
+    "snapshotSha256": "43e4db1da6477646d8e5d9b27f72a286eb291ca58aad28ba366f64e8df5f0d79",
+    "scope": "Main textual content and FAQ questions, list items, textual table rows; excludes media/image-only chart, page chrome and footer; not full multimodal page. Snapshot evaluation, not current travel advice.",
+    "excludedBlocks": [
+      {
+        "block": 8,
+        "text": "Embed Video"
+      },
+      {
+        "block": 9,
+        "text": "<iframe title=\"Video Embed\" src=\"https://www.nps.gov/media/video/embed.htm?id=E54E06D4-5DA1-4EFA-B5EC-F890E20F104F\" width=\"480\" height=\"306\" frameborder=\"0\" scrolling=\"auto\" allowfullscreen></iframe>"
+      },
+      {
+        "block": 11,
+        "text": "Visit our keyboard shortcuts docs for details Duration:2 minutes, 44 seconds"
+      },
+      {
+        "block": 12,
+        "text": "Planning to visit Rocky this summer? Learn about timed entry reservations."
+      },
+      {
+        "block": 44,
+        "text": "Click Here to Make a Reservation"
+      }
+    ],
+    "passages": 167
+  },
+  "results": {
+    "B207nps": "2HTTP:503 then 30s CLIENT_TIMEOUT, no quality result",
+    "B207firefox": {
+      "httpCalls": 2,
+      "status": "validated",
+      "units": 5,
+      "preserved": [
+        "Language rollout order",
+        "Downloaded model prerequisite for offline",
+        "Translation scope separated from optional Perplexity search",
+        "Needed-portions translation and Android icon path/Momo history"
+      ],
+      "limits": [
+        "Single generation of reused source; claims mostly recounted as factual voice rather than explicit publisher attribution",
+        "Not entire page at once phrased as not entire page, weakening temporal qualifier",
+        "Not a complete independent user-comprehension study"
+      ]
+    },
+    "B208nps": {
+      "httpCalls": 1,
+      "status": "validated",
+      "attemptLimitMs": 90000,
+      "responseMs": 22460,
+      "units": 7,
+      "sourceBlocks": 167,
+      "findings": [
+        {
+          "unit": "reading-unit-3",
+          "sourceIds": [
+            "nps-27",
+            "nps-28",
+            "nps-29",
+            "nps-30"
+          ],
+          "kind": "wrong_mapping",
+          "detail": "Explanation pairs July opening with July visits, August with August, September with September despite source next-month schedule; also separately lists Sep opening for October."
+        },
+        {
+          "unit": "reading-unit-6",
+          "sourceIds": [
+            "nps-112"
+          ],
+          "kind": "entity_substitution",
+          "detail": "Glacier Basin campground changed to Glacier Gorge."
+        },
+        {
+          "unit": "reading-unit-6",
+          "sourceIds": [
+            "nps-114"
+          ],
+          "kind": "scope_omission",
+          "detail": "Different Bear Lake access for Timber Creek versus other campgrounds omitted."
+        },
+        {
+          "unit": "reading-unit-6",
+          "sourceIds": [
+            "nps-122",
+            "nps-123",
+            "nps-124"
+          ],
+          "kind": "prerequisite_omission",
+          "detail": "Physical overnight permit collection prerequisite, office locations/hours omitted."
+        },
+        {
+          "unit": "reading-unit-6",
+          "sourceIds": [
+            "nps-99"
+          ],
+          "kind": "quantity_omission",
+          "detail": "40 percent night-before release omitted."
+        },
+        {
+          "unit": "reading-unit-7",
+          "sourceIds": [
+            "nps-165"
+          ],
+          "kind": "scope_omission",
+          "detail": "Cyclist per-person/annual-pass coverage and ID conditions omitted."
+        }
+      ],
+      "timingCaveat": "Successful response was under original 30s limit; cannot infer increased timeout caused success.",
+      "coverageCaveat": "All source IDs structurally covered, substantial details absent. Seven large units do not meet source-equivalent explanation requirement."
+    }
+  },
+  "next": "Use complete fresh long source to compare semantic section/FAQ grouping and per-unit narrative generation with surrounding context, retaining all paragraphs and table row relationships. Inspect existing planning/window experiments before adding another pipeline. Do not fix specific park names or schedule with site-specific code."
+}

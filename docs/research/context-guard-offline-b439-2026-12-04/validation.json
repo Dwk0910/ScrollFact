@@ -1,0 +1,15 @@
+{
+  "fixtureIntegrity": "passed",
+  "cases": 14,
+  "pairedCases": 12,
+  "indeterminateControls": 2,
+  "externalApiCalls": 0,
+  "modelQuality": "not_tested",
+  "checks": [
+    "input gold separation by field whitelist",
+    "unique ID correspondence",
+    "exact complete quotations",
+    "same evidence within each pair",
+    "no truth or intent gold label"
+  ]
+}

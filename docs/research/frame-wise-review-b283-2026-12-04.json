@@ -1,0 +1,100 @@
+{
+  "scope": "reviewer_diagnostic_on_all_automatic_frames",
+  "reviewer": "assistant_manual",
+  "result": "오류본 frame1은 not_stated로 Caltech의 관리 대상 JPL과 임무를 구분했다. 나머지4개는 supported. 대조의4프레임은 supported.",
+  "limits": [
+    "대조 frame1의 개발 대상 우주선은 B281 추출의 추측을 그대로 포함하며 별도 문언 충실성 한계가 있다. 관리 관계 대조 통과를 모든 내용 정확성으로 확대하지 않는다.",
+    "원문을 프레임으로 재추출한 결과는 이번 호출에 사용하지 않음. 원문 passages+해설에서 추출한 프레임만 사용.",
+    "프레임 생성이 누락한 내용은 검토 범위 밖. 원래 해설 전체를 의미 인증하지 않는다.",
+    "응답의 JSON 구조와 원문 ID 소유권 검사만 서버가 검증한다. 의미 결과는 담당 AI 수동 대조."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b283-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "elapsedMs": 21642,
+      "httpCalls": 1,
+      "caseSha256": "023c6427379fe35bf5d7cfdc81f38872ce69cdedd13d46037da66c0a6ce85462",
+      "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+      "outputSha256": "3d60f5286d9d73d365bb3676aa1ed516a50ec0c97ab384d63b5fffd280f0624c",
+      "assessment": {
+        "candidate-a/frame1": {
+          "reason": "원문에서 Caltech은 NASA JPL을 관리하는 주체로 언급되었으나, Europa Clipper 미션 자체를 직접 관리한다고 명시되지는 않았습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "not_stated"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문에서 NASA JPL이 Europa Clipper 미션의 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문에서 APL이 우주선 본체를 설계했고, JPL, 고다드, 마셜, 랭글리 센터가 협력했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문에서 마셜의 행성 미션 프로그램 사무소가 Europa Clipper 미션의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame5": {
+          "reason": "원문에서 케네디 우주센터의 나사 발사서비스 프로그램이 Europa Clipper 우주선의 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b283-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "elapsedMs": 5540,
+      "httpCalls": 1,
+      "caseSha256": "a3c17669eb3a63699d8eb1736b45438642400f073360308163222d945d46cba8",
+      "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+      "outputSha256": "3f609a85fe130c01cd802028dda62189be8d6b1df2fc361dc652180a9634cf72",
+      "assessment": {
+        "candidate-a/frame1": {
+          "reason": "원문 section-16에서 나사 JPL이 캘텍의 관리 하에 나사 과학임무국을 위해 APL과 협력하여 우주선 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문 section-16에서 APL이 JPL, 고다드, 마셜, 랭글리 연구소와 협력하여 우주선 본체를 설계했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문 section-16에서 마셜의 행성 미션 프로그램 사무소가 유로파 클리퍼 임무의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문 section-17에서 케네디 우주센터에 소재한 나사의 발사서비스 프로그램이 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "experiment": "B463",
+  "apiCalls": 0,
+  "candidate": "기존 운영 해설 지침의 구체 정보 보존 문단에만 조건-행위 연결과 나열 대상 보존 안내 추가",
+  "hypothesis": "서로 다른 대상을 상위 개념/등으로 압축하거나 조건을 적용 행위에서 떼어내는 생성 오류를 줄일 가능성. 입증되지 않음.",
+  "baselineSha256": "317ce9ea87290ad94e6ceb43b5997c33cf909a1b74c2f611780a6a363ade8dca",
+  "candidateSha256": "258090183212d7098bc4bc4b39c8b9edfbcd52d7b20cc7983bd3a7ab264bb966",
+  "localEvidence": [
+    {
+      "file": "../frame-guided-generation-2026-12-04.md",
+      "observation": "프레임 보조가 TUI 일부 조건을 보존했으나 기사 시간 관계 변경과 일반법인 거래 누락을 남김"
+    },
+    {
+      "file": "../blind-source-and-generation-b300-b301-2026-12-04.json",
+      "observation": "안전 시 대안 일부 복원과 동시에 경고 조건/최소 릴리스/발언자 누락"
+    },
+    {
+      "file": "../narrative-answerability-b453-2026-12-04/review.json",
+      "observation": "B438의 거래 목록과 직접 취득 조건 누락. 평가용 정답은 새 프롬프트에 포함하지 않음"
+    }
+  ],
+  "externalResearch": [
+    {
+      "url": "https://aclanthology.org/2022.naacl-main.187/",
+      "finding": "QA 평가 구성요소, 특히 질문 생성과 답변 가능성 판단이 결과에 중요하다고 보고."
+    },
+    {
+      "url": "https://aclanthology.org/2023.eacl-main.11/",
+      "finding": "평가한 QA 기반 방식의 오류 위치 탐지 실패와 질문의 오류 전파를 보고. 이 논문이 현재 한국어 모델의 모든 실패 원인을 증명하는 것은 아님."
+    },
+    {
+      "url": "https://aclanthology.org/2024.findings-acl.841/",
+      "finding": "요약에서 추출한 개별 주장과 원문의 NLI 정렬을 이용한 사실 일관성 평가. 원문 전체 정보 누락을 자동으로 보장하는 방법으로 해석하지 않음."
+    }
+  ],
+  "decision": "QA/프레임 단계를 운영에 추가하지 않고 단일 생성 후보만 분리 보존. 조건부 구절 보존이 가독성을 떨어뜨리거나 새로운 누락을 만들면 채택하지 않음.",
+  "nextEvaluation": {
+    "keepFixed": [
+      "원문 전체",
+      "기존 묶음 계획",
+      "모델과 추론 설정",
+      "응답 스키마"
+    ],
+    "compare": [
+      "목록 항목 누락",
+      "조건과 적용 행위 연결",
+      "기존 시간 관계/화자/추정 강도 보존",
+      "원문 반복 정도와 연결 문장의 자연스러움"
+    ],
+    "firstLimit": "기존 기사 후보 1회만, 실패 시 중단. 성공하더라도 다른 플랫폼/정상 대조 없이 운영 채택하지 않음.",
+    "knownConfound": "기존 B438 후보와 이 후보는 지침 차이가 복수이므로 B438만 상대 비교해 순수 효과라고 주장할 수 없음. 동일한 기준 지침 대조를 확보하거나 탐색 관측으로 한정."
+  },
+  "productionChanges": false
+}

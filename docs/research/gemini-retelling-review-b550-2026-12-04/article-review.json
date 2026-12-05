@@ -1,0 +1,88 @@
+{
+  "reviewType": "assistant manual source comparison; not independent gold",
+  "sourceCoverageCheck": [
+    {
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "paragraphLengths": [
+        380
+      ]
+    },
+    {
+      "sourceIds": [
+        "section-8",
+        "section-9",
+        "section-10",
+        "section-11"
+      ],
+      "paragraphLengths": [
+        292
+      ]
+    },
+    {
+      "sourceIds": [
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16"
+      ],
+      "paragraphLengths": [
+        250,
+        108
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "dimension": "집계 기간/값",
+      "result": "preserved",
+      "evidence": "올해 들어 2일까지 79조7,470억원"
+    },
+    {
+      "dimension": "정의 범위",
+      "result": "preserved",
+      "evidence": "자사주/M&A/그룹 계열사 혹은 일반 법인 간 지분이동"
+    },
+    {
+      "dimension": "날짜와 사건",
+      "result": "preserved",
+      "evidence": "연고점을 기록한 다음 날인 6월23일부터"
+    },
+    {
+      "dimension": "정책 조건",
+      "result": "preserved",
+      "evidence": "직접 취득할 때 하루에 취득 신고 주식 수 전체를 매수 주문"
+    },
+    {
+      "dimension": "미래 계획",
+      "result": "preserved",
+      "evidence": "삼성전자 내년1월 이사회에서 정책/잔여재원 규모/실행방안 확정발표 계획"
+    },
+    {
+      "dimension": "발언자",
+      "result": "preserved",
+      "evidence": "이경영 대신증권 연구원의 전망으로 귀속"
+    },
+    {
+      "dimension": "양태",
+      "result": "mostly_preserved",
+      "evidence": "보입니다/평가를 받습니다/예상됩니다를 유지. 다만 정책과 실적을 한 추정 문장으로 합쳐 각 문장의 확실성 차이가 흐려짐"
+    },
+    {
+      "dimension": "가독성",
+      "result": "needs_improvement",
+      "evidence": "첫 단위에 7원문을 긴 한 문단으로 넣음. 합니다체. 앞단위 이날 지시대상이 떨어짐. 인과설명 연결은 더 자연스럽게 다듬어야 함."
+    }
+  ],
+  "decision": "retain as candidate, not production acceptance; cross-domain check next",
+  "externalVerification": "not_performed",
+  "additionalApiCallsForArticleReview": 0
+}

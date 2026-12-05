@@ -1,0 +1,554 @@
+{
+  "scope": "repeatability_and_unextracted_condition_diagnostic",
+  "reviewer": "assistant_manual",
+  "sameRequestChecks": {
+    "r2-b314-repeat-nasa31": true,
+    "r2-b314-repeat-flipped": true
+  },
+  "results": [
+    {
+      "task": {
+        "label": "r2-b314-source",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "1cb45c8307516998a38f5b68e52dcd8c81c05d0cd0914ef001332bc0490857eb",
+        "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+        "requestSha256": "b6a967ad14854a3dc2c910bb52e2c0c9e5adb85b5e9effa6d887c3ce75814a3c",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337832967",
+        "finishedAt": "1796337839597",
+        "elapsedMs": "6630",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "421",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b314-source",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6148",
+          "inputTokens": "772",
+          "outputTokens": "207",
+          "thinkingTokens": "1631",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-2": [
+          {
+            "action": "링크 삽입",
+            "actor": "사용자",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "실행 후",
+              "입력 당시 링크 확인"
+            ],
+            "target": "링크",
+            "sourceQuote": "## To Reproduce\n### 1. Insert Link 실행 후 입력당시에는 링크 확인"
+          }
+        ],
+        "section-3": [
+          {
+            "action": "데이터 재조회 및 확인",
+            "actor": "사용자",
+            "attribution": "이슈 제보자",
+            "kind": "reported_event",
+            "qualifiers": [
+              "setHTML 또는 Viewer 컴포넌트 사용",
+              "딥링크 제외 현상 발생"
+            ],
+            "target": "href 딥링크",
+            "sourceQuote": "### 2. 재조회후 `setHTML` 또는 `Viewer` 컴포넌트를 통해 확인시 href에 해당 딥링크가 제외 되는 것을 확인.\n아래 로그에선 `response.contents`를 통해 정상적인 데이터를 넣었음을 확인 할 수 있고, `setHTML` 실행시 이와 같은 이슈가 발생함을 확인 가능.\n```ts\n// ref: 에디터를 참조하는 ref\n// response.contents: 에디터를 통해 저장했던 html 문자열 데이터\nref.current?.getInstance().setHTML(response.contents)\n```"
+          },
+          {
+            "action": "setHTML 실행",
+            "actor": "시스템",
+            "attribution": "이슈 제보자",
+            "kind": "reported_event",
+            "qualifiers": [
+              "response.contents 데이터 사용",
+              "이슈 발생 확인"
+            ],
+            "target": "데이터 렌더링",
+            "sourceQuote": "### 2. 재조회후 `setHTML` 또는 `Viewer` 컴포넌트를 통해 확인시 href에 해당 딥링크가 제외 되는 것을 확인.\n아래 로그에선 `response.contents`를 통해 정상적인 데이터를 넣었음을 확인 할 수 있고, `setHTML` 실행시 이와 같은 이슈가 발생함을 확인 가능.\n```ts\n// ref: 에디터를 참조하는 ref\n// response.contents: 에디터를 통해 저장했던 html 문자열 데이터\nref.current?.getInstance().setHTML(response.contents)\n```"
+          }
+        ],
+        "section-4": [
+          {
+            "action": "Viewer 컴포넌트 확인",
+            "actor": "사용자",
+            "attribution": "이슈 제보자",
+            "kind": "reported_event",
+            "qualifiers": [
+              "InitialValue 사용",
+              "링크 소실 현상 확인"
+            ],
+            "target": "삽입한 딥링크",
+            "sourceQuote": "### 3. `Viewr` 컴포넌트에서 `InitialValue`를 통해서도 삽입했던 딥링크가 없어짐을 확인 할 수 있음."
+          }
+        ]
+      },
+      "outputSha256": "f331401cbe30e2c7a4820bccc2cf52f464acc70a52dbe6290f5914e428cd4464"
+    },
+    {
+      "task": {
+        "label": "r2-b314-repeat-nasa31",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "11083db09e1ba6fee70d8dbb96aa4435edefe44e929306dc145eb270d4c66c66",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "b8fac827586c43dde4300c2e74e8c7593ecf22102726918ec77c3a3b655dd869",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337855625",
+        "finishedAt": "1796337863029",
+        "elapsedMs": "7404",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b314-repeat-nasa31",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7334",
+          "inputTokens": "1664",
+          "outputTokens": "356",
+          "thinkingTokens": "1830",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문은 미션의 목적을 유로파의 환경 확인으로 서술하며, 해당 미션이 거주 가능 세계의 존재를 '시사'한다는 표현은 원문에 없음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문은 유로파의 환경 확인을 미션의 목적으로 서술할 뿐, 이를 특정 결과의 조건으로 제시하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문은 '태양계 너머'를 언급할 뿐, '태양계 및 그 너머'라는 범위를 명시하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문에는 '상상했던 것보다 더 많은'이라는 비교 대상이나 표현이 존재하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문의 미션 대상은 '유로파'이며, '거주 가능 세계의 존재'는 원문에서 미션의 직접적인 탐사 대상으로 명시되지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        }
+      },
+      "outputSha256": "7f26b906098de8bd36d28a2c97affdcf5d787f3b8c77a302d4f21acf87f4c443"
+    },
+    {
+      "task": {
+        "label": "r2-b314-repeat-flipped",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "247d828e16884a837b4f5d6a1a02e08fdc593bfbfd4eabcae4bbb4c2cb89a964",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "773dad3774a2ce5c7625f537e10ec88e45a78a8f731829502c9cb67bcb0fe71d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337879058",
+        "finishedAt": "1796337890875",
+        "elapsedMs": "11817",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "299",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b314-repeat-flipped",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "11749",
+          "inputTokens": "2727",
+          "outputTokens": "1005",
+          "thinkingTokens": "2903",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고가 '최선의 노력(best effort)' 수준이어야 한다는 내용이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고가 '엄격한 요구사항이 아닌' 것으로 설명되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문에 '런타임 경고' 정책에 대한 언급이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 경고 발생 시 임의 코드 실행 가능성과 하위 호환성 문제를 일으킬 수 있다는 지적 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 '경고 필터 등 임의의 코드가 실행되는 과정'에 대한 언급이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 '심각한 하위 호환성 문제'에 대한 언급이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 '다중 스레드 애플리케이션의 세그폴트' 위험이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에 'C API에서 경고를 발생시키는 것'이 어렵다는 맥락이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 런타임 경고를 '우선하되'라고 하여 사용을 선호하는 태도가 나타납니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 'Py_DEPRECATED 매크로를 사용할 수 없는 상황'이라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에 런타임 경고에 대한 사용 선호가 나타나 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 문서나 주석을 통한 지원 중단 방식도 허용되어야 한다는 주장이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문은 '그것이 안전하다면' 문서/주석 방식이 허용된다고 기술하며, '안전하지 않은 경우'에 대한 허용 여부는 언급하지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에 '지원 중단 방식'에 대한 언급이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "ea47d7c6191f1ec2e86c505411a0a943f3ab2b14770ff61287b7b5e967dd66c6"
+    },
+    {
+      "task": {
+        "label": "r2-b315-control",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "7dac50211714ca82ae12e9868ca13abe9810d5c91ffad0d1156e1991d1d81c7a",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "60fefbd3407a47e943eae509590ef4b69514fc5c0e32e829a434dbaaa121ec06",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337919607",
+        "finishedAt": "1796337929814",
+        "elapsedMs": "10207",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "150",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b315-control",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "9678",
+          "inputTokens": "1814",
+          "outputTokens": "542",
+          "thinkingTokens": "2609",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-3/frame1/action": {
+          "reason": "원문에 재조회할 때 문제가 발생한다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/qualifiers/0": {
+          "reason": "setHTML 또는 Viewer 컴포넌트를 사용하는 조건이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/qualifiers/1": {
+          "reason": "href 속성에서 딥링크가 삭제되는 현상이 명시되어 있어 딥링크 제외 현상 발생과 일치합니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/target": {
+          "reason": "원문은 재조회 시 발생하는 문제의 맥락으로 href 속성 내 딥링크를 언급하지만, 이를 '재조회 및 확인'의 직접적인 대상으로 명시하고 있지는 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-3/frame2/action": {
+          "reason": "setHTML 실행 시 문제가 생긴다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/qualifiers/0": {
+          "reason": "response.contents에 데이터를 넣었음이 원문에 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/qualifiers/1": {
+          "reason": "setHTML 실행 시 문제가 생긴다는 코드 사례가 제시되어 이슈 발생 확인과 일치합니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/target": {
+          "reason": "setHTML 실행과 관련하여 문제가 발생한다는 내용은 있으나, '데이터 렌더링'이라는 표현 자체가 직접적으로 명시되어 있지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        }
+      },
+      "outputSha256": "c42c9646de574f0d4b3bdfefd350ba2e5ba8068a480aa3d1043c2300578c33b0"
+    },
+    {
+      "task": {
+        "label": "r2-b315-flipped",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "b25d0c596727dec0dfd0f97ab432631261844e365e94d89283c6cf089f325ddf",
+        "promptSha256": "d39cc0cdb69ec08b5aea258b5107d01cbd654cc8d939914e902b8e6f5dc2fb66",
+        "requestSha256": "bccc2dbe9263de7cc8b4384026d02c0696de9911dbf2dbce4c3651f32aabbc7f",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337945842",
+        "finishedAt": "1796337956488",
+        "elapsedMs": "10646",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "151",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b315-flipped",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "10594",
+          "inputTokens": "1816",
+          "outputTokens": "339",
+          "thinkingTokens": "2058",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "section-3/frame1/action": {
+          "reason": "원문에 재조회 시 문제가 발생한다는 내용이 언급되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/qualifiers/0": {
+          "reason": "원문에 setHTML을 사용하거나 Viewer 컴포넌트를 사용한다고 명시되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/qualifiers/1": {
+          "reason": "원문에 href 속성에서 딥링크가 삭제되는 현상이 언급되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame1/target": {
+          "reason": "원문에 href 속성 내 딥링크에 대한 문제가 언급되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/action": {
+          "reason": "원문에 setHTML 실행 시 문제가 생긴다고 명시되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/qualifiers/0": {
+          "reason": "원문에 response.contents에 데이터를 넣었음이 언급되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/qualifiers/1": {
+          "reason": "원문에 문제가 생긴다는 코드 사례를 제시했다고 언급되어 있음",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "section-3/frame2/target": {
+          "reason": "원문에 setHTML 실행 대상이 '데이터 렌더링'이라는 명시적 표현은 없음",
+          "sourceIds": [],
+          "status": "not_stated"
+        }
+      },
+      "outputSha256": "a11d7e505ba146c8d3ba2cb74bff62607ba14e1af475b65441be7691f6701575"
+    }
+  ],
+  "findings": [
+    "반복NASA 전제누락not_stated 유지.반복조건반전은not_stated로미승인하나이전contradicted와분류달라짐.",
+    "기술원문section3의정상데이터조건을독립추출이누락.미검증데이터렌더링대상표현추가.",
+    "정상해설8항목중href대상/데이터렌더링대상2개not_stated로과잉또는추출문제경고.",
+    "반전해설은정상→비정상오류미탐지.데이터렌더링대상만not_stated로경고하여핵심오류를잡은것으로세지않음.",
+    "선택필드검사로원문전체누락보완은불가.원문구절선정/독립추출의조건보존이우선."
+  ],
+  "limits": [
+    "같은요청각추가1회로안정성입증아님",
+    "기술조건변이는명시적인인위적대조",
+    "운영미채택/자동수정없음",
+    "다른경고가발생했다는이유로핵심오류탐지성공처리금지"
+  ]
+}

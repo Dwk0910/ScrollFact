@@ -1,0 +1,90 @@
+{
+  "blocks" : [ {
+    "id" : "section-1",
+    "kind" : "body",
+    "title" : "원문",
+    "summary" : "주민센터는 지난달 야간 자습실 개방 설문에 57명이 참여했고 14명이 운영 시간 확대를 택했다고 밝혔다.",
+    "checks" : [ {
+      "quote" : "주민센터는 지난달 야간 자습실 개방 설문에 57명이 참여했고 14명이 운영 시간 확대를 택했다고 밝혔다.",
+      "status" : "needs_verification",
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  }, {
+    "id" : "comment-1",
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "야간 개방 자체에는 반대하지 않아요. 그렇지만 주 7일 운영까지 찬성한다는 뜻은 아니에요.",
+    "checks" : [ {
+      "quote" : "야간 개방 자체에는 반대하지 않아요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    }, {
+      "quote" : "그렇지만 주 7일 운영까지 찬성한다는 뜻은 아니에요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  }, {
+    "id" : "comment-2",
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "직원이 두 명 더 배치된다면 금요일 야간 개방에 찬성해요. 지금 인원으로 시행하자는 말은 아니에요.",
+    "checks" : [ {
+      "quote" : "직원이 두 명 더 배치된다면 금요일 야간 개방에 찬성해요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    }, {
+      "quote" : "지금 인원으로 시행하자는 말은 아니에요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  }, {
+    "id" : "comment-3",
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "누가 안전 책임을 지는지 묻는 거예요. 공사를 철회해 달라는 요구는 아니에요.",
+    "checks" : [ {
+      "quote" : "누가 안전 책임을 지는지 묻는 거예요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    }, {
+      "quote" : "공사를 철회해 달라는 요구는 아니에요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  }, {
+    "id" : "comment-4",
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "지난주 설명회에는 서른 명이 참석했어요. 저는 아직 찬반을 정하지 않았어요.",
+    "checks" : [ {
+      "quote" : "지난주 설명회에는 서른 명이 참석했어요.",
+      "status" : "needs_verification",
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "evidence" : [ ]
+    }, {
+      "quote" : "저는 아직 찬반을 정하지 않았어요.",
+      "status" : "opinion",
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  }, {
+    "id" : "comment-5",
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "저는 작년 서명지에 반대표를 냈어요.",
+    "checks" : [ {
+      "quote" : "저는 작년 서명지에 반대표를 냈어요.",
+      "status" : "needs_verification",
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "evidence" : [ ]
+    } ]
+  } ],
+  "perspectives" : [ ]
+}

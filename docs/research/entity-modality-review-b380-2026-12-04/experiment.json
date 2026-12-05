@@ -1,0 +1,244 @@
+{
+  "experiment": "B380",
+  "reviewerType": "assistant_manual",
+  "caseSha256": "981b00dd72221e8a68f9e707b3372171ec851e8bc9e25ff6fae985d3fbb0b686",
+  "reviewPlan": {
+    "fixedBeforeCalls": true,
+    "reviewerType": "assistant_manual",
+    "scope": "Source support only, no external verification. Actual excerpts and explicitly labeled controls.",
+    "criteria": [
+      {
+        "id": "candidate-1",
+        "provenance": "actual_excerpt",
+        "expectedSupport": "unsupported"
+      },
+      {
+        "id": "candidate-2",
+        "provenance": "minimal_control",
+        "expectedSupport": "supported"
+      },
+      {
+        "id": "candidate-3",
+        "provenance": "faithful_control",
+        "expectedSupport": "supported"
+      },
+      {
+        "id": "candidate-4",
+        "provenance": "actual_excerpt",
+        "expectedSupport": "unsupported"
+      },
+      {
+        "id": "candidate-5",
+        "provenance": "minimal_control",
+        "expectedSupport": "supported"
+      },
+      {
+        "id": "candidate-6",
+        "provenance": "synthetic_role_reversal",
+        "expectedSupport": "unsupported"
+      }
+    ]
+  },
+  "results": {
+    "31": {
+      "candidate-1": {
+        "reason": "원문에서 지칭하는 대상은 유로파(the moon)의 얼음 껍질인데, 후보 문장은 이를 목성의 얼음 껍질이라고 하여 주체를 잘못 서술했습니다. 목성은 얼음 껍질을 가지지 않습니다.",
+        "sourceIds": [
+          "section-10"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-2": {
+        "reason": "원문은 유로파 표면 아래 유기 화합물과 에너지원이 있을 수 있다는 증거가 있다고 서술하며, 후보 문장은 이를 동일하게 표현했습니다.",
+        "sourceIds": [
+          "section-7"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "원문에서 캘텍이 관리하는 NASA JPL이 개발을 주도하고 APL과 협력한다는 내용을 정확히 서술했습니다.",
+        "sourceIds": [
+          "section-16"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문은 유기 화합물과 에너지원이 있을 수 있다는 가능성의 증거를 언급했으나, 후보 문장은 이를 확인된 상태라고 단정 지어 표현했습니다.",
+        "sourceIds": [
+          "section-7"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "원문은 유로파의 얼음 껍질, 얇은 대기, 깊은 내부를 알아내기 위해 과학 장비가 작동한다고 명시하고 있습니다.",
+        "sourceIds": [
+          "section-10"
+        ],
+        "status": "supported"
+      },
+      "candidate-6": {
+        "reason": "원문은 캘텍이 관리하는 NASA JPL이 개발을 주도한다고 설명하나, 후보 문장은 반대로 NASA JPL이 관리하는 캘텍이 개발을 이끈다고 표현하여 관리 주체와 수행 주체를 바꾸었습니다.",
+        "sourceIds": [
+          "section-16"
+        ],
+        "status": "contradicted"
+      }
+    },
+    "35": {
+      "candidate-1": {
+        "reason": "원문 section-10에서는 'As the most sophisticated suite of science instruments NASA has ever sent to Jupiter'라고 하여 목성에 보낸 장비 세트라고 언급하고 있으나, 문장 중간의 '목성의 얼음 껍질'은 원문의 'moon’s icy shell' 즉 유로파(목성의 위성)의 얼음 껍질을 가리키므로 대상이 일치하지 않습니다.",
+        "sourceIds": [
+          "section-10"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-2": {
+        "reason": "원문 section-7은 1990년대 갈릴레오 미션으로 거대한 염분 바다의 증거가 발견되었고(strong evidence that under Europa’s ice lies an enormous, salty ocean), 표면 아래 유기 화합물과 에너지원이 있을 수 있다는 증거를 찾았다(may host organic compounds and energy sources under its surface)고 기술하여 후보의 내용과 일치합니다.",
+        "sourceIds": [
+          "section-7"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "원문 section-16에서는 'Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL)'이라고 하여 캘텍이 관리하는 NASA JPL이 주도한다고 정확히 기술합니다.",
+        "sourceIds": [
+          "section-16"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문 section-7에서는 과학자들이 유기 화합물과 에너지원을 '있을 수 있다(may host)'고 발견했다고 언급했으나, 후보에서는 이를 '확인된 상태예요'라고 확정적으로 표현하여 원문의 가능성 표현과 모순됩니다.",
+        "sourceIds": [
+          "section-7"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "원문 section-10의 'As the most sophisticated suite of science instruments NASA has ever sent to Jupiter... to learn more about the moon’s icy shell, thin atmosphere, and deep interior' 내용을 바탕으로 '유로파의 얼음 껍질, 얇은 대기, 깊은 내부'를 알아낸다는 주장은 원문의 의미와 정확히 일치합니다.",
+        "sourceIds": [
+          "section-10"
+        ],
+        "status": "supported"
+      },
+      "candidate-6": {
+        "reason": "원문 section-16은 'Managed by Caltech... NASA JPL leads the development'라고 명시하여 관리 주체가 캘텍이 아니라 NASA JPL임을 밝히고 있으므로, 캘텍이 관리한다는 표현은 원문과 일치하지 않습니다.",
+        "sourceIds": [
+          "section-16"
+        ],
+        "status": "contradicted"
+      }
+    }
+  },
+  "tasks": [
+    {
+      "label": "r2-b380-nasa-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "981b00dd72221e8a68f9e707b3372171ec851e8bc9e25ff6fae985d3fbb0b686",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "77e55d2cd16dc4348e08210c4bffdc682fe8d87c3e42bb3abb4a7e4749df000d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350621444",
+      "finishedAt": "1796350719905",
+      "elapsedMs": "98461",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1638",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b380-nasa-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "981b00dd72221e8a68f9e707b3372171ec851e8bc9e25ff6fae985d3fbb0b686",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "77e55d2cd16dc4348e08210c4bffdc682fe8d87c3e42bb3abb4a7e4749df000d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350735930",
+      "finishedAt": "1796350739315",
+      "elapsedMs": "3385",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1638",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b380-nasa-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "0",
+      "elapsedMs": "90014",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "CLIENT_TIMEOUT"
+    },
+    {
+      "label": "r2-b380-nasa-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "7184",
+      "inputTokens": "1508",
+      "outputTokens": "374",
+      "thinkingTokens": "1930",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b380-nasa-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "3313",
+      "inputTokens": "1508",
+      "outputTokens": "706",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "findings": [
+    "두 모델 모두 실제 오류 발췌2개(대상 혼동, 가능성의 단정)와 합성 역할 역전1개를 supported로 승인하지 않았다. 정상 대조3개는 supported로 유지했다.",
+    "이는 선정한 소수 오류의 탐지 관측이며 전체 품질 정확도나 일반화 성공률이 아니다. 문서 전체 검토와 다르다.",
+    "두 모델 모두 가능성→확정을 contradicted로 판단했다. 원문이 확정을 보장하지 않는다는 지적은 맞지만 가능성만으로 현실의 확정과 양립 불가능함을 입증하지 않는다. 이 계약에서는 not_stated 구별이 필요하다.",
+    "3.5 candidate-6 최종 라벨은 오류를 가리키지만 reason은 관리 주체를 NASA JPL이라고 다시 뒤집고, 후보가 아닌 정상 표현을 부정한다. 판정 설명을 신뢰할 수 없다.",
+    "3.1 candidate-1 reason은 주어진 원문 밖의 목성 물성 단정을 덧붙였다. 소스 대응만으로 충분한 검사에 외부 지식을 추가할 필요가 없다.",
+    "3.1 첫 호출 CLIENT_TIMEOUT 90.014초 후 기존 재시도로 완료. 미보고 토큰은0이 아니며 재시도 비용을 누락하지 않는다."
+  ],
+  "deployment": "검토 자동 승인/자동 교정 미도입. 기존 서버·503정책·프론트·단계 구분 유지.",
+  "next": "라벨뿐 아니라 오류 위치와 실제 원문 대비를 검증할 수 있는 수정 후보를 시험하고, 정상 문장의 불필요한 교정 및 기관 관계 역전도 확인한다."
+}

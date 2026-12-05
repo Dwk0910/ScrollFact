@@ -1,0 +1,53 @@
+{
+  "experiment": "B590",
+  "apiCalls": 0,
+  "reproduction": [
+    {
+      "stage": "browser snapshot -> backend",
+      "failure": "XML parser has no HTML block metadata, so tag.isBlock flattened comment paragraphs; browser test newline assertion failed."
+    },
+    {
+      "stage": "server targets -> browser source matching",
+      "failure": "After XML fix, comment-1 unmatched because sourceText still included independent nested reply excluded on server."
+    }
+  ],
+  "changes": [
+    "Share HtmlParser explicit block-name set with CommentExtractor for HTML and XML snapshots.",
+    "In comment sourceText, exclude independent descendant comment roots, preserving quoted comment markup; never remove original DOM.",
+    "Add real Chrome -> actual backend parser -> content controller integration test."
+  ],
+  "validation": {
+    "backend": {
+      "tests": 489,
+      "passed": 479,
+      "skipped": 10,
+      "failures": 0,
+      "bootJar": "passed"
+    },
+    "frontend": [
+      "lint",
+      "build",
+      "check:extension",
+      "test:feed (6 passed)"
+    ],
+    "browser": {
+      "engine": "isolated headless installed Chrome",
+      "fixture": "local UTF-8 HTML with paragraph/list/br, multiline quotation, nested reply, quoted comment markup",
+      "actualBackend": "latest bootJar classes and dependencies, parseOriginal of actual captured XML",
+      "checks": [
+        "3 comments, all matched",
+        "all manual scroll selections",
+        "active style computed RGB and nonzero bounds",
+        "parent selected highlight restored after DOM replacement",
+        "nested reply text remains in original DOM"
+      ]
+    }
+  },
+  "setupCorrection": "Initial local test fixture omitted charset, causing mojibake; explicitly declared UTF-8 and reran to successful final result. Earlier garbled-text checks are not final evidence.",
+  "limits": [
+    "Synthetic browser fixture, not arbitrary publisher coverage",
+    "No language-model answer quality claim",
+    "Parent highlight covers its original containing element, including visual nested content; no DOM restructuring introduced"
+  ],
+  "runtime": "Only test Vite5199 started/stopped; production backend not restarted"
+}

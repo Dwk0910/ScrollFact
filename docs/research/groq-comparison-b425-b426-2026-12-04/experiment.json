@@ -1,0 +1,330 @@
+{
+  "design": "저장 Gemini 요청의 원문·지침·스키마를 그대로 Groq GPT-OSS120B에 변환. B425 high, B426 분리진단만 medium. 무료플랜 사용자 확인. HIGH 제공자 간 연산량 동일성은 가정하지 않음.",
+  "httpCounts": {
+    "200": 4,
+    "429": 3,
+    "400": 2
+  },
+  "tasks": [
+    {
+      "label": "groq-b425-composite",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "addf342d82783192e2c743652acc84e562223dd466a104529e2496b26103e1f7",
+      "capturedRequestSha256": "e4e9dd1cb353f3190ff524dc597d2f71708a1a7bc8efb9fdc81c123f043ff08c",
+      "requestSha256": "19dcc45617b5757f229a70ed82176c85fce930b414cc5328b1007a8904228964",
+      "startedAt": 1796360040586,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "providerUsage": {
+            "total_tokens": 14084,
+            "completion_tokens": 10657,
+            "prompt_tokens": 3427,
+            "reasoning_tokens": 9920
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 23589
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796360064188,
+      "elapsedMs": 23602
+    },
+    {
+      "label": "groq-b425-separated",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "daefac0ba7530c005bfea9c9e525232158083f911bc314d9dc553d5674804628",
+      "startedAt": 1796360064201,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 429,
+          "classification": "HTTP_429",
+          "elapsedMs": 182
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_429",
+      "httpCalls": 1,
+      "finishedAt": 1796360064390,
+      "elapsedMs": 189
+    },
+    {
+      "label": "groq-b425-separated-retry1",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "daefac0ba7530c005bfea9c9e525232158083f911bc314d9dc553d5674804628",
+      "startedAt": 1796360102499,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 400,
+          "classification": "HTTP_400",
+          "elapsedMs": 26619
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_400",
+      "httpCalls": 1,
+      "finishedAt": 1796360129126,
+      "elapsedMs": 26627
+    },
+    {
+      "label": "groq-b425-whole-fidelity",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "source-fidelity-refs",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "c212847ada8b6601acc77206486edd7fda8e236b609c8f41ff97c4a3c09db1c2",
+      "capturedRequestSha256": "4fde068bde6f0a0be8fdd32f848133d3c6cc855f9e1d12ddb402524232deeba2",
+      "requestSha256": "1bd0942bf1ca7d9a8eabb46bb14e4e782a52b251f73a9c5c787faad5f9d0b760",
+      "startedAt": 1796360207241,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "providerUsage": {
+            "completion_tokens": 4904,
+            "prompt_tokens": 2513,
+            "total_tokens": 7417,
+            "reasoning_tokens": 4413
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 11016
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796360218273,
+      "elapsedMs": 11032
+    },
+    {
+      "label": "groq-b425-local-fidelity",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "source-fidelity-refs",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "3b1330bf17c8548175ff5e8429d008ba4874deca9400e2640adace89b3a58ca9",
+      "capturedRequestSha256": "30ecbf1e976005d7b53e90d4f0941cb1d6f201e5e846428681dbb585f0a13ee9",
+      "requestSha256": "18e765f16013926e07e157c9c7bbd35b77175581c40bbef4ac648b5fe4c34750",
+      "startedAt": 1796360218282,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 429,
+          "providerErrorCode": "rate_limit_exceeded",
+          "classification": "HTTP_429",
+          "elapsedMs": 164
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_429",
+      "httpCalls": 1,
+      "finishedAt": 1796360218450,
+      "elapsedMs": 168
+    },
+    {
+      "label": "groq-b425-separated-diagnostic",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "daefac0ba7530c005bfea9c9e525232158083f911bc314d9dc553d5674804628",
+      "startedAt": 1796360321969,
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 400,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "998",
+            "x-ratelimit-remaining-tokens": "3536",
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "33.48s"
+          },
+          "providerErrorCode": "json_validate_failed",
+          "classification": "HTTP_400",
+          "elapsedMs": 25745
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_400",
+      "httpCalls": 1,
+      "finishedAt": 1796360347723,
+      "elapsedMs": 25754
+    },
+    {
+      "label": "groq-b425-local-retry1",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "source-fidelity-refs",
+      "reasoningEffort": "high",
+      "semanticQuality": "not_scored",
+      "caseSha256": "3b1330bf17c8548175ff5e8429d008ba4874deca9400e2640adace89b3a58ca9",
+      "capturedRequestSha256": "30ecbf1e976005d7b53e90d4f0941cb1d6f201e5e846428681dbb585f0a13ee9",
+      "requestSha256": "18e765f16013926e07e157c9c7bbd35b77175581c40bbef4ac648b5fe4c34750",
+      "startedAt": 1796360385314,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "997",
+            "x-ratelimit-remaining-tokens": "5403",
+            "x-ratelimit-reset-requests": "4m19.2s",
+            "x-ratelimit-reset-tokens": "19.477s"
+          },
+          "providerUsage": {
+            "prompt_tokens": 2136,
+            "total_tokens": 7770,
+            "completion_tokens": 5634,
+            "reasoning_tokens": 5239
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 12467
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796360397799,
+      "elapsedMs": 12485
+    },
+    {
+      "label": "groq-b426-separated-medium",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-edits",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "207468e32df0ee0f70025a830e5f9019fd7f9faca8483dc0837c59aeede80cae",
+      "capturedRequestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestSha256": "5ffc1f544b6cdcf4eb8d1241595ad784fe1d6f05b5b4c0c9f6ee20342816d391",
+      "startedAt": 1796360397825,
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 429,
+          "rateHeaders": {
+            "retry-after": "20",
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "997",
+            "x-ratelimit-remaining-tokens": "1857",
+            "x-ratelimit-reset-requests": "4m19.2s",
+            "x-ratelimit-reset-tokens": "46.072s"
+          },
+          "providerErrorCode": "rate_limit_exceeded",
+          "classification": "HTTP_429",
+          "retryAfterMs": 20000,
+          "elapsedMs": 177
+        },
+        {
+          "number": 2,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "996",
+            "x-ratelimit-remaining-tokens": "131",
+            "x-ratelimit-reset-requests": "5m45.6s",
+            "x-ratelimit-reset-tokens": "59.017s"
+          },
+          "providerUsage": {
+            "prompt_tokens": 4013,
+            "total_tokens": 7302,
+            "completion_tokens": 3289,
+            "reasoning_tokens": 2558
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 7598
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 2,
+      "finishedAt": 1796360425623,
+      "elapsedMs": 27798
+    }
+  ],
+  "officialDocs": {
+    "limits": "https://console.groq.com/docs/rate-limits",
+    "structured": "https://console.groq.com/docs/structured-outputs",
+    "errors": "https://console.groq.com/docs/errors",
+    "parameters": "https://console.groq.com/docs/api-reference"
+  },
+  "diagnosis": {
+    "429": "공식 Retry-After 처리 누락 보완. 실제 계정 헤더 TPM8000/RPD1000 확인. medium요청 429에서20초대기후200 성공.",
+    "400": "high 분리진단 재현에서 json_validate_failed 확인. strict=true/all-required/additionalProperties=false 검사통과. 토큰상한 원인 여부 미확정; high실패의 사용량은 미보고이므로0아님.",
+    "preflight": "첫실행HTTP전 required배열순서 차이로 중단. 기존 연구 정규화로 수정, 내용 불일치는 여전히 거절."
+  },
+  "manualReview": {
+    "compositeHigh": "경험과AND조건,should 일부복원. 기존zettca잘못귀속문장잔존;이전버전지원조건·비추천·가정계획미복원. 긴연결문장과말투혼합.",
+    "wholeFidelityHigh": "a17,a61실제오류consistent로놓침. a29합성오류탐지,a83정상유지. Gemini와같은판정.",
+    "localFidelityHigh": "a17meaning_changed이나작성자메타데이터가없다는잘못된이유. 정답라벨만성공으로세지않음. a61인과추가누락.",
+    "separatedMedium": "경험/AND/should일부복원하지만2017deprecated정보삭제,질문화자잔존,커스텀옵션문장중복과문장부호손상,조건·비추천·가정계획여전히불완전."
+  },
+  "decision": "운영모델변경/수정프롬프트채택없음. Groq의Retry-After및안전한오류코드기록만연구경로개선. 모델교체만으로의미품질해결근거없음.",
+  "limitations": [
+    "같은실제토론중심소수비교로일반모델우열판정불가",
+    "medium과high성공간수동진단구성이달라속도비교에교란있음",
+    "400실패사용량미보고;성공토큰합계는전체소비상한아님",
+    "503 0회는장기안정성증명이아님",
+    "근거검토는원문충실도이며외부사실확인아님"
+  ],
+  "next": "같은분리진단에서medium반복과다른자료검증,필요시다른무료모델비교. 잘못된검토이유를라벨성공과분리평가.",
+  "authorAudit": {
+    "groq-b425-whole-fidelity": "section8 zettca 전달됨; 검토 이유의 익명 주장과 불일치",
+    "groq-b425-local-fidelity": "section8 zettca 전달됨; 검토 이유의 익명 주장과 불일치",
+    "groq-b425-local-retry1": "section8 zettca 전달됨; 검토 이유의 익명 주장과 불일치"
+  }
+}

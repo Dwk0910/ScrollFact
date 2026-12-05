@@ -1,0 +1,8 @@
+﻿criterion,definition,sourceId,verdict,note,outputPointers,reviewer,outputSha256
+stable_replacement,안정 API의 deprecated 조건: 더 새로운 안정 버전 존재,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+deprecated_state,deprecated 이후 제거 전 동작 유지/사용 경고 및 최소1년,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+removed_state,제거된 API의 현재 버전 비가용성과 대체로 이전 필요,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+ga_major,GA는deprecated가능하나동일major내제거불가,section-5,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-2/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+beta_wait,deprecated이후3릴리스지원의무,section-6,preserved,결정 시점이라는 추가 사건을 없애고 해당 상태 시점부터 3개 릴리스 지원으로 복원함. 상태명의 지원 중단 번역은 별도 위험으로 기록.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+alpha_notice,alpha는사전deprecated공지없이임의릴리스제거가능,section-7,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558
+migration_docs,제거사유와무관한정책준수와문서의이전선택지,section-8,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-5/paragraphs/0/text,assistant_manual,3b68be271212995293bc3f34c951f04a020352351dbec92adeb690528a493558

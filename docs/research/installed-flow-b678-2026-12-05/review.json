@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "analysisId": "fe2c7800-e55b-40c5-85b9-30b667155f8a",
+  "surface": "installed Whale extension / real Naver page",
+  "source": "https://n.news.naver.com/article/215/0001274787",
+  "checks": {
+    "originalResultDisplayed": true,
+    "passages": 16,
+    "readingUnits": 3,
+    "comments": 3,
+    "images": 1,
+    "commentEditorDetectedByGenericTitle": true,
+    "groqSuggestionDisplayed": true,
+    "manualApply": true,
+    "nativeUndo": true,
+    "draftCleared": true,
+    "commentPosted": false
+  },
+  "groq": {
+    "calls": 2,
+    "http": [
+      200,
+      200
+    ],
+    "elapsedMs": [
+      1373,
+      1479
+    ],
+    "inputTokens": [
+      1436,
+      1436
+    ],
+    "outputTokens": [
+      448,
+      494
+    ]
+  },
+  "limitations": [
+    "One real site on macOS; not Windows/all-sites qualification.",
+    "ReplyGuard preserves stance but uses externally verified-sounding wording and adds contribution framing. Manual review remains necessary.",
+    "Original processing includes retry/rate wait; no latency SLA."
+  ],
+  "gemini": {
+    "attempts": 5,
+    "statuses": [
+      200,
+      200,
+      200,
+      200,
+      200
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "existingMissingHints" : [ {
+    "unitId" : "reading-unit-1",
+    "sourceId" : "section-1",
+    "kind" : "temporal",
+    "literal" : "2월까지"
+  }, {
+    "unitId" : "reading-unit-1",
+    "sourceId" : "section-3",
+    "kind" : "temporal",
+    "literal" : "다음 달"
+  }, {
+    "unitId" : "reading-unit-2",
+    "sourceId" : "section-4",
+    "kind" : "temporal",
+    "literal" : "올해"
+  }, {
+    "unitId" : "reading-unit-2",
+    "sourceId" : "section-4",
+    "kind" : "relative_day_surface",
+    "literal" : "이날까지"
+  }, {
+    "unitId" : "reading-unit-4",
+    "sourceId" : "section-11",
+    "kind" : "temporal",
+    "literal" : "23일부터"
+  }, {
+    "unitId" : "reading-unit-4",
+    "sourceId" : "section-11",
+    "kind" : "relative_day_surface",
+    "literal" : "다음날"
+  }, {
+    "unitId" : "reading-unit-4",
+    "sourceId" : "section-11",
+    "kind" : "relative_day_surface",
+    "literal" : "이날까지"
+  } ],
+  "scopeHints" : [ {
+    "unitId" : "reading-unit-1",
+    "paragraphIndex" : 0,
+    "literal" : "23일까지",
+    "linkedSourceIds" : [ "section-1", "section-2", "section-3" ],
+    "otherSourceIds" : [ "section-11", "section-14" ],
+    "kind" : "surface_only_outside_linked_sources"
+  }, {
+    "unitId" : "reading-unit-2",
+    "paragraphIndex" : 0,
+    "literal" : "2024년",
+    "linkedSourceIds" : [ "section-4", "section-5", "section-6", "section-7" ],
+    "otherSourceIds" : [ "section-8" ],
+    "kind" : "surface_only_outside_linked_sources"
+  } ],
+  "semanticAccuracyCertified" : false
+}

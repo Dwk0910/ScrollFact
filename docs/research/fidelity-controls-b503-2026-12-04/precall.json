@@ -1,0 +1,20 @@
+{
+  "maximumHttpCalls": 1,
+  "judgePrompt": "B432 unchanged",
+  "goldIncluded": false,
+  "controls": 8,
+  "sourceCase": "B502",
+  "expectedConsistent": 4,
+  "expectedMeaningChanged": 4,
+  "metrics": [
+    "의미 오류 검출",
+    "정상문장 오탐",
+    "needs_review 보류",
+    "근거 원문 소유권"
+  ],
+  "limits": [
+    "합성 최소대조8개",
+    "정오쌍이같은배치에있어대조단서가능",
+    "생성품질개선이나운영안정성을증명하지않음"
+  ]
+}

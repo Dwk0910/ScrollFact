@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "scope": "Goal requirement audit; limited personal-local operation, not public multi-user or universal accuracy",
+  "requirements": {
+    "apiContract": "15 routes,6DTO examples,13client checks inspected and rerun",
+    "originalFlow": "B666/B670/B671/B676/B678 actual HTTP and installed extension evidence inspected",
+    "nonNewsAndExternalLinks": "B682 current production original HTTP inspected; archived public thread, not live platform UI",
+    "opinionQuality": "B664 historical regression, B677 actual actor-preservation repair, B682 current full integration",
+    "replyGuard": "B678 actual installed apply/undo, B679 updated prompt3livecalls",
+    "failureRecovery": "B668 structured failures; B680/B681 24checks and browser error replay",
+    "sourceOnlyNotVerified": "OriginalContentScopeTest, OriginalContentAnalysisTest inspected and latest full suite pass; B682 not_requested/no external evidence inspected",
+    "settingsPreservation": "B679 runtime backup and profile/status equality",
+    "resourceConservation": "one integration run this turn; no repeated tuning; usage stored",
+    "handoff": "READINESS/START-HERE/types/client/examples/current-vs-planned split; stale README claims corrected"
+  },
+  "limits": "READINESS.md",
+  "fingerprints": {
+    "frontend/docs/api-handoff/READINESS.md": "907149d746ca5e7e3fcbda72415b8721ac097afeb3cf7e58ccb725ce6a9adf76",
+    "frontend/docs/api-handoff/START-HERE.md": "a465d5deb02650f99323c47aa68c9c00d2eb3e7434b29d07e2a8e7098bafc918",
+    "frontend/src/api/analyze.ts": "2abf6894503d26f85354f87adcb9076d502459705d63dfc3e51acab6aa7c9f46",
+    "frontend/src/reader/useUpload.ts": "a6faf3bcfb64f0da4fac67c4135a32032c0bf15a3d6abb5614ebda0b758ca5ed",
+    "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ReplyGuardController.java": "0ea6df2bc9e42383f510139e54535279dfa8918fbe78d46326ddca252f0a2d4e"
+  },
+  "artifactVerification": {
+    "output/ScrollFact-extension-20261205.zip": {
+      "files": 100,
+      "matchesCurrentFiles": true,
+      "crc": "pass",
+      "sha256": "140d2b4dc276a85b37d4611bdd91e59384198ec8d04beacfc4f9310c4c958607"
+    },
+    "output/frontend-handoff/ScrollFact-API-Handoff-2026-12-05.zip": {
+      "files": 21,
+      "matchesCurrentFiles": true,
+      "crc": "pass",
+      "sha256": "3625eda05b4497a0a8f3507e53d98e82e1feb1046055ffca0d4f80f16230d6d6"
+    }
+  },
+  "runtimeJarMatchesVerifiedBuild": true,
+  "runtimeConfigured": true,
+  "decision": "limited personal-local service goal met within documented support; no required in-scope work remains"
+}

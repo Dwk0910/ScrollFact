@@ -1,0 +1,45 @@
+{
+  "document" : {
+    "url" : "https://example.org/research/b600",
+    "title" : "앱 설정 가상 토론"
+  },
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > article > p",
+    "text" : "품질 비교용으로 작성한 토론이며 실제 이용자 발언이 아니다."
+  }, {
+    "id" : "comment-1",
+    "selector" : "html > body > div > div:nth-of-type(1)",
+    "text" : "새벽에는 앱의 소리 알림을 기본으로 꺼 두자고 제안해요. 잠을 깨는 일이 있어서요."
+  }, {
+    "id" : "comment-2",
+    "selector" : "html > body > div > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "다른 설정도 제안할게요. 사진을 자동으로 백업하도록 기본값을 바꾸면 좋겠어요. 기기를 잃어버렸을 때 사진을 되찾기 편하니까요."
+  }, {
+    "id" : "comment-3",
+    "selector" : "html > body > div > div:nth-of-type(2) > div:nth-of-type(2) > div",
+    "text" : "그 기본값 변경에는 반대해요. 원하지 않는 사진까지 올라갈 수 있어요. 직접 켠 사람에게만 적용한다면 괜찮아요."
+  }, {
+    "id" : "comment-4",
+    "selector" : "html > body > div > div:nth-of-type(3) > div",
+    "text" : "그 제안은 주말에만 적용한다면 찬성해요. 평일에는 켜져 있어야 해요."
+  } ],
+  "sources" : [ ],
+  "context" : {
+    "publishedAt" : "",
+    "headings" : { },
+    "lists" : [ ],
+    "quotations" : [ ],
+    "sourceAuthors" : {
+      "comment-4" : "은재",
+      "comment-3" : "도윤",
+      "comment-2" : "나래",
+      "comment-1" : "하늘"
+    },
+    "commentParents" : {
+      "comment-4" : "comment-1",
+      "comment-3" : "comment-2",
+      "comment-2" : "comment-1"
+    }
+  }
+}

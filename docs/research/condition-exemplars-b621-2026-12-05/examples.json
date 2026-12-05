@@ -1,0 +1,67 @@
+{
+  "status": "manual_reference_not_independently_validated",
+  "use": "development_examples_only_not_holdout",
+  "externalVerification": "not_requested",
+  "apiCalls": 0,
+  "examples": [
+    {
+      "id": "CE01",
+      "origin": "B620 공식 원문에 대한 assistant 작성 참조안; 독립 검수·모델 출력 아님",
+      "sourceIds": [
+        "section-4",
+        "section-5"
+      ],
+      "source": [
+        "The move to zoneinfo should be largely transparent. Selection of the current timezone, conversion of datetime instances to the current timezone in forms and templates, as well as operations on aware datetimes in UTC are unaffected.",
+        "However, if you are working with non-UTC time zones, and using the pytz normalize() and localize() APIs, possibly with the TIME_ZONE setting, you will need to audit your code, since pytz and zoneinfo are not entirely equivalent."
+      ],
+      "reference": "문서에서는 zoneinfo로 전환해도 대체로 기존 동작이 그대로 유지될 것으로 설명해요. 현재 시간대를 선택하는 작업, 폼과 템플릿에서 날짜·시간 값을 현재 시간대로 바꾸는 작업, UTC 기준으로 시간대 정보가 있는 날짜·시간을 다루는 작업은 영향을 받지 않아요. 다만 UTC가 아닌 시간대를 다루면서 pytz의 normalize()와 localize() API를 사용한다면 코드를 점검해야 해요. 이때 TIME_ZONE 설정도 함께 쓰고 있을 수 있어요. 점검이 필요한 이유는 pytz와 zoneinfo가 완전히 같지는 않기 때문이에요.",
+      "bad": "UTC가 아닌 시간대를 쓰고 normalize()/localize()를 사용하거나 TIME_ZONE을 설정했다면 점검해야 해요.",
+      "whyBad": "possibly with인 부가 설정을 OR 자격 조건으로 바꿔 점검 대상을 넓혔다. TIME_ZONE만 사용하는 사람도 대상이라고 원문은 말하지 않는다.",
+      "criteria": [
+        "필수 조건과 있을 수 있는 부가 상황을 분리",
+        "조건과 그 이유를 함께 전달",
+        "영향 없는 작업의 변환 목적지인 현재 시간대 보존"
+      ],
+      "acceptableVariation": "문장을 합치거나 나눠도 된다. TIME_ZONE 표현이 원문 조건의 대안으로 바뀌지 않아야 한다.",
+      "notClaimed": "현재 Django 지원 정책을 외부 검증한 답변이 아님."
+    },
+    {
+      "id": "CE02",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "운영팀: 주민이면서 야간 강좌에 등록한 사람은 별도 출입증을 신청해야 합니다. 주차장을 함께 이용하는 사람도 있습니다. 주차장만 이용하는 사람에게는 이 출입증이 필요하지 않습니다.",
+        "주민 나래: 야간 강좌의 출입 확인에는 반대하지 않아요. 다만 접수창구가 낮에만 열리면 교대근무자는 신청하기 어려워요. 온라인 접수가 가능하다면 저는 찬성해요. 지금 온라인으로 신청할 수 있는지는 확인하지 못했어요."
+      ],
+      "reference": "운영팀은 주민 중 야간 강좌에 등록한 사람에게 별도 출입증을 신청하도록 안내해요. 이들 중 주차장도 이용하는 사람이 있지만, 주차장만 이용한다면 이 출입증은 필요하지 않아요.\n\n나래는 출입 확인 자체에 반대하지 않아요. 낮에만 접수하면 교대근무자가 신청하기 어렵다는 점을 걱정해요. 온라인 접수가 가능하다면 찬성하지만, 현재 온라인 신청이 가능한지는 아직 확인하지 못했다고 말해요.",
+      "bad": "주민이나 야간 강좌 수강생, 주차장 이용자는 출입증이 필요해요. 나래는 온라인 신청을 지원하는 출입 확인 제도에 찬성해요.",
+      "whyBad": "주민 AND 야간 등록을 OR로 바꾸고 주차장 단독 이용 예외를 뒤집었다. 조건부 찬성을 현행 제도에 대한 찬성으로 만들고 미확인 기능을 이미 제공하는 기능으로 발명했다.",
+      "criteria": [
+        "주민/야간등록의 결합",
+        "주차장 단독 예외",
+        "나래의 이유·조건부 태도·미확인 상태 모두 보존"
+      ],
+      "acceptableVariation": "창구가 실제로 낮에만 운영된다고 단정하지 않고 나래가 제시한 조건으로 설명한다."
+    },
+    {
+      "id": "CE03",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "준: 안내 메일이 오지 않은 것은 주소를 잘못 적어서일 수도 있어요. 하지만 이번 시험에는 같은 주소로 확인 메일을 받았으니, 주소 오타만으로 이 결과를 설명하기는 어려워요.",
+        "하늘: 준이 주소 오타 가능성을 말했으니 신청자가 잘못 적은 게 원인이네요.",
+        "준: 가능성을 먼저 제시한 것이고, 바로 뒤에서 이번 시험의 반대 근거도 설명했어요. 아직 원인은 확인하지 못했어요."
+      ],
+      "reference": "준은 안내 메일이 오지 않은 원인 후보로 주소 오타를 들었어요. 하지만 이번 시험에서는 같은 주소로 확인 메일을 받았기 때문에, 오타만으로 결과를 설명하기는 어렵다고 덧붙였어요.\n\n하늘은 첫 가능성만 근거로 신청자의 오타가 원인이라고 결론 내렸어요. 준은 자신의 말이 가능성 제시였으며, 뒤에 반대 근거도 붙였다고 정정해요. 원인은 아직 확인하지 못한 상태예요.",
+      "bad": "준과 하늘은 메일이 오지 않은 원인을 주소 오타로 보고 있어요. 준은 하늘이 의도적으로 말을 왜곡했다고 지적했어요.",
+      "whyBad": "원인 후보에 대한 반대 근거를 삭제해 두 사람이 같은 결론을 낸 것으로 만들었다. 발언자의 고의나 악의는 원문에 없다.",
+      "criteria": [
+        "원인 후보와 이를 제한하는 같은주소 확인메일 근거 연결",
+        "하늘의 확정과 준의 미확인 구별",
+        "악의·가스라이팅 의도 추정 금지"
+      ],
+      "acceptableVariation": "원문 내부에서 확신의 정도가 달라졌다고 설명할 수 있지만 실제 메일 장애 원인을 새로 판정하지 않는다."
+    }
+  ],
+  "evaluationRule": "문자열 일치나 키워드 존재로 합격 판정하지 않는다. 조건/예외/귀속/확신을 원문과 의미로 대조한다. 모범문 자체도 새 근거로 재검토 가능하다.",
+  "isolation": "참조 답안·오답·판정 기준을 evaluation input에 넣지 않는다. 이 예시를 지침에 사용하는 순간 해당 사례는 학습용이며 효과 판정은 별도 미사용 자료에서 한다."
+}

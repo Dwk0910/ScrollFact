@@ -1,0 +1,110 @@
+{
+  "experiment": "B586",
+  "reviewer": "assistant_manual",
+  "baseline": [
+    "B401 Gemini3.5 default",
+    "B585 Gemini3.5 HIGH"
+  ],
+  "source": "same stored issue3753 full text and Gemini3.5 first readings",
+  "output": {
+    "perspectiveGroups": [
+      {
+        "groupId": "group-1",
+        "label": "deprecation opposition"
+      },
+      {
+        "groupId": "group-2",
+        "label": "value justification"
+      },
+      {
+        "groupId": "group-3",
+        "label": "TS enforcement support"
+      },
+      {
+        "groupId": "group-4",
+        "label": "auto-disable proposal"
+      },
+      {
+        "groupId": "group-5",
+        "label": "auto-disable opposition"
+      },
+      {
+        "groupId": "group-6",
+        "label": "removal confusion question"
+      }
+    ],
+    "commentAssignments": {
+      "comment-1": {
+        "groupId": "group-3"
+      },
+      "comment-2": {
+        "groupId": "group-4"
+      },
+      "comment-3": {
+        "groupId": "group-5"
+      },
+      "comment-4": {
+        "groupId": "group-1"
+      },
+      "comment-5": {
+        "groupId": "group-2"
+      },
+      "comment-6": {
+        "groupId": "group-6"
+      },
+      "comment-7": {
+        "groupId": "group-1"
+      },
+      "comment-8": {
+        "groupId": "group-4"
+      }
+    }
+  },
+  "usage": {
+    "total_tokens": 5427,
+    "prompt_tokens": 3317,
+    "completion_tokens": 2110,
+    "reasoning_tokens": 1911
+  },
+  "httpCalls": 1,
+  "elapsedMs": 5238,
+  "review": [
+    {
+      "case": "proposal/rebuttal",
+      "finding": "comment2 group4 auto-disable proposal / comment3 group5 auto-disable opposition. Core distinction preserved, unlike both Gemini observations.",
+      "verdict": "improved_in_this_sample"
+    },
+    {
+      "case": "question",
+      "finding": "comment6 group6 removal confusion question. Did not invent explicit removal demand. Title still underspecifies question target: recommendation across React18/19 for non-TS users.",
+      "verdict": "partial_improvement"
+    },
+    {
+      "case": "same-reason merge",
+      "finding": "comment4 and comment7 grouped together; not an all-singleton workaround.",
+      "verdict": "acceptable_for_this_pair"
+    },
+    {
+      "case": "labels",
+      "finding": "Labels in English. deprecation opposition can mean opposing deprecation itself, although comments oppose recommending deprecated APIs. Missing object makes label misleading.",
+      "verdict": "failed"
+    },
+    {
+      "case": "compound comment8",
+      "finding": "auto-disable proposal represents only one component. Current recommendation and future semver alternatives remain absent from detailed initial interpretation; transport preserves source but does not repair this.",
+      "verdict": "unresolved"
+    }
+  ],
+  "decision": "Keep as candidate evidence, no production switch. Positive local distinction does not establish cross-platform quality or first-reading accuracy.",
+  "promptAudit": {
+    "clusteringExplicitKoreanInstruction": false,
+    "finding": "Reading-stage prompt specifies Korean, but independent clustering request does not. Korean output cannot be assumed to carry over between calls."
+  },
+  "limitations": [
+    "one known development issue",
+    "same first reading has known omissions",
+    "providers have different schema transport and reasoning settings",
+    "reasoning_tokens is included in completion_tokens; do not add it again"
+  ],
+  "next": "Before deployment, make independent-stage output language explicit and require titles to name the judged object. Validate on a different source without replacing original conditions. Keep multi-position extraction/representation as separate unresolved work."
+}

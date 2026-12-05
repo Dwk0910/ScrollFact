@@ -1,0 +1,22 @@
+{
+  "change": "Known original-source boundary reversal recovery",
+  "scope": "Opt-in GeminiNarrativeReader backend path; running server unchanged",
+  "behavior": [
+    "Only UNIT_COVERAGE at endSourceId with every end ID present in original body triggers full regeneration. Unknown IDs are not guessed.",
+    "Send original passages plus untrusted previous draft and validation reason/location; request complete contiguous units and all content.",
+    "Use existing two-generation ceiling and same GeminiCaller Budget including503 retries.",
+    "Revalidate complete result with original validators; second invalid generation returns its validation reason/location.",
+    "Keep paragraph-scoped repair for otherwise valid ranges. Never reorder or merge original sources in server code."
+  ],
+  "verification": [
+    "Mock first response with reversed known boundaries, second request503, third successful regenerated body.",
+    "Verify same request on503 retry, token accumulation across two successful responses, source anchors and no selectors/comments/images/external evidence.",
+    "Repeat invalid boundary across both generations: exactly2calls and UNIT_COVERAGE at specific endSourceId.",
+    "Full regression127:393tests,385passed,8skipped,0failures/errors;bootJar passed."
+  ],
+  "limitations": [
+    "Live model recovery for a frozen bad-boundary draft not yet tested.",
+    "Full regeneration can alter previously generated wording; semantic correctness remains unproven.",
+    "Only known-ID end-boundary reversal is covered; other failures still fail or use existing local repair."
+  ]
+}

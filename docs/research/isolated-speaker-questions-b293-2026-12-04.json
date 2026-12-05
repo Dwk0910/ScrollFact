@@ -1,0 +1,178 @@
+{
+  "scope": "isolated_speaker_question_diagnostic",
+  "reviewer": "assistant_manual",
+  "baseline": "B292 discussion-candidate all three passages, same prompt/config",
+  "findings": {
+    "discussion-22": "3질문.3.3/3.7이력과3.10/최소두릴리스질문,안전시즉시삭제또는한릴리스경고선택지및선택적경고의견 복원.",
+    "discussion-23": "2질문.인용된methane입장과brettcannon의컴파일러경고충분/불가능시런타임경고생략반대를구분.",
+    "discussion-25": "3질문.best-effort,임의코드/경고필터/다중스레드호환성위험이유,unsafe시문서/주석대안허용을보존.그러나매크로사용불가시런타임경고강한권장과특정행동삭제예시는질문/답에없음.",
+    "language": "세 결과 모두 한국어. 전역입력후보는영어였음. 단회 입력범위 차이이며 언어안정성 개선 입증은 아님."
+  },
+  "sequentialElapsedMs": 70208,
+  "limitations": [
+    "전체 토론 맥락이 빠졌으므로 다른 문서에서 맥락 손실 가능",
+    "source-only 계획에 질문별 자동 기대 답이 들어있지 않음을 저장요청으로 확인",
+    "첫발언 조건은보존돼도 마지막발언누락이남아 전체서비스품질통과아님",
+    "각 호출의 q1 등은 재사용되므로 합칠 때 label/questionId 또는 sourceId/questionId로 구분해야 함",
+    "동일3댓글재사용/각1호출 진단이며 일반정확도나 인과효과 주장불가"
+  ],
+  "tasks": [
+    {
+      "label": "r2-b293-discussion-22",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 10501,
+      "caseSha256": "92d8eab990bacfbe75aca31c5e2d8ab4af2146d8f0a91370f6df1f94be7b099b",
+      "promptSha256": "55fe24e4327511c6a4f4521fac05446e1ca2f6c0a17fc67f902b293e309e6781",
+      "sourceId": "discussion-22",
+      "author": "methane",
+      "quotedTextCount": 0,
+      "originalTextUnchanged": true,
+      "questionCount": 3,
+      "outputSha256": "0e5501338151d6221906f22daec0cc4d6f6490b0161b49d1bdd140d5692869b8",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "작성자는 C API의 경우 런타임 폐기 경고 발생이 필수인지, 아니면 컴파일러 경고만으로 충분한지 질문하고 있다.",
+          "text": "C API 폐기 정책에서 런타임 폐기 경고(DeprecationWarning)를 발생시키는 것이 필수인가, 아니면 컴파일러 경고로 충분한가?",
+          "excerpts": [
+            {
+              "blockId": "discussion-22",
+              "quote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "작성자는 PyLong_FromUnicode 사례(3.3버전 문서 폐기, 3.7버전 컴파일러 경고)를 근거로, 이를 3.10 버전에서 바로 삭제할 수 있는지 아니면 런타임 폐기 경고를 발생시킨 후 최소 두 번의 릴리스를 더 기다려야 하는지 묻고 있다.",
+          "text": "문서상 폐기된 지 오래된 C API를 3.10 버전에서 삭제하기 위해 런타임 폐기 경고를 발생시키고 최소 두 번의 릴리스를 더 기다려야 하는가?",
+          "excerpts": [
+            {
+              "blockId": "discussion-22",
+              "quote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "작성자는 C API에서 런타임 폐기 경고는 선택적이어야 하며, 안전하다고 판단될 경우 즉시 제거하거나, 한 번의 릴리스에서만 런타임 경고를 제공하는 방식이 가능해야 한다는 의견이다.",
+          "text": "작성자는 C API의 런타임 폐기 경고 의무에 대해 어떤 의견을 가지고 있는가?",
+          "excerpts": [
+            {
+              "blockId": "discussion-22",
+              "quote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+            }
+          ]
+        }
+      ],
+      "inputTokensKnownSum": 651,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 418,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1860,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b293-discussion-23",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 47068,
+      "caseSha256": "28eb767006789af15eafe66164dcc5cafc783b0493f257c8736f61b0eb708d88",
+      "promptSha256": "55fe24e4327511c6a4f4521fac05446e1ca2f6c0a17fc67f902b293e309e6781",
+      "sourceId": "discussion-23",
+      "author": "brettcannon",
+      "quotedTextCount": 2,
+      "originalTextUnchanged": true,
+      "questionCount": 2,
+      "outputSha256": "461d76a6551c96fefbc10850dfb6d9af92d000773fd559bfe334ec0aafef0498",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "C API에서 DeprecationWarning을 발생시키는 것은 선택 사항이어야 한다고 주장했다.",
+          "text": "C API에서 DeprecationWarning을 발생시키는 것에 대한 methane의 입장은 무엇인가?",
+          "excerpts": [
+            {
+              "blockId": "discussion-23",
+              "quote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "brettcannon은 컴파일러 경고가 발생한다면 그것만으로 충분한 폐기 고지가 된다고 보지만, 컴파일러 경고가 불가능한 상황이라면 런타임 경고를 생략해서는 안 된다는 입장이다.",
+          "text": "컴파일러 경고만으로도 충분한 폐기 고지(deprecation)가 된다고 보는가?",
+          "excerpts": [
+            {
+              "blockId": "discussion-23",
+              "quote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+            }
+          ]
+        }
+      ],
+      "inputTokensKnownSum": 672,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 210,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1344,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b293-discussion-25",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 12639,
+      "caseSha256": "8ffc102a029dd69d655e65717eb32dbe19f433f3b527e5226809f71762a06626",
+      "promptSha256": "55fe24e4327511c6a4f4521fac05446e1ca2f6c0a17fc67f902b293e309e6781",
+      "sourceId": "discussion-25",
+      "author": "methane",
+      "quotedTextCount": 1,
+      "originalTextUnchanged": true,
+      "questionCount": 3,
+      "outputSha256": "27de97026d9c36801ea961a34729ce1e7b71931ea95a2e3e1930f9045a8cd97c",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "엄격한 요구사항이 아닌 '최선의 노력(best effort)'의 문제라고 생각합니다.",
+          "text": "컴파일러 경고가 불가능할 때 런타임 경고를 생략하는 것에 대한 저자의 입장은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "경고 발생 과정에서 경고 필터 등 임의의 코드가 실행될 수 있으며, 이는 다중 스레드 애플리케이션에서 재현하기 어려운 세그멘테이션 폴트와 같은 심각한 하위 호환성 문제를 일으킬 수 있기 때문입니다.",
+          "text": "C 코드에서 경고를 발생시키는 것이 기술적으로 어려운 이유는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "런타임 경고를 사용하는 것이 안전하지 않다면, 문서나 주석을 통해 지원 중단(deprecation)을 안내하는 것이 허용되어야 한다고 제안합니다.",
+          "text": "저자는 경고 발생이 안전하지 않은 상황에서 어떤 대안을 제시합니까?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        }
+      ],
+      "inputTokensKnownSum": 733,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 315,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1546,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ]
+}

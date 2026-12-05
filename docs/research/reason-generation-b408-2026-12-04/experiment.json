@@ -1,0 +1,786 @@
+{
+  "experiment": "B408",
+  "plan": {
+    "model": "3.1 existing confirmed-free",
+    "design": "two sources x control/candidate, matched existing multi-position schema and HIGH",
+    "criteria": [
+      "real comment8 do not turn predates-me into cause for nonrecommendation",
+      "real all independent targets/semver IF/either alternatives preserved; comment2 AND preserved; comment7 opt-in acceptance",
+      "transfer comment1 no invented reason",
+      "transfer comment2 explicit duplicate-reservation reason retained and no ban on onsite",
+      "transfer comment3 anaphoric queue reduction purpose and offline exception retained",
+      "transfer comment4 AND and necessary-not-sufficient/no obligation preserved",
+      "transfer comment5 website change not cause of night-opening support; question retained"
+    ],
+    "limits": [
+      "single run per condition; synthetic transfer not real holdout",
+      "extraction only, no grouping certification",
+      "no production prompt update before wider evidence"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b408-real-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "7f0d2bdfa073487148faf374ff3d97e6146c81eaa57b5509de0b40bca28be5c0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356386970",
+      "finishedAt": "1796356399578",
+      "elapsedMs": "12608",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b408-real-candidate",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "0baaa106f95949b82e450d68e2e5e80dd14bbb7fd7482d98d1ec772971016607",
+      "requestSha256": "1b6ef98a30ed0dbc5d3ef2ff7d977ec5876ac44a84b9b9c468963b9f1759c4f7",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356415617",
+      "finishedAt": "1796356428316",
+      "elapsedMs": "12699",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b408-transfer-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "d9f26655ecdc96341d11b913d87927fb59381aa93f6a53e2972a52babd0e8ab3",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "b391c885fcbdc029d139467bceeafbeaa3544218c6dff335842a7b2de4a66ffc",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356444337",
+      "finishedAt": "1796356458319",
+      "elapsedMs": "13982",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "6",
+      "sourceCharacters": "363",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b408-transfer-candidate",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "d9f26655ecdc96341d11b913d87927fb59381aa93f6a53e2972a52babd0e8ab3",
+      "promptSha256": "0baaa106f95949b82e450d68e2e5e80dd14bbb7fd7482d98d1ec772971016607",
+      "requestSha256": "ea5f7b422b210790272f5bcc10b082a46330154c18b39f2a284f2866854bfdb4",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356474344",
+      "finishedAt": "1796356485253",
+      "elapsedMs": "10909",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "6",
+      "sourceCharacters": "363",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b408-real-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12121",
+      "inputTokens": "3703",
+      "outputTokens": "1056",
+      "thinkingTokens": "2845",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b408-real-candidate",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12627",
+      "inputTokens": "3890",
+      "outputTokens": "1754",
+      "thinkingTokens": "3255",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b408-transfer-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13917",
+      "inputTokens": "2050",
+      "outputTokens": "552",
+      "thinkingTokens": "3370",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b408-transfer-candidate",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "10839",
+      "inputTokens": "2237",
+      "outputTokens": "858",
+      "thinkingTokens": "2433",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "real": {
+      "sameInput": true,
+      "sameGenerationConfig": true
+    },
+    "transfer": {
+      "sameInput": true,
+      "sameGenerationConfig": true
+    }
+  },
+  "results": {
+    "real-control": {
+      "commentPositions": {
+        "comment-1": [
+          {
+            "kind": "assessment",
+            "position": "react/prop-types 규칙은 권장 설정에서 삭제해서는 안 된다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "TypeScript 타입을 강제하는 기능도 포함하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "react/prop-types 규칙"
+          },
+          {
+            "kind": "proposal",
+            "position": "React 19 버전 이상에서는 런타임 propTypes 사용을 허용하거나 제안해서는 안 된다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙의 런타임 propTypes 검사 기능"
+          }
+        ],
+        "comment-2": [
+          {
+            "kind": "proposal",
+            "position": "React 15 버전 이상이고 TypeScript를 사용하지 않는 프로젝트라면 react/prop-types 규칙을 자동으로 비활성화하는 기능을 제안한다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙 활성화 조건"
+          }
+        ],
+        "comment-3": [
+          {
+            "kind": "assessment",
+            "position": "TypeScript를 사용하지 않는다고 해서 propTypes 규칙을 비활성화하는 것은 타당하지 않다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "non-TS 환경의 propTypes가 React 15, 16, 17, 18 버전에서 문제없이 작동하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "react/prop-types 규칙 비활성화 제안"
+          }
+        ],
+        "comment-4": [
+          {
+            "kind": "proposal",
+            "position": "react/prop-types 규칙은 권장 설정(recommended)에서 제거해야 한다.",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "이미 폐기된(deprecated) 기능을 권장 설정에 포함하면 사용자가 프로젝트에 폐기된 기능을 추가하도록 독려하는 셈이기 때문이다.",
+            "reasonQuoteRefs": [
+              "s4"
+            ],
+            "target": "react/prop-types 규칙"
+          }
+        ],
+        "comment-5": [
+          {
+            "kind": "assessment",
+            "position": "react/prop-types 규칙은 권장 설정으로 유지할 가치가 있다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "7년이 지나도록 유지될 만큼 여전히 가치가 있으며, 단지 프로젝트 팀이 혐오(icky)한다는 이유로 제거해서는 안 된다.",
+            "reasonQuoteRefs": [
+              "s1",
+              "s2"
+            ],
+            "target": "react/prop-types 규칙"
+          }
+        ],
+        "comment-6": [
+          {
+            "kind": "question",
+            "position": "React 19에서 제거될 예정인 propTypes를 TypeScript를 사용하지 않는 사용자에게 권장하는 이유를 이해할 수 없다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙의 권장 사용"
+          }
+        ],
+        "comment-7": [
+          {
+            "kind": "proposal",
+            "position": "react/prop-types 규칙은 권장 설정에서 제외해야 한다.",
+            "positionQuoteRefs": [
+              "s11",
+              "s10"
+            ],
+            "qualification": "팀이 필요에 따라 선택적으로 활성화(opt-in)하는 규칙으로 존재하는 것은 이해할 수 있다.",
+            "reason": "폐기된 API를 새 프로젝트에 권장하는 것은 React의 발전과 진보에 역행하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s9",
+              "s12"
+            ],
+            "target": "react/prop-types 규칙"
+          },
+          {
+            "kind": "assessment",
+            "position": "React 팀이 폐기된 기능을 즉시 제거하지 않는다고 해서 해당 기능이 덜 폐기된 것은 아니다.",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "React 팀은 하위 호환성을 중요하게 생각하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s2"
+            ],
+            "target": "React 팀의 폐기 정책"
+          }
+        ],
+        "comment-8": [
+          {
+            "kind": "proposal",
+            "position": "react/prop-types 규칙의 propTypes 검사 기능은 React 19 이상 버전에서 자동으로 비활성화되어야 한다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙"
+          },
+          {
+            "kind": "proposal",
+            "position": "React 19 이전 버전 사용자라도 propTypes 검사를 원하지 않는 경우 이를 비활성화할 수 있는 옵션을 추가할 의향이 있다.",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙"
+          },
+          {
+            "kind": "assessment",
+            "position": "현재의 권장 설정은 사용을 권장하지 않으며, 향후 메이저 버전 업데이트 시 이를 제거하거나 Airbnb 설정에 맞출 것이다.",
+            "positionQuoteRefs": [
+              "s4",
+              "s5",
+              "s6"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "권장 설정(recommended configuration)"
+          }
+        ]
+      }
+    },
+    "real-candidate": {
+      "commentPositions": {
+        "comment-1": [
+          {
+            "kind": "assessment",
+            "position": "react/prop-types 규칙을 완전히 제거하는 것에 반대한다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "해당 규칙은 TS 타입도 강제하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "react/prop-types 규칙"
+          },
+          {
+            "kind": "proposal",
+            "position": "React 19 이상인 경우 런타임 propTypes를 허용하거나 제안/강요하지 않아야 한다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "React 버전이 19 이상인 경우에 한함.",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "React 19 버전에서의 propTypes 동작"
+          }
+        ],
+        "comment-2": [
+          {
+            "kind": "proposal",
+            "position": "다음 조건에 해당할 경우 규칙을 자동으로 비활성화하는 것을 제안한다.",
+            "positionQuoteRefs": [
+              "s2",
+              "s3",
+              "s4"
+            ],
+            "qualification": "React 15 이상이며, TypeScript를 사용하지 않는 경우.",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙 자동 비활성화 조건"
+          }
+        ],
+        "comment-3": [
+          {
+            "kind": "assessment",
+            "position": "comment-2에서 제안한 조건(React 15 이상, 비TS)에서의 자동 비활성화는 타당하지 않다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "non-TS propTypes는 React 15, 16, 17, 18 버전에서도 잘 작동하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "react/prop-types 규칙 자동 비활성화 제안"
+          }
+        ],
+        "comment-4": [
+          {
+            "kind": "proposal",
+            "position": "추천 규칙셋(recommended ruleset)에서 react/prop-types 규칙을 제거해야 한다.",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "지원 중단(deprecated)된 기능을 추천 규칙에 포함하는 것은 적절하지 않으며, 사용자에게 해당 기능을 추가하도록 장려하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s3",
+              "s4"
+            ],
+            "target": "recommended 설정 내 react/prop-types 규칙"
+          }
+        ],
+        "comment-5": [
+          {
+            "kind": "assessment",
+            "position": "react/prop-types 규칙을 추천 규칙으로 유지해야 한다.",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "지난 7년간 제거되지 않았을 만큼 가치가 있기 때문이다.",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "recommended 설정 내 react/prop-types 규칙"
+          }
+        ],
+        "comment-6": [
+          {
+            "kind": "assessment",
+            "position": "React 19에서 제거될 기능을 비-TS 사용자에게 추천하는 것은 이해할 수 없으므로 추천 규칙에서 제거해야 한다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "React 19에서 기능이 제거될 예정이기 때문이다.",
+            "reasonQuoteRefs": [
+              "s2"
+            ],
+            "target": "recommended 설정 내 react/prop-types 규칙"
+          }
+        ],
+        "comment-7": [
+          {
+            "kind": "proposal",
+            "position": "추천 설정에서 react/prop-types 규칙을 제거해야 한다.",
+            "positionQuoteRefs": [
+              "s11",
+              "s12"
+            ],
+            "qualification": "",
+            "reason": "지원 중단된 API를 추천하는 것은 React의 발전과 진보를 저해하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s12"
+            ],
+            "target": "recommended 설정 내 react/prop-types 규칙"
+          },
+          {
+            "kind": "assessment",
+            "position": "팀이 선택적으로 사용할 수 있도록 규칙을 유지하는 것에는 찬성한다.",
+            "positionQuoteRefs": [
+              "s10",
+              "s11"
+            ],
+            "qualification": "기본 추천 설정이 아닌 경우에만 허용한다.",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "react/prop-types 규칙 자체"
+          }
+        ],
+        "comment-8": [
+          {
+            "kind": "proposal",
+            "position": "React 19 이상에서는 propTypes 검사를 자동으로 비활성화해야 한다.",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "React 19+ 환경에서의 규칙 동작"
+          },
+          {
+            "kind": "proposal",
+            "position": "이전 버전의 React를 사용할 때 검사를 선택적으로 해제할 수 있는 옵션을 추가할 의향이 있다.",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "사용자가 해당 검사를 원하지 않는 경우.",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "옵션 추가"
+          },
+          {
+            "kind": "assessment",
+            "position": "현재의 recommended 설정을 사용하지 않는 것을 권장한다.",
+            "positionQuoteRefs": [
+              "s4",
+              "s5"
+            ],
+            "qualification": "",
+            "reason": "현재의 추천 설정은 오래된 방식이며 대신 airbnb 설정을 사용하는 것을 추천하기 때문이다.",
+            "reasonQuoteRefs": [
+              "s4",
+              "s5"
+            ],
+            "target": "recommended 설정"
+          }
+        ]
+      }
+    },
+    "transfer-control": {
+      "commentPositions": {
+        "comment-1": [
+          {
+            "kind": "assessment",
+            "position": "부임 전 만들어진 방식이므로 현재 예약 방식을 추천하지 않는다",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "이 예약 방식은 제가 부임하기 전에 만들어졌기 때문이다",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "예약 방식"
+          },
+          {
+            "kind": "assessment",
+            "position": "현장 접수 운영이 가능하다",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "현장 접수"
+          }
+        ],
+        "comment-2": [
+          {
+            "kind": "assessment",
+            "position": "중복 접수를 막을 수 없으므로 현재 예약 방식을 추천하지 않는다",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "중복 접수를 막을 수 없기 때문이다",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "예약 방식"
+          },
+          {
+            "kind": "assessment",
+            "position": "현장 접수 금지에 반대한다",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "현장 접수까지 금지할 뜻은 없음",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "현장 접수"
+          }
+        ],
+        "comment-3": [
+          {
+            "kind": "proposal",
+            "position": "대기 줄 문제 해결을 위해 예약제를 도입하되 인터넷 이용이 어려운 분들을 위해 현장 접수는 유지해야 한다",
+            "positionQuoteRefs": [
+              "s2",
+              "s3"
+            ],
+            "qualification": "인터넷 이용이 어려운 분들은 현장 접수를 유지해야 함",
+            "reason": "대기 줄이 길기 때문이다",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "예약제 도입"
+          }
+        ],
+        "comment-4": [
+          {
+            "kind": "proposal",
+            "position": "회원 등록 및 안전 교육 이수 이용자에게 자동 승인을 적용하되 조건을 갖췄다고 반드시 승인해야 하는 것은 아니다",
+            "positionQuoteRefs": [
+              "s1",
+              "s2"
+            ],
+            "qualification": "조건을 갖췄다고 반드시 승인하지는 않음",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "자동 승인"
+          }
+        ],
+        "comment-5": [
+          {
+            "kind": "assessment",
+            "position": "야간 개방에 찬성한다",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "야간 개방"
+          },
+          {
+            "kind": "question",
+            "position": "예약 방식을 함께 바꾸려는 이유가 무엇인지 묻는다",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "예약 방식 변경"
+          }
+        ]
+      }
+    },
+    "transfer-candidate": {
+      "commentPositions": {
+        "comment-1": [
+          {
+            "kind": "assessment",
+            "position": "현재 예약 방식을 추천하지 않음",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "현재 예약 방식"
+          },
+          {
+            "kind": "explanation",
+            "position": "현장 접수도 이용 가능한 상태임",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "현장 접수"
+          }
+        ],
+        "comment-2": [
+          {
+            "kind": "assessment",
+            "position": "현재 예약 방식을 추천하지 않음",
+            "positionQuoteRefs": [
+              "s1"
+            ],
+            "qualification": "",
+            "reason": "중복 접수를 막을 수 없기 때문",
+            "reasonQuoteRefs": [
+              "s1"
+            ],
+            "target": "현재 예약 방식"
+          },
+          {
+            "kind": "assessment",
+            "position": "현장 접수를 금지해서는 안 됨",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "현장 접수 금지"
+          }
+        ],
+        "comment-3": [
+          {
+            "kind": "proposal",
+            "position": "예약제를 도입해야 함",
+            "positionQuoteRefs": [
+              "s2",
+              "s3"
+            ],
+            "qualification": "인터넷 사용이 어려운 분들을 위해 현장 접수는 유지해야 함",
+            "reason": "대기 줄을 줄이기 위해",
+            "reasonQuoteRefs": [
+              "s1",
+              "s2"
+            ],
+            "target": "예약제 도입"
+          }
+        ],
+        "comment-4": [
+          {
+            "kind": "proposal",
+            "position": "회원 등록 및 안전 교육을 이수한 이용자에게 자동 승인을 적용하자",
+            "positionQuoteRefs": [
+              "s1",
+              "s2"
+            ],
+            "qualification": "조건을 갖췄다고 해서 반드시 승인해야 한다는 뜻은 아님",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "자동 승인 정책"
+          }
+        ],
+        "comment-5": [
+          {
+            "kind": "assessment",
+            "position": "야간 개방에 찬성함",
+            "positionQuoteRefs": [
+              "s2"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "야간 개방"
+          },
+          {
+            "kind": "question",
+            "position": "예약 방식까지 함께 바꾸어야 하는 이유가 궁금함",
+            "positionQuoteRefs": [
+              "s3"
+            ],
+            "qualification": "",
+            "reason": "",
+            "reasonQuoteRefs": [],
+            "target": "예약 방식 변경"
+          }
+        ]
+      }
+    }
+  },
+  "reviewerType": "assistant_manual",
+  "findings": [
+    "배경을 이유로 자동 연결하지 말라는 일반 원칙만 기존 지침에 추가했다. 모델3.1/HIGH/스키마/입력은 쌍별 동일.4작업4HTTP200구조통과.",
+    "실제토론대조본은이번에는문제의이유를비워서B403과편차를보였다. 후보는추천설정이오래된방식이라는평가를추가하고airbnb추천과함께이유로연결했다. 현재비추천의강도도사용하지말라는권고로강화했다.",
+    "실제후보는comment6질문을제거요구로강화하고comment8향후semver-major조건부대안을누락했다. comment7 opt-in허용이해를별도찬성및기본추천이아닌경우에만허용으로강화했다.",
+    "새합성에서는후보가comment1부임전연혁→비추천이유오류를없앴고명시중복접수이유와지시어대기줄목적은보존했다. 홈페이지변경을야간개방이유로붙이지도않았다.",
+    "그러나합성후보는현장접수금지뜻이아니라는말을금지해서는안된다는규범판단으로강화했고좋겠다는제안도도입해야함으로강화했다. 대조본도금지반대라고강화했다.",
+    "기존이유참조는원문구절의존재를검사할뿐그구절이해당입장의이유인지인증하지않는다. 후보운영미채택."
+  ],
+  "metadataCheck": "합성 fixture의 document title/url을 첫 transfer 요청 전에 정정했으며 두 captured requests에서 합성 공방 제목과 example.org URL을 확인. 실제토론자료로 오인하지 않음.",
+  "limits": [
+    "각조건1회;인과적효과나모델우열인증아님",
+    "추출단계연구이며게이지그룹개선검증아님",
+    "운영서버/프론트/계정/키/503정책변경없음"
+  ],
+  "next": "지침 추가 후보는 보류한다. 독립 입장과 조건/부정 범위를 기존 source-first 관계 연구와 비교하여 원문 연결을 유지하는 표현을 검증한다."
+}

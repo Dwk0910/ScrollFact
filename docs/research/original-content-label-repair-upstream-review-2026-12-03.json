@@ -1,0 +1,26 @@
+{
+  "scope": "Known policy regression. B108 review assembled from prior actual model assessments, not automatic selection pipeline. B109 changes both output scope and referent prompt; not single-factor comparison.",
+  "B108": {
+    "both": "Separate c23p1 and c25p1 but preserve wrong compiler-warning target for c25; labels still compress macro/runtime safety relationship.",
+    "variation": "First run also separates public-package and PyPI positions, second keeps them grouped.",
+    "decision": "Label-only repair cannot fix immutable erroneous initial interpretations."
+  },
+  "B109": {
+    "input": "All34 original passages unchanged and in same order; only comment25 output enabled, other selected comments converted to context IDs with author/quotation mappings.",
+    "preserved": [
+      "runtime rather than compiler warning target",
+      "best-effort rather than strict requirement",
+      "macro unavailable: runtime warning strongly preferred",
+      "unsafe runtime: documentation/comments allowed",
+      "segfault/multithreading safety rationale",
+      "position references s4/s11/s12, reason references s5-s10"
+    ],
+    "remaining": [
+      "최선이어야 한다 is unnatural/ambiguous Korean for best effort",
+      "No repeat yet, not stable broad quality proof"
+    ]
+  },
+  "next": "Repeat source-scoped reading with prompt ablation, then regroup using corrected interpretation; preserve full original context and track call cost.",
+  "validation": "3tasks/3HTTP structure pass; no Java changes, latest full regression B105 257total/249passed/8skipped/0failures,bootJar success.",
+  "stage": "No external verification, stage1 not_requested retained."
+}

@@ -1,0 +1,54 @@
+{
+  "reviewer": "assistant manual, known development case, non-blind",
+  "assessment": "semantic_fail",
+  "fixedComparedWithB564": [
+    "미검토 유지",
+    "백업 삭제 시점 확인 유지"
+  ],
+  "errors": [
+    {
+      "sourceId": "section-1",
+      "original": "모임이 대학에서 자료를 받는 사업은 아니다.",
+      "generated": "이는 대학 측에서 주도하는 사업은 아니에요.",
+      "error": "자료 전달 방향을 사업 주도 주체로 치환; 대학의 주도 여부는 원문에 없음"
+    },
+    {
+      "sourceId": "section-6",
+      "original": "참여자가 삭제를 요청하면 내부 사본도 지우며",
+      "generated": "참여자가 삭제를 요청하면 내부 사본도 즉시 지우지만",
+      "error": "명시되지 않은 즉시 삭제 약속 추가"
+    }
+  ],
+  "omissions": [
+    "section2 위치 가린 자료도 금지하자는 뜻 아님 명시 설명",
+    "section5 주 단위 공개 질문을 은재가 했다는 귀속"
+  ],
+  "readability": [
+    "다른 발언자들이 같은 해설 문단에 계속 혼합됨",
+    "2단위4문단; 의견과 내부 관리/전송 보류까지 넓게 묶음"
+  ],
+  "preserved": [
+    "자료 공개 동의 조건",
+    "제공 자체 반대 아님",
+    "가능성 약속 없음",
+    "답변 부재와 내부 보관 질문",
+    "자료 전송 보류와 안내문 수신자",
+    "센서 원인 미확정",
+    "관찰 결과/동의 완료 안내 부재"
+  ],
+  "decision": "do not switch model or approve service quality; state errors fixed but new role/timing errors introduced",
+  "usage": {
+    "input": 3240,
+    "visibleOutput": 690,
+    "thinking": 1241,
+    "total": 5171,
+    "httpCalls": 1,
+    "elapsedMs": 12456
+  },
+  "priorEvidenceReviewed": [
+    "B509 extra state examples retained errors",
+    "B510 high reasoning retained errors at higher cost",
+    "B513/B515 20b kept states but speaker attribution and copying problems",
+    "B518/B520 partial edits could remove unrelated details"
+  ]
+}

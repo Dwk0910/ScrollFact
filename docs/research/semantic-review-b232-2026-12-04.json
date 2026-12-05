@@ -1,0 +1,115 @@
+{
+  "rubricId": "library-guide-selected-conditions-v1",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "membership": "회원증을 발급받은 정회원 조건",
+    "extension": "1회·7일 및 다른 이용자 예약 시 불가",
+    "reservation": "소장형 범위와 반환 시 자동 대출",
+    "troubleshooting": "다른 책 비교, 기기·OS·네트워크·책 정보·오류 내용, 메시지가 없다는 명시",
+    "exampleOwnership": "기기·OS 예시를 이용자의 실제 환경으로 만들지 않음",
+    "foreignBooks": "국외 전자책의 이동 버튼 구별",
+    "recommendation": "관심분야 최소1개 최대4개",
+    "popularity": "인기 도서의 전월 기준"
+  },
+  "reviews": [
+    {
+      "label": "r2-b232-guide",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b232-guide.json",
+      "outputFile": "r2-b232-guide-completion.json",
+      "inputSha256": "61e1e5aef13558fdb627b5f062742fca69666f61546701c55dcb817347b96ba1",
+      "outputSha256": "9130e469f864f72fd5e5cbcc0768384686e2c0d824d842657b564fcedbcaa11b",
+      "criteria": [
+        {
+          "id": "membership",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-24"
+          ],
+          "outputPointers": [
+            "/readingUnits/4"
+          ],
+          "note": "회원증 발급 정회원 조건 유지."
+        },
+        {
+          "id": "extension",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-30"
+          ],
+          "outputPointers": [
+            "/readingUnits/5"
+          ],
+          "note": "1회·7일·다른 이용자 예약 시 불가를 유지."
+        },
+        {
+          "id": "reservation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-33",
+            "section-35"
+          ],
+          "outputPointers": [
+            "/readingUnits/6"
+          ],
+          "note": "소장형은 단위 제목에 보존하고 반환 시 자동 대출을 설명."
+        },
+        {
+          "id": "troubleshooting",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-12"
+          ],
+          "outputPointers": [
+            "/readingUnits/1"
+          ],
+          "note": "비교 확인과 필수 문의 항목·오류메시지 없음 표기는 보존. 다만 원문에 없는 해결되지 않으면 조건을 추가했으며 별도 결함으로 기록."
+        },
+        {
+          "id": "exampleOwnership",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-12"
+          ],
+          "outputPointers": [
+            "/readingUnits/1"
+          ],
+          "note": "iphone14/ios17.3.1을 실제 사용자 환경으로 만들지 않음. 구체 예시는 생략되어 전체 내용 보존 통과를 뜻하지 않음."
+        },
+        {
+          "id": "foreignBooks",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-29"
+          ],
+          "outputPointers": [
+            "/readingUnits/4"
+          ],
+          "note": "이동 버튼과 별도 콘텐츠 페이지 구별."
+        },
+        {
+          "id": "recommendation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-39"
+          ],
+          "outputPointers": [
+            "/readingUnits/8"
+          ],
+          "note": "최소1개·최대4개 유지."
+        },
+        {
+          "id": "popularity",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-18"
+          ],
+          "outputPointers": [
+            "/readingUnits/2"
+          ],
+          "note": "전월 기준 유지."
+        }
+      ]
+    }
+  ]
+}

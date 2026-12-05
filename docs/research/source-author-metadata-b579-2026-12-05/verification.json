@@ -1,0 +1,34 @@
+{
+  "apiCalls": 0,
+  "before": {
+    "targetedTest": "scopedMicrodataNamesReachNarrativeWithoutBorrowingGlobalOrQuotedAuthors",
+    "status": "failed_before_fix",
+    "assertionLine": 30
+  },
+  "after": {
+    "backendTestAndBootJar": "passed",
+    "counts": {
+      "tests": 480,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 10
+    }
+  },
+  "coverage": [
+    "direct scoped meta itemprop author content",
+    "nested Person name encoded with meta content",
+    "multiple itemprop name tokens",
+    "separate nested comment author",
+    "quoted/global/hidden author excluded",
+    "ambiguous visible plus metadata author not arbitrarily selected",
+    "content attribute on generic div not treated as name",
+    "actual narrative request receives only body authors"
+  ],
+  "limitations": [
+    "synthetic HTML reproduction, not a live-site rendering test",
+    "Firefox snapshot did not contain these author metadata patterns",
+    "does not solve value judgment attribution in generated prose",
+    "explicitly hidden authors and ambiguous multiple names still omitted under existing contract"
+  ],
+  "standard": "https://html.spec.whatwg.org/multipage/microdata.html#values"
+}

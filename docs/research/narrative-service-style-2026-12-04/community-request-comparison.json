@@ -1,0 +1,17 @@
+{
+  "method": "offline comparison of captured JSON; object key and schema required order normalized; source array order and text preserved",
+  "sameNormalizedContent": true,
+  "doesNotProve": "same transport byte order or model behavior",
+  "requests": [
+    {
+      "label": "r2-b562-production-community",
+      "rawSha256": "b522c9d63a3ab4674c2167faf32509daa37e98c6444f016d61198ed0c1f333af",
+      "canonicalComparisonSha256": "4fdc945ecdfaca50b89c4e275bc3e55972f36635a5dc4f4a5910d7488e8345ca"
+    },
+    {
+      "label": "r2-b563-production-community",
+      "rawSha256": "fd5a43490cc680b55aa66a8e4ce85354ce9966873797f6ef3259382388190464",
+      "canonicalComparisonSha256": "4fdc945ecdfaca50b89c4e275bc3e55972f36635a5dc4f4a5910d7488e8345ca"
+    }
+  ]
+}

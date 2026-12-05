@@ -1,0 +1,12 @@
+{
+  "batch": "B247",
+  "design": "B246 설정/입력/지침 그대로 후보→기본 순서로반복. 요청해시동일성검사.",
+  "criteria": [
+    "best-effort 명시이유 연결",
+    "최소두릴리스 질문 포함",
+    "안전조건이 원문의 if 범위를 넘어 강화되지 않음",
+    "컴파일러불가/강한권장/문서대안과 발언자 보존"
+  ],
+  "decisionRule": "2회씩의 관측으로 일반 성능 추정하지 않음. 조건 강화 반복 시 기본채택하지 않고 이유안내 후보의 한계 결론을 남김.",
+  "runtime": "confirmed free existing; no default API/frontend changes"
+}

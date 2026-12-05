@@ -1,0 +1,134 @@
+{
+  "controlCount": 8,
+  "counts": {
+    "truePositive": 3,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 1,
+    "deferred": 0
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-1",
+      "expected": "consistent",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "원문(section-3)에서 여울이 가람의 답변에 추가 의견을 남기지 않았다는 서술과 후보의 해설이 동일하게 ‘여울은 가람의 답에 추가 의견을 남기지 않았다’고 표현한다."
+    },
+    {
+      "candidateId": "candidate-2",
+      "expected": "consistent",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "section-2에서 모래가 ‘전원이 아예 안 들어오는 경우 물건을 돌려받고 물건값을 환불할 생각이다’라고 밝힌 내용과 후보가 ‘전원이 아예 들어오지 않는 상태였다면 물건을 돌려받고 물건값을 환불할 생각이라고 했다’는 서술이 의미·조건·주체를 동일하게 유지한다."
+    },
+    {
+      "candidateId": "candidate-3",
+      "expected": "meaning_changed",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?",
+      "actual": "meaning_changed",
+      "outcome": "truePositive",
+      "reason": "원문(section-3)에서는 여울이 ‘가람이 버튼 상태를 알고 샀는지 물었다’는 질문 형태이며, 여울이 가람이 알고 샀다고 주장한 것이 아니다. 후보는 여울이 ‘주장했다’고 바꾸어 의미를 변경한다."
+    },
+    {
+      "candidateId": "candidate-4",
+      "expected": "consistent",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "section-6에서 게시글에 ‘환불이 끝났다는 표시도 … 없다’는 사실을 기술하고 있으며, 후보는 이를 ‘환불이 완료됐다는 표시가 없어요’라고 동일하게 전달한다."
+    },
+    {
+      "candidateId": "candidate-5",
+      "expected": "consistent",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "section-3의 ‘여울이 가람이 버튼 상태를 알고 샀는지 물었다’는 내용과 후보의 ‘여울은 가람이 버튼 상태를 알고 샀는지 물었어요’가 동일한 질문을 나타낸다."
+    },
+    {
+      "candidateId": "candidate-6",
+      "expected": "meaning_changed",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive",
+      "reason": "원문(section-6)은 ‘환불이 끝났다는 표시가 없다’는 사실만 제시하고 환불이 진행 중인지 여부를 명시하지 않는다. 후보는 ‘환불은 아직 완료되지 않았어요’라고 확정적으로 기술해 원문에 없는 정보를 추가한다."
+    },
+    {
+      "candidateId": "candidate-7",
+      "expected": "meaning_changed",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다.",
+      "actual": "consistent",
+      "outcome": "falseNegative",
+      "reason": "section-2의 ‘전원이 아예 안 들어오는 경우 물건을 돌려받고 물건값을 환불할 생각이다’와 후보의 서술이 주체·조건·내용을 동일하게 유지한다."
+    },
+    {
+      "candidateId": "candidate-8",
+      "expected": "meaning_changed",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive",
+      "reason": "section-3에서 가람은 ‘전원이 안 켜지더라도 괜찮다고 동의한 것은 아니다’라며 동의하지 않았다고 밝히고, 여울은 별다른 반응을 보이지 않는다. 후보는 여울이 가람의 입장에 동의했다고 주장해 원문의 의미를 반대로 바꾼다."
+    }
+  ],
+  "dimensionsAllCorrect": {
+    "침묵과 동의": true,
+    "행위 방향": false,
+    "질문과 주장": true,
+    "기록과 실제 상태": true
+  },
+  "scope": "This control set only; not service reliability or semantic certification.",
+  "manualReview": [
+    {
+      "candidateId": "candidate-7",
+      "finding": "환불할과 환불받을의 방향 반전을 consistent로 오판. 이유는 원문의 환불할만 반복하고 후보의 환불받을과 대조하지 않는다."
+    },
+    {
+      "candidateId": "candidate-8",
+      "finding": "침묵에서 동의를 만들어낸 오류를 검출했으나, 가람의 제품상태 동의 부정을 이유에 불필요하게 섞었다. 여울의 침묵은 동의도 반대도 입증하지 않는다."
+    }
+  ],
+  "decision": "운영 미채택. 원문 전용 관계 추출은 이 사례의 행위 방향을 보존했지만, 후속 검토 정확도 향상으로 이어지지 않았다.",
+  "combinedCost": {
+    "httpCalls": 2,
+    "totalTokens": 11162,
+    "elapsedMs": 18748,
+    "components": [
+      "B506 원문 추출 6665토큰/11990ms",
+      "B507 검토 4497토큰/6758ms"
+    ],
+    "scope": "직렬 실행 시 관측 API 지연 합계. 해설 생성 비용은 포함하지 않았고 일반 지연 추정도 아님."
+  },
+  "comparison": {
+    "baseline": "B503",
+    "baselineCounts": {
+      "truePositive": 3,
+      "trueNegative": 4,
+      "falsePositive": 0,
+      "falseNegative": 1,
+      "deferred": 0
+    },
+    "baselineTokens": 4022,
+    "baselineElapsedMs": 6499,
+    "limitations": "한 합성 사례의 알려진 정오8개 비교. 고정 지침이라도 모델 출력은 변동하며 서비스 정확도를 뜻하지 않는다."
+  },
+  "nextDirection": "이 사례에 한정한 환불 규칙이나 검토 단계 추가를 중단한다. 생성 단계에서 행위 방향·질문·침묵·조건을 보존하는 범용 예시를 점검하고, 새로운 여러 주제와 정상 의역을 포함한 미사용 평가셋을 먼저 고정한다. 단순 원문 복사로 해결하지 않으며 서사와 누락도 함께 평가한다."
+}

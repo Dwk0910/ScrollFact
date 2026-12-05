@@ -1,0 +1,73 @@
+{
+  "experiment": "B587",
+  "reviewer": "assistant_manual",
+  "source": "GitHub jsx-eslint/eslint-plugin-react issue3911 stored two-comment snapshot",
+  "sourceStatus": "different from B586, already used in prior research; not independent heldout",
+  "requestCheck": {
+    "contentsUnchanged": true,
+    "generationConfigUnchanged": true,
+    "onlyCapturedRequestChange": "two lines added to independent clustering system instruction"
+  },
+  "productionChange": "GeminiPerspectiveReader clustering explicitly requests Korean labels with judgement target and preserved question/permission/preference modality",
+  "output": {
+    "perspectiveGroups": [
+      {
+        "groupId": "group-1",
+        "label": "패키지 통합 선호 (lint 패키지 난립 방지) - eslint-plugin-react"
+      },
+      {
+        "groupId": "group-2",
+        "label": "기존 룰 업데이트 제안 (React19+ defaultProps 비허용) - eslint-plugin-react"
+      }
+    ],
+    "commentAssignments": {
+      "comment-1": {
+        "groupId": "group-1"
+      },
+      "comment-2": {
+        "groupId": "group-2"
+      }
+    }
+  },
+  "usage": {
+    "prompt_tokens": 1799,
+    "total_tokens": 2447,
+    "completion_tokens": 648,
+    "reasoning_tokens": 497
+  },
+  "httpCalls": 1,
+  "httpElapsedMs": 1938,
+  "totalElapsedMs": 1970,
+  "review": [
+    {
+      "criterion": "Korean labels",
+      "result": "pass in this sample; technical names kept"
+    },
+    {
+      "criterion": "permission versus preference",
+      "result": "통합 선호 label does not invent exclusivity or ban alternatives; alternative acceptance remains in reused first reading, not independently regenerated here"
+    },
+    {
+      "criterion": "scope",
+      "result": "React19+ retained; title mentions defaultProps only while detailed reading retains both propTypes and defaultProps. Short label not a substitute for full reading."
+    },
+    {
+      "criterion": "different targets",
+      "result": "package preference and rule behavior proposal kept separate; no forced opposing camps"
+    },
+    {
+      "criterion": "presentation quality",
+      "result": "unnecessarily repeats eslint-plugin-react after both titles and uses lengthy parenthetical suffixes; not polished final wording"
+    }
+  ],
+  "decision": "Retain explicit language/object instruction in worktree. No provider switch, no server restart. This tiny check supports output-language coverage but does not establish general semantic accuracy.",
+  "validation": {
+    "backendTests": 484,
+    "passed": 474,
+    "skipped": 10,
+    "failures": 0,
+    "bootJar": "passed",
+    "liveResearch": "1 HTTP200, structure validated"
+  },
+  "next": "Before Groq promotion, test first-reading generation on another real multi-target discussion; preserved reused readings cannot prove that provider extracts qualifications correctly. Avoid further fine-tuning this two-comment case."
+}

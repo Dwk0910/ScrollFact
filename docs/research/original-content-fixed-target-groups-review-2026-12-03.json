@@ -1,0 +1,21 @@
+{
+  "scope": "Known B115 targets, B116 stance grouping; one live call per dataset. Not end-to-end fresh extraction.",
+  "implementation": "FixedTargetGroupsResearch requires all original targetIds exactly once, checks target ownership of positionIds and equality of targetPlan positions with original input, restores fixed target names/order and immutable interpretation.",
+  "policy": {
+    "preserved": "7 targets unchanged, public/PyPI separate groups, questions distinct from claims",
+    "failure": "c22p1 and c25p1 merged; group title combines best-effort with immediate-removal/one-release proposal not stated by both; c25 specific unsafe-runtime fallback obscured",
+    "other": "Many group labels are full sentences/long, not polished concise UI labels."
+  },
+  "meeting": {
+    "preserved": [
+      "recording support/undecided/anonymity condition/consent-based suspension distinct",
+      "name disclosure opposing vs supporting distinct",
+      "question kept question",
+      "alternative records and consent for sharing retained"
+    ],
+    "limitation": "same-author historical comments1 and7 remain two comments, not two people; no population statistics claim"
+  },
+  "validation": "262total/254passed/8skipped/0failures/errors,bootJar success;2live tasks structurally valid",
+  "decision": "Keep target constraint in research; semantic grouping still not ready for default. Integrate conflict review with fixed-target path rather than relaxing target ownership.",
+  "stage": "Stage1 only, no external verification."
+}

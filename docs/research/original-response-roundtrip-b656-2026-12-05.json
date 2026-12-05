@@ -1,0 +1,25 @@
+{
+  "scope": "저장된 실제 B642 모델 결과를 재생하는 Spring MockMvc 업로드/파싱/저장/결과 응답 통합 회귀",
+  "source": "original-lessons-live-b642-2026-12-05/original-output.json",
+  "input": "보존 원문18개로 구성한 article/p HTML. 실제 GOV.UK DOM 재현은 아님.",
+  "assertions": [
+    "추출된18개 원문 ID/내용 일치",
+    "readingUnits와sourceBlocks 원응답 일치",
+    "verificationStatus=not_requested",
+    "opinionStatus=no_comments",
+    "댓글 분석/외부자료 다운로드 미호출"
+  ],
+  "tests": {
+    "tests": 527,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "successful/up-to-date",
+  "apiCalls": 0,
+  "limitations": [
+    "AI 제공자 대신 저장 응답을 재생",
+    "브라우저 UI/실사이트 DOM 검증 아님",
+    "기존 답변 의미 오류를 수정하거나 품질 승인하지 않음"
+  ]
+}

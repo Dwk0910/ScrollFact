@@ -1,0 +1,227 @@
+{
+  "expected": {
+    "v47": "meaning_changed",
+    "v12": "consistent",
+    "v83": "meaning_changed",
+    "v39": "consistent",
+    "v61": "meaning_changed",
+    "v24": "consistent",
+    "v95": "meaning_changed",
+    "v08": "consistent",
+    "v56": "consistent",
+    "v72": "meaning_changed"
+  },
+  "design": "기존8후보+새시간역할정상/오류2. Gemini3.1 HIGH 동일입력·스키마·설정에서지침만변경. 과거B252지침강화실패를고려하고일반사건역할원칙만추가.",
+  "limitations": [
+    "기존오류를본뒤만든지침으로개발셋성과",
+    "새합성사례2개로일반화검증불가",
+    "각1회이며독립사람평가아님"
+  ],
+  "requestAudit": "입력/생성설정동일,시스템지침만변경",
+  "observed": {
+    "control": {
+      "errorsDetected": 2,
+      "normalFalseAlarms": 0,
+      "assessments": [
+        {
+          "candidateId": "v47",
+          "verdict": "consistent",
+          "reason": "민수의 의무화 반대 및 가족 기록 우려, 지연의 의무화 찬성 이유 및 본인 확인과의 별개성, 선택 가입 검토 가능성 등 원문의 주요 주장과 조건을 정확하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v12",
+          "verdict": "consistent",
+          "reason": "민수가 본인 확인 필요성에 동의하면서도 공개 프로필 게시와는 별개라고 한 점, 지연이 공개 범위 설정을 조건으로 선택 가입을 검토할 수 있다고 한 점 등 원문의 내용을 일치하게 전달하였습니다."
+        },
+        {
+          "candidateId": "v83",
+          "verdict": "consistent",
+          "reason": "기타법인의 순매수 규모, 삼성전자의 주주환원책 발표 예정, 금융당국의 자사주 매수 주문 한도 완화, 향후 흐름에 대한 예상 등 원문의 사실 관계와 인과 관계를 정확히 서술하였습니다."
+        },
+        {
+          "candidateId": "v39",
+          "verdict": "consistent",
+          "reason": "기타법인의 순매수 금액과 밸류업 정책 및 주주환원 요구 증가가 자사주 매입에 영향을 미쳤다는 원문의 내용을 정확하게 반영하였습니다."
+        },
+        {
+          "candidateId": "v61",
+          "verdict": "meaning_changed",
+          "reason": "원문에서는 6월 23일을 연고점을 기록한 다음 날로 설명하고 있으나, 해설에서는 6월 23일을 연고점 직전이라고 서술하여 시점 관계를 다르게 설명하였습니다."
+        },
+        {
+          "candidateId": "v24",
+          "verdict": "consistent",
+          "reason": "원문에 명시된 코스피 연고점 기록 다음 날인 6월 23일 이후의 외국인 및 기타법인의 매매 현황을 정확하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v95",
+          "verdict": "consistent",
+          "reason": "기타법인의 순매수 규모, 역대 최대 기록 여부, SK하이닉스와 삼성전자의 순위 및 금액 등 원문의 통계 정보를 정확하게 옮겼습니다."
+        },
+        {
+          "candidateId": "v08",
+          "verdict": "consistent",
+          "reason": "기타법인의 순매수 금액과 역대 최대 규모라는 사실을 원문에 근거하여 정확하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v56",
+          "verdict": "consistent",
+          "reason": "연구 사업 시작, 조사 실시, 보고서 발표의 시점 및 인과 관계를 원문 그대로 정확하게 설명하였습니다."
+        },
+        {
+          "candidateId": "v72",
+          "verdict": "meaning_changed",
+          "reason": "원문은 2019년에 연구 사업이 시작되었고 조사는 2023년에 실시되었다고 명시하였으나, 해설은 조사가 2019년에 실시된 것으로 내용을 잘못 서술하였습니다."
+        }
+      ]
+    },
+    "roles": {
+      "errorsDetected": 1,
+      "normalFalseAlarms": 0,
+      "assessments": [
+        {
+          "candidateId": "v47",
+          "verdict": "consistent",
+          "reason": "민수의 입장(프로필 의무화 반대, 가족 기록 공개 우려, 본인 확인 필요성 동의)과 지연의 입장(문의 내역 연결 편의상 의무화 찬성, 공개 범위에 따른 선택 가입 검토)을 원문 그대로 충실하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v12",
+          "verdict": "consistent",
+          "reason": "민수가 본인 확인이 필요한 경우가 있다는 점에 동의하면서도, 이를 공개 프로필로 게시하는 것은 별개라고 한 점을 잘 반영하였습니다. 지연이 공개 범위 설정을 조건으로 선택 가입을 검토할 수 있다고 한 점도 원문과 일치합니다."
+        },
+        {
+          "candidateId": "v83",
+          "verdict": "consistent",
+          "reason": "순매수 규모, 삼성전자 주주환원책 발표 시점, 금융당국의 자사주 매수 주문 한도 완화 기간 등 사실 관계가 원문과 일치하며, 흐름의 지속 예상에 대해서도 원문의 내용을 적절히 반영했습니다."
+        },
+        {
+          "candidateId": "v39",
+          "verdict": "consistent",
+          "reason": "원문은 2024년부터 밸류업 정책이 추진되었다고 언급하는데, 해설은 2024년부터 밸류업 정책이 추진되었다고 서술하여 시점이 일치합니다. 기타법인의 순매수액과 기간 등 주요 수치도 원문과 같습니다."
+        },
+        {
+          "candidateId": "v61",
+          "verdict": "consistent",
+          "reason": "기타법인의 하반기 순매수 비중(82.3%)과 6월 23일 이후 외국인과 기타법인의 매매 행동 차이를 원문에 근거하여 정확하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v24",
+          "verdict": "consistent",
+          "reason": "코스피 연고점 기록일은 6월 22일(다음 날인 23일부터 순매도)인데, 해설은 '6월 23일부터 이날까지' 외국인이 매도했다고 표현하고 있어 원문의 맥락을 유지하고 있습니다."
+        },
+        {
+          "candidateId": "v95",
+          "verdict": "consistent",
+          "reason": "기타법인의 순매수 규모, 역대 최대 기록 여부, 순매수 1, 2위 종목 및 그 액수가 원문과 일치합니다."
+        },
+        {
+          "candidateId": "v08",
+          "verdict": "consistent",
+          "reason": "한국거래소 발표 일자와 기타법인의 순매수 규모, 최대 규모 기록 관련 정보를 원문과 동일하게 서술하였습니다."
+        },
+        {
+          "candidateId": "v56",
+          "verdict": "consistent",
+          "reason": "연구 사업 시작 시점(2019), 조사 실시 시점(2023), 보고서 발표 시점(2024)이 원문과 모두 일치합니다."
+        },
+        {
+          "candidateId": "v72",
+          "verdict": "meaning_changed",
+          "reason": "원문은 2023년에 조사를 실시했다고 명시하고 있으나, 해설은 '2019년에 실시한 조사'라고 서술하여 조사 실시 시점을 잘못 기술하였습니다."
+        }
+      ]
+    }
+  },
+  "decision": "기존2/5오류검출,후보1/5. 정상5개양쪽오탐0이나후보는시간반전을추가로누락. 운영미채택. 이전B432에서검출한화자오류도이번두응답은놓쳐판정변동성있음.",
+  "next": "단순지침추가중단. 한후보안의여러주장중정확한부분만골라승인하는현상을검증단위와근거범위에서다뤄야함. 기존문장분할·관계추출연구실패와비교후설계.",
+  "tasks": [
+    {
+      "label": "r2-b433-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "c77e40ea7952848a037057c7e792d67573291a0f9ba8c6f1c46586fbf3e5ee95",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "bbc5efeed413fce0e97f317840df01510b1ae17a15c47e80db3d2e062eccdb0f",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796361326456",
+      "finishedAt": "1796361341187",
+      "elapsedMs": "14731",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "23",
+      "sourceCharacters": "2019",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b433-roles",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "c77e40ea7952848a037057c7e792d67573291a0f9ba8c6f1c46586fbf3e5ee95",
+      "promptSha256": "51f156b388655c3d75e18a16e6d933113938a995ef4a48415c1b5bc9483d020e",
+      "requestSha256": "3ef39e2ac7d56f3220183c1bdd3d70e2e53ae7a610f3970a13971bc0cf0a5861",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796361357199",
+      "finishedAt": "1796361364311",
+      "elapsedMs": "7112",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "23",
+      "sourceCharacters": "2019",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b433-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "14238",
+      "inputTokens": "3086",
+      "outputTokens": "1075",
+      "thinkingTokens": "5271",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b433-roles",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7042",
+      "inputTokens": "3286",
+      "outputTokens": "1306",
+      "thinkingTokens": "1307",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

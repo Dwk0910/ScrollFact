@@ -1,0 +1,150 @@
+{
+  "experiment": "B407",
+  "plan": {
+    "comparison": "same real source/candidate a61 alone vs B406 batch9",
+    "unchanged": "prompt schema thinking model retry policy",
+    "criterion": "cause inferred from adjacency must not be certified as explicit author reason",
+    "limitation": "one repeat; cannot isolate stochastic vs batching effect"
+  },
+  "tasks": [
+    {
+      "label": "r2-b407-fidelity-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "4f27303d804622d3356fd9402886e5f0aba200a0d58abd2809fe29f9e0d7e6f4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "52486af60dfc2bf101e2ab3aedade7e8f61f178c1a705c7d3aefc31202b4ea95",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356282126",
+      "finishedAt": "1796356287241",
+      "elapsedMs": "5115",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "626",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b407-fidelity-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "4f27303d804622d3356fd9402886e5f0aba200a0d58abd2809fe29f9e0d7e6f4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "52486af60dfc2bf101e2ab3aedade7e8f61f178c1a705c7d3aefc31202b4ea95",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356303256",
+      "finishedAt": "1796356307606",
+      "elapsedMs": "4350",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "626",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b407-fidelity-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4667",
+      "inputTokens": "960",
+      "outputTokens": "81",
+      "thinkingTokens": "822",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b407-fidelity-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4289",
+      "inputTokens": "960",
+      "outputTokens": "156",
+      "thinkingTokens": "998",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "35": {
+      "sameSystemInstruction": true,
+      "sameGenerationConfig": true,
+      "sameCandidate": true,
+      "sameSource": true
+    },
+    "31": {
+      "sameSystemInstruction": true,
+      "sameGenerationConfig": true,
+      "sameCandidate": true,
+      "sameSource": true
+    }
+  },
+  "assessments": {
+    "35": [
+      {
+        "candidateId": "a61",
+        "evidence": [
+          {
+            "sourceId": "s1",
+            "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+            "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌기 때문에 이를 사용하라고 제안하지 않는다고 밝혔습니다."
+          }
+        ],
+        "reason": "원문에서 recommended 설정이 자신보다 먼저 존재했다고(predates me) 하였고, 사람들이 그것을 사용하도록 제안하지 않는다(don't suggest people use it)고 밝힌 내용이 해설에 정확히 반영되어 있습니다.",
+        "verdict": "consistent"
+      }
+    ],
+    "31": [
+      {
+        "candidateId": "a61",
+        "evidence": [
+          {
+            "sourceId": "s1",
+            "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+            "candidateQuote": "작성자는 recommended 설정이 자신이 참여하기 전에 만들어졌기 때문에 이를 사용하라고 제안하지 않는다고 밝혔습니다."
+          }
+        ],
+        "reason": "원문은 'recommended config'가 '자신보다 앞섰다(predates me)'는 사실과 '사용을 권장하지 않는다'는 사실을 단순히 나열하고 있습니다. 그러나 해설은 이를 '앞섰기 때문에 사용을 권장하지 않는다'는 인과 관계로 해석하여 원문에 명시되지 않은 논리적 관계를 추가했으므로 의미 변경에 해당합니다.",
+        "verdict": "meaning_changed"
+      }
+    ]
+  },
+  "findings": [
+    "실제 a61 단독 검사에서도3.5 consistent/3.1 meaning_changed로 B406과 동일. 두 모델 각각1HTTP200.",
+    "요청에서동일후보/원문/지침/생성설정확인. 묶음때문에만생긴결과라는근거없음.",
+    "3.1의이번재현을일반검증성공으로확대하지않는다. B404복합후보에서는같은모델도인과추가를놓쳤다.",
+    "독립검토/정답이아니며원문의불확실한인과를작성자의명시이유로확정하지않는보수적기준이다."
+  ],
+  "next": "생성 단계에서 배경과 이유를 구별하는 방법을 기존 이유 참조 계약과 비교한다. 검토 모델 교체만으로 해결했다고 하지 않는다."
+}

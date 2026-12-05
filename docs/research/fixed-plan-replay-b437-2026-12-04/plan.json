@@ -1,0 +1,21 @@
+{
+  "experiment": "B437",
+  "type": "saved_plan_replay_not_end_to_end",
+  "source": "Q15 generated boundaries, same 16 original texts verified",
+  "comparison": "B435 with publication metadata; format and supplied boundaries differ, not isolated prompt effect",
+  "criteria": [
+    "all sources referenced in assigned ranges",
+    "2day aggregation and amounts preserved",
+    "next day of high not before",
+    "reported evaluation and tentative causation retained",
+    "attributed researcher view",
+    "all policy dates and permission scope",
+    "readable connected narrative not one-sentence paraphrase"
+  ],
+  "limitations": [
+    "one article one run",
+    "planning cost excluded from generation timing; do not compare as full pipeline speed",
+    "no external verification",
+    "no production promotion solely for structure"
+  ]
+}

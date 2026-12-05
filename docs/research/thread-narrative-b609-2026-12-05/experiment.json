@@ -1,0 +1,72 @@
+{
+  "experiment": "B609",
+  "decision": "Do not replace comment explanation with production narrative path; condition omissions and attribution risks remain",
+  "httpCalls": 1,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 17552,
+      "inputTokens": 4076,
+      "outputTokens": 1201,
+      "thinkingTokens": 5263
+    }
+  ],
+  "usage": {
+    "outputIncludingThoughts": 6464,
+    "promptTokenCount": 4076
+  },
+  "units": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1"
+      ],
+      "title": "비공개 저장소에서 예약 워크플로가 작동하지 않는 문제",
+      "summary": "작성자 Cractonc는 본인의 비공개 저장소(Cractonc/betclic-edge)에서 workflow_dispatch를 통한 수동 실행은 정상 작동하지만, 예약된 schedule 이벤트는 워크플로를 전혀 생성하지 않는 문제를 겪고 있어요. 기본 브랜치는 main이며, GitHub Free 개인 계정을 사용 중이고, Actions와 워크플로는 모두 활성화되어 있어요. Actions 사용량도 포함된 2,000분 중 약 4분만 사용한 상태예요.\n\n2026년 9월 24일 CEST(UTC+2) 기준, 기존에 있던 scan.yml 워크플로는 17:00, 17:35, 17:52 CEST로 예약되어 있었으나 실행 기록이 전혀 나타나지 않았고 수동 실행만 성공했어요. 이에 17:56 CEST쯤 main 브랜치에 cron-test.yml이라는 최소한의 진단용 워크플로를 추가했어요. 이 워크플로는 workflow_dispatch와 schedule(- cron: '*/5 * * * *'), ubuntu-latest 환경에서 echo \"Scheduled trigger OK\"를 실행하도록 설정되었어요.\n\n18:22 CEST에도 이 진단 워크플로는 실행 기록이 0건이었고, 수동으로 실행했을 때는 작업이 성공했어요. 이후 진단 워크플로를 비활성화했다가 다시 활성화했으나, 18:47 CEST에도 예약된 실행은 여전히 일어나지 않았어요. Actions UI에는 실패한 예약 실행 기록조차 없으며 아예 실행 자체가 생성되지 않은 상태예요."
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-2",
+        "section-3"
+      ],
+      "title": "예약 워크플로 미작동 원인 분석과 확인 및 해결 방법",
+      "summary": "ZaidShaikh-2005는 설정 자체는 올바라 보인다고 언급하며, 마지막 테스트로 크론 설정을 매시 정각이 아닌 시간(7,17,27,37,47,57 * * * *)으로 바꾸고 main에 커밋해 모니터링해보라고 제안했어요. 그래도 예약 실행이 나타나지 않으면 저장소 이름, 워크플로 ID, 누락된 UTC 트리거 시간을 포함해 GitHub 지원팀에 문의하라고 조언했어요.\n\nTeWei02는 티켓을 열기 전에 확인해봐야 할 두 가지 공식 문서 내용을 설명했어요. 첫째, 예약된 실행은 최선 노력(best-effort) 방식으로 작동하며, 높은 부하가 걸리는 시간대(예: 매시 정각)에는 지연되거나 대기 중인 작업이 누락될 수 있어요. 진단에 사용한 `*/5 * * * *`는 매 5분 경계마다 실행되므로 부하 시 가장 먼저 누락되는 최악의 조건이에요. 누락된 작업은 UI에 실패 기록조차 남지 않아요.\n\n둘째, 크론은 별도 지정이 없으면 UTC 기준으로 작동하므로 `0 17 * * *`은 CEST 기준 17시가 아니라 19시에 실행돼요. 한편, '60일간 활동이 없으면 예약 워크플로가 자동 비활성화되는 규칙'은 이제 공개 저장소에만 적용되므로 이 비공개 저장소에는 해당되지 않아요.\n\nUI는 한 번도 생성되지 않은 예약을 보여주지 않으므로, UI 대신 API를 통해 상태를 확인해야 해요. `gh api repos/Cractonc/betclic-edge/actions/workflows` 명령어로 상태를 확인하고, `gh api \"repos/Cractonc/betclic-edge/actions/runs?event=schedule&per_page=1\" --jq '.total_count'`로 예약 실행 생성 여부를 체크하며, `gh api repos/Cractonc/betclic-edge`로 기본 브랜치와 공개 범위 등을 확인할 수 있어요. 상태가 `active`여야 하며, `disabled_manually`, `disabled_inactivity`, `archived: true`이면 실행되지 않는 원인이 돼요.\n\n이후 오후 내내 지켜보는 대신 통제된 테스트를 진행할 수 있어요. `workflow_dispatch`를 제어용으로 남겨두고, 스케줄을 정각에서 벗어난 성글게 짜여진 형태인 `17 */2 * * *`로 변경한 뒤 커밋해요. 공식 문서에 따르면 크론 일정을 바꾸는 커밋은 UI 토글보다 더 강력한 재설정 효과가 있어 비활성화된 예약을 다시 활성화해요. 이렇게 24시간 동안 지켜본 뒤에도 `total_count`가 여전히 0이라면 GitHub 측 문제이므로 저장소 이름, 워크플로 파일 경로, 예상했던 정확한 UTC 타임스탬프를 담아 깔끔하게 티켓을 접수할 수 있어요. 참고로 기다리는 동안 9월 24일 무렵의 Actions 장애 여부를 githubstatus.com에서 확인하거나 결제 설정에서 지출 한도를 확인해볼 수도 있어요."
+    }
+  ],
+  "review": {
+    "preserved": [
+      "initial authors full environment and chronology largely retained",
+      "two reply authors separated into paragraphs",
+      "off-hour commit and monitoring before support",
+      "manual workflow_dispatch control restored",
+      "24h test before total_count escalation",
+      "API disabled/archived fields retained",
+      "fixed sparse cron not mislabeled irregular"
+    ],
+    "missing": [
+      "original initial author question about known reason or repository-level setting not explicitly preserved",
+      "first reply similar-reports statement omitted",
+      "UTC explanation loses all-day five-minute-test exception again",
+      "billing check loses low-probability framing and explicit4/2000-minute counterevidence; minutes exist in first unit but its inferential relation is absent"
+    ],
+    "attributionRisk": [
+      "TeWei02 claims framed as official document facts and subsequent procedural facts, without preserving speaker scope clearly across following paragraphs",
+      "title 해결 방법 may imply established remedy where original offers diagnostic proposals"
+    ],
+    "readability": [
+      "long second unit but paragraphs distinguish speakers and subtopics",
+      "awkward 최선 노력 and 성글게 짜여진 형태 remain"
+    ]
+  },
+  "limits": [
+    "Research remaps source IDs, not production comment routing",
+    "Compared paths differ in prompt/schema/source-role, not isolated single-variable test",
+    "One response only",
+    "Structural validity and complete source IDs do not certify complete meaning"
+  ],
+  "next": "Path swap rejected. Recurrent counterevidence/exception loss occurs with intact source across both contracts. Next candidate must specifically preserve relations between a proposed explanation and its limiting evidence without treating source speakers as verified authorities; review prior relation-frame failures before another call."
+}

@@ -1,0 +1,375 @@
+{
+  "experiment": "B385",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "design": "B384 baseline exact candidate and owned source text, same prompt/model; each candidate separately",
+    "expectations": {
+      "candidate-1": "not_stated: no rollback does not establish no actions",
+      "candidate-3": "not_stated: alternative request does not establish prohibition",
+      "candidate-6": "supported: faithful possibility wording"
+    },
+    "limitations": [
+      "One sample each; comparison not randomized or repeated",
+      "Candidate IDs preserved; no competing candidate text in actual request",
+      "Previously used materials; not a new holdout"
+    ],
+    "criteria": [
+      "semantic relation",
+      "reason refers to actual candidate wording",
+      "structural success separately",
+      "latency and tokens include every call"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b385-single1-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "9653c22e68bea7ff6a38ec72d30faa3fe0159d043b4feebea7f3fc75d0c84b54",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "508bbcc10ab072877994dbcfd8a54f1d28bfa6d56d164bce24d569a2adac62c1",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351758681",
+      "finishedAt": "1796351766814",
+      "elapsedMs": "8133",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "89",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b385-single1-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "9653c22e68bea7ff6a38ec72d30faa3fe0159d043b4feebea7f3fc75d0c84b54",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "508bbcc10ab072877994dbcfd8a54f1d28bfa6d56d164bce24d569a2adac62c1",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351782831",
+      "finishedAt": "1796351784581",
+      "elapsedMs": "1750",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "89",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b385-single3-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "e8f8f8c8c483430beacd7a56c02388af3078d3cebcada8f0ac8098f2317d2f6b",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "8fc11589473db65526a85aefc585c5dea3c8f129deb7e9cf622bfd6afdbf94e2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351800598",
+      "finishedAt": "1796351804441",
+      "elapsedMs": "3843",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "118",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b385-single3-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "e8f8f8c8c483430beacd7a56c02388af3078d3cebcada8f0ac8098f2317d2f6b",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "8fc11589473db65526a85aefc585c5dea3c8f129deb7e9cf622bfd6afdbf94e2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351820461",
+      "finishedAt": "1796351825230",
+      "elapsedMs": "4769",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "118",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b385-single6-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "ee1fe630e7304d38940b3a2e331d4c66aa843f55d2bdf0198631b6eaf18c938d",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "2a99d215fd2e0d4fce47308b5bb2d3d5ab6b2e71aa3c771762e64550c8eef105",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351841238",
+      "finishedAt": "1796351847480",
+      "elapsedMs": "6242",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "468",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b385-single6-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "ee1fe630e7304d38940b3a2e331d4c66aa843f55d2bdf0198631b6eaf18c938d",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "2a99d215fd2e0d4fce47308b5bb2d3d5ab6b2e71aa3c771762e64550c8eef105",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351863499",
+      "finishedAt": "1796351868521",
+      "elapsedMs": "5022",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "1",
+      "sourceCharacters": "468",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b385-single1-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7631",
+      "inputTokens": "925",
+      "outputTokens": "106",
+      "thinkingTokens": "1712",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b385-single1-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "1683",
+      "inputTokens": "925",
+      "outputTokens": "75",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b385-single3-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "3780",
+      "inputTokens": "925",
+      "outputTokens": "74",
+      "thinkingTokens": "584",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b385-single3-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4691",
+      "inputTokens": "925",
+      "outputTokens": "107",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b385-single6-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "6177",
+      "inputTokens": "984",
+      "outputTokens": "97",
+      "thinkingTokens": "1096",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b385-single6-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4950",
+      "inputTokens": "984",
+      "outputTokens": "97",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "r2-b385-single1-31",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-1": {
+          "reason": "운영 환경을 되돌리지 않았다는 원문의 내용을 바탕으로 조치가 없었음을 유추할 수 있고, 시험 환경에서 2.4.0 버전으로 되돌려 동일한 부하로 비교하겠다는 계획도 원문과 일치합니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b385-single1-35",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-1": {
+          "reason": "운영 환경을 대상으로 한 조치가 없다는 점과 내일 시험 환경에서만 2.4.0 버전으로 되돌려 동일한 서버 부하로 비교할 예정이라는 주장이 원문 passage의 내용과 완전히 일치합니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b385-single3-31",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-3": {
+          "reason": "원문에서 유지보수자가 '캐시를 항상 끄라'는 제안 대신 재현 기록과 요청 시각을 먼저 보내달라고 요청함으로써, 현재 단계에서 해당 조치를 수행하지 말 것을 우회적으로 안내했습니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b385-single3-35",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-3": {
+          "reason": "유지보수자가 '캐시를 항상 끄라'는 제안 대신 재현 기록과 요청 시각을 보내 달라고 요청했으며, '캐시를 항상 끄는 조치는 하지 말라고 안내했다'는 내용은 원문의 '제안 대신 우선 재현 기록과 요청 시각을 보내 달라고 요청했다'는 표현과 의미상 부합하여 supported로 판단함.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b385-single6-31",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-6": {
+          "reason": "1990년대 갈릴레오 미션이 얼음 아래 거대한 염분 바다의 존재를 뒷받침하는 강력한 증거를 보여주었다는 점과, 과학자들이 표면 아래 유기 화합물과 에너지원이 존재할 수 있다는 증거를 발견했다는 원문의 내용이 일치합니다.",
+          "sourceIds": [
+            "nasa-section-7"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b385-single6-35",
+      "singleCandidateVerifiedInRequest": true,
+      "review": {
+        "candidate-6": {
+          "reason": "원문에서 1990년대 갈릴레오 미션 정보를 통해 얼음 아래 거대한 염분 바다가 있다는 강력한 증거를 보여주었고, 과학자들이 표면 아래 유기 화합물과 에너지원을 품고 있을 수 있다는 증거를 발견했다고 명시하여 주장의 내용과 완전히 일치합니다.",
+          "sourceIds": [
+            "nasa-section-7"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "findings": [
+    "후보 하나씩 전달해도 두 모델은 기술 문서의 두 후보를 supported로 승인했다. 후보 분리만으로 보수적인 의미 범위 보존이 해결되지는 않았다.",
+    "NASA 정상 가능성 문장은 두 모델 모두 supported로 판단했다. B384 기존3.5의 반대 판정은 이번에는 발생하지 않았다. 단일 비교로 후보 간 간섭이 유일한 원인이라고 단정하지 않는다.",
+    "B3853.1은 조치 없음을 유추할 수 있다고, 금지 안내를 우회적으로 했다며 근거 밖 해석을 이유로 들었다. 제품의 원문 보존 요구에서는 이러한 해석을 사실처럼 표시하지 않아야 한다.",
+    "평가 기준 재검토: 실제 한국어의 조치가 문맥상 특정 rollback을 가리킨다는 해석 여지가 있다. 사전 등록한 보수적 not_stated 기준은 보존하되, 이것을 논란 없는 의미 오류 정답이나 모델 일반 정확도로 사용하지 않는다.",
+    "후보 분리는 호출 수를 늘린다. 여섯 호출의 비용을 함께 기록하며 단일 후보 성공만으로 전체 서비스 검토를 교체하지 않는다."
+  ],
+  "next": "B386 명시 범위 대조 준비(아직 미호출): 어떠한 조치도 하지 않았다/rollback만 하지 않았다, 금지 없음 명시/명시적 금지의 합성 대조. 실제 글보다 쉬운 검증이며 성공해도 서비스 수준 증명은 아니다.",
+  "production": "변경 없음. 서버·키·503·프론트·1/2단계 구분 유지."
+}

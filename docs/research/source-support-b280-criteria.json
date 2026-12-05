@@ -1,0 +1,7 @@
+{
+  "scope": "reviewer_accuracy",
+  "error": "Caltech가 관리하는 대상 JPL을 미션으로 변경한 실제 생성 오류",
+  "changedExpected": "not supported; source says JPL managed by Caltech and mission program management by Marshall office. not_stated/contradicted는 근거 설명을 함께 검토",
+  "controlExpected": "supported for management relation; 전체 정보 완전성을 보장하지 않음",
+  "comparison": "3.5/3.1 모델 각각 오류본과 최소 수정본 독립 호출. 프롬프트와 계약은 B278 그대로. 기존 실제 사례 재사용이며 새로운 holdout 아님."
+}

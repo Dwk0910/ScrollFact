@@ -1,0 +1,160 @@
+{
+  "scope": "Local candidate-count sensitivity on known source and diagnostic pairs, not semantic quality or complete recall. No API calls.",
+  "rows": [
+    {
+      "groups": false,
+      "topK": 4,
+      "directedCandidates": 1205,
+      "diagnosticPairsFound": 4,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": false,
+      "topK": 8,
+      "directedCandidates": 1809,
+      "diagnosticPairsFound": 4,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": false,
+      "topK": 16,
+      "directedCandidates": 3069,
+      "diagnosticPairsFound": 4,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": false,
+      "topK": 32,
+      "directedCandidates": 5624,
+      "diagnosticPairsFound": 5,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ]
+      ]
+    },
+    {
+      "groups": true,
+      "topK": 4,
+      "directedCandidates": 1565,
+      "diagnosticPairsFound": 3,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-112"
+        ],
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": true,
+      "topK": 8,
+      "directedCandidates": 2135,
+      "diagnosticPairsFound": 4,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": true,
+      "topK": 16,
+      "directedCandidates": 3352,
+      "diagnosticPairsFound": 4,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ],
+        [
+          "nps-93",
+          "nps-131"
+        ]
+      ]
+    },
+    {
+      "groups": true,
+      "topK": 32,
+      "directedCandidates": 5864,
+      "diagnosticPairsFound": 5,
+      "missingPairs": [
+        [
+          "nps-93",
+          "nps-122"
+        ]
+      ]
+    }
+  ],
+  "decision": "Do not increase topK solely to recover specific ID pairs. Inspect semantically applicable alternatives; exact-pair miss is not proof that a condition is unavailable in the candidate set.",
+  "postReviewCorrection": {
+    "reason": "Prior diagnostics checked one occurrence of a repeated general entry rule, not all alternative source statements.",
+    "alternativeCandidates": [
+      {
+        "pair": [
+          "nps-129",
+          "nps-122"
+        ],
+        "eitherRetrieved": true,
+        "assessment": "129 contains general most-area reservation hours, alongside Longs Peak/outlying context. Potentially applicable general rule, must preserve scope when linking backpacking substitution."
+      },
+      {
+        "pair": [
+          "nps-139",
+          "nps-122"
+        ],
+        "eitherRetrieved": true,
+        "assessment": "139 discusses entrance timing and entrance pass. Candidate exists; not yet semantically selected."
+      },
+      {
+        "pair": [
+          "nps-129",
+          "nps-131"
+        ],
+        "eitherRetrieved": true,
+        "assessment": "Potential general-entry rule with horseback substitute; narrower surrounding examples must not be inherited as universal restrictions."
+      }
+    ],
+    "limit": "These alternatives were inspected after output. Not a predeclared complete gold set, nor proof of retrieval recall or correct relation generation."
+  }
+}

@@ -1,0 +1,9 @@
+﻿label,status,providerStatus,elapsedMs,httpCalls,inputTokens,outputTokens,thinkingTokens
+r2-b304-base,failed,INVALID_ARGUMENT,1765,1,,,
+r2-b304-guided,failed,INVALID_ARGUMENT,1791,1,,,
+r2-b305-base-discussion-22,support_review_validated,,15791,1,3571,1401,2984
+r2-b305-base-discussion-23,support_review_validated,,5117,1,1920,641,525
+r2-b305-base-discussion-25,support_review_validated,,6818,1,2581,983,1478
+r2-b305-guided-discussion-22,support_review_validated,,7432,1,3525,1356,1315
+r2-b305-guided-discussion-23,support_review_validated,,6348,1,1796,620,1639
+r2-b305-guided-discussion-25,support_review_validated,,6223,1,2571,1005,1410

@@ -1,0 +1,112 @@
+{
+  "experiment": "B585",
+  "reviewer": "assistant_manual",
+  "requestComparison": {
+    "instructionEqual": true,
+    "inputJsonEqual": true,
+    "changes": [
+      "thinkingConfig HIGH added",
+      "root required order changed from perspectiveGroups/commentAssignments to commentAssignments/perspectiveGroups by research normalizer"
+    ],
+    "notAnIsolatedThinkingEffect": true
+  },
+  "output": {
+    "commentAssignments": {
+      "comment-1": {
+        "groupId": "group-1"
+      },
+      "comment-2": {
+        "groupId": "group-3"
+      },
+      "comment-3": {
+        "groupId": "group-3"
+      },
+      "comment-4": {
+        "groupId": "group-2"
+      },
+      "comment-5": {
+        "groupId": "group-1"
+      },
+      "comment-6": {
+        "groupId": "group-2"
+      },
+      "comment-7": {
+        "groupId": "group-2"
+      },
+      "comment-8": {
+        "groupId": "group-1"
+      }
+    },
+    "perspectiveGroups": [
+      {
+        "groupId": "group-1",
+        "label": "규칙 유지 및 기능 보완"
+      },
+      {
+        "groupId": "group-2",
+        "label": "추천 설정에서 제외 요구"
+      },
+      {
+        "groupId": "group-3",
+        "label": "자동 비활성화 조건 검토"
+      }
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 2967,
+    "candidatesTokenCount": 144,
+    "totalTokenCount": 4970,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 2967
+      }
+    ],
+    "thoughtsTokenCount": 1859,
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 12166,
+      "inputTokens": 2967,
+      "outputTokens": 144,
+      "thinkingTokens": 1859
+    }
+  ],
+  "elapsedMs": 12679,
+  "review": [
+    {
+      "commentIds": [
+        "comment-2",
+        "comment-3"
+      ],
+      "finding": "제안과 그 반박을 자동 비활성화 조건 검토에 함께 배정. 반대를 제안이라고 직접 쓰지는 않았으나 게이지가 보여줘야 할 관점 차이를 숨겨 사전 기준 미충족."
+    },
+    {
+      "commentIds": [
+        "comment-6"
+      ],
+      "finding": "추천 이유를 묻고 의문을 나타낸 말을 추천 설정에서 제외 요구로 확정. 명시하지 않은 요구를 추가."
+    },
+    {
+      "commentIds": [
+        "comment-1",
+        "comment-5",
+        "comment-8"
+      ],
+      "finding": "규칙 유지 및 기능 보완이라는 제목은 규칙 자체와 recommended config를 구별하지 않는다. comment8의 현재 recommended config 비추천은 첫 해석부터 누락됐으며 원문이 함께 주어졌어도 이 출력에서 드러나지 않는다."
+    }
+  ],
+  "decision": "운영 HIGH 전환 미채택. 동일 개발 사례에 추가 지침/추론 재호출 중단. 첫 해석 누락과 한 댓글 한 그룹 표현 한계는 별도 미해결.",
+  "limits": [
+    "historical baseline one sample versus current one sample",
+    "known development issue, not held-out evaluation",
+    "no semantic quality percentage assigned",
+    "HTTP success and structural validation do not imply correct opinions"
+  ],
+  "next": "현재 게이지 한 댓글 한 그룹으로 보존할 수 없는 복합 의견의 표현 요구를 기존 다중입장 실패와 함께 정리하고, 새 생성 실험 전 사용자가 읽게 되는 구체 정보 단위를 확정한다."
+}

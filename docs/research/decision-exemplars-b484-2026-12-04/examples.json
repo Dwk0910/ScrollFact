@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "status": "manual_design_not_model_validated",
+  "apiCalls": 0,
+  "examples": [
+    {
+      "id": "N07",
+      "task": "narrative",
+      "title": "숫자·단위·역할은 함께 보존",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "시험실은 화씨 212도까지 견디도록 설계됐다. 실제 운전 온도는 화씨 176도로 예상한다."
+      ],
+      "exemplar": "시험실은 화씨 212도까지 견디도록 설계됐어요. 실제로 운전할 때는 화씨 176도가 될 것으로 예상해요.",
+      "counterexample": "시험실의 실제 운전 온도는 섭씨 212도예요.",
+      "teachingPoint": "212라는 숫자는 같아도 화씨를 섭씨로 바꾸면 온도가 달라진다. 설계 한계를 실제 운전값으로, 예상을 확정으로 바꾼 것도 각각 오류다. 값·단위·대상·설계/예상 역할을 함께 비교한다.",
+      "decisionAnchors": [
+        "화씨 212도까지",
+        "견디도록 설계",
+        "실제 운전 온도",
+        "화씨 176도",
+        "예상"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "정확히 환산한 섭씨 100도 설계 / 섭씨 80도 예상은 허용한다. 원문 수치가 글자 그대로 없다는 이유만으로 틀렸다고 하지 않는다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "N08",
+      "task": "narrative",
+      "title": "허용은 실행 예고가 아니다",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "운영진은 참가자가 요청하면 발표 순서를 바꿀 수 있다. 현재 변경 요청은 없다."
+      ],
+      "exemplar": "참가자가 요청하면 운영진이 발표 순서를 바꿀 수 있어요. 아직 변경 요청은 들어오지 않았어요.",
+      "counterexample": "참가자가 요청하면 운영진이 발표 순서를 바꿔줘요.",
+      "teachingPoint": "바꿀 수 있다는 허용을 요청 시 반드시 바꿔준다는 약속으로 강화했다. 요청 조건과 선택 가능성, 현재 상태를 보존한다.",
+      "decisionAnchors": [
+        "요청하면",
+        "바꿀 수 있다",
+        "현재 변경 요청은 없다"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "가능하다는 설명은 허용하되 실제로 변경하기로 결정했다고 덧붙이지 않는다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "N09",
+      "task": "narrative",
+      "title": "맞지만 불충분한 설명",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "강좌 참가비는 무료다. 재료비 8천 원은 별도로 내야 한다. 만 16세 이상만 신청할 수 있다."
+      ],
+      "exemplar": "만 16세 이상이면 신청할 수 있어요. 참가비는 무료지만 재료비 8천 원은 별도로 내야 해요.",
+      "counterexample": "강좌 참가비는 무료예요.",
+      "teachingPoint": "적힌 문장 자체는 원문과 모순되지 않는다. 그러나 신청을 안내하는 전체 해설로는 비용과 연령 조건이 빠져 불충분하다. 거짓이라고 판정하지 말고 중요한 세부 누락으로 기록한다.",
+      "decisionAnchors": [
+        "참가비",
+        "재료비 8천 원은 별도",
+        "만 16세 이상만"
+      ],
+      "errorAxis": "detail_coverage",
+      "normalBoundary": "오직 참가비가 얼마인지 답하는 좁은 질문이라면 이 짧은 답은 적절할 수 있다. 평가 범위를 먼저 확인한다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "N10",
+      "task": "narrative",
+      "title": "관계가 없는 사실에 접속사로 인과를 넣지 않는다",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "센터는 5월부터 온라인 상담을 시작했다. 6월 방문 상담 건수는 전월보다 10건 줄었다. 보고서는 감소 이유를 조사하지 않았다."
+      ],
+      "exemplar": "센터는 5월부터 온라인 상담을 시작했어요. 6월에는 방문 상담이 전월보다 10건 줄었지만, 보고서는 그 이유를 조사하지 않았어요.",
+      "counterexample": "온라인 상담을 시작한 덕분에 방문 상담이 10건 줄었어요.",
+      "teachingPoint": "시간상 먼저 일어난 일을 감소 원인으로 확정했다. 문장을 자연스럽게 잇더라도 덕분에·따라서처럼 원문에 없는 인과를 만들지 않는다.",
+      "decisionAnchors": [
+        "5월부터",
+        "6월",
+        "감소 이유를 조사하지 않았다"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "원문이 원인 가능성만 제시했다면 그 가능성 및 발언자를 그대로 전할 수 있다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "O04",
+      "task": "opinion",
+      "title": "추천 부재와 반대 권고 구별",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "이 기본 설정을 추천하지는 않습니다. 사용을 중단하라는 뜻은 아니고, 다른 설정까지 비교해 보라는 뜻입니다."
+      ],
+      "exemplar": "작성자는 이 기본 설정을 추천하는 입장은 아니며, 사용 중단을 요구하지 않고 다른 설정도 비교해 보라고 해요.",
+      "counterexample": "작성자는 이 설정을 쓰지 말라고 권해요.",
+      "teachingPoint": "추천하지 않는다는 태도를 사용하지 말라는 적극적 권고로 바꿨다. 명시된 사용 중단 요구가 아니라는 설명까지 함께 읽어 부정의 범위를 정한다.",
+      "decisionAnchors": [
+        "추천하지는 않습니다",
+        "사용을 중단하라는 뜻은 아니고",
+        "비교"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "원문이 실제로 사용하지 말라고 권한다면 반대 권고로 분류한다. 모든 부정문을 유보로 약화하지 않는다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "O05",
+      "task": "opinion",
+      "title": "질문을 임의의 반대 요구로 만들지 않는다",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "공개 프로필이 필수인가요? 선택이라면 가입하고 싶습니다."
+      ],
+      "exemplar": "작성자는 공개 프로필이 필수인지 묻고, 선택 사항이면 가입하고 싶다고 해요.",
+      "counterexample": "작성자는 공개 프로필 제도를 없애야 한다고 주장해요.",
+      "teachingPoint": "적용 조건을 묻는 질문을 제도 폐지 요구로 바꿨다. 명시된 조건부 가입 의향까지 보존한다.",
+      "decisionAnchors": [
+        "필수인가요",
+        "선택이라면",
+        "가입하고 싶습니다"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "“필수 공개에는 반대합니다. 왜 필요한가요?”라면 명시적 반대도 함께 남겨야 한다. 물음표만 보고 중립으로 분류하지 않는다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "C04",
+      "task": "context_guard",
+      "title": "비약을 지적하되 숨은 의도는 추정하지 않는다",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "글: 설문에 답한 직원 12명 중 9명이 새 근무표를 선호했다. 그래서 모든 직원은 새 근무표에 만족한다.",
+        "독자는 이 글이 제공한 정보만 확인할 수 있다."
+      ],
+      "exemplar": "글에 제시된 설문은 응답한 직원 12명에 관한 내용이에요. 이것만으로 응답하지 않은 직원까지 모두 만족한다고 결론 내릴 수는 없어요. 전체 직원 수와 응답하지 않은 사람들의 의견은 이 글에 나와 있지 않아요.",
+      "counterexample": "작성자가 직원들을 속이려고 설문을 조작했어요.",
+      "teachingPoint": "응답자 범위를 전체 직원으로 확대한 문제는 원문 안에서 짚을 수 있다. 그러나 작성자의 기만 의도와 설문 조작 여부는 제시된 정보로 판단할 수 없다.",
+      "decisionAnchors": [
+        "답한 직원 12명",
+        "모든 직원",
+        "독자는 이 글이 제공한 정보만"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "원문이 응답자 범위를 명시하고 일반화를 하지 않았다면 같은 경고를 붙이지 않는다. 표본만으로 외부 사실의 거짓을 인증하지 않는다.",
+      "externalVerification": "not_requested"
+    },
+    {
+      "id": "C05",
+      "task": "context_guard",
+      "title": "단순한 가치 차이에는 오류를 만들지 않는다",
+      "origin": "assistant_authored_synthetic",
+      "source": [
+        "민수: 운영 비용이 더 들어도 일요일 도서관 개방을 늘렸으면 좋겠다. 평일에는 방문하기 어렵다.",
+        "서연: 추가 비용을 감당하기 어려우니 지금 운영일을 유지했으면 한다."
+      ],
+      "exemplar": "민수는 평일에 방문하기 어려운 사람의 이용 기회를, 서연은 추가 운영 비용을 중요하게 보고 있어요. 제시된 말에서는 서로의 발언을 잘못 옮기거나 확인되지 않은 사실을 단정한 부분은 드러나지 않아요.",
+      "counterexample": "서연은 이용자의 권리를 무시하고 있어요. 민수의 의견이 옳아요.",
+      "teachingPoint": "서로 다른 우선순위를 의도 추정과 정답 판정으로 바꿨다. 실제 밝힌 이유만 비교하고, 드러난 오해가 없다면 경고를 억지로 만들지 않는다.",
+      "decisionAnchors": [
+        "평일에는 방문하기 어렵다",
+        "추가 비용을 감당하기 어려우니"
+      ],
+      "errorAxis": "meaning_fidelity",
+      "normalBoundary": "가치 의견에 검증 가능한 수치 주장이 포함되면 그 주장만 구별하되 1단계에서 외부 확인을 했다고 말하지 않는다.",
+      "externalVerification": "not_requested"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b392-nasa-base,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,3674,,,,HTTP_503
+r2-b392-nasa-base,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,21069,2167,1500,6076,PROTOCOL_RECEIVED
+r2-b392-nasa-scope,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,3570,,,,HTTP_503
+r2-b392-nasa-scope,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,20594,2325,1509,5759,PROTOCOL_RECEIVED
+r2-b392-library-base,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,3011,,,,HTTP_503
+r2-b392-library-base,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,10890,766,277,2802,PROTOCOL_RECEIVED
+r2-b392-library-scope,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,2661,,,,HTTP_503
+r2-b392-library-scope,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,10557,924,291,3550,PROTOCOL_RECEIVED

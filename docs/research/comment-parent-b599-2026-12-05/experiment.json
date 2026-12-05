@@ -1,0 +1,22 @@
+{
+  "experiment": "B599",
+  "apiCalls": 0,
+  "change": "Preserve explicit DOM comment nesting in optional context.commentParents; no semantic reply inference",
+  "tests": {
+    "tests": 492,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "integration": "Existing HtmlParser→GeminiPerspectiveReader mocked reading+clustering test asserts child→parent context in both requests",
+  "backwardCompatibility": "Missing commentParents deserializes empty, empty map omitted during serialization. Initial historical replay equality failure fixed by omitting empty field, not editing historical fixtures.",
+  "rejectedAlternative": "B25–B27 already tested single/focused comment reads; omissions and regressions remain, no repeat API call",
+  "limits": [
+    "Flat platform reply attributes unsupported",
+    "DOM nesting does not prove rhetorical target",
+    "No claim to fix B598 intra-comment condition errors",
+    "Real provider semantic quality not tested",
+    "Server not restarted"
+  ],
+  "bootJar": "passed"
+}

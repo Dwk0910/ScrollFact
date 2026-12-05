@@ -1,0 +1,8 @@
+﻿criterion,definition,sourceId,verdict,note,outputPointers,reviewer,outputSha256
+stable_replacement,안정 API의 deprecated 조건: 더 새로운 안정 버전 존재,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+deprecated_state,deprecated 이후 제거 전 동작 유지/사용 경고 및 최소1년,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+removed_state,제거된 API의 현재 버전 비가용성과 대체로 이전 필요,section-4,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+ga_major,GA는deprecated가능하나동일major내제거불가,section-5,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-2/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+beta_wait,deprecated이후3릴리스지원의무,section-6,lost_or_changed,deprecated 이후를 폐기 결정 시점부터로 바꿔 기준 사건이 달라질 수 있음. 3릴리스 지원 의무는 유지됨.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+alpha_notice,alpha는사전deprecated공지없이임의릴리스제거가능,section-7,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d
+migration_docs,제거사유와무관한정책준수와문서의이전선택지,section-8,preserved,선택한 원문의 조건과 구분을 유지함.,/readingUnits/reading-unit-5/paragraphs/0/text,assistant_manual,96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d

@@ -1,0 +1,19 @@
+{
+  "change": "GET status/result retries up to 3 attempts for network TypeError, request TimeoutError, HTTP502/503/504; never repeats POST; only abort deletes unfinished job",
+  "evidence": {
+    "apiTests": 18,
+    "failed": 0,
+    "lint": "passed",
+    "build": "passed",
+    "extensionCheck": "passed"
+  },
+  "cases": [
+    "two status503 then success; result network disconnect then success with single POST",
+    "three exhausted status503 do not DELETE server job",
+    "404 is not retried",
+    "abort during retry deletes only known job"
+  ],
+  "scope": "fetch boundary tests; not real outage simulation in installed browser",
+  "remaining": "After exhausted reads the UI cannot yet resume a known job; manual new analysis can duplicate work. Preserve job identity and add an explicit resume action next.",
+  "apiGenerationCalls": 0
+}

@@ -1,0 +1,4 @@
+﻿label,status,elapsedMs,httpCalls,finding
+r2-b294-discussion-22,qa_plan_validated,11057,1,"초점 발언의 버전 이력과 안전 시 즉시 삭제/한 릴리스 대안 누락. 다른 발언 조건 혼합, 허용을 의무로 강화함."
+r2-b294-discussion-23,failed,8023,1,초점 밖 질문을 생성하여 검증 거절. HTTP 성공을 분석 성공으로 집계하지 않음.
+r2-b294-discussion-25,qa_plan_validated,9956,1,매크로 불가 시 런타임 경고 강한 권장과 unsafe 시 문서/주석 허용 복원. 단회 관찰.

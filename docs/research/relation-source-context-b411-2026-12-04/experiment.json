@@ -1,0 +1,217 @@
+{
+  "experiment": "B411",
+  "tasks": [
+    {
+      "label": "r2-b411-real",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "reading-relations",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "71cf242a143d13324fcf3fcae97536720a2063357998ff030aa56d6a4fe70a71",
+      "requestSha256": "3d51fa99ef92db55c9787b9d78e8f82783e0f3911f357f7439fa0387246e230d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356819291",
+      "finishedAt": "1796356833427",
+      "elapsedMs": "14136",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b411-real",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13699",
+      "inputTokens": "8936",
+      "outputTokens": "1162",
+      "thinkingTokens": "2827",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "inputChecks": {
+    "sameInputExceptContext": true,
+    "sameInstructions": true,
+    "sameGenerationConfig": true,
+    "authors": 9,
+    "quotes": 4
+  },
+  "regression": {
+    "tests": 398,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 390,
+    "bootJar": true
+  },
+  "changes": [
+    "ReadingRelationsResearch.input는 context.sourceAuthors와quotations를 원문 ID별로 제한해 보존한다.",
+    "알려진 원문에 없는 인용은 거절하고 외부 원문 ID의 문맥은 전달하지 않는다.",
+    "인용문의 추정 화자/정답/임의 메타데이터는 전달하지 않는다.",
+    "단어 범위 전송에도 문맥을 보존하며 입력 불변성·재투영·정답 누설 방지·잘못된 인용 거절 테스트를 추가했다."
+  ],
+  "relations": [
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "section-1",
+        "quote": "rule [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) should be removed from the recommended configuration."
+      },
+      "right": {
+        "sourceId": "section-1",
+        "quote": "In React 19, we’re removing the `propType` checks from the React package, and using them will be silently ignored. "
+      }
+    },
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "comment-1",
+        "quote": "It shouldn’t be removed ever "
+      },
+      "right": {
+        "sourceId": "comment-1",
+        "quote": "it also enforces TS types.\r\n\r\n"
+      }
+    },
+    {
+      "kind": "condition",
+      "left": {
+        "sourceId": "comment-1",
+        "quote": "However, it shouldn’t allow or suggest/push runtime propTypes "
+      },
+      "right": {
+        "sourceId": "comment-1",
+        "quote": "if the react version is 19+."
+      }
+    },
+    {
+      "kind": "condition",
+      "left": {
+        "sourceId": "comment-2",
+        "quote": "maybe the rule can be disabled automagically if:\r\n"
+      },
+      "right": {
+        "sourceId": "comment-2",
+        "quote": "- react 15 or newer\r\n- typescript=false"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-3",
+        "quote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense."
+      },
+      "right": {
+        "sourceId": "comment-2",
+        "quote": "maybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false"
+      }
+    },
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "comment-4",
+        "quote": "i dont think **deprecated** functionality should be in the **recommended** ruleset. "
+      },
+      "right": {
+        "sourceId": "comment-4",
+        "quote": "on [the official react blogpost](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#removed-proptypes-and-defaultprops) they literaly say:\r\n> PropTypes were **deprecated** in [April 2017 (v15.5.0)](https://legacy.reactjs.org/blog/2017/04/07/react-v15.5.0.html#new-deprecation-warnings).\r\n\r\n"
+      }
+    },
+    {
+      "kind": "qualification",
+      "left": {
+        "sourceId": "comment-5",
+        "quote": "Something that adds a lot of value, such that it’s been 7 years and it’s still not removed, is worth recommending. "
+      },
+      "right": {
+        "sourceId": "comment-5",
+        "quote": "“the project team says it’s icky” isn’t a good reason not to do so."
+      }
+    },
+    {
+      "kind": "reason",
+      "left": {
+        "sourceId": "comment-6",
+        "quote": "i really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?"
+      },
+      "right": {
+        "sourceId": "section-1",
+        "quote": "In React 19, we’re removing the `propType` checks from the React package, and using them will be silently ignored. "
+      }
+    },
+    {
+      "kind": "qualification",
+      "left": {
+        "sourceId": "comment-7",
+        "quote": "> such that it’s been 7 years and it’s still not removed\r\n\r\n"
+      },
+      "right": {
+        "sourceId": "comment-7",
+        "quote": "The React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n"
+      }
+    },
+    {
+      "kind": "contrast",
+      "left": {
+        "sourceId": "comment-7",
+        "quote": "The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\n"
+      },
+      "right": {
+        "sourceId": "section-1",
+        "quote": "rule [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) should be removed from the recommended configuration."
+      }
+    },
+    {
+      "kind": "condition",
+      "left": {
+        "sourceId": "comment-8",
+        "quote": "should be always automatically disabled in react 19+. "
+      },
+      "right": {
+        "sourceId": "comment-8",
+        "quote": "in react 19+. "
+      }
+    },
+    {
+      "kind": "qualification",
+      "left": {
+        "sourceId": "comment-8",
+        "quote": "If I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config."
+      },
+      "right": {
+        "sourceId": "comment-8",
+        "quote": "semver major, "
+      }
+    }
+  ],
+  "findings": [
+    "요청 전에는 passages만 있었고이번에는작성자9명/인용4개가보존됐다. 데이터누락수정과품질개선은구별한다.",
+    "이번12관계구조통과/1HTTP200. B410동일인용contrast오류는이번출력에없지만comment7의추천설정반대와본문의추천설정제거제안을contrast로묶었다. 같은방향의입장이므로정확한대립근거가아니다.",
+    "comment8 semver 조건과두대안은한쪽인용에들어왔으나조건구절은If I ever do a를제외한semver major만잘랐다.이전버전opt-out/현재설정비추천등관계누락은지속된다.",
+    "문맥보존수정은연구코드에유지하되관계표를후속생성안내로채택하지않았다."
+  ],
+  "limitations": [
+    "단회호출로개선인과효과를단정하지않는다.",
+    "원문인용존재는관계타당성/내용완전성증명이아니다.",
+    "운영서버/프론트/키/503정책변경없음"
+  ],
+  "next": "기존 관계쌍 또는 입장쌍 검토에서 같은 방향을 contrast로 분류하는 오류를 검출할 수 있는지 확인한다. 범위 표시는 원문의 조건·부정을 잘라내지 않도록 별도 평가가 필요하다."
+}

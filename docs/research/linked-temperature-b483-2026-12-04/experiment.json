@@ -1,0 +1,13 @@
+{
+  "experiment": "B483",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "result": "Actual linked completion gives three section-10 temperature hints; manual three-unit corrections give zero temperature hints. All23sourceIDs linked.",
+  "controlOrigin": "manual unit replacement, not model repair; other wording defects remain",
+  "tests": "77 Python tests passed",
+  "scope": "Diagnostics only on paragraphs citing each source; unrelated paragraphs cannot mask missing units. Titles and role/entity binding remain unverified.",
+  "integrity": {
+    "caseSha256": "2492b0d75f849e3836ed7752e52a411e7357a775841163a61dcda6206e6f8b44"
+  },
+  "next": "If useful, pass bounded source-linked unit hints to existing research repair path and verify that only supported corrections occur. No production rejection gate or automatic unit replacement justified yet."
+}

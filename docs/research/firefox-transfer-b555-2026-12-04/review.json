@@ -1,0 +1,51 @@
+{
+  "reviewer": "assistant manual source comparison",
+  "origin": "previously collected real Mozilla blog; not unseen holdout",
+  "preserved": [
+    "기기내번역은 iOS, 새아이콘선택은Android/기존iOS출시구분",
+    "언어모델다운로드후오프라인",
+    "전체페이지일괄이아닌읽을부분번역",
+    "번역콘텐츠비전송/미기록주장이Perplexity에잘못귀속되지않음",
+    "Perplexity출처있는답변및선택적사용"
+  ],
+  "issues": [
+    {
+      "sourceIds": [
+        "section-3",
+        "section-13"
+      ],
+      "kind": "readability",
+      "detail": "번역기능11원문을긴한문단으로연결. 기능/언어출시/개인정보/성능/사용법을나누지않음"
+    },
+    {
+      "sourceIds": [
+        "section-20"
+      ],
+      "kind": "omission",
+      "detail": "Perplexity 도입이 지난 릴리스였다는 시점을 누락"
+    },
+    {
+      "sourceIds": [
+        "section-21"
+      ],
+      "kind": "scope",
+      "detail": "when or whether를 언제 어떻게로 옮겨 사용하지 않을 선택을 명시하지 않음. 앞의 선택적 도구 표현은 유지"
+    },
+    {
+      "sourceIds": [
+        "section-23",
+        "section-26"
+      ],
+      "kind": "author_voice",
+      "detail": "가치를훼손하지않는다/사용을기대한다는저자평가가해설자목소리로옮겨짐. 외부검증된사실로인증하지않았으나서술귀속불명확"
+    }
+  ],
+  "paragraphLengths": [
+    203,
+    548,
+    444,
+    286,
+    224
+  ],
+  "decision": "not ready for production; retain conditional-fidelity gains; add author-evaluation attribution and topic paragraphs to acceptance criteria"
+}

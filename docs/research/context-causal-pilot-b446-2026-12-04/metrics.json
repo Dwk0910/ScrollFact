@@ -1,0 +1,129 @@
+{
+  "scope": "selected_cases_only",
+  "modelQualityClaim": "not_generalizable",
+  "totalCases": 14,
+  "runCounts": {
+    "not_run": 13,
+    "completed": 1
+  },
+  "labelMatches": 1,
+  "falseWarnings": 0,
+  "unreviewedCompleted": 0,
+  "semanticPasses": 1,
+  "rows": [
+    {
+      "id": "03d7b8a8e1",
+      "pair": "denominator",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "07f38c2ab4",
+      "pair": null,
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "29c76f07d7",
+      "pair": "opinion",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "31166eb0ea",
+      "pair": "opinion",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "38a3fe1395",
+      "pair": "causal_strength",
+      "semanticPass": true,
+      "status": "completed",
+      "observation": "internal_mismatch",
+      "labelMatch": true,
+      "falseWarning": false,
+      "manualReview": "passed"
+    },
+    {
+      "id": "3f2742c8c3",
+      "pair": "speaker",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "6d84e2823f",
+      "pair": "denominator",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "94d71b98d9",
+      "pair": "causal_strength",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "a0c4df4ab6",
+      "pair": "time",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "cc0684f778",
+      "pair": "condition",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "d41ae03b28",
+      "pair": null,
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "da6daff4a0",
+      "pair": "time",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "e59b3acc48",
+      "pair": "condition",
+      "semanticPass": false,
+      "status": "not_run"
+    },
+    {
+      "id": "eb7a0417c7",
+      "pair": "speaker",
+      "semanticPass": false,
+      "status": "not_run"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "causal_strength",
+      "bothSemanticPass": false
+    },
+    {
+      "pair": "condition",
+      "bothSemanticPass": false
+    },
+    {
+      "pair": "denominator",
+      "bothSemanticPass": false
+    },
+    {
+      "pair": "opinion",
+      "bothSemanticPass": false
+    },
+    {
+      "pair": "speaker",
+      "bothSemanticPass": false
+    },
+    {
+      "pair": "time",
+      "bothSemanticPass": false
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "experiments": [
+    "B418",
+    "B419"
+  ],
+  "design": "동일 B417 부분복구 초안; 수동 진단을 제공한 제한 편집. B418 복합 질문3개, B419 마지막 복합 질문을4개로 분리. 자동 오류 탐지 실험 아님. 각1회로 반복 편차 통제 안 됨.",
+  "findings": {
+    "B418": "발언자 오류와 구현 예정 과장 수정, React15+ AND nonTS 제안 복원. 이전 버전 조건/현재설정 비추천/semver 가정성은 여전히 불완전. 수정 연결부 zettca는, 어색함.",
+    "B419": "경험·AND 조건·발언자·이전버전 조건·비추천 입장 복원. 그러나 관리 이전부터 존재했기에라는 인과관계를 새로 발명. 확정 계획 아님을 덧붙였지만 If I ever 조건과 후속결정 강도를 정확히 보존하지 못함.",
+    "decision": "운영 미채택. 진단을 세분해도 의미 충실도 보장 안 됨. 모델 비교 및 원인 없는 인과 추가 회귀 필요."
+  },
+  "preservation": {
+    "418": {
+      "unit1Exact": true,
+      "unit2Paragraph2Exact": true
+    },
+    "419": {
+      "unit1Exact": true,
+      "unit2Paragraph2Exact": true
+    }
+  },
+  "tasks": [
+    {
+      "label": "r2-b418-repair",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "5b4aca718ab65946e5c16bf9d8f8a4502af5046056bcde8ca089b736acc1a687",
+      "promptSha256": "23b856d0f1a86a260bd38a087b006235d8293f8a677dff28094a1ea1e33ae91a",
+      "requestSha256": "e4e9dd1cb353f3190ff524dc597d2f71708a1a7bc8efb9fdc81c123f043ff08c",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357875543",
+      "finishedAt": "1796357889978",
+      "elapsedMs": "14435",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b419-repair",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "2881beb4880092564c7c32bc66b60e04549da6a2fb04383c943f5acc5660ac9d",
+      "promptSha256": "23b856d0f1a86a260bd38a087b006235d8293f8a677dff28094a1ea1e33ae91a",
+      "requestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357922102",
+      "finishedAt": "1796357945603",
+      "elapsedMs": "23501",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b418-repair",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13809",
+      "inputTokens": "3335",
+      "outputTokens": "555",
+      "thinkingTokens": "5538",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b419-repair",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "23053",
+      "inputTokens": "3974",
+      "outputTokens": "1107",
+      "thinkingTokens": "9175",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

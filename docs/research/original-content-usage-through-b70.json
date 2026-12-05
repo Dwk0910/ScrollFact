@@ -1,0 +1,25 @@
+{
+  "scope": "R2 B01-B70 연구 호출 기록; 내용 정확도 인증 아님",
+  "tasks": 249,
+  "httpCalls": 268,
+  "statuses": {
+    "validated": 16,
+    "reader_validated": 2,
+    "narrative_validated": 50,
+    "comment_positions_validated": 53,
+    "failed": 31,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 29,
+    "position_groups_validated": 14,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 12,
+    "qa_plan_validated": 4
+  },
+  "credentials": {
+    "existing": 130,
+    "research-2": 119
+  }
+}

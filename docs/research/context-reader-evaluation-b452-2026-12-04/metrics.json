@@ -1,0 +1,44 @@
+{
+  "scope": "selected_cases_only",
+  "modelQualityClaim": "not_generalizable",
+  "totalCases": 2,
+  "runCounts": {
+    "completed": 1,
+    "not_run": 1
+  },
+  "labelMatches": 1,
+  "falseWarnings": 0,
+  "unreviewedCompleted": 0,
+  "semanticPasses": 1,
+  "readerGuidancePasses": 0,
+  "readerUnreviewedCompleted": 0,
+  "rows": [
+    {
+      "id": "normal",
+      "pair": "causal",
+      "semanticPass": true,
+      "readerGuidancePass": false,
+      "readerReview": "failed",
+      "status": "completed",
+      "observation": "no_internal_mismatch",
+      "labelMatch": true,
+      "falseWarning": false,
+      "manualReview": "passed"
+    },
+    {
+      "id": "risk",
+      "pair": "causal",
+      "semanticPass": false,
+      "readerGuidancePass": false,
+      "readerReview": "not_reviewed",
+      "status": "not_run"
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "causal",
+      "bothSemanticPass": false,
+      "bothReaderGuidancePass": false
+    }
+  ]
+}

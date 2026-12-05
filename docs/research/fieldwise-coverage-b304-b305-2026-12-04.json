@@ -1,0 +1,993 @@
+{
+  "scope": "fieldwise_reverse_coverage",
+  "reviewer": "assistant_manual",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b304-base",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "",
+        "contract": "source-support",
+        "caseSha256": "4e2825658c9d978af9b554e5e41efe0648049b13dae5d59520be2aeded19e6a0",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "06cd786f26d41176368ba6a220fc22fbdab4025c1a02e5e578744f145223edd0",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "provider_failed",
+        "reason": "",
+        "location": "",
+        "errorType": "ApiFailure",
+        "providerStatus": "INVALID_ARGUMENT",
+        "startedAt": "1796336696310",
+        "finishedAt": "1796336698075",
+        "elapsedMs": "1765",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "2",
+        "sourceCharacters": "689",
+        "providerHttp": "400",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b304-base",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "400",
+          "elapsedMs": "1071",
+          "inputTokens": "",
+          "outputTokens": "",
+          "thinkingTokens": "",
+          "classification": "provider_failed"
+        }
+      ]
+    },
+    {
+      "task": {
+        "label": "r2-b304-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "",
+        "contract": "source-support",
+        "caseSha256": "c2535751d6cf714fc364ed3df1def7380b2f8f27b9bde033445d5abd1f7e16dc",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "b95b99fa0ed6d5380c77eacf88103f2e46977dfa17fbf5d1a56ac67ff0d3e0d6",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "provider_failed",
+        "reason": "",
+        "location": "",
+        "errorType": "ApiFailure",
+        "providerStatus": "INVALID_ARGUMENT",
+        "startedAt": "1796336714118",
+        "finishedAt": "1796336715909",
+        "elapsedMs": "1791",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "667",
+        "providerHttp": "400",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b304-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "400",
+          "elapsedMs": "1734",
+          "inputTokens": "",
+          "outputTokens": "",
+          "thinkingTokens": "",
+          "classification": "provider_failed"
+        }
+      ]
+    },
+    {
+      "task": {
+        "label": "r2-b305-base-discussion-22",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "824ed23674e075b12238117667dd86708948716b7999c06ac8fb6d2b81954223",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "43e99eaff064e96eb84de8a71d5d63d4c615236112f16498e755f8379961b784",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336768125",
+        "finishedAt": "1796336783916",
+        "elapsedMs": "15791",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "387",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-base-discussion-22",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "15225",
+          "inputTokens": "3571",
+          "outputTokens": "1401",
+          "thinkingTokens": "2984",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/frame1/action": {
+          "reason": "원문에 Methane이 런타임 경고와 컴파일러 경고에 대해 질문했다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/0": {
+          "reason": "원문에 C API의 지원 중단 상황에 대한 질문임이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/1": {
+          "reason": "원문에 DeprecationWarning과 같은 런타임 경고가 필수인지에 대한 질문이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/2": {
+          "reason": "원문에 컴파일러 경고만으로 충분한지에 대한 질문이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/target": {
+          "reason": "원문에 C API 폐기 정책과 관련된 논의임을 확인할 수 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/action": {
+          "reason": "원문에 PyLong_FromUnicode 사례를 통해 문서상 폐기 및 컴파일러 경고 추가 사례를 보고한 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/0": {
+          "reason": "원문에 PyLong_FromUnicode 사례가 구체적으로 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/1": {
+          "reason": "원문에 Python 3.3에서 문서상 지원이 중단되었다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/2": {
+          "reason": "원문에 Python 3.7에서 컴파일러 경고가 추가되었다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/target": {
+          "reason": "원문에 해당 사례의 대상으로 PyLong_FromUnicode가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/action": {
+          "reason": "원문에 폐기 정책을 바탕으로 삭제 시점에 대한 논의를 시작했다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/qualifiers/0": {
+          "reason": "원문에 Python 3.10에서 삭제할 수 있을지 논의했다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/qualifiers/1": {
+          "reason": "원문에 최소 두 번의 릴리스를 기다려야 할지 논의했다는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/target": {
+          "reason": "원문에 폐기 절차 및 시점에 대한 논의가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/action": {
+          "reason": "원문에 Methane이 런타임 경고 발생은 선택 사항이어야 한다고 주장했다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/qualifiers/0": {
+          "reason": "원문에 C API에서의 선택적 경고 발생을 주장함이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/target": {
+          "reason": "원문에 DeprecationWarning(런타임 경고)에 대한 주장임이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5/action": {
+          "reason": "원문에는 삭제 시점에 대한 질문과 논의가 있을 뿐, '안전할 경우 즉시 삭제 또는 1개 릴리스 후 삭제'라는 구체적인 제안은 명시되어 있지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-22/frame5/qualifiers/0": {
+          "reason": "원문에 '안전하다고 판단될 시'라는 조건은 명시되어 있지 않습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-22/frame5/target": {
+          "reason": "원문의 논의 대상이 C API임은 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "2f891bdbc76d4e0728faeb1ca7ae75808331a6a3bf76b41394d1d429cb4dab82"
+    },
+    {
+      "task": {
+        "label": "r2-b305-base-discussion-23",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "c6c1fb1dbd618b909251c7b190ef2785f8b1803e9473d3e9ff1c2c7cdb720be6",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "5740715dc769c5bef70ab4da9fdd588480c85c63abc56e58b96c83740ef52825",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336799938",
+        "finishedAt": "1796336805055",
+        "elapsedMs": "5117",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "387",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-base-discussion-23",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5055",
+          "inputTokens": "1920",
+          "outputTokens": "641",
+          "thinkingTokens": "525",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-23/frame1/action": {
+          "reason": "원문에 컴파일러 경고가 가능하다면 충분하다는 의견이 제시되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame1/qualifiers/0": {
+          "reason": "원문에 C API의 지원 중단 시 런타임 경고 혹은 컴파일러 경고 방식에 대한 논의가 포함됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame1/target": {
+          "reason": "원문에 컴파일러 경고만으로 충분한지에 대한 논의 대상이 명시됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/action": {
+          "reason": "원문에 컴파일러 경고가 가능하다면 충분하다는 Brettcannon의 동의 의견이 존재함.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/qualifiers/0": {
+          "reason": "원문에 컴파일러 경고가 가능하다는 조건이 제시됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/target": {
+          "reason": "원문에 Methane이 제기한 C API 지원 중단 방식에 관한 제안이 명시되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3/action": {
+          "reason": "원문에 컴파일러 경고를 사용할 수 없는 경우라면 런타임 경고를 건너뛰어서는 안 된다고 명시됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3/qualifiers/0": {
+          "reason": "원문에 컴파일러 경고를 사용할 수 없는 경우라는 조건이 언급됨.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3/target": {
+          "reason": "원문에 런타임 경고를 건너뛰어서는 안 된다는 내용이 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "ee569c89bed5729d54cf79c2fac260bb3f8be3b95eeb8089fafb1c78064adb33"
+    },
+    {
+      "task": {
+        "label": "r2-b305-base-discussion-25",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "28d9573f574016770979b8ebd043a2d5d9ad6f68568e219e1734951be625c9fa",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "480b861917033d2c4bdfeff4b4d5796a9616d2b37e6fd7354fed705f240b368f",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336821080",
+        "finishedAt": "1796336827898",
+        "elapsedMs": "6818",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "302",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-base-discussion-25",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6752",
+          "inputTokens": "2581",
+          "outputTokens": "983",
+          "thinkingTokens": "1478",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고가 '최선의 노력(best effort)' 수준이어야 한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고가 '엄격한 요구사항이 아닌' 것이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문에서 런타임 경고에 대해 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 임의의 코드 실행과 하위 호환성 문제를 일으킬 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 경고 필터 등 '임의의 코드가 실행되는 과정에서' 문제가 발생할 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 '하위 호환성 문제'를 일으킬 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 '다중 스레드 애플리케이션의 세그폴트' 위험이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에 'C API에서 경고를 발생시키는 것은' 어렵다고 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 '런타임 경고를 우선하되'라고 명시되어 있어 우선적인 선택임을 뒷받침합니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 'Py_DEPRECATED 매크로를 사용할 수 없는 상황에서는'이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에서 런타임 경고에 대해 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 '문서나 주석을 통한 지원 중단 방식도 허용되어야 한다고' 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문에 '그것이 안전하지 않다면'이라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에서 지원 중단(폐기) 방식에 대해 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "bf85d056a260c537a40cadbad9158f85a784da1ab2f54eddfb50603ac77d502a"
+    },
+    {
+      "task": {
+        "label": "r2-b305-guided-discussion-22",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "069144ff65112331bc63653d5667baabbe14bbd8383ee3f4505dcc4b8e2637ed",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "6953b03c112f7e6883964b994d9845f67e111eb404d144692fe33438f763bfb9",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336843914",
+        "finishedAt": "1796336851346",
+        "elapsedMs": "7432",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "280",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-guided-discussion-22",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7377",
+          "inputTokens": "3525",
+          "outputTokens": "1356",
+          "thinkingTokens": "1315",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/frame1/action": {
+          "reason": "원문에 런타임 경고와 컴파일러 경고의 필요성에 대해 질문하는 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/0": {
+          "reason": "원문에서 C API를 대상으로 폐기 관련 논의를 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/1": {
+          "reason": "원문에 DeprecationWarning이 필요한지 묻는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/qualifiers/2": {
+          "reason": "원문에 컴파일러 경고만으로 충분한지 묻는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame1/target": {
+          "reason": "원문에서 C API 폐기 정책에 대해 질문하고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/action": {
+          "reason": "원문에 PyLong_FromUnicode 사례를 통해 문서상 폐기와 컴파일러 경고 추가 사례를 보고하는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/0": {
+          "reason": "원문에 PyLong_FromUnicode 사례가 언급됩니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/1": {
+          "reason": "원문에 파이썬 3.3부터 문서상 폐기되었다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/qualifiers/2": {
+          "reason": "원문에 파이썬 3.7부터 컴파일러 경고가 추가되었다는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2/target": {
+          "reason": "원문에서 PyLong_FromUnicode를 사례로 들고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/action": {
+          "reason": "원문에 폐기 절차 및 시점에 대해 의문을 제기하는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/qualifiers/0": {
+          "reason": "원문에 파이썬 3.10에서 즉시 삭제 가능 여부를 묻는 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3/qualifiers/1": {
+          "reason": "원문은 런타임 경고 유지 기간에 대해 의문을 제기하지만, '최소 2개 릴리스 대기'라는 구체적 조건은 명시되지 않았습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-22/frame3/target": {
+          "reason": "원문에서 폐기 절차에 대한 의문을 제기합니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/action": {
+          "reason": "원문에 C API에서 런타임 경고는 선택적이어야 한다고 주장하는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/qualifiers/0": {
+          "reason": "원문에 C API 대상임을 명시하고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4/target": {
+          "reason": "원문에서 DeprecationWarning에 대해 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5/action": {
+          "reason": "원문에 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안하는 내용이 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5/qualifiers/0": {
+          "reason": "원문에 안전하다고 판단될 시라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5/target": {
+          "reason": "원문에서 C API 삭제에 대해 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "a6ae3a3a5fb48722809a6c7333d39988fbb753660de2b3f83a716f050d523b7c"
+    },
+    {
+      "task": {
+        "label": "r2-b305-guided-discussion-23",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "8f466ca61b994d41aa1279f5320bdce8598b0cf459118e8c6939117c447e7fcd",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "518e155782891af26ed639328c1245b823e3a62a9f9ab246949aaaf61b1ec726",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336867365",
+        "finishedAt": "1796336873713",
+        "elapsedMs": "6348",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "128",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-guided-discussion-23",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6272",
+          "inputTokens": "1796",
+          "outputTokens": "620",
+          "thinkingTokens": "1639",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-23/frame1/action": {
+          "reason": "원문에 C API 폐기 시 컴파일러 경고가 발생한다면 그것만으로 충분한 고지가 된다는 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame1/qualifiers/0": {
+          "reason": "원문에 C API 폐기 상황임을 명시하고 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame1/target": {
+          "reason": "원문에 컴파일러 경고가 충분한 폐기 고지 수단으로 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/action": {
+          "reason": "원문에 컴파일러 경고가 발생한다면 충분하다는 점에 동의한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/qualifiers/0": {
+          "reason": "원문에 컴파일러 경고가 발생한다는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2/target": {
+          "reason": "원문에 methane의 제안이라는 언급은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-23/frame3/action": {
+          "reason": "원문에 컴파일러 경고를 사용할 수 없는 경우 런타임 경고를 생략해서는 안 된다는 입장이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3/qualifiers/0": {
+          "reason": "원문에 컴파일러 경고를 사용할 수 없는 상황이라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3/target": {
+          "reason": "원문에 런타임 경고를 생략해서는 안 된다는 언급이 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "c8666b7301a35c13d05a8240b8af58299f9a7dc914c2f0b98df244018dec4d17"
+    },
+    {
+      "task": {
+        "label": "r2-b305-guided-discussion-25",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "a20e5338a03212b959a10f670ed9313be9f5262dc17da4f0a927831da2aba425",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "1fa1e90aebfb2554da5882fc0b15c8350e92d66ff7e9d4a9e0a3566aa9350424",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336889734",
+        "finishedAt": "1796336895957",
+        "elapsedMs": "6223",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "259",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b305-guided-discussion-25",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6151",
+          "inputTokens": "2571",
+          "outputTokens": "1005",
+          "thinkingTokens": "1410",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-25/frame1/action": {
+          "reason": "원문에 런타임 경고 정책이 베스트 에포트 방식으로 해석된다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/qualifiers/0": {
+          "reason": "원문에 런타임 경고 정책이 엄격한 요구사항이 아니라고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1/target": {
+          "reason": "원문에서 런타임 경고 정책에 대한 평가 내용을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/action": {
+          "reason": "원문에 C API 경고 발생 시 임의 코드 실행, 역호환성 문제, 세그폴트 위험이 초래될 수 있다는 지적이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/0": {
+          "reason": "원문에 경고 발생 시 임의의 코드가 실행될 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/1": {
+          "reason": "원문에 경고 발생 시 역호환성 문제가 발생할 수 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/qualifiers/2": {
+          "reason": "원문에 경고 발생 시 멀티스레드 환경에서 세그폴트 위험이 있다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2/target": {
+          "reason": "원문에 C API에서 런타임 경고를 발생시키는 상황에 대한 설명이 기술되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/action": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용 불가 시 런타임 경고가 강력히 선호된다고 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/qualifiers/0": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용이 불가능한 경우라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3/target": {
+          "reason": "원문에 런타임 경고 사용 선호에 대한 대상이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/action": {
+          "reason": "원문에 안전하지 않은 경우 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장하는 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/qualifiers/0": {
+          "reason": "원문에 안전하지 않다고 판단되는 상황이라는 조건이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4/target": {
+          "reason": "원문에 폐기 방식을 허용해야 한다는 주장이 기술되어 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "c4822e967b6def8e85b6b08cfa244f138c918e448bcbe544e76b8e8d1686c954"
+    }
+  ],
+  "findings": [
+    "B304 양쪽43항목은HTTP400 INVALID_ARGUMENT로 거절되어 품질평가불가. 상세원인은 기록에 없어 스키마원인 확정불가.",
+    "B305 동일항목을 원문별20/9/14개로 분할하여6요청모두통과. 모든86항목/소유해설본문 동일성 확인.",
+    "기본 frame5/action과qualifier에서 안전시 즉시/한릴리스선택 및 안전조건 누락탐지.",
+    "보조 frame3/qualifiers/1에서 최소두릴리스 누락탐지.",
+    "보조 discussion23 frame2/target은 연결문단에 methane명시없음으로not_stated. 문서전체 앞문단의 methane맥락까지 부정하는 판정은 아니며 자동오류전파불가.",
+    "이전 unknown 충돌을 action/target/qualifier 검사에서 반복하지 않음. actor/attribution 보존검사를 해결한 것은 아님."
+  ],
+  "limitations": [
+    "동일토론단회/새holdout아님",
+    "프레임에서 이미 누락된 조건/발언자는 탐지할수없음",
+    "관계전체의 결합 의미 보존은 별도",
+    "추가호출및스키마크기비용",
+    "운영미채택; 자동수정안함"
+  ]
+}

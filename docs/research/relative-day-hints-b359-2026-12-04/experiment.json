@@ -1,0 +1,28 @@
+{
+  "experiment": "B359",
+  "apiCalls": 0,
+  "change": "NarrativeLiteralAudit now emits relative_day_surface hints for absent next/previous/same day and relative endpoint expressions, using source-linked paragraphs only. Whitespace/Markdown emphasis/code formatting normalized.",
+  "validation": {
+    "tests": 382,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 374,
+    "buildSuccessful": true
+  },
+  "tests": [
+    "missing next-day clue is recorded",
+    "same literal in another source paragraph cannot satisfy it",
+    "Markdown and spacing preserve equality",
+    "equivalent paraphrase still may trigger clue, not reject",
+    "reversed event ownership with unchanged literal remains undetected"
+  ],
+  "runtime": "GeminiNarrativeReader observer literal-review only; no result blocking, automatic correction, UI highlight or additional AI call. Existing NarrativeEditResearch receives hints only when literalAuditReview enabled.",
+  "limitations": [
+    "same output paragraph can combine multiple sources; evidence scope remains broad inside that paragraph",
+    "relative-day surface detection is not date resolution or event relation reasoning",
+    "Korean surface patterns only, not universal multilingual coverage",
+    "missing cue may be faithful paraphrase; do not count hints as proven errors"
+  ],
+  "decision": "Keep diagnostic improvement; semantic quality goal remains incomplete. Server not restarted."
+}

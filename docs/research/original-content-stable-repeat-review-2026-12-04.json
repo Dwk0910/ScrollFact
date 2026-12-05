@@ -1,0 +1,46 @@
+{
+  "batch": "B248",
+  "actualRequestBytesEqual": true,
+  "requestSha256": "d98c1ac11d807db4c1b4ddd8946bcfcbfa2ab14f47c85b66888847275bf98d0d",
+  "attempts": [
+    {
+      "label": "r2-b248-repeat-1",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "24089",
+      "inputTokens": "3036",
+      "outputTokens": "2263",
+      "thinkingTokens": "7352",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b248-repeat-2",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "25906",
+      "inputTokens": "3036",
+      "outputTokens": "2301",
+      "thinkingTokens": "7149",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "observations": {
+    "repeat1": [
+      "best-effort명시이유연결",
+      "3.3/3.7이력및3.10/최소두릴리스질문축소",
+      "매크로불가권장/위험시문서대안분리; 문서대안에only-if추가없음"
+    ],
+    "repeat2": [
+      "best-effort명시이유연결",
+      "3.3/3.7이력보존,3.10/최소두릴리스질문누락",
+      "문서대안qualification에안전하지않은경우에한해추가"
+    ]
+  },
+  "decision": "같은바이트입력에서도조건강도/내용보존변동. 기본coverage의품질완성또는안정성입증실패. 운영승격없음.",
+  "next": "이세부후보반복은중단하고검증자료를고정한다. 남은전체본문해설범위에서실사용사례를재평가해내용누락/서사/출처구간보존을함께확인.",
+  "limits": "동일샘플2회; 일반성공률/온도효과/모델순위추정불가."
+}

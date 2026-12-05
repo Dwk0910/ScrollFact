@@ -1,0 +1,27 @@
+{
+  "edits": [
+    {
+      "issue": "섭씨 단위를 원문의 화씨 단위에 맞춰 수정",
+      "newText": "태양 근처에서 탐사선은 화씨 100만도를 넘는 상층 대기 코로나의 극심한 열로부터 보호하기 위해 탄소 폼 방패를 사용해요.",
+      "paragraphId": "reading-unit-3-paragraph-1",
+      "sourceId": "section-10",
+      "sourceQuote": "Close to the Sun, the spacecraft relies on a carbon foam shield to protect it from the extreme heat in the upper solar atmosphere called the corona, which can exceed 1 million degrees Fahrenheit.",
+      "targetId": "reading-unit-3-paragraph-1:sentence-5"
+    },
+    {
+      "issue": "화씨 단위 누락 수정",
+      "newText": "이 방패는 철을 녹일 수 있는 화씨 2,600도까지 견디도록 설계되어 뒤쪽 기기들을 상온으로 유지하며, 뜨겁지만 저밀도인 코로나 안에서는 화씨 1,800도까지 온도가 오를 것으로 예상돼요.",
+      "paragraphId": "reading-unit-3-paragraph-1",
+      "sourceId": "section-10",
+      "sourceQuote": "The shield was designed to reach temperatures of 2,600 degrees Fahrenheit — hot enough to melt steel — while keeping the instruments behind it shaded at a comfortable room temperature. In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+      "targetId": "reading-unit-3-paragraph-1:sentence-6"
+    }
+  ],
+  "hintReviews": {
+    "temperature-unit-review": {
+      "draftQuote": "섭씨 100만도, 2,600도, 1,800도",
+      "reason": "원문 근거에 맞춰 섭씨 표기를 화씨로 바로잡고 누락된 화씨 단위를 보완함",
+      "status": "repaired"
+    }
+  }
+}

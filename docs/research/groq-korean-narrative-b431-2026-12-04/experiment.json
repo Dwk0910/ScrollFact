@@ -1,0 +1,159 @@
+{
+  "experiment": "B431",
+  "tasks": [
+    {
+      "label": "groq-b431-archive",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "7a896739d07f89dfc51f9aa53e7d90f54da5014673b2e5f45c69468240d52541",
+      "capturedRequestSha256": "e17b05b90e051307a4f45f8ec092266460ab1edd4e4873f0614c21110166e347",
+      "requestSha256": "73901dc2b832308af319fe5df6458b799fcadc79d6ac0c8e0605ecaa56cd2c81",
+      "startedAt": 1796361075484,
+      "status": "structurally_validated",
+      "reasoningFormat": "provider_default",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "4587",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "25.597s"
+          },
+          "providerUsage": {
+            "completion_tokens": 1515,
+            "total_tokens": 4515,
+            "prompt_tokens": 3000,
+            "reasoning_tokens": 861
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 3840
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796361079356,
+      "elapsedMs": 3872
+    },
+    {
+      "label": "groq-b431-naver",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "28d16932c3a3ee691c843f9431679ce04060a6f94ad59547bd701214d9faf460",
+      "capturedRequestSha256": "1c8347000096487b9a2cc52d5056e5b2e7f2dff8953ea7d4ed8b2bf476671b6e",
+      "requestSha256": "a2b01957317d2b4bfd3c904823a191fa6083e78e7049d939249fb2e149dd0526",
+      "startedAt": 1796361079377,
+      "status": "structurally_validated",
+      "reasoningFormat": "provider_default",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "998",
+            "x-ratelimit-remaining-tokens": "130",
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "59.025s"
+          },
+          "providerUsage": {
+            "completion_tokens": 3110,
+            "total_tokens": 6511,
+            "prompt_tokens": 3401,
+            "reasoning_tokens": 2113
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 6897
+        }
+      ],
+      "resolvedModel": "openai/gpt-oss-120b",
+      "httpCalls": 1,
+      "finishedAt": 1796361086292,
+      "elapsedMs": 6915
+    }
+  ],
+  "requestAudit": {
+    "archive": "Qwen B429 대비 model 필드만 변경",
+    "naver": "Qwen B429 대비 model 필드만 변경"
+  },
+  "manualReview": {
+    "archive": {
+      "preserved": [
+        "미확정계획",
+        "의무반대와자발적작성허용구분",
+        "검수AND동의필요조건과전부공개할의무없음",
+        "스크린샷선택성/연락처비공개",
+        "오류신고없음이무오류증거아님"
+      ],
+      "errors": [
+        {
+          "source": "section-3",
+          "sourceText": "민수는 자료 열람 시 본인 확인이 필요한 경우가 있다는 데는 동의했다. 다만 본인 확인 정보를 공개 프로필로 게시하는 것은 별개라고 설명했다.",
+          "outputText": "반면 직원 지연은 문의 내역을 연결하기 쉬워진다는 이유로 실명 프로필 의무화에 찬성했지만, 본인 확인이 필요한 경우와는 별개라고 설명했어요.",
+          "type": "발언자오귀속및일부동의누락"
+        },
+        {
+          "source": "section-2",
+          "sourceText": "가족 기록을 찾는 과정이 공개될 수 있다는 점",
+          "outputText": "가족 기록이 공개될 수 있다는 점",
+          "type": "우려대상변경"
+        }
+      ]
+    },
+    "naver": {
+      "preserved": [
+        "순매수금액",
+        "종목별금액",
+        "82.3%",
+        "3개월한도완화기간",
+        "인용발언자"
+      ],
+      "errors": [
+        {
+          "source": "section-4/section-8",
+          "sourceText": "올해 들어 이날까지 / 지난 2024년부터 밸류업 정책",
+          "outputText": "2024년 현재까지 사상 최대 규모",
+          "type": "정책시작연도를집계연도로잘못이동;publishedAt빈값"
+        },
+        {
+          "source": "section-11",
+          "sourceText": "연고점을 기록한 다음 날인 6월 23일",
+          "outputText": "6월23일(연고점 직전)",
+          "type": "시간관계반전"
+        },
+        {
+          "source": "section-4",
+          "sourceText": "2일 한국거래소에 따르면",
+          "outputText": "한국거래소가 2일 발표한 바에 따르면",
+          "type": "취재집계기준일을발표일로단정"
+        },
+        {
+          "source": "section-1..3",
+          "type": "첫단위가단위밖section4수치를가져와요약반복;기존연결ID만으로실제문장근거범위증명불가"
+        }
+      ]
+    }
+  },
+  "decision": "두작업HTTP200/구조통과이지만한국어에서도발언자·대상·시간관계오류발생. 운영모델전환미채택. 3.9초/6.9초속도와의미품질은분리.",
+  "limitations": [
+    "원문2개각1회",
+    "합성1/실제기사1이며전체일반화금지",
+    "Qwen은응답없어의미점수상호비교불가",
+    "금액보존은외부검증아님;1단계not_requested유지"
+  ],
+  "next": "실제오류를고정평가에추가하고발언자·시간역할을동시에보존하는생성/검토경로평가. ID범위와문장내용근거범위를별개검사해야함."
+}

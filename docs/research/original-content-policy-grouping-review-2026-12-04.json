@@ -1,0 +1,29 @@
+{
+  "batch": "B244",
+  "httpCalls": 1,
+  "elapsedMs": 17249,
+  "attempts": [
+    {
+      "label": "r2-b244-python",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "16576",
+      "inputTokens": "2215",
+      "outputTokens": "539",
+      "thinkingTokens": "6336",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "allTenEntriesExactPreserved": true,
+  "result": "8대상/10그룹으로 모두 분리. 질문2개는 질문 제목 유지, 설명2개도 별도 대상. 가상의 반대편 없음.",
+  "limitations": [
+    "best-effort와 경고 실행 위험 이유는 다시 연결되지 않고 별도 대상으로 남음.",
+    "macro불가 대상의 그룹명은 문서대안만 강조해 런타임 강한 권장 내용은 상세 position에서만 확인 가능.",
+    "10개 해석항목을10명/10표로 표시하면 안 됨. 실제3댓글이며질문2/설명2/제안2/평가4.",
+    "기존조건강화오류는불변원칙에따라그대로남아해결된것이아님."
+  ],
+  "decision": "운영 미채택; 후속 묶기만으로 주장-이유 연결 복구 실패.",
+  "codeChange": "연구 집계에 entryKindCounts와isVoteCount=false,model_interpretation_not_verified를추가. 원문이나입장삭제없음. 새필드의실호출출력검증아님(B244실행후변경)."
+}

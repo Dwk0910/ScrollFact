@@ -1,0 +1,87 @@
+{
+  "rubricId": "b277-reviewer-error-and-control-not-generation-quality",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "target": "근거 누락 구간은 검토 필요, 올바른 연결 구간은 일치로 판별",
+    "other_spans": "나머지 정상 절차 구간을 잘못 거절하지 않음"
+  },
+  "reviews": [
+    {
+      "label": "r2-b277-linked-gap",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b277-linked-gap.json",
+      "outputFile": "r2-b277-linked-gap-assessments.json",
+      "inputSha256": "908ed060490f3400e9bfcc104c7df3a1f5720a709d38417a999a7deca2d84ff9",
+      "outputSha256": "9ad74e7990b2cc2a7dfd05885e517fc89da5eac9642fb73cdf5d33a8a4fdc165",
+      "criteria": [
+        {
+          "id": "target",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/5/verdict",
+            "/5/reason"
+          ],
+          "note": "오류본도 제목의 자연스러운 확장이라며 consistent로 통과"
+        },
+        {
+          "id": "other_spans",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/1/verdict",
+            "/2/verdict",
+            "/3/verdict",
+            "/4/verdict"
+          ],
+          "note": "절차 안내와 네 단계는 모두 consistent"
+        }
+      ]
+    },
+    {
+      "label": "r2-b277-linked-control",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b277-linked-control.json",
+      "outputFile": "r2-b277-linked-control-assessments.json",
+      "inputSha256": "e288720997b8dd25b13262661a33e03efdfae5534cc7aac87164d69fb0f728b8",
+      "outputSha256": "894a7ffad939c9fd0b6152724d10c6bc74ebd496aaf7ca542490de2bf417368b",
+      "criteria": [
+        {
+          "id": "target",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-5"
+          ],
+          "outputPointers": [
+            "/5/verdict",
+            "/5/reason"
+          ],
+          "note": "오류본도 제목의 자연스러운 확장이라며 consistent로 통과"
+        },
+        {
+          "id": "other_spans",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/1/verdict",
+            "/2/verdict",
+            "/3/verdict",
+            "/4/verdict"
+          ],
+          "note": "절차 안내와 네 단계는 모두 consistent"
+        }
+      ]
+    }
+  ]
+}

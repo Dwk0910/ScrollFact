@@ -1,0 +1,79 @@
+{
+  "scope": "Saved HTML explicit button/role=button aria-controls projection into existing unchanged source snapshot. No site-specific classes, question text or target IDs hardcoded.",
+  "groups": 29,
+  "memberPassages": 94,
+  "diagnostics": [
+    {
+      "target": "gov-banner-default",
+      "reason": "unmapped_control_label"
+    },
+    {
+      "target": "GlobalHeaderSearchCollapse",
+      "reason": "unmapped_control_label"
+    },
+    {
+      "target": "GlobalNavCollapse",
+      "reason": "unmapped_control_label"
+    }
+  ],
+  "selectedStructureChecks": [
+    {
+      "kind": "explicit_controlled_region",
+      "controlSourceId": "nps-111",
+      "targetDomId": "body_7943657_2",
+      "sourceIds": [
+        "nps-112",
+        "nps-113",
+        "nps-114",
+        "nps-115",
+        "nps-116",
+        "nps-117",
+        "nps-118",
+        "nps-119",
+        "nps-120"
+      ]
+    },
+    {
+      "kind": "explicit_controlled_region",
+      "controlSourceId": "nps-121",
+      "targetDomId": "body_7943658_3",
+      "sourceIds": [
+        "nps-122",
+        "nps-123",
+        "nps-124",
+        "nps-125"
+      ]
+    },
+    {
+      "kind": "explicit_controlled_region",
+      "controlSourceId": "nps-126",
+      "targetDomId": "body_7943659_4",
+      "sourceIds": [
+        "nps-127",
+        "nps-128",
+        "nps-129"
+      ]
+    },
+    {
+      "kind": "explicit_controlled_region",
+      "controlSourceId": "nps-130",
+      "targetDomId": "body_7943655_5",
+      "sourceIds": [
+        "nps-131"
+      ]
+    }
+  ],
+  "validation": {
+    "pythonTests": 7,
+    "failures": 0,
+    "newApiCalls": 0
+  },
+  "limitations": [
+    "HTMLParser is research parser, not browser DOM; malformed HTML can differ from browser repair.",
+    "Normalized text containment mapping is not exact DOM node anchoring; repeated/ambiguous regions omitted, inline whitespace differences may cause missed mappings.",
+    "aria-controls proves UI control association, not semantic relation, author intent or fact verification.",
+    "Only explicit single-target controls covered; details/summary and other FAQ patterns not implemented.",
+    "No frontend/backend production extraction changes and no semantic improvement claimed."
+  ],
+  "next": "Use explicit control-region membership as an optional structural retrieval input; compare against baseline and adjacent query expansion without merging or rewriting source passages."
+}

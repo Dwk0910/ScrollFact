@@ -1,0 +1,243 @@
+{
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1"
+      ],
+      "title": "조건문 주변의 괄호 유지 요청",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "작성자 theseyi는 Prettier 1.10.2 버전에서 `--parser typescript` 설정을 사용할 때 발생하는 동작에 대해 문제를 제기했어요."
+        },
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "입력한 TSX 코드에서는 삼항 연산자의 조건식인 `(valA && valB)`에 괄호가 포함되어 있지만, Prettier가 정돈한 출력 결과에서는 이 괄호가 사라진 채 `valA && valB ? true : false;`로 변경된다고 설명했어요."
+        },
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "작성자는 이처럼 조건문 주변에 있는 괄호가 지워지지 않고 그대로 유지되기를 기대하고 있어요."
+        }
+      ]
+    }
+  ],
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "**Prettier 1.10.2**\r\n[Playground link](https://prettier.io/playground/#N4Igxg9gdgLgprEAuc0DOMAEAzArlMTAXkwAoA3AQwBsBBAGkyuoCEBKJTAIwgmrkpRiAPkzAAOkMwAnODFzShFGrUwAyNUxrtJmPZgD8mGNNxxd+zthpo4AbkkBfEPRAQADjACW6ZKErS0hAA7gAKAQhoyCCU5BBeACYuMRjI1tS2rlzSlGAA1nIAyu65XlAA5sgmZq4JEGBpNnCuZbbSMKE55QC2lI0ZzSAAVmgAHiw5+UWU3XAAMmVw-ZluuDDuawBMy4Ml0m3RMACe7nBoYNJensnul7AA6okwABbIABwADK63ELb3Oe5orcznBpOQlq5ZABHXBeWSdSg9PpIdIrWzdLxVUyDNBlcr8ACKuAg8B2rhglC4jwSL2Qm3JOS81DxAGEIN1etEoNAISBcLYACqUqIopqORxAA)\r\n```sh\r\n--parser typescript\r\n```\r\n\r\n**Input:**\r\n```tsx\r\nconst func = (valA, valB): boolean => {\r\n  return (valA && valB)\r\n    ? true\r\n    : false;\r\n}\r\n```\r\n\r\n**Output:**\r\n```tsx\r\nconst func = (valA, valB): boolean => {\r\n  return valA && valB ? true : false;\r\n};\r\n\r\n```\r\n\r\n**Expected behavior:**\r\nRetain parentheses around conditional",
+      "checks": []
+    },
+    {
+      "id": "comment-1",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake. See https://github.com/prettier/prettier/issues/187 for more discussion of \"unnecessary parentheses\".",
+      "checks": [
+        {
+          "quote": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake.",
+          "status": "opinion",
+          "reason": "괄호 유지가 프로그램 의미를 바꾸지 않더라도 명확성을 위해 추가할 좋은 주장이 있다는 의견이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "See https://github.com/prettier/prettier/issues/187 for more discussion of \"unnecessary parentheses\".",
+          "status": "needs_verification",
+          "reason": "불필요한 괄호에 대한 다른 논의를 참고하도록 안내하는 내용이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-2",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that?\r\n\r\nI'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't.\r\n\r\nI'm :-1: on this.",
+      "checks": [
+        {
+          "quote": "Adding parens around every ternary condition would cause a lot of churn.",
+          "status": "opinion",
+          "reason": "모든 삼항 연산 조건 주변에 괄호를 추가하면 많은 변화(churn)가 발생할 것이라는 주장이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Are we sure we want to do that?",
+          "status": "opinion",
+          "reason": "정말 그렇게 하고 싶은지 묻는 수사적 질문이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "I'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't.",
+          "status": "needs_verification",
+          "reason": "삼항 연산자 조건에 괄호를 사용하는 사람들과 그렇지 않은 사람들 사이에 대략 50대 50으로 나뉜다는 주장이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "I'm :-1: on this.",
+          "status": "opinion",
+          "reason": "이 제안에 대해 반대(thumbs down)한다는 의사표시예요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-3",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that?\r\n\r\nThat's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)?\r\n\r\nA potential downside is that ternaries which would otherwise format like\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return valA && valB_longlonglonglonglonglonglonglonglonglonglong\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\nmight then format like:\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return (valA && valB_longlonglonglonglonglonglonglonglonglonglong)\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\n(including the parens even though the code isn't as confusing without them)",
+      "checks": [
+        {
+          "quote": "> Adding parens around every ternary condition would cause a lot of churn.",
+          "status": "opinion",
+          "reason": "모든 삼항 연산 조건 주변에 괄호를 추가하면 많은 변화가 발생할 것이라는 상대의 의견을 인용하고 있어요.",
+          "evidence": []
+        },
+        {
+          "quote": "Are we sure we want to do that?",
+          "status": "opinion",
+          "reason": "정말 그렇게 하고 싶은지 묻는 상대의 질문을 인용하고 있어요.",
+          "evidence": []
+        },
+        {
+          "quote": "That's a good point.",
+          "status": "opinion",
+          "reason": "상대의 의견이 좋은 지적이라고 동의하는 내용이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "We definitely don't want to add parens to conditions without operators.",
+          "status": "opinion",
+          "reason": "연산자가 없는 조건에는 괄호를 추가하고 싶지 않다는 주장이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?)",
+          "status": "opinion",
+          "reason": "중위 논리 연산자가 혼란을 야기할 가능성이 더 높으므로 이 연산자가 있는 조건에만 괄호를 추가할 수 있다는 제안이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "likely to cause confusion (as opposed to e.g.",
+          "status": "opinion",
+          "reason": "혼란을 야기할 가능성에 대한 부연 설명이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "`valA > valB ?",
+          "status": "needs_verification",
+          "reason": "비교 연산이 포함된 조건의 예시를 언급하고 있어요.",
+          "evidence": []
+        },
+        {
+          "quote": "true : false`)?",
+          "status": "needs_verification",
+          "reason": "비교 연산이 포함된 삼항 연산 조건 예시의 나머지 부분이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "A potential downside is that ternaries which would otherwise format like\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return valA && valB_longlonglonglonglonglonglonglonglonglonglong\r\n    ?",
+          "status": "needs_verification",
+          "reason": "괄호가 없을 때 포맷팅되는 방식을 코드 예시와 함께 보여주고 있어요.",
+          "evidence": []
+        },
+        {
+          "quote": "true\r\n    : false;\r\n};\r\n```\r\n\r\nmight then format like:\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return (valA && valB_longlonglonglonglonglonglonglonglonglonglong)\r\n    ?",
+          "status": "needs_verification",
+          "reason": "괄호가 없을 때의 삼항 연산자 출력 형태 예시예요.",
+          "evidence": []
+        },
+        {
+          "quote": "true\r\n    : false;\r\n};\r\n```\r\n\r\n(including the parens even though the code isn't as confusing without them)",
+          "status": "needs_verification",
+          "reason": "잠재적인 단점으로 인해 괄호가 포함되어 포맷될 수 있는 방식을 보여주는 코드 예시예요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "조건식 주위의 괄호 유지 지지",
+      "entries": [
+        {
+          "blockId": "comment-1",
+          "quote": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake.",
+          "reason": "명확성을 높이기 위해서"
+        }
+      ]
+    },
+    {
+      "label": "모든 삼항 연산자 조건 주위의 괄호 추가 반대",
+      "entries": [
+        {
+          "blockId": "comment-2",
+          "quote": "I'm :-1: on this.",
+          "reason": "많은 변동(churn)을 유발할 것이기 때문"
+        }
+      ]
+    },
+    {
+      "label": "중위 논리 연산자가 있는 조건식에만 괄호 추가 제안",
+      "entries": [
+        {
+          "blockId": "comment-3",
+          "quote": "Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?)",
+          "reason": "중위 논리 연산자(&& 및 ||)가 혼란을 야기할 가능성이 더 높기 때문"
+        }
+      ]
+    }
+  ],
+  "commentInterpretations": [
+    {
+      "blockId": "comment-1",
+      "target": "가독성을 위해 조건식 주위의 괄호를 다시 추가하는 것",
+      "position": "괄호가 프로그램의 의미를 바꾸지 않더라도 명확성을 위해 다시 추가해야 한다는 좋은 주장이 있다고 생각한다",
+      "reason": "명확성을 높이기 위해서",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-2",
+      "target": "모든 삼항 연산자 조건 주위에 괄호를 추가하는 것",
+      "position": "반대한다",
+      "reason": "많은 변동(churn)을 유발할 것이기 때문",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-3",
+      "target": "조건식 주위에 괄호를 추가하는 방식의 범위",
+      "position": "혼란을 줄 가능성이 더 높은 중위 논리 연산자(포함된 경우)에만 괄호를 추가하는 것을 제안한다",
+      "reason": "중위 논리 연산자(&& 및 ||)가 혼란을 야기할 가능성이 더 높기 때문",
+      "qualification": "괄호가 없어도 혼란스럽지 않은 코드에도 괄호가 포함될 수 있는 잠재적 단점이 있음"
+    }
+  ],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 3241,
+      "outputTokens": 1553
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 1798,
+      "outputTokens": 1139
+    },
+    {
+      "stage": "opinions",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 3732,
+      "outputTokens": 451
+    }
+  ],
+  "inputTokens": 8771,
+  "outputTokens": 3143
+}

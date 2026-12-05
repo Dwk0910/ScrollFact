@@ -1,0 +1,45 @@
+{
+  "label": "groq-b531-real-draft-scoped",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "contract": "qa-probe",
+  "reasoningEffort": "medium",
+  "semanticQuality": "not_scored",
+  "caseSha256": "b4663fd26d35f22d53cec13a43844b70615e450adbb2be11cac031d71fcb5019",
+  "capturedRequestSha256": "676f3ab6610f706ea58f7c2816ae0dc3fd27de7bec064b92b552cec30e16f69f",
+  "requestSha256": "1ec5bc8f7f302f7a3e74bd9a2cd5832ff5e9779627a6470b7c0803bfa235375a",
+  "startedAt": 1796383761662,
+  "status": "failed",
+  "reasoningFormat": "provider_default",
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "http": 200,
+      "rateHeaders": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "5930",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "15.524s"
+      },
+      "providerUsage": {
+        "completion_tokens": 2372,
+        "total_tokens": 4064,
+        "prompt_tokens": 1692,
+        "reasoning_tokens": 1593
+      },
+      "classification": "HTTP_200",
+      "elapsedMs": 5704
+    }
+  ],
+  "resolvedModel": "openai/gpt-oss-120b",
+  "errorType": "ReaderValidationFailure",
+  "reason": "QUOTE_MISMATCH",
+  "location": "/answers/6/excerpts/0/quote",
+  "httpCalls": 1,
+  "finishedAt": 1796383767385,
+  "elapsedMs": 5723
+}

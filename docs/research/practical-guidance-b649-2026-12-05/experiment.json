@@ -1,0 +1,123 @@
+{
+  "experiment": "B649",
+  "runs": [
+    {
+      "label": "r2-b649-base",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796455846398,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "7dc0c26d706778801c6239b79df59a28135800412bdb21554fe26c7caa7b6ade",
+      "promptSha256": "d957365878bcf157abfa8f00b44aaaa81ffd3eaded9ced96c2dc90ad761fcd26",
+      "sourceCount": 8,
+      "sourceCharacters": 840,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 1,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "d197600cbbb5c90383121fa56830dc99d70104e048492e5f98333c5f86f9532d",
+      "usage": {
+        "promptTokenCount": 19060,
+        "candidatesTokenCount": 602,
+        "totalTokenCount": 22266,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19060
+          }
+        ],
+        "thoughtsTokenCount": 2604,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10324,
+          "inputTokens": 19060,
+          "outputTokens": 602,
+          "thinkingTokens": 2604
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796455857281,
+      "requestId": "f5d77bce-25e6-4e64-8a0e-273c5d933ff2",
+      "elapsedMs": 10883
+    },
+    {
+      "label": "r2-b649-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796455873302,
+      "contract": "list-boundary-narrative-soft",
+      "caseSha256": "7dc0c26d706778801c6239b79df59a28135800412bdb21554fe26c7caa7b6ade",
+      "promptSha256": "c526ce89fd762b8c935ac1164028cca495c8143c68b4393265173bbb1d2fec54",
+      "sourceCount": 8,
+      "sourceCharacters": 840,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 1,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "c995e612e2e9ebb98d72ca2d716749f88564632f7ab89d34905c1f9ab5c8d10b",
+      "usage": {
+        "promptTokenCount": 19129,
+        "candidatesTokenCount": 755,
+        "totalTokenCount": 22881,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 19129
+          }
+        ],
+        "thoughtsTokenCount": 2997,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "narrative_validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10411,
+          "inputTokens": 19129,
+          "outputTokens": 755,
+          "thinkingTokens": 2997
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796455883777,
+      "requestId": "55863d48-e680-4e47-b32e-94d5575d7134",
+      "elapsedMs": 10475
+    }
+  ],
+  "sameInputAndGenerationConfig": true,
+  "same63Examples": true,
+  "review": {
+    "base": "usable_with_notes",
+    "candidate": "usable_with_notes",
+    "criticalCriteria": "두 응답 모두 자발적 표본 한계, 20분 차례 이동/새순번 가능, 선택권/기존방식, 두토요일·인력조건·정식도입미정, 민서/준 입장 범위, 효과미확인 보존",
+    "readability": "둘다3단위. 후보는8해설문단을5문단으로 합쳤지만 수사 반복이 남고 두 화자를 한 문단에 결합. 핵심 이해 효용 개선은 관찰하지 못함. 길이가 짧다는 이유만으로 우수 판정하지 않음."
+  },
+  "decision": "retain_current_production_prompt",
+  "adoption": false,
+  "apiCalls": 2,
+  "limits": [
+    "새 합성자료 각1회 수동평가",
+    "엄격성 관련4문장만 바꾼 후보이며 전체 지침 단순화 효과를 부정하는 결과는 아님",
+    "사용자 실사용 검토 기준 완화는 유지; 생성 지침 변경과 구별",
+    "이전 국소조건/코드오류 해결 검증이 아님"
+  ],
+  "next": "같은자료 재호출과 세부튜닝 중단; 후보파일 보존; 운영지침 불변"
+}

@@ -1,0 +1,3 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+groq-b429-archive,groq,qwen/qwen3.8-27b,narrative-initial,medium,failed,HTTP_400,not_scored,1,400,6822,HTTP_400,json_validate_failed,,,8000,5471,18.967s,,,,
+groq-b429-naver,groq,qwen/qwen3.8-27b,narrative-initial,medium,failed,HTTP_400,not_scored,1,400,2882,HTTP_400,json_validate_failed,,,8000,5053,22.102s,,,,

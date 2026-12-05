@@ -1,0 +1,22 @@
+{
+  "status": "prepared_not_called",
+  "apiCalls": 0,
+  "baselinePlan": "plan-groq-b534.json",
+  "candidatePlan": "plan-groq-b536.json",
+  "change": "three unrelated bad/good question examples with reasons; no article-specific answers",
+  "sameContents": true,
+  "sameGenerationConfig": true,
+  "referenceExampleSha256": "a7fc1904879f25c0ff28d1607c3108d2850843d06b0f2a37e8a607fdf0b23469",
+  "criteria": [
+    "Questions must not supply the particular relation/value being tested.",
+    "Target identity must remain clear.",
+    "Generated sourceAnswer must preserve source conditions and attribution.",
+    "Coverage judged against source content, not question count."
+  ],
+  "limits": [
+    "Worked examples have not been tested on model.",
+    "Candidate versus baseline is planned, not observed.",
+    "Manual question review still required before downstream QA.",
+    "Do not prioritize more prompt variants over finishing pending reference-QA validation."
+  ]
+}

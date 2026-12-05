@@ -1,0 +1,31 @@
+{
+  "experiment": "B445",
+  "apiCalls": 0,
+  "implemented": [
+    "ContextObservationResearch 원문 입력 투영",
+    "정답/평가주석제외",
+    "두축라벨및anchor전체커버리지검증",
+    "실제원문ID로인용복원",
+    "GroqResearchReplay의context-observations계약추가",
+    "실호출전입력과스키마일치확인"
+  ],
+  "validation": {
+    "regression": 147,
+    "tests": 429,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "passed": 420,
+    "bootJar": "passed",
+    "liveApiCalls": 0
+  },
+  "schemaParity": "Python schema()와Java연구resource의JSON완전일치확인",
+  "scope": "src/test only; public API and production behavior unchanged",
+  "limitations": [
+    "구조통과는의미통과가아님",
+    "원문내같은문단의구절간비교는미지원",
+    "자연어설명의악의추정/정확성은수동평가필요",
+    "B443403원인미확정이며자동재실행없음"
+  ],
+  "next": "기존호출경로로미실행사례하나만검증할지결정하되B443실패결과와분리기록. 아직새API호출없음."
+}

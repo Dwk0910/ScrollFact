@@ -1,0 +1,117 @@
+{
+  "batch": "B243",
+  "tasks": [
+    {
+      "label": "r2-b243-base",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "1df24bcea7d2137932c5b7b568b11b5423b45905b8bd83a6212295cf4fe2fa3d",
+      "promptSha256": "73e6b17f4cb25c598ddac0be6b0b0a78a33f91a2eb1a4d072317e64ff83f2e59",
+      "requestSha256": "0108e358dbbca84785bf5388b51068de92fa6775de30f2a6dd60413845e93071",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "startedAt": "1796325224076",
+      "finishedAt": "1796325241144",
+      "elapsedMs": "17068",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1795",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b243-coverage",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "1df24bcea7d2137932c5b7b568b11b5423b45905b8bd83a6212295cf4fe2fa3d",
+      "promptSha256": "b4ef1293c2bdf3170dc564bd794496ca5027a13d7acf879e6c33bef0eae1ee85",
+      "requestSha256": "63e78a8b16067ef081e17df50ef600ac56fa5fa98acea17ce7592fbce79ca9ec",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "startedAt": "1796325257184",
+      "finishedAt": "1796325278556",
+      "elapsedMs": "21372",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1795",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b243-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "16538",
+      "inputTokens": "2733",
+      "outputTokens": "905",
+      "thinkingTokens": "3856",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b243-coverage",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "4033",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b243-coverage",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "16501",
+      "inputTokens": "3033",
+      "outputTokens": "2578",
+      "thinkingTokens": "5220",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "observations": {
+    "base": [
+      "질문 유지",
+      "버전과 최소두릴리스 수량 누락",
+      "안전조건과 두 선택지 유지",
+      "경고 가능시 동의/불가시 생략반대 유지",
+      "best effort/비의무 유지",
+      "명시적 reason에서 경고 강제 곤란의 근거 연결",
+      "qualification에서 안전하지 않은 상황에 한해라고 if를only-if로 강화",
+      "인용을 독립 본인 주장으로 출력하지 않음"
+    ],
+    "coverage": [
+      "질문 유지",
+      "버전3개 및 최소두릴리스 질문 복원",
+      "안전조건과 두 선택지 유지",
+      "조건부동의/불가시생략반대 유지",
+      "best effort/비의무 유지",
+      "호환성 위험은 별도 explanation으로 분리되고 best-effort 입장 reason은 빈값; 게이지에서 이유를 연결해 읽기 어려움",
+      "qualification의 경우에 한함으로 조건 강화 및 합쳐진 입장의 범위 불명료",
+      "quoted_only로 인용 역할 구별"
+    ]
+  },
+  "result": "기본/coverage 모두 선택8기준6보존2변경이지만 실패 항목 다름. 단회 선택기준 검토, 전체정확도/모델비교 아님.",
+  "decision": "운영 미채택. 대조표는 이력/질문 누락을 줄였으나 원문 관계·조건 강도를 보장하지 못함.",
+  "next": "후속 묶기에 넘길 때 explanation을 독립 입장/투표로 세지 않고 주장-이유 관계를 유지할 수 있는 기존 계약과 대조. 원문 관계 수정 없이 키워드로 한함을 삭제하지 않음.",
+  "runtime": "서버/키/503/기본모델/프론트 변경 없음. 기존 전체 회귀76 유지."
+}

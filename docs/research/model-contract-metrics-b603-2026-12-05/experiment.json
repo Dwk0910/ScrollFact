@@ -1,0 +1,21 @@
+{
+  "experiment": "B603",
+  "apiCalls": 0,
+  "change": "Gemini ResearchMetrics adds automatic modelContracts grouping and CSV; existing model totals retained",
+  "tests": {
+    "tests": 494,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "scope": "Gemini ledger only. Groq native completion/reasoning counters remain separate and must not be merged as equal token fields.",
+  "decision": "No model winner inferred. Existing OSS/Qwen repair/narrative evidence is not comparable to Gemini per-comment explanation trial; no repeated call of already failed settings.",
+  "limits": [
+    "Same contract still differs by source/prompt/date/model settings",
+    "HTTP and schema pass rates are not answer quality",
+    "Unknown provider tokens remain null, not zero",
+    "No new semantic improvement claimed"
+  ],
+  "artifact": "gemini-model-contracts.csv"
+}

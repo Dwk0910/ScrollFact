@@ -1,0 +1,9 @@
+{
+  "apiCalls": 0,
+  "existingBaseline": "groq-b431-archive",
+  "existingFailure": "speaker reassignment and worry target change in unit2",
+  "candidateHypothesis": "Separate explanation paragraphs when the speaker changes within a semantic unit; repeat the explicit name where necessary, preserve source order and original IDs",
+  "notProven": "A paragraph layout is not proof of attribution; repeated name can also be wrong",
+  "nextEvaluation": "Compare original generation prompt with speaker-paragraph candidate; require all19 retention checks plus no new assertions; test a separate unseen dialogue before adoption",
+  "leakage": "Reference is evaluation only. Use a distinct synthetic teaching example if needed, never this case itself."
+}

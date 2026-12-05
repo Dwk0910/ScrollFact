@@ -1,0 +1,21 @@
+{
+  "scope": "Known B101 wrong group three pair regressions; five new synthetic pairs fixed before generation. Not broad service accuracy.",
+  "results": {
+    "policyWithPriorInterpretation": "3/3 separate, expected",
+    "policySourceOnly": "3/3 separate, expected",
+    "newSynthetic": "5/5 expected: equivalent reasons and conditions merge, different reasons/confirmation/prerequisite vs obligation separate"
+  },
+  "remaining": [
+    "Source-only reason mistranslates author identifiers (brettcannon to 브렛 캔버스; methane to 메탄). Decision correctness does not imply explanation correctness.",
+    "Prior B53-B55 repeats on actual pairs disagreed. This batch does not establish stable semantic verifier.",
+    "Pair passes cannot validate group label or omitted original content; whole-group validation still required."
+  ],
+  "implementation": "Research PositionGroupPairAudit reports separate/uncertain/not_checked within each group; cannot transitively certify a-c from a-b and b-c. Does not mutate groups or automatically split them.",
+  "validation": {
+    "tests": 254,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0
+  },
+  "stage": "Original-content-only, no external verification."
+}

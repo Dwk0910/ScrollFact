@@ -1,0 +1,65 @@
+{
+  "scope": "실제 로컬 HTTP 업로드→기존 GeminiCaller→원문통합→조회→동일 업로드 재전송→삭제",
+  "fixture": "B659 합성 본문4/댓글4. 실제 웹사이트나 독립 품질평가가 아님.",
+  "completed": true,
+  "observedCompletionSeconds": 22.46,
+  "providerAttempts": [
+    {
+      "requestId": "9661d3f6-269b-41e8-9392-aa51eb0c7dbe",
+      "attempt": 1,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 9048,
+      "rateWaitMs": 0,
+      "retryWaitMs": 0
+    },
+    {
+      "requestId": "aa5e9bb3-d84d-4a54-a76b-fe72ab33876e",
+      "attempt": 1,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 4379,
+      "rateWaitMs": 0,
+      "retryWaitMs": 0
+    },
+    {
+      "requestId": "fcbd9779-ff21-40f8-9f39-7dc5d0bc56ac",
+      "attempt": 1,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 5007,
+      "rateWaitMs": 0,
+      "retryWaitMs": 0
+    },
+    {
+      "requestId": "fcbd9779-ff21-40f8-9f39-7dc5d0bc56ac",
+      "attempt": 2,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 2315,
+      "rateWaitMs": 0,
+      "retryWaitMs": 0
+    }
+  ],
+  "generationCalls": 4,
+  "inputTokens": 72845,
+  "outputTokens": 3265,
+  "manualReview": {
+    "body": "화·목만 연장,24명/9응답/6희망,인력과삭제담당자 전제,7일삭제,4주시험,미정인시작일/최종도입 보존",
+    "comments": "찬성조건,소음반대의낮대여제외,영구운영동의아님,감시의도미확정,미정입장 보존",
+    "minorIssue": "댓글4 그룹명 질문에 따른 입장 유보는 원문에 명시되지 않은 약한 인과 연결로 읽힐 수 있음. 원문과 개별해석은 미정 상태를 유지하므로 비차단."
+  },
+  "limitations": [
+    "이 한 건으로 서비스 성공률/지연 SLA를 추정하지 않음",
+    "브라우저 실제 스크롤·신규 프론트 original 연결 미검증",
+    "이미지와 실제 사이트 DOM 검증은 별도 필요",
+    "ReplyGuard 전체 사용자 흐름 미검증",
+    "진행상태 requesting이 내부 단계명을 덮어써 UI에서 세부 단계 구별이 어려움"
+  ],
+  "next": [
+    "원문통합 처리 중 본문/자료/댓글 진행구분 보존",
+    "실제 사이트 원문·댓글·이미지 캡처에 대한 통합 확인",
+    "실패 원인의 구조화 및 사용자 복구 동작",
+    "새 API 소비 프론트와 ReplyGuard 연결 검증"
+  ]
+}

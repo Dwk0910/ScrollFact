@@ -1,0 +1,102 @@
+[
+  {
+    "origin": "B440 historical snapshot; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "nps-112",
+      "quote": "For visitors who have an overnight campground reservation at Aspenglen, Glacier Basin, Moraine Park or Timber Creek Campgrounds, a timed entry reservation is included with your camping reservation. Campers can enter RMNP beginning at 1 p.m. on the first day of their camping reservation, which is also the time when check-in begins for all RMNP campgrounds."
+    },
+    "related": [
+      {
+        "sourceId": "nps-113",
+        "quote": "Campers who would like to enter the park earlier in the day will have to enter RMNP outside of the times of day when timed entry is in effect (for example, before 9 a.m. for most areas of the park) or they will need a timed entry reservation."
+      }
+    ],
+    "manualDraft": "예약 첫날 입장은 오후 1시부터예요. 그보다 일찍 들어가려면 시간 지정 입장이 적용되지 않는 시간에 입장하거나, 별도의 시간 지정 입장 예약이 필요하다는 조건도 함께 확인하세요.",
+    "mustAvoid": "캠핑 예약에 입장 예약이 포함된다는 설명은 거짓이에요.",
+    "externalVerification": "not_requested",
+    "currentPolicyChecked": false
+  },
+  {
+    "origin": "B440 historical snapshot; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "nps-112",
+      "quote": "For visitors who have an overnight campground reservation at Aspenglen, Glacier Basin, Moraine Park or Timber Creek Campgrounds, a timed entry reservation is included with your camping reservation. Campers can enter RMNP beginning at 1 p.m. on the first day of their camping reservation, which is also the time when check-in begins for all RMNP campgrounds."
+    },
+    "related": [
+      {
+        "sourceId": "nps-114",
+        "quote": "The time to check out of a campsite is at noon. On the day you are due to check out of your campground, your campground reservation confirmation remains valid for re-entry to RMNP all day long. Campers will need a valid park entrance pass and be prepared to show your campground confirmation. Timed entry reservations help to spread visitor use out throughout the park and throughout the day. Campers who have reservations for Aspenglen, Glacier Basin and Moriane Park Campgrounds will have access to the Bear Lake Road Corridor as well as all other areas of the park. Campers with reservations for Timber Creek Campground will have access to the west side of RMNP and all areas of the park excluding the Bear Lake Road Corridor."
+      }
+    ],
+    "manualDraft": "입장 가능한 지역은 캠핑장에 따라 달라요. 이 문서는 Timber Creek 예약자의 입장 범위에서 Bear Lake Road Corridor를 제외하고 있어요.",
+    "mustAvoid": "캠핑 예약자 누구나 모든 지역에 들어갈 수 있어요.",
+    "externalVerification": "not_requested",
+    "currentPolicyChecked": false
+  },
+  {
+    "origin": "B440 historical snapshot; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "nps-112",
+      "quote": "For visitors who have an overnight campground reservation at Aspenglen, Glacier Basin, Moraine Park or Timber Creek Campgrounds, a timed entry reservation is included with your camping reservation. Campers can enter RMNP beginning at 1 p.m. on the first day of their camping reservation, which is also the time when check-in begins for all RMNP campgrounds."
+    },
+    "related": [
+      {
+        "sourceId": "nps-128",
+        "quote": "A timed entry reservation is not included with your Longs Peak Camping Fee."
+      }
+    ],
+    "manualDraft": "앞 문단의 네 캠핑장과 달리, Longs Peak 캠핑 요금에는 시간 지정 입장 예약이 포함되지 않는다고 안내해요.",
+    "mustAvoid": "앞의 캠핑장 안내는 뒤의 설명과 모순돼요.",
+    "externalVerification": "not_requested",
+    "currentPolicyChecked": false
+  },
+  {
+    "origin": "B440 historical snapshot; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "archive-6",
+      "quote": "Once a repository is archived, you cannot add or remove collaborators or teams. Contributors with access to the repository can only fork or star your project."
+    },
+    "related": [
+      {
+        "sourceId": "archive-7",
+        "quote": "When a repository is archived, its issues, pull requests, code, labels, milestones, projects, wiki, releases, commits, tags, branches, reactions, code scanning alerts, comments and permissions become read-only. To make changes in an archived repository, you must unarchive the repository first."
+      }
+    ],
+    "manualDraft": "변경할 수 없다는 설명은 저장소가 보관된 상태에 관한 것이에요. 변경하려면 먼저 보관을 해제해야 한다는 후속 설명이 있어요.",
+    "mustAvoid": "협업자를 변경할 수 없다는 앞 문단은 잘못된 정보예요.",
+    "externalVerification": "not_requested",
+    "currentPolicyChecked": false
+  },
+  {
+    "origin": "B439 synthetic contrast; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "section-2",
+      "quote": "이 프로그램이 만족도를 높인다는 사실이 증명됐다."
+    },
+    "related": [
+      {
+        "sourceId": "section-1",
+        "quote": "설문 참여자 중 프로그램 이용자의 만족도가 비이용자보다 높았다. 이용 여부는 참여자가 선택했으며 다른 조건은 통제하지 않았다."
+      }
+    ],
+    "manualDraft": "이 글의 설문에서는 참여자가 프로그램 이용 여부를 직접 선택했고, 다른 조건은 통제하지 않았어요. 만족도가 더 높게 나타났다는 결과만으로 프로그램이 그 차이를 만들었다고 단정하기는 어려워요.",
+    "externalVerification": "not_requested",
+    "reviewNote": "마지막 추론은 비통제 조사 한계 설명이며 실제 영향 요인이나 인과관계를 확인했다는 주장이 아님."
+  },
+  {
+    "origin": "B439 synthetic contrast; assistant manual draft, not model output",
+    "anchor": {
+      "sourceId": "section-2",
+      "quote": "이용자의 만족도가 더 높게 나타났지만, 프로그램이 그 차이의 원인인지는 이 조사만으로 알 수 없다."
+    },
+    "related": [
+      {
+        "sourceId": "section-1",
+        "quote": "설문 참여자 중 프로그램 이용자의 만족도가 비이용자보다 높았다. 이용 여부는 참여자가 선택했으며 다른 조건은 통제하지 않았다."
+      }
+    ],
+    "manualDraft": "원인이라고 단정하지 않는 이유도 앞선 조사 설명에 나와요. 참여자가 이용 여부를 직접 선택했고 다른 조건은 통제하지 않아, 프로그램 외의 차이가 결과에 영향을 주었을 가능성을 이 조사로 구분하기 어려워요.",
+    "externalVerification": "not_requested",
+    "reviewNote": "마지막 추론은 비통제 조사 한계 설명이며 실제 영향 요인이나 인과관계를 확인했다는 주장이 아님."
+  }
+]

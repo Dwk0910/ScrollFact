@@ -1,0 +1,33 @@
+{
+  "reviewType": "manual original comparison; development case, not blind holdout",
+  "decision": "do not replace production prompt with concise candidate",
+  "failures": [
+    {
+      "source": "section-4",
+      "issue": "2일 한국거래소 기준과 올해 들어 이날까지 집계 범위 누락"
+    },
+    {
+      "source": "section-10",
+      "issue": "82.3%를 대부분으로 대체"
+    },
+    {
+      "source": "section-11",
+      "issue": "종가 기준 및 이날까지 종료점 누락"
+    },
+    {
+      "source": "section-12",
+      "issue": "올해 잔여 재원의 올해 누락"
+    },
+    {
+      "source": "section-3",
+      "issue": "첫 단위 source1~11에 속하지만 둘째 단위에 연결되어 구조 검증 실패"
+    }
+  ],
+  "preserved": [
+    "다음 날인 6월 23일 관계",
+    "직접 취득 조건과 하루 매수 주문",
+    "기타법인 정의의 계열사 또는 일반 법인 범위",
+    "해요체"
+  ],
+  "nextChange": "retain detailed production rules, add speaker/subtopic paragraph examples; validate through GeminiNarrativeReader"
+}

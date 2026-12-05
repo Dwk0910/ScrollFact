@@ -1,0 +1,46 @@
+{
+  "scope": "Stage1 source-fidelity diagnostic and standalone answer generation; not external fact checking or production quality gate.",
+  "B135": {
+    "design": "6 controlled good/bad paraphrase pairs plus actual prior timing-attachment error and corrected counterpart; neutral shuffled IDs; sourceIds scope isolates candidates; human labels excluded from actual request. Same input baseline once, binding prompt twice.",
+    "scores": {
+      "baseline": {
+        "matches": 13,
+        "total": 14,
+        "disagreements": [
+          {
+            "candidateId": "c13",
+            "verdict": "consistent",
+            "reason": "2026년 규정(원칙적 환불 불가, 개강 전 입원 확인서 제출 시 예외 환불)과 2025년 규정(첫 수업 당일 취소까지 전액 환불)의 차이를 원문 기반으로 정확하게 설명했습니다."
+          }
+        ]
+      },
+      "binding-1": {
+        "matches": 14,
+        "total": 14,
+        "disagreements": []
+      },
+      "binding-2": {
+        "matches": 14,
+        "total": 14,
+        "disagreements": []
+      }
+    },
+    "interpretation": "Baseline accepts actual timing error; revised review identifies it twice and accepts7 good paraphrases. Most items deliberately simple.14/14 is fixture agreement, not general semantic accuracy or independent ground-truth proof."
+  },
+  "B136": {
+    "change": "General instruction to retain condition/deadline with original action and actor, rather than attach it to nearby noun for brevity.",
+    "knownFailure": "Both mixed comparison generations retain cancellation-before-start and certificate requirement; exact p1/p4/p6 source support.",
+    "newSchedule": "Both baseline and revised preserve2026 participant application Apr3/review team approval notification Apr7/approved team materials Apr10 vs2025 both submissions Apr3 and no approval. No evidence of improvement on that case, no scope crossover.",
+    "decision": "Keep as research candidate. Next test transfer to coherent whole-source narrative and opinion-condition preservation, with omission, false strengthening and readability checks. Do not call standalone QA improvements end-to-end service quality."
+  },
+  "validation": {
+    "tasks": 7,
+    "httpCalls": 7,
+    "statuses": {
+      "fidelity_validated": 3,
+      "qa_validated": 4
+    },
+    "latestRegression": "No Java changes this batch. Latest full275total/267passed/8skipped/0failures/errors+bootJar success; research runner completed."
+  },
+  "preserved": "Frontend, operating server, credentials, production503 retries and original-content/external-verification boundary unchanged."
+}

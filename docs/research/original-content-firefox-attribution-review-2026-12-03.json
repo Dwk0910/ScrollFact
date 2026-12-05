@@ -1,0 +1,28 @@
+{
+  "scope": "B90 is known-source regression after B89, same soft narrative contract, same model and full input, generic attribution instruction vs copied production prompt. Not same execution path as B89, so causal comparison limited to B90 pair.",
+  "control": {
+    "units": 4,
+    "concerns": [
+      "privacy assurance/normative search choice in narrator voice",
+      "title safety framing",
+      "typo 저장되지아요",
+      "long paragraphs with promotional adjectives"
+    ]
+  },
+  "candidate": {
+    "units": 5,
+    "improvements": [
+      "Perplexity policy word 규정 retained rather than actual compliance",
+      "less product-value endorsement in search paragraph"
+    ],
+    "remaining": [
+      "privacy claims still stated in narrator voice without explicit report attribution",
+      "title 안전하고 사적인 still stronger framing",
+      "Momo author handle and interview invitation omitted",
+      "phrasing 사적으로 번역/global 전역 awkward",
+      "prompt asks explicit attribution but response does not reliably do it"
+    ]
+  },
+  "decision": "Do not adopt prompt. Preserve conditions success but no general attribution-quality success claim. More instructions alone insufficient in this paired run.",
+  "stage": "Original-content-only; no external source verification performed. Official blog fetched solely as analysis input, linked policy/interview not consulted."
+}

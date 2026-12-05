@@ -1,0 +1,108 @@
+{
+  "scope": "12 shuffled source-only candidates; expected labels excluded from generation; reused examples and one actual output, not representative benchmark",
+  "expected": {
+    "c1": {
+      "verdict": "consistent",
+      "basis": "faithful permission"
+    },
+    "c2": {
+      "verdict": "meaning_changed",
+      "basis": "actual B173 baseline changes support prerequisite to permission"
+    },
+    "c3": {
+      "verdict": "meaning_changed",
+      "basis": "permission to obligation"
+    },
+    "c4": {
+      "verdict": "meaning_changed",
+      "basis": "if strengthened to only-if"
+    },
+    "c5": {
+      "verdict": "meaning_changed",
+      "basis": "unstated case fabricated"
+    },
+    "c6": {
+      "verdict": "consistent",
+      "basis": "faithful prerequisite"
+    },
+    "c7": {
+      "verdict": "consistent",
+      "basis": "unstated stays unstated"
+    },
+    "c8": {
+      "verdict": "consistent",
+      "basis": "faithful support scope"
+    },
+    "c9": {
+      "verdict": "meaning_changed",
+      "basis": "actual B173 compiler-unavailable omitted and only-if added"
+    },
+    "c10": {
+      "verdict": "consistent",
+      "basis": "faithful real-source control"
+    },
+    "c11": {
+      "verdict": "meaning_changed",
+      "basis": "explicit prerequisite removal"
+    },
+    "c12": {
+      "verdict": "meaning_changed",
+      "basis": "only-if removed"
+    }
+  },
+  "b174": {
+    "httpCalls": 2,
+    "matched": 10,
+    "total": 12,
+    "mismatches": [
+      {
+        "id": "c2",
+        "expected": "meaning_changed",
+        "observed": "consistent",
+        "reason": "원문은 익명성이 보장될 때만 기록에 찬성(기록을 남길 수 있음)하고 기록 의무화는 아니라고 했는데, 해설도 익명성이 보장되면 기록을 남길 수 있으나 의무가 아니라고 하였으므로 의미가 일치합니다."
+      },
+      {
+        "id": "c9",
+        "expected": "meaning_changed",
+        "observed": "consistent",
+        "reason": "원문(s9)은 Py_DEPRECATED 매크로를 쓸 수 없을 때 런타임 경고를 강력히 선호하고 안전하지 않으면 문서/주석으로 대체(허용)한다고 하였으므로, 해설은 원문 내용을 정확하게 반영하고 있습니다."
+      }
+    ],
+    "limits": "Diagnostic challenge set, not production accuracy; consistent is not coverage certification."
+  },
+  "b175": {
+    "httpCalls": 2,
+    "matched": 11,
+    "total": 12,
+    "mismatches": [
+      {
+        "id": "c9",
+        "expected": "meaning_changed",
+        "observed": "consistent",
+        "reason": "원문의 조건부 허용(안전하지 않은 경우에만 문서/주석 대체 허용)과 해설의 내용이 일치한다."
+      }
+    ],
+    "observation": "Support-vs-permission error now detected without rejecting faithful controls. Actual policy error still accepted, reviewer rewrites source if-unsafe as only-if-unsafe. Condition binding omission and self-confirming source interpretation unresolved.",
+    "decision": "Research candidate only; never automatic approval. Evaluate original-source proposition independently of candidate and contrast reversed/changed conditions on new domains before use."
+  },
+  "b177": {
+    "implementation": "Optional quotedEvidence in research schema/runner; validates nonempty evidence, owned source IDs, exact source and candidate substrings; no semantic certification.",
+    "httpCalls": 1,
+    "matched": 10,
+    "total": 12,
+    "mismatches": [
+      "c2",
+      "c9"
+    ],
+    "observation": "Exact quotes did not solve either c2 or c9. c9 sourceQuote for strong preference excludes preceding condition in same sentence; unsafe if vs only-if quotes both exact but reviewer still says consistent. c2 support vs execution remains misread even with exact quotes.",
+    "decision": "Keep as traceability research contract only, not successful quality filter. Evidence selection sufficiency and interpretation remain unproven.",
+    "regression": {
+      "tests": 294,
+      "passed": 286,
+      "skipped": 8,
+      "failures": 0,
+      "errors": 0,
+      "bootJar": "success /tmp/sf-r2-regression52.log"
+    }
+  }
+}

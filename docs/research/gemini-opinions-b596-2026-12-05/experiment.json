@@ -1,0 +1,68 @@
+{
+  "experiment": "B596",
+  "apiCalls": 1,
+  "httpElapsedMs": 8343,
+  "usage": {
+    "promptTokenCount": 1047,
+    "candidatesTokenCount": 514,
+    "totalTokenCount": 1561,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1047
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "sameSystem": true,
+  "sameParsedInput": true,
+  "output": {
+    "comment-1": {
+      "ownQuoteRef": "all",
+      "position": "계단 구간에 조명을 설치하는 데 찬성한다.",
+      "qualification": "",
+      "reason": "퇴근길에 그 계단이 잘 안 보여서 발을 헛디딘 적이 있기 때문이다.",
+      "target": "계단 구간 조명 설치"
+    },
+    "comment-2": {
+      "ownQuoteRef": "all",
+      "position": "밤새 모든 구간을 밝히는 방식에는 반대하고, 사람이 지나갈 때만 계단 조명이 켜진다면 받아들일 수 있다.",
+      "qualification": "사람이 지나갈 때만 켜지는 방식일 때",
+      "reason": "집 창으로 빛이 들어오기 때문이다.",
+      "target": "밤새 모든 구간을 밝히는 조명 방식"
+    },
+    "comment-3": {
+      "ownQuoteRef": "all",
+      "position": "지원금 범위와 전기료 부담 여부가 확정된 것인지 질문한다.",
+      "qualification": "회의록을 보지 못해 확정된 건지 모르는 상태",
+      "reason": "",
+      "target": "지원금 범위와 전기료 부담 주체"
+    },
+    "comment-4": {
+      "ownQuoteRef": "all",
+      "position": "카메라와 조명을 따로 결정하기를 원하며, 조명은 수리 담당자 지정 및 수리비 확보 등 조건이 충족되면 겨울 동안만 시험 설치하는 데 동의하고 둘 중 하나라도 안 되면 미루자는 입장이다. 카메라에 대해서는 찬반을 정하지 못했으며 영상을 누가 얼마나 보관하는지 먼저 알고 싶어 하고, 시험 설치 후에는 주민회의에서 유지 또는 철거를 다시 고르기를 원한다.",
+      "qualification": "조명이 고장 나면 다음 날까지 수리할 담당자가 정해지고 수리비가 확보되며 겨울 동안만 설치해 보는 경우에 한함. 유지하기로 결정됐다는 뜻은 아님.",
+      "reason": "영상을 누가 얼마나 보관하는지 먼저 알고 싶기 때문이다.",
+      "target": "카메라와 조명 설치 및 운영 절차"
+    }
+  },
+  "review": [
+    "C1 찬성 대상·이유 보존",
+    "C2 계단 범위와 조건부 수용 보존, 어두움 공감은 생략",
+    "C3 부담 확정 질문과 미확인 상태는 유지하지만 주민 부담이라는 전언 내용 생략",
+    "C4 다음날/담당자 AND 수리비/겨울/불충족보류/유지 OR 철거/주민회의/미정/카메라보관질문 보존. Groq의 두시설 전환·프라이버시 발명 없음. reason은 보관정보 질문을 복합 입장 전체 이유처럼 처리해 범위 불명확."
+  ],
+  "decision": "Gemini better on this case; no production switch or quality-complete claim",
+  "limits": [
+    "one synthetic case; manual review",
+    "different model/tokenizer/thinking settings; not equal compute",
+    "schema required order normalized by Gemini runner, not perfectly identical wire order"
+  ],
+  "researchChange": "Gemini runner supports original reading replay using existing source/schema/output validators",
+  "tests": {
+    "tests": 490,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  }
+}

@@ -1,0 +1,3 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b349-span-small,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,10301,1449,436,3737,PROTOCOL_RECEIVED
+r2-b349-span-full,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,20244,2831,2539,3367,PROTOCOL_RECEIVED

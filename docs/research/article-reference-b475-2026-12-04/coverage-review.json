@@ -1,0 +1,283 @@
+[
+  {
+    "sourceId": "section-1",
+    "sourceText": "기타법인, '역대최대' 80조원 순매수 삼성전자 1월 주주환원책 발표 앞둬 당국, 2월까지 자사주 주문 한도 완화",
+    "requiredMeanings": [
+      "약80조 역대최대",
+      "1월 발표",
+      "2월까지 한도완화"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-1",
+        "paragraphIndex": 0,
+        "text": "기사는 기타법인의 순매수가 역대 최대인 약 80조 원에 이르렀다고 전해요. 이 매수세가 변동성이 극심했던 하반기에 지수가 더 내려가는 것을 받쳐주는 역할을 했다고 평가해요."
+      },
+      {
+        "unitId": "reading-unit-1",
+        "paragraphIndex": 1,
+        "text": "삼성전자가 다음 달인 1월에 주주환원책을 발표할 예정이고, 금융당국도 2월까지 상장사의 일일 자사주 매수 주문 한도를 완화했어요. 기사는 이런 움직임을 들어 매수 흐름이 당분간 이어질 것으로 예상해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-2",
+    "sourceText": "기타법인의 기록적 매수세가 하반기 극심한 변동성 장세에서 지수 하단을 받친 역할을 톡톡히 한 것으로 나타났다.",
+    "requiredMeanings": [
+      "하반기 극심한 변동성",
+      "지수 하단 지지에 대한 기사 평가"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-1",
+        "paragraphIndex": 0,
+        "text": "기사는 기타법인의 순매수가 역대 최대인 약 80조 원에 이르렀다고 전해요. 이 매수세가 변동성이 극심했던 하반기에 지수가 더 내려가는 것을 받쳐주는 역할을 했다고 평가해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-3",
+    "sourceText": "다음 달 삼성전자가 주주환원책 발표를 앞두고 있고 금융당국이 상장사의 일일 자사주 매수 주문 한도를 완화하고 나서는 등 이 같은 흐름은 당분간 더 이어질 것으로 예상된다.",
+    "requiredMeanings": [
+      "삼성전자 다음달 발표 예정",
+      "한도완화",
+      "흐름 지속 예상"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-1",
+        "paragraphIndex": 1,
+        "text": "삼성전자가 다음 달인 1월에 주주환원책을 발표할 예정이고, 금융당국도 2월까지 상장사의 일일 자사주 매수 주문 한도를 완화했어요. 기사는 이런 움직임을 들어 매수 흐름이 당분간 이어질 것으로 예상해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-4",
+    "sourceText": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인은 유가증권시장에서 79조7,470억원의 주식을 순매수했다.",
+    "requiredMeanings": [
+      "한국거래소 2일 집계",
+      "올해 들어 이날까지",
+      "유가증권시장",
+      "79조7470억원 순매수"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-2",
+        "paragraphIndex": 0,
+        "text": "한국거래소가 2일 밝힌 집계에 따르면, 올해 들어 이날까지 기타법인은 유가증권시장에서 79조 7,470억 원을 순매수했어요. 통계를 확인할 수 있는 2000년 이후 연간 기준으로 가장 큰 규모예요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-5",
+    "sourceText": "통계 확인이 가능한 지난 2000년 이후 연간 기준 역대 최대 규모다.",
+    "requiredMeanings": [
+      "통계확인가능 2000년 이후",
+      "연간 기준 최대"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-2",
+        "paragraphIndex": 0,
+        "text": "한국거래소가 2일 밝힌 집계에 따르면, 올해 들어 이날까지 기타법인은 유가증권시장에서 79조 7,470억 원을 순매수했어요. 통계를 확인할 수 있는 2000년 이후 연간 기준으로 가장 큰 규모예요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-6",
+    "sourceText": "이 기간 기타법인의 순매수 1·2위 종목은 SK하이닉스와 삼성전자다. 순매수액은 각각 52조3,548억원과 29조7,718억원이다.",
+    "requiredMeanings": [
+      "동일기간 순매수1/2위",
+      "SK하이닉스52조3548억원",
+      "삼성전자29조7718억원"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-2",
+        "paragraphIndex": 1,
+        "text": "같은 기간 순매수가 가장 많았던 종목은 SK하이닉스로 52조 3,548억 원이었어요. 두 번째는 삼성전자로 29조 7,718억 원이에요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-7",
+    "sourceText": "기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다.",
+    "requiredMeanings": [
+      "자사주매입",
+      "M&A 목적 주식거래",
+      "계열사 또는 일반법인 간 지분이동 거래",
+      "포괄 집계"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-3",
+        "paragraphIndex": 0,
+        "text": "기타법인 순매수에는 기업이 자기 회사 주식을 사는 자사주 매입뿐 아니라, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 사이 또는 일반 법인 사이의 지분 이동을 위한 거래 등이 함께 집계돼요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-8",
+    "sourceText": "지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커지자, 기업의 자사주 매입이 늘어난 결과로 보인다.",
+    "requiredMeanings": [
+      "2024년부터 밸류업 정책",
+      "기업가치제고",
+      "시장안팎 주주환원요구 증가",
+      "자사주매입증가에 대한 원문 추정"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-3",
+        "paragraphIndex": 1,
+        "text": "기사는 2024년부터 추진된 밸류업, 즉 기업가치 제고 정책으로 시장 안팎의 주주환원 요구가 커지면서 기업의 자사주 매입도 늘어난 것으로 봐요. 특히 올해 삼성전자와 SK하이닉스가 역대급 실적을 내고 주주환원 규모를 대폭 늘린 영향이 컸다고 설명해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-9",
+    "sourceText": "특히 올해는 삼성전자와 SK하이닉스가 역대급 실적을 내며 주주환원 규모를 대폭 늘린 영향이 컸다.",
+    "requiredMeanings": [
+      "올해 삼성전자/SK하이닉스 역대급실적",
+      "주주환원규모 대폭확대",
+      "영향이 컸다는 설명"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-3",
+        "paragraphIndex": 1,
+        "text": "기사는 2024년부터 추진된 밸류업, 즉 기업가치 제고 정책으로 시장 안팎의 주주환원 요구가 커지면서 기업의 자사주 매입도 늘어난 것으로 봐요. 특히 올해 삼성전자와 SK하이닉스가 역대급 실적을 내고 주주환원 규모를 대폭 늘린 영향이 컸다고 설명해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-10",
+    "sourceText": "여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다.",
+    "requiredMeanings": [
+      "하반기 집중82.3%",
+      "변동성 극심",
+      "변동성완화의 결정적역할 평가"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-3",
+        "paragraphIndex": 2,
+        "text": "기타법인 순매수의 82.3%는 하반기에 집중됐어요. 기사는 이 집중 매수가 변동성이 극심했던 하반기 지수의 출렁임을 줄이는 데 결정적인 역할을 했다는 평가를 전해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-11",
+    "sourceText": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다.",
+    "requiredMeanings": [
+      "종가기준 연고점 다음날6월23일",
+      "집계일까지",
+      "외국인95조원초과 순매도",
+      "기타법인65조원대 순매수"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-4",
+        "paragraphIndex": 0,
+        "text": "비교 기간을 6월 23일부터 집계일인 12월 2일까지로 잡으면 흐름의 차이가 보여요. 6월 23일은 코스피가 종가 기준 연고점을 기록한 날의 다음 날이에요. 이 기간 외국인은 95조 원 넘게 순매도한 반면, 기타법인은 65조 원대를 순매수했어요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-12",
+    "sourceText": "기대감이 더욱 커지는 것은 삼성전자가 내년 1월 이사회에서 차기 주주환원 정책과 올해 잔여 재원의 최종 주주환원 규모 및 구체적인 실행 방안을 확정해 발표할 계획이라는 점이다.",
+    "requiredMeanings": [
+      "내년1월 이사회",
+      "차기주주환원정책",
+      "올해잔여재원 최종환원규모",
+      "구체실행방안 확정발표계획",
+      "기대감"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-5",
+        "paragraphIndex": 0,
+        "text": "삼성전자는 내년 1월 이사회에서 차기 주주환원 정책을 확정해 발표할 계획이에요. 올해 남은 재원으로 최종적으로 얼마나 주주에게 돌려줄지와 구체적인 실행 방안도 함께 정할 예정이어서, 기사는 이에 대한 기대가 커지고 있다고 설명해요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-13",
+    "sourceText": "금융당국도 힘을 보탰다.",
+    "requiredMeanings": [
+      "금융당국 지원조치 연결"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-5",
+        "paragraphIndex": 1,
+        "text": "금융위원회는 국내 증시의 변동성 확대에 대응해 지난 11월 24일부터 내년 2월 23일까지 3개월 동안 상장사의 하루 자사주 매수 주문 한도를 완화했어요. 이에 따라 **상장사가 자사주를 직접 취득하는 경우**, 취득 신고한 주식 수 전체를 하루에 매수 주문할 수 있어요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-14",
+    "sourceText": "앞서 금융위원회는 국내 증시 변동성 확대에 대응해 지난 11월 24일부터 내년 2월 23일까지 3개월간 상장사의 자사주 1일 매수 주문 한도를 완화했다.",
+    "requiredMeanings": [
+      "금융위원회",
+      "국내증시 변동성대응",
+      "지난11월24일~내년2월23일",
+      "3개월",
+      "상장사 일일자사주주문한도 완화"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-5",
+        "paragraphIndex": 1,
+        "text": "금융위원회는 국내 증시의 변동성 확대에 대응해 지난 11월 24일부터 내년 2월 23일까지 3개월 동안 상장사의 하루 자사주 매수 주문 한도를 완화했어요. 이에 따라 **상장사가 자사주를 직접 취득하는 경우**, 취득 신고한 주식 수 전체를 하루에 매수 주문할 수 있어요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-15",
+    "sourceText": "이에 따라 상장사는 자사주를 직접 취득할 경우 하루에 취득 신고 주식 수 전체를 매수 주문할 수 있게 됐다.",
+    "requiredMeanings": [
+      "직접취득 조건",
+      "취득신고 주식수 전체",
+      "하루 매수주문 가능"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-5",
+        "paragraphIndex": 1,
+        "text": "금융위원회는 국내 증시의 변동성 확대에 대응해 지난 11월 24일부터 내년 2월 23일까지 3개월 동안 상장사의 하루 자사주 매수 주문 한도를 완화했어요. 이에 따라 **상장사가 자사주를 직접 취득하는 경우**, 취득 신고한 주식 수 전체를 하루에 매수 주문할 수 있어요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  },
+  {
+    "sourceId": "section-16",
+    "sourceText": "이경영 대신증권 연구원은 \"올해 한국 시장에서 매도가 몰릴 때 매수 쪽에서 역할을 한 주체는 상장기업\"이라며 \"앞으로 누가 더 살 수 있을 것인가라는 질문에 대한 답도 기업이라고 본다\"고 밝혔다.",
+    "requiredMeanings": [
+      "이경영 대신증권 연구원",
+      "올해 한국시장 매도집중시 상장기업 매수역할",
+      "앞으로 더 살 수 있는 주체 기업이라는 견해"
+    ],
+    "manualReferenceLocations": [
+      {
+        "unitId": "reading-unit-6",
+        "paragraphIndex": 0,
+        "text": "이경영 대신증권 연구원은 올해 한국 시장에서 매도가 몰릴 때 매수 쪽에서 역할을 한 주체가 상장기업이라고 말했어요. 앞으로 누가 더 살 수 있을지를 묻는 질문에도 기업이 답이라고 봤어요."
+      }
+    ],
+    "reviewStatus": "author_checked_not_independent"
+  }
+]

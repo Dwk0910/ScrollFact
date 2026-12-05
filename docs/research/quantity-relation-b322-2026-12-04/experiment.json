@@ -1,0 +1,200 @@
+{
+  "experiment": "B322",
+  "scope": "Generic relationship guidance appended; same original and guided draft as B321; one sample per model.",
+  "tasks": [
+    {
+      "label": "r2-b322-guided-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "66d15447d362f55f9613f8528889a774d02c2da2a9589ab1bde6087ba5e929a3",
+      "promptSha256": "712278b11faca5c65914294cdf71f7eb8f0475ac6f79a122f2977f542335a650",
+      "requestSha256": "6d914c3c7c5a2b52fc198998848160a69cd149abca7f9367746d6f40cb070265",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796339208200,
+      "finishedAt": 1796339217393,
+      "elapsedMs": 9193,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 1795,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b322-guided-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "66d15447d362f55f9613f8528889a774d02c2da2a9589ab1bde6087ba5e929a3",
+      "promptSha256": "712278b11faca5c65914294cdf71f7eb8f0475ac6f79a122f2977f542335a650",
+      "requestSha256": "6d914c3c7c5a2b52fc198998848160a69cd149abca7f9367746d6f40cb070265",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796339233425,
+      "finishedAt": 1796339246549,
+      "elapsedMs": 13124,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 1795,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b322-guided-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8696,
+      "inputTokens": 2525,
+      "outputTokens": 10,
+      "thinkingTokens": 2514,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b322-guided-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 13047,
+      "inputTokens": 2525,
+      "outputTokens": 5,
+      "thinkingTokens": 2381,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "r2-b322-guided-31",
+      "unchanged": true,
+      "output": {
+        "reading-unit-1": {
+          "title": "C API 폐기 시 런타임 경고의 필수 여부",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-22"
+              ],
+              "text": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 유지 기간에 대해 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다."
+            }
+          ]
+        },
+        "reading-unit-2": {
+          "title": "컴파일러 경고와 런타임 경고의 활용 기준",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-23"
+              ],
+              "text": "Brettcannon은 C API 폐기 시 컴파일러 경고가 발생한다면 그것만으로도 충분한 폐기 고지가 된다는 점에 동의합니다. 다만, 컴파일러 경고를 사용할 수 없는 상황이라면 런타임 경고를 생략해서는 안 된다는 입장을 밝힙니다."
+            }
+          ]
+        },
+        "reading-unit-3": {
+          "title": "C API 환경의 제약과 런타임 경고 정책",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-25"
+              ],
+              "text": "런타임 경고 정책은 엄격한 요구사항이 아닌 '베스트 에포트' 방식으로 해석됩니다. C API에서 런타임 경고를 발생시키는 일은 경고 필터 등 임의의 코드가 실행되는 과정에서 역호환성 문제나 멀티스레드 환경의 세그폴트 위험을 초래할 수 있어 파이썬 환경보다 훨씬 어렵습니다. 따라서 Py_DEPRECATED 매크로 사용이 불가능한 경우 런타임 경고가 강력히 선호되지만, 안전하지 않다고 판단되는 상황에서는 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장합니다."
+            }
+          ]
+        }
+      },
+      "outputSha256": "871f74cd2377124d258173f36f99b440982f549f248ced2723c6fb6422c43992",
+      "edits": 0
+    },
+    {
+      "label": "r2-b322-guided-35",
+      "unchanged": true,
+      "output": {
+        "reading-unit-1": {
+          "title": "C API 폐기 시 런타임 경고의 필수 여부",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-22"
+              ],
+              "text": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 유지 기간에 대해 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다."
+            }
+          ]
+        },
+        "reading-unit-2": {
+          "title": "컴파일러 경고와 런타임 경고의 활용 기준",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-23"
+              ],
+              "text": "Brettcannon은 C API 폐기 시 컴파일러 경고가 발생한다면 그것만으로도 충분한 폐기 고지가 된다는 점에 동의합니다. 다만, 컴파일러 경고를 사용할 수 없는 상황이라면 런타임 경고를 생략해서는 안 된다는 입장을 밝힙니다."
+            }
+          ]
+        },
+        "reading-unit-3": {
+          "title": "C API 환경의 제약과 런타임 경고 정책",
+          "paragraphs": [
+            {
+              "sourceIds": [
+                "discussion-25"
+              ],
+              "text": "런타임 경고 정책은 엄격한 요구사항이 아닌 '베스트 에포트' 방식으로 해석됩니다. C API에서 런타임 경고를 발생시키는 일은 경고 필터 등 임의의 코드가 실행되는 과정에서 역호환성 문제나 멀티스레드 환경의 세그폴트 위험을 초래할 수 있어 파이썬 환경보다 훨씬 어렵습니다. 따라서 Py_DEPRECATED 매크로 사용이 불가능한 경우 런타임 경고가 강력히 선호되지만, 안전하지 않다고 판단되는 상황에서는 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장합니다."
+            }
+          ]
+        }
+      },
+      "outputSha256": "871f74cd2377124d258173f36f99b440982f549f248ced2723c6fb6422c43992",
+      "edits": 0
+    }
+  ],
+  "offlineRecheckB321Guided31": {
+    "assessment": "bounded_quantity_hints_only",
+    "semanticCompletenessCertified": false,
+    "unlinkedSourceIds": [],
+    "hints": [
+      {
+        "sourceId": "discussion-22",
+        "literal": "at least two more releases",
+        "value": "2",
+        "unit": "release",
+        "bound": "ge",
+        "quantityRole": "additional",
+        "startCodePoint": 347,
+        "endCodePoint": 373,
+        "assessment": "quantity_requires_review"
+      }
+    ]
+  },
+  "quantityScriptSha256": "3ae52febb1de5ca1222dac5d81df11f0bdc88524d1d4acbc17b81881cbccdb5e",
+  "limits": [
+    "No semantic improvement in either sample.",
+    "Prompt additions do not guarantee fidelity; no model ranking from one sample.",
+    "Explicit local more/더 markers only; entity, inference and action relation remain unchecked.",
+    "Offline recheck is not a new API call; no production changes.",
+    "Semantic review assistant_manual, selected requirements only."
+  ]
+}

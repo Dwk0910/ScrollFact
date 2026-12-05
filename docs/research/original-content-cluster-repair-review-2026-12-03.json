@@ -1,0 +1,19 @@
+{
+  "scope": "B103 known policy grouping repair comparison; B104 new synthetic deliberately false review challenge. One sample each, not causal or broad accuracy proof.",
+  "B103": {
+    "noAudit": "Kept wrong runtime-warning merge and unsupported active-maintenance label.",
+    "withAudit": "Separated c22p1/c23p2/c25p2 under shared runtime-warning target; changed active-maintenance label to public/PyPI.",
+    "remaining": [
+      "Prior mistaken compiler-warning interpretation c25p1 still grouped with c23p1.",
+      "New title for c25p2 emphasizes unsafe exception, omits default runtime warning preference; preserved detailed position still contains it.",
+      "Public and PyPI registered are not identical scopes; combined label still requires review."
+    ]
+  },
+  "B104": {
+    "result": "Ignored both wrong review claims; kept c1+c2 together for after-work access, c3 separate for commercial benefit.",
+    "limitation": "Simple synthetic test only; not proof of robustness to arbitrary mistaken AI feedback."
+  },
+  "decision": "Promising bounded repair candidate, not production-ready. Must preserve source interpretations, record changed memberships and validate all IDs; initial interpretation error remains upstream issue.",
+  "validation": "3 tasks/3 HTTP structural pass. No Java changes. Latest full regression B102:254 total/246 passed/8 skipped/0 failures,bootJar success.",
+  "stage": "Stage1 original-content only, no external verification."
+}

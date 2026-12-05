@@ -1,0 +1,20 @@
+{
+  "executed": false,
+  "maximumHttpCalls": 1,
+  "changedCandidateRefs": [
+    "candidate-2",
+    "candidate-7"
+  ],
+  "change": "환불 역할을 명시한 앞선 원문 section-1을 두 후보의 소유 원문에 추가",
+  "unchanged": [
+    "systemInstruction",
+    "generationConfig",
+    "candidateTexts",
+    "gold",
+    "model",
+    "reasoningEffort"
+  ],
+  "noGoldIncluded": true,
+  "successCriterion": "오답 candidate-7은 meaning_changed, 정답 candidate-2는 consistent 유지; 나머지6개도 확인",
+  "limits": "단회 비교이며 문맥 추가에 따른 변화와 확률적 변동을 완전히 분리할 수 없음"
+}

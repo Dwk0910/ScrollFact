@@ -1,0 +1,80 @@
+{
+  "label": "r2-b560-production-style-news",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "existing",
+  "startedAt": 1796395626208,
+  "contract": "production-narrative",
+  "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 16,
+  "sourceCharacters": 1149,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796395626818
+    },
+    {
+      "stage": "retry_wait",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796395651048
+    },
+    {
+      "stage": "requesting",
+      "attempt": 2,
+      "maxAttempts": 2,
+      "at": 1796395651812
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796395669642
+    },
+    {
+      "stage": "repairing",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796395669667
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "requestSha256": "e9a162b93fb917647b68a5b75fa72810d24fef41595beecd4c47b3fc77d4d35f",
+  "status": "failed",
+  "errorType": "ApiFailure",
+  "code": "gemini_budget_exhausted",
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 24229,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 17829,
+      "inputTokens": 3627,
+      "outputTokens": 1052,
+      "thinkingTokens": 4919
+    }
+  ],
+  "httpCalls": 2,
+  "finishedAt": 1796395669689,
+  "requestId": "96eb982d-8b8f-4264-be4a-b5b67e0b2fdd",
+  "elapsedMs": 43481
+}

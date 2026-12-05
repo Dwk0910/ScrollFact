@@ -1,0 +1,4 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b417-partial,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,503,2366,,,,HTTP_503
+r2-b417-partial,gemini-3.1-flash-lite,gemini-3.1-flash-lite,2,200,15295,4346,384,4964,PROTOCOL_RECEIVED
+r2-b417-whole-unit,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,14190,2558,728,2994,PROTOCOL_RECEIVED

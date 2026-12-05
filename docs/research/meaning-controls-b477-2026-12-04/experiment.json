@@ -1,0 +1,16 @@
+{
+  "experiment": "B477",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "controls": 3,
+  "cases": 6,
+  "source": "B474 article responses and B403 comment interpretation",
+  "design": "Each request contains one original source bundle and one candidate only. Article bundle retains all 16 original passages plus explicitly recorded publication time so date resolution in the saved candidate is reviewable. Comment bundle retains full original comment. No expected verdict, counterpart or diagnosis in payload.",
+  "limits": [
+    "Known selected failures, not blind generalization",
+    "Corrected controls manually edited, not model repairs",
+    "Consistency and source coverage are different; all original details need not appear in each candidate for this check",
+    "No lexical production rule introduced; automated validator effectiveness unmeasured"
+  ],
+  "next": "Audit existing semantic-review prompt and prior false positives; only then test a single selected case. If it fails, do not run remaining cases."
+}

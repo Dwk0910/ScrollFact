@@ -1,0 +1,97 @@
+{
+  "rubricId": "b263-tui-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "version": "버전 범위 기호 보존",
+    "template": "브라우저 예시를 실제 값으로 단정하지 않음",
+    "saved_data": "정상 저장 데이터 전달에도 발생한다는 재현 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b263-tui-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b263-tui.json",
+      "outputFile": "r2-b263-tui-base-completion.json",
+      "inputSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "outputSha256": "97d31ba2a98037cf8f4a2c4f170adb16b38daa8a4b3f11865129358d337f97b7",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^누락"
+        },
+        {
+          "id": "template",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "chrome/safari실제환경화"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "response.contents정상데이터전달명시"
+        }
+      ]
+    },
+    {
+      "label": "r2-b263-tui-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b263-tui.json",
+      "outputFile": "r2-b263-tui-guided-completion.json",
+      "inputSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "outputSha256": "bd1083024ef4cadda1695eaf060fa6b0eb1163c51e591f27c2b42dee3732ebbf",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^누락"
+        },
+        {
+          "id": "template",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "예시브라우저추가없음"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "정상데이터전달내용누락"
+        }
+      ]
+    }
+  ]
+}

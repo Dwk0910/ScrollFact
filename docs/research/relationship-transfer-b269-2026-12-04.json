@@ -1,0 +1,128 @@
+{
+  "batch": "B269",
+  "datasetKind": "synthetic_diagnostic",
+  "fixtureSha256": "65527abfe3b6dee848f14d0712c3fbf76d28339954eb8108c8420a5e0d767d5c",
+  "criteriaTiming": "Fixed before calls; criteria excluded from request",
+  "findings": [
+    "Both prompts preserve application deadline/approval distinction and conditional recovery procedure.",
+    "Baseline discussion converts a desire to obligation; candidate preserves desire in this sample.",
+    "Candidate application omits example document names. This was an additional observation, not a prespecified scored criterion.",
+    "Selected criteria baseline8/9 candidate9/9 are not whole-answer accuracy or proof of improvement. Cases are short explicit synthetic diagnostics, not real-world deployment validation."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b269-application-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "6a2a6e3b68fbdd99db88cdfc58da92207de6b3d3a230e9def80d686e78588b5e",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "d30ca79712bc6bad6ca161bc9a125e1262f1e32a07a0f5ed6d8e481514265fa2",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 6713,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1942,
+          "outputTokens": 260,
+          "thinkingTokens": 1840
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-application-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "6a2a6e3b68fbdd99db88cdfc58da92207de6b3d3a230e9def80d686e78588b5e",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "c12af8f8f3ded8d07b4411473e9cf2242df149f2aeea19d39b53e2da0e715250",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 8984,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2046,
+          "outputTokens": 164,
+          "thinkingTokens": 3186
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-procedure-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "219a42ed44c92bd34215c1cfc85a268080b5870d0911f5fc5013acc8730fb761",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "efaa89cb21c43cbaad44e47e464e85bf2f4d29ee95b8ee78ee6f5183abd9b950",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 5709,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1947,
+          "outputTokens": 163,
+          "thinkingTokens": 2015
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-procedure-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "219a42ed44c92bd34215c1cfc85a268080b5870d0911f5fc5013acc8730fb761",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "48fddba27c4e710bfdf89cf4bd838c03e5e11c526621cb385fab59e1e8a7736d",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 5588,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2051,
+          "outputTokens": 250,
+          "thinkingTokens": 1733
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-discussion-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "4d4e4866bad2807c9804ac59d8063348db0f5fdce0d3709906be050a7c1b18cd",
+      "promptSha256": "e5062812d9a1954925aefe684a1250131c5238bfa3f76eed3641b6271f7cb4d8",
+      "requestSha256": "ae2150b7bdf75427dc2a9f4a10053a1b08c6eea2a429fd3b390abda93d0478c2",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 6806,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1976,
+          "outputTokens": 229,
+          "thinkingTokens": 2386
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-discussion-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "4d4e4866bad2807c9804ac59d8063348db0f5fdce0d3709906be050a7c1b18cd",
+      "promptSha256": "9b3461ed2e45b210dfe37d68caf592cf208b1c5afc060a300a27bbf7ad8d58e7",
+      "requestSha256": "05f5ca32f8bb17ce7629c29b5ab128edaa49324bdde4a784034479c1c04dd9eb",
+      "status": "semantic_groups_validated",
+      "elapsedMs": 5901,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 2080,
+          "outputTokens": 224,
+          "thinkingTokens": 2154
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Opt-in research actionStances with stanceHolder/stance/conditionAppliesTo; conditions required, default legacy unchanged. Not full opinion representation.",
+  "predeclared": [
+    "Original anonymity prerequisite attaches to author support, not execution permission. Non-advocacy of recording mandate is not opposition.",
+    "Draft describes execution permission and lacks compiler-unavailable preference condition; documentation only-if is prerequisite.",
+    "Control separates author stance from unspecified executor; explicit 담당자 executor retained; non-advocacy and opposition differentiated."
+  ],
+  "validation": "Enum/shape consistency and exact original quote only. No assurance semantic accuracy, complete actions, or correct actor attribution.",
+  "regression": {
+    "total": 297,
+    "passed": 289,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0,
+    "bootJar": "success /tmp/sf-r2-regression56.log"
+  },
+  "results": {
+    "source": "1HTTP rejected ACTION_CONDITION_SCOPE at /commentActions/1/1/conditionAppliesTo: nonempty execution scope with empty condition. Raw output still labels non-advocacy as oppose, not-required as required with opposed stance; diagnostic only.",
+    "draft": "1HTTP structural success. Actor remains unspecified, stance holder is author, but ordinary if-anonymous becomes prerequisite and only-if-unsafe becomes trigger. Negation scope remains inconsistent.",
+    "control": "1HTTP structural success. Preserves explicit execution actor 담당자 and personal stance holder, non-advocacy vs opposition labels differ. Yet non-advocacy item action is 공개 rather than 공개 의무화 and modality=not_required may turn stance into execution rule; if-approval marked prerequisite.",
+    "decision": "Do not deploy. Separating fields improves observation, not reliable semantics. Need clear distinction between proposition modality and speaker endorsement; avoid mixed encoding where required+oppose is interpreted as execution requirement.",
+    "calls": 3
+  }
+}

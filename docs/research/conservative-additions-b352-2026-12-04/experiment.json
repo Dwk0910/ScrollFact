@@ -1,0 +1,163 @@
+{
+  "experiment": "B352",
+  "tasks": [
+    {
+      "label": "r2-b352-original",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "2814d4a641baf4052059bfb66009f050a5a3df8a1de63520f9f5a44b1021ffac",
+      "promptSha256": "2624916528f9b5cc9103f91b476725c3be5af80e75e1183d84c363cf2fb8de19",
+      "requestSha256": "587b7a0e5aa8adae00b06cd60c98766063af2bca04119323b3fa17cd1c17f6fd",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345335845,
+      "finishedAt": 1796345347423,
+      "elapsedMs": 11578,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b352-control",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "b02051c0efba647a0c30fa643388302eb64852437f9fe77a3ce8b8b239b58c5b",
+      "promptSha256": "2624916528f9b5cc9103f91b476725c3be5af80e75e1183d84c363cf2fb8de19",
+      "requestSha256": "835b022aeb26646cd1f4865bc75f434da0c8697bf6c8023041a61a80914a589e",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "REPAIR_CONTRACT",
+      "location": "/edits",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796345363471,
+      "finishedAt": 1796345381808,
+      "elapsedMs": 18337,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b352-original",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11054,
+      "inputTokens": 6122,
+      "outputTokens": 729,
+      "thinkingTokens": 4083,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b352-control",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 18275,
+      "inputTokens": 6365,
+      "outputTokens": 512,
+      "thinkingTokens": 5359,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "comparison": "Same original/control cases, model and append-only contract as B345; generic generation fidelity constraints added. Single run each, no causal/general ranking claim.",
+  "finalOutputs": {
+    "r2-b352-original": {
+      "edits": [
+        {
+          "addition": "이 거리에서 앞으로 더 이어질 비행들 중 첫 번째인 이번 비행을 통해 탐사선은 태양에 대한 우리의 이해를 바꿀 잠재력을 지닌 독보적인 과학적 측정 수행이 가능해요.",
+          "issue": "Missing details about this pass being the first of more at this distance allowing unrivaled scientific measurements.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-3",
+          "sourceQuote": "This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        },
+        {
+          "addition": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시켜 태양의 신비로운 과정을 연구하기에 충분히 가까우면서도 열과 유해 방사선에 압도되지 않게 해주며, 탐사선은 1차 임무 남은 기간 동안 이 궤도에 머물 예정이에요.",
+          "issue": "Missing details about the oval-shaped orbit, frequency, distance conditions, and remaining mission duration.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-8",
+          "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-2"
+        },
+        {
+          "addition": "뜨거우면서도 밀도가 낮은 코로나 속에서 탐사선의 방패는 1,800도 화씨까지 가열될 것으로 예상돼요.",
+          "issue": "Missing detail that the shield is expected to warm to 1,800 degrees Fahrenheit in the corona.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "addition": "초기 태양 진입 이후 탐사선은 대부분의 주요 물리적 과정이 일어나는 코로나 속에서 더 많은 시간을 보내고 있어요.",
+          "issue": "Missing detail that the spacecraft spends more time in the corona where critical physical processes occur.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-3"
+        }
+      ]
+    },
+    "r2-b352-control": {
+      "edits": [
+        {
+          "addition": " 태양에 이렇게 가까이 비행하는 것은 인류 최초의 별 임무에서 역사적인 순간이라고 말하며,",
+          "issue": "니키 폭스의 발언 중 태양 접근의 역사적 의미에 대한 언급이 누락됨",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-7",
+          "sourceQuote": "“Flying this close to the Sun is a historic moment in humanity’s first mission to a star,” said Nicky Fox, who leads the Science Mission Directorate at NASA Headquarters in Washington.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        },
+        {
+          "addition": " 탐사선을 태양에 이토록 가깝게 접근시키는 것은 기념비적인 일이라고 말하며,",
+          "issue": "존 위르즈버거의 발언 중 태양 접근의 기념비성에 대한 언급이 누락됨",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-11",
+          "sourceQuote": "“It’s monumental to be able to get a spacecraft this close to the Sun,” said John Wirzburger, the Parker Solar Probe mission systems engineer at APL.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-9"
+        },
+        {
+          "addition": " NASA 본부의 프로그램 과학자이자 임무 장비 중 하나를 연구한 태양물리학자인 그녀는 이 데이터가 또 다른 관측 지점을 제공하기 때문에 과학계에 매우 중요하다고 언급하며,",
+          "issue": "켈리 코렉의 상세 직함 및 데이터의 중요성에 대한 언급이 누락됨",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-13",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        }
+      ]
+    }
+  },
+  "manualReview": {
+    "original": "4 accepted additions: first further pass scientific potential; 3-month orbit+safe distance+remaining primary mission; low density+expected1800F; most critical processes. Better scope fidelity than B345 original, but no source13/17 additions and source18 downlink-location omission remains outside detector hints. Long nominal phrasing remains.",
+    "control": "Rejected REPAIR_CONTRACT: section7 quote not exact. Three additions are dependent clauses ending 말하며/언급하며, not standalone appended sentences; source13 worked on instrument narrowed to researched instrument and vantage point becomes observation location. Rhetorical repetition also returns.",
+    "failureHandling": "No partial application or relaxed quote validation. No success-only exclusion from metrics."
+  },
+  "decision": "Do not promote prompt. Improved individual original additions are insufficient against failed control, incomplete coverage and newly generated language/meaning defects.",
+  "next": "Use full-sentence addition contract and generic local repair diagnostics, while retaining exact quotations. Compare repairs against original plus already-correct draft rather than only accepting better isolated examples."
+}

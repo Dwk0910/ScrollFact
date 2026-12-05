@@ -1,0 +1,18 @@
+{
+  "tests": {
+    "tests": 515,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "checks": [
+    "HTTP source inspection schema excludes generated body summaries/titles and comment assignments",
+    "원문 본문/댓글 그대로복원",
+    "이미지 설명과 구절참조 유지",
+    "본문해설추가필드/이미지설명누락거절",
+    "외부자료제거/근거없는인증거절",
+    "기존original API/계정고정/단계실패회귀 유지"
+  ],
+  "semanticQuality": "not established by mock tests"
+}

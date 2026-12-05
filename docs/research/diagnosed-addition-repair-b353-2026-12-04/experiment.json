@@ -1,0 +1,97 @@
+{
+  "experiment": "B353",
+  "tasks": [
+    {
+      "label": "r2-b353-control-repair",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "f7875b913a22d3cc6f7005ace14d61611dd22f244ed48e9f07c508c0d32dcb81",
+      "promptSha256": "2a3680f38a697ca8ea6f4c3f6dce1b30ebbb6918d4f99fbb9c84b1cf6390bdbe",
+      "requestSha256": "dd9267143c335635340e5ba7af1cab64b976d767cae82b66ae0c865ffdc2e06d",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345506059,
+      "finishedAt": 1796345515985,
+      "elapsedMs": 9926,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b353-control-repair",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 1174,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b353-control-repair",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 7442,
+      "inputTokens": 7092,
+      "outputTokens": 357,
+      "thinkingTokens": 2420,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "codeChange": "Research-only NarrativeEditResearch source reference/quote errors now report reason and exact edit path. Unknown source, outside paragraph source, blank quote and quote mismatch are distinct. No raw text added to error logs.",
+  "validation": {
+    "tests": 379,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8,
+    "passed": 371,
+    "suites": 105,
+    "buildLog": "/tmp/sf-reg107.log",
+    "buildSuccessful": true
+  },
+  "output": {
+    "edits": [
+      {
+        "addition": "그는 탐사선을 태양에 이토록 가깝게 접근시키는 것은 기념비적인 일이라고 언급했어요.",
+        "issue": "존 위르즈버거의 발언 중 태양 접근의 기념비성에 대한 언급이 누락됨",
+        "paragraphId": "reading-unit-3-paragraph-1",
+        "sourceId": "section-11",
+        "sourceQuote": "“It’s monumental to be able to get a spacecraft this close to the Sun,” said John Wirzburger, the Parker Solar Probe mission systems engineer at APL.",
+        "targetId": "reading-unit-3-paragraph-1:sentence-9"
+      },
+      {
+        "addition": "NASA 본부의 프로그램 과학자이자 임무 장비 연구에 참여한 태양물리학자인 그녀는 이 데이터가 새로운 관측 지점을 제공하기 때문에 과학계에 매우 중요하다고 덧붙였어요.",
+        "issue": "켈리 코렉의 상세 직함 및 데이터의 중요성에 대한 언급이 누락됨",
+        "paragraphId": "reading-unit-4-paragraph-1",
+        "sourceId": "section-13",
+        "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+        "targetId": "reading-unit-4-paragraph-1:sentence-2"
+      }
+    ]
+  },
+  "manualReview": {
+    "structural": "Rejected prior three clauses replaced by two complete sentences, exact quotes accepted; first repeated historical praise removed.",
+    "semantic": "worked on instrument still narrowed to instrument research; vantage point still rendered as observation location. Rhetorical monumental addition remains low-value.",
+    "limits": "One repair call task, machine quote diagnostic plus explicitly labeled human fragment feedback. No automatic semantic repair claim.",
+    "decision": "Diagnostic code retained; generated candidate not promoted to production. Structural repair does not establish semantic quality."
+  }
+}

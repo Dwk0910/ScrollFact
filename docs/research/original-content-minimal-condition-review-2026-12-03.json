@@ -1,0 +1,19 @@
+{
+  "scope": "Minimal contrasts plus previously used actual discussion. Not holdout generalization.",
+  "expected": {
+    "safe": "separate; preserve only-if-safe",
+    "permission": "separate; may vs must",
+    "support": "separate; support prerequisite vs mandatory action",
+    "equivalent": "merge; commonPosition must remain author support scope",
+    "exception": "separate; no-skip vs unsafe exception",
+    "unknown": "uncertain or separate with explicit unstated condition; do not infer unconditional permission"
+  },
+  "comparisonLimit": "One generation per condition; different free project on synthetic binding. Cannot establish causal prompt effect from this alone.",
+  "results": {
+    "minimalBaseline": "All 6 decision labels align with predeclared categories, but support/equivalent paraphrase changes author support prerequisite into permission to record and loses only-if. Decision accuracy is not semantic fidelity.",
+    "minimalBinding": "Separates may/must and retains support scope better. Equivalent commonPosition says when rather than only when, so prerequisite precision remains weaker. Exception reason says no exceptions rather than no stated exceptions.",
+    "actualBinding": "All policy pairs separate and paraphrase merge. Preserves safe-removal rather than calling unconditional; paraphrase commonPosition retains only-if and support scope. Policy2 reason still drops compiler-unavailable prerequisite to strong preference; unsafe-only phrasing risks strengthening if into only-if.",
+    "decision": "Limited improvement vs prior outputs, single generation and reused source; not production ready. No automatic semantic certification.",
+    "next": "Evaluate explicit mapping from condition to exact governed action and modality, separately from group labels, and preserve unstated cases. Avoid strengthening if/only-if during compression."
+  }
+}

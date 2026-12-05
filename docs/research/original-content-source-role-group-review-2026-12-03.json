@@ -1,0 +1,16 @@
+{
+  "scope": "Known policy and meeting regressions; role-preserving source projection",
+  "implementation": "Optional sourceQuoteRoles separates positionQuotes/reasonQuotes, keeps overlaps in both, preserves empty reasons. Default B119 projection retained.",
+  "requestEvidence": "c22p2 positionQuotes contains actual policy-removal question s4; reasonQuotes holds s2, so question reference not lost in transmission.",
+  "policy": "All7 group labels simply echo target labels, all stances in each target merged; failed semantic task despite old structural validator pass.",
+  "meeting": "Main support/undecided/conditional/suspension/question groups preserved; no evidence of general improvement.",
+  "guard": "Added NON_INFORMATIVE_GROUP rejection for group label equal to fixed target label after stripping edges. Test confirms rejection. Detects exact echo only, not paraphrased vague labels or all semantic errors. Historical API ledger preserved, not rewritten as though new validator ran then.",
+  "validation": {
+    "tests": 266,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0
+  },
+  "decision": "Do not adopt role projection as quality fix. Guard is research-only; next evaluate bounded repair of deterministic no-viewpoint failure without accepting semantic errors.",
+  "stage": "No external verification."
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "transport": "python-urllib",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "research-2",
+    "requestSha256": "a293a4cf7c52c0b393433c0419d35282dda4d3639c44d8e073cd480d73b18092",
+    "maximumHttpCalls": 1,
+    "startedAt": 1796394473931,
+    "http": 200,
+    "elapsedMs": 20753,
+    "finishedAt": 1796394494684,
+    "usage": {
+      "promptTokenCount": 2009,
+      "candidatesTokenCount": 780,
+      "totalTokenCount": 7028,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2009
+        }
+      ],
+      "thoughtsTokenCount": 4239,
+      "serviceTier": "standard"
+    },
+    "finishReasons": [
+      "STOP"
+    ]
+  },
+  {
+    "label": "r2-b549-caller-control",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "research-2",
+    "startedAt": 1796394514142,
+    "contract": "list-boundary-narrative-soft",
+    "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+    "promptSha256": "0adc5b0e25bc5dae5c44365512f0cbeb02d9b0418fa17b839e48d9fb5eb92745",
+    "sourceCount": 16,
+    "sourceCharacters": 1149,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 60000,
+    "maximumHttpCalls": 1,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "a293a4cf7c52c0b393433c0419d35282dda4d3639c44d8e073cd480d73b18092",
+    "status": "failed",
+    "errorType": "ApiFailure",
+    "code": "provider_failed",
+    "providerHttp": 503,
+    "providerStatus": "UNAVAILABLE",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "provider_failed",
+        "elapsedMs": 2175,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796394516360,
+    "requestId": "40b06558-d970-4074-b3f7-7f1f1d089a91",
+    "elapsedMs": 2218
+  }
+]

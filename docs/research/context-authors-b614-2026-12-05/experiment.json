@@ -1,0 +1,24 @@
+{
+  "experiment": "B614",
+  "change": "Server restores optional sourceAuthor on anchor and each related original-source endpoint from whitelisted input metadata",
+  "reproduction": "New test failed before fix and passes after",
+  "checks": [
+    "Missing author omitted, not inferred",
+    "Generated author field rejected",
+    "Original output object unchanged",
+    "Saved B613 offline replay restores josephfrazier -> lydell without new generation"
+  ],
+  "validation": {
+    "tests": 498,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "apiCalls": 0,
+  "limits": [
+    "Research output, not operational endpoint",
+    "Not speaker identity of embedded quotation",
+    "B613 deficient explanation remains unchanged, not semantic improvement"
+  ]
+}

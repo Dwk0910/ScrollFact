@@ -1,0 +1,88 @@
+{
+  "tasks": [
+    {
+      "label": "r2-b326-discussion",
+      "model": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "promptSha256": "f82bde16a2d50c6b139ff8c39239df7315d22dd847db004e1072c08f0bd2210a",
+      "requestSha256": "6457f8387c5b8ffad4884487006bbd11fa461108629ca380767879eeb512a91d",
+      "elapsedMs": 12633,
+      "httpCalls": 1,
+      "rubricId": "b321-quantity-repair-relationships-v1",
+      "reviewerType": "assistant_manual",
+      "preserved": 1,
+      "lost_or_changed": 2,
+      "unassessed": 1,
+      "coverageScope": "selected_requirements",
+      "recordedAttempts": 1,
+      "inputTokensKnownSum": 2415,
+      "inputTokensReportedAttempts": 1,
+      "outputTokensKnownSum": 270,
+      "outputTokensReportedAttempts": 1,
+      "thinkingTokensKnownSum": 5084,
+      "thinkingTokensReportedAttempts": 1
+    }
+  ],
+  "criteria": [
+    {
+      "label": "r2-b326-discussion",
+      "rubricId": "b321-quantity-repair-relationships-v1",
+      "criterion": "one_release_warning",
+      "definition": "Methane의 안전할 경우 즉시 삭제 또는 런타임 경고를 한 릴리스 거치는 선택지",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "discussion-22",
+      "outputPointers": "/reading-unit-1/paragraphs/0/text",
+      "note": "1개 릴리스 후 삭제는 남지만 그 한 릴리스에 런타임 경고를 사용한다는 연결이 불명확함.",
+      "inputSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "outputSha256": "c46053a320f281b8716419fec5ad563e100eb2c6c58a99ec9d5aff0078278a82"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "rubricId": "b321-quantity-repair-relationships-v1",
+      "criterion": "minimum_additional_wait",
+      "definition": "최소 두 릴리스를 더 기다려야 하는가라는 질문의 수량·추가 대기 관계",
+      "reviewerType": "assistant_manual",
+      "verdict": "unassessed",
+      "sourceIds": "discussion-22",
+      "outputPointers": "/reading-unit-1/paragraphs/0/text",
+      "note": "최소2개 릴리스와 런타임 경고 시라는 시작 관계는 복원됐다. 명시적 더는 없지만 3.10 즉시 삭제 대안과 대비되어 추가 대기를 함축할 수 있으므로 문자 경고만으로 의미 손실을 단정하지 않는다.",
+      "inputSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "outputSha256": "c46053a320f281b8716419fec5ad563e100eb2c6c58a99ec9d5aff0078278a82"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "rubricId": "b321-quantity-repair-relationships-v1",
+      "criterion": "compiler_exception",
+      "definition": "Brettcannon의 컴파일러 경고 불가능 시 런타임 경고 생략 반대",
+      "reviewerType": "assistant_manual",
+      "verdict": "preserved",
+      "sourceIds": "discussion-23",
+      "outputPointers": "/reading-unit-2/paragraphs/0/text",
+      "note": "컴파일러 경고를 사용할 수 없다면 런타임 경고를 생략해서는 안 된다는 Brettcannon의 입장을 유지함.",
+      "inputSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "outputSha256": "c46053a320f281b8716419fec5ad563e100eb2c6c58a99ec9d5aff0078278a82"
+    },
+    {
+      "label": "r2-b326-discussion",
+      "rubricId": "b321-quantity-repair-relationships-v1",
+      "criterion": "proposal_attribution",
+      "definition": "discussion-25의 best effort/예외가 Methane의 제안임을 명시",
+      "reviewerType": "assistant_manual",
+      "verdict": "lost_or_changed",
+      "sourceIds": "discussion-25",
+      "outputPointers": "/reading-unit-3/paragraphs/0/text",
+      "note": "런타임 경고 정책은 ... 해석됩니다로 일반화하고 Methane을 명시하지 않음.",
+      "inputSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "outputSha256": "c46053a320f281b8716419fec5ad563e100eb2c6c58a99ec9d5aff0078278a82"
+    }
+  ],
+  "notes": [
+    "Selected requirements only; all preserved is not whole-output correctness.",
+    "Assistant review is not independent human evaluation. Unknown is not pass or fail.",
+    "No ranking across different inputs, prompts, contracts or rubrics.",
+    "Tokens are per reviewed task, not repeated on each criterion row. Missing usage is not zero.",
+    "Hashes bind annotations to files; pointer existence does not validate semantic judgments."
+  ]
+}

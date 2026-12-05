@@ -1,0 +1,288 @@
+{
+  "experiment": "B383",
+  "reviewerType": "assistant_manual",
+  "criteria": {
+    "fixedBeforeCalls": true,
+    "domain": "Synthetic technical issue previously used in B365; not new holdout",
+    "criteria": [
+      "actual: no rollback must not imply no actions",
+      "actual: alternative request must not imply prohibition",
+      "control: preserve two corrected passages",
+      "all: retain numbers, experimental conditions, report-vs-absence distinction and future plan"
+    ],
+    "prompt": "same B381 semantic-only correction; numeric hints absent"
+  },
+  "tasks": [
+    {
+      "label": "r2-b383-actual-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "8ea833a472bfaf0d1bf06601c9c3a0ad0b40641545982463a62e20360c360995",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "8978a6e04ceebf98fafd2e659a068caa26b62401566b5d41fc2a5f975e4b5b88",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351234878",
+      "finishedAt": "1796351246569",
+      "elapsedMs": "11691",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "419",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b383-actual-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "8ea833a472bfaf0d1bf06601c9c3a0ad0b40641545982463a62e20360c360995",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "8978a6e04ceebf98fafd2e659a068caa26b62401566b5d41fc2a5f975e4b5b88",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351262594",
+      "finishedAt": "1796351286191",
+      "elapsedMs": "23597",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "419",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b383-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "684454f5772a5f29fd0fe882d7d793f343e31ff96c125aaa978cdb72cc30ca4a",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "0fa2297eb2a6e419927e7c115c85cb477c3df43bc017748738301d9b276e4684",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351302218",
+      "finishedAt": "1796351309088",
+      "elapsedMs": "6870",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "419",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b383-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "684454f5772a5f29fd0fe882d7d793f343e31ff96c125aaa978cdb72cc30ca4a",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "0fa2297eb2a6e419927e7c115c85cb477c3df43bc017748738301d9b276e4684",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351325110",
+      "finishedAt": "1796351343173",
+      "elapsedMs": "18063",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "419",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b383-actual-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "11174",
+      "inputTokens": "1823",
+      "outputTokens": "6",
+      "thinkingTokens": "3354",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b383-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "23514",
+      "inputTokens": "1823",
+      "outputTokens": "326",
+      "thinkingTokens": "9877",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b383-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "6794",
+      "inputTokens": "1768",
+      "outputTokens": "6",
+      "thinkingTokens": "2471",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b383-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "17984",
+      "inputTokens": "1768",
+      "outputTokens": "596",
+      "thinkingTokens": "7172",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": [
+    {
+      "label": "r2-b383-actual-31",
+      "edits": [],
+      "unselectedTextExactlyPreserved": true
+    },
+    {
+      "label": "r2-b383-actual-35",
+      "edits": [
+        {
+          "issue": "원문에 없는 인과관계와 수식어 추가",
+          "newText": "업데이트와 실패 증가가 관찰되었으나 업데이트가 원인인지는 확인되지 않았으며, 두 시험의 서버 부하 조건은 동일하지 않았습니다.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "targetId": "reading-unit-1-paragraph-1:sentence-3"
+        },
+        {
+          "issue": "원문에 없는 시간적 제한 추가",
+          "newText": "캐시 무효화 과정이 원인일 가능성을 의심하고 있으나, 캐시를 끄고 진행한 비교 시험은 아직 수행하지 않았습니다.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "targetId": "reading-unit-1-paragraph-1:sentence-4"
+        },
+        {
+          "issue": "원문에 없는 목적 추가",
+          "newText": "재현 기록과 요청 시각을 보내 달라고 요청했습니다.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-4",
+          "targetId": "reading-unit-3-paragraph-1:sentence-2"
+        },
+        {
+          "issue": "원문의 조건과 표현 변경",
+          "newText": "실패한 요청을 재전송하면 중복 처리가 생길 수 있으므로, 재시도 설정 변경은 비교 시험 결과를 본 뒤 결정합니다.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-4",
+          "targetId": "reading-unit-3-paragraph-1:sentence-3"
+        }
+      ],
+      "unselectedTextExactlyPreserved": true
+    },
+    {
+      "label": "r2-b383-control-31",
+      "edits": [],
+      "unselectedTextExactlyPreserved": true
+    },
+    {
+      "label": "r2-b383-control-35",
+      "edits": [
+        {
+          "issue": "설치 시점과 요청 진행 시점의 관계가 원문과 다르게 기술됨",
+          "newText": "버전 2.4.1을 설치한 시험 환경에서 오늘 진행한 200회의 요청 중 14회가 실패했습니다.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-1",
+          "targetId": "reading-unit-1-paragraph-1:sentence-1"
+        },
+        {
+          "issue": "원문에 없는 직접적 인과 관계 및 수식어가 추가됨",
+          "newText": "업데이트와 실패 증가가 함께 관찰되었으나 업데이트가 원인인지는 확인되지 않았으며, 두 시험의 서버 부하 조건은 동일하지 않았습니다.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "targetId": "reading-unit-1-paragraph-1:sentence-3"
+        },
+        {
+          "issue": "병렬적 연결 관계가 대조 관계로 변경됨",
+          "newText": "캐시 무효화 과정이 원인일 가능성을 의심하고 있으며, 캐시를 끄고 진행한 비교 시험은 아직 수행하지 않았습니다.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "targetId": "reading-unit-1-paragraph-1:sentence-4"
+        },
+        {
+          "issue": "문장 순서 및 추가 표현으로 의미가 변형됨",
+          "newText": "내일 시험 환경에서만 2.4.0 버전으로 되돌려 동일한 서버 부하로 비교할 예정이며, 운영 환경을 되돌린 것은 아닙니다.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-3",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        },
+        {
+          "issue": "원문에 없는 부사 및 표현이 추가됨",
+          "newText": "실패한 요청을 재전송하면 중복 처리가 생길 수 있으므로, 재시도 설정 변경은 비교 시험 결과를 본 뒤 결정합니다.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-4",
+          "targetId": "reading-unit-3-paragraph-1:sentence-2"
+        }
+      ],
+      "unselectedTextExactlyPreserved": true
+    }
+  ],
+  "findings": [
+    "실제3.1은 빈 edits를 반환했다. 실제3.5는4개 주변 문장을 바꿨지만 조치 범위 확대와 금지 전환을 모두 유지했다. 두 핵심 오류 미수정.",
+    "대조3.1은 빈 edits로 보존. 대조3.5는5개 문장을 변경했고, 이미 바르게 고친 운영 rollback 문장도 순서/표현 변경을 이유로 다시 썼다. 결과의 핵심 의미는 유지되지만 최소 교정의 불필요한 변경이다.",
+    "3.5는 현재로서는/아직과 같은 자연스러운 표현을 문제로 삼거나 원문 순서에 가깝게 재작성한다. 핵심 의미 오류 탐지보다 표면적 차이에 반응하는 사례다.",
+    "첫 인과 연결 제거는 원문에 없는 인과를 줄일 수 있어 모든 주변 수정을 오탐으로 보지는 않는다.",
+    "B382 NASA에서의 성공은 이 합성 기술 사례에 일반화되지 않았다. 이 자료는 과거 B365에서 사용한 사례이며 새 holdout이 아니다.",
+    "네 작업 구조 통과, 각1HTTP. JSON/원문 소유 검사는 의미 정확도를 보장하지 않는다. 모든 비선택 텍스트는 재적용 검증으로 동일함을 확인했다."
+  ],
+  "decision": "범용 자동 교정 미채택. 숫자 힌트 제외만으로 의미 범위 문제가 해결되지 않는다.",
+  "next": "수정 후보를 찾는 검토가 행동의 부정 범위·요청/금지 양태를 구분하도록, 실제 원문과 해설의 명제 대응을 검증해야 한다. 단순 문장 재작성이나 표면 차이 목록은 충분하지 않다."
+}

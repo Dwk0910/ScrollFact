@@ -1,0 +1,77 @@
+{
+  "experiment": "B595",
+  "apiCalls": 1,
+  "http": 200,
+  "httpElapsedMs": 4367,
+  "usage": {
+    "completion_tokens": 1644,
+    "total_tokens": 3264,
+    "prompt_tokens": 1620,
+    "reasoning_tokens": 1303
+  },
+  "sameSystemInstruction": true,
+  "sameNonSchemaGenerationConfig": true,
+  "output": {
+    "commentReadings": {
+      "comment-1": {
+        "target": "계단 구간에 조명 설치",
+        "position": "찬성",
+        "reason": "퇴근길에 계단이 어둡게 보여 발을 헛디딘 적이 있기 때문",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "comment-2": {
+        "target": "밤새 모든 구간을 밝히는 조명 방식",
+        "position": "반대",
+        "reason": "집 창으로 빛이 들어와서 빛 침해가 우려됨",
+        "qualification": "사람이 지나갈 때만 켜지는 경우는 받아들일 수 있음",
+        "ownQuoteRef": "all"
+      },
+      "comment-3": {
+        "target": "지원금이 전기료까지 포함되는지 여부",
+        "position": "질문",
+        "reason": "회의록을 확인하지 못해 확정 여부를 알 수 없음",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "comment-4": {
+        "target": "조명 및 카메라 설치와 운영 방안",
+        "position": "조명 설치는 찬성, 카메라 설치는 미정",
+        "reason": "조명 필요성에 동의하지만 카메라 보관·관리·프라이버시 우려와 유지·수리 비용 등에 대한 불확실성",
+        "qualification": "조명이 고장 나면 수리 담당자를 지정하고 수리비를 확보해야 함; 겨울철만 설치에 동의; 시험 설치 후 유지 여부를 주민회의에서 재결정; 두 시설 중 하나라도 안 되면 설치를 미룸; 유지 결정은 아직 확정되지 않음",
+        "ownQuoteRef": "all"
+      }
+    }
+  },
+  "findings": [
+    {
+      "comment": "comment-1",
+      "result": "main_relation_preserved",
+      "detail": "찬성 대상과 자신이 계단에서 헛디딘 경험의 이유 보존."
+    },
+    {
+      "comment": "comment-2",
+      "result": "scope_partial",
+      "detail": "밤새 전 구간 반대와 빛 유입 이유 보존. 조건부 수용의 시간은 유지하지만 계단만이라는 공간 범위 누락. 어두움 우려에 공감한다는 점 생략."
+    },
+    {
+      "comment": "comment-3",
+      "result": "referent_lost",
+      "detail": "전기료 지원 여부 질문은 유지. 미확인 정보의 대상인 주민 전기료 부담 결정이라는 전언을 생략해 회의록에서 무엇의 확정 여부를 모르는지 흐려짐. 질문 자체를 reason로 재구성하여 명시 인과와 혼동될 여지도 있음."
+    },
+    {
+      "comment": "comment-4",
+      "result": "failed",
+      "detail": "조명 찬성/카메라 미정, 겨울 시험/재결정은 유지. 수리담당자 AND 수리비 중 하나라도 미확보라는 조건을 두 시설 중 하나라도 안 되는 경우로 바꿈. 다음 날 수리기한 누락, 별도결정 제안 및 보관주체/기간 질문 생략. 프라이버시 우려는 원문 명시 이유가 아니라 발명."
+    }
+  ],
+  "conclusion": "한국어 출력은 가능했지만 복합 조건의 지시대상 오류·명시되지 않은 이유 생성이 발생. 앞선 영어 출력만 고치면 해결된다는 가설은 지지되지 않는다. 단, 서로 다른 소재·언어·길이여서 언어만의 인과 비교는 아니다.",
+  "decision": "No production provider/prompt change. Do not optimize this case repeatedly. Add the antecedent-switch failure to future meaning-fidelity evaluation.",
+  "next": "원문의 조건 대상(담당자/비용), 그 조건이 걸리는 조치(겨울 시험 설치), 미충족 대안(보류)을 서로 바꾸지 않는지 평가한다. 새로운 필드 추가가 아니라 생성 품질 개선 후보의 필수 판정 항목으로 둔다. 기존 source-frame/관계 추출 실패도 함께 비교한다.",
+  "limitations": [
+    "가상 토론 단일 호출",
+    "수동 검토이며 독립 gold 아님",
+    "실제 사이트·최종 관점 묶음 품질 미평가",
+    "reasoning tokens included in completion tokens"
+  ]
+}

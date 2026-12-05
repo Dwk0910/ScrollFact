@@ -1,0 +1,11 @@
+{
+  "executed": false,
+  "maximumHttpCalls": 1,
+  "caseAndCandidateTexts": "B504 unchanged",
+  "hints": "B506 actual output, not manually corrected",
+  "change": "Unverified source-only frame hints plus source-priority instruction",
+  "goldIncluded": false,
+  "criteria": "B502 reviewer-gold.json, fixed 8 controls",
+  "risk": "힌트 오류 전파",
+  "costAccounting": "추출 6665토큰/11990ms에 검토 비용을 더해 평가"
+}

@@ -1,0 +1,21 @@
+{
+  "before": "new explicit code regression failed, no code entries in markup",
+  "change": "SourceMarkupContext retains explicit code tags and UTF16 spans; exact source text unchanged",
+  "tests": {
+    "tests": 524,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10,
+    "passed": 514
+  },
+  "bootJar": "passed",
+  "apiCalls": 0,
+  "limits": [
+    "repeated text occurrence omitted rather than guessed",
+    "same DOM ownership and hidden-node rules as revision markup",
+    "CSS-only code styling and lost markup unsupported",
+    "B645 already had Markdown code; its generated symbol error is not fixed by this input change",
+    "model-quality effect not measured",
+    "frontend types/documentation only; UI unchanged; server not restarted"
+  ]
+}

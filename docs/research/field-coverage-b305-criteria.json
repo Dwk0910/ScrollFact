@@ -1,0 +1,16 @@
+{
+  "baseline": "B304 43items rejected400",
+  "change": "same fields/prompt/model; partition by original source into20/9/14 items with exact owned draft text",
+  "checks": [
+    "all86 field items retained once",
+    "provider rejection scope",
+    "base missing deletion alternatives",
+    "guided missing minimum2releases",
+    "unknown false positives"
+  ],
+  "limitations": [
+    "schema rejection reason not exposed; cannot assert exact cause",
+    "per-source batching changes review context",
+    "not full semantic certification"
+  ]
+}

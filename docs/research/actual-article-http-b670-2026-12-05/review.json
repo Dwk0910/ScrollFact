@@ -1,0 +1,44 @@
+{
+  "scope": "실제 기사 저장HTML을 현재 HTTP original 경로로 1회 분석",
+  "sourceUrl": "https://n.news.naver.com/article/215/0001274787",
+  "snapshotSha256": "e71572bd160e9e503c231d685f09376ad53592bb93ce53005d4f156c32bfcff3",
+  "seconds": 20.33,
+  "passages": 16,
+  "readingUnits": 3,
+  "comments": 0,
+  "images": 0,
+  "operationsObserved": [
+    "reading_body",
+    "reading_sources"
+  ],
+  "providerAttempts": [
+    {
+      "attempt": 1,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 14158
+    },
+    {
+      "attempt": 1,
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 5020
+    }
+  ],
+  "inputTokens": 38429,
+  "outputTokens": 7027,
+  "references": "all paragraph ownership and check quotes valid",
+  "manualReview": "2일 집계 기준,수치·종목,기타법인의 범위,하반기 비율,외국인 대비,주주환원 계획,자사주 주문 한도 기간/조건,연구원 발언을 보존. 단순 한줄 단위가 아닌3흐름. 마지막 연구원 견해의 본다를 밝혔다로 옮긴 표현은 귀속은 남아 비차단으로 기록.",
+  "imageFinding": {
+    "storedHtml": "img1 has display:none and lazy data-src; correctly excluded by visible snapshot rule",
+    "browserObserved": "실제 IAB 공개 기사에서 img1은 complete=true,naturalWidth=860,display=inline,src로드됨",
+    "src": "https://imgnews.pstatic.net/image/215/2026/12/02/A202612020161_1_20261202210019672.png?type=w860",
+    "conclusion": "저장된 raw HTML 분석을 렌더링된 이미지 처리 검증으로 계산하면 안 됨. 실제 확장 캡처→이미지 입력 흐름 추가검증 필요"
+  },
+  "limitations": [
+    "신규 프론트/확장 전체사용흐름 미검증",
+    "기사에 댓글 데이터없음;댓글없는경우의정상빈응답만검증",
+    "사진은이번AI요청에포함되지않음",
+    "원문 주장 내용의 외부사실확인은 수행하지않음"
+  ]
+}

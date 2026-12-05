@@ -1,0 +1,61 @@
+{
+  "scope": "Generic temporal/modality/naming instruction on previously failed NPS region and independent full Firefox source. Known NPS errors not held out.",
+  "predeclaredChecks": [
+    "All-day checkout reentry must not become after-noon-only",
+    "Horseback two-hours-prior means earliest entry, not deadline",
+    "Photo ID and entrance locations preserved",
+    "Firefox language rollout/download prerequisite/offline scope/Perplexity optionality preserved",
+    "No replacement of readable narrative with copied source"
+  ],
+  "adoption": "Rejected for production. Generic instruction improves some details in one known case but not temporal/modal fidelity or named actors. Local-ID grammar passes are not semantic success.",
+  "results": [
+    {
+      "label": "r2-b211-local-conditions",
+      "status": "narrative_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 22453,
+          "inputTokens": 13781,
+          "outputTokens": 3105,
+          "thinkingTokens": 6538
+        }
+      ]
+    },
+    {
+      "label": "r2-b211-firefox",
+      "status": "narrative_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 11199,
+          "inputTokens": 3226,
+          "outputTokens": 1381,
+          "thinkingTokens": 2897
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "nps": [
+      "Checkout all-day permission restored; named entrances and west office location preserved.",
+      "Horseback up to two hours prior still rendered 최대 2시간 전까지, failing temporal direction clarity.",
+      "Partial screenshots may not be accepted becomes 인정되지 않음, strengthening uncertain rule.",
+      "Photo qualifier dropped from valid photo ID; will be asked becomes 요구할 수 있어요.",
+      "First sentence generalizes all-area reservation before qualified later sentence. Conditions should be attached at point of claim."
+    ],
+    "firefox": [
+      "Rollout languages, download prerequisite, offline scope, needed portions not entire page at once, target language, settings path, icon origin, optional global search retained.",
+      "Mozilla research/commitment becomes 모바일 연구/모바일의 약속: named actor corruption despite naming instruction.",
+      "Perplexity introduction in last release omitted; current-relative today language and publisher privacy claims remain insufficiently attributed."
+    ]
+  }
+}

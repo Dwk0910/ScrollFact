@@ -1,0 +1,31 @@
+{
+  "experiment": "B591",
+  "productionChanges": false,
+  "researchChange": "Reuse existing CommentPositionsResearch schema and validator in Groq replay, without new interpretation schema or automatic fallback.",
+  "inputComparison": {
+    "contentsSameAsB588": true,
+    "changed": "existing multi-position instruction/schema replaces single interpretation contract",
+    "source": "known eight-comment issue3753, not a holdout"
+  },
+  "result": "no valid answer; semantic effect not evaluated",
+  "httpCalls": 1,
+  "http": 400,
+  "providerErrorCode": "json_validate_failed",
+  "elapsedMs": 14160,
+  "usage": null,
+  "usageNote": "No usage object returned; do not treat as zero tokens or successful free request. Rate header counters are not a substitute for token usage.",
+  "decision": "No repeat of identical request, no loosening to unchecked JSON, no provider/production contract switch. Cannot infer all structured arrays or all Groq models fail from one trial.",
+  "validation": {
+    "backendTests": 490,
+    "passed": 480,
+    "skipped": 10,
+    "failures": 0,
+    "bootJar": "passed"
+  },
+  "limits": [
+    "provider error contains no retained final answer",
+    "exact generation failure cause not established",
+    "protocol failure cannot be scored as semantic-quality failure"
+  ],
+  "next": "Do not add another representation merely to get a passing output. Review reusable whole-comment reference examples and source-condition coverage before any next live candidate; preserve existing production path."
+}

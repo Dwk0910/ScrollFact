@@ -1,0 +1,17 @@
+{
+  "change": "provider/model only; same captured Gemini production clustering input, first reading, schema and instruction",
+  "model": "openai/gpt-oss-120b",
+  "reasoningEffort": "medium",
+  "criteria": [
+    "comment2 proposal and comment3 rebuttal not presented as same stance",
+    "comment6 question not labeled explicit removal request",
+    "no invented scope in labels",
+    "initial comment8 omissions remain separate; grouping cannot certify detailed completeness"
+  ],
+  "limitations": [
+    "known development issue",
+    "single call cannot establish reliability",
+    "model output not a verified fact",
+    "provider request formats differ"
+  ]
+}

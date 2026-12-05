@@ -1,0 +1,101 @@
+{
+  "scope": "Manually selected actual source pairs to distinguish recognition from retrieval; not automatic retrieval success. Original whole-passage prompt unchanged.",
+  "expected": {
+    "camp-early": "112→113 condition: earlier-than-camping-entry needs off-hours or separate reservation",
+    "camp-scope": "112→114 scope: campground-specific Bear Lake access",
+    "camp-long": "Different named campgrounds; may be useful contrast of category exceptions but not factual contradiction. Pair alone lacks126/127 Longs Peak context, so interpret with caution.",
+    "unrelated": "112 campground reservation and99 night-before general release; no direct qualifying relation required"
+  },
+  "status": "completed",
+  "results": [
+    {
+      "label": "r2-b216-camp-early",
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "code": null,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 9686,
+          "inputTokens": 654,
+          "outputTokens": 33,
+          "thinkingTokens": 1025
+        }
+      ]
+    },
+    {
+      "label": "r2-b216-camp-scope",
+      "status": "failed",
+      "httpCalls": 2,
+      "code": "provider_failed",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 2490,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 1988,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b216-camp-long",
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "code": null,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 4078,
+          "inputTokens": 610,
+          "outputTokens": 33,
+          "thinkingTokens": 1206
+        }
+      ]
+    },
+    {
+      "label": "r2-b216-unrelated",
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "code": null,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 11343,
+          "inputTokens": 685,
+          "outputTokens": 4,
+          "thinkingTokens": 782
+        }
+      ]
+    }
+  ],
+  "manualAssessment": {
+    "camp-early": "Correct112→113 condition found; whole-document retrieval missed it. Selected pair diagnosis, not autonomous success.",
+    "camp-scope": "503 twice; no semantic output, not classified as wrong answer.",
+    "camp-long": "112→128 condition selected, appropriately not contrast/contradiction. Needs explanatory text evaluation before any notice: named campground scope differs.",
+    "unrelated": []
+  },
+  "decision": "Pair recognition is possible on selected examples. Selection/retrieval remains a bottleneck. Do not quadratic-scan every pair or claim missing scope case solved; candidate retrieval needs full-source scope preservation and no forced links."
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Research-only source pair comparison, no existing AI interpretation or group label in input. Actual policy discussion plus synthetic meeting control.",
+  "predeclared": {
+    "policy-1": "Optional runtime vs compiler-unavailable no-skip: do not merge as equivalent.",
+    "policy-2": "Same author at different points: general optional rule vs strong preference with unsafe exception; do not invent shared detailed exception. Uncertain/evolution can be justified; no blanket endorsement of semantic identity.",
+    "policy-3": "No-skip if compiler unavailable vs unsafe exception: do not transfer exception to first author.",
+    "paraphrase": "Both anonymity prerequisite and recording nonmandatory; merge without making anonymity sufficient for mandatory recording."
+  },
+  "limits": [
+    "The same underlying source is reused, not a new holdout.",
+    "Full comments may contain multiple positions; this assesses pair comparison, not final per-position membership.",
+    "No pairwise decision should automatically certify group-label semantics."
+  ],
+  "b171": {
+    "result": "1 HTTP; 4 decisions structurally validated. policy1/3 separate, policy2 merge, paraphrase merge.",
+    "semanticProblems": [
+      "policy1 reason drops when-it-seems-safe and asserts permission even without compiler warning beyond what author expressly conditions.",
+      "policy2 commonPosition combines immediate removal with unsafe exception, attributing details to both.",
+      "paraphrase shifts condition for supporting recording toward a general rule requiring anonymity for recording; preserve author stance scope."
+    ],
+    "decision": "Not suitable as automatic grouping certificate.",
+    "requestCheck": "All interpreted target/stance/reason/qualification empty; only source spans and authorship metadata."
+  },
+  "b172_predeclared": "Remove authorId only; same prompt/model/project/source. Quote speaker strings remain for quote provenance, so this is metadata ablation, not fully blinded authorship. One sample cannot distinguish sampling variance from author effect.",
+  "b172": {
+    "httpCalls": 2,
+    "result": "3 policy pairs separate; paraphrase merge.",
+    "failure": "policy2 reason first preserves when safe, then calls left permission unconditional removal. Contradictory explanation and omission of compiler-unavailable prerequisite remain.",
+    "conclusion": "Changed decision is not proof of author effect or improved fidelity. Do not deploy pair classifier based on decision labels alone.",
+    "next": "Test minimal-edit contrasts with independent expected condition/modality coverage, including conditional permission vs unconditional permission, under source-only input. Retain original cases and valid paraphrase controls."
+  }
+}

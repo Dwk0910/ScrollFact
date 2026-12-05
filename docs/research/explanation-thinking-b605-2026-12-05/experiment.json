@@ -1,0 +1,135 @@
+{
+  "experiment": "B605",
+  "decision": "Do not enable HIGH for explanation-first candidate: hard omissions persist and new temporal wording error",
+  "httpCalls": 3,
+  "runs": [
+    {
+      "label": "r2-b605-korean-high",
+      "baseline": "r2-b602-korean",
+      "onlyWireDifference": "generationConfig.thinkingConfig.HIGH",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 3533,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7722,
+          "inputTokens": 916,
+          "outputTokens": 328,
+          "thinkingTokens": 2289
+        }
+      ],
+      "elapsedMs": 12468,
+      "usage": {
+        "promptTokenCount": 916,
+        "candidatesTokenCount": 328,
+        "totalTokenCount": 3533,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 916
+          }
+        ],
+        "thoughtsTokenCount": 2289,
+        "serviceTier": "standard"
+      },
+      "baselineUsage": {
+        "promptTokenCount": 916,
+        "candidatesTokenCount": 324,
+        "totalTokenCount": 1240,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 916
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": "작성자는 퇴근길에 계단이 잘 보이지 않아 발을 헛디딘 경험을 이유로 들어, 계단 구간에 조명을 설치하는 것에 찬성하고 있습니다.",
+        "comment-2": "작성자는 계단이 어둡다는 우려에는 공감하면서도, 밤새도록 모든 구간을 켜두는 방식은 집 창문으로 빛이 들어온다는 이유로 반대합니다. 다만 사람이 지나갈 때만 켜지는 방식이라면 조명 설치를 받아들일 수 있다고 말합니다.",
+        "comment-3": "작성자는 지원금이 설치비뿐만 아니라 전기료까지 지원하는지 질문하고 있습니다. 전기료를 주민이 부담하기로 결정되었다는 말을 들었으나, 회의록을 확인하지 못해 확정된 사안인지는 알지 못한다고 밝힙니다.",
+        "comment-4": "작성자는 카메라와 조명을 분리해서 결정하자며, 조명 설치는 찬성하지만 카메라는 영상 보관 주체와 기간을 먼저 알기 전까지 찬반을 정하지 못했다고 합니다. 조명은 다음 날까지 수리할 담당자가 정해지고 수리비가 확보되는 조건을 충족할 때만 겨울 동안 시험 설치하는 데 동의하며, 둘 중 하나라도 충족되지 않으면 미루어야 한다는 입장입니다. 또한 시험 설치 후에는 주민회의에서 유지할지 걷어낼지 다시 선택하자고 제안하며, 영구 유지가 확정된 것은 아니라고 덧붙입니다."
+      }
+    },
+    {
+      "label": "r2-b605-public-high",
+      "baseline": "r2-b604-new-discussion",
+      "onlyWireDifference": "generationConfig.thinkingConfig.HIGH",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10021,
+          "inputTokens": 1958,
+          "outputTokens": 518,
+          "thinkingTokens": 2430
+        }
+      ],
+      "elapsedMs": 10068,
+      "usage": {
+        "promptTokenCount": 1958,
+        "candidatesTokenCount": 518,
+        "totalTokenCount": 4906,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1958
+          }
+        ],
+        "thoughtsTokenCount": 2430,
+        "serviceTier": "standard"
+      },
+      "baselineUsage": {
+        "promptTokenCount": 1958,
+        "candidatesTokenCount": 579,
+        "totalTokenCount": 2537,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1958
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": "작성자 ZaidShaikh-2005는 질문자의 설정이 올바라 보인다고 확인하며, 마지막 테스트로 크론 일정을 매시 정각이 아닌 시간(예: 7,17,27,37,47,57 * * * *)으로 변경하여 메인 브랜치에 커밋하고 모니터링해 보라고 제안한다. 만약 그래도 예약된 실행이 전혀 나타나지 않는다면, 저장소 이름과 워크플로 ID, 놓친 UTC 트리거 시각을 포함하여 깃허브 지원팀에 신고하라고 안내한다. 이와 유사하게 수동 실행은 정상 작동하지만 스케줄 이벤트가 등록되지 않는 사례가 있었다고 덧붙인다.",
+        "comment-2": "작성자 TeWei02는 지원 티켓을 열기 전에 확인해 봐야 할 두 가지 문서화된 원인과 대안을 제시한다. 첫째, 스케줄 실행은 최선 노력(best-effort) 방식으로 고부하 시기(특히 매시 정각)에는 지연되거나 누락될 수 있으며, 질문자가 사용한 5분 주기(*/5) 크론은 고부하시 가장 먼저 누락되는 최악의 조건이라 UI에 흔적이 남지 않는다고 설명한다. 둘째, 크론은 UTC 기준으로 작동하므로 현지 시간으로 오인했을 수 있음을 지적한다(다만 */5 테스트는 종일 실행되므로 이와 무관하다). 60일 비활성 자동 비활성화 규칙은 공개 저장소에만 적용되므로 이 비공개 저장소에는 해당하지 않는다고 본다. 이에 대한 대안으로 UI 대신 API를 통해 상태를 조회하여 저장소의 활성 여부 등을 확인하고, 수동 토글보다 강력한 초기화 방식인 크론 일정 변경 커밋을 통해 비정기적이고 정각을 피한 일정(예: 17 */2 * * *)으로 24시간 동안 제어 테스트를 진행하라고 제안한다. 그래도 총 실행 횟수가 0이면 깃허브 측 문제이므로 저장소 이름, 파일 경로, UTC 타임스탬프를 담아 티켓을 작성하라고 안내하며, 부가적으로 그 당시의 깃허브 상태 페이지나 결제 한도를 확인해 보라고 덧붙인다."
+      }
+    }
+  ],
+  "review": {
+    "korean": [
+      "resident-payment uncertainty, next-day repair AND funds, winter trial, postpone, later keep/remove retained as baseline",
+      "camera storage-before-decision becomes explicit until prerequisite; original only juxtaposes undecided and question",
+      "permanent retention adds permanence not explicit in original; baseline did not add permanent"
+    ],
+    "public": [
+      "UTC exception restored; C1 conditional escalation preserved",
+      "manual workflow_dispatch control still omitted",
+      "billing counterevidence4/2000minutes still omitted",
+      "sparse fixed recurring schedule mistranslated as 비정기적, contradicting shown cron",
+      "API checks compressed to activation etc, losing explicit run count and archival/disabled distinctions",
+      "best-effort literal awkwardness remains"
+    ]
+  },
+  "comparisonLimits": [
+    "Historical baseline, one output each",
+    "HIGH is one configuration, not evidence that all reasoning models fail",
+    "Retry503 usage not reported, not counted as zero token usage",
+    "No production changes; structural test success not semantic success"
+  ],
+  "next": "No more HIGH or prompt tweaking on these cases. The next candidate needs to preserve source meaning while providing explanation; do not substitute raw-source display for standalone understandable explanation."
+}

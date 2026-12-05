@@ -1,0 +1,142 @@
+{
+  "experiment": "B629",
+  "decision": "current_condition_interpretation_improved_revision_history_incomplete",
+  "wireComparison": "실제productioninitial-request의지침/설정/원문같음. 구조쪽은context.markup4개와빈기존맥락필드추가.",
+  "baseline": [
+    "금18및목17을신규마감으로함께설명",
+    "5000및3000을외부이용료로함께설명",
+    "신청확정아님/추첨·취소기한·다음달신규예약/기존환불미정은보존"
+  ],
+  "withMarkup": [
+    "신규마감목17로변경을설명,금18취소기한은유지",
+    "외부회당3000/주민무료구별",
+    "다음달신규예약적용/기존환불미정보존",
+    "수정날짜나악의지어내지않음"
+  ],
+  "remaining": [
+    "삭제된신규마감금18/이전회당5000은해설에서빠짐. 현재조건판독은개선됐지만원문의변경이력전체보존은아님.",
+    "합성공지1건각1회. 실제게시글·댓글·겹친수정표시일반화미검증."
+  ],
+  "runs": [
+    {
+      "label": "r2-b629-without",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796448794372,
+      "contract": "production-narrative",
+      "caseSha256": "2ae7225b5c84d425e5115f2d2678f6349596c1ba38382a70b2483b36c4c779a4",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 4,
+      "sourceCharacters": 280,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "progressEvents": [
+        {
+          "stage": "requesting",
+          "attempt": 1,
+          "maxAttempts": 2,
+          "at": 1796448795026
+        },
+        {
+          "stage": "validating",
+          "attempt": 0,
+          "maxAttempts": 0,
+          "at": 1796448809295
+        }
+      ],
+      "requestImplementation": "GeminiNarrativeReader",
+      "generationScope": "initial_and_optional_repair",
+      "actualSystemInstructionSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "requestSha256": "b5d9645da5609732a04e20593567c7d0f75da3897c6b5fb7f9353e71e96c2f2c",
+      "normalizedRequestSha256": "4104ce3d0e91eb510b083caa489e8c4d7d4c86c5f8488b1390910c3f9b39c845",
+      "normalizedRequestVersion": "research-stable-v1",
+      "usage": {
+        "promptTokenCount": 2927,
+        "outputIncludingThoughts": 3217
+      },
+      "status": "validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 14268,
+          "inputTokens": 2927,
+          "outputTokens": 446,
+          "thinkingTokens": 2771
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796448809335,
+      "requestId": "16005f40-1d98-4fd2-a89e-eb087fe8f970",
+      "elapsedMs": 14963
+    },
+    {
+      "label": "r2-b629-with",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796448825357,
+      "contract": "production-narrative",
+      "caseSha256": "bebec688ef5e6b4960925e435decbe97e5f82beac36258a8ce70825961f909a6",
+      "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "sourceCount": 4,
+      "sourceCharacters": 280,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 60000,
+      "budgetMs": 125000,
+      "maximumHttpCalls": 2,
+      "progressEvents": [
+        {
+          "stage": "requesting",
+          "attempt": 1,
+          "maxAttempts": 2,
+          "at": 1796448825427
+        },
+        {
+          "stage": "validating",
+          "attempt": 0,
+          "maxAttempts": 0,
+          "at": 1796448833385
+        }
+      ],
+      "requestImplementation": "GeminiNarrativeReader",
+      "generationScope": "initial_and_optional_repair",
+      "actualSystemInstructionSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+      "requestSha256": "65f08383badf76954516e836be022c4fbed3af9b815a6d68575620f18a2a755e",
+      "normalizedRequestSha256": "cfb2032482a56261b767e43b1ac58d72a2111c07b9deded88908f5afd0429faa",
+      "normalizedRequestVersion": "research-stable-v1",
+      "usage": {
+        "promptTokenCount": 3077,
+        "outputIncludingThoughts": 2488
+      },
+      "status": "validated",
+      "units": 3,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7957,
+          "inputTokens": 3077,
+          "outputTokens": 273,
+          "thinkingTokens": 2215
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796448833406,
+      "requestId": "daf17419-ccf7-4a5e-9e0a-0583595f83d4",
+      "elapsedMs": 8049
+    }
+  ],
+  "httpCalls": 2,
+  "tokenNote": "보고총토큰6144/5565,입력+150. 1회비교로평균비용·성공률일반화금지.",
+  "productionPromptChanged": false,
+  "serverRestarted": false
+}

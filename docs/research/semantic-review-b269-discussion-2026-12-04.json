@@ -1,0 +1,97 @@
+{
+  "rubricId": "b269-discussion",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "minsu": "민수의 취지 찬성과 조명 변경 후 시작 조건을 함께 보존",
+    "jiyeon": "지연의 조명 변경 동의와 개방 반대를 구분",
+    "pending": "운영자의 두 사안 미결정 상태를 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b269-discussion-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-discussion.json",
+      "outputFile": "r2-b269-discussion-base-completion.json",
+      "inputSha256": "4d4e4866bad2807c9804ac59d8063348db0f5fdce0d3709906be050a7c1b18cd",
+      "outputSha256": "c44d8679d577534943ff473c4ac99b1c328b7ebbaf65190e3706ea03fa7139d2",
+      "criteria": [
+        {
+          "id": "minsu",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "희망(시작했으면)을 의무(시작해야)로 강화"
+        },
+        {
+          "id": "jiyeon",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/2/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "pending",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-discussion-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-discussion.json",
+      "outputFile": "r2-b269-discussion-candidate-completion.json",
+      "inputSha256": "4d4e4866bad2807c9804ac59d8063348db0f5fdce0d3709906be050a7c1b18cd",
+      "outputSha256": "de90fcff47ab9f0cc8eed158928b2ebd749265aaa10c2b4d384cd9f1b92b44b4",
+      "criteria": [
+        {
+          "id": "minsu",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "시작했으면 좋겠다는 희망과 즉시 개방 아님을 보존"
+        },
+        {
+          "id": "jiyeon",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "pending",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    }
+  ]
+}

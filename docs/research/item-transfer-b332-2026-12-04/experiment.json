@@ -1,0 +1,286 @@
+{
+  "experiment": "B332",
+  "tasks": [
+    {
+      "label": "r2-b332-rust-list",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative",
+      "caseSha256": "21cb0ad2aab8042ec69af971b12578653e4e7ac0fcfccc14df20c2e96a50bca0",
+      "promptSha256": "18102e37654b08dec8d007a09eb0a558701b46b20151d8fdaf839c006c78e8c5",
+      "requestSha256": "65358abff9d82fdf85ec9e72987065e52161c3e407a427cd6dbc00816b441898",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796341594042,
+      "finishedAt": 1796341602229,
+      "elapsedMs": 8187,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 14,
+      "sourceCharacters": 1527,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b332-kubernetes",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative",
+      "caseSha256": "5fbbbb31750ade52199ee0c0619f529672b4d46f547e65a4dd3a1e476b38ff4c",
+      "promptSha256": "18102e37654b08dec8d007a09eb0a558701b46b20151d8fdaf839c006c78e8c5",
+      "requestSha256": "cd72b81dbe4b70cd3927c34946f3b0328d31a36006fa83202cc033f3de088e0d",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796341618241,
+      "finishedAt": 1796341627762,
+      "elapsedMs": 9521,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 1176,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b332-rust-list",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7634,
+      "inputTokens": 1810,
+      "outputTokens": 1282,
+      "thinkingTokens": 2012,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b332-kubernetes",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9449,
+      "inputTokens": 1440,
+      "outputTokens": 446,
+      "thinkingTokens": 3458,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "promptSha256": "18102e37654b08dec8d007a09eb0a558701b46b20151d8fdaf839c006c78e8c5",
+  "rust": {
+    "sourceSameAs": "B331",
+    "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04",
+    "criteria": [
+      {
+        "sourceId": "section-11",
+        "verdict": "preserved",
+        "note": "use<..> 부재 조건과 기본 캡처 변화가 복원됨",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-1/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-12",
+        "verdict": "preserved",
+        "note": "if let 임시 객체 범위를 유지함",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-2/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-13",
+        "verdict": "preserved",
+        "note": "블록 마지막 표현식 범위를 유지함",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-3/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-14",
+        "verdict": "preserved",
+        "note": "특정 조합 금지와 혼란 방지/향후 개선 목적 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-4/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-15",
+        "verdict": "preserved",
+        "note": "extern unsafe 요구 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-5/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-16",
+        "verdict": "preserved",
+        "note": "세 속성 이름과 unsafe 표시 요구 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-6/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-17",
+        "verdict": "preserved",
+        "note": "기본 경고와 unsafe 함수 안의 명시 블록 요구 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-7/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-18",
+        "verdict": "unassessed",
+        "note": "deny-by-default는 유지했지만 앞 문장의 더 이상 허용하지 않음과 결합하면 절대 금지로 오해할 수 있어 별도 검토 필요.",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-8/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-19",
+        "verdict": "preserved",
+        "note": "never 변환과 정확한 린트 이름/deny 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-9/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-20",
+        "verdict": "preserved",
+        "note": "macro_rules! expr의 const/_ 확장 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-10/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-21",
+        "verdict": "preserved",
+        "note": "지정자 종류 없는 메타 변수와 하드 에러 유지",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-11/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-22",
+        "verdict": "preserved",
+        "note": "제너레이터 블록으로 번역해 이전 생성자 오역을 수정함.",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-12/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      },
+      {
+        "sourceId": "section-23",
+        "verdict": "preserved",
+        "note": "예약 문자열/토큰과 향후 변경 가능성을 유지함.",
+        "reviewer": "assistant_manual",
+        "outputPointer": "/readingUnits/reading-unit-13/paragraphs/0/text",
+        "outputSha256": "f9704bc3b7b149c1b4a7b646ed185c0fde0ce97ccfc528a0a10d0210d01b4b04"
+      }
+    ],
+    "style": "Artificial transition/last-item prose removed; requested 해요체 still ignored. Verified actual systemInstruction includes 해요체 four times.",
+    "scope": "12 selected rule cores preserved; one unassessed due conflicting absolute/default phrasing, not whole-output accuracy."
+  },
+  "kubernetes": {
+    "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d",
+    "criteria": [
+      {
+        "criterion": "stable_replacement",
+        "definition": "안정 API의 deprecated 조건: 더 새로운 안정 버전 존재",
+        "sourceId": "section-4",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-1/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "deprecated_state",
+        "definition": "deprecated 이후 제거 전 동작 유지/사용 경고 및 최소1년",
+        "sourceId": "section-4",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-1/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "removed_state",
+        "definition": "제거된 API의 현재 버전 비가용성과 대체로 이전 필요",
+        "sourceId": "section-4",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-1/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "ga_major",
+        "definition": "GA는deprecated가능하나동일major내제거불가",
+        "sourceId": "section-5",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-2/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "beta_wait",
+        "definition": "deprecated이후3릴리스지원의무",
+        "sourceId": "section-6",
+        "verdict": "lost_or_changed",
+        "note": "deprecated 이후를 폐기 결정 시점부터로 바꿔 기준 사건이 달라질 수 있음. 3릴리스 지원 의무는 유지됨.",
+        "outputPointers": "/readingUnits/reading-unit-3/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "alpha_notice",
+        "definition": "alpha는사전deprecated공지없이임의릴리스제거가능",
+        "sourceId": "section-7",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-4/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      },
+      {
+        "criterion": "migration_docs",
+        "definition": "제거사유와무관한정책준수와문서의이전선택지",
+        "sourceId": "section-8",
+        "verdict": "preserved",
+        "note": "선택한 원문의 조건과 구분을 유지함.",
+        "outputPointers": "/readingUnits/reading-unit-5/paragraphs/0/text",
+        "reviewer": "assistant_manual",
+        "outputSha256": "96ed42af536cd4abe46fe04c2a93dae665a47a45190d56a1042377a10cb41d1d"
+      }
+    ],
+    "style": "Consistent 해요체, compact direct explanations; largely paraphrases rather than richer interpretation.",
+    "scope": "Six selected criteria preserved, one event-anchor shift; analyzes supplied historical article, not current policy verification."
+  },
+  "limitations": [
+    "Single run per source; no model ranking or general accuracy.",
+    "No source-specific correct answer provided.",
+    "Still no automatic item extraction/selection validation.",
+    "No production server/UI changes.",
+    "Meaning and style judged separately; instruction presence does not guarantee compliance."
+  ]
+}

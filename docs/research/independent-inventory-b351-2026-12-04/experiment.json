@@ -1,0 +1,389 @@
+{
+  "experiment": "B351",
+  "tasks": [
+    {
+      "label": "r2-b351-candidate-inventory",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-bound-frames",
+      "caseSha256": "344952f0623030215c338aed17fc7cd96601841db754e67f88f395845b1ce3e6",
+      "promptSha256": "f8b9d94d0f8f2d853aac044f2c89bf20afa4119dae2d276b484c05ac82f8aac2",
+      "requestSha256": "00ff02a6918d76c97c5a4ce45b95b72935c57f7c6b0d91dd6104129ac4e14151",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "frames_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345229674,
+      "finishedAt": 1796345237339,
+      "elapsedMs": 7665,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 6,
+      "sourceCharacters": 460,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b351-source-inventory",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-bound-frames",
+      "caseSha256": "52fade7f63e4e815e41685135e5106f8801bc8186e1a7481714e7650bf6c79c9",
+      "promptSha256": "f8b9d94d0f8f2d853aac044f2c89bf20afa4119dae2d276b484c05ac82f8aac2",
+      "requestSha256": "e19559b894a182347f870ee08ee504e8996538ce21a8d84d6cfe3e67c8204860",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "frames_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345253368,
+      "finishedAt": 1796345263697,
+      "elapsedMs": 10329,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 4,
+      "sourceCharacters": 1574,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b351-candidate-inventory",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 6984,
+      "inputTokens": 744,
+      "outputTokens": 589,
+      "thinkingTokens": 2538,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b351-source-inventory",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10259,
+      "inputTokens": 799,
+      "outputTokens": 885,
+      "thinkingTokens": 3774,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "design": "Generate candidate and source inventories independently using source-bound-frames; no verdict or counterpart supplied. Six candidate passages and four original passages.",
+  "results": {
+    "r2-b351-candidate-inventory": {
+      "candidate-1": [
+        {
+          "action": "시간을 보내고 있다",
+          "actor": "탐사선",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "첫 진입 이후",
+            "가장 중요한 물리적 과정이 일어나는",
+            "더 많은"
+          ],
+          "target": "코로나 영역",
+          "sourceQuote": "첫 진입 이후 탐사선은 가장 중요한 물리적 과정이 일어나는 코로나 영역에서 더 많은 시간을 보내고 있어요."
+        }
+      ],
+      "candidate-10": [
+        {
+          "action": "이다",
+          "actor": "그녀",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [],
+          "target": "NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자",
+          "sourceQuote": "NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자인 그녀는 이 데이터가 과학계에 또 다른 관점을 제공하기 때문에 매우 중요하다고 덧붙였어요."
+        },
+        {
+          "action": "중요하다고 덧붙였다",
+          "actor": "그녀",
+          "attribution": "그녀",
+          "kind": "reported_event",
+          "qualifiers": [
+            "과학계에 또 다른 관점을 제공하기 때문에",
+            "매우"
+          ],
+          "target": "이 데이터",
+          "sourceQuote": "NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자인 그녀는 이 데이터가 과학계에 또 다른 관점을 제공하기 때문에 매우 중요하다고 덧붙였어요."
+        }
+      ],
+      "candidate-13": [
+        {
+          "action": "시간을 보내고 있다",
+          "actor": "탐사선",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "최초의 태양 진입 이후",
+            "대부분의 중요 물리적 과정이 일어나는",
+            "더 많은"
+          ],
+          "target": "코로나 안",
+          "sourceQuote": "최초의 태양 진입 이후 탐사선은 대부분의 중요 물리적 과정이 일어나는 코로나 안에서 더 많은 시간을 보내고 있어요."
+        }
+      ],
+      "candidate-20": [
+        {
+          "action": "위치시킨다",
+          "actor": "이 타원형 궤도",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "3개월마다",
+            "태양으로부터 이상적인 거리에"
+          ],
+          "target": "탐사선",
+          "sourceQuote": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요."
+        },
+        {
+          "action": "거리이다",
+          "actor": "이 타원형 궤도",
+          "attribution": "",
+          "kind": "evaluation",
+          "qualifiers": [],
+          "target": "태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도",
+          "sourceQuote": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요."
+        },
+        {
+          "action": "유지할 예정이다",
+          "actor": "탐사선",
+          "attribution": "",
+          "kind": "plan",
+          "qualifiers": [
+            "1차 임무 기간 내내"
+          ],
+          "target": "이 궤도",
+          "sourceQuote": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요."
+        }
+      ],
+      "candidate-21": [
+        {
+          "action": "이다",
+          "actor": "켈리 코렉",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [],
+          "target": "NASA 본부의 프로그램 과학자이자 이 임무의 장비 중 하나와 관련된 작업에 참여한 태양물리학자",
+          "sourceQuote": "켈리 코렉은 NASA 본부의 프로그램 과학자이자 이 임무의 장비 중 하나와 관련된 작업에 참여한 태양물리학자예요."
+        }
+      ],
+      "candidate-7": [
+        {
+          "action": "설계, 제작 및 운영하고 있다",
+          "actor": "APL",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "메릴랜드주 로럴 캠퍼스에서"
+          ],
+          "target": "이 탐사선",
+          "sourceQuote": "APL은 메릴랜드주 로럴 캠퍼스에서 이 탐사선을 설계, 제작 및 운영하고 있어요."
+        }
+      ]
+    },
+    "r2-b351-source-inventory": {
+      "section-13": [
+        {
+          "action": "is",
+          "actor": "The data",
+          "attribution": "Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments",
+          "kind": "evaluation",
+          "qualifiers": [
+            "so important",
+            "for the science community",
+            "because it gives us another vantage point"
+          ],
+          "target": "data",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments. “By getting firsthand accounts of what’s happening in the solar atmosphere, Parker Solar Probe has revolutionized our understanding of the Sun.”"
+        },
+        {
+          "action": "has revolutionized",
+          "actor": "Parker Solar Probe",
+          "attribution": "Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments",
+          "kind": "evaluation",
+          "qualifiers": [
+            "by getting firsthand accounts of what’s happening in the solar atmosphere"
+          ],
+          "target": "our understanding of the Sun",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments. “By getting firsthand accounts of what’s happening in the solar atmosphere, Parker Solar Probe has revolutionized our understanding of the Sun.”"
+        }
+      ],
+      "section-15": [
+        {
+          "action": "has been spending",
+          "actor": "the spacecraft",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "since that initial pass into the Sun",
+            "more",
+            "in the corona"
+          ],
+          "target": "time",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur."
+        },
+        {
+          "action": "occur",
+          "actor": "most of the critical physical processes",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "in the corona"
+          ],
+          "target": "the corona",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur."
+        }
+      ],
+      "section-8": [
+        {
+          "action": "has spent",
+          "actor": "Parker Solar Probe",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "the last six years"
+          ],
+          "target": "setting up for this moment",
+          "sourceQuote": "Parker Solar Probe has spent the last six years setting up for this moment. Launched in 2018, the spacecraft used seven flybys of Venus to gravitationally direct it ever closer to the Sun. With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit. This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission."
+        },
+        {
+          "action": "used",
+          "actor": "the spacecraft",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "launched in 2018",
+            "seven flybys of Venus",
+            "gravitationally",
+            "ever closer to the Sun"
+          ],
+          "target": "itself",
+          "sourceQuote": "Parker Solar Probe has spent the last six years setting up for this moment. Launched in 2018, the spacecraft used seven flybys of Venus to gravitationally direct it ever closer to the Sun. With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit. This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission."
+        },
+        {
+          "action": "reached",
+          "actor": "the spacecraft",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "with its last Venus flyby on Nov. 6, 2024"
+          ],
+          "target": "its optimal orbit",
+          "sourceQuote": "Parker Solar Probe has spent the last six years setting up for this moment. Launched in 2018, the spacecraft used seven flybys of Venus to gravitationally direct it ever closer to the Sun. With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit. This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission."
+        },
+        {
+          "action": "brings",
+          "actor": "This oval-shaped orbit",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "an ideal distance from the Sun",
+            "every three months"
+          ],
+          "target": "the spacecraft",
+          "sourceQuote": "Parker Solar Probe has spent the last six years setting up for this moment. Launched in 2018, the spacecraft used seven flybys of Venus to gravitationally direct it ever closer to the Sun. With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit. This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission."
+        },
+        {
+          "action": "will remain",
+          "actor": "The spacecraft",
+          "attribution": "",
+          "kind": "plan",
+          "qualifiers": [
+            "for the remainder of its primary mission"
+          ],
+          "target": "in this orbit",
+          "sourceQuote": "Parker Solar Probe has spent the last six years setting up for this moment. Launched in 2018, the spacecraft used seven flybys of Venus to gravitationally direct it ever closer to the Sun. With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit. This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission."
+        }
+      ],
+      "section-9": [
+        {
+          "action": "is braving",
+          "actor": "Parker Solar Probe",
+          "attribution": "Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL)",
+          "kind": "evaluation",
+          "qualifiers": [
+            "one of the most extreme environments in space"
+          ],
+          "target": "Parker Solar Probe",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland. “This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.”"
+        },
+        {
+          "action": "is exceeding",
+          "actor": "Parker Solar Probe",
+          "attribution": "Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL)",
+          "kind": "evaluation",
+          "qualifiers": [
+            "all"
+          ],
+          "target": "expectations",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland. “This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.”"
+        },
+        {
+          "action": "designed, built, and operates",
+          "actor": "Johns Hopkins Applied Physics Laboratory (APL)",
+          "attribution": "",
+          "kind": "reported_event",
+          "qualifiers": [
+            "from its campus in Laurel, Maryland"
+          ],
+          "target": "the spacecraft",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland. “This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.”"
+        },
+        {
+          "action": "is ushering",
+          "actor": "This mission",
+          "attribution": "Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL)",
+          "kind": "evaluation",
+          "qualifiers": [
+            "a new",
+            "golden era of space exploration"
+          ],
+          "target": "This mission",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland. “This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.”"
+        },
+        {
+          "action": "bringing",
+          "actor": "This mission",
+          "attribution": "Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL)",
+          "kind": "evaluation",
+          "qualifiers": [
+            "closer than ever",
+            "to unlocking the Sun’s deepest and most enduring mysteries"
+          ],
+          "target": "us",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland. “This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.”"
+        }
+      ]
+    }
+  },
+  "manualFindings": {
+    "candidate10": "Role and titles bundled in target of identity frame; development retained but not independently evaluated.",
+    "candidate7": "design/build/operate remain one action, no temporal separation.",
+    "source13": "Scientist role only inside attribution strings, not independent claims.",
+    "source8": "Orbit heat/distance safety conditions omitted from generated frames.",
+    "source15": "Quantity distinction retained in separate frame, but candidate1/13 inventory representation differs.",
+    "anchors": "Program attaches whole source paragraph exactly. This proves paragraph ownership only, not claim completeness or fidelity."
+  },
+  "decision": "Do not replace original text with generated frame inventories for verification. Source omission would create false not_stated findings. No production integration.",
+  "next": "Keep original source as authoritative. Test localized contrastive checks on complete source paragraphs rather than treating lossy generated inventories as evidence. Evaluate natural errors and faithful controls together."
+}

@@ -1,0 +1,14 @@
+{
+  "maximumHttpCalls": 1,
+  "changed": "hintTargetReferences transport schema and accompanying format instruction only",
+  "unchanged": "B485 source, draft, review hint, base prompt, model and thinking level",
+  "criteria": [
+    "receipt and edit validators accept",
+    "all three Fahrenheit units restored",
+    "design vs expected roles retained",
+    "can exceed modality retained",
+    "all other text and metadata unchanged"
+  ],
+  "notIndependentHoldout": true,
+  "noAutomaticAdoption": true
+}

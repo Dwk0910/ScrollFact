@@ -1,0 +1,22 @@
+{
+  "scope": "3 short production-controller Groq calls; no full article reanalysis",
+  "results": "source attribution restored; no added buyback-effect advocacy; disagreement and user self-report left untouched",
+  "remaining": "First answer paraphrases source estimate more strongly and changes tone mildly. No general accuracy guarantee.",
+  "calls": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "inputTokens": 1443,
+      "outputTokens": 475
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "inputTokens": 1433,
+      "outputTokens": 107
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "inputTokens": 1441,
+      "outputTokens": 146
+    }
+  ]
+}

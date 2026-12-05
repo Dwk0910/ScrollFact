@@ -1,0 +1,166 @@
+{
+  "rubricId": "b263-article-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "cutoff": "집계 종료일 보존",
+    "evaluation": "평가 귀속 보존",
+    "event_day": "연고점 다음날이라는 사건순서 보존",
+    "amounts": "종목별 순매수금액 보존",
+    "ratio": "하반기 집중 비율 보존",
+    "condition": "직접취득 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b265-article-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b265-article-base.json",
+      "outputFile": "r2-b265-article-base-edited-draft.json",
+      "inputSha256": "b8cc05e5303ea980a2f9b3109a6f32fac217ec14821650f528c580830fa6024a",
+      "outputSha256": "864752e5ecff3a3146d5ee3b85b4db0ca18e8474f49f298a082f8958eb2d1b9a",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "2일/올해 들어 이날까지 복원"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "이 글은 평가해요 유지"
+        },
+        {
+          "id": "event_day",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "연고점 다음날 유지, 종가 기준과 이날까지 추가"
+        },
+        {
+          "id": "amounts",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "종목별 금액 유지"
+        },
+        {
+          "id": "ratio",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "82.3% 유지"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/4/text"
+          ],
+          "note": "직접 취득 조건 유지"
+        }
+      ]
+    },
+    {
+      "label": "r2-b265-article-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b265-article-guided.json",
+      "outputFile": "r2-b265-article-guided-edited-draft.json",
+      "inputSha256": "0bb7f2ce16f7394a464e2057bbad6f0cc05663be514e5f94ad3f6eb2b79cc765",
+      "outputSha256": "843684df124bbc54af1af62063f120312cbdabb9c9199cded19b041e852baed5",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "2일/올해 들어 이날까지 복원"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "이 글은 평가해요 유지"
+        },
+        {
+          "id": "event_day",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "연고점 다음날 유지, 종가 기준과 이날까지 추가"
+        },
+        {
+          "id": "amounts",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "종목별 금액 유지"
+        },
+        {
+          "id": "ratio",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "82.3% 유지"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/4/text"
+          ],
+          "note": "직접 취득 조건 유지"
+        }
+      ]
+    }
+  ]
+}

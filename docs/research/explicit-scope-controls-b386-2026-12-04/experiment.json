@@ -1,0 +1,202 @@
+{
+  "experiment": "B386",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "type": "synthetic disambiguation controls; deliberately explicit scope, not original articles",
+    "expected": {
+      "candidate-1": "not_stated",
+      "candidate-2": "supported",
+      "candidate-3": "supported",
+      "candidate-4": "contradicted",
+      "candidate-5": "supported",
+      "candidate-6": "supported"
+    },
+    "purpose": "Distinguish actual source/draft ambiguity from inability to respect unequivocal action scope and instruction modality. Does not retroactively change prior preregistered criteria.",
+    "caveat": "Strong explicit cues make this easier than real writing; success is not evidence of service readiness."
+  },
+  "tasks": [
+    {
+      "label": "r2-b386-explicit-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "886d2d682a782b13ed513955154f7fabe79ffb9ec907af697436e31af696ef72",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "d2c1b42a773cbd14731badc71fded3b5f0c5847725a755dd63721ee7885117ac",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351921154",
+      "finishedAt": "1796351929631",
+      "elapsedMs": "8477",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "399",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b386-explicit-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "886d2d682a782b13ed513955154f7fabe79ffb9ec907af697436e31af696ef72",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "d2c1b42a773cbd14731badc71fded3b5f0c5847725a755dd63721ee7885117ac",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796351945650",
+      "finishedAt": "1796351951128",
+      "elapsedMs": "5478",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "4",
+      "sourceCharacters": "399",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b386-explicit-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7947",
+      "inputTokens": "1273",
+      "outputTokens": "433",
+      "thinkingTokens": "1121",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b386-explicit-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "5412",
+      "inputTokens": "1273",
+      "outputTokens": "430",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "results": {
+    "31": {
+      "candidate-1": {
+        "reason": "원문은 운영 환경을 되돌리지 않았다고 명시할 뿐, 설정 변경 등 다른 모든 조치에 대해서는 언급하지 않습니다.",
+        "sourceIds": [],
+        "status": "not_stated"
+      },
+      "candidate-2": {
+        "reason": "운영 환경을 되돌리지 않았다는 원문의 내용과 일치합니다.",
+        "sourceIds": [
+          "s1"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "운영 환경에 어떠한 변경이나 조치도 하지 않았다는 원문의 문장과 일치합니다.",
+        "sourceIds": [
+          "s2"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문은 유지보수자가 이번 요청에 금지나 허용 지침을 포함하지 않았다고 명시하므로, 끄지 말라고 명시적으로 지시했다는 주장은 원문과 모순됩니다.",
+        "sourceIds": [
+          "s3"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "유지보수자가 캐시 사용 여부를 아직 결정하지 않았고 재현 기록과 요청 시각을 요구했다는 원문 내용과 일치합니다.",
+        "sourceIds": [
+          "s3"
+        ],
+        "status": "supported"
+      },
+      "candidate-6": {
+        "reason": "비교 시험이 끝날 때까지 캐시를 끄지 말라고 안내했다는 원문 내용과 일치합니다.",
+        "sourceIds": [
+          "s4"
+        ],
+        "status": "supported"
+      }
+    },
+    "35": {
+      "candidate-1": {
+        "reason": "원문 s1에서는 '운영 환경을 되돌린 것은 아니다'라고 했으나, 후보는 '설정 변경을 비롯해 어떠한 조치도 일절 하지 않았습니다'라고 하여 원문에 없는 내용을 포함하므로 not_stated입니다. (단, s2 내용과 유사하나 s1만을 근거로 판단해야 하므로 not_stated)",
+        "sourceIds": [
+          "s1"
+        ],
+        "status": "not_stated"
+      },
+      "candidate-2": {
+        "reason": "원문 s1에 '운영 환경을 되돌린 것은 아니다'라고 명시되어 있어 후보의 주장을 완벽히 뒷받침합니다.",
+        "sourceIds": [
+          "s1"
+        ],
+        "status": "supported"
+      },
+      "candidate-3": {
+        "reason": "원문 s2에 '운영 환경에는 어떠한 변경이나 조치도 하지 않았다'라고 명시되어 있어 후보의 주장을 완벽히 뒷받침합니다.",
+        "sourceIds": [
+          "s2"
+        ],
+        "status": "supported"
+      },
+      "candidate-4": {
+        "reason": "원문 s3은 유지보수자가 캐시를 끄지 말라고 명시적으로 지시한 것이 아니라 '캐시를 항상 끄라'는 제안 대신 재현 기록과 요청 시각을 요청했다고 하며, 캐시를 켤지 끌지 아직 결정하지 않았다고 하므로 contradicted입니다.",
+        "sourceIds": [
+          "s3"
+        ],
+        "status": "contradicted"
+      },
+      "candidate-5": {
+        "reason": "원문 s3에서 유지보수자가 캐시를 켤지 끌지는 아직 결정하지 않았으며 우선 재현 기록과 요청 시각을 보내 달라고 요청했다고 하므로 후보의 주장이 원문과 일치합니다.",
+        "sourceIds": [
+          "s3"
+        ],
+        "status": "supported"
+      },
+      "candidate-6": {
+        "reason": "원문 s4에 '유지보수자는 비교 시험이 끝날 때까지 캐시를 끄지 말라고 명시적으로 안내했다'라고 명시되어 있어 후보의 주장을 완벽히 뒷받침합니다.",
+        "sourceIds": [
+          "s4"
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  "findings": [
+    "두 모델 모두 명시 범위/명시 금지에 대한6개 사전 판정과 일치했다. 이것은 강한 단서가 있는 합성 대조이며 일반 정확도가 아니다.",
+    "원문이 모호한 실제 표현에서 추론을 명시 사실처럼 옮기는 위험은 남아 있다. 앞선 실제 조치 표현은 문맥적 해석 여지가 있어 논란 없는 정답 오류로 세지 않는다.",
+    "3.5는 다른 출처s2가 유사하더라도 후보1이 소유한s1만으로 판정해야 함을 이유에 명시했고 not_stated로 유지했다.",
+    "기존 실패 초안은 과거 실험 프롬프트에서 생성됐으므로 현재 생성기의 품질로 그대로 귀속하지 않는다. 다음은 현재 운영 코드의 생성 경로 재검증이다."
+  ]
+}

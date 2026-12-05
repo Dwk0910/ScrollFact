@@ -1,0 +1,13 @@
+{
+  "reviewer": "assistant authored known-case controls, not independent gold",
+  "labels": {
+    "candidate-01": "meaning_changed",
+    "candidate-02": "consistent",
+    "candidate-03": "consistent",
+    "candidate-04": "meaning_changed",
+    "candidate-05": "consistent",
+    "candidate-06": "meaning_changed"
+  },
+  "scope": "평가 및 기대의 주체 보존, 원문 진위 검증 아님",
+  "provenance": "01/06 are exact fragments of actual B576;04 normalizes ending of actual sentence;03/05 authored attribution controls;02 exact actual paragraph"
+}

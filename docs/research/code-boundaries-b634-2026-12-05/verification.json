@@ -1,0 +1,58 @@
+{
+  "experiment": "B634",
+  "decision": "Markdown 코드 내부 문장/줄바꿈 참조 경계 보호 운영 반영",
+  "replay": [
+    {
+      "sourceId": "section-1",
+      "beforeSegments": 3,
+      "afterSegments": 7,
+      "markedCodeSpans": 3,
+      "splitCodeSpansBefore": 2,
+      "splitCodeSpansAfter": 0,
+      "textExact": true
+    },
+    {
+      "sourceId": "comment-1",
+      "beforeSegments": 2,
+      "afterSegments": 2,
+      "markedCodeSpans": 0,
+      "splitCodeSpansBefore": 0,
+      "splitCodeSpansAfter": 0,
+      "textExact": true
+    },
+    {
+      "sourceId": "comment-2",
+      "beforeSegments": 4,
+      "afterSegments": 4,
+      "markedCodeSpans": 0,
+      "splitCodeSpansBefore": 0,
+      "splitCodeSpansAfter": 0,
+      "textExact": true
+    },
+    {
+      "sourceId": "comment-3",
+      "beforeSegments": 11,
+      "afterSegments": 12,
+      "markedCodeSpans": 5,
+      "splitCodeSpansBefore": 3,
+      "splitCodeSpansAfter": 0,
+      "textExact": true
+    }
+  ],
+  "tests": {
+    "tests": 519,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "newTestsFailedBeforeFix": 2,
+  "liveApiCalls": 0,
+  "limits": [
+    "일반 영문 괄호 안 물음표/약어 분할은 이번 수정범위 아님",
+    "HTML에서 이미 제거된 코드 마크업이나 들여쓰기만의 코드/blockquote 내부 fence는 모든 경우 보장하지 않음",
+    "입력 참조 보존이며 모델 판단누락·분류정확성 개선은 미측정",
+    "기존 응답은 당시 참조표로 이미 문자열 복원되어 변경하지 않음; 새 요청에서만 새 참조 사용"
+  ],
+  "blockEdges": "fence 시작/끝 경계를 추가해 앞뒤 설명까지 하나로 합쳐지는 현상 방지"
+}

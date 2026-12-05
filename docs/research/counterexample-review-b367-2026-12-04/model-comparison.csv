@@ -1,0 +1,5 @@
+﻿label,model,elapsedMs,httpCalls,actualGeneratedErrorsFlagged,actualGeneratedErrorsTotal,faithfulControlsAccepted,faithfulControlsTotal,exactStatuses,scoredCriteria,excludedAmbiguousCriteria,inputTokensObserved,inputTokensMissingAttempts,outputTokensObserved,outputTokensMissingAttempts,thinkingTokensObserved,thinkingTokensMissingAttempts
+r2-b367-baseline-31,gemini-3.1-flash-lite,19403,1,0,2,8,8,11,15,1,1821,0,867,0,4008,0
+r2-b367-baseline-35,gemini-3.5-flash-lite,9837,1,0,2,8,8,12,15,1,1821,0,753,0,2819,0
+r2-b367-counterexample-31,gemini-3.1-flash-lite,12311,1,0,2,8,8,12,15,1,2005,0,1143,0,2986,0
+r2-b367-counterexample-35,gemini-3.5-flash-lite,16982,1,0,2,8,8,12,15,1,2005,0,920,0,5286,0

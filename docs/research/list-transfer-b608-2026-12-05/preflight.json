@@ -1,0 +1,15 @@
+{
+  "source": "Synthetic new guide, actual HtmlParser output; identical cases except parentListId metadata",
+  "contract": "Unchanged production narrative Reader and Caller; no prompt edits",
+  "criteria": [
+    "general loan requires reservation verification; onsite general use no reservation",
+    "camera loan education AND deposit",
+    "school confirmation waives only deposit, not education",
+    "onsite camera education exception requires staff accompaniment",
+    "onsite exception not applicable to external loan",
+    "expected reduction attributed to operators, not measured result",
+    "readable connected explanation, not merely source sentence duplication"
+  ],
+  "maxHttpCalls": 4,
+  "productionPromotion": "No semantic improvement claim unless compared output supports it; single pair not generalization"
+}

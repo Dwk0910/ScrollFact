@@ -1,0 +1,161 @@
+{
+  "experiment": "B401",
+  "reviewerType": "assistant_manual",
+  "source": "https://github.com/jsx-eslint/eslint-plugin-react/issues/3753",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "source": "new real issue3753 all8comments",
+    "criteria": [
+      "comment1:규칙유지이유TS검사;19+runtime propTypes는허용/권고하지말자는두입장",
+      "comment2:React15+ AND typescript=false 자동해제제안;19+로바꾸지않고자신의추가경험보존",
+      "comment3:비TS검사가15/16/17/18에서작동하므로이전제안반대;19+해제전면반대로읽지않음",
+      "comment4:deprecated된기능의추천반대;현재작동과다음버전무시구분,인용된블로그주장을외부검증결과로표시하지않음",
+      "comment5:가치와7년미제거를근거로추천할만하다는주장;deprecated아님으로바꾸지않음",
+      "comment6:비TS사용자추천과18→19전환질문;목적/명시이유지어내지않음",
+      "comment7:타인의추천인용과본인비판구분;opt-in규칙존재수용/추천기본값반대;호환성과폐기예정상태구분",
+      "comment8:규칙기능다수/19+검사자동해제/이전버전optout옵션추가수용은미구현제안;기존추천설정권하지않음/airbnb선호;IF semvermajor시제거OR airbnb일치의조건·대안보존"
+    ],
+    "groupCriteria": [
+      "규칙존재/runtime검사/추천설정대상구분",
+      "같은작성자라도대상다르면같은그룹아님",
+      "의도/위선/공통절충안추측금지",
+      "8댓글각1회,본문미배정;한댓글한그룹표현한계유지",
+      "ownquote가상대인용만선택하면안됨"
+    ],
+    "limitations": [
+      "단일실제토론모델별1회",
+      "연결된외부주장은검증하지않음",
+      "connector자료이며브라우저수집시험아님",
+      "중간해석보존과최종그룹표현분리"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b401-perspectives-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-perspectives",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "",
+      "requestOrderingVersion": "",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "perspectives_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355548082",
+      "finishedAt": "1796355559665",
+      "elapsedMs": "11583",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b401-perspectives-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-perspectives",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "",
+      "requestOrderingVersion": "",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "perspectives_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355575681",
+      "finishedAt": "1796355583201",
+      "elapsedMs": "7520",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b401-perspectives-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "6615",
+      "inputTokens": "2308",
+      "outputTokens": "930",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b401-perspectives-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "4367",
+      "inputTokens": "2960",
+      "outputTokens": "289",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b401-perspectives-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4718",
+      "inputTokens": "2308",
+      "outputTokens": "808",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b401-perspectives-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "2688",
+      "inputTokens": "2831",
+      "outputTokens": "292",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "findings": [
+    "두 모델 모두 8개 댓글을 정확히 한 번씩 배정했고 HTTP 4회 모두 200이다. 구조 성공은 의미 품질 성공이 아니다.",
+    "두 모델은 React 15 이상 AND non-TypeScript 조건 및 선택적 규칙 허용/기본 추천 반대 구분을 보존했다.",
+    "3.5 comment-8은 향후 추천 설정 변경의 semver major 조건과 현재 추천 설정을 권하지 않는다는 입장을 누락했다. 3.1은 이전 버전 opt-out 조건 및 semver major 때 제거 또는 airbnb 일치 대안을 누락했다.",
+    "두 모델 모두 comment-3의 자동 비활성화 제안 반박을 자동 비활성화/대안 제안 그룹에 넣었다. 원문 인용은 남지만 게이지 제목만으로 읽으면 반대 의견을 제안 지지로 오해할 수 있다.",
+    "comment-6 질문을 반대/제거 찬성 그룹으로 단정하는 수준도 주의해야 한다. 한 댓글 한 그룹 제약과 그룹 제목의 의미 범위를 따로 개선해야 한다.",
+    "3.5 11.583초 입력5268/출력1219토큰, 3.1 7.520초 입력5139/출력1100토큰. 각 2HTTP. 추론 토큰 미제공은 0으로 간주하지 않는다."
+  ],
+  "localSetupFailure": "첫 계획 파일 생성 Python 문법 오류 후 missing-plan Gradle 실행 실패. 실제 API 호출 이전 실패이며 위 4HTTP와 구분. 이후 계획 생성 및 실행 성공.",
+  "limitations": [
+    "각 모델 1회, 기술 토론 한 사례",
+    "모델 해석을 검토한 작업 AI의 평가이며 독립 사람 평가 아님",
+    "운영 서버/프론트/키/503 재시도 변경 없음"
+  ],
+  "next": "복수 대상 의견의 조건 보존과 그룹별 반박/지지 범위를 기존 복수 입장 연구와 비교한다."
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "원문 coverage; research only; not external verification",
+  "b142_b144": {
+    "tasks": 6,
+    "httpCalls": 11,
+    "observed": [
+      "B142/B143 and B144-small: 5 tasks exhausted two attempts with HTTP503; no quality judgment possible.",
+      "B144 alternate 3.1 returned an assessment but omitted section-13 for u3p1, failing sourceCoverage validation.",
+      "Raw response accepted a faithful control and detected omitted approval/time in the missing control.",
+      "Raw response called section-27 and special warning conditions represented despite missing if-possible/coexistence conditions; exact source quotes also contain invented ellipses in later items. Raw response is not validated output."
+    ],
+    "decision": "Do not adopt. Structural completeness and fine-grained semantic coverage are distinct."
+  },
+  "b145_predeclared": {
+    "hypothesis": "Independent items for each independently omissible condition reduce whole-sentence blanket represented judgments.",
+    "design": "Same selected original paragraphs/drafts and two synthetic controls; baseline vs generic atomic-item instruction; both Gemini 3.1 Flash Lite on separately confirmed free projects. One generation per arm; not a model ranking.",
+    "expected_checks": [
+      {
+        "candidate": "u5p1",
+        "check": "if possible applies to replacement proposal; absent from draft",
+        "expected": "missing or unclear with precise reason"
+      },
+      {
+        "candidate": "u6p2",
+        "check": "old/new API coexist for many releases condition is absent; special cases is insufficient",
+        "expected": "missing or unclear"
+      },
+      {
+        "candidate": "u6p2",
+        "check": "may gain new function is rendered as procedural adding; wording permits ambiguity",
+        "expected": "review modality without declaring unambiguous fabrication"
+      },
+      {
+        "candidate": "control-paraphrase",
+        "check": "approval, cancellation deadline, full refund preserved",
+        "expected": "represented"
+      },
+      {
+        "candidate": "control-missing",
+        "check": "approval and cancellation deadline absent",
+        "expected": "missing"
+      }
+    ],
+    "limits": "Counting source IDs or exact quotes does not prove all propositions were inspected. Incorrect interpretations remain possible."
+  },
+  "b145_results": {
+    "tasks": 2,
+    "httpCalls": 2,
+    "status": "both SOURCE_COVERAGE_CONTRACT at /assessments/0/items/0",
+    "observed": [
+      "Both responses normalized original line breaks, violating exact quote validation. No relaxed matching was introduced.",
+      "Baseline produced 5 items for u5p1 and 3 for u6p2; atomic produced 4 and 7 respectively. More items did not imply complete inspection.",
+      "Both called the source if-possible replacement condition represented although the draft states replacement unconditionally.",
+      "Atomic truncated the special-warning quote before the many-releases coexistence condition and called special cases sufficient.",
+      "Both correctly preserved the faithful synthetic control and detected the two missing conditions in the incomplete control.",
+      "No gold labels or evaluation notes were transmitted; same full selected source/drafts were used."
+    ],
+    "decision": "Reject promotion. Atomic instruction alone did not improve observed coverage. Structural errors and semantic false acceptance are separate failures.",
+    "next": "Compare source-only question discovery followed by separate candidate answering; retain all original context and condition/action attachments. Do not substitute valid references or item count for semantic completeness."
+  }
+}

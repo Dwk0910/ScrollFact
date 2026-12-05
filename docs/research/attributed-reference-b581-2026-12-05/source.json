@@ -1,0 +1,225 @@
+{
+  "document": {
+    "url": "https://www.firefox.com/en-US/blog/firefox-146/",
+    "title": "Translate the web your way, plus choose the Firefox icon that suits your vibe"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "research-firefox-1",
+      "text": "Whenever you open Firefox, we want it to feel like it speaks your language and matches your style. This month, our mobile team is rolling out features inspired by community ideas, user requests and the small everyday moments that make browsing more delightful."
+    },
+    {
+      "id": "section-2",
+      "selector": "research-firefox-2",
+      "text": "Today we’re bringing three of those ideas to life: on-device translations for iOS, choose your icon for Android and a new search option powered by Perplexity."
+    },
+    {
+      "id": "section-3",
+      "selector": "research-firefox-3",
+      "text": "If you’ve ever tapped a link only to land on a page in a language you don’t read, you know how quickly curiosity can turn into friction. Until now, iOS users didn’t have a built-in way to translate those pages privately within Firefox. That changes today."
+    },
+    {
+      "id": "section-4",
+      "selector": "research-firefox-4",
+      "text": "We started rolling out translations last week in German, French and Japanese. This week we added Spanish and Portuguese and will roll out more languages soon."
+    },
+    {
+      "id": "section-5",
+      "selector": "research-firefox-5",
+      "text": "What’s special about this launch is that it’s not just another translation tool; it’s built on years of Mozilla research and designed to work entirely on your device."
+    },
+    {
+      "id": "section-6",
+      "selector": "research-firefox-6",
+      "text": "Most browsers send your page content to the cloud before translating it. Firefox takes a different path: Everything happens locally, directly on your phone."
+    },
+    {
+      "id": "section-7",
+      "selector": "research-firefox-7",
+      "text": "That means:"
+    },
+    {
+      "id": "section-8",
+      "selector": "research-firefox-8",
+      "text": "Your content never leaves your device."
+    },
+    {
+      "id": "section-9",
+      "selector": "research-firefox-9",
+      "text": "Nothing is logged or stored."
+    },
+    {
+      "id": "section-10",
+      "selector": "research-firefox-10",
+      "text": "And once the language model is downloaded, translations even work offline."
+    },
+    {
+      "id": "section-11",
+      "selector": "research-firefox-11",
+      "text": "Building translations this way isn’t easy. Mobile devices have limited memory and battery, so our engineers designed smarter algorithms that translate only what you actually need to read — not the entire page at once."
+    },
+    {
+      "id": "section-12",
+      "selector": "research-firefox-12",
+      "text": "It’s a small example of something much bigger: Mozilla’s commitment to building features that respect your privacy by default, not as an afterthought."
+    },
+    {
+      "id": "section-13",
+      "selector": "research-firefox-13",
+      "text": "When Firefox detects that a page is in a different language from your device settings, it shows the translation icon in the toolbar and will translate to the language that is set on the device."
+    },
+    {
+      "id": "section-14",
+      "selector": "research-firefox-14",
+      "text": "When we released choose your icon on iOS earlier this year, it quickly became one of the most charming ways to personalize Firefox. People loved picking the version that matched their mood, whether bold, classic or a little bit whimsical."
+    },
+    {
+      "id": "section-15",
+      "selector": "research-firefox-15",
+      "text": "Now that same experience comes to Android."
+    },
+    {
+      "id": "section-16",
+      "selector": "research-firefox-16",
+      "text": "On Android, head to: Settings → Customize → App Icon. From there, you can browse a lineup of Firefox styles, including Momo, the warm, joyful fox hugging the Earth. What makes Momo special isn’t just the art itself, but the story behind it."
+    },
+    {
+      "id": "section-17",
+      "selector": "research-firefox-17",
+      "text": "Momo was originally a five-minute doodle by Dutch illustrator Ruud Hendriks (@heyheymomodraws). Its playful energy immediately resonated with the Firefox team, who saw in it a spark of nostalgia that echoed Firefox’s early logo. Today, that doodle has become the first community-created Firefox app icon."
+    },
+    {
+      "id": "section-18",
+      "selector": "research-firefox-18",
+      "text": "Ruud’s artwork reminds us that some of the most delightful product features start as small, genuine ideas from our community."
+    },
+    {
+      "id": "section-19",
+      "selector": "research-firefox-19",
+      "text": "Read the full interview with Ruud to see how his sketch evolved into an icon now loved by Firefox users worldwide."
+    },
+    {
+      "id": "section-20",
+      "selector": "research-firefox-20",
+      "text": "Search should feel flexible, something you can shape based on what you need. That’s why in our last release we introduced Perplexity, an AI-powered answer engine, as an optional search tool on mobile."
+    },
+    {
+      "id": "section-21",
+      "selector": "research-firefox-21",
+      "text": "Perplexity provides conversational answers with citations, making it easier to get quick summaries without sifting through multiple pages. And, as always, you choose when or whether to use it."
+    },
+    {
+      "id": "section-22",
+      "selector": "research-firefox-22",
+      "text": "You’ll find Perplexity in the search bar. It’s available globally and Perplexity maintains strict prohibitions against selling or sharing personal data."
+    },
+    {
+      "id": "section-23",
+      "selector": "research-firefox-23",
+      "text": "It’s one more way Firefox gives you choice without compromising your values."
+    },
+    {
+      "id": "section-24",
+      "selector": "research-firefox-24",
+      "text": "Whether you’re translating the web during your commute, giving your home screen a little personality or trying a new way to search, today’s updates reflect a simple goal: make Firefox feel more personal and more you."
+    },
+    {
+      "id": "section-25",
+      "selector": "research-firefox-25",
+      "text": "And, just like Momo, many of these ideas were shaped by the Firefox community: the artists, contributors, testers and curious users who help us imagine what the browser can be."
+    },
+    {
+      "id": "section-26",
+      "selector": "research-firefox-26",
+      "text": "We can’t wait to see how you use what’s new."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "2025-12-09",
+    "headings": {
+      "section-1": [],
+      "section-2": [],
+      "section-3": [
+        "Translate the web now on iOS"
+      ],
+      "section-4": [
+        "Translate the web now on iOS"
+      ],
+      "section-5": [
+        "Translate the web now on iOS"
+      ],
+      "section-6": [
+        "Translate the web now on iOS"
+      ],
+      "section-7": [
+        "Translate the web now on iOS"
+      ],
+      "section-8": [
+        "Translate the web now on iOS"
+      ],
+      "section-9": [
+        "Translate the web now on iOS"
+      ],
+      "section-10": [
+        "Translate the web now on iOS"
+      ],
+      "section-11": [
+        "Translate the web now on iOS"
+      ],
+      "section-12": [
+        "Translate the web now on iOS"
+      ],
+      "section-13": [
+        "Translate the web now on iOS",
+        "How it works"
+      ],
+      "section-14": [
+        "Customize your Firefox icon – now on Android too"
+      ],
+      "section-15": [
+        "Customize your Firefox icon – now on Android too"
+      ],
+      "section-16": [
+        "Customize your Firefox icon – now on Android too",
+        "Personalize your home screen"
+      ],
+      "section-17": [
+        "Customize your Firefox icon – now on Android too",
+        "Personalize your home screen"
+      ],
+      "section-18": [
+        "Customize your Firefox icon – now on Android too",
+        "Personalize your home screen"
+      ],
+      "section-19": [
+        "Customize your Firefox icon – now on Android too",
+        "Personalize your home screen"
+      ],
+      "section-20": [
+        "A new option for search, still on your terms"
+      ],
+      "section-21": [
+        "A new option for search, still on your terms"
+      ],
+      "section-22": [
+        "A new option for search, still on your terms"
+      ],
+      "section-23": [
+        "A new option for search, still on your terms"
+      ],
+      "section-24": [
+        "Created for everyday browsing"
+      ],
+      "section-25": [
+        "Created for everyday browsing"
+      ],
+      "section-26": [
+        "Created for everyday browsing"
+      ]
+    },
+    "lists": [],
+    "quotations": []
+  }
+}

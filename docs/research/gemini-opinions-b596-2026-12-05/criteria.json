@@ -1,0 +1,7 @@
+{
+  "experiment": "B596",
+  "comparison": "B595 same source, system and schema; Gemini default thinking versus Groq medium is not equal compute",
+  "criteriaSource": "../korean-opinions-b595-2026-12-05/criteria.json",
+  "maximumHttpCalls": 2,
+  "decision": "Stop after single bounded task; no edits to prompt based on result. No production switch from one case."
+}

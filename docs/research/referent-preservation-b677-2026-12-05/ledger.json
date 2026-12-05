@@ -1,0 +1,45 @@
+[ {
+  "label" : "b677-referent",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796470810313,
+  "contract" : "production-perspectives",
+  "caseSha256" : "fd8f5a0437bbb149520c94b4cf63e4db5ad037b464f2e99d65b7b26999b86f2d",
+  "promptSha256" : "2017468e03d8ada33fd6c30e4f3ee6cc593296e02ff75998db69183ba152dd8d",
+  "sourceCount" : 21,
+  "sourceCharacters" : 1305,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 60000,
+  "budgetMs" : 210000,
+  "maximumHttpCalls" : 4,
+  "requestImplementation" : "GeminiPerspectiveReader",
+  "usage" : {
+    "promptTokenCount" : 38049,
+    "outputIncludingThoughts" : 771
+  },
+  "status" : "perspectives_validated",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 3353,
+    "inputTokens" : 18903,
+    "outputTokens" : 469,
+    "thinkingTokens" : null
+  }, {
+    "number" : 2,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 2600,
+    "inputTokens" : 19146,
+    "outputTokens" : 302,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 2,
+  "finishedAt" : 1796470816859,
+  "requestId" : "34a2f7c1-79a7-4ca3-92f2-3345e6fe96e2",
+  "elapsedMs" : 6546
+} ]

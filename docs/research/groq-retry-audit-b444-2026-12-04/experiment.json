@@ -1,0 +1,40 @@
+{
+  "experiment": "B444",
+  "apiCalls": 0,
+  "b443TransportAudit": {
+    "same": [
+      "Groq chat completions endpoint",
+      "Bearer authentication",
+      "application/json payload"
+    ],
+    "differences": [
+      "B443 Python urllib default User-Agent is Python-urllib/3.14; existing Java uses its own HTTP client",
+      "Python default opener includes redirects; Java explicitly uses NEVER",
+      "Python single-call timeout90s; Java also sets connect timeout10s",
+      "Python did not record response media type or safe header diagnostics"
+    ],
+    "rootCause": "unconfirmed; no evidence establishes which layer returned403 or whether any listed difference caused it",
+    "action": "Do not disguise client identity or retry403 blindly. Reuse reviewed Java caller for future research; collect only safe diagnostic fields if another independent authorized call fails."
+  },
+  "retryFix": {
+    "finding": "Explicit request too large 429 plus generic Retry-After previously retried unchanged payload",
+    "change": "Stop immediately with SINGLE_REQUEST_EXCEEDS_LIMIT when provider explicitly says request too large",
+    "preserved": [
+      "ordinary429 with valid Retry-After",
+      "503/502/504 bounded retries",
+      "original text and output limit unchanged",
+      "no key or raw error message logging"
+    ],
+    "scope": "research caller only; production Gemini unchanged"
+  },
+  "validation": {
+    "regression": 146,
+    "tests": 425,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "passed": 416,
+    "bootJar": "passed",
+    "liveApiCalls": 0
+  }
+}

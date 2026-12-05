@@ -1,0 +1,9 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b363-forum-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,6380,2349,368,1784,PROTOCOL_RECEIVED
+r2-b363-issue-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,5947,2369,505,1576,PROTOCOL_RECEIVED
+r2-b363-notice-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,6961,2321,267,2071,PROTOCOL_RECEIVED
+r2-b364-forum-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,3588,,,,HTTP_503
+r2-b364-forum-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,9583,2349,448,2160,PROTOCOL_RECEIVED
+r2-b364-issue-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,9943,2369,527,2418,PROTOCOL_RECEIVED
+r2-b364-notice-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,503,2318,,,,HTTP_503
+r2-b364-notice-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,9347,2321,254,2786,PROTOCOL_RECEIVED

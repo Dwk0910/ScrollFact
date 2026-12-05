@@ -1,0 +1,26 @@
+{
+  "batch": "B647",
+  "apiCalls": 0,
+  "productionChanged": false,
+  "tests": {
+    "tests": 523,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10,
+    "passed": 513
+  },
+  "bootJar": "up_to_date_success",
+  "newTest": "SourceInspectionContractTest.inspectionSendsAvailableImageBytesAndKeepsFailedImageSeparate",
+  "verified": [
+    "source inspection sends successful image as inlineData attached to its image ID",
+    "failed image contributes failure/caption instruction only, no copied successful-image bytes",
+    "both image source IDs and respective returned descriptions preserved",
+    "external source data excluded",
+    "existing HTTP original test preserves image failure/included fields and paragraph selectors"
+  ],
+  "limits": [
+    "mock HTTP/provider responses, not visual recognition quality",
+    "no live image analysis calls",
+    "no server restart or frontend change"
+  ]
+}

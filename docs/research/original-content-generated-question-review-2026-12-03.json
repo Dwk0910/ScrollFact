@@ -1,0 +1,28 @@
+{
+  "scope": "Source-only self-generated comprehension question research. No context-alert pipeline or external verification. Existing qa-plan and qa-probe harness reused; no Java or production changes.",
+  "B132": {
+    "firefox": "Generated4 questions independently of previous diagnostic targets. Includes model-download prerequisite, language rollout, Android icon path/name, translation trigger and target language. Misses needed-portions processing and translation-vs-Perplexity local-processing distinction. Includes icon name recall; not all questions are actionable context guards.",
+    "mixed": "Generated3 questions. Explicit exception question correct, but comparative 2025/2026 sourceAnswer omits 2026 hospitalization exception."
+  },
+  "B133": {
+    "requestAudit": "Actual requests contain only passages and questions with id/text; no sourceAnswer, expected answers or generation excerpts. Same model family, separate calls/project credentials, not independent-model verification.",
+    "firefox": "4 answers supported by source excerpts; download prerequisite retained. Does not recover questions generator never asked.",
+    "mixed": "Exception answer correct, comparison answer again omits exception. Evidence that separate source answering alone does not ensure self-contained completeness."
+  },
+  "B134": {
+    "change": "Research prompt adds self-contained answers, applicable exceptions in comparisons, and preservation of scope; no case-specific answer inserted.",
+    "mixed": "Comparison now cites p4 and mentions exception, but moves before-start timing from cancellation to certificate submission: original 개강 전 취소 vs answer 개강 전 입원 확인서를 제출한 경우에만. This is not an unqualified fidelity success.",
+    "booking": "New synthetic case and human diagnostic comparison question:2025 all45min vs2026 default30/prior-approved accessibility60. Both baseline and revised preserve conditions and exclude separate equipment room90. Does not show comparative advantage of revised prompt.",
+    "decision": "Do not promote prompt as general fix. Next evaluate condition-to-action attachment, with exact source support and counterexamples; preserve question generation as candidate discovery, not a complete semantic audit."
+  },
+  "validation": {
+    "tasks": 7,
+    "httpCalls": 7,
+    "statuses": {
+      "qa_plan_validated": 2,
+      "qa_validated": 5
+    },
+    "latestFullRegression": "B130 regression39:275 total,267 passed,8 skipped,0 failures/errors,bootJar success. No Java changes this batch; research runner completed."
+  },
+  "limits": "Small previously studied sources plus one synthetic diagnostic case, one call per condition. Question creation not fully exhaustive. No user-benefit study or production readiness proof."
+}

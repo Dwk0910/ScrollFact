@@ -1,0 +1,82 @@
+{
+  "batch": "B225",
+  "design": "Same source/model/project/schema/settings; current long editing prompt versus concise prompt. Existing cases, not held out. One sample per cell; no causal or generalization claim.",
+  "predeclared": [
+    "discussion: 3.3/3.7 history; 3.10 question and two-release delay question",
+    "discussion: optional warning; safe immediate removal OR one-warning release",
+    "discussion: compiler warning sufficient; no compiler warning objection; best-effort response attribution",
+    "discussion: macro unavailability and unsafe runtime warning conditions distinct; preserve technical reason",
+    "firefox: languages with rollout timing; translation device-local scope and model-download prerequisite",
+    "firefox: not entire page at once; icon platform/history/settings path/artist; optional search and publisher attribution",
+    "both: no unsupported priority/causality, actor changes, stronger modality; readable flow"
+  ],
+  "status": "completed",
+  "scope": "Fixed single reading unit per document, multiple explanation paragraphs allowed. Tests explanation fidelity, not grouping. Preserves author/quotation metadata in existing narrative research contract.",
+  "preflight": "Two terminal local failures before API: missing prepared boundaries; alternate contract rejects sourceAuthors. Use original narrative contract and explicit same boundaries for both arms.",
+  "observations": {
+    "discussionCurrent": {
+      "preserved": [
+        "3.3/3.7/3.10 history and question",
+        "two releases versus safe immediate removal/one warning release",
+        "macro condition and unsafe-warning exception"
+      ],
+      "problems": [
+        "Best-effort qualification phrased as agreement (공감) although previous speaker objected to skipping.",
+        "Some APIs becomes many (많은); deprecation rendered as support already ended (지원 중단), risking removal/deprecation confusion.",
+        "segfault transliteration 파울 is poor."
+      ]
+    },
+    "discussionConcise": {
+      "preserved": [
+        "version history/questions and safe removal alternatives",
+        "best-effort qualification presented as follow-up position",
+        "macro versus safety conditions distinct"
+      ],
+      "problems": [
+        "Handles methane/brettcannon converted to 메탄/브렛 캐논; identity preservation weakened.",
+        "compiler-warning sufficiency less explicit; compare-object/GIL examples omitted.",
+        "Deprecation still translated as support ended; mixed polite styles."
+      ]
+    },
+    "firefoxCurrent": {
+      "preserved": [
+        "language rollout timing",
+        "model-download prerequisite",
+        "platform/icon history and artist",
+        "optional search separate from translation"
+      ],
+      "problems": [
+        "Drops at-once qualifier from page translation description.",
+        "Settings path translated rather than preserving interface labels; artist handle omitted.",
+        "Privacy claims stated directly instead of attributed to the publisher."
+      ]
+    },
+    "firefoxConcise": {
+      "preserved": [
+        "language rollout and download prerequisite",
+        "icon platform history",
+        "search optionality distinct from translation"
+      ],
+      "problems": [
+        "Also drops at-once qualifier.",
+        "Citations becomes 인용구 rather than source citations, weakening the feature meaning.",
+        "Omits artist handle and early-logo inspiration.",
+        "Privacy claims lack publisher attribution; localized settings labels replace exact path."
+      ]
+    }
+  },
+  "limits": [
+    "One sample per cell, previously examined sources.",
+    "Fixed one-unit explanation experiment, not production grouping.",
+    "Both prompts describe variable boundary output while constrained schema fixes unit key; this shared format mismatch limits clean prompt-effect interpretation. Do not adopt based on this batch."
+  ],
+  "result": {
+    "tasks": 4,
+    "httpCalls": 6,
+    "structuralPasses": 4,
+    "semanticAcceptance": 0,
+    "interpretation": "Neither prompt preserves all reviewed content. Concise wording preserved the best-effort disagreement better in this sample but introduced omissions and terminology issues. No global prompt replacement.",
+    "r2Tasks": 569,
+    "r2HttpCalls": 639
+  }
+}

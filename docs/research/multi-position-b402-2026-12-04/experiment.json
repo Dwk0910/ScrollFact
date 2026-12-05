@@ -1,0 +1,128 @@
+{
+  "experiment": "B402",
+  "plan": {
+    "baseline": "B401 same source, current one-comment reading/grouping",
+    "candidate": "existing B98 multi-target positions, no explicit thinking level; no new prompt tuned to case",
+    "criteria": [
+      "comment1 rule retained and React19+ runtime exclusion",
+      "comment2 React15+ AND nonTS proposal",
+      "comment3 rejection of prior proposal not support",
+      "comment7 opt-in acceptance distinct from recommended default opposition",
+      "comment8 19+ automatic disable, earlier-version optional opt-out, current recommended config not recommended, airbnb alternative, semver-major IF and either alternatives",
+      "questions not silently converted to opposition",
+      "quote ownership and missing reasons preserved"
+    ],
+    "limits": [
+      "one call per model before retries",
+      "not a matched isolated prompt intervention: different contract/schema",
+      "no grouping in this step; extraction improvement alone cannot certify gauge quality"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b402-positions-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "433b131fa68eafdc4587c49a652b693ea26b1cc939b46be33ba6f1d56aa48a4b",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355840046",
+      "finishedAt": "1796355844763",
+      "elapsedMs": "4717",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b402-positions-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "433b131fa68eafdc4587c49a652b693ea26b1cc939b46be33ba6f1d56aa48a4b",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "provider_default",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355860804",
+      "finishedAt": "1796355867679",
+      "elapsedMs": "6875",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b402-positions-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4162",
+      "inputTokens": "3703",
+      "outputTokens": "1111",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b402-positions-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "6794",
+      "inputTokens": "3703",
+      "outputTokens": "1140",
+      "thinkingTokens": "",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviewerType": "assistant_manual",
+  "findings": [
+    "동일 원문에 기존 복수 입장 연구 계약을 사용했다. 두 모델 각1HTTP200/구조통과. 요청 JSON은 모델 endpoint를 제외하면 동일하다.",
+    "3.5 comment2 조건을 React15 이상이거나 TypeScript=false로 번역했다. 원문의 나열된 공동 조건을 OR로 바꾸며 B401에서 보존한 조건을 퇴행시켰다.",
+    "3.5 comment7의 opt-in 수용을 누락하고 comment8의 현재 recommended 비추천/airbnb 대안/semver major 조건부 두 대안 전체를 누락했다. 3.1은 opt-in 수용 및 semver 대안을 보존했으나 IF ever를 추후 업데이트 시로 옮겨 불확실성을 약화했다.",
+    "3.5 deprecated를 지원 중단으로 번역해 현재 작동하지만 권장하지 않는다는 원문 구별이 흐려졌다. 외부 사실 확인 결과가 아니다.",
+    "3.1 comment1은 TS 검증 이유를 별도 explanation으로 중복 생성했다. comment3은 반박의 근거를 position에 넣고 반박 취지를 reason으로 옮겨 입장과 이유 역할을 뒤섞었다.",
+    "두 모델 comment6를 question으로 보존했다. 그러나 군집화는 실행하지 않았으므로 게이지 오류 해결을 주장하지 않는다.",
+    "요청에 semver/airbnb/opt-in 텍스트 모두 존재, 두 응답 finishReason STOP. 출력 상한 때문에 잘렸다고 볼 근거 없음. 추론 토큰 미제공.",
+    "현재 방식 대체 미채택. 다음은 입력/지침/스키마 동일한 HIGH 추론 설정 비교."
+  ],
+  "limits": [
+    "한 사례·각 모델1회",
+    "기존 운영과 계약이 다르므로 순수 프롬프트 효과 비교가 아님",
+    "생성 성공과 의미 품질 분리",
+    "서버/프론트 변경 없음"
+  ]
+}

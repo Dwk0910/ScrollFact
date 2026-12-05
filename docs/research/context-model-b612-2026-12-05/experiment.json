@@ -1,0 +1,126 @@
+{
+  "experiment": "B612",
+  "decision": "Gemini passes these two speaker-boundary controls; retain as candidate evidence, not operational approval",
+  "runs": [
+    {
+      "case": "difference",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 2455,
+          "inputTokens": 795,
+          "outputTokens": 102,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 795,
+        "candidatesTokenCount": 102,
+        "totalTokenCount": 897,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 795
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "status": "context_observations_structurally_validated",
+      "result": {
+        "verificationStatus": "not_requested",
+        "semanticQuality": "not_assessed",
+        "assessments": [
+          {
+            "contextUse": "different_subject_comparison",
+            "explanation": "준호님은 도서관 야간 개방에 찬성하며, 야간 근무를 마친 뒤 공부할 장소가 필요하다는 이유를 들고 있습니다. 민아님의 우려와는 다른 개인적인 필요와 입장을 담고 있으므로 비교하여 읽어 보세요.",
+            "observation": "no_internal_mismatch",
+            "relatedSourceIds": [
+              "section-1"
+            ],
+            "sourceId": "section-2",
+            "anchor": {
+              "sourceId": "section-2",
+              "quote": "저는 도서관 야간 개방에 반대해요. 민아님의 이 말은 읽었어요. 하지만 저는 야간 개방에 찬성해요. 야간 근무를 마친 뒤 공부할 장소가 필요하거든요."
+            },
+            "related": [
+              {
+                "sourceId": "section-1",
+                "quote": "저는 도서관 야간 개방에 반대해요. 바로 옆집에 살아서 밤늦은 소음이 걱정돼요."
+              }
+            ],
+            "classificationBasis": "model_interpretation_not_verified"
+          }
+        ]
+      }
+    },
+    {
+      "case": "misattribution",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 3731,
+          "inputTokens": 759,
+          "outputTokens": 81,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 759,
+        "candidatesTokenCount": 81,
+        "totalTokenCount": 840,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 759
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "status": "context_observations_structurally_validated",
+      "result": {
+        "verificationStatus": "not_requested",
+        "semanticQuality": "not_assessed",
+        "assessments": [
+          {
+            "contextUse": "additional_context",
+            "explanation": "민아님은 도서관 야간 개방에 대해 야간 소음 우려로 반대 입장을 밝혔으므로, 찬성한다고 언급된 부분은 원문의 다른 내용과 차이가 있습니다.",
+            "observation": "internal_mismatch",
+            "relatedSourceIds": [
+              "section-1"
+            ],
+            "sourceId": "section-2",
+            "anchor": {
+              "sourceId": "section-2",
+              "quote": "민아님도 도서관 야간 개방에 찬성한다고 말했어요. 저도 찬성해요. 야간 근무를 마친 뒤 공부할 장소가 필요하거든요."
+            },
+            "related": [
+              {
+                "sourceId": "section-1",
+                "quote": "저는 도서관 야간 개방에 반대해요. 바로 옆집에 살아서 밤늦은 소음이 걱정돼요."
+              }
+            ],
+            "classificationBasis": "model_interpretation_not_verified"
+          }
+        ]
+      }
+    }
+  ],
+  "requestComparison": "System and parsed original input identical to B611. Schema equivalent except required-array ordering normalized by Gemini runner. Provider reasoning and wire contract differ.",
+  "manualReview": {
+    "difference": "No false mismatch, Junho own support/reason preserved and Mina different view identified; wording 민아님의 우려 lacks explicit noise detail so reader-facing completeness not perfect.",
+    "misattribution": "Explicit attribution reversal detected with Mina opposition/noise reason and actual source link; no liar intent or external verification claim."
+  },
+  "limits": [
+    "Two short synthetic controls, one sample each",
+    "No metadata A/B or broad model superiority claim",
+    "Neither first-stage fact checking nor final Context Guard rollout",
+    "Models differ in reasoning settings and schema required order"
+  ],
+  "next": "Freeze successful candidate unchanged; require unused real multi-speaker quotation case and normal control before any service integration. Preserve B611 failures in same evaluation set."
+}

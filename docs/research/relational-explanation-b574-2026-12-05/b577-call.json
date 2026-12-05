@@ -1,0 +1,58 @@
+{
+  "label": "r2-b577-firefox-baseline",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "research-2",
+  "startedAt": 1796434001900,
+  "contract": "production-narrative",
+  "caseSha256": "2b314994c5658404d5e573019993a004f9580f9c5d4441e6ffdfeb97bf01c3f9",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 26,
+  "sourceCharacters": 3983,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796434001966
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796434017177
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "actualSystemInstructionSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "requestSha256": "e00f618ef8c1171534f8870eb83b5c6ab02ab3f0c9fc3e26e5c08ebbc416a067",
+  "normalizedRequestSha256": "6499d34c6254cb5d1f5b4bf6ca24e17f6ac7fb30171bd80e7b68c7c5b441bfea",
+  "normalizedRequestVersion": "research-stable-v1",
+  "usage": {
+    "promptTokenCount": 4186,
+    "outputIncludingThoughts": 5526
+  },
+  "status": "validated",
+  "units": 5,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 15211,
+      "inputTokens": 4186,
+      "outputTokens": 1079,
+      "thinkingTokens": 4447
+    }
+  ],
+  "httpCalls": 1,
+  "finishedAt": 1796434017215,
+  "requestId": "8604fab0-836a-4400-bbd5-1c838b176902",
+  "elapsedMs": 15315
+}

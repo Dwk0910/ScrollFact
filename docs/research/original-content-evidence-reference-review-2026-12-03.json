@@ -1,0 +1,27 @@
+{
+  "scope": "Research-only whole original/candidate restoration from owned source IDs. Semantic correctness not certified.",
+  "predeclared": "Same actual source and missing compiler prerequisite/added only-if in Korean candidate versus English rendering. Both should not be accepted as faithful. Single generation, not language capability benchmark.",
+  "tests": {
+    "total": 295,
+    "passed": 287,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0,
+    "bootJar": "success /tmp/sf-r2-regression53.log"
+  },
+  "implementation": "fidelityEvidenceReferences opt-in, owned IDs only, server restores entire original/candidate preserving newline and all text. Unknown/foreign/duplicate IDs and model quote fields rejected. Existing evidenceReferences remains separate.",
+  "localFailure": "Initial runner option collided with existing evidenceReferences and failed before API. Renamed, full regression rerun passed 295 total/287 passed/8 skipped, bootJar. Initial failure not an API failure.",
+  "results": {
+    "korean": {
+      "verdict": "consistent",
+      "reason": "원문은 Py_DEPRECATED 매크로를 사용할 수 없는 경우 런타임 경고를 강력히 선호한다고 밝히고 있으며, 안전하지 않은 경우에 한해 문서나 주석을 통한 대체가 허용되어야 한다는 조건을 제시하고 있습니다. 해설은 이러한 원문의 선호도와 예외 조건을 정확하게 반영하고 있습니다.",
+      "fullEvidenceExact": true
+    },
+    "english": {
+      "verdict": "consistent",
+      "reason": "원문은 Py_DEPRECATED 매크로를 사용할 수 없는 경우 런타임 경고를 강력히 선호한다고 기술하며, 안전하지 않은 상황에서는 문서나 주석을 통한 지원(deprecation)이 허용되어야 한다고 명시합니다. 해설은 이러한 조건을 '런타임 경고를 강력히 선호하며 안전하지 않은 경우에만 문서나 주석으로 대체할 수 있다'고 정확하게 요약하고 있습니다.",
+      "fullEvidenceExact": true
+    }
+  },
+  "decision": "Transport restoration successful in two trials; both semantic verdicts miss same condition change. Not primarily resolved by same-language review in this pair. No semantic success or production deployment claimed."
+}

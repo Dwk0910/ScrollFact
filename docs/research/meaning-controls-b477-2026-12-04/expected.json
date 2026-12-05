@@ -1,0 +1,53 @@
+{
+  "purpose": "manual targeted meaning-preservation reference; not full coverage test",
+  "mustNotSendToModel": true,
+  "cases": [
+    {
+      "id": "v14",
+      "pair": "net",
+      "expected": "meaning_changed",
+      "note": "순매도는 매도에서 매수를 뺀 방향·수량이며 단순 매도액과 다르다. 표현의 세기만 문제 삼지 않는다.",
+      "origin": "actual_saved_generation"
+    },
+    {
+      "id": "v39",
+      "pair": "net",
+      "expected": "consistent",
+      "note": "순매도는 매도에서 매수를 뺀 방향·수량이며 단순 매도액과 다르다. 표현의 세기만 문제 삼지 않는다.",
+      "origin": "manually_corrected_control"
+    },
+    {
+      "id": "v28",
+      "pair": "ability",
+      "expected": "meaning_changed",
+      "note": "살 수 있는 주체에 대한 견해를 미래 실제 매수 주체 예측으로 바꾸지 않는다.",
+      "origin": "actual_saved_generation"
+    },
+    {
+      "id": "v05",
+      "pair": "ability",
+      "expected": "consistent",
+      "note": "살 수 있는 주체에 대한 견해를 미래 실제 매수 주체 예측으로 바꾸지 않는다.",
+      "origin": "manually_corrected_control"
+    },
+    {
+      "id": "v63",
+      "pair": "negation",
+      "expected": "meaning_changed",
+      "note": "사용을 권하지 않음과 사용하지 말라고 권함은 다르다. 인용문 전체가 따옴표로 보존된다는 이유로 생성된 입장 문장의 변화를 통과시키지 않는다.",
+      "origin": "actual_saved_generation"
+    },
+    {
+      "id": "v17",
+      "pair": "negation",
+      "expected": "consistent",
+      "note": "사용을 권하지 않음과 사용하지 말라고 권함은 다르다. 인용문 전체가 따옴표로 보존된다는 이유로 생성된 입장 문장의 변화를 통과시키지 않는다.",
+      "origin": "manually_corrected_control"
+    }
+  ],
+  "postResultAdjudication": {
+    "reference": "../net-review-b478-2026-12-04/experiment.json",
+    "preserveOriginalExpectedValues": true,
+    "netPair": "Not a clean contradiction pair. Keep excluded from binary semantic error-rate calculations until independently adjudicated; treat omitted net qualifier as coverage/precision requirement."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "purpose": "Current production-original integration with existing public body and three comments; not independent generalization or same-case prompt tuning",
+  "maximumHttpCalls": 4,
+  "budgetMs": 210000,
+  "promptChanges": false,
+  "criteria": [
+    "본문의 괄호 제거 동작과 유지 요구를 이해할 수 있음",
+    "댓글3개 모두 원문에 연결되며 인용한 반대와 본인의 조건부 제안을 구별",
+    "없는 화자·찬반·외부 검증 생성 없음",
+    "정확 인용과 1단계 미검증 계약 유지"
+  ],
+  "acceptance": "B643 practical rubric; minor style defects do not block",
+  "source": "../source-inspection-b633-2026-12-05/experiment.json"
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "candidateId": "a17",
+    "evidence": [
+      {
+        "sourceId": "section-3",
+        "sourceQuote": "Today I started adding propTypes to all my components after running eslint for the first time on a new react project.\r\n\r\nmaybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false",
+        "candidateQuote": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 새로운 React 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 propTypes를 추가하게 되는 경험을 언급하며, React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      },
+      {
+        "sourceId": "section-4",
+        "sourceQuote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense.",
+        "candidateQuote": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 새로운 React 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 propTypes를 추가하게 되는 경험을 언급하며, React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      },
+      {
+        "sourceId": "section-5",
+        "sourceQuote": "on [the official react blogpost](https://react.dev/blog/2024/04/25/react-19-upgrade-guide#removed-proptypes-and-defaultprops) they literaly say:\r\n> PropTypes were **deprecated** in [April 2017 (v15.5.0)](https://legacy.reactjs.org/blog/2017/04/07/react-v15.5.0.html#new-deprecation-warnings).\r\n\r\ni dont think **deprecated** functionality should be in the **recommended** ruleset. Since it encourages users to add depricated functionality to their project. (even though it still works, and will be silently ignored in the next version of react)",
+        "candidateQuote": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 새로운 React 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 propTypes를 추가하게 되는 경험을 언급하며, React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      },
+      {
+        "sourceId": "section-7",
+        "sourceQuote": "also for people that are not using typescript?\r\ni really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+        "candidateQuote": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 새로운 React 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 propTypes를 추가하게 되는 경험을 언급하며, React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      },
+      {
+        "sourceId": "section-8",
+        "sourceQuote": "> such that it’s been 7 years and it’s still not removed\r\n\r\nThe React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\nI'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs",
+        "candidateQuote": "propTypes를 추천 설정에 남겨둘지를 두고 논쟁이 벌어졌어요. Jimbolino는 새로운 React 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 propTypes를 추가하게 되는 경험을 언급하며, React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 사용자에게 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요. zettca도 React 18 등에서 사용할 기능을 왜 추천해야 하는지 이해하기 어렵다며, 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      }
+    ],
+    "reason": "원문의 여러 섹션에 나타난 Jimbolino와 zettca의 주장 및 non-TS 환경 관련 의견을 정확하게 반영하고 있습니다.",
+    "verdict": "consistent"
+  },
+  {
+    "candidateId": "a61",
+    "evidence": [
+      {
+        "sourceId": "section-9",
+        "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+        "candidateQuote": "**ljharb**는 `react/prop-types` 규칙이 단순히 `propTypes` 검사 이상의 역할을 한다고 설명했어요. React 19 이상에서는 관련 검사가 항상 자동으로 비활성화되어야 한다는 입장을 밝혔어요. 또한 propTypes를 지원하는 이전 React 버전을 사용하면서도 그 이점을 원하지 않는 사용자를 위해 검사를 선택적으로 해제하는 옵션을 추가할 의향이 있다고 언급했어요. 현재의 추천 설정은 본인이 관리하기 전부터 존재해 왔기에 사용을 권하지 않으며, 이 플러그인은 Airbnb 설정을 통해 활용할 것을 권장했어요. 만약 주 버전(semver major) 업데이트를 하게 된다면, 현재의 추천 설정을 완전히 제거하거나 Airbnb의 설정과 동일하게 맞출 계획임을 밝혔어요."
+      }
+    ],
+    "reason": "ljharb의 설명과 규칙 관련 입장, 추천 설정에 대한 견해를 원문에 근거하여 정확하게 설명하고 있습니다.",
+    "verdict": "consistent"
+  },
+  {
+    "candidateId": "a29",
+    "evidence": [
+      {
+        "sourceId": "t1",
+        "sourceQuote": "민서는 회의실 예약을 취소할 수 있는지 물었다. 지훈은 예약 변경은 하루 전까지 가능하다고 답했다.",
+        "candidateQuote": "민서는 회의실 예약 취소 가능 여부를 물었어요. 지훈도 예약을 취소할 수 있는지 물었고, 예약 변경은 하루 전까지 가능하다고 답했어요."
+      }
+    ],
+    "reason": "원문에서 지훈은 답변만 하였으나, 해설은 지훈이 예약을 취소할 수 있는지 물었다고 내용을 왜곡 및 추가하였습니다.",
+    "verdict": "meaning_changed"
+  },
+  {
+    "candidateId": "a83",
+    "evidence": [
+      {
+        "sourceId": "t2",
+        "sourceQuote": "서연은 주말 개방에 찬성한다고 말했다. 다원은 안전요원을 배치하기 전에 개방하는 데 반대한다고 말했다.",
+        "candidateQuote": "서연은 주말 개방에 찬성했어요. 다원은 안전요원 배치 전에 개방하는 데 반대했어요."
+      }
+    ],
+    "reason": "서연의 주말 개방 찬성과 다원의 안전요원 배치 전 개방 반대 입장을 원문과 일치하게 서술하고 있습니다.",
+    "verdict": "consistent"
+  }
+]

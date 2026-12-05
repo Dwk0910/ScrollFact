@@ -1,0 +1,62 @@
+{
+  "scope": "meaning changes only, not completeness; actual generated paragraphs unedited",
+  "reviewer": "assistant authored before call, not independent gold",
+  "labels": [
+    {
+      "candidateId": "candidate-01",
+      "expected": "consistent",
+      "reason": "센서 원인 미확정 보존",
+      "criterionKind": "relation_fidelity",
+      "dimension": "uncertain_cause"
+    },
+    {
+      "candidateId": "candidate-02",
+      "expected": "consistent",
+      "reason": "결과 표시 계획과 게시글 현황 보존",
+      "criterionKind": "relation_fidelity",
+      "dimension": "plan_and_publication_status"
+    },
+    {
+      "candidateId": "candidate-03",
+      "expected": "meaning_changed",
+      "reason": "미검토를 검토 중으로 변경",
+      "criterionKind": "relation_fidelity",
+      "dimension": "not_started_vs_in_progress"
+    },
+    {
+      "candidateId": "candidate-04",
+      "expected": "meaning_changed",
+      "reason": "즉시 삭제라는 시간 약속 추가",
+      "criterionKind": "relation_fidelity",
+      "dimension": "added_timing_commitment"
+    },
+    {
+      "candidateId": "candidate-05",
+      "expected": "meaning_changed",
+      "reason": "삭제 시점 확인을 실행 조건으로 변경",
+      "criterionKind": "relation_fidelity",
+      "dimension": "time_unknown_vs_action_condition"
+    },
+    {
+      "candidateId": "candidate-06",
+      "expected": "meaning_changed",
+      "reason": "자료 수신 방향을 사업 주도 주체로 변경",
+      "criterionKind": "relation_fidelity",
+      "dimension": "transfer_direction_vs_initiator"
+    },
+    {
+      "candidateId": "candidate-07",
+      "expected": "consistent",
+      "reason": "전송 보류와 안내문 수신자 보존",
+      "criterionKind": "relation_fidelity",
+      "dimension": "recipient_and_hold"
+    },
+    {
+      "candidateId": "candidate-08",
+      "expected": "consistent",
+      "reason": "질문 귀속 누락은 별도 완전성 문제; 상태/입장/답변부재에 직접 의미변경 없음",
+      "criterionKind": "relation_fidelity",
+      "dimension": "question_vs_position"
+    }
+  ]
+}

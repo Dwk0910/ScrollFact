@@ -1,0 +1,263 @@
+{
+  "experiment": "B413",
+  "plan": {
+    "baseline": "B412, plus 3 unseen synthetic pairs",
+    "criteria": {
+      "p17": "same direction on recommended exclusion, no negotiation/consensus requirement",
+      "p53": "actual proposal/rejection separate",
+      "p29": "actual recommended support/objection separate",
+      "p64": "same condition/reason merge",
+      "p08": "separate scope distinction; not blanket opposites",
+      "p91": "separate reasons, shared night-opening support explicit",
+      "p46": "separate actual night-opening opposition",
+      "p32": "separate necessary/not mandatory vs sufficient/mandatory; not merged as same condition"
+    },
+    "limits": [
+      "one run/arm, same model 3.1",
+      "old known source and new synthetic cases",
+      "source text/metadata unchanged, only appended instruction"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b413-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "position-pair",
+      "caseSha256": "ae79c7edc34580cb0a64a5230ad6785c182c3afb704bb4d608cde82a34391d51",
+      "promptSha256": "2e054f293d344ef99e10bc0aacf9e303c254399388882b36bb7bce01def274e5",
+      "requestSha256": "65339497c7b42c0fa336083c02498d5c3652dbb7b4ae20909a8c262aa72b10d0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "position_pairs_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357054326",
+      "finishedAt": "1796357072048",
+      "elapsedMs": "17722",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "0",
+      "sourceCharacters": "0",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b413-candidate",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "position-pair",
+      "caseSha256": "ae79c7edc34580cb0a64a5230ad6785c182c3afb704bb4d608cde82a34391d51",
+      "promptSha256": "389819c26d4b521687cbc9862e91e3ac2e991df2d446b34cd8c44ff9cd5e0e67",
+      "requestSha256": "cded7d72ed605664dad6b8681ded8c16a9c128f8dcff87db5cea611e5ba3fb5d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "position_pairs_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357088079",
+      "finishedAt": "1796357099147",
+      "elapsedMs": "11068",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "0",
+      "sourceCharacters": "0",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b413-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "17207",
+      "inputTokens": "2699",
+      "outputTokens": "817",
+      "thinkingTokens": "3738",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b413-candidate",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "11004",
+      "inputTokens": "2904",
+      "outputTokens": "1134",
+      "thinkingTokens": "3049",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": {
+    "sameInput": true,
+    "sameGenerationConfig": true
+  },
+  "decisions": {
+    "control": [
+      {
+        "commonPosition": "eslint-plugin-react의 recommended 설정에서 react/prop-types 규칙을 제거해야 한다.",
+        "decision": "merge",
+        "pairId": "p17",
+        "reason": "두 사람 모두 해당 규칙이 비추천/제거 대상이므로 ESLint의 recommended 구성에서 제외해야 한다는 같은 입장을 취하고 있습니다.",
+        "leftQuote": "I suppose it can wait for v19 official release, but given this change I think the rule [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) should be removed from the recommended configuration.",
+        "rightQuote": "I can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n"
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p53",
+        "reason": "한쪽은 특정 조건에서 규칙을 자동 비활성화하자고 제안하나, 다른 쪽은 해당 조건에서도 규칙이 여전히 유효하다고 반박하고 있습니다.",
+        "leftQuote": "maybe the rule can be disabled automagically if:\r\n",
+        "rightQuote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p29",
+        "reason": "한쪽은 규칙을 추천해야 한다고 주장하는 반면, 다른 쪽은 규칙이 비추천 대상임을 지적하며 추천 설정에 포함하는 것에 반대하고 있습니다.",
+        "leftQuote": "Something that adds a lot of value, such that it’s been 7 years and it’s still not removed, is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.",
+        "rightQuote": "I can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n"
+      },
+      {
+        "commonPosition": "사고 예방을 위해 교육 이수자에게만 야간 장비 사용을 허용해야 한다.",
+        "decision": "merge",
+        "pairId": "p64",
+        "reason": "사고 예방이라는 목적과 교육 이수자에 한정한다는 조건 및 입장이 서로 동등합니다.",
+        "leftQuote": "교육 이수자에게만 야간 장비 사용을 허용하자는 제안입니다. 사고를 줄이기 위해서입니다.",
+        "rightQuote": "사고 예방을 위해 교육을 마친 사람에 한해 밤에도 장비를 쓸 수 있게 합시다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p08",
+        "reason": "한쪽은 교육 이수자로 제한하자고 주장하나 다른 쪽은 누구나 사용 가능하게 하자고 주장하여 입장이 정반대입니다.",
+        "leftQuote": "교육 이수자에게만 야간 장비 사용을 허용하자는 제안입니다.",
+        "rightQuote": "교육 여부와 관계없이 누구나 야간 장비를 사용하게 합시다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p91",
+        "reason": "두 사람 모두 야간 개방에 찬성하나 그 이유가 각각 퇴근 후 이용과 낮 시간 혼잡 완화로 서로 다릅니다.",
+        "leftQuote": "야간 개방에 찬성합니다. 퇴근 후 이용할 수 있어야 하기 때문입니다.",
+        "rightQuote": "야간 개방에 찬성합니다. 낮 시간의 혼잡을 줄일 수 있기 때문입니다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p46",
+        "reason": "한쪽은 야간 개방을 찬성하고 다른 쪽은 반대하고 있습니다.",
+        "leftQuote": "야간 개방에 찬성합니다. 퇴근 후에도 이용할 수 있어야 합니다.",
+        "rightQuote": "야간 개방에 반대합니다. 밤에는 안전요원을 배치할 수 없습니다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p32",
+        "reason": "한쪽은 안전요원이 있어도 반드시 개방할 필요는 없다는 입장인 반면, 다른 쪽은 안전요원이 있으면 반드시 개방해야 한다고 주장합니다.",
+        "leftQuote": "야간 개방은 안전요원을 확보한 경우에만 찬성합니다. 확보하더라도 반드시 개방하자는 뜻은 아닙니다.",
+        "rightQuote": "안전요원만 확보되면 야간 개방을 반드시 시행해야 합니다."
+      }
+    ],
+    "candidate": [
+      {
+        "commonPosition": "eslint-plugin-react의 recommended 설정에서 prop-types 규칙을 제외해야 한다.",
+        "decision": "merge",
+        "pairId": "p17",
+        "reason": "두 작성자 모두 React의 변화와 deprecated된 API라는 이유로 eslint-plugin-react의 'recommended' 설정에서 prop-types 규칙을 제외해야 한다고 주장함.",
+        "leftQuote": "I suppose it can wait for v19 official release, but given this change I think the rule [`react/prop-types`](https://github.com/jsx-eslint/eslint-plugin-react/blob/master/docs/rules/prop-types.md) should be removed from the recommended configuration.",
+        "rightQuote": "I can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n"
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p53",
+        "reason": "한쪽은 특정 조건에서의 규칙 비활성화를 제안하나, 다른 쪽은 해당 제안의 논리적 전제(버전별 호환성)가 잘못되었다고 반박하며 입장이 대립함.",
+        "leftQuote": "maybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false",
+        "rightQuote": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p29",
+        "reason": "propTypes를 추천할 가치가 있는지 여부에 대해 한쪽은 찬성, 다른 쪽은 반대하는 직접적인 대립 관계임.",
+        "leftQuote": "Something that adds a lot of value, such that it’s been 7 years and it’s still not removed, is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.",
+        "rightQuote": "I'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs"
+      },
+      {
+        "commonPosition": "사고 예방을 위해 교육 이수자에게만 야간 장비 사용을 허용해야 한다.",
+        "decision": "merge",
+        "pairId": "p64",
+        "reason": "야간 장비 사용을 교육 이수자로 제한하자는 입장과 그 이유(사고 예방)가 동일함.",
+        "leftQuote": "교육 이수자에게만 야간 장비 사용을 허용하자는 제안입니다. 사고를 줄이기 위해서입니다.",
+        "rightQuote": "사고 예방을 위해 교육을 마친 사람에 한해 밤에도 장비를 쓸 수 있게 합시다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p08",
+        "reason": "교육 이수자에 의한 제한 도입 여부에 대해 한쪽은 찬성, 다른 쪽은 반대하는 정반대의 입장임.",
+        "leftQuote": "교육 이수자에게만 야간 장비 사용을 허용하자는 제안입니다.",
+        "rightQuote": "교육 여부와 관계없이 누구나 야간 장비를 사용하게 합시다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p91",
+        "reason": "야간 개방이라는 행동에는 찬성하나, 명시된 이유(이용 편의 vs 혼잡 완화)가 다르므로 합치지 않음.",
+        "leftQuote": "야간 개방에 찬성합니다. 퇴근 후 이용할 수 있어야 하기 때문입니다.",
+        "rightQuote": "야간 개방에 찬성합니다. 낮 시간의 혼잡을 줄일 수 있기 때문입니다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p46",
+        "reason": "야간 개방에 대해 한쪽은 찬성하고, 다른 쪽은 반대하는 입장임.",
+        "leftQuote": "야간 개방에 찬성합니다. 퇴근 후에도 이용할 수 있어야 합니다.",
+        "rightQuote": "야간 개방에 반대합니다. 밤에는 안전요원을 배치할 수 없습니다."
+      },
+      {
+        "commonPosition": "",
+        "decision": "separate",
+        "pairId": "p32",
+        "reason": "안전요원 확보 시 개방 여부에 대해 한쪽은 선택적 허용을 주장하고, 다른 쪽은 의무 시행을 주장하여 조건의 강도가 다름.",
+        "leftQuote": "야간 개방은 안전요원을 확보한 경우에만 찬성합니다. 확보하더라도 반드시 개방하자는 뜻은 아닙니다.",
+        "rightQuote": "안전요원만 확보되면 야간 개방을 반드시 시행해야 합니다."
+      }
+    ]
+  },
+  "findings": [
+    "3.1/HIGH 동일8쌍에 기존/보완지침 비교. 두HTTP200/구조통과. 각1회이며 판정목록은양쪽모두동일했다.",
+    "기존지침도이번p17을병합했다. B412와반복편차가있으므로후보효과라고하지않는다.",
+    "후보p08은대립대상을야간사용전체가아닌교육이수제한도입여부로좁혔다. 이는대조본보다구체적이다. 그러나야간사용허용이라는공통방향을함께설명하지않아요청한공통점+차이표현을완전히충족하지는않았다.",
+    "새이유차이p91은양쪽모두공통야간개방찬성과서로다른이유를보존하고분리했다. 실제반대p46도양쪽모두분리했다.",
+    "p32는양쪽모두필수시행여부차이를구별했지만후보가한쪽의조건부찬성/비의무를선택적허용으로옮겼다. 태도와허용규범은동일하지않으므로완전한의미보존은아니다.",
+    "보완지침운영미채택. 기존merge/separate의이유설명만으로공통방향과차이를항상동시에전달하지못했다."
+  ],
+  "limits": [
+    "단회8쌍,기존실제토론+새합성3쌍. 독립사람평가아님.",
+    "전체군집또는게이지품질검증이아님.",
+    "조건에서서로반대하는것과행동전체에서반대하는것을구별한다. 후보p08을아무근거없는반대판정으로취급하지않는다."
+  ],
+  "next": "태도와 허용 규범을 구별하는 기존 proposition-stance 연구와 실제 양태 오류를 비교하되, 검증되지 않은 공통 입장을 추가하지 않는다."
+}

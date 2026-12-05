@@ -1,0 +1,25 @@
+{
+  "scope": "R2 B01-B109; structural results not semantic accuracy",
+  "tasks": 349,
+  "httpCalls": 377,
+  "statuses": {
+    "validated": 45,
+    "reader_validated": 2,
+    "narrative_validated": 82,
+    "comment_positions_validated": 65,
+    "failed": 41,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 33,
+    "position_groups_validated": 24,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4,
+    "perspectives_validated": 1,
+    "position_pairs_validated": 15,
+    "qa_plan_validated": 4
+  },
+  "credentials": {
+    "existing": 179,
+    "research-2": 170
+  }
+}

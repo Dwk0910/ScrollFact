@@ -1,0 +1,135 @@
+{
+  "experiment": "B602",
+  "decision": "Do not promote this candidate to production; completeness improved but hard errors remain",
+  "apiCalls": 2,
+  "runs": [
+    {
+      "label": "r2-b602-korean",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5693,
+          "inputTokens": 916,
+          "outputTokens": 324,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 916,
+        "candidatesTokenCount": 324,
+        "totalTokenCount": 1240,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 916
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": "작성자는 계단 구간 조명 설치에 찬성한다. 퇴근길에 그 계단이 잘 보이지 않아 발을 헛디딘 적이 있기 때문이다.",
+        "comment-2": "작성자는 계단이 어둡다는 걱정에는 공감하지만 밤새 모든 구간을 밝히는 방식에는 집 창으로 빛이 들어온다는 이유로 반대한다. 다만 사람이 지나갈 때만 계단 조명이 켜진다면 받아들일 수 있다는 대안을 제시한다.",
+        "comment-3": "작성자는 지원금을 받을 때 전기료도 지원되는지 아니면 설치비만 지원되는지 질문한다. 전기료는 주민이 낸다고 결정되었다는 말을 들었으나 회의록을 보지 못해 확정된 것인지는 모른다고 한다.",
+        "comment-4": "작성자는 카메라와 조명을 따로 결정하길 바라며 조명 설치에는 찬성하지만 카메라는 영상을 누가 얼마나 보관하는지 먼저 알고 싶어 아직 찬반을 정하지 못했다. 조명이 고장 나면 다음 날까지 수리할 담당자가 정해지고 수리비가 확보된다면 겨울 동안만 시험 설치해 보는 데 동의하며, 둘 중 하나라도 안 되면 설치를 미루자고 한다. 또한 시험 설치 뒤에는 조명을 유지하거나 걷어내는 두 방안을 주민회의에서 다시 고르면 좋겠다고 제안하며, 지금 유지하기로 결정됐다는 뜻은 아니라고 덧붙인다."
+      }
+    },
+    {
+      "label": "r2-b602-real-thread",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 4639,
+          "inputTokens": 2184,
+          "outputTokens": 742,
+          "thinkingTokens": null
+        }
+      ],
+      "usage": {
+        "promptTokenCount": 2184,
+        "candidatesTokenCount": 742,
+        "totalTokenCount": 2926,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2184
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output": {
+        "comment-1": "작성자는 룰이  TypeScript 타입도 검증하기 때문에 절대 삭제되면 안 된다고 주장한다. 다만 React 19 이상 버전에서는 런타임 propTypes를 허용, 제안 또는 유도하지 않아야 한다고 덧붙인다.",
+        "comment-2": "작성자는 새 React 프로젝트에서 처음으로 ESLint를 실행한 뒤 모든 컴포넌트에 propTypes를 추가하기 시작했다고 말한다. 그러면서 React 15 버전 이상이고 타입스크립트를 사용하지 않는(typescript=false) 조건일 때 이 룰이 자동으로 비활성화될 수 있는지 묻는다.",
+        "comment-3": "작성자는 비타입스크립트 환경의 propTypes가 React 15, 16, 17, 18에서 정상적으로 동작하므로 앞서 제안된 자동 비활성화 조건은 말이 되지 않는다고 반박한다.",
+        "comment-4": "작성자는 공식 리액트 블로그를 인용해 propTypes가 2017년 4월(v15.5.0)부터 이미 지원 중단(deprecated)되었다고 지적한다. 따라서 비록 여전히 작동하고 다음 버전에서 무시될지라도, 사용자가 지원 중단된 기능을 프로젝트에 추가하도록 권장하는 것은 맞지 않으므로 recommended 룰셋에 포함되면 안 된다고 주장한다.",
+        "comment-5": "작성자는 7년이 지난 지금까지도 제거되지 않았고 그만큼 큰 가치를 제공한다면 추천할 가치가 있다고 반박한다. 또한 리액트 프로젝트 팀이 마음에 들어하지 않는다는 점이 추천을 중단할 좋은 이유는 되지 않는다고 말한다.",
+        "comment-6": "작성자는 타입스크립트를 쓰지 않는 사람들을 언급하며, React 19에서 제거될 propTypes를 왜 React 18 사용자에게 추가하라고 권장하는지 이해할 수 없다고 의문을 제기한다.",
+        "comment-7": "작성자는 리액트 팀이 하위 호환성을 중요하게 여겨 메이저 버전에서 당장 제거하지 않은 것이 그것을 덜 지원 중단된 기능으로 만들지는 않는다고 지적한다. 리액트 플러그인이 여전히 지원 중단된 API를 적극 추천하고 새 프로젝트에 권장하지 않는 코드를 추가하도록 유도하는 것은 리액트의 진화와 발전에 역행한다고 비판한다. 아울러 이 문제가 논의 대상인지, 아니면 ljharb의 의견 불일치 때문에 가치가 없는지 묻는다.",
+        "comment-8": "작성자는 해당 룰이 propTypes 외에도 다른 것들을 검증하며, React 19 이상에서는 propTypes 검증이 항상 자동 비활성화되어야 한다고 설명한다. 또한 지원되는 리액트 버전을 쓰면서 혜택을 원치 않는 팀을 위해 이전 버전에서도 검증을 해제할 수 있는 옵션을 추가하는 데는 찬성한다고 밝힌다. recommended 설정에 대해서는 자신이 만들기 전부터 존재했고 자신은 사용을 권장하지 않으며 airbnb 설정을 통한 사용을 권장한다고 말하며, 향후 시맨틱 메이저 버전을 진행하게 된다면 recommended 설정을 아예 제거하거나 airbnb 설정의 react 설정과 일치시키겠다고 밝혔다."
+      }
+    }
+  ],
+  "review": {
+    "korean": {
+      "improvements": [
+        "C1 clear stance and experience reason",
+        "C2 empathy, full-night opposition, window light reason, passing-only stair lighting acceptance retained",
+        "C3 resident-payment hearsay and unverified minutes restored",
+        "C4 separate decisions, camera undecided/storage question, next-day repair AND cost, winter trial, either absent postpone, resident meeting alternatives and not-final retained"
+      ],
+      "limitations": [
+        "카메라 정보를 알고 싶어 미정이라는 인과 접속은 원문의 두 진술보다 강해 명시 이유로 인증하면 안 됨",
+        "설명은 대체로 원문 재서술이며 독자 이해 효과 미측정"
+      ]
+    },
+    "realThread": [
+      {
+        "comment": "1",
+        "finding": "존치/TS 이유/19+ runtime 제한 보존"
+      },
+      {
+        "comment": "2",
+        "finding": "개인 경험과15+ AND nonTS 복원. maybe 제안을 가능 여부 질문으로 옮겨 발화 역할 약화."
+      },
+      {
+        "comment": "3",
+        "finding": "직전 자동비활성화 조건 반박과15~18 이유 보존"
+      },
+      {
+        "comment": "4",
+        "finding": "인용시점/현재작동/다음버전무시/추천반대 이유 보존. deprecated→지원 중단 번역이 의미를 과도하게 강화하며 현재작동과의 구별을 흐림."
+      },
+      {
+        "comment": "5",
+        "finding": "가치/7년 및 팀 부정평가만으로 추천 중단 이유 부족 보존"
+      },
+      {
+        "comment": "6",
+        "finding": "nonTS범위/추천이유 의문 보존"
+      },
+      {
+        "comment": "7",
+        "finding": "하위호환성 반박/추천비판/토론가능질문 복원. opt-in 규칙 존재수용은 누락, deprecated 번역 문제 반복."
+      },
+      {
+        "comment": "8",
+        "finding": "여러검사/19+/이전버전옵션/비권고/Airbnb권고/major IF/제거 OR 일치 보존. supports propTypes를 지원되는리액트버전으로 일반화하여지원대상덜명확. predates me를 자신이 만들기 전으로 옮겨 작성자가 만들었다는 해석 여지 추가."
+      }
+    ]
+  },
+  "comparisonLimits": [
+    "Historical baseline, different prompt and schema together",
+    "Known development cases; not independent heldout",
+    "A longer response is not itself a quality improvement",
+    "No full clustering/API deployment verified"
+  ],
+  "next": "분류필드로압축하는것보다해설에서많은내용이보존된관찰은남기되동일예시를통과할때까지지침을누적하지않는다. 다음후보선정시발화역할·기술용어·조건누락을함께보존해야하며실제새자료검증이필요하다.",
+  "productionChanges": false
+}

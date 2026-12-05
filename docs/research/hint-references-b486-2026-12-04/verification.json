@@ -1,0 +1,14 @@
+{
+  "apiCalls": 0,
+  "scope": "research only; explicit hintTargetReferences task option, requires replacement target edits",
+  "regression": {
+    "tests": 440,
+    "skipped": 9,
+    "failures": 0,
+    "errors": 0
+  },
+  "bootJar": "passed",
+  "actualReplay": "B485 edits unchanged; receipt draftQuote replaced offline with IDs already present in actual edits. Not a new model output.",
+  "semanticLimit": "Known can-exceed modality loss remains; exact ID provenance is not semantic success.",
+  "productionChanged": false
+}

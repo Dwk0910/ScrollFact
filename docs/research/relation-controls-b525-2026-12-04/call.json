@@ -1,0 +1,44 @@
+{
+  "label": "groq-b525-relation-controls-retry",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "contract": "source-fidelity-refs",
+  "reasoningEffort": "medium",
+  "semanticQuality": "not_scored",
+  "caseSha256": "d1b2f6cc91b041d9b5ef3c1f1c115980cf9fcfece76eaf6b2d20ef8ca1116c15",
+  "capturedRequestSha256": "39cd0ffcf0194d0b4fba0a20be927e94f8e53045548de06d14b01c1755de1005",
+  "requestSha256": "d499159fe58a693dbf2346b77f440aa5177b09c12393a8fc19bb401b3d88df24",
+  "startedAt": 1796379868508,
+  "status": "failed",
+  "reasoningFormat": "provider_default",
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "http": 429,
+      "rateHeaders": {
+        "retry-after": "88",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "1000",
+        "x-ratelimit-remaining-tokens": "8000",
+        "x-ratelimit-reset-requests": "1ms",
+        "x-ratelimit-reset-tokens": "1ms"
+      },
+      "providerErrorCode": "rate_limit_exceeded",
+      "rateLimitKind": "TPD",
+      "rateLimit": 200000,
+      "rateUsed": 197169,
+      "rateRequested": 3033,
+      "classification": "HTTP_429",
+      "retryAfterMs": 88000,
+      "elapsedMs": 1696
+    }
+  ],
+  "errorType": "Failure",
+  "reason": "HTTP_429",
+  "httpCalls": 1,
+  "finishedAt": 1796379870218,
+  "elapsedMs": 1710
+}

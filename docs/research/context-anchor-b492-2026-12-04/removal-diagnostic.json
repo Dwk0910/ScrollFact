@@ -1,0 +1,11 @@
+{
+  "assessment": "source_phrase_removal_diagnostic_only",
+  "semanticCompletenessCertified": false,
+  "hints": [],
+  "limits": [
+    "Exact case-sensitive multi-token matching only; no translation or entity identification.",
+    "Single-token mentions are not covered. Punctuation is ignored for token matching.",
+    "No hint is not approval; moving a phrase within a paragraph may still change its role.",
+    "A hint does not make the edit wrong; legitimate compression needs manual review."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "experiment": "B606",
+  "change": "Production CommentExtractor skips a nested body only when an ancestor body belonging to the same comment root was already emitted. No text-based deduplication.",
+  "reproduction": "New CommentOwnershipTest nestedBodyWrappersDoNotDuplicateVotesOrSeparateQuotedViews failed before fix; passes after fix. Synthetic nested wrappers, inline quote, independent reply and same-text independent commenter.",
+  "assertions": [
+    "three distinct comments only",
+    "outer body keeps quoted opposition and author rebuttal",
+    "independent reply retains separate source and author",
+    "identical text by another author remains separate",
+    "only reply-to-parent mapping remains",
+    "quote annotated on parent only",
+    "original selectors point to outer/reply/independent bodies"
+  ],
+  "validation": {
+    "tests": 495,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "apiCalls": 0,
+  "limits": [
+    "Synthetic DOM regression test, not a measured incidence on real websites",
+    "No model-quality success claim; generator omissions B604/B605 remain",
+    "No service restart or frontend changes"
+  ]
+}

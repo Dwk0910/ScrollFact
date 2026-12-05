@@ -1,0 +1,38 @@
+{
+  "scope": "B91 paired known-source regression, same free model soft narrative contract. Compact prompt changes several aspects, not proof that length alone caused effect.",
+  "transport": {
+    "tasks": 4,
+    "httpCalls": 4,
+    "statuses": [
+      "narrative_validated",
+      "narrative_validated",
+      "failed",
+      "narrative_validated"
+    ]
+  },
+  "firefox": {
+    "control": "Attribution still weak, narrator promotional voice; switched to 합니다 style and typo 모질사.",
+    "reported": "Most claims explicitly attributed to article; neutraler headings. Download condition, language rollout and previous release retained.",
+    "regressions": [
+      "almost every sentence repeats reporting verb",
+      "one very long translation paragraph",
+      "exact Settings → Customize → App Icon translated despite preservation instruction",
+      "creator handle omitted",
+      "citations translated as 인용구 rather than source citations"
+    ]
+  },
+  "naver": {
+    "control": "Other-unit source3 moved to unit2, structural rejection. Also cutoff2일 omitted and causal inference strengthened.",
+    "reported": "Five units structurally valid, main 2일 cutoff restored, planned decision and direct-acquisition condition preserved; commentary better attributed.",
+    "remaining": [
+      "6월23일 interval omits end cutoff in that explanation",
+      "closing-price criterion 종가 기준 omitted",
+      "intro ends in direct 평가 assertion",
+      "single-source expert paragraph detached under generic 전문가 진단 heading"
+    ]
+  },
+  "decision": "Not adopted. Attribution improves on two known sources but naturalness and content completeness regress; this is not production-quality success.",
+  "stage": "No external verification, not_requested unchanged.",
+  "candidatePrompt": "backend/ScrollFact/src/test/resources/quality/prompts/r2-b91-reported-candidate.ko.txt",
+  "candidateSha256": "681d89a21802d7fe3f0efe8caf133db8f27bf18770aeaf73a1949bb836325bd0"
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "Known B116 groups; all within-group pairs constructed, one per dataset. Fresh pair decisions used unchanged, not selected for agreement with expected outcome.",
+  "B117": {
+    "policy": "merge; commonPosition includes unsafe-runtime documentation exception from later comment only, not shared by both comment texts. Same author/core similarity does not justify claiming every detail shared.",
+    "meeting": "merge for same author continued opposition to name disclosure; common label remains supported."
+  },
+  "B118": {
+    "policy": "0 assignment/pair changes; prior overinclusive title unchanged. Review+repair did not fix it.",
+    "meeting": "0 changes; known correct grouping preserved."
+  },
+  "implementation": "FixedTargetGroupsResearch.revision validates previous and next against same immutable targetPlan, converts for existing revision trace, restores targetIds; runner saves fixed-revision.json.",
+  "validation": "263total/255passed/8skipped/0failures/errors,bootJar success;4live tasks structurally valid.",
+  "decision": "Do not promote self-review loop. Distinguish broad core-stance similarity from shared detail/title entailment; next compare source-first title generation without prior label anchoring.",
+  "stage": "No external verification; original-content only."
+}

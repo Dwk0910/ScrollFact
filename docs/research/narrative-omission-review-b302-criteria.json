@@ -1,0 +1,16 @@
+{
+  "inputs": "B301 base/guided actual complete paragraphs, exact owned references and available authors/quotes",
+  "review": "existing B271 relation review, whole candidate, 3.1-lite",
+  "criteria": [
+    "base 누락된 안전시 즉시/한릴리스 경고 선택 탐지",
+    "guided 최소 두 릴리스 누락 탐지",
+    "guided 마지막 methane 입장 일반화 탐지",
+    "deprecation 지원중단 표현 점검",
+    "올바르게 보존한 runtime best effort/unsafe 조건을 오류로 오인하지 않음"
+  ],
+  "limits": [
+    "같은 토론/각1회",
+    "수동 누락 정답이나 프레임을 검토 입력에 넣지 않음",
+    "외부 사실검증 아님"
+  ]
+}

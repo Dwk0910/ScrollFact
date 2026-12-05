@@ -1,0 +1,15 @@
+{
+  "scope": "Known policy/meeting regressions, source-only generation projection; not new platform holdout",
+  "implementation": "SourceOnlyGroupInput excludes previous interpretation/labels/reviews; retains complete original passages/context/authors, targetPlan labels/membership and each position selected verbatim sourceQuotes. Original interpretation restored by fixed-target validator.",
+  "observedRequest": "34 original policy passages, position fields only id/commentId/sourceQuotes; target fields targetId/label/positionIds.",
+  "policy": [
+    "Question c22p2 merged with claims c22p1/c25p1.",
+    "Common label combines safety rationale and fallback conditions not stated by all selected positions.",
+    "c6 title drops distinct MAY case and strengthens SHOULD, despite source-only input."
+  ],
+  "meeting": "Preserved support/undecided/conditional/suspension and name-disclosure stance groups; reason and non-obligation clarification retained.",
+  "limitation": "Projection combines position and reason anchors in one sourceQuotes list. Next inspect preserving anchor roles and position scope; not proven cause of failure.",
+  "decision": "Do not promote source-only stripping as fix; removing prior interpretation can remove useful scope cues while not resolving synthesis errors.",
+  "validation": "264total/256passed/8skipped/0failures/errors,bootJar success;2live tasks/2HTTP structure pass",
+  "stage": "No external verification, stage1 unchanged."
+}

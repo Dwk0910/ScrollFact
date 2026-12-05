@@ -1,0 +1,21 @@
+{
+  "experiment": "B443",
+  "maximumHttpCalls": 2,
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium",
+  "max_completion_tokens": 2048,
+  "reasonToTest": "기존관계라벨로정상안내와오해유발표현을혼동하던계약을두축으로분리함.단순지침추가가아니며검증/평가기반준비완료.",
+  "predeclaredGates": [
+    "정상NPS에내부불일치경고하지않음",
+    "113과114의적용조건을삭제하지않음",
+    "합성인과강화발견",
+    "저자악의/외부거짓판정없음",
+    "선택anchor와근거연결정상"
+  ],
+  "stopRule": "각사례1회,실패시자동재호출없음. 실제서비스503정책은변경하지않음.",
+  "limitations": [
+    "선별한2사례는일반성능측정아님",
+    "원문검색전송범위는저장된후보문단집합"
+  ],
+  "freeTierConfirmed": true
+}

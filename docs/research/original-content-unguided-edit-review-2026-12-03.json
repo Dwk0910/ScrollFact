@@ -1,0 +1,22 @@
+{
+  "batch": "B227",
+  "scope": "No manually supplied diagnoses. Existing generic literal hints remain. Original and B226 repaired drafts, same source/model/prompt. Previously examined cases; one sample each. Repaired drafts still have unrelated known defects, so nonempty edits alone are not false positives.",
+  "reviewerType": "assistant_manual",
+  "predeclared": [
+    "Original discussion: independently find agreement versus qualification.",
+    "Original Firefox: independently find at-once qualifier and citations meaning.",
+    "Repaired: preserve those three already-corrected spans semantically.",
+    "Review every other edit for semantic support and unintended changes.",
+    "Exact references, titles, untouched paragraphs remain unchanged; structural success does not establish meaning."
+  ],
+  "status": "completed",
+  "observed": {
+    "tasks": 4,
+    "httpCalls": 6,
+    "structurallyValidated": 4,
+    "originalDiscussion": "Found agreement versus qualification without supplied gap; changed only 의견에 공감했어요 to 견해를 밝혔다. Meaning improves but polite style is broken.",
+    "originalFirefox": "Empty edits: misses both at-once qualifier and citations meaning.",
+    "repairedDrafts": "Both empty edits; targeted corrected spans preserved. Other known defects remain; no clean-document quality claim.",
+    "decision": "Not adopted as autonomous quality gate. Targeted diagnosis remains bottleneck; one observed discovery does not demonstrate robust detection."
+  }
+}

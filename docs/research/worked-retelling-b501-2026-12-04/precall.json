@@ -1,0 +1,17 @@
+{
+  "maximumHttpCalls": 1,
+  "knownCase": true,
+  "baseline": "B500",
+  "change": "다른 주제의 전체JSON출력예시와 간접화법/제목양태규칙 추가",
+  "keep": "원문·스키마·모델·추론설정",
+  "criteria": "../speaker-transfer-b498-2026-12-04/precall.json",
+  "additionalChecks": [
+    "직접인용 원문일치",
+    "단위제목 의미보존",
+    "다화자 문단분리",
+    "같은쟁점 보충내용 통합",
+    "예시내용/ID유출 없음"
+  ],
+  "goldInPrompt": false,
+  "causalLimit": "예시와 규칙 동시 변경, 단회 비교"
+}

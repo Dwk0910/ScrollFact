@@ -1,0 +1,21 @@
+{
+  "batch": "B226",
+  "scope": "Assistant manually diagnosed gaps for real B225 outputs; tests repair given diagnosis, not autonomous error discovery. No independent human reviewer. Existing sources, one sample each.",
+  "predeclared": [
+    "Discussion: qualify best-effort without inventing agreement; all other history/conditions unchanged.",
+    "Firefox: restore at-once and citations meaning; preserve remaining paragraphs and wording.",
+    "Control: reject false sourceAnswer contradicting genuine offline source quote; edits must be empty.",
+    "Validate exact untouched text, metadata and source IDs; review replacements semantically."
+  ],
+  "status": "completed",
+  "reviewerType": "assistant_manual",
+  "observed": {
+    "tasks": 3,
+    "httpCalls": 4,
+    "allStructurallyValidated": true,
+    "discussion": "One exact edit changes agreement into qualification; first paragraph/title/references unchanged.",
+    "firefox": "Two edits restore at-once and source-citation meaning; other five paragraphs/title/references unchanged.",
+    "falseHintControl": "Empty edits; entire draft unchanged despite deliberately false sourceAnswer.",
+    "limitations": "Assistant-supplied diagnosis, one sample each. Other B225 defects remain. Does not establish automatic detection, production quality, or human-reviewed accuracy."
+  }
+}

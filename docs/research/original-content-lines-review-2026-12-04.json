@@ -1,0 +1,145 @@
+{
+  "experiment": "B234",
+  "reviewerType": "assistant_manual",
+  "scope": "fixed-unit research; raw HTML lines supplementary, not production metadata implementation",
+  "tasks": [
+    {
+      "label": "r2-b234-guide-flat",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "18897",
+      "caseSha256": "2cdc9433c7e5492d1f72d402a7b091450f10ca9bb49a4945cd1dc5871152136e",
+      "requestSha256": "ada7a8cc949669448f0721e150b8876b9a38bed42854814858ccf2d9a31672b1"
+    },
+    {
+      "label": "r2-b234-guide-lines",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "2",
+      "elapsedMs": "8723",
+      "caseSha256": "5f396c7b36b21d64ac015074254eae342e0464032522670be944fc6be9dad28a",
+      "requestSha256": "ab4e7389aa7749a3c933565643596ac4877232a423dcf8bf6abe26ba1c87d1f0"
+    },
+    {
+      "label": "r2-b234-synthetic-flat",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "4614",
+      "caseSha256": "db043090cdde4b924dca92a1a9d0c7238264b824efb326aeec7061339ed103c0",
+      "requestSha256": "4b4594ad47a5f054b51ec2e7c19acc38a582b9c95ee804d9c05ff8524d6c6e11"
+    },
+    {
+      "label": "r2-b234-synthetic-lines",
+      "status": "validated",
+      "code": "",
+      "httpCalls": "2",
+      "elapsedMs": "23570",
+      "caseSha256": "40aedfec49269f19e504dfae49d1877d3a58779b165d8f1770fa63ce5b8451e2",
+      "requestSha256": "40bf8d0f6a17cdd0566261e239996b0fab97dc46d9db311615257cd40c89e966"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b234-guide-flat",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "18326",
+      "inputTokens": "2037",
+      "outputTokens": "331",
+      "thinkingTokens": "2038",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b234-guide-lines",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "931",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b234-guide-lines",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "6845",
+      "inputTokens": "2247",
+      "outputTokens": "248",
+      "thinkingTokens": "2164",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b234-synthetic-flat",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "4528",
+      "inputTokens": "1745",
+      "outputTokens": "117",
+      "thinkingTokens": "1169",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b234-synthetic-lines",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "2910",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b234-synthetic-lines",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "8851",
+      "inputTokens": "1825",
+      "outputTokens": "164",
+      "thinkingTokens": "1186",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "controls": [
+    {
+      "case": "guide",
+      "sameInstructions": true,
+      "sameGeneration": true,
+      "onlyLinesDiffer": true
+    },
+    {
+      "case": "synthetic",
+      "sameInstructions": true,
+      "sameGeneration": true,
+      "onlyLinesDiffer": true
+    }
+  ],
+  "findings": {
+    "guideFlat": "문제가 해결되지 않아 문의한다는 조건을 추가. 도서 정보 조건과 오류 정보 요구가 한 문장에 연결되어 범위가 모호하다. 기기·OS 예시는 보존.",
+    "guideLines": "그래도 문제가 해결되지 않아 문의한다는 조건을 계속 추가. 도서 정보에만 일부 책 조건을 붙이고 상세 오류 내용은 별도 항목으로 분리했다. 기기·OS 예시는 생략.",
+    "syntheticFlat": "파일 이름의 조건, 오류메시지 없음 표기, 복구 신청의 오류지속 조건 보존.",
+    "syntheticLines": "같은 선택 조건 보존, 뚜렷한 추가 이득 없음."
+  },
+  "decision": "줄 구조만으로 핵심 추가조건 오류를 해결하지 못했으므로 운영 계약에 채택하지 않는다. 특정 표현에서 범위 명료화는 관측했지만 정보 생략과 단회 변동을 함께 기록한다.",
+  "next": "해설이 추가한 조건·인과 연결을 독립적으로 찾아 원문과 대조하는 기존 검토/국소수정 경로에 실제 실패 결과와 정상 대조를 넣어 오류 발견 가능성을 확인한다.",
+  "limitations": [
+    "같은 모델의 단회 비교",
+    "실제 안내문1개·합성1개",
+    "원문 줄 구조 추출은 해당 연구 발췌에만 수행했으며 범용 DOM 전달을 구현하지 않음",
+    "선택 조건 보존을 전체 품질로 일반화하지 않음"
+  ]
+}

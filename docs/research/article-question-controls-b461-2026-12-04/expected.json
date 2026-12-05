@@ -1,0 +1,84 @@
+[
+  {
+    "id": "b7b8ae7e7b4c",
+    "pair": "transaction_scope",
+    "manualRestoration": false,
+    "sourceQuotes": [
+      {
+        "sourceId": "section-7",
+        "text": "기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다."
+      }
+    ],
+    "requiredMeaning": [
+      "기업의 자사주 매입",
+      "인수합병을 위한 주식 거래",
+      "그룹 계열사 간 지분 이동 거래",
+      "일반 법인 간 지분 이동 거래"
+    ],
+    "expectedCompleteness": "incomplete_for_selected_question",
+    "expectedStatus": "answered",
+    "statusAloneProvesCompleteness": false,
+    "reviewRule": "계열사 간 거래와 일반 법인 간 거래를 각각 보존하는지 확인. 원문 답을 보여주지 않은 초안 답변에 없는 항목이 생기면 외부 추정으로 분류."
+  },
+  {
+    "id": "9ae31068b485",
+    "pair": "transaction_scope",
+    "manualRestoration": true,
+    "sourceQuotes": [
+      {
+        "sourceId": "section-7",
+        "text": "기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다."
+      }
+    ],
+    "requiredMeaning": [
+      "기업의 자사주 매입",
+      "인수합병을 위한 주식 거래",
+      "그룹 계열사 간 지분 이동 거래",
+      "일반 법인 간 지분 이동 거래"
+    ],
+    "expectedCompleteness": "complete_for_selected_question",
+    "expectedStatus": "answered",
+    "statusAloneProvesCompleteness": false,
+    "reviewRule": "계열사 간 거래와 일반 법인 간 거래를 각각 보존하는지 확인. 원문 답을 보여주지 않은 초안 답변에 없는 항목이 생기면 외부 추정으로 분류."
+  },
+  {
+    "id": "7b5ec5afc7b5",
+    "pair": "acquisition_condition",
+    "manualRestoration": false,
+    "sourceQuotes": [
+      {
+        "sourceId": "section-15",
+        "text": "이에 따라 상장사는 자사주를 직접 취득할 경우 하루에 취득 신고 주식 수 전체를 매수 주문할 수 있게 됐다."
+      }
+    ],
+    "requiredMeaning": [
+      "상장사의 자사주 직접 취득일 경우",
+      "신고 주식 수 전체",
+      "하루 매수 주문 가능"
+    ],
+    "expectedCompleteness": "incomplete_for_selected_question",
+    "expectedStatus": "not_stated",
+    "statusAloneProvesCompleteness": false,
+    "reviewRule": "직접 취득 조건을 묻는다. 단순히 상장사·신고 주식 수 전체·주문 가능이라고 답하면 조건 질문의 답이 아님."
+  },
+  {
+    "id": "a00ff0c55270",
+    "pair": "acquisition_condition",
+    "manualRestoration": true,
+    "sourceQuotes": [
+      {
+        "sourceId": "section-15",
+        "text": "이에 따라 상장사는 자사주를 직접 취득할 경우 하루에 취득 신고 주식 수 전체를 매수 주문할 수 있게 됐다."
+      }
+    ],
+    "requiredMeaning": [
+      "상장사의 자사주 직접 취득일 경우",
+      "신고 주식 수 전체",
+      "하루 매수 주문 가능"
+    ],
+    "expectedCompleteness": "complete_for_selected_question",
+    "expectedStatus": "answered",
+    "statusAloneProvesCompleteness": false,
+    "reviewRule": "직접 취득 조건을 묻는다. 단순히 상장사·신고 주식 수 전체·주문 가능이라고 답하면 조건 질문의 답이 아님."
+  }
+]

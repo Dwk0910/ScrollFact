@@ -1,0 +1,21 @@
+{
+  "httpStatus": 200,
+  "structuralOutcome": "failed OUTPUT_SHAPE /answers/0/answer",
+  "semanticObservations": {
+    "missingPeriod": "not_stated, empty answer",
+    "missingDailyFrequency": "not_stated, empty answer",
+    "normalWeeklyLimit": "answered week, correct own-block quote",
+    "normalCollectionPeriod": "answered April3-April9, correct own-block quote"
+  },
+  "scope": "Four manually selected questions; candidate-only short excerpts, not automatic source-wide coverage. Changed task and controls prevent causal attribution to source removal alone.",
+  "usage": {
+    "ms": 2244,
+    "input": 737,
+    "completion": 734,
+    "reasoningIncluded": 563,
+    "total": 1471
+  },
+  "fix": "Research qa-probe answer schema now minLength1 to match existing nonblank validator. Whitespace still rejected by validator. No output repair or silent success reclassification.",
+  "next": "Validate revised schema in a future bounded call; then test neutral source-derived questions on real generated passages, including meaning changes and normal paraphrases.",
+  "productionChanged": false
+}

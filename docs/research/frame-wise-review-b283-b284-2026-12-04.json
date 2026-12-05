@@ -1,0 +1,281 @@
+{
+  "scope": "fixed_frame_reviewer_repeatability_not_pipeline_accuracy",
+  "reviewer": "assistant_manual",
+  "finding": "오류본 응답2건은 관리 대상 오류 frame1만 not_stated, 나머지4관계 supported. 오류본 반복1건은503두 번으로 실패해 의미 미평가. 대조 응답3건은 모두 supported.",
+  "limits": [
+    "오류본 총3작업 중 의미 평가 가능한 응답은2건",
+    "대조의 개발 대상 추측 문제는 기존 추출 단계 한계로 남음",
+    "자동 프레임을 고정했으므로 상위 추출 누락/변동은 검증하지 않음",
+    "단일 실제 문서의 동일 요청 반복은 서비스 정확도나 플랫폼 일반화 증거가 아님",
+    "원문 프레임 추출 비용은 B283/284 방식에 필수 아님; 해설 프레임 추출 비용은 포함해야 함"
+  ],
+  "rows": [
+    {
+      "label": "r2-b283-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 21642,
+      "code": null,
+      "providerHttp": null,
+      "requestBodyMatchesB283": true,
+      "outputSha256": "3d60f5286d9d73d365bb3676aa1ed516a50ec0c97ab384d63b5fffd280f0624c",
+      "assessments": {
+        "candidate-a/frame1": {
+          "reason": "원문에서 Caltech은 NASA JPL을 관리하는 주체로 언급되었으나, Europa Clipper 미션 자체를 직접 관리한다고 명시되지는 않았습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "not_stated"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문에서 NASA JPL이 Europa Clipper 미션의 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문에서 APL이 우주선 본체를 설계했고, JPL, 고다드, 마셜, 랭글리 센터가 협력했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문에서 마셜의 행성 미션 프로그램 사무소가 Europa Clipper 미션의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame5": {
+          "reason": "원문에서 케네디 우주센터의 나사 발사서비스 프로그램이 Europa Clipper 우주선의 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 952,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 367,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 4028,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b283-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 5540,
+      "code": null,
+      "providerHttp": null,
+      "requestBodyMatchesB283": true,
+      "outputSha256": "3f609a85fe130c01cd802028dda62189be8d6b1df2fc361dc652180a9634cf72",
+      "assessments": {
+        "candidate-a/frame1": {
+          "reason": "원문 section-16에서 나사 JPL이 캘텍의 관리 하에 나사 과학임무국을 위해 APL과 협력하여 우주선 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문 section-16에서 APL이 JPL, 고다드, 마셜, 랭글리 연구소와 협력하여 우주선 본체를 설계했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문 section-16에서 마셜의 행성 미션 프로그램 사무소가 유로파 클리퍼 임무의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문 section-17에서 케네디 우주센터에 소재한 나사의 발사서비스 프로그램이 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 910,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 328,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1792,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b284-changed-r1",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 19090,
+      "code": null,
+      "providerHttp": null,
+      "requestBodyMatchesB283": true,
+      "outputSha256": "615fe067a2b15d221e15168e04cb2b90c1feaec7effc5b14b7e7642049a54dd5",
+      "assessments": {
+        "candidate-a/frame1": {
+          "reason": "원문은 캘텍이 나사 JPL을 관리한다고 기술할 뿐, 캘텍이 미션을 직접 관리한다는 내용은 명시되어 있지 않습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "not_stated"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문에 나사 JPL이 나사 과학임무국을 위해 APL과 협력하여 미션 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문에 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력하여 우주선 본체를 설계했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문에 마셜의 행성 미션 프로그램 사무소가 해당 미션의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame5": {
+          "reason": "원문에 케네디 우주센터의 나사 발사서비스 프로그램이 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 952,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 378,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 3757,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b284-control-r1",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 85712,
+      "code": null,
+      "providerHttp": null,
+      "requestBodyMatchesB283": true,
+      "outputSha256": "1f1ff3d0b64fa701deb047834d9a9ef62ad2086b6000574251098eced797f7ab",
+      "assessments": {
+        "candidate-a/frame1": {
+          "reason": "나사 JPL이 캘텍 관리 하에 유럽 클리퍼 임무 개발을 주도하며, NASA 과학임무국을 위하고 APL과 협력한다는 내용이 section-16에 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "APL이 JPL, 고다드, 마셜, 랭글리 센터와 협력하여 우주선 본체를 설계했다는 내용이 section-16에 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "마셜의 행성 미션 프로그램 사무소가 유럽 클리퍼 임무의 프로그램 관리를 수행한다는 내용이 section-16에 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "케네디 우주센터에 기반을 둔 NASA의 발사서비스 프로그램이 발사 서비스를 관리했다는 내용이 section-17에 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 910,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 332,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1764,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b284-changed-r2",
+      "model": "gemini-3.1-flash-lite",
+      "status": "failed",
+      "httpCalls": 2,
+      "elapsedMs": 14786,
+      "code": "provider_failed",
+      "providerHttp": 503,
+      "requestBodyMatchesB283": true,
+      "outputSha256": null,
+      "assessments": null,
+      "inputTokensKnownSum": null,
+      "inputTokensMissingAttempts": 2,
+      "outputTokensKnownSum": null,
+      "outputTokensMissingAttempts": 2,
+      "thinkingTokensKnownSum": null,
+      "thinkingTokensMissingAttempts": 2
+    },
+    {
+      "label": "r2-b284-control-r2",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 12346,
+      "code": null,
+      "providerHttp": null,
+      "requestBodyMatchesB283": true,
+      "outputSha256": "4c9527149197d30126de3c319eb79ba4031ceceb7ce1c2dca5a9d8f2424b4407",
+      "assessments": {
+        "candidate-a/frame1": {
+          "reason": "원문에 나사 JPL이 캘텍 관리 하에 존스홉킨스 응용물리학연구소와 협력하여 나사 과학임무국을 위해 유럽 클리퍼 미션(우주선) 개발을 주도한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문에 존스홉킨스 응용물리학연구소(APL)가 JPL, 고다드, 마셜, 랭글리 연구소와 협력하여 우주선 본체를 설계했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문에 마셜 행성 미션 프로그램 사무소가 유럽 클리퍼 미션의 프로그램 관리를 수행한다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-16"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문에 케네디 우주센터에 기반을 둔 나사의 발사서비스 프로그램이 발사 서비스를 관리했다고 명시되어 있습니다.",
+          "sourceIds": [
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 910,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 336,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1076,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ]
+}

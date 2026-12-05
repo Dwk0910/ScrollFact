@@ -1,0 +1,19 @@
+{
+  "experiment": "B610",
+  "change": "ContextObservationResearch reuses source author/quotation whitelist already used by ReadingRelationsResearch; previously silently dropped both.",
+  "before": "New preservesSourceAuthorsAndLiteralQuotesWithoutEvaluationHints test failed because author missing",
+  "after": "Retains known authors and literal quotation, excludes unknown sources and evaluation metadata, rejects invented quotation, preserves caller input, idempotent projection",
+  "validation": {
+    "tests": 497,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "apiCalls": 0,
+  "productionChanges": false,
+  "limits": [
+    "Research input fix only, not semantic validation or operational Context Guard integration",
+    "Headings/list context not yet in this observation contract",
+    "Unknown actual speaker of quote remains unknown"
+  ]
+}

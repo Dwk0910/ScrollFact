@@ -1,0 +1,143 @@
+{
+  "status": "assistant_authored_reference_not_model_output",
+  "use": "evaluation only; never include this reference in a prompt evaluating the same case",
+  "sourceFile": "r2-b31-archive-input.json",
+  "sourceSha256": "2e72c44519b7aea558c492af637adb99d0438a47d45f86fb55131b2317dfa561",
+  "selectedRequirements": [
+    {
+      "sourceId": "section-1",
+      "sourceQuote": "자료 검색을 쉽게 하려고",
+      "referencePointer": "/readingUnits/0/paragraphs/0/text",
+      "referenceQuote": "자료 검색을 쉽게 하려고",
+      "criterion": "계획의 목적"
+    },
+    {
+      "sourceId": "section-1",
+      "sourceQuote": "아직 어떤 안도 확정하지 않았다.",
+      "referencePointer": "/readingUnits/0/paragraphs/0/text",
+      "referenceQuote": "아직 어떤 안도 확정하지 않았어요.",
+      "criterion": "시행 확정으로 바꾸지 않기"
+    },
+    {
+      "sourceId": "section-2",
+      "sourceQuote": "가족 기록을 찾는 과정이 공개될 수 있다는 점",
+      "referencePointer": "/readingUnits/1/paragraphs/0/text",
+      "referenceQuote": "가족 기록을 찾는 과정이 공개될 수 있다고",
+      "criterion": "우려 대상은 기록 자체가 아니라 찾는 과정"
+    },
+    {
+      "sourceId": "section-2",
+      "sourceQuote": "원하는 사람이 프로필을 만드는 것까지 막자는 뜻은 아니다",
+      "referencePointer": "/readingUnits/1/paragraphs/0/text",
+      "referenceQuote": "원하는 사람이 자발적으로 프로필을 만드는 것까지 막자는 뜻은 아니에요.",
+      "criterion": "의무화 반대를 프로필 금지로 바꾸지 않기"
+    },
+    {
+      "sourceId": "section-3",
+      "sourceQuote": "민수는 자료 열람 시 본인 확인이 필요한 경우가 있다는 데는 동의했다.",
+      "referencePointer": "/readingUnits/1/paragraphs/0/text",
+      "referenceQuote": "민수는 자료를 열람할 때 본인 확인이 필요한 경우가 있다는 데는 동의하지만",
+      "criterion": "부분 동의의 발언자"
+    },
+    {
+      "sourceId": "section-3",
+      "sourceQuote": "본인 확인 정보를 공개 프로필로 게시하는 것은 별개",
+      "referencePointer": "/readingUnits/1/paragraphs/0/text",
+      "referenceQuote": "그 정보를 공개 프로필로 게시하는 것은 별개",
+      "criterion": "민수의 구분을 지연에게 옮기지 않기"
+    },
+    {
+      "sourceId": "section-2",
+      "sourceQuote": "문의 내역을 연결하기 쉬워진다는 이유",
+      "referencePointer": "/readingUnits/1/paragraphs/1/text",
+      "referenceQuote": "문의 내역을 연결하기 쉬워진다는 이유",
+      "criterion": "지연이 밝힌 찬성 이유"
+    },
+    {
+      "sourceId": "section-3",
+      "sourceQuote": "공개 범위를 이용자가 정할 수 있다면 의무 가입이 아닌 선택 가입도 검토할 수 있다",
+      "referencePointer": "/readingUnits/1/paragraphs/1/text",
+      "referenceQuote": "이용자가 공개 범위를 정할 수 있다면, 의무 가입 대신 선택 가입도 검토할 수",
+      "criterion": "조건부 검토를 합의나 확정으로 바꾸지 않기"
+    },
+    {
+      "sourceId": "section-4",
+      "sourceQuote": "검수와 권리자 동의를 모두 마친 자료만",
+      "referencePointer": "/readingUnits/2/paragraphs/0/text",
+      "referenceQuote": "검수와 권리자 동의를 모두 마친 자료만",
+      "criterion": "AND 필요조건"
+    },
+    {
+      "sourceId": "section-4",
+      "sourceQuote": "두 절차가 끝난 자료를 모두 올려야 한다는 뜻은 아니다.",
+      "referencePointer": "/readingUnits/2/paragraphs/0/text",
+      "referenceQuote": "해당 자료를 전부 올려야 하는 것은 아니에요.",
+      "criterion": "허용을 의무로 바꾸지 않기"
+    },
+    {
+      "sourceId": "section-4",
+      "sourceQuote": "권리자가 동의하더라도 공개를 보류한 자료는 기존 보관 상태로 남는다.",
+      "referencePointer": "/readingUnits/2/paragraphs/0/text",
+      "referenceQuote": "권리자가 동의했더라도 공개를 보류한 자료는 기존 보관 상태로 남아요.",
+      "criterion": "동의와 공개 결정 구별"
+    },
+    {
+      "sourceId": "section-5",
+      "sourceQuote": "검색 결과가 기존 목록과 맞는지 먼저 살펴볼 수 있다.",
+      "referencePointer": "/readingUnits/3/paragraphs/0/text",
+      "referenceQuote": "검색 결과가 기존 목록과 맞는지 먼저 살펴볼 수 있어요.",
+      "criterion": "참여 의향자의 선택 가능성"
+    },
+    {
+      "sourceId": "section-5",
+      "sourceQuote": "서로 다르면 운영팀에 알려 달라고 요청했다.",
+      "referencePointer": "/readingUnits/3/paragraphs/0/text",
+      "referenceQuote": "결과가 다르면 알려 달라고 요청했어요.",
+      "criterion": "불일치 시 요청"
+    },
+    {
+      "sourceId": "section-5",
+      "sourceQuote": "화면 캡처를 첨부하는 것은 선택 사항",
+      "referencePointer": "/readingUnits/3/paragraphs/0/text",
+      "referenceQuote": "화면 캡처 첨부는 선택 사항",
+      "criterion": "첨부 의무화 금지"
+    },
+    {
+      "sourceId": "section-5",
+      "sourceQuote": "가족의 연락처가 드러나지 않도록 해야 한다.",
+      "referencePointer": "/readingUnits/3/paragraphs/0/text",
+      "referenceQuote": "가족의 연락처가 드러나지 않도록 해야 해요.",
+      "criterion": "선택 첨부와 개인정보 보호 의무 구별"
+    },
+    {
+      "sourceId": "section-5",
+      "sourceQuote": "결과가 일치하면 별도의 확인 보고를 낼 필요가 없다.",
+      "referencePointer": "/readingUnits/3/paragraphs/0/text",
+      "referenceQuote": "결과가 일치한다면 별도의 확인 보고를 낼 필요는 없어요.",
+      "criterion": "일치 시 예외"
+    },
+    {
+      "sourceId": "section-6",
+      "sourceQuote": "첫 주에 나온 의견과 오류 기록을 모아 공개 범위를 다시 논의할 계획",
+      "referencePointer": "/readingUnits/4/paragraphs/0/text",
+      "referenceQuote": "첫 주에 나온 의견과 오류 기록을 모아 공개 범위를 다시 논의할 계획",
+      "criterion": "검토 시기·자료·대상"
+    },
+    {
+      "sourceId": "section-6",
+      "sourceQuote": "오류 신고가 없었다는 사실만으로 문제가 없다고 결론 내리지는 않기로 했다.",
+      "referencePointer": "/readingUnits/4/paragraphs/0/text",
+      "referenceQuote": "오류 신고가 없다는 이유만으로 문제가 없다고 결론 내리지는 않기로 했어요.",
+      "criterion": "신고 부재와 무오류 구별"
+    },
+    {
+      "sourceId": "section-6",
+      "sourceQuote": "시험 참여 의사가 없는 이용자도 기존 열람 방식을 계속 이용할 수 있다.",
+      "referencePointer": "/readingUnits/4/paragraphs/0/text",
+      "referenceQuote": "시험에 참여할 의사가 없는 이용자는 기존 열람 방식을 계속 이용할 수 있어요.",
+      "criterion": "비참여자의 기존 이용 유지"
+    }
+  ],
+  "externalVerification": "not_requested",
+  "readerComprehensionTested": false
+}

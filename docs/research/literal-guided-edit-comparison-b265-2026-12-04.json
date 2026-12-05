@@ -1,0 +1,185 @@
+{
+  "batch": "B265",
+  "conditions": "same source, draft paragraphs, prompt and model; guided adds computed temporal/version-like hints; existing numeric hints in both arms",
+  "scope": "Research editing only, no production repair promotion. Noncontiguous B264 groups flattened into one editable range without altering paragraph text.",
+  "findings": [
+    "Both arms restored article cutoff and comparison end date.",
+    "Both restored caret version ranges, neither fixed the unsupported latest-browser interpretation.",
+    "Selected criteria: article 6/6 each; TUI 2/3 each. Not overall accuracy.",
+    "No demonstrated fidelity advantage from extra hints in this sample. Smaller edit count is not sufficient evidence of higher quality."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b265-article-base",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "b8cc05e5303ea980a2f9b3109a6f32fac217ec14821650f528c580830fa6024a",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "6b2d1c2c0a3a099c12ca097d0feae22d7f04e4886be66a744da0e0a627776e72",
+      "status": "validated",
+      "elapsedMs": 21375,
+      "httpCalls": 2,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 7572,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 12209,
+          "inputTokens": 3469,
+          "outputTokens": 640,
+          "thinkingTokens": 5496
+        }
+      ],
+      "edits": [
+        {
+          "issue": "원문의 '2일' 및 '올해 들어 이날까지' 집계 시점 표현을 보완합니다.",
+          "newText": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인이 유가증권시장에서 79조 7,470억 원 규모의 주식을 순매수했어요.",
+          "oldText": "올해 한국거래소 집계에 따르면, 기타법인이 유가증권시장에서 79조 7,470억 원 규모의 주식을 순매수했어요.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-4",
+          "sourceQuote": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인은 유가증권시장에서 79조7,470억원의 주식을 순매수했다."
+        },
+        {
+          "issue": "원문의 인수합병 명칭(M&A)을 보완합니다.",
+          "newText": "인수합병(M&A)을 위한 주식 거래",
+          "oldText": "인수합병을 위한 주식 거래",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-7",
+          "sourceQuote": "기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다."
+        },
+        {
+          "issue": "원문의 '지난' 시점과 '기업가치 제고' 설명을 보완합니다.",
+          "newText": "지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되면서",
+          "oldText": "2024년부터 밸류업 정책이 추진되면서",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-8",
+          "sourceQuote": "지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커지자, 기업의 자사주 매입이 늘어난 결과로 보인다."
+        },
+        {
+          "issue": "원문의 '종가 기준' 조건과 '이날까지' 범위를 보완합니다.",
+          "newText": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인이 95조 원 넘게 순매도한 반면",
+          "oldText": "코스피가 연고점을 기록한 다음 날인 6월 23일부터 외국인이 95조 원 넘게 순매도한 것과 달리",
+          "paragraphId": "reading-unit-1-paragraph-3",
+          "sourceId": "section-11",
+          "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b265-article-guided",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "0bb7f2ce16f7394a464e2057bbad6f0cc05663be514e5f94ad3f6eb2b79cc765",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "a5c336fa26a4d170804fdec06b1c000659c9d391313dc84382e05e10dc9f1aab",
+      "status": "validated",
+      "elapsedMs": 10571,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 10507,
+          "inputTokens": 3593,
+          "outputTokens": 281,
+          "thinkingTokens": 4944
+        }
+      ],
+      "edits": [
+        {
+          "issue": "원문의 집계 기준 시점인 2일과 올해 들어 이날까지라는 기간 범위를 정확히 반영합니다.",
+          "newText": "2일 한국거래소에 따르면 올해 들어 이날까지",
+          "oldText": "올해 한국거래소 집계에 따르면",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-4",
+          "sourceQuote": "2일 한국거래소에 따르면 올해 들어 이날까지 기타법인은 유가증권시장에서 79조7,470억원의 주식을 순매수했다."
+        },
+        {
+          "issue": "원문의 종가 기준 조건과 이날까지라는 집계 기간 범위를 보완합니다.",
+          "newText": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지",
+          "oldText": "코스피가 연고점을 기록한 다음 날인 6월 23일부터",
+          "paragraphId": "reading-unit-1-paragraph-3",
+          "sourceId": "section-11",
+          "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다."
+        }
+      ]
+    },
+    {
+      "label": "r2-b265-tui-base",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "3fc57e9f978e7a69cf2f81d9607e969b3438ae6d3326756233f9090d1892e5f1",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "9f3bcf6912a1812782b3e7aed8657f53f04fe441cdaa7026f511f0345a22f764",
+      "status": "validated",
+      "elapsedMs": 7201,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7132,
+          "inputTokens": 1416,
+          "outputTokens": 180,
+          "thinkingTokens": 2846
+        }
+      ],
+      "edits": [
+        {
+          "issue": "원문의 버전 범위 기호를 보존하기 위해 리액트 버전을 ^18.2.0으로 수정합니다",
+          "newText": "^18.2.0",
+          "oldText": "18.2.0",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-1",
+          "sourceQuote": "\"react\": \"^18.2.0\""
+        },
+        {
+          "issue": "원문의 버전 범위 기호를 보존하기 위해 토스트 유아이 에디터 버전을 ^3.2.2로 수정합니다",
+          "newText": "^3.2.2",
+          "oldText": "3.2.2",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-1",
+          "sourceQuote": "\"@toast-ui/editor\": \"^3.2.2\""
+        }
+      ]
+    },
+    {
+      "label": "r2-b265-tui-guided",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "3d8f3511001d9401f6116818948f400544796bcd6aa5e995fc5eaebe3e63d55f",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "d604c583d107b0d2aef9c47a15b1377a5790456eb430978cb34c85df98314583",
+      "status": "validated",
+      "elapsedMs": 10045,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 9977,
+          "inputTokens": 1502,
+          "outputTokens": 117,
+          "thinkingTokens": 4219
+        }
+      ],
+      "edits": [
+        {
+          "issue": "원문의 버전 범위 기호를 반영해 버전 표기를 수정함",
+          "newText": "리액트 ^18.2.0 버전과 토스트 유아이 에디터 ^3.2.2 버전",
+          "oldText": "리액트 18.2.0 버전과 토스트 유아이 에디터 3.2.2 버전",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-1",
+          "sourceQuote": "\"react\": \"^18.2.0\""
+        }
+      ]
+    }
+  ]
+}

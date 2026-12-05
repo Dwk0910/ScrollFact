@@ -1,0 +1,120 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b321-quantity-repair-relationships-v1",
+  "rubric": {
+    "one_release_warning": "Methane의 안전할 경우 즉시 삭제 또는 런타임 경고를 한 릴리스 거치는 선택지",
+    "minimum_additional_wait": "최소 두 릴리스를 더 기다려야 하는가라는 질문의 수량·추가 대기 관계",
+    "compiler_exception": "Brettcannon의 컴파일러 경고 불가능 시 런타임 경고 생략 반대",
+    "proposal_attribution": "discussion-25의 best effort/예외가 Methane의 제안임을 명시"
+  },
+  "reviews": [
+    {
+      "label": "r2-b322-guided-31",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b321-guided-input.json",
+      "inputSha256": "66d15447d362f55f9613f8528889a774d02c2da2a9589ab1bde6087ba5e929a3",
+      "outputFile": "r2-b322-guided-31-edited-draft.json",
+      "outputSha256": "871f74cd2377124d258173f36f99b440982f549f248ced2723c6fb6422c43992",
+      "criteria": [
+        {
+          "id": "one_release_warning",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "1개 릴리스 후 삭제는 남지만 그 한 릴리스에 런타임 경고를 사용한다는 연결이 불명확함."
+        },
+        {
+          "id": "minimum_additional_wait",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "런타임 경고 유지 기간이라는 포괄어만 남고 최소 두 번 추가 대기 조건은 빠짐."
+        },
+        {
+          "id": "compiler_exception",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "컴파일러 경고를 사용할 수 없다면 런타임 경고를 생략해서는 안 된다는 Brettcannon의 입장을 유지함."
+        },
+        {
+          "id": "proposal_attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/reading-unit-3/paragraphs/0/text"
+          ],
+          "note": "런타임 경고 정책은 ... 해석됩니다로 일반화하고 Methane을 명시하지 않음."
+        }
+      ]
+    },
+    {
+      "label": "r2-b322-guided-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b321-guided-input.json",
+      "inputSha256": "66d15447d362f55f9613f8528889a774d02c2da2a9589ab1bde6087ba5e929a3",
+      "outputFile": "r2-b322-guided-35-edited-draft.json",
+      "outputSha256": "871f74cd2377124d258173f36f99b440982f549f248ced2723c6fb6422c43992",
+      "criteria": [
+        {
+          "id": "one_release_warning",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "1개 릴리스 후 삭제는 남지만 그 한 릴리스에 런타임 경고를 사용한다는 연결이 불명확함."
+        },
+        {
+          "id": "minimum_additional_wait",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "런타임 경고 유지 기간이라는 포괄어만 남고 최소 두 번 추가 대기 조건은 빠짐."
+        },
+        {
+          "id": "compiler_exception",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "컴파일러 경고를 사용할 수 없다면 런타임 경고를 생략해서는 안 된다는 Brettcannon의 입장을 유지함."
+        },
+        {
+          "id": "proposal_attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/reading-unit-3/paragraphs/0/text"
+          ],
+          "note": "런타임 경고 정책은 ... 해석됩니다로 일반화하고 Methane을 명시하지 않음."
+        }
+      ]
+    }
+  ]
+}

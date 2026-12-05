@@ -1,0 +1,207 @@
+{
+  "experiment": "B465",
+  "apiCalls": 0,
+  "sameParsedSourceAndPlan": true,
+  "rows": [
+    {
+      "label": "r2-b437-fixed-naver",
+      "promptCharacters": 3815,
+      "promptSha256": "b64d89440e46f866c2e31555a4b0c798faf9f14dc5262e25c0c7866d30633e41",
+      "sourceCharacters": 1149,
+      "narrativeCharacters": 1096,
+      "paragraphs": 6,
+      "selectedParagraphs": {
+        "reading-unit-3": [
+          {
+            "sourceIds": [
+              "section-7",
+              "section-8",
+              "section-9",
+              "section-10"
+            ],
+            "text": "'기타법인'은 기업의 자사주 매입이나 인수합병, 계열사 간 지분 이동을 위한 거래 등을 아울러요. 2024년부터 추진된 밸류업 정책으로 주주환원 요구가 커지면서 자사주 매입이 늘어난 것으로 풀이되는데요. 특히 올해 삼성전자와 SK하이닉스가 좋은 실적을 내며 주주환원 규모를 대폭 늘린 점이 큰 영향을 미쳤어요. 실제로 기타법인 순매수의 82.3%가 하반기에 집중되었는데, 변동성이 심했던 하반기 지수를 방어하는 결정적인 역할을 했다고 평가받아요."
+          }
+        ],
+        "reading-unit-5": [
+          {
+            "sourceIds": [
+              "section-12",
+              "section-13",
+              "section-14",
+              "section-15"
+            ],
+            "text": "앞으로의 기대감도 커지고 있어요. 삼성전자가 내년 1월 이사회에서 차기 주주환원 정책과 올해 남은 재원의 구체적인 주주환원 방안을 확정해 발표할 예정이기 때문이에요. 금융당국도 힘을 보태고 있는데요. 금융위원회는 증시 변동성에 대응하기 위해 지난 11월 24일부터 내년 2월 23일까지 3개월 동안 상장사의 자사주 매수 한도를 완화했어요. 이에 따라 상장사들은 자사주를 직접 취득할 때 하루에 신고한 주식 수 전체를 한 번에 매수 주문할 수 있게 되었어요."
+          }
+        ],
+        "reading-unit-6": [
+          {
+            "sourceIds": [
+              "section-16"
+            ],
+            "text": "이경영 대신증권 연구원은 올해 한국 시장에서 매도가 몰릴 때 매수 주체로서 역할을 한 것은 상장기업이라고 설명했어요. 앞으로 누가 주식을 더 사들일 수 있을지에 대한 질문에 대해서도 기업이 답이 될 것이라고 내다봤어요."
+          }
+        ]
+      },
+      "manualChecks": {
+        "ordinaryCorporateTransfer": "missing",
+        "directAcquisition": "preserved",
+        "speakerForecast": "selected_meaning_preserved"
+      }
+    },
+    {
+      "label": "r2-b438-control",
+      "promptCharacters": 3815,
+      "promptSha256": "b64d89440e46f866c2e31555a4b0c798faf9f14dc5262e25c0c7866d30633e41",
+      "sourceCharacters": 1149,
+      "narrativeCharacters": 1075,
+      "paragraphs": 6,
+      "selectedParagraphs": {
+        "reading-unit-3": [
+          {
+            "sourceIds": [
+              "section-7",
+              "section-8",
+              "section-9",
+              "section-10"
+            ],
+            "text": "기타법인 거래에는 기업의 자사주 매입, 인수합병, 계열사 간 지분 이동 등이 포함돼요. 2024년부터 본격화된 **밸류업** 정책으로 주주환원 요구가 높아지면서 기업들이 자사주 매입을 늘린 것이 주된 원인으로 보여요. 특히 올해는 **삼성전자**와 **SK하이닉스**가 거둔 역대급 실적을 바탕으로 주주환원 규모를 대폭 확대한 점이 큰 영향을 미쳤어요. 실제로 기타법인 순매수의 82.3%가 하반기에 집중되었는데, 변동성이 심했던 시장에서 지수를 방어하는 결정적인 역할을 한 것으로 평가받아요."
+          }
+        ],
+        "reading-unit-5": [
+          {
+            "sourceIds": [
+              "section-12",
+              "section-13",
+              "section-14",
+              "section-15"
+            ],
+            "text": "시장에서는 주주환원에 대한 기대감이 계속되고 있어요. **삼성전자**는 내년 1월 이사회에서 차기 주주환원 정책과 올해 잔여 재원의 최종 환원 규모 및 실행 방안을 확정해 발표할 예정이에요. 금융위원회 또한 증시 변동성 대응을 위해 11월 24일부터 내년 2월 23일까지 상장사의 자사주 매수 주문 한도를 완화했어요. 이 조치로 상장사는 자사주를 직접 취득할 때 신고한 주식 수 전체를 하루에 주문할 수 있게 됐어요."
+          }
+        ],
+        "reading-unit-6": [
+          {
+            "sourceIds": [
+              "section-16"
+            ],
+            "text": "이경영 **대신증권** 연구원은 올해 매도세가 강할 때 시장에서 매수 주체로서 역할을 한 것이 상장기업들이었다고 분석하며, 앞으로도 추가적인 매수 여력을 가진 주체 역시 기업이 될 것으로 내다봤어요."
+          }
+        ]
+      },
+      "manualChecks": {
+        "ordinaryCorporateTransfer": "missing",
+        "directAcquisition": "preserved",
+        "speakerForecast": "selected_meaning_preserved"
+      }
+    },
+    {
+      "label": "r2-b438-span",
+      "promptCharacters": 4042,
+      "promptSha256": "cb68edc6138e1a06761d862139b202e633a432420470631b8c195b7a90254f96",
+      "sourceCharacters": 1149,
+      "narrativeCharacters": 1050,
+      "paragraphs": 9,
+      "selectedParagraphs": {
+        "reading-unit-3": [
+          {
+            "sourceIds": [
+              "section-7",
+              "section-8",
+              "section-9"
+            ],
+            "text": "기타법인에는 기업의 자사주 매입, 인수합병, 계열사 간 지분 이동 등이 포함돼요. 2024년부터 추진된 '밸류업' 정책으로 기업에 주주환원 요구가 커진 가운데, 삼성전자와 SK하이닉스가 좋은 실적을 바탕으로 주주환원 규모를 대폭 늘린 것이 영향을 준 것으로 보여요."
+          },
+          {
+            "sourceIds": [
+              "section-10"
+            ],
+            "text": "특히 기타법인 순매수의 82.3%가 하반기에 집중되었는데, 이 때문에 변동성이 극심했던 하반기 증시를 안정시키는 결정적인 역할을 했다고 평가받아요."
+          }
+        ],
+        "reading-unit-5": [
+          {
+            "sourceIds": [
+              "section-12"
+            ],
+            "text": "삼성전자가 내년 1월 이사회에서 차기 주주환원 정책과 올해 잔여 재원의 최종 환원 규모, 구체적인 실행 방안을 확정해 발표할 예정이라 시장의 기대가 커지고 있어요."
+          },
+          {
+            "sourceIds": [
+              "section-13",
+              "section-14",
+              "section-15"
+            ],
+            "text": "금융당국도 힘을 보태고 있어요. 금융위원회는 증시 변동성 확대에 대응해 11월 24일부터 내년 2월 23일까지 3개월간 상장사의 자사주 1일 매수 주문 한도를 완화했어요. 이에 따라 상장사는 자사주 취득 신고 주식 수 전체를 하루에 매수 주문할 수 있게 됐어요."
+          }
+        ],
+        "reading-unit-6": [
+          {
+            "sourceIds": [
+              "section-16"
+            ],
+            "text": "대신증권의 이경영 연구원은 올해 한국 시장에서 매도가 쏟아질 때 매수 쪽에서 제 역할을 해낸 주체는 상장기업이라고 설명했어요. 앞으로 누가 주식을 더 살 수 있을지를 묻는다면 그 답 또한 '기업'이 될 것이라고 전망했어요."
+          }
+        ]
+      },
+      "manualChecks": {
+        "ordinaryCorporateTransfer": "missing",
+        "directAcquisition": "missing",
+        "speakerForecast": "selected_meaning_preserved"
+      }
+    },
+    {
+      "label": "r2-b464-condition-list",
+      "promptCharacters": 4031,
+      "promptSha256": "0262ff28a3c1d7c6d9b9306c8c0385769862cc4fc551ba4d67f1ec6ef1f2be63",
+      "sourceCharacters": 1149,
+      "narrativeCharacters": 1069,
+      "paragraphs": 6,
+      "selectedParagraphs": {
+        "reading-unit-3": [
+          {
+            "sourceIds": [
+              "section-7",
+              "section-8",
+              "section-9",
+              "section-10"
+            ],
+            "text": "기타법인의 거래에는 기업의 자사주 매입, 인수합병(M&A), 계열사 간 지분 이동 등이 포함됩니다. 이러한 매수세는 2024년부터 시작된 밸류업(기업가치 제고) 정책에 따른 주주환원 요구 확대와, 삼성전자·SK하이닉스가 역대급 실적을 바탕으로 주주환원 규모를 대폭 늘린 것이 주요 원인으로 분석됩니다. 특히 전체 순매수액의 82.3%가 하반기에 집중되었는데, 이는 시장 변동성이 컸던 시기에 지수 하락을 방어하는 결정적인 역할을 했다고 평가받습니다."
+          }
+        ],
+        "reading-unit-5": [
+          {
+            "sourceIds": [
+              "section-12",
+              "section-13",
+              "section-14",
+              "section-15"
+            ],
+            "text": "향후 시장에 대한 기대감도 높습니다. 우선 삼성전자가 내년 1월 이사회에서 차기 주주환원 정책과 올해 잔여 재원의 최종 환원 규모 및 실행 방안을 확정해 발표할 예정입니다. 또한 금융위원회는 증시 변동성 대응을 위해 2026년 11월 24일부터 내년 2월 23일까지 3개월간 상장사의 자사주 1일 매수 주문 한도를 완화했습니다. 이 조치로 상장사는 자사주를 직접 취득할 때 신고한 주식 수 전체를 하루 만에 매수 주문할 수 있게 되었습니다."
+          }
+        ],
+        "reading-unit-6": [
+          {
+            "sourceIds": [
+              "section-16"
+            ],
+            "text": "이경영 대신증권 연구원은 올해 한국 시장에서 매도세가 강할 때 이를 받아낸 주체가 상장기업들이라고 분석하며, 향후에도 매수 주체로서 기업의 역할이 지속될 것으로 전망했습니다."
+          }
+        ]
+      },
+      "manualChecks": {
+        "ordinaryCorporateTransfer": "missing",
+        "directAcquisition": "preserved",
+        "speakerForecast": "meaning_changed"
+      }
+    }
+  ],
+  "findings": [
+    "B437/B438control 동일 지침3815자에서 직접취득 조건 이미 보존. B464의 조건 보존을 추가 지침 효과라고 볼 수 없음.",
+    "B438span과 B464 비교는 추가 지침 내용이 서로 달라 단일변수 효과 비교가 아님.",
+    "4개 결과 모두 일반법인 간 거래 누락. 글자수1050~1096, 원문1149로 단순 전반적 길이 부족만으로 설명 불가.",
+    "문단수6→9인 B438span에도 동일 목록 누락과 직접취득 누락이 남아 문단 수 증가만으로 완전성이 개선됐다고 할 수 없음.",
+    "한 기사 역사적 단회 결과이므로 지침 길이와 누락의 인과관계/상관계수 주장하지 않음."
+  ],
+  "decision": "조건 지침 추가가 개선됐다는 인상을 정정하고 후보를 운영 미채택으로 유지. 고정 글자수·문단수 확대 및 QA 반복을 다음 수정안으로 삼지 않음.",
+  "remaining": "원문 역할·조건 관계를 보존하면서 읽기 흐름을 만드는 생성 품질 미완료. 보존 항목 평가와 가독성 평가를 계속 분리하고 알려진 기사에 대한 반복 튜닝의 한계를 유지.",
+  "measurement": "Unicode 문자 수, 해설 본문만(제목 제외), 마크다운 문자 포함. 토큰수나 읽기 난이도 지표가 아님."
+}

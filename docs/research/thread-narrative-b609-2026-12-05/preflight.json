@@ -1,0 +1,23 @@
+{
+  "experiment": "B609",
+  "hypothesis": "Mature original-text narrative path may retain conditions better than comment-specific extraction/explanation. Path comparison, not pure prompt effect.",
+  "source": "Same complete body and two human replies from B604, only source IDs relabeled as body for research; author mapping preserved; no source facts removed or added. Not production comment routing.",
+  "idMap": {
+    "section-1": "section-1",
+    "comment-1": "section-2",
+    "comment-2": "section-3"
+  },
+  "criteria": [
+    "keep speaker ownership and distinguish two contributors, do not certify diagnoses",
+    "off-hour change committed to main and monitored before conditional support escalation",
+    "UTC timing explanation includes all-day five-minute-test exception",
+    "manual workflow_dispatch control retained",
+    "24h controlled test before total_count=0 escalation",
+    "billing counterevidence4/2000 minutes retained",
+    "no sparse schedule to irregular schedule error",
+    "support evidence and troubleshooting checks retained"
+  ],
+  "comparison": "B605 HIGH comment explanation; both use HIGH but prompt/schema/ID roles differ. No causal claim for one factor.",
+  "maximumHttpCalls": 2,
+  "adoption": "No promotion on hard error; no same-case prompt tuning; output source grouping must retain authors."
+}

@@ -1,0 +1,24 @@
+{
+  "sourceUrl": "https://www.gov.uk/flexible-working/applying-for-flexible-working",
+  "capture": "web tool에서 확인한 적용 안내 본문을 수동 전사. 탐색메뉴/페이지피드백/푸터 제외. Acas 링크의 접근성용 중복 괄호만 정리. 실제HTML파서 검증 아님.",
+  "license": "페이지표시 Open Government Licence v3.0 / Crown copyright",
+  "novelty": "사전 repo research JSON 검색에서 동일URL 없음. 모델 사전학습 통제는 아님.",
+  "criteria": [
+    "첫근무일부터신청가능/법정신청",
+    "서면요청→논의→2개월결정,근로자합의시연장",
+    "승인시계약조건변경의무",
+    "거절시사업상이유통지/거절전논의",
+    "심판소제소가능성을무조건권리/성공보증으로강화하지않음",
+    "any12month에2회이며연도별리셋발명금지",
+    "이메일또는편지/Acas서식사용가능/고용주표준양식요청가능구분",
+    "신청일·법정신청명시·원하는방식·시작시점·이전신청여부와일자보존",
+    "본인철회는서면통지",
+    "신청또는이의절차회의2회불참+정당이유없음→고용주철회취급가능,자동의무아님",
+    "질병을정당한이유예시로보존,고용주의철회취급통지의무",
+    "소제목/목록연결·자연스러운한국어·법률지식추가금지"
+  ],
+  "comparison": "same source/schema/settings; baseline current Korean main instructions only; candidate same plus all63 lessons. No edits after outputs.",
+  "maximumHttpCalls": 4,
+  "decision": "핵심누락/왜곡/가독성을 함께검토. 새로운의미오류를더낮은지연으로상쇄금지. 단회실제1자료를범용보증으로사용하지않음.",
+  "sourceHash": "1f76df30c12867ee8fe07037dc2aa982eabcf54e001be722a4faba08d0524d5c"
+}

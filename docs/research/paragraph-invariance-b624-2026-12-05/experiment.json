@@ -1,0 +1,83 @@
+{
+  "experiment": "B624",
+  "decision": "current_path_regroups_sentence_fragments_in_this_case_no_patch",
+  "checks": {
+    "sourceTextEqual": true,
+    "systemInstructionEqual": true,
+    "nonSchemaGenerationSettingsEqual": true,
+    "schemaDifference": "17개원문참조를표현하는스키마/입력ID차이",
+    "sourceCount": 17,
+    "readingUnitCount": 5,
+    "baselineUnitCount": 2,
+    "allIdsOrderedCovered": true
+  },
+  "semanticReview": {
+    "preserved": [
+      "120→72/집계시각/날씨차이/효과가능성귀속",
+      "비원인후보와무강우월~목반대근거",
+      "방문자수미집계와비율미상",
+      "수빈인용과도윤정정",
+      "방문자수AND무강우비율감소→확대검토→설문결정",
+      "우천기록별도공개",
+      "이용포기조사조건/2주비반대/영구비동의/방법미정"
+    ],
+    "grouping": "주장과이유·조건은함께묶임. 전체이야기는5소주제로분리되며17문장단위분석이아님. 원문5개대비2개단위였던기준과는경계차이.",
+    "readerValue": "원문재진술성격이강함. 묶음작동이좋은해설의효용을입증하지는않음."
+  },
+  "run": {
+    "label": "r2-b624-fragmented",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796447909908,
+    "contract": "list-boundary-narrative-soft",
+    "caseSha256": "7adb3fb49fba929f42ecea62a7a64273ad18e6d13bb91a737b556dca11886382",
+    "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+    "sourceCount": 17,
+    "sourceCharacters": 761,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 125000,
+    "maximumHttpCalls": 2,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "b4cbad70cd89bfa7303e41b07cdfbc1a94fbfaa3684404602d6b132b3ab62b5b",
+    "usage": {
+      "promptTokenCount": 3347,
+      "candidatesTokenCount": 914,
+      "totalTokenCount": 6801,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3347
+        }
+      ],
+      "thoughtsTokenCount": 2540,
+      "serviceTier": "standard"
+    },
+    "resolvedModel": "gemini-3.5-flash-lite",
+    "status": "narrative_validated",
+    "units": 5,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 11974,
+        "inputTokens": 3347,
+        "outputTokens": 914,
+        "thinkingTokens": 2540
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796447922424,
+    "requestId": "f8d4f207-1a0a-4bf6-b189-c86c373a7a48",
+    "elapsedMs": 12516
+  },
+  "limits": [
+    "동일합성문서변형각1회,실제사이트파서및장문일반화검증아님.",
+    "단위개수차이를곧바로실패나우열로판정하지않음.",
+    "B622와시간차·비결정성있어경계차이의원인을입력분할로만확정하지않음."
+  ],
+  "productionChanged": false
+}

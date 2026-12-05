@@ -1,0 +1,123 @@
+{
+  "experiment": "B403",
+  "plan": {
+    "baseline": "B402",
+    "onlyIntendedChange": "generationConfig.thinkingConfig.thinkingLevel=HIGH",
+    "criteria": "reuse B402 pre-call review plan, especially AND condition and comment8 alternatives",
+    "caution": "single repeat per model; stochastic variation and thinking effects cannot be separated conclusively"
+  },
+  "tasks": [
+    {
+      "label": "r2-b403-positions-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "7f0d2bdfa073487148faf374ff3d97e6146c81eaa57b5509de0b40bca28be5c0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355894643",
+      "finishedAt": "1796355921030",
+      "elapsedMs": "26387",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b403-positions-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "27d71f9fda3fdc843892d5c3aa2437b623c4613e170296ff63b14f9192cedd6c",
+      "requestSha256": "7f0d2bdfa073487148faf374ff3d97e6146c81eaa57b5509de0b40bca28be5c0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796355937082",
+      "finishedAt": "1796355944279",
+      "elapsedMs": "7197",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b403-positions-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "25956",
+      "inputTokens": "3703",
+      "outputTokens": "1106",
+      "thinkingTokens": "8711",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b403-positions-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7123",
+      "inputTokens": "3703",
+      "outputTokens": "1105",
+      "thinkingTokens": "1687",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "requestChecks": {
+    "35": {
+      "onlyThinkingConfigDifferent": true,
+      "thinkingConfig": {
+        "thinkingLevel": "HIGH"
+      }
+    },
+    "31": {
+      "onlyThinkingConfigDifferent": true,
+      "thinkingConfig": {
+        "thinkingLevel": "HIGH"
+      }
+    }
+  },
+  "reviewerType": "assistant_manual",
+  "findings": [
+    "두 모델 각각1HTTP200/구조통과. 저장된 JSON 비교로 B402와 thinkingConfig만 다름을 확인. 단일 반복이므로 효과를 추론 설정만의 인과 결과로 인증하지 않는다.",
+    "3.5는 comment8 semver-major IF와 제거 OR airbnb 일치 대안을 복원했다. 그러나 comment2 AND를 OR로 변경하는 오류, comment7 opt-in 수용 누락, 현재 recommended 비추천 및 airbnb 사용 권장 누락은 지속됐다.",
+    "3.1은 comment3 반박의 입장/이유 역할을 올바르게 복원하고 comment8 IF/대안을 보존했다. 그러나 현재 설정을 추천하지 않는다는 말을 사용하지 않을 것을 권장한다로 강화했고, 단순히 이전부터 존재한 설정이라는 설명을 비추천의 명시적 이유로 연결했다.",
+    "3.1 comment8 이전 버전 옵션의 이유는 사용자가 원할 때 끄고 싶기 때문이라는 동어반복이 추가됐다. propTypes를 지원하는 버전이라는 범위도 사라졌다. comment6 TypeScript 미사용 범위 역시 별도로 보존되지 않았다.",
+    "3.5 4.717초→26.387초,3.1 6.875초→7.197초. 조건 누락 해결이나 모델 우열을 주장할 수 없다. 원본 토큰 사용량은 calls.csv에 기록하며 미제공 값은 빈칸이다.",
+    "두 실험은 입장 추출만 수행했다. 군집 제목의 반박 오분류 문제는 아직 미해결. 운영 기본값 변경 없음."
+  ],
+  "next": "조건의 논리 연결과 비추천/반대의 강도, 명시 이유/배경 설명 구분을 기존 충실도 검사에 연결해 좁은 오류를 탐지할 수 있는지 확인한다. 기존 대조 사례를 재사용하고 문장별 무조건 분해는 피한다."
+}

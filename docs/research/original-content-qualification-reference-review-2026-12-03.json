@@ -1,0 +1,15 @@
+{
+  "scope": "B98 qualification references, known synthetic meeting and actual policy-thread regressions; research only",
+  "calls": 3,
+  "httpCalls": 3,
+  "structurallyValidated": 3,
+  "improvement": "Both meeting repetitions explicitly returned qualificationQuoteRefs s2 for comment3. Restored position refs retain s1 and s2.",
+  "remaining": [
+    "Meeting repeat2 duplicates no-collection-until-consent as qualification and separate position.",
+    "Policy comment6 collapses MUST/SHOULD/MAY/SHOULD NOT distinctions into generic clarification proposal.",
+    "Policy comment25 omits runtime warning strongly preferred when macro unavailable; qualification references alone do not enforce semantic completeness."
+  ],
+  "validation": "251 tests,243 passed,8 skipped,0 failures/errors; bootJar successful",
+  "decision": "Retain research-only source-ownership and nonempty-reference validation; do not promote as semantic-quality solution.",
+  "stage": "Stage1 original-content only; no external verification, not_requested unchanged."
+}

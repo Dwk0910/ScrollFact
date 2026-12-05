@@ -1,0 +1,53 @@
+{
+  "experiment": "B232",
+  "date": "2026-12-04",
+  "status": "structurally_validated_not_full_quality_pass",
+  "model": "gemini-3.5-flash-lite",
+  "httpCalls": 1,
+  "http": 200,
+  "taskElapsedMs": 21899,
+  "attemptElapsedMs": 21171,
+  "inputTokens": 3794,
+  "outputTokens": 1853,
+  "thinkingTokens": 6177,
+  "inputSource": "unaltered current production parser output with known UI contamination",
+  "readingUnits": 10,
+  "selectedPredeclaredRequirementsPreserved": 8,
+  "selectedRequirementCount": 8,
+  "reviewerType": "assistant_manual",
+  "limitations": [
+    "단회·단일 원문이며 일반 정확도나 모델 순위가 아니다.",
+    "조건별 선택 평가를 통과해도 전체 해설 품질은 통과하지 못함."
+  ],
+  "defects": [
+    {
+      "type": "input_contamination",
+      "outputPointers": [
+        "/readingUnits/0",
+        "/readingUnits/9"
+      ],
+      "note": "잔존 메뉴를 독립 해설2개로 제작. 모든 원문을 설명하라는 계약에 따라 생성된 것으로 입력 정제가 필요함."
+    },
+    {
+      "type": "unsupported_prerequisite",
+      "sourceIds": [
+        "section-12"
+      ],
+      "outputPointers": [
+        "/readingUnits/1/paragraphs/1"
+      ],
+      "note": "순서 있는 조치 목록을 해결되지 않으면 문의한다는 선행조건으로 바꿈. 원문에는 그 명시 조건이 없음."
+    },
+    {
+      "type": "example_omission",
+      "sourceIds": [
+        "section-12"
+      ],
+      "outputPointers": [
+        "/readingUnits/1/paragraphs/1"
+      ],
+      "note": "기기·OS 예시와 해외 네트워크 예시가 구체적으로 남지 않음. 중요한 지침은 있으나 동일 정보량은 아님."
+    }
+  ],
+  "next": "실제 조건과 단순 순서를 구별하는 일반 지침 후보를 여러 순서형 원문에서 대조하고, UI 혼입은 입력 파이프라인에서 별도로 해결한다."
+}

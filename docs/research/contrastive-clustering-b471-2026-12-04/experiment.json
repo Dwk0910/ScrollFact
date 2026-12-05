@@ -1,0 +1,69 @@
+{
+  "experiment": "B471",
+  "apiCalls": 1,
+  "productionChanges": false,
+  "comparison": {
+    "sameSerializedContents": true,
+    "sameGenerationConfigIncludingSchemaOrder": true,
+    "sameModel": true,
+    "change": "B468 three short examples replaced with B470 complete two-discussion examples, six wrong-answer explanations and judgment guide",
+    "limits": [
+      "One trial per candidate",
+      "Multiple prompt changes together; cannot isolate effect of explanations",
+      "Known development source, not generalization evaluation"
+    ]
+  },
+  "usage": {
+    "promptTokenCount": 5351,
+    "candidatesTokenCount": 447,
+    "totalTokenCount": 5798,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5351
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 3551,
+      "inputTokens": 5351,
+      "outputTokens": 447,
+      "thinkingTokens": null
+    }
+  ],
+  "elapsedMs": 3990,
+  "costComparison": {
+    "previousTotal": 3742,
+    "currentTotal": 5798,
+    "increasePercent": 54.9
+  },
+  "review": [
+    {
+      "commentId": "comment-3",
+      "verdict": "partial_only",
+      "finding": "Proposal/rebuttal remains separated but existing-project scope again added without this restriction in source."
+    },
+    {
+      "commentId": "comment-6",
+      "verdict": "failed",
+      "finding": "Question about why recommend to non-TS users remains grouped with recommended-inclusion opposition. No explicit removal/inclusion policy asserted by author."
+    },
+    {
+      "commentId": "comment-8",
+      "verdict": "failed",
+      "finding": "Should always disable checks in React19+ downgraded to review. Earlier-version conditional opt-out and future-major alternatives absent from label. Prior reading already compresses multiple positions; grouping label alone cannot fix first-stage omissions."
+    }
+  ],
+  "decision": "Do not adopt. Stop further prompts/calls on this example for now; longer explanation not justified by observed quality. Audit representation loss before adding more instructions. Do not infer that all few-shot examples are ineffective.",
+  "nextOfflineQuestions": [
+    "Does first reading explicitly retain speech act, conditions and alternative commitments?",
+    "Does one-comment/one-group format force multiple targets into one stance?",
+    "Can teaching examples for original-content narrative be evaluated independently, without copying this grouping failure pattern?"
+  ]
+}

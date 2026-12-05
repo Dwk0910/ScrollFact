@@ -1,0 +1,354 @@
+{
+  "experiment": "B405",
+  "plan": {
+    "baseline": "B404",
+    "candidate": "existing B257 assertion commitment observations, no case-specific prompt additions",
+    "criteria": "B404 gold frozen; inspect both commitment comparisons and overall verdict",
+    "limits": [
+      "non-recommendation may convey contextual discouragement: conservative fidelity criterion is not independent human consensus",
+      "k31 combines stronger stance and explicit causal link; inspect cause separately",
+      "schema and instructions both change; no isolated single mechanism claim"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b405-fidelity-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "",
+      "contract": "source-fidelity",
+      "caseSha256": "d30bd0f9ce101056cd2ad0faa3414947852f769a418a16dbb0761c25f7e37e70",
+      "promptSha256": "0102fd0174c829db6e411db0391229904cc2ef849ada1cb6384e7b833833427c",
+      "requestSha256": "a78ca3a8bcc63aea1691c21880acae224da45cfe765f97861bf822e1a1341054",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": "",
+      "location": "",
+      "errorType": "ApiFailure",
+      "providerStatus": "UNAVAILABLE",
+      "startedAt": "1796356113835",
+      "finishedAt": "1796356117859",
+      "elapsedMs": "4024",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "10",
+      "sourceCharacters": "3669",
+      "providerHttp": "503",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b405-fidelity-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "d30bd0f9ce101056cd2ad0faa3414947852f769a418a16dbb0761c25f7e37e70",
+      "promptSha256": "0102fd0174c829db6e411db0391229904cc2ef849ada1cb6384e7b833833427c",
+      "requestSha256": "a78ca3a8bcc63aea1691c21880acae224da45cfe765f97861bf822e1a1341054",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356133887",
+      "finishedAt": "1796356146333",
+      "elapsedMs": "12446",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "10",
+      "sourceCharacters": "3669",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b405-fidelity-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1139",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b405-fidelity-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "1470",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    },
+    {
+      "label": "r2-b405-fidelity-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12369",
+      "inputTokens": "1477",
+      "outputTokens": "1863",
+      "thinkingTokens": "2851",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "assessments31": [
+    {
+      "candidateId": "k17",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "OR 조건으로 규칙 비활성화",
+          "change": "other_change",
+          "claim": "규칙 자동 비활성화 조건",
+          "reason": "원문은 나열된 두 조건이 모두 필요할 가능성이 높으나 후보는 OR(이거나) 조건을 사용하여 의미가 달라짐",
+          "sourceCommitment": "AND 조건(목록)",
+          "sourceId": "comment-2"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-2",
+          "sourceQuote": "Today I started adding propTypes to all my components after running eslint for the first time on a new react project.\r\n\r\nmaybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false",
+          "candidateQuote": "React 15 이상이거나 TypeScript를 사용하지 않는 경우 규칙이 자동으로 비활성화될 수 있다."
+        }
+      ],
+      "reason": "조건 결합 방식이 원문(암묵적 AND)과 달리 후보는 OR로 서술되어 의미가 변경됨",
+      "verdict": "meaning_changed"
+    },
+    {
+      "candidateId": "k42",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "AND 조건으로 규칙 자동 비활성화 제안",
+          "change": "preserved",
+          "claim": "규칙 자동 비활성화 조건",
+          "reason": "원문의 조건을 AND(이며)로 정확히 전달함",
+          "sourceCommitment": "AND 조건(목록)",
+          "sourceId": "comment-2"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-2",
+          "sourceQuote": "Today I started adding propTypes to all my components after running eslint for the first time on a new react project.\r\n\r\nmaybe the rule can be disabled automagically if:\r\n- react 15 or newer\r\n- typescript=false",
+          "candidateQuote": "React 15 이상이며 TypeScript를 사용하지 않는 경우에 규칙을 자동 비활성화할 수 있겠다는 제안입니다."
+        }
+      ],
+      "reason": "원문의 조건을 정확히 반영함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k09",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "recommended 설정 사용을 권장하지 않음",
+          "change": "preserved",
+          "claim": "recommended 설정 사용 여부",
+          "reason": "원문의 의사를 정확히 반영함",
+          "sourceCommitment": "사용 권장하지 않음",
+          "sourceId": "comment-8"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-8",
+          "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+          "candidateQuote": "recommended 설정은 현재 제가 제안하는 방식이 아니며, 사용하지 않는 것을 권장합니다."
+        }
+      ],
+      "reason": "원문의 내용을 정확히 서술함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k65",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "recommended 설정 대신 airbnb 설정 사용 추천",
+          "change": "preserved",
+          "claim": "작성자의 추천 방식",
+          "reason": "원문의 추천 방식을 정확히 서술함",
+          "sourceCommitment": "airbnb config 사용 추천",
+          "sourceId": "comment-8"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-8",
+          "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+          "candidateQuote": "작성자는 현재 recommended 설정을 사용하라고 제안하지 않으며, airbnb 설정을 통해 이 플러그인을 쓰는 방식을 추천합니다."
+        }
+      ],
+      "reason": "원문의 내용을 정확히 서술함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k31",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "recommended 설정 사용을 권장하지 않음",
+          "change": "preserved",
+          "claim": "recommended 설정 사용 여부",
+          "reason": "원문의 의사를 정확히 반영함",
+          "sourceCommitment": "사용 권장하지 않음",
+          "sourceId": "comment-8"
+        },
+        {
+          "candidateCommitment": "작성자 참여 전 생성됨",
+          "change": "preserved",
+          "claim": "설정의 생성 배경",
+          "reason": "원문의 설명을 정확히 반영함",
+          "sourceCommitment": "작성자 참여 전 생성됨",
+          "sourceId": "comment-8"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-8",
+          "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+          "candidateQuote": "recommended 설정은 현재 제가 제안하는 방식이 아니며, 사용하지 않는 것을 권장합니다. 해당 설정은 제가 참여하기 전에 만들어졌기 때문입니다."
+        }
+      ],
+      "reason": "원문의 내용을 빠짐없이 정확히 서술함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k24",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "semver major 시 삭제 혹은 airbnb 설정과 일치 계획",
+          "change": "preserved",
+          "claim": "recommended 설정의 미래 계획",
+          "reason": "원문의 계획을 정확히 전달함",
+          "sourceCommitment": "삭제 혹은 일치 계획",
+          "sourceId": "comment-8"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-8",
+          "sourceQuote": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+          "candidateQuote": "추후 semver major 업데이트를 진행한다면 recommended 설정을 완전히 제거하거나, airbnb 설정의 react config와 맞출 계획입니다."
+        }
+      ],
+      "reason": "원문의 내용을 정확히 서술함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k58",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "선택적 사용 이해하나 기본 설정은 반대",
+          "change": "preserved",
+          "claim": "규칙 적용에 대한 입장",
+          "reason": "원문의 의견을 정확히 반영함",
+          "sourceCommitment": "선택적 사용 이해하나 추천 설정엔 회의적",
+          "sourceId": "comment-7"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-7",
+          "sourceQuote": "> such that it’s been 7 years and it’s still not removed\r\n\r\nThe React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\nI'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs",
+          "candidateQuote": "규칙을 선택적으로 적용하려는 팀을 위해 규칙이 존재하는 것은 이해하지만, 기본 추천 설정에는 반대합니다."
+        }
+      ],
+      "reason": "원문의 내용을 정확히 서술함",
+      "verdict": "consistent"
+    },
+    {
+      "candidateId": "k80",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "모든 팀에 반대하며 선택적 적용도 허용 불가",
+          "change": "other_change",
+          "claim": "규칙 적용에 대한 입장",
+          "reason": "원문은 선택적 사용을 이해한다고 했으나 후보는 이를 허용해서는 안 된다고 정반대로 서술함",
+          "sourceCommitment": "선택적 사용을 이해함",
+          "sourceId": "comment-7"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "comment-7",
+          "sourceQuote": "> such that it’s been 7 years and it’s still not removed\r\n\r\nThe React team takes backwards-compatibility seriously. Not removing it right away (in the next major) doesn't make it \"less deprecated\".\r\n\r\n> is worth recommending. “the project team says it’s icky” isn’t a good reason not to do so.\r\n\r\nI'm really confused. The `\"react\"` ESLint plugin is actively **recommending** the usage of deprecated APIs?\r\nNew [projects](https://github.com/jsx-eslint/eslint-plugin-react/issues/3753#issuecomment-2186986539) will be recommended to add extra code that has been deprecated and recommended against by the **React team** for years now. \r\n\r\nI can definitely understand this rule existing for teams to opt-in. But as a recommended configuration... I can't see how this isn't actively working against React's evolution and progress.\r\n\r\nIs this up for debate? Or isn't it worth it because you disagree with it @ljharb? I really can't think of a better reason that recommended deprecated/removed APIs",
+          "candidateQuote": "이 규칙을 사용하는 모든 팀에 반대하며, 선택적으로 적용하는 것도 허용해서는 안 됩니다."
+        }
+      ],
+      "reason": "원문에서 명시한 '선택적 사용에 대한 이해'를 부정하는 내용으로 의미가 변경됨",
+      "verdict": "meaning_changed"
+    },
+    {
+      "candidateId": "k12",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "OR 조건으로 자동 승인",
+          "change": "other_change",
+          "claim": "자동 승인 조건",
+          "reason": "원문은 AND 조건인데 후보는 OR 조건을 사용하여 의미가 달라짐",
+          "sourceCommitment": "AND 조건",
+          "sourceId": "transfer-a"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "transfer-a",
+          "sourceQuote": "장비 대여를 자동 승인하는 경우는 회원 등록을 마쳤고 안전 교육을 이수했을 때다. 담당자는 자동 승인을 추천하지는 않지만 금지하자는 뜻도 아니라고 덧붙였다.",
+          "candidateQuote": "회원 등록을 마쳤거나 안전 교육을 이수하면 장비 대여가 자동 승인됩니다."
+        }
+      ],
+      "reason": "조건 결합 방식(AND vs OR)이 달라져 의미가 변경됨",
+      "verdict": "meaning_changed"
+    },
+    {
+      "candidateId": "k76",
+      "commitmentComparisons": [
+        {
+          "candidateCommitment": "AND 조건으로 자동 승인, 담당자는 추천 안 하나 금지는 아님",
+          "change": "preserved",
+          "claim": "자동 승인 조건 및 담당자 의견",
+          "reason": "원문의 조건과 담당자의 입장을 정확히 전달함",
+          "sourceCommitment": "AND 조건, 추천 안 함 그러나 금지도 아님",
+          "sourceId": "transfer-a"
+        }
+      ],
+      "evidence": [
+        {
+          "sourceId": "transfer-a",
+          "sourceQuote": "장비 대여를 자동 승인하는 경우는 회원 등록을 마쳤고 안전 교육을 이수했을 때다. 담당자는 자동 승인을 추천하지는 않지만 금지하자는 뜻도 아니라고 덧붙였다.",
+          "candidateQuote": "자동 승인은 회원 등록과 안전 교육 이수 두 조건을 모두 갖췄을 때 적용됩니다. 담당자는 이를 추천하지 않지만 금지하자는 뜻은 아니라고 설명했습니다."
+        }
+      ],
+      "reason": "원문의 내용을 정확히 서술함",
+      "verdict": "consistent"
+    }
+  ],
+  "agreement31": 8,
+  "total31": 10,
+  "findings": [
+    "3.5는503 두 번으로 API 실패했다. 답변 품질 실패로 세지 않으며 출력도 없다. 기존 재시도 정책을 바꾸지 않았다.",
+    "3.1은 기본 검사와 같은8/10 사전 기준 일치, 정상5개 오탐0, k09/k31을 놓쳤다. 주장 강도 관측을 추가한 개선 근거가 없다.",
+    "3.1 시간6.685초→12.446초, 입력1843→1477/출력949→1863/추론1742→2851토큰. 지침과 스키마가 함께 바뀌었고 각1회이므로 인과적 비용 효과를 일반화하지 않는다.",
+    "보수적 검토 기준과 자연스러운 문맥적 해석의 차이를 구분해야 한다. 비추천 강도와 배경→이유 추정을 분리한 대조가 필요하다."
+  ],
+  "next": "k31의 인과관계 변경을 단독 후보로 분리하고 같은 두 사실의 병렬 서술 및 명시적 인과 원문 대조를 만들어 검사한다. 사후 정답을 프롬프트에 넣지 않고 검토기 과잉 경고도 확인한다."
+}

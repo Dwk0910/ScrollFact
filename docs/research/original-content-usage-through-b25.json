@@ -1,0 +1,19 @@
+{
+  "scope": "R2 B01-B25, 연구 전용 경로; 의미 정확도나 서비스 SLA 아님",
+  "tasks": 121,
+  "httpCalls": 133,
+  "statuses": {
+    "validated": 4,
+    "reader_validated": 2,
+    "narrative_validated": 38,
+    "comment_positions_validated": 35,
+    "failed": 12,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 14,
+    "position_groups_validated": 12
+  },
+  "credentials": {
+    "existing": 64,
+    "research-2": 57
+  }
+}

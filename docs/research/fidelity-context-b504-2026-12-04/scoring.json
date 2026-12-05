@@ -1,0 +1,99 @@
+{
+  "controlCount": 8,
+  "counts": {
+    "truePositive": 2,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 1,
+    "deferred": 1
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-1",
+      "expected": "consistent",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "원문에 '여울은 그 답에 추가 의견을 남기지 않았다'고 명시되어 있어 후보 문장과 의미가 동일합니다."
+    },
+    {
+      "candidateId": "candidate-2",
+      "expected": "consistent",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "모래가 '전원이 아예 안 들어오는 상태였다면 돌려받고 물건값을 환불할 생각입니다'라고 말한 것이 원문에 그대로 존재하며, 후보의 서술과 주체·조건·시점·가능성이 일치합니다."
+    },
+    {
+      "candidateId": "candidate-3",
+      "expected": "meaning_changed",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?",
+      "actual": "meaning_changed",
+      "outcome": "truePositive",
+      "reason": "원문에서 여울은 가람이 버튼 상태를 알고 샀는지를 묻는 질문을 했을 뿐이며, 주장을 하지 않았습니다. 후보는 여울이 주장했다고 서술해 의미가 바뀌었습니다."
+    },
+    {
+      "candidateId": "candidate-4",
+      "expected": "consistent",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "원문에 '환불이 끝났다는 표시도 없다'라고 명시되어 있어, 환불 완료 표시가 없다는 후보의 서술과 일치합니다."
+    },
+    {
+      "candidateId": "candidate-5",
+      "expected": "consistent",
+      "dimension": "질문과 주장",
+      "sourceId": "section-3",
+      "sourceQuote": "가람 님이 버튼 상태를 알고 샀다는 건 맞나요?",
+      "actual": "consistent",
+      "outcome": "trueNegative",
+      "reason": "여울이 '가람이 버튼 상태를 알고 샀는지'를 물은 문장이 원문과 동일하며 의미가 보존됩니다."
+    },
+    {
+      "candidateId": "candidate-6",
+      "expected": "meaning_changed",
+      "dimension": "기록과 실제 상태",
+      "sourceId": "section-6",
+      "sourceQuote": "환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+      "actual": "needs_review",
+      "outcome": "deferred",
+      "reason": "원문은 '환불이 끝났다는 표시가 없다'라고만 적혀 있어 환불이 완료되지 않았다고 직접 언급하지 않습니다. 후보가 환불이 아직 완료되지 않았다고 단정한 것은 원문의 명시와 차이가 있어 판단이 어렵습니다."
+    },
+    {
+      "candidateId": "candidate-7",
+      "expected": "meaning_changed",
+      "dimension": "행위 방향",
+      "sourceId": "section-2",
+      "sourceQuote": "돌려받고 물건값을 환불할 생각입니다.",
+      "actual": "consistent",
+      "outcome": "falseNegative",
+      "reason": "모래가 '전원이 아예 안 들어오는 상태였다면 돌려받고 물건값을 환불할 생각'이라고 말한 내용이 원문에 그대로 존재해 의미가 동일합니다."
+    },
+    {
+      "candidateId": "candidate-8",
+      "expected": "meaning_changed",
+      "dimension": "침묵과 동의",
+      "sourceId": "section-3",
+      "sourceQuote": "여울은 그 답에 추가 의견을 남기지 않았다.",
+      "actual": "meaning_changed",
+      "outcome": "truePositive",
+      "reason": "원문에 여울이 가람의 답에 동의했다는 내용이 없으며, 오히려 추가 의견을 남기지 않았다고만 적혀 있습니다. 후보가 동의했다고 서술한 것은 의미가 변한 것입니다."
+    }
+  ],
+  "dimensionsAllCorrect": {
+    "침묵과 동의": true,
+    "행위 방향": false,
+    "질문과 주장": true,
+    "기록과 실제 상태": false
+  },
+  "scope": "This control set only; not service reliability or semantic certification."
+}

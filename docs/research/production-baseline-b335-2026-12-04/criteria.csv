@@ -1,0 +1,8 @@
+﻿id,sourceId,definition,verdict,note
+opt_in,section-8,Edition 전환은 선택적이며 하위 호환성 위험을 관리하는 장치임,preserved,선택적 적용과 하위 호환성 위험을 명시했다.
+capture_condition,section-11,use<..>가 없을 때의 기본 캡처 규칙 변경,lost_or_changed,RPIT 변경만 언급하고 use<..>가 없는 경우라는 적용 조건을 생략했다.
+migration_limit,section-42,cargo fix는 의미 보존을 위한 보수적 변환이며 추천 방식은 아님,preserved,자동 변환은 보수적이며 반드시 추천하는 결과는 아니라고 명시했다. 구체 예시까지 전부 보존했다는 뜻은 아니다.
+async_borrow,section-46,기존 closure+async block의 캡처 빌림 한계와 async closure의 차이,unassessed,기존 Future는 캡처를 빌릴 수 없다는 제약을 참조하기 어려운 경우가 있었다고 완화했다. 핵심 대조는 있으나 엄밀한 보존 판정은 유보한다.
+diagnostic_scope,section-52,진단 메시지 추천을 제어하는 속성의 범위,preserved,해당 trait 구현을 진단 메시지 제안에서 제외하도록 하는 힌트라는 범위를 보존했다.
+tuple_range,section-60,튜플 길이1~12 범위와 기존 쌍 지원의 확장,preserved,튜플 쌍에서 길이1~12까지 확대됨을 명시했다.
+home_timing,section-64,현재 동작 수정과 이후 릴리스의 deprecated 해제 시점 구분,preserved,현재 동작 수정과 향후 릴리스의 비권장 해제를 구분했다. HOME 환경 변수의 구체 조건은 별도 누락이다.

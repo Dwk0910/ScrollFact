@@ -1,0 +1,31 @@
+{
+  "readingUnits" : [ {
+    "endSourceId" : "section-5",
+    "title" : "React 19 will drop propTypes checks",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-1", "section-5" ],
+      "text" : "React 19에서는 `propTypes` 검사가 React 패키지에서 완전히 사라지고, 사용해도 조용히 무시됩니다. 공식 블로그에 따르면, `propTypes`는 2017년 4월(v15.5.0)부터 **deprecated** 되었으며, 이제는 TypeScript 같은 타입 체크 도구로 전환할 것을 권고하고 있습니다."
+    } ]
+  }, {
+    "endSourceId" : "section-6",
+    "title" : "Some argue the rule should stay because it adds value",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-2", "section-6" ],
+      "text" : "일부 개발자는 `react/prop-types` 규칙이 TS 타입을 강제한다는 점에서 **절대 제거되지 않아야 한다**고 주장합니다. 또한, 이 규칙이 7년 넘게 가치 있는 검증을 제공해 왔으므로, 단순히 ‘팀이 별로라고 생각한다’는 이유만으로 추천 설정에서 제외해서는 안 된다고 강조합니다."
+    } ]
+  }, {
+    "endSourceId" : "section-8",
+    "title" : "Many argue the rule should be removed from recommended config",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-7", "section-8" ],
+      "text" : "반면, TypeScript를 사용하지 않는 사람들을 위해서라도 React 18에 `propTypes`를 권장하는 것이 의미가 있는지 의문이 제기됩니다. 특히 React 19에서 완전히 사라질 예정인 만큼, 현재 추천 설정이 **폐기된 API**를 활성화하도록 유도한다는 점에서 비판이 나오고 있습니다."
+    } ]
+  }, {
+    "endSourceId" : "section-9",
+    "title" : "Suggested configuration approaches for react/prop-types rule",
+    "paragraphs" : [ {
+      "sourceIds" : [ "section-3", "section-4", "section-9" ],
+      "text" : "실제 사용 사례를 보면, 새 프로젝트에서 eslint를 처음 실행한 뒤 모든 컴포넌트에 `propTypes`를 추가하는 경우가 있습니다. 하지만 React 15 이상이면서 TypeScript를 사용하지 않을 때만 규칙을 자동으로 비활성화하도록 옵션을 제공하는 것이 바람직하다는 의견이 있습니다. 플러그인 유지자는 `react/prop-types` 규칙이 `propTypes` 외에도 여러 검사를 수행하므로, React 19부터는 해당 검사를 자동으로 끄는 옵션을 추가하고, 권장 설정은 Airbnb 설정을 따르도록 권고하고 있습니다."
+    } ]
+  } ]
+}

@@ -1,0 +1,467 @@
+{
+  "scope": "same_discussion_scope_diagnostic",
+  "reviewer": "assistant_manual",
+  "tasks": [
+    {
+      "task": {
+        "label": "r2-b295-discussion-22",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "55a86a8944200f85a5dd39171055c3849afc0c33b6e8546385935274bb6b5f6c",
+        "promptSha256": "c3dbbe86d322f2eeb2d473e87ebb60713998f00faf01091b1a3d1fdb34b8c6d4",
+        "requestSha256": "95ce1d08ea9b3dab5c1072c60440e59300efcc41f767dfc742a380f93cf430d5",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "invalid_reader_output",
+        "reason": "QUESTION_OUTSIDE_FOCUS",
+        "location": "/questions/2",
+        "errorType": "ReaderValidationFailure",
+        "providerStatus": "",
+        "startedAt": "1796335654796",
+        "finishedAt": "1796335665757",
+        "elapsedMs": "10961",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b295-discussion-22",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "10534",
+          "inputTokens": "1296",
+          "outputTokens": "908",
+          "thinkingTokens": "2095",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "6bceb80b60f09a0862955c41e87df5482ebdba9dbd3ee499c2ffe0caf2fc3a83",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "C API의 경우 컴파일러 경고만으로 충분한지, 아니면 런타임 DeprecationWarning이 필요한지 질문했습니다. 이에 대해 DeprecationWarning은 선택 사항이어야 하며, 안전하다고 판단될 경우 이를 발생시키지 않고 삭제하거나 단 한 번의 릴리스에서만 런타임 경고를 제공하는 것으로 충분하다는 의견입니다.",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "text": "methane은 C API의 폐기(deprecation) 방식과 관련하여 어떤 질문을 제기하며, DeprecationWarning의 필수 여부에 대해 어떤 의견을 밝혔는가?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "문서상으로는 Python 3.3부터, 컴파일러 경고는 Python 3.7부터 폐기된 PyLong_FromUnicode의 경우를 예로 들며, 3.10에서 이를 바로 삭제할 수 있는지 아니면 DeprecationWarning을 발생시키고 최소 두 번의 릴리스를 더 기다려야 하는지에 대해 질문했습니다.",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "text": "methane은 PyLong_FromUnicode를 예로 들어 어떤 정책적 의문을 제기했는가?"
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "C API에서 런타임 경고 발생 시 경고 필터와 같은 임의 코드가 실행되는데, 이는 멀티스레드 애플리케이션에서 재현하기 어려운 세그폴트(segfault)나 하위 호환성 문제를 일으킬 수 있다고 우려했습니다. 따라서 Py_DEPRECATED 매크로를 사용할 수 없고 런타임 경고가 안전하지 않은 경우, 문서나 주석을 통한 폐기 고지를 허용해야 한다고 보았습니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "methane은 C API에서 런타임 경고를 발생시키는 것에 대해 어떤 기술적 우려를 표했으며, 런타임 경고가 안전하지 않을 때 어떤 대안을 제시했는가?"
+        },
+        {
+          "id": "q4",
+          "sourceAnswer": "brettcannon은 컴파일러 경고가 충분한 폐기 수단이라고 보면서도, 컴파일러 경고가 불가능한 상황에서는 런타임 경고를 건너뛰어서는 안 된다고 반박했습니다. 이에 대해 methane은 런타임 경고 발생이 절대적인 요구사항은 아니며 최선의 노력(best effort) 수준이어야 한다고 응답했습니다.",
+          "sourceIds": [
+            "discussion-23",
+            "discussion-25"
+          ],
+          "text": "C API의 런타임 경고 필수 여부에 관해 brettcannon과 methane은 각각 어떤 입장을 취했는가?"
+        }
+      ],
+      "manualFinding": "첫 두 질문은 버전 이력/최소 두 릴리스/안전 시 즉시 또는 한 릴리스 선택을 복원. q3/q4는 참고 발언 독립 내용으로 초점 위반. 전체 결과 거절.",
+      "semanticCertification": false
+    },
+    {
+      "task": {
+        "label": "r2-b295-discussion-23",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "db8cc58907693d77adb88632b1a0107ed6efcf7a2fa2278fda2f1f0904d7b560",
+        "promptSha256": "c3dbbe86d322f2eeb2d473e87ebb60713998f00faf01091b1a3d1fdb34b8c6d4",
+        "requestSha256": "f25d8ea6c3f67a12fceebc7aee0d4e6667a63d2c03c0fba7eda4ed974bd71230",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "invalid_reader_output",
+        "reason": "QUESTION_OUTSIDE_FOCUS",
+        "location": "/questions/1",
+        "errorType": "ReaderValidationFailure",
+        "providerStatus": "",
+        "startedAt": "1796335681783",
+        "finishedAt": "1796335691950",
+        "elapsedMs": "10167",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b295-discussion-23",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "10094",
+          "inputTokens": "1296",
+          "outputTokens": "467",
+          "thinkingTokens": "2587",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "b513e60807f39ab74fb67a206b486970a67a33cdcc22e1bca806f326e13e6269",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "Brett Cannon believes that a compiler warning is sufficient for deprecation, but if a compiler warning is not possible, he disagrees with skipping the runtime warning (DeprecationWarning).",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "text": "What is Brett Cannon's position on the sufficiency of compiler warnings versus runtime warnings for C API deprecation?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "Methane asked whether runtime deprecation (e.g., raising DeprecationWarning) is required, or if a compiler warning is enough, specifically in the context of C API deprecation.",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "text": "What specific question did methane raise in the initial discussion regarding C API deprecation policy?"
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "Methane argues that emitting a runtime warning from C is risky because it can execute arbitrary code, such as warning filters, which might lead to serious backward compatibility issues like segfaults, particularly in multi-threaded applications.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "Why does methane contend that it is difficult or unsafe to use runtime warnings for C APIs even when compiler warnings are not possible?"
+        }
+      ],
+      "manualFinding": "q1은 입장을 정확히 담으나 영어이며 q2/q3가 참고 발언 독립 내용. 전체 결과 거절.",
+      "semanticCertification": false
+    },
+    {
+      "task": {
+        "label": "r2-b295-discussion-25",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "46a69ce34aeabca2ddf6425c61f3a632513b1411bab9d8be212b8c3a2351b8cd",
+        "promptSha256": "c3dbbe86d322f2eeb2d473e87ebb60713998f00faf01091b1a3d1fdb34b8c6d4",
+        "requestSha256": "0efd07623019066030b0e242f8e21869ec620a3fdc687fdced12bb37d75addac",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "qa_plan_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335707971",
+        "finishedAt": "1796335716222",
+        "elapsedMs": "8251",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b295-discussion-25",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8181",
+          "inputTokens": "1296",
+          "outputTokens": "368",
+          "thinkingTokens": "1996",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "442f89715e280f260b2262dd410cef9188cf132f1b1e464d64076827fd79b9a0",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "Methane clarified that runtime DeprecationWarnings for C APIs should be treated as a \"best effort\" policy rather than a strict requirement, especially when implementing them is technically difficult.",
+          "sourceIds": [
+            "discussion-22",
+            "discussion-23",
+            "discussion-25"
+          ],
+          "text": "How did methane adjust their position regarding the necessity of runtime DeprecationWarnings for C APIs?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "Methane argues that emitting warnings from C APIs triggers arbitrary code (such as warning filters), which can cause serious backward compatibility issues like segfaults in multi-threaded applications, making it much more difficult to implement safely than in Python.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "Why does methane believe that emitting runtime warnings from C APIs is dangerous?"
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "Methane suggests that if the Py_DEPRECATED macro cannot be used (such as when changing behavior rather than the API itself) and a runtime warning is not safe to implement, then deprecation through documentation and comments should be allowed.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "Under what circumstances does methane suggest that documentation and comments are sufficient for deprecation?"
+        }
+      ],
+      "manualFinding": "영어 출력. best-effort와 위험/unsafe 대안은 유지하나 매크로 불가 시 runtime strongly preferred 누락. q1 technically difficult로 안전 우려보다 넓게 정리.",
+      "semanticCertification": false
+    },
+    {
+      "task": {
+        "label": "r2-b296-discussion-22",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "55a86a8944200f85a5dd39171055c3849afc0c33b6e8546385935274bb6b5f6c",
+        "promptSha256": "7c9ddfc1efce154e7ed347b7856c94218d16299ad599116f789456fea74a0b1d",
+        "requestSha256": "ae4e99c165eae5a5f6539117df8f4e5d3ec4b96231a1deb191f9b8b7edac0fb9",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "failed",
+        "code": "invalid_reader_output",
+        "reason": "QUESTION_OUTSIDE_FOCUS",
+        "location": "/questions/2",
+        "errorType": "ReaderValidationFailure",
+        "providerStatus": "",
+        "startedAt": "1796335745417",
+        "finishedAt": "1796335754277",
+        "elapsedMs": "8860",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b296-discussion-22",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8153",
+          "inputTokens": "1128",
+          "outputTokens": "363",
+          "thinkingTokens": "1800",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "3dd28f435a250fc866cb6a8cd5dc9b240ec96d18f20a49d47964c9556d22be55",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "Methane asks whether the C API can be removed in Python 3.10 following its documentation deprecation in 3.3 and compiler warning in 3.7 (referencing PyLong_FromUnicode), or if the policy strictly requires raising a DeprecationWarning and waiting for at least two additional releases.",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "text": "What dilemma does methane present regarding the removal of C APIs based on past precedents?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "Methane posits that raising a DeprecationWarning for the C API should be optional; they suggest that when it is safe to do so, APIs could be removed directly or after only a single release that includes a runtime warning.",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "text": "What is methane's proposed stance on the necessity of DeprecationWarning for the C API?"
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "Methane notes that emitting a runtime warning can trigger arbitrary code (such as warning filters), which is often unsafe for C APIs designed to avoid such execution, potentially causing serious backward compatibility issues like hard-to-reproduce segfaults in multi-threaded applications.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "Why does methane consider implementing runtime warnings from the C API to be technically challenging?"
+        },
+        {
+          "id": "q4",
+          "sourceAnswer": "When the Py_DEPRECATED macro cannot be used, methane suggests that while a runtime warning is strongly preferred, it should be permitted to deprecate via documentation and comments if a runtime warning is not safe.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "According to methane, what alternative approach should be taken when using the Py_DEPRECATED macro is not feasible or safe?"
+        }
+      ],
+      "manualFinding": "영어 출력. 버전/선택 대안 복원하나 q3/q4가 다른 발언 독립 내용. 범위 위반 거절.",
+      "semanticCertification": false
+    },
+    {
+      "task": {
+        "label": "r2-b296-discussion-23",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "db8cc58907693d77adb88632b1a0107ed6efcf7a2fa2278fda2f1f0904d7b560",
+        "promptSha256": "7c9ddfc1efce154e7ed347b7856c94218d16299ad599116f789456fea74a0b1d",
+        "requestSha256": "c52e104ae11c273273d5680929adfe29110681556c19aa2360b6500f98a5000a",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "qa_plan_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335770296",
+        "finishedAt": "1796335775647",
+        "elapsedMs": "5351",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b296-discussion-23",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5280",
+          "inputTokens": "1128",
+          "outputTokens": "168",
+          "thinkingTokens": "980",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "6b6f8ba4921ff0d3a508872dd5f6cb6b1c107c617afa910e96ab4569f9aaa6b0",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "brettcannon은 C API의 지원 중단을 처리할 때 컴파일러 경고만으로도 충분한 지원 중단 조치가 된다고 답변했습니다.",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "text": "C API 지원 중단 시 컴파일러 경고만으로 충분하다고 보는 brettcannon의 입장은 무엇인가요?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "컴파일러 경고가 발생한다면 동의하지만, 컴파일러 경고를 사용할 수 없는 상황이라면 런타임 경고를 생략해서는 안 된다고 판단했습니다.",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "text": "C API에서 'DeprecationWarning'을 생략하는 것에 대해 brettcannon은 어떤 조건으로 의견을 밝혔나요?"
+        }
+      ],
+      "manualFinding": "한국어 두 질문. 컴파일러 경고 충분/불가능 시 런타임 경고 생략 반대 조건 보존.",
+      "semanticCertification": false
+    },
+    {
+      "task": {
+        "label": "r2-b296-discussion-25",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "qa-plan",
+        "caseSha256": "46a69ce34aeabca2ddf6425c61f3a632513b1411bab9d8be212b8c3a2351b8cd",
+        "promptSha256": "7c9ddfc1efce154e7ed347b7856c94218d16299ad599116f789456fea74a0b1d",
+        "requestSha256": "30447da54b71f9c225ae7ec12ba5e56a79217ba6540b458af6eaad89926bde5d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "qa_plan_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796335791669",
+        "finishedAt": "1796335796690",
+        "elapsedMs": "5021",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b296-discussion-25",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "4956",
+          "inputTokens": "1128",
+          "outputTokens": "309",
+          "thinkingTokens": "921",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "originalTextPreserved": true,
+      "responseSha256": "d183dd654efb5ae521e70c5d7f049902ac4e00b3dd0a442a36f43c73b3e5adbe",
+      "finalQuestions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "컴파일러 경고는 엄격한 요구 사항이 아닌 '최선의 노력(best effort)' 수준이라고 생각합니다. 런타임 경고는 Py_DEPRECATED 매크로를 사용할 수 없을 때 강력히 선호되지만, 안전하지 않은 경우에는 문서와 주석을 통한 비권장 방식도 허용되어야 한다고 봅니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "C API의 비권장(deprecation) 방식에 대해 methane은 어떤 입장을 가지고 있습니까?"
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "C API에서 경고를 발생시키는 과정에서 경고 필터와 같은 임의의 코드가 실행될 수 있기 때문입니다. 이는 다중 스레드 환경에서 재현하기 어려운 세그폴트(segfault)와 같은 심각한 하위 호환성 문제를 야기할 수 있으므로 C에서 경고를 발생하는 것은 파이썬보다 훨씬 어렵습니다.",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "text": "C API에서 런타임 경고를 발생시키는 것이 왜 어렵고 위험할 수 있다고 methane은 주장합니까?"
+        }
+      ],
+      "manualFinding": "한국어. q1이 runtime best effort를 compiler best effort로 바꿈. macro 불가/unsafe 대안/기술 위험은 보존하나 핵심 대상 변경으로 품질 실패.",
+      "semanticCertification": false
+    }
+  ],
+  "limitations": [
+    "기존 토론 3발언 각 조건 1회, holdout 아님",
+    "B295는 입력 배치와 지침을 함께 변경",
+    "B296는 coverage 계약/지침을 제거",
+    "HTTP 성공/구조 통과/내용 품질은 분리",
+    "원문 전체 보존 확인; 의미 충실성은 별개",
+    "운영 미채택"
+  ]
+}

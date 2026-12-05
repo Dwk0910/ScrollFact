@@ -1,0 +1,22 @@
+{
+  "source": "https://github.com/orgs/community/discussions/208746",
+  "selection": "Previously unused public discussion; full initial body and both human replies; automatic bot acknowledgement excluded. Offline extraction, not production parser benchmark. No external factual verification.",
+  "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+  "criteria": {
+    "comment-1": [
+      "configuration looks correct is speaker assessment",
+      "off-hour cron change committed to main and monitored before support escalation",
+      "support includes repo/workflow ID/missed UTC times",
+      "similar reports not confirmed cause"
+    ],
+    "comment-2": [
+      "load/drop hypothesis attributed to speaker, not independently certified",
+      "UTC/local mismatch conditional and five-minute-test exception preserved",
+      "public-only inactivity exclusion attributed",
+      "API state/run count/repository archived checks retained",
+      "manual control + sparse cron + commit +24 hours before escalation",
+      "support evidence and status/billing check with low probability and minutes counterevidence"
+    ]
+  },
+  "decisionRule": "Any omitted material condition or unattributed diagnosis prevents promotion; unchanged candidate, no same-case tuning."
+}

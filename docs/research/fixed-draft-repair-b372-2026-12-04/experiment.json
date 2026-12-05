@@ -1,0 +1,206 @@
+{
+  "experiment": "B372",
+  "reviewerType": "assistant_manual",
+  "design": "Same saved B3693.5 initial draft and same real article in both models. Production repair only; no new initial generation. Generic contrastive examples from B369 no longer in prompt, so comparison to old full-unit repair is not single-variable causal proof.",
+  "tasks": [
+    {
+      "label": "r2-b372-korean-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "b0fcea32b92be5214255fe2be992a44e9bf9f8a171fd531781c2fa2ec8530b69",
+      "requestOrderingVersion": null,
+      "generationScope": "repair_only_saved_draft",
+      "replayDraftSha256": "6db99feaad13e52a85713f732cabdf222a24a99b92b34de42981d27a30369b9f",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796348851196,
+      "finishedAt": 1796348868071,
+      "elapsedMs": 16875,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b372-korean-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "b0fcea32b92be5214255fe2be992a44e9bf9f8a171fd531781c2fa2ec8530b69",
+      "requestOrderingVersion": null,
+      "generationScope": "repair_only_saved_draft",
+      "replayDraftSha256": "6db99feaad13e52a85713f732cabdf222a24a99b92b34de42981d27a30369b9f",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796348884087,
+      "finishedAt": 1796348905492,
+      "elapsedMs": 21405,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b372-korean-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16377,
+      "inputTokens": 4293,
+      "outputTokens": 460,
+      "thinkingTokens": 5069,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b372-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 503,
+      "elapsedMs": 3959,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b372-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 16744,
+      "inputTokens": 4293,
+      "outputTokens": 469,
+      "thinkingTokens": 5066,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": [
+    {
+      "label": "r2-b372-korean-31",
+      "preservedParagraphs": [
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 0,
+          "textSha256": "767515fcf4dd1b342001c1ef6c7c68d0aa2a47de81f0c84b9cd6ee9e4b7139d7"
+        },
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 1,
+          "textSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 2,
+          "textSha256": "c4afcc76ef6426d838d341e671bf25577f2f5600458aaf8247f3d3222fe3ee58"
+        },
+        {
+          "unitIndex": 1,
+          "paragraphIndex": 1,
+          "textSha256": "7fef45c7ce96f934abd7f583da823697c70ba8a2d28e364e3318db283852e2d2"
+        },
+        {
+          "unitIndex": 1,
+          "paragraphIndex": 2,
+          "textSha256": "9fe1cee399e36d598cdc5c21842551052b1d1e83a0a767777f038d28548e9d96"
+        },
+        {
+          "unitIndex": 2,
+          "paragraphIndex": 1,
+          "textSha256": "d203d1c113fce82ea9a2eb8e7d98f44c0cb912d479d74feba934c475284bdb57"
+        },
+        {
+          "unitIndex": 2,
+          "paragraphIndex": 2,
+          "textSha256": "93ebd17f4383f0a08f85da330897430b9349785745ad4ab7aef62c0ddfeb50d7"
+        }
+      ],
+      "titlesUnchanged": true,
+      "final82_3Present": true
+    },
+    {
+      "label": "r2-b372-korean-35",
+      "preservedParagraphs": [
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 0,
+          "textSha256": "767515fcf4dd1b342001c1ef6c7c68d0aa2a47de81f0c84b9cd6ee9e4b7139d7"
+        },
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 1,
+          "textSha256": "2b3b90c945dde55acd7cf479d7171a8040f11857db338c0c78dff873c678e45b"
+        },
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 2,
+          "textSha256": "c4afcc76ef6426d838d341e671bf25577f2f5600458aaf8247f3d3222fe3ee58"
+        },
+        {
+          "unitIndex": 1,
+          "paragraphIndex": 1,
+          "textSha256": "7fef45c7ce96f934abd7f583da823697c70ba8a2d28e364e3318db283852e2d2"
+        },
+        {
+          "unitIndex": 1,
+          "paragraphIndex": 2,
+          "textSha256": "9fe1cee399e36d598cdc5c21842551052b1d1e83a0a767777f038d28548e9d96"
+        },
+        {
+          "unitIndex": 2,
+          "paragraphIndex": 1,
+          "textSha256": "d203d1c113fce82ea9a2eb8e7d98f44c0cb912d479d74feba934c475284bdb57"
+        },
+        {
+          "unitIndex": 2,
+          "paragraphIndex": 2,
+          "textSha256": "93ebd17f4383f0a08f85da330897430b9349785745ad4ab7aef62c0ddfeb50d7"
+        }
+      ],
+      "titlesUnchanged": true,
+      "final82_3Present": true
+    }
+  ],
+  "findings": [
+    "Both models preserve all7 structurally valid paragraphs and3titles exactly. Both editable paragraph replacements retain82.3 in this sample.",
+    "Protected policy-cause inference weakness from original draft remains; structural protection does not certify semantics.",
+    "3.5 wording 하반기(82.3%) and its subject/predicate are awkward, not production-quality writing.",
+    "Added summaries after existing unit paragraphs may repeat later material.",
+    "Time/token totals cover repair only; do not compare as full pipeline cost."
+  ],
+  "codeChanges": [
+    "Package-local repairDraft reuses actual analyze/repair path for reproducible research, no public endpoint.",
+    "Research ledger and metrics include generationScope and replayDraftSha256; missing older fields left null."
+  ],
+  "production": "Server not restarted; original user credentials,503 policy and frontend unchanged.",
+  "grammarIssueOriginClarification": "The awkward 하반기(82.3%)였다는 점은 ... 평가받는다 structure is present in saved source section10. The final draft inherits it; it is not evidence that the model invented this grammatical structure. Source fidelity and explanatory readability are distinct."
+}

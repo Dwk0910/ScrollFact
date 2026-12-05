@@ -1,0 +1,29 @@
+{
+  "before": "새테스트에서 del/ins 구조 누락으로 실패",
+  "change": "명시적 del/ins/s 마크를 SourceMarkup(sourceId,tag,text,start,end)로 보존. 원문삭제나재작성없음.",
+  "tests": {
+    "tests": 507,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "success",
+  "checks": [
+    "inline del/ins",
+    "블록을감싼del",
+    "중복문구의발생위치추정금지",
+    "sf-paragraph분리DOM의형제표시전이금지",
+    "UTF16이모지앞범위일치",
+    "중첩댓글작성자소유분리",
+    "원문부분투영/기존JSON호환",
+    "실제GeminiNarrative요청전달"
+  ],
+  "apiCalls": 0,
+  "limitations": [
+    "CSS text-decoration 취소선 미지원",
+    "반복문구·분할DOM의내부표시는추측하지않고생략. 모든수정표시보존주장금지.",
+    "태그는원문구조정보일뿐작성자의철회의도·수정시간·사실검증을인증하지않음.",
+    "AI답변의개선효과미측정.",
+    "서버재시작없음."
+  ]
+}

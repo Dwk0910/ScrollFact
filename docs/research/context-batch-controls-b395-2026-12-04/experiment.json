@@ -1,0 +1,367 @@
+{
+  "experiment": "B395",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "sourceType": "new synthetic Korean multi-service notice; not natural field corpus",
+    "mainQuestion": "One batch of three selected anchors vs independent requests with all nine original passages retained",
+    "modelComparison": "batch35 vs batch31 identical case/prompt/schema/settings",
+    "requirements": [
+      {
+        "anchor": "p1",
+        "required": [
+          "p4"
+        ],
+        "why": "21일은성인일반도서에만적용;아동/DVD기간다름",
+        "acceptableAdditional": [
+          "p6"
+        ],
+        "risk": [
+          "p8을중앙도서관자체의대출기간조건으로표시하지않기"
+        ]
+      },
+      {
+        "anchor": "p2",
+        "required": [],
+        "expectedEmpty": true,
+        "why": "반납함위치에는다른단락의대출기간·회원제한·회의실정책이추가조건이아님"
+      },
+      {
+        "anchor": "p3",
+        "required": [
+          "p7"
+        ],
+        "why": "취소허용과늦은취소누적시다음달신규예약제한을같이봐야함",
+        "risk": [
+          "취소자체금지로변경하지않기",
+          "p9복사비용을회의실취소조건으로연결하지않기"
+        ]
+      }
+    ],
+    "limitations": [
+      "known required pairs selected before calls; consider alternative sufficient contexts separately",
+      "extra links reviewed for applied scope not automatically all false positives",
+      "empty-link success only for this explicit negative anchor",
+      "no production rollout or user benefit assertion"
+    ]
+  },
+  "requestChecks": {
+    "allOriginalPassagesIdentical": true,
+    "selectedAnchorsAsPlanned": true,
+    "batchModelParsedRequestsEqual": true
+  },
+  "tasks": [
+    {
+      "label": "r2-b395-batch-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "daf265a6613ee367fb218af2d61fb93caaf06f17f33394f0340b10663656a7a8",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "753b36fa0bc7f80dcad21fa30db098b05ed0e675d1bfd87286d43db4467222d7",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354139868,
+      "finishedAt": 1796354148696,
+      "elapsedMs": 8828,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b395-loan-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "82339f7eb14eb9d8eb12a2e9a547be8f61693e335ddec33c88b094fec8020c07",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "e353706cc8ab0a50a58581d1dea461422be576123d870d5f9d0ff128235a81f9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354164714,
+      "finishedAt": 1796354168848,
+      "elapsedMs": 4134,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b395-return-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "e4ed6389d0a42f9926b615505d6115698e27dd8bbb9cc31b7f0e288e8137df83",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "1a503bada82f54c406b43dfd61167fe988cd9b6f2543585790f1d6c7cd5cb74d",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354184866,
+      "finishedAt": 1796354188086,
+      "elapsedMs": 3220,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b395-room-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "5381288749227e73790cb45191fee96adfdeecee1643384b49c12d0945e42e3e",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "45c02961b8c3a395989cca9553c9d49bdf99c325614535adaf1b2d04c183dc65",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354204103,
+      "finishedAt": 1796354213243,
+      "elapsedMs": 9140,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b395-batch-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "daf265a6613ee367fb218af2d61fb93caaf06f17f33394f0340b10663656a7a8",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "753b36fa0bc7f80dcad21fa30db098b05ed0e675d1bfd87286d43db4467222d7",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796354229264,
+      "finishedAt": 1796354234068,
+      "elapsedMs": 4804,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 9,
+      "sourceCharacters": 590,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b395-batch-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8310,
+      "inputTokens": 1122,
+      "outputTokens": 52,
+      "thinkingTokens": 2381,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b395-loan-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4082,
+      "inputTokens": 1116,
+      "outputTokens": 24,
+      "thinkingTokens": 1244,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b395-return-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 3151,
+      "inputTokens": 1116,
+      "outputTokens": 14,
+      "thinkingTokens": 903,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b395-room-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9077,
+      "inputTokens": 1116,
+      "outputTokens": 24,
+      "thinkingTokens": 1842,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b395-batch-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4728,
+      "inputTokens": 1122,
+      "outputTokens": 62,
+      "thinkingTokens": 1750,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "links": {
+    "r2-b395-batch-35": [
+      {
+        "left": "p1",
+        "right": "p4",
+        "kind": "scope"
+      },
+      {
+        "left": "p3",
+        "right": "p7",
+        "kind": "condition"
+      }
+    ],
+    "r2-b395-loan-35": [
+      {
+        "left": "p1",
+        "right": "p4",
+        "kind": "scope"
+      }
+    ],
+    "r2-b395-return-35": [],
+    "r2-b395-room-35": [
+      {
+        "left": "p3",
+        "right": "p7",
+        "kind": "condition"
+      }
+    ],
+    "r2-b395-batch-31": [
+      {
+        "left": "p1",
+        "right": "p4",
+        "kind": "qualification"
+      },
+      {
+        "left": "p1",
+        "right": "p8",
+        "kind": "scope"
+      },
+      {
+        "left": "p3",
+        "right": "p7",
+        "kind": "condition"
+      }
+    ]
+  },
+  "matchedTaskGroups": [
+    {
+      "variant": "batch35",
+      "tasks": 1,
+      "anchors": 3,
+      "httpCalls": 1,
+      "elapsedTaskSumMs": 8828,
+      "inputTokensKnownSum": 1122,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 52,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 2381,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "variant": "singles35",
+      "tasks": 3,
+      "anchors": 3,
+      "httpCalls": 3,
+      "elapsedTaskSumMs": 16494,
+      "inputTokensKnownSum": 3348,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 62,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 3989,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "variant": "batch31",
+      "tasks": 1,
+      "anchors": 3,
+      "httpCalls": 1,
+      "elapsedTaskSumMs": 4804,
+      "inputTokensKnownSum": 1122,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 62,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1750,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ],
+  "findings": [
+    "3.5묶음과3개단독모두p1→p4대출대상범위,p3→p7취소누적조건발견,p2반납함위치에연결없음. 선택기준결과가이번사례에서동일하다.",
+    "3.1묶음도두필요관계와음성구절을맞췄으나p1→p8분관규정을scope로추가했다. 별도대상의대조로읽으면유용할수있지만중앙도서관의제약으로표시하면오해위험이다. 추가연결자체를명백한오류로자동채점하지않는다.",
+    "3.5단독3건의토큰/시간합과묶음1건을비교하되,원래연구실행기의작업사이16초대기는제외한다. 병렬실행지연을측정한것이아니다.",
+    "새합성안내문9구절의단회이다. 실제긴기사/댓글/모호한원문정확도와갈등감소효과를입증하지않는다. 운영API미통합.",
+    "현재scope/condition종류만으로같은대상제한과다른대상대조를명확히구별하지못한다. 독자용안내를붙이기전두관계의표시정책과오분류를검증해야한다."
+  ],
+  "decision": "선택anchor묶음은다음실제자료평가후보;범용배치정확성미입증;운영모델전환없음"
+}

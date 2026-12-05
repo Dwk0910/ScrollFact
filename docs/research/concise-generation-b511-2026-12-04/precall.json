@@ -1,0 +1,10 @@
+{
+  "baseline": "B508 medium",
+  "knownCase": true,
+  "criteria": "B508 20개 기준 및 귀속·문단·가독성",
+  "oldPromptCharacters": 7433,
+  "newPromptCharacters": 1580,
+  "change": "반복 지침과 예시 누적 대신 별도 간결 지침 전체 교체. 길이만의 효과로 해석할 수 없음.",
+  "audit": "짧게 요약하라는 직접 충돌 없음. 기존 지침도 누락 금지를 명시.",
+  "maxHttpCalls": 1
+}

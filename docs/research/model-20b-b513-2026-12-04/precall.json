@@ -1,0 +1,14 @@
+{
+  "baseline": "B512 GPT-OSS120B medium",
+  "change": "model only: openai/gpt-oss-20b",
+  "requestFile": "r2-b512-request.json reused unchanged",
+  "maximumHttpCalls": 1,
+  "knownCase": true,
+  "criteria": "B508 사전20기준 + 귀속/문체/누락",
+  "caveat": "medium 설정 이름이 같아도 모델별 추론량 동등하지 않음",
+  "references": [
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/rate-limits"
+  ],
+  "rejectedAlternative": "Qwen B430에서 별도 OTPM requestTooLarge 관측. 동일 실패 반복 대신20B 비교."
+}

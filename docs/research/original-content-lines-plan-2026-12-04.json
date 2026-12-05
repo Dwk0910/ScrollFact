@@ -1,0 +1,14 @@
+{
+  "experiment": "B234",
+  "scope": "fixed-unit diagnostic, not production metadata implementation",
+  "source": "saved library guide HTML after error heading, selected research fragment",
+  "lineExtraction": "HTMLParser handles br; inline b text preserved; normalized concatenation asserted identical to original passage",
+  "criteria": [
+    "번호 순서만으로 문의에 앞 조치 실패 조건을 추가하지 않는다.",
+    "특정 도서/파일일 때만 필요한 이름 정보와 항상 필요한 상세 오류 정보를 분리한다.",
+    "오류 메시지가 없을 때도 없다고 적는 조건을 유지한다.",
+    "합성 대조에서 오류 지속 시에만 복구 가능한 명시 조건을 유지한다."
+  ],
+  "control": "same passages/schema/model/settings/instructions; only optional sourceLines metadata differs",
+  "synthetic": "문서 자체에 연구용 합성이라고 명시, 실제 사용자 자료가 아니다."
+}

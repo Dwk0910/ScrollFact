@@ -1,0 +1,501 @@
+{
+  "scope": "unresolved_obligation_recovery",
+  "reviewer": "assistant_manual",
+  "sameRecoveryRequestBodies": true,
+  "results": [
+    {
+      "task": {
+        "label": "r2-b309-source-recovery",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "94f20680c042ac30efa29d535ce3bfe9e7b081b7110f2b077ff39cf37f125201",
+        "promptSha256": "965e6aea2027f3e9bbb191821d1523a2dc192051cbf0ad87f83330422e5bfbf4",
+        "requestSha256": "55189980db435fcd8027018ad79bf8224a818b4bb329bba4cc09eae964b5b658",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337346568",
+        "finishedAt": "1796337355290",
+        "elapsedMs": "8722",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "2",
+        "sourceCharacters": "604",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b309-source-recovery",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "8010",
+          "inputTokens": "2534",
+          "outputTokens": "291",
+          "thinkingTokens": "2016",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "99b7307dadf8a9eb3ef567753791fbe640f99d962ca992e37d0260403f9a6f4e",
+      "output": {
+        "section-7": [
+          {
+            "action": "생명체 거주 가능 조건 결정",
+            "actor": "유로파 클리퍼 미션",
+            "attribution": "",
+            "kind": "plan",
+            "qualifiers": [
+              "주요 목표"
+            ],
+            "target": "유로파",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "묘사",
+            "actor": "유로파",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "지구의 달과 유사한 크기",
+              "내부 구조가 상이함"
+            ],
+            "target": "유로파의 특성",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 제시",
+            "actor": "NASA 갈릴레오 미션",
+            "attribution": "1990년대 정보",
+            "kind": "reported_event",
+            "qualifiers": [
+              "지표 아래 거대한 염수 바다 존재",
+              "지구의 모든 바다를 합친 것보다 많은 물"
+            ],
+            "target": "유로파 지표 아래 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 발견",
+            "actor": "과학자들",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "유로파 지표 아래",
+              "유기 화합물 및 에너지원 존재 가능성"
+            ],
+            "target": "유로파의 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          }
+        ],
+        "section-8": [
+          {
+            "action": "의미 시사",
+            "actor": "유로파 클리퍼 미션",
+            "attribution": "",
+            "kind": "uncertain",
+            "qualifiers": [
+              "미션이 유로파의 거주 가능성을 확인할 경우",
+              "태양계 및 그 너머",
+              "상상했던 것보다 더 많은 행성"
+            ],
+            "target": "거주 가능 세계의 존재",
+            "sourceQuote": "If the mission determines Europa is habitable, it may mean there are more habitable worlds in our solar system and beyond than imagined."
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b310-source-recovery",
+        "model": "gemini-3.5-flash-lite",
+        "resolvedModel": "gemini-3.5-flash-lite",
+        "contract": "source-bound-frames",
+        "caseSha256": "94f20680c042ac30efa29d535ce3bfe9e7b081b7110f2b077ff39cf37f125201",
+        "promptSha256": "965e6aea2027f3e9bbb191821d1523a2dc192051cbf0ad87f83330422e5bfbf4",
+        "requestSha256": "55189980db435fcd8027018ad79bf8224a818b4bb329bba4cc09eae964b5b658",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "frames_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337381371",
+        "finishedAt": "1796337396768",
+        "elapsedMs": "15397",
+        "httpCalls": "2",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "2",
+        "sourceCharacters": "604",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b310-source-recovery",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "1",
+          "http": "503",
+          "elapsedMs": "607",
+          "inputTokens": "",
+          "outputTokens": "",
+          "thinkingTokens": "",
+          "classification": "HTTP_503"
+        },
+        {
+          "label": "r2-b310-source-recovery",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "2",
+          "http": "200",
+          "elapsedMs": "13412",
+          "inputTokens": "2534",
+          "outputTokens": "284",
+          "thinkingTokens": "2365",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "1f8bcf61b51698ba9a5cff50ab9c50a65cc89da98a5d7b132a63268fefe67dc0",
+      "output": {
+        "section-7": [
+          {
+            "action": "결정",
+            "actor": "유로파 클리퍼 미션",
+            "attribution": "",
+            "kind": "plan",
+            "qualifiers": [
+              "주요 목표"
+            ],
+            "target": "유로파의 생명체 거주 가능 조건",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "묘사",
+            "actor": "유로파",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "지구의 달과 유사한 크기",
+              "내부 구조는 상이함"
+            ],
+            "target": "유로파의 특성",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 제시",
+            "actor": "NASA 갈릴레오 미션",
+            "attribution": "1990년대 정보",
+            "kind": "reported_event",
+            "qualifiers": [
+              "유로파 얼음 아래 거대한 염수 바다 존재",
+              "지구의 모든 바다를 합친 것보다 많은 물"
+            ],
+            "target": "지표 아래 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          },
+          {
+            "action": "증거 발견",
+            "actor": "과학자들",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "표면 아래",
+              "유기 화합물 및 에너지원 존재 가능성"
+            ],
+            "target": "유로파의 환경",
+            "sourceQuote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+          }
+        ],
+        "section-8": [
+          {
+            "action": "시사",
+            "actor": "미션",
+            "attribution": "",
+            "kind": "uncertain",
+            "qualifiers": [
+              "미션이 유로파의 거주 가능성을 확인할 경우",
+              "태양계 및 그 너머",
+              "상상했던 것보다 더 많은 거주 가능 세계"
+            ],
+            "target": "거주 가능 세계의 존재",
+            "sourceQuote": "If the mission determines Europa is habitable, it may mean there are more habitable worlds in our solar system and beyond than imagined."
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b311-source",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "b0d85efae77e4684ebb1ecb622180b65ea3ab646190ea4386922ba0b0a34ffb5",
+        "promptSha256": "6c8794f607732b633d2747f3b8cd8c75ff0ae84629f0fa2616c75ce2c3cf4422",
+        "requestSha256": "001e636e29996ca45021f25245bb9c9c49b7f84581fbac997ca6ab1a43f62c1d",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337424644",
+        "finishedAt": "1796337430958",
+        "elapsedMs": "6314",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "136",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b311-source",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5870",
+          "inputTokens": "1228",
+          "outputTokens": "324",
+          "thinkingTokens": "527",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "44a5d752cee65e928b3fd4a5a13aa40a48c9d8a618742a284f936cfbed60721a",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문은 'it may mean'이라는 표현을 통해 거주 가능 세계의 존재 가능성을 시사하고 있습니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문의 'If the mission determines Europa is habitable' 조건과 일치합니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문의 'in our solar system and beyond'와 일치합니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문의 'more habitable worlds... than imagined'와 의미가 일치합니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문은 'there are more habitable worlds'를 통해 거주 가능 세계의 존재를 언급하고 있습니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b311-draft31",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "11083db09e1ba6fee70d8dbb96aa4435edefe44e929306dc145eb270d4c66c66",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "509334477c52d2f78f9bb83e966f340c1cffb080dcc4661c655f3f30d39f5449",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337446982",
+        "finishedAt": "1796337456948",
+        "elapsedMs": "9966",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "287",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b311-draft31",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "9897",
+          "inputTokens": "1517",
+          "outputTokens": "417",
+          "thinkingTokens": "2397",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "8a6b2ab978c4717fc7cf3075e85856f9cf40a4e9b1ba0d1bc5ba4f88db43cdf6",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "원문에서 이번 조사가 태양계 너머 거주 가능한 세계를 이해하는 데 중요한 단서가 된다고 명시하여 해당 활동이 이를 시사한다는 해석을 뒷받침함.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "원문에서 미션의 핵심 목적을 유로파가 생명체를 지탱할 수 있는 환경(거주 가능성)인지 확인하는 것이라고 분명히 밝히고 있음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "원문은 '태양계 너머'를 언급할 뿐, '태양계 및 그 너머'라는 포괄적 범위를 명시하지 않음.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "원문에는 '상상했던 것보다 더 많은 거주 가능 세계'라는 구체적인 내용이 언급되지 않음.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "section-8/frame1/target": {
+          "reason": "원문은 거주 가능한 세계를 이해하는 단서가 된다고 언급할 뿐, '거주 가능 세계의 존재'라는 구체적인 대상의 존재를 주장하거나 시사하지 않음.",
+          "sourceIds": [],
+          "status": "not_stated"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b311-draft35",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "76ab1a443c69a0c0ef06e36fafd0520cc9b4147a004b0ec7a2f2148e6f81c11d",
+        "promptSha256": "cc3a6918cf59de82dae7e7fa05dfa12fd3a96e9f2020ac415d1ae978728c5036",
+        "requestSha256": "2bb685778d4c1d7dd24201f20b52103e9f3520f6b523b9ab3f5d4ea0f68207e3",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796337472970",
+        "finishedAt": "1796337480367",
+        "elapsedMs": "7397",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "514",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b311-draft35",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "7330",
+          "inputTokens": "1647",
+          "outputTokens": "388",
+          "thinkingTokens": "772",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "319dcaf847b6d8e39ede7a58a898b948f3d687f9aeefb1231b983e88eee1c7f7",
+      "output": {
+        "section-8/frame1/action": {
+          "reason": "본문에서 거주 가능성이 확인될 경우 거주 가능한 세계가 존재할 수 있음을 의미한다고 서술하여 임무가 해당 사실을 시사함을 뒷받침합니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/0": {
+          "reason": "본문에서 이 임무를 통해 거주 가능성이 확인된다면이라는 조건을 명시하고 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/1": {
+          "reason": "본문에서 우리 태양계와 그 너머를 거주 가능한 세계가 존재할 수 있는 공간적 범위로 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/qualifiers/2": {
+          "reason": "본문에서 상상보다 더 많은 거주 가능한 세계가 존재할 수 있음을 언급하고 있습니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "section-8/frame1/target": {
+          "reason": "본문에서 거주 가능한 세계가 존재할 수 있음을 의미한다고 하여 해당 내용이 시사되는 대상임을 명시합니다.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "findings": [
+    "3.1은원문대조피드백을받아도행성오류유지.3.5는거주가능세계로복원.",
+    "원문및유기물가능성/달크기/염수등다른선택항목은큰누락없이유지. 기존약한증거강도표현은이전부터남음.",
+    "복원5항목을원문과두해설에다시검토.35해설은모두포함으로판정되어이전행성과잉경고해소.",
+    "31해설은더많은세계/태양계포함범위누락을탐지하나전제조건누락은미탐지로회귀.확인목적을확인된다면이라는조건으로오인.",
+    "수정프레임의관계표현도변해한단어복원의인과효과로단정불가."
+  ],
+  "code": "scripts/research/coverage_states.py",
+  "verification": "16 Python research tests pass; exact IDs/text/evidence ownership required; unresolved retained; never semantic certification",
+  "limitations": [
+    "기존선택자료단회",
+    "자동수정/운영미채택",
+    "전체원문항목완전성미검증",
+    "프레임수정후이전검토승인재사용금지"
+  ]
+}

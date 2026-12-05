@@ -1,0 +1,15 @@
+{
+  "baseline": "B508",
+  "change": "reasoningEffort medium→high only",
+  "caseAndCapturedRequest": "B508 files reused unchanged",
+  "criteria": "B508 precall20 + attribution/paragraph/readability checks",
+  "knownCase": true,
+  "maximumHttpCalls": 1,
+  "decisionRule": "상태 변형·누락을 숨기지 않고 전체20기준 비교. 단회 성공을 운영 채택으로 취급하지 않음.",
+  "priorEvidence": [
+    "B489-B495 partial editing preserved outside spans but missed semantic errors or removed details",
+    "B506-B507 source-only frames plus review did not detect refund direction reversal",
+    "B509 extra instructions improved speaker layout but worsened fidelity"
+  ],
+  "productionAdopted": false
+}

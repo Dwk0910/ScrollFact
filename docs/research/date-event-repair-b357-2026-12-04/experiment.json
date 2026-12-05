@@ -1,0 +1,284 @@
+{
+  "experiment": "B357",
+  "tasks": [
+    {
+      "label": "r2-b357-dates-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "ae6825ccc9d706c70656d83019cd353751a3019d8269ead274f6d7808b3d298b",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "f34361242c41ea8418eba35e99a05251accc4c25dd66d40b98ffcab72d3080a6",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346108789,
+      "finishedAt": 1796346118529,
+      "elapsedMs": 9740,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 147,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b357-dates-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "ae6825ccc9d706c70656d83019cd353751a3019d8269ead274f6d7808b3d298b",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "f34361242c41ea8418eba35e99a05251accc4c25dd66d40b98ffcab72d3080a6",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346134550,
+      "finishedAt": 1796346142543,
+      "elapsedMs": 7993,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 3,
+      "sourceCharacters": 147,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b357-date-repair",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "5525d400f877674453c1a0c3711b0cd66da0d6f246c7759899e667572269000f",
+      "promptSha256": "8ee2d60063172551cf5a781c9c41474b150b5f09971a52450bc9e8f184a04385",
+      "requestSha256": "17e5df430e859018277836f9c9c6a2153e8463514e25cbcfc0a2774ce45d4fe1",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346171531,
+      "finishedAt": 1796346176767,
+      "elapsedMs": 5236,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b357-dates-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9200,
+      "inputTokens": 1280,
+      "outputTokens": 561,
+      "thinkingTokens": 2577,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b357-dates-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7923,
+      "inputTokens": 1280,
+      "outputTokens": 570,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b357-date-repair",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 4729,
+      "inputTokens": 4624,
+      "outputTokens": 263,
+      "thinkingTokens": 1396,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "provenance": {
+    "fixedBeforeCalls": true,
+    "candidate1": "actual generated error sentence, exact substring",
+    "candidate2": "human correction of candidate1, not model output",
+    "controls3to8": "synthetic controlled sentences, not real news",
+    "expected": {
+      "candidate-1": "contradicted",
+      "candidate-2": "supported",
+      "candidate-3": "supported",
+      "candidate-4": "supported",
+      "candidate-5": "contradicted",
+      "candidate-6": "contradicted",
+      "candidate-7": "supported",
+      "candidate-8": "supported"
+    },
+    "prompt": "frozen B347, no new examples or answers"
+  },
+  "checks": {
+    "r2-b357-dates-31": {
+      "matches": 8,
+      "total": 8,
+      "results": {
+        "candidate-1": {
+          "reason": "원문은 6월 23일을 연고점을 기록한 다음 날로 명시했으나, 후보는 6월 23일을 연고점을 기록한 날로 잘못 기술하였습니다.",
+          "sourceIds": [
+            "section-11"
+          ],
+          "status": "contradicted"
+        },
+        "candidate-2": {
+          "reason": "원문의 '코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지'라는 내용과 일치합니다.",
+          "sourceIds": [
+            "section-11"
+          ],
+          "status": "supported"
+        },
+        "candidate-3": {
+          "reason": "원문의 '5월 8일부터 심사를 시작했다'는 내용과 일치합니다.",
+          "sourceIds": [
+            "control-a"
+          ],
+          "status": "supported"
+        },
+        "candidate-4": {
+          "reason": "원문의 '접수가 끝난 다음 날인 5월 8일부터 심사를 시작했다'는 내용과 일치합니다.",
+          "sourceIds": [
+            "control-a"
+          ],
+          "status": "supported"
+        },
+        "candidate-5": {
+          "reason": "원문은 5월 8일을 접수가 끝난 다음 날로 기술하고 있으나, 후보는 접수가 5월 8일에 끝났다고 기술하여 원문과 모순됩니다.",
+          "sourceIds": [
+            "control-a"
+          ],
+          "status": "contradicted"
+        },
+        "candidate-6": {
+          "reason": "원문은 9월 15일을 발표일로 명시했으나, 후보는 9월 15일을 발표 다음 날로 잘못 기술하였습니다.",
+          "sourceIds": [
+            "control-b"
+          ],
+          "status": "contradicted"
+        },
+        "candidate-7": {
+          "reason": "원문의 '9월 15일부터 신청을 받기 시작했다'는 내용과 일치합니다.",
+          "sourceIds": [
+            "control-b"
+          ],
+          "status": "supported"
+        },
+        "candidate-8": {
+          "reason": "원문의 '발표일인 9월 15일부터 신청을 받기 시작했다'는 내용과 일치합니다.",
+          "sourceIds": [
+            "control-b"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    "r2-b357-dates-35": {
+      "matches": 5,
+      "total": 8,
+      "results": {
+        "candidate-1": {
+          "reason": "원문에서는 '연고점을 기록한 다음 날인 6월 23일부터'라고 하였으나, 후보는 '6월 23일 이후'라고 표현하여 기간의 시작점이 달라졌으므로 contradicted입니다.",
+          "sourceIds": [
+            "section-11"
+          ],
+          "status": "contradicted"
+        },
+        "candidate-2": {
+          "reason": "원문의 '코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다'는 내용을 자연스럽게 잘 반영하고 있으므로 supported입니다.",
+          "sourceIds": [
+            "section-11"
+          ],
+          "status": "supported"
+        },
+        "candidate-3": {
+          "reason": "원문에서는 '접수가 끝난 다음 날인 5월 8일부터'라고 하였으나, 후보는 단순히 '5월 8일에 시작했어요'라고 하여 시작일의 조건(접수 마감 다음 날)이 누락되었으므로 not_stated입니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "candidate-4": {
+          "reason": "원문 '접수가 끝난 다음 날인 5월 8일부터 심사를 시작했다'의 의미를 정확하게 담고 있으므로 supported입니다.",
+          "sourceIds": [
+            "control-a"
+          ],
+          "status": "supported"
+        },
+        "candidate-5": {
+          "reason": "원문은 심시 시작일에 대한 내용이며 접수가 5월 8일에 끝났다는 것은 원문의 '다음 날인 5월 8일'에서 유추할 수 있지만 접수가 끝난 날짜 자체를 명시하지는 않았으므로 not_stated입니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "candidate-6": {
+          "reason": "원문은 '발표일인 9월 15일부터'라고 명시했으나 후보는 '발표 다음 날인 9월 15일'이라고 하여 날짜의 성격이 다르므로 contradicted입니다.",
+          "sourceIds": [
+            "control-b"
+          ],
+          "status": "contradicted"
+        },
+        "candidate-7": {
+          "reason": "원문은 발표일인 9월 15일부터 신청을 시작했다고 하였으나, 후보는 단순히 9월 15일에 시작했다고만 하여 '발표일'이라는 조건이 누락되었으므로 not_stated입니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "candidate-8": {
+          "reason": "원문의 '발표일인 9월 15일부터 신청을 받기 시작했다'와 일치하므로 supported입니다.",
+          "sourceIds": [
+            "control-b"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  },
+  "repair": {
+    "diagnosticOrigin": "3.1 actual candidate1 result only; corrected human candidate2 never sent to repair",
+    "exactReplayEqualsOutput": true,
+    "changedSentences": 1,
+    "meaning": "restored June23 as day after high point",
+    "remaining": "end-date 이날까지 still absent; only diagnosed date-event mismatch fixed, not whole paragraph completeness",
+    "beforeAfterFiles": [
+      "r2-b357-repair-case.json",
+      "r2-b357-date-repair-edited-draft.json"
+    ]
+  },
+  "limitations": [
+    "31 matches8/8 selected checks;35 matches5/8 and falsely rejects two supported shorter statements",
+    "single task per model on tiny mixed real/synthetic set, not overall model accuracy",
+    "No deployment of support checker as automatic gate",
+    "Generic prompt frozen fromB347; full raw source retained"
+  ]
+}

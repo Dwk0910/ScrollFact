@@ -1,0 +1,147 @@
+{
+  "experiment": "B394",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "baseline": "B393 rejected all-anchor outputs",
+    "change": "Selection precedence instructions plus schema enum and exact anchor count; server semantic checks unchanged",
+    "criteria": [
+      "112→113 early-entry additional reservation or outside regulated time",
+      "112→114 campground-specific Bear Lake scope; not all campgrounds same access",
+      "do not apply Longs Peak exclusion to four listed campgrounds",
+      "no mandatory links to mere repeated rules or FAQ questions",
+      "source link kind and direction appropriate; exact quote is not semantic certification"
+    ],
+    "limitations": [
+      "single anchor, single run each, saved snapshot not current travel advice",
+      "retrieval can remove relevant qualifiers; no production truncation",
+      "not evaluate full-document completeness or conflict reduction"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b394-full",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "25d8000ab73ecf1304d47ca73ebbbba97ff545c9f22c1d83440ca026a9d28829",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "a7884ad60e4e7ed5b50281b8ab4b41a642a165a0a86a597abb2ef318f5b578db",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796353967858,
+      "finishedAt": 1796353977544,
+      "elapsedMs": 9686,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 165,
+      "sourceCharacters": 33015,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b394-retrieved",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "context-anchors",
+      "caseSha256": "3c8d2d78b072b5a7a829cdb58421b21d72acba43f8dc45e65cf0dec16a1f657b",
+      "promptSha256": "824aac43f4d80f8268529a568bcc191f0a224a880577ffebf89f713859e4d67e",
+      "requestSha256": "58087ae7a78a78d2b38b806537868f83bf1114fc8b4f4cc66f247b22af9a394c",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796353993562,
+      "finishedAt": 1796354003960,
+      "elapsedMs": 10398,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 11,
+      "sourceCharacters": 4480,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b394-full",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 9258,
+      "inputTokens": 9961,
+      "outputTokens": 46,
+      "thinkingTokens": 1754,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b394-retrieved",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10328,
+      "inputTokens": 1789,
+      "outputTokens": 48,
+      "thinkingTokens": 2297,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "links": {
+    "full": [
+      {
+        "kind": "condition",
+        "left": "nps-112",
+        "right": "nps-113"
+      },
+      {
+        "kind": "scope",
+        "left": "nps-112",
+        "right": "nps-114"
+      }
+    ],
+    "retrieved": [
+      {
+        "kind": "condition",
+        "left": "nps-112",
+        "right": "nps-113"
+      },
+      {
+        "kind": "scope",
+        "left": "nps-112",
+        "right": "nps-128"
+      }
+    ]
+  },
+  "requestVerification": "all intended source texts and IDs preserved; selected source enum nps-112; exactly one anchor; other context IDs available as related targets",
+  "findings": [
+    "수정후2요청모두구조통과. 기존서버검증을느슨하게하지않고요청의선택범위와스키마를정합화했다.",
+    "전체165원문을보존하면서112만검토한결과112→113(condition),112→114(scope). 사전지정한이른입장과캠핑장별접근범위를둘다올바른방향으로찾았다.",
+    "검색11원문결과112→113(condition),112→128(scope). 114가실제입력에존재해도선택하지않았다. 128은LongsPeak라는별도캠핑장범위로,다른캠핑장과대조할때쓸수있으나112의네캠핑장에직접적용되는예외가아니다. 안내없이같은범위의예외로표시하면오해위험.",
+    "제약수정은구조오류를줄였지만전체vs검색의관계차이는단회관찰이다. 모델지시와스키마를함께바꿨으므로개별요소의인과효과를분리하지않는다.",
+    "사람이선정한알려진하나의구절이다. 새로운원문자동표적발견/원문전체관계품질/갈등감소입증아님. 실제사용자안내·UI통합없음.",
+    "원문검색축소는미채택. 선택anchor요청계약수정은연구경로에유지. 운영API/프론트/키/503/계정/외부검증분리보존."
+  ],
+  "next": "전체문맥유지·선택anchor방식으로새로운양성/음성구절을사전기준과함께검증. 한구절성공을모든문단별실호출방식도입근거로삼지말고시간과토큰을함께측정."
+}

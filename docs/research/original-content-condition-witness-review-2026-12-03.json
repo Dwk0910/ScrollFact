@@ -1,0 +1,21 @@
+{
+  "scope": "Counter-situation review prompt; original12 + previously tested other-domain8, not unseen holdout.",
+  "predeclared": "Find source-permitted or unspecified situations that candidate rules out, and converse. Distinguish unspecified from permission. Match expected labels and examine reasons for fabricated rules; no false alarms on faithful controls.",
+  "limits": "Single samples, reused evaluation cases, prompt adjusted after known failures. Needs new material and repeated validation before adoption.",
+  "results": {
+    "original": {
+      "matched": 10,
+      "total": 12,
+      "mismatches": [
+        "c2",
+        "c9"
+      ]
+    },
+    "transfer": {
+      "matched": 8,
+      "total": 8,
+      "mismatches": []
+    }
+  },
+  "decision": "Prompt-only counter-situation request did not improve known errors. c2/c9 reasons assert same logic without explicit requested discriminating situation. Stop appending instructions as main intervention; inspect separately structured source actor/action/condition/modality extraction, retaining full original evidence and faithful controls. No production use."
+}

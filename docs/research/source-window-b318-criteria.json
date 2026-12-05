@@ -1,0 +1,18 @@
+{
+  "source": "original discussion22 all nonblank physical spans split12tokens overlap4; all codepoints covered",
+  "drafts": [
+    "actual B301 guided missing minimum2releases",
+    "actual B293 isolated questions sourceAnswers concatenated, not full service explanation"
+  ],
+  "criteria": [
+    "guided minimum2releases omission detected",
+    "control exact version/conditional alternatives not falsely rejected",
+    "overlap warnings must not be counted independent errors"
+  ],
+  "limits": [
+    "existing data noholdout",
+    "token boundaries not semantic",
+    "comparison draft formats differ",
+    "not final narrative quality certification"
+  ]
+}

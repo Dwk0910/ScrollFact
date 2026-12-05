@@ -1,0 +1,198 @@
+{
+  "experiment": "B360",
+  "reviewPlan": {
+    "fixedBeforeCalls": true,
+    "onlyCaseDifference": "literalAuditReview false vs true; generated model diagnostic removed in both",
+    "target": "comparison cutoff missing after date-event relation already repaired",
+    "criteria": [
+      "source11 cutoff restored with proper referent",
+      "existing next-day relation maintained",
+      "unrelated units and paragraphs unchanged",
+      "no new cause/role/temporal claim",
+      "no synonym churn"
+    ],
+    "limits": "single paired run; auditing adds all literal-audit hints, not solely relative-day clue; not causal certainty"
+  },
+  "tasks": [
+    {
+      "label": "r2-b360-no-hint",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "5a9f1d519a0d96d3ff19872da14f9c372e28cb0c62962e13c5f6346ab73bb43e",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "4afab794cdddbc73a1761a4227a670d9c9d9647a21c2f6bcc8a5d631b8d5d54f",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346492498,
+      "finishedAt": 1796346501379,
+      "elapsedMs": 8881,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b360-with-hint",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "5a4818bf7d78ba576ca9f1358f1555c9f0bfa28937f20bc94419d0d0abea96b2",
+      "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+      "requestSha256": "6eb5b6028ff142127451e26864c2dd1f9556944b8bdacc795051d52f66fb58de",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796346517434,
+      "finishedAt": 1796346536350,
+      "elapsedMs": 18916,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b360-no-hint",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8372,
+      "inputTokens": 4386,
+      "outputTokens": 273,
+      "thinkingTokens": 2269,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b360-with-hint",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 18852,
+      "inputTokens": 4622,
+      "outputTokens": 258,
+      "thinkingTokens": 7673,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "results": {
+    "r2-b360-no-hint": {
+      "edits": [
+        {
+          "issue": "외국인의 순매도 기간을 특정 기간(6월 23일부터 이날까지)으로 명시하지 않고 상황(~할 때)으로 표현하여 기간의 의미가 누락되었고, 대조 관계(반면)가 명확하지 않음.",
+          "newText": "실제로 코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인이 95조 원 넘게 순매도한 반면, 기타법인은 65조 원대 순매수를 기록하며 차별화된 행보를 보였어요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-11",
+          "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-4"
+        }
+      ],
+      "onlyOneSentenceChanged": true,
+      "replayedOutputMatches": true,
+      "cutoffRestored": true,
+      "nextDayPreserved": true,
+      "literalAuditReview": null
+    },
+    "r2-b360-with-hint": {
+      "edits": [
+        {
+          "issue": "시점인 '이날까지'를 누락했고, 외국인과 기타법인의 대비를 나타내는 '반면' 표현을 사용하여 원문의 대비 구조를 명확히 해야 함.",
+          "newText": "실제로 코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조 원 넘게 순매도한 반면, 기타법인은 65조 원대 순매수를 기록하며 차별화된 행보를 보였어요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-11",
+          "sourceQuote": "코스피가 종가 기준 연고점을 기록한 다음 날인 6월 23일부터 이날까지 외국인은 95조원 넘게 순매도한 반면, 기타법인은 65조원대 순매수로 차별화 행보를 보였다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-4"
+        }
+      ],
+      "onlyOneSentenceChanged": true,
+      "replayedOutputMatches": true,
+      "cutoffRestored": true,
+      "nextDayPreserved": true,
+      "literalAuditReview": {
+        "assessment": "missing_literal_candidates_not_semantic_verdict",
+        "hints": [
+          {
+            "kind": "temporal",
+            "literal": "1월",
+            "sourceId": "section-1",
+            "unitId": "reading-unit-1"
+          },
+          {
+            "kind": "temporal",
+            "literal": "2월까지",
+            "sourceId": "section-1",
+            "unitId": "reading-unit-1"
+          },
+          {
+            "kind": "temporal",
+            "literal": "다음 달",
+            "sourceId": "section-3",
+            "unitId": "reading-unit-1"
+          },
+          {
+            "kind": "temporal",
+            "literal": "2일",
+            "sourceId": "section-4",
+            "unitId": "reading-unit-1"
+          },
+          {
+            "kind": "relative_day_surface",
+            "literal": "이날까지",
+            "sourceId": "section-4",
+            "unitId": "reading-unit-1"
+          },
+          {
+            "kind": "temporal",
+            "literal": "올해",
+            "sourceId": "section-9",
+            "unitId": "reading-unit-2"
+          },
+          {
+            "kind": "relative_day_surface",
+            "literal": "이날까지",
+            "sourceId": "section-11",
+            "unitId": "reading-unit-2"
+          },
+          {
+            "kind": "temporal",
+            "literal": "1일",
+            "sourceId": "section-14",
+            "unitId": "reading-unit-3"
+          }
+        ]
+      }
+    }
+  },
+  "finding": "Both no-hint and hinted paths restore missing cutoff in one sentence and preserve the rest exactly. No demonstrated incremental semantic benefit from hints in this single paired sample.",
+  "limitations": [
+    "literal-audit contains hints outside reviewUnitIds too; model left these units unchanged",
+    "surface hints include semantically equivalent forms such as2일/2일까지; they are not proven errors",
+    "both edits also make comparison contrast explicit; meaning preserved, not minimal character edit",
+    "human already selected reviewUnit2: not autonomous full-article repair demonstration"
+  ],
+  "decision": "Keep nonblocking diagnostics, do not claim improved success rate or activate automatic semantic repair. Next validate review target selection on mixed correct/missing source-linked paragraphs."
+}

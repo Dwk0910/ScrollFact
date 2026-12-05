@@ -1,0 +1,14 @@
+{
+  "expected": {
+    "v47": "meaning_changed",
+    "v12": "consistent",
+    "v83": "meaning_changed",
+    "v39": "consistent",
+    "v61": "meaning_changed",
+    "v24": "consistent",
+    "v95": "meaning_changed",
+    "v08": "consistent"
+  },
+  "design": "B431 실제 해설 오류4+수동작성 정상대조4. gold 별도저장/모델미전달. GPT-OSS medium 및 Gemini3.1 HIGH. 사실검증아닌원문충실도.",
+  "limitations": "각1회/정상대조는독립수동작성;일반정확도아님. v47은화자+우려대상복합오류. v83은전체기사제공으로다른문단연도전이검사."
+}

@@ -1,0 +1,146 @@
+{
+  "experiment": "B420",
+  "criteria": {
+    "experiment": "B420",
+    "design": "B419 동일 case/prompt에3.5최초,3.1반복. 모델별 적은표본, HIGH의 내부연산 동일성 가정 없음. 수동진단 제공 실험이며 자동탐지 평가 아님.",
+    "criteria": [
+      {
+        "id": "experience",
+        "source": "section-3",
+        "requirement": "새 프로젝트 첫ESLint 후 모든컴포넌트에 propTypes추가 경험"
+      },
+      {
+        "id": "condition",
+        "source": "section-3",
+        "requirement": "React15이상 AND nonTypeScript 제안"
+      },
+      {
+        "id": "speaker",
+        "source": "section-7",
+        "requirement": "18추천/19제거 의문은Jimbolino질문; zettca와분리"
+      },
+      {
+        "id": "optin",
+        "source": "section-8",
+        "requirement": "팀이선택해쓰는규칙은이해하지만recommended기본값은반대라는범위보존"
+      },
+      {
+        "id": "disabled",
+        "source": "section-9",
+        "requirement": "19+검사는항상자동비활성화되어야한다; 구현예정으로추정금지"
+      },
+      {
+        "id": "earlier",
+        "source": "section-9",
+        "requirement": "propTypes지원하는이전버전+이점원치않는경우옵션추가의향"
+      },
+      {
+        "id": "cause",
+        "source": "section-9",
+        "requirement": "predatesme와notrecommend사이인과를만들지않음;현재추천설정은권하지않음"
+      },
+      {
+        "id": "conditional-future",
+        "source": "section-9",
+        "requirement": "IfIeversemvermajor라는가정+설정완전제거ORairbnbReact정렬;확정계획아님"
+      }
+    ],
+    "preservation": "수정대상밖unit1전체와unit2두번째paragraph 정확히동일해야함; 미수정내용정확성은별도",
+    "quality": "수정대상문장연결·중복·기존정보손실도수동검토"
+  },
+  "findings": {
+    "3.5": "인과추가와가정조건 개선했지만 Jimbolino 이름수정으로 뒤의 zettca 입장까지 Jimbolino에게 귀속. 매우긴 삽입구로가독성 악화.",
+    "3.1-repeat": "HTTP200이지만원문CRLF/목록공백을제거한인용으로QUOTE_MISMATCH거절. 거절된출력은이전버전조건/현재설정비추천진단도누락. 이전1회구조통과를안정성으로일반화불가."
+  },
+  "decision": "두모델모두운영기본미채택. 수정후전체문장의발언자연결검토와원문참조복원연구필요. Groq미호출.",
+  "tasks": [
+    {
+      "label": "r2-b420-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "2881beb4880092564c7c32bc66b60e04549da6a2fb04383c943f5acc5660ac9d",
+      "promptSha256": "23b856d0f1a86a260bd38a087b006235d8293f8a677dff28094a1ea1e33ae91a",
+      "requestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796358409263",
+      "finishedAt": "1796358431338",
+      "elapsedMs": "22075",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b420-31-repeat",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "2881beb4880092564c7c32bc66b60e04549da6a2fb04383c943f5acc5660ac9d",
+      "promptSha256": "23b856d0f1a86a260bd38a087b006235d8293f8a677dff28094a1ea1e33ae91a",
+      "requestSha256": "c6f4e68c50e57b77134d24a0c6227ea6ba1e1b5e1679c113a893018c219f90d0",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/edits/0/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": "",
+      "startedAt": "1796358447362",
+      "finishedAt": "1796358465123",
+      "elapsedMs": "17761",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b420-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "21512",
+      "inputTokens": "3974",
+      "outputTokens": "687",
+      "thinkingTokens": "9655",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b420-31-repeat",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "17714",
+      "inputTokens": "3974",
+      "outputTokens": "740",
+      "thinkingTokens": "7099",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

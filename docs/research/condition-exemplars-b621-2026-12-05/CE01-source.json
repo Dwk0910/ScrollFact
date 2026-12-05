@@ -1,0 +1,19 @@
+{
+  "document": {
+    "url": "https://docs.djangoproject.com/en/4.0/releases/4.0/#zoneinfo-default-timezone-implementation",
+    "title": "Django 4.0 zoneinfo — 영향 및 점검 조건에 관한 두 문단 발췌"
+  },
+  "passages": [
+    {
+      "id": "section-4",
+      "selector": "#s-zoneinfo-default-timezone-implementation > p:nth-of-type(4)",
+      "text": "The move to zoneinfo should be largely transparent. Selection of the current timezone, conversion of datetime instances to the current timezone in forms and templates, as well as operations on aware datetimes in UTC are unaffected."
+    },
+    {
+      "id": "section-5",
+      "selector": "#s-zoneinfo-default-timezone-implementation > p:nth-of-type(5)",
+      "text": "However, if you are working with non-UTC time zones, and using the pytz normalize() and localize() APIs, possibly with the TIME_ZONE setting, you will need to audit your code, since pytz and zoneinfo are not entirely equivalent."
+    }
+  ],
+  "sources": []
+}

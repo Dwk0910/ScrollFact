@@ -1,0 +1,304 @@
+{
+  "rows": [
+    {
+      "round": 1,
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "ffbd1033-b6d7-447d-895c-c460b41b23a4",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.37,
+      "inputTokens": 4780,
+      "outputTokens": 2276,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 1,
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "0ac3dd8c-aed2-4d68-8dc8-976a6202e19a",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 7.07,
+      "inputTokens": 4990,
+      "outputTokens": 2747,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 1,
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "913e0879-d555-43a5-8e86-39677daad239",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 9.2,
+      "inputTokens": 8115,
+      "outputTokens": 3715,
+      "imagesIncluded": 0
+    },
+    {
+      "round": 2,
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "d57f4ad5-6caf-465d-a3b2-b0e9c4c9454d",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 46.53,
+      "inputTokens": 4780,
+      "outputTokens": 2330,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 2,
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "2a440456-ddd4-4873-ae33-98c1798bac7c",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 7.11,
+      "inputTokens": 4990,
+      "outputTokens": 2740,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 2,
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "5a3d5634-19d6-4afb-9f89-7fdbb64f1996",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.13,
+      "inputTokens": 4004,
+      "outputTokens": 3510,
+      "imagesIncluded": 0
+    }
+  ],
+  "attempts": [
+    {
+      "job": "ffbd1033-b6d7-447d-895c-c460b41b23a4",
+      "requestId": "b537cd0f-0e55-47ce-b36e-f88169659b06",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7009",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "0ac3dd8c-aed2-4d68-8dc8-976a6202e19a",
+      "requestId": "cbd705a5-6b72-499d-a14e-8fed2b9aa82b",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6465",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "913e0879-d555-43a5-8e86-39677daad239",
+      "requestId": "82410fd3-fef8-4500-aedc-9c69a487a0a7",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7765",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "913e0879-d555-43a5-8e86-39677daad239",
+      "requestId": "82410fd3-fef8-4500-aedc-9c69a487a0a7",
+      "attempt": "2",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "1152",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "d57f4ad5-6caf-465d-a3b2-b0e9c4c9454d",
+      "requestId": "ec47f250-18b9-4429-84a4-1aaae0af7650",
+      "attempt": "1",
+      "http": "503",
+      "classification": "HTTP_503",
+      "elapsedMs": "4365",
+      "rateWaitMs": "28627",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "d57f4ad5-6caf-465d-a3b2-b0e9c4c9454d",
+      "requestId": "ec47f250-18b9-4429-84a4-1aaae0af7650",
+      "attempt": "2",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6314",
+      "rateWaitMs": "33296",
+      "retryWaitMs": "760"
+    },
+    {
+      "job": "2a440456-ddd4-4873-ae33-98c1798bac7c",
+      "requestId": "38dd774a-d98a-49a6-9ebb-ce4e4a86fe8e",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6453",
+      "rateWaitMs": "166",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "5a3d5634-19d6-4afb-9f89-7fdbb64f1996",
+      "requestId": "7c58244b-cfa9-4041-b200-1a08cc06a74a",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7734",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    }
+  ],
+  "reservations": [
+    {
+      "job": "ffbd1033-b6d7-447d-895c-c460b41b23a4",
+      "requestId": "b537cd0f-0e55-47ce-b36e-f88169659b06",
+      "payloadBytes": "656717",
+      "reservedTokens": "14203"
+    },
+    {
+      "job": "0ac3dd8c-aed2-4d68-8dc8-976a6202e19a",
+      "requestId": "cbd705a5-6b72-499d-a14e-8fed2b9aa82b",
+      "payloadBytes": "441745",
+      "reservedTokens": "14544"
+    },
+    {
+      "job": "913e0879-d555-43a5-8e86-39677daad239",
+      "requestId": "82410fd3-fef8-4500-aedc-9c69a487a0a7",
+      "payloadBytes": "18541",
+      "reservedTokens": "6181"
+    },
+    {
+      "job": "913e0879-d555-43a5-8e86-39677daad239",
+      "requestId": "82410fd3-fef8-4500-aedc-9c69a487a0a7",
+      "payloadBytes": "18806",
+      "reservedTokens": "6269"
+    },
+    {
+      "job": "d57f4ad5-6caf-465d-a3b2-b0e9c4c9454d",
+      "requestId": "ec47f250-18b9-4429-84a4-1aaae0af7650",
+      "payloadBytes": "656717",
+      "reservedTokens": "14203"
+    },
+    {
+      "job": "2a440456-ddd4-4873-ae33-98c1798bac7c",
+      "requestId": "38dd774a-d98a-49a6-9ebb-ce4e4a86fe8e",
+      "payloadBytes": "441745",
+      "reservedTokens": "14544"
+    },
+    {
+      "job": "5a3d5634-19d6-4afb-9f89-7fdbb64f1996",
+      "requestId": "7c58244b-cfa9-4041-b200-1a08cc06a74a",
+      "payloadBytes": "18541",
+      "reservedTokens": "6181"
+    }
+  ]
+}

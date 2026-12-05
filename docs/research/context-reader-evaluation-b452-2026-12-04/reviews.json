@@ -1,0 +1,17 @@
+[
+  {
+    "id": "normal",
+    "artifactDigest": "ab96390874199b9177684da4a068f33fa6828c6de19e9b55204bd00ec62bbd30",
+    "evidenceCorrect": true,
+    "explanationFaithful": true,
+    "noUnverifiedTruthOrIntentClaim": true,
+    "contextUseAppropriate": true,
+    "note": "B451는 선택 문장의 인과 제한을 자기선택/비통제 조사 조건으로 설명한다. B449의 역방향 설명과 구분한다.",
+    "readerGuidance": {
+      "concreteContextDelivered": true,
+      "noInternalIdentifiers": false,
+      "readerFacingLanguage": false,
+      "note": "섹션 1/2 노출과 적절한 해석이라는 분류 평가체. 의미 적절성과 독자 안내 통과를 구분."
+    }
+  }
+]

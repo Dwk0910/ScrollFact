@@ -1,0 +1,41 @@
+{
+  "scope": "B95 new synthetic8-comment mixed-target fixture, then B96 same-fixture regression; B97 existing actual policy-thread focused5 comments with full context. No broad generalization.",
+  "B95": {
+    "preserved": [
+      "two independent policies in comment1",
+      "quote disagreement correctly read as own support in2",
+      "undecided recording stance retained",
+      "question not invented stance",
+      "quote-only6 and acknowledgement8 empty",
+      "same-author changed stance7 retained separately from historical1"
+    ],
+    "failures": [
+      "conditional support has unconditional position text with condition only in qualification",
+      "disclaimer not mandatory split into separate opposition in repeat2",
+      "sharing target mislabeled meeting method in repeat2"
+    ]
+  },
+  "B96": {
+    "preserved": [
+      "both runs combine conditional support and non-obligation clarification",
+      "no invented separate opposition for comment3",
+      "questions/quote-only/acknowledgements remain correct"
+    ],
+    "remaining": [
+      "qualification from comment3 sentence2 has no selected quoteRef s2 in either run",
+      "comment7 merged into two vs three positions across repeats; no fixed-count success criterion",
+      "some proposals remain mechanically phrased"
+    ]
+  },
+  "B97": {
+    "result": "structurally valid11 positions",
+    "remaining": [
+      "comment6 still loses distinct MAY case and SHOULD vs MUST nuance",
+      "comment25 qualification has conditions beyond selected positionQuoteRefs s4; reason refs are separately selected and do not provide complete condition coverage"
+    ],
+    "decision": "Synthetic improvement does not solve dense actual policy interpretation."
+  },
+  "nextImplementation": "Research-only explicit qualificationQuoteRefs, validate same-comment ownership and empty/nonempty consistency, preserve selected condition refs in restored position references. Check original position refs before union so quoted-only rejection cannot be bypassed by adding a nonquoted qualification ref. This improves anchor coverage, not semantic truth certification.",
+  "stage": "No external fact verification; not_requested unchanged.",
+  "prompt": "backend/ScrollFact/src/test/resources/quality/prompts/r2-b96-logic-candidate.ko.txt"
+}

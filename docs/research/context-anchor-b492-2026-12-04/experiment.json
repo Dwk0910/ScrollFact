@@ -1,0 +1,29 @@
+{
+  "apiCalls": 1,
+  "model": "openai/gpt-oss-120b",
+  "http": 200,
+  "httpElapsedMs": 9549,
+  "usage": {
+    "total_tokens": 9768,
+    "prompt_tokens": 5849,
+    "completion_tokens": 3919,
+    "reasoning_tokens": 2915
+  },
+  "reasoningIncludedInCompletion": true,
+  "transportContract": "validated under previous unscoped contract",
+  "onlyRequestChangeVerified": true,
+  "manualReview": {
+    "speaker": "name retained; deputy replaced with division head",
+    "temperature": "Fahrenheit units and design/expected roles preserved",
+    "scope": "remaining mission still broadened to whole mission",
+    "modality": "can exceed possibility not restored",
+    "newLoss": "steel-melting comparison removed from temperature explanation",
+    "unrequestedEdit": "section23 date repeated year although source already unambiguous and no hint requested this edit",
+    "untouchedOutsideFourEdits": true
+  },
+  "exactPhraseRemovalHints": 0,
+  "diagnosticLimit": "English-source/Korean-output loss of steel-melting phrase not detected; no hints is not approval",
+  "adopt": false,
+  "causality": "Single pair suggests anchor context matters; stochastic variation uncontrolled",
+  "next": "Restrict optional repair scope by hint paragraph/source pairs and retain semantic review of changes within allowed scope."
+}

@@ -1,0 +1,15 @@
+{
+  "apiCalls": 1,
+  "transport": "failed",
+  "http": 503,
+  "status": "UNAVAILABLE",
+  "httpElapsedMs": 4343,
+  "tokenUsage": null,
+  "tokenUsageReason": "Provider returned no usage; unknown is not zero",
+  "semanticQuality": "not_assessed_no_answer",
+  "schemaCompliance": "not_assessed_no_answer",
+  "automaticRetry": false,
+  "productionRetryPolicyChanged": false,
+  "adopt": false,
+  "next": "Keep B486 offline regression evidence separate; defer another live attempt rather than spend repeated calls on an unavailable provider."
+}

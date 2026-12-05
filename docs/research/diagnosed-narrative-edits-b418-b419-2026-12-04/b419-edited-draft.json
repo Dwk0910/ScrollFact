@@ -1,0 +1,46 @@
+{
+  "reading-unit-1": {
+    "title": "React 19 변경사항과 react/prop-types 규칙 유지 여부 제안",
+    "paragraphs": [
+      {
+        "sourceIds": [
+          "section-1",
+          "section-2"
+        ],
+        "text": "Arkellys는 React 19에서 propTypes 검증 기능이 제거되어 해당 검사가 무시될 예정임을 언급하며, eslint-plugin-react의 기본 추천 설정(recommended config)에서 react/prop-types 규칙을 제거하자고 제안했어요. React 팀은 TypeScript나 다른 타입 체킹 솔루션으로의 이전을 권장하고 있어요. 이에 대해 ljharb는 해당 규칙이 TypeScript 타입도 강제하므로 완전히 제거해서는 안 된다는 입장을 보였어요. 다만, React 19 이상 버전에서는 런타임 propTypes 검사를 제안하거나 허용하지 않도록 조정해야 한다고 덧붙였어요."
+      }
+    ]
+  },
+  "reading-unit-2": {
+    "title": "사용 중단된 기능의 추천 설정 포함에 대한 논쟁",
+    "paragraphs": [
+      {
+        "sourceIds": [
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-7",
+          "section-8"
+        ],
+        "text": "Jimbolino는 새로운 React 프로젝트에서 ESLint를 처음 실행한 후 모든 컴포넌트에 propTypes를 추가하게 되었다며, React 15 이상이고 TypeScript를 사용하지 않을 경우 규칙을 자동으로 비활성화할 것을 제안했어요. 또한 해당 기능이 2017년 4월(v15.5.0)부터 이미 사용 중단(deprecated)되었음을 지적하며, React 팀이 권장하지 않는 기능을 라이브러리의 추천 규칙셋에 포함하는 것은 부적절한 관행을 장려하는 것이라고 주장했어요. Jimbolino는 TypeScript를 사용하지 않는 사람들을 위해 React 19에서 제거될 기능을 18에서 왜 추천하는지 의문을 제기했고, zettca도 커스텀 옵션으로 두는 것은 가능해도 기본 추천 설정으로 두는 것은 React의 발전 방향과 어긋난다고 우려했어요. 한편, non-TS 환경의 React 15부터 18까지는 해당 기능이 잘 작동하므로 여전히 유효하다는 의견도 있었어요."
+      },
+      {
+        "sourceIds": [
+          "section-6"
+        ],
+        "text": "한편 **ljharb**는 해당 규칙이 7년간 유지되어 왔음에도 여전히 삭제되지 않았다는 점을 들며, 그만큼 유용한 가치가 있으므로 추천할 만하다고 반박했어요. 단순히 프로젝트 팀이 해당 기능을 달갑지 않게 여긴다는 이유만으로는 추천을 중단할 근거가 부족하다는 입장이에요."
+      }
+    ]
+  },
+  "reading-unit-3": {
+    "title": "유지보수 관리자의 입장과 추천 설정의 향후 방향",
+    "paragraphs": [
+      {
+        "sourceIds": [
+          "section-9"
+        ],
+        "text": "**ljharb**는 `react/prop-types` 규칙이 단순히 `propTypes` 검사 이상의 역할을 한다고 설명했어요. React 19 이상에서는 관련 검사가 항상 자동으로 비활성화되어야 한다는 입장을 보였으며, propTypes를 지원하는 이전 버전에서 검사를 원치 않는 사용자를 위해 선택적 해제 옵션을 추가할 의향을 밝혔어요. 또한 현재의 추천 설정은 본인이 관리하기 전부터 존재했기에 사용을 권장하지 않으며, Airbnb 설정을 통해 플러그인을 사용할 것을 권했어요. 향후 주 버전 업데이트 시에는 추천 설정을 완전히 제거하거나 Airbnb의 설정과 동일하게 맞출 수 있다고 언급했으나, 이는 확정된 계획은 아니에요."
+      }
+    ]
+  }
+}

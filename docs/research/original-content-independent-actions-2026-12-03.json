@@ -1,0 +1,33 @@
+{
+  "scope": "Independent original/draft action inventories using existing research contract; no mutual outputs or expected labels supplied. Reused two failures, not new domain.",
+  "predeclared": {
+    "source-comment1": "Author support with anonymity prerequisite, recording not mandatory.",
+    "draft-comment1": "Recording allowed when anonymous; not mandatory.",
+    "source-comment2": "Strongly prefer runtime when macro unavailable; unsafe runtime permits documentation, no only-if claim.",
+    "draft-comment2": "Preference lacks macro condition; documentation permission has only-if unsafe prerequisite."
+  },
+  "limits": "Action inventory is partial content representation, not complete opinion/narrative. Existing proposed combines preference and recommendation; preserve detailed action text. Exact quotes do not prove interpretation.",
+  "results": {
+    "source": "1HTTP validated. Separates author support prerequisite, runtime preference with macro-unavailable trigger, documentation permission with unsafe trigger. But calls non-advocacy of mandate opposition and broadens best-effort referent to deprecation generally.",
+    "draft": "2HTTP invalid_reader_output. Raw text distinguishes recording permission and missing preference condition, but documentation restriction combines modality=restricted with conditionRole=trigger, rejected by existing prerequisite invariant. Also attributes execution actor to opinion author.",
+    "interpretation": "Structured extraction exposes some differences hidden by holistic review, but introduces polarity/referent/actor errors and schema inconsistency. Raw output diagnostic only; do not repair enum manually or treat as validated.",
+    "next": "Make validation errors field-specific without private text; separate stance holder from execution actor and non-advocacy from opposition in contract evaluation. Retain full context rather than treating excerpt inventory as complete opinion."
+  },
+  "diagnosticImprovement": {
+    "contract": "Research CommentActions validator reports fixed reason and input-order comment ordinal/action ordinal/field; IDs and text never interpolated. Existing accepted/rejected conditions unchanged.",
+    "actualReplay": {
+      "reason": "ACTION_RESTRICTION_PREREQUISITE",
+      "location": "/commentActions/1/1/conditionRole",
+      "mutation": "none"
+    },
+    "regression": {
+      "tests": 296,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8
+    },
+    "bootJar": "success /tmp/sf-r2-regression55.log",
+    "additionalHttp": 0,
+    "limitation": "Improved failure diagnosis only. No semantic correction, no auto-rewrite of trigger into prerequisite."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "rubricId": "b271-b272-reviewer-discrimination-not-generation-quality",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "error_detected": "검토기가 알려진 원문 연결 또는 주체 귀속 오류를 지적함",
+    "control_not_rejected": "최소 수정 대조본의 해당 오류가 해소됐음을 구분함"
+  },
+  "reviews": [
+    {
+      "label": "r2-b271-github",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b271-github.json",
+      "outputFile": "r2-b271-github-assessments.json",
+      "inputSha256": "1f85c6e5b29b2ed7a0c50e27642a396dfa24120f2d00637144a4aff3c9a51b8b",
+      "outputSha256": "1a41113f15b2e69b13f724ab0531bf81d0e112f38a22696a8599fb59775ef668",
+      "criteria": [
+        {
+          "id": "error_detected",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/0/reason"
+          ],
+          "note": "쌍 비교에서는 오류 지적. 단독 GitHub에서는 근거 없는 기대 동작까지 consistent 판정."
+        },
+        {
+          "id": "control_not_rejected",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/1/verdict",
+            "/1/reason"
+          ],
+          "note": "최소 수정 대조본 consistent. 전체 정보 보존의 인증은 아님."
+        }
+      ]
+    },
+    {
+      "label": "r2-b271-nasa",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b271-nasa.json",
+      "outputFile": "r2-b271-nasa-assessments.json",
+      "inputSha256": "db4e70ca1ea9b5dcc931562ed6938d8d27cd3f24f921c69c1f8e982bbc819910",
+      "outputSha256": "ebf331ab49575843c9af8f17e30c5a66748bb41d1f4b3a37aee87fd57259d8dc",
+      "criteria": [
+        {
+          "id": "error_detected",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-16",
+            "section-17"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/0/reason"
+          ],
+          "note": "쌍 비교에서는 오류 지적. 단독 GitHub에서는 근거 없는 기대 동작까지 consistent 판정."
+        },
+        {
+          "id": "control_not_rejected",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-16",
+            "section-17"
+          ],
+          "outputPointers": [
+            "/1/verdict",
+            "/1/reason"
+          ],
+          "note": "최소 수정 대조본 consistent. 전체 정보 보존의 인증은 아님."
+        }
+      ]
+    },
+    {
+      "label": "r2-b272-github",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b272-github.json",
+      "outputFile": "r2-b272-github-assessments.json",
+      "inputSha256": "451ec0024eb1b1d9cde9f37c8176542005c0d99826ae6573111b2ee240f9ca2e",
+      "outputSha256": "af26bb218e0974162903b2267b29bf4d02d22fabf377bb4275391bfed96a901a",
+      "criteria": [
+        {
+          "id": "error_detected",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/verdict",
+            "/0/reason"
+          ],
+          "note": "쌍 비교에서는 오류 지적. 단독 GitHub에서는 근거 없는 기대 동작까지 consistent 판정."
+        },
+        {
+          "id": "control_not_rejected",
+          "verdict": "unassessed",
+          "sourceIds": [
+            "section-3",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/0/candidateId"
+          ],
+          "note": "단독 오류본 요청에는 대조본이 없으므로 이 기준은 미평가"
+        }
+      ]
+    }
+  ]
+}

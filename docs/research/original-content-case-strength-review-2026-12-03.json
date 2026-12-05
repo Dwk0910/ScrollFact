@@ -1,0 +1,31 @@
+{
+  "scope": "B99 known meeting/policy regressions; B100 new synthetic equipment holdout with criteria fixed before generation",
+  "B99": {
+    "improvements": [
+      "meeting alternatives and support-suspension grouped without repeated condition positions",
+      "policy comment6 distinct MUST/SHOULD/MAY cases restored",
+      "policy comment25 default runtime warning preference and unsafe exception restored"
+    ],
+    "remaining": [
+      "comment6 SHOULD NOT rendered stronger as should not apply without recommendation nuance",
+      "comment25 best-effort runtime warning incorrectly named compiler warning",
+      "comment9 agreement with earlier exception/private API proposals omitted"
+    ]
+  },
+  "B100": {
+    "preserved": [
+      "training required/recommended/unnecessary cases",
+      "broken-label all-types restriction",
+      "telephone and text alternatives and text-not-confirmation",
+      "deposit undecided, no invented reasons"
+    ],
+    "failures": [
+      "online preferred strengthened to online required",
+      "one application policy and exceptions split into multiple targets",
+      "necessary-not-sufficient clarification split into own assessment, risk of inflated opinion counts"
+    ]
+  },
+  "decision": "Do not promote. Explicit case enumeration improves selected omissions but does not reliably preserve target identity, modal strength or grouping. Need represent individual clauses without counting each as independent opinion. Compare against prior clause experiments before another schema change.",
+  "stage": "Original-content only; no external verification",
+  "validation": "Research runner terminal success,3 tasks/3HTTP structurally validated; no Java changes this batch. Most recent full regression B98 251 total/243passed/8skipped/0 failures,bootJar success."
+}

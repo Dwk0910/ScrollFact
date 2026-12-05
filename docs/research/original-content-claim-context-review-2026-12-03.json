@@ -1,0 +1,30 @@
+{
+  "scope": "Generic claim-to-qualification instruction; exclude question-answer navigation, preserve empty outputs. Existing whole-passage references and full source.",
+  "cases": [
+    "NPS165blocks with explicit regions",
+    "Firefox26blocks without explicit regions"
+  ],
+  "predeclaredReview": [
+    "NPS112→113 earlier entry and112→114 campground access, alternative applicable source pairs accepted",
+    "NPS general reservation rules→substitutes, preserve subject and named scope",
+    "No question/heading-only left endpoints or reversed evidence direction",
+    "Firefox local translation→download prerequisite/offline scope; never extend translation privacy to optional search",
+    "Do not treat larger relation count as success"
+  ],
+  "limits": [
+    "Previously examined materials, not held-out generalization test",
+    "Single model/sample each; prompt effect not causally established"
+  ],
+  "observed": {
+    "batch": "B224",
+    "tasks": 2,
+    "httpCalls": 2,
+    "structuralValidation": "both passed",
+    "relations": {
+      "NPS": 0,
+      "Firefox": 0
+    },
+    "semanticReview": "Both outputs are empty. No unsupported links were emitted, but expected useful qualification links were not recovered. This is not semantic success or evidence that no such relationships exist.",
+    "decision": "Research only; not adopted in production. Stronger exclusion instructions alone did not solve retrieval."
+  }
+}

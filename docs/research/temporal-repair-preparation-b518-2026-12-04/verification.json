@@ -1,0 +1,19 @@
+{
+  "tests": 467,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 10,
+  "apiCalls": 0,
+  "executed": false,
+  "automaticHints": 2,
+  "manualEventOrderHints": 1,
+  "productionAdopted": false,
+  "limits": "사건 순서는 수동 검토 후보. 전체 자동 검출 성능 아님. 제목/인과/거래항목 누락은 이 실험 수정 범위 밖.",
+  "nextChecks": [
+    "날짜 추가 제거와 집계 범위 보존",
+    "6월23일 사건 관계 복원",
+    "수정 구간 외 문자열·제목·원문참조 불변",
+    "기존 나머지16기준 회귀",
+    "생성 비용과 수정 비용 합산"
+  ]
+}

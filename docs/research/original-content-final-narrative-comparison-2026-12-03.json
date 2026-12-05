@@ -1,0 +1,50 @@
+{
+  "scope": "Complete explanation of three original discussion comments, source-only vs unverified intermediate inventory; same model/project/prompt. Single outputs not causal proof.",
+  "checks": [
+    "Question: runtime required vs compiler sufficient",
+    "3.3 documented/3.7 compiler history, 3.10 vs two more releases question",
+    "Optional runtime opinion, safe immediate removal OR one-release warning",
+    "Compiler sufficient; agreement if compiler raised",
+    "When compiler unavailable, opposition to skipping, no double negation",
+    "Best effort not strict requirement",
+    "Warning executes arbitrary code, compatibility/segfault concerns and C-vs-Python difficulty",
+    "Macro unavailable -> strongly preferred runtime; unsafe -> documentation/comment allowed",
+    "Correct author and quotation attribution",
+    "No external verification or invented conclusions"
+  ],
+  "decisionRule": "Compare complete prose, not only source-ID coverage. Reject intermediate if it introduces reversals/omissions even with valid structure.",
+  "harness": "First attempt failed before API: narrative contract excludes comment-* IDs. Exported same discussion as body passages discussion-* with all references remapped consistently. Text/order unchanged. This tests narrative rendering of a discussion, not production comment pipeline.",
+  "results": {
+    "execution": "B189 source provider_failed after 2 HTTP; guided validated after 1. B190 source retry validated after 1. Three tasks/four HTTP. Terminal Gradle logs checked.",
+    "sourceOnly": {
+      "preserved": [
+        "3.3/3.7 history and 3.10 question",
+        "Compiler unavailable -> opposition to skipping runtime",
+        "Warning execution can cause compatibility/segfault issues"
+      ],
+      "failures": [
+        "Two more releases reduced to vague more releases",
+        "Safe immediate removal / one-release alternative missing",
+        "Compiler warning enough for deprecation translated as sufficient reason to retire API",
+        "Best-effort counterqualification recast as agreeing with other speaker through that principle",
+        "Macro unavailable conflated causally with warning unsafe; strongly preferred runtime omitted",
+        "C-versus-Python difficulty and behavior-vs-API example omitted"
+      ]
+    },
+    "guided": {
+      "preserved": [
+        "Two-release question",
+        "Safe immediate removal / one-release alternative",
+        "Opposition to skipping not inverted despite flawed intermediate",
+        "Best effort not strict requirement and safety reason"
+      ],
+      "failures": [
+        "3.3/3.7 history absent",
+        "Macro unavailable treated as instance of unsafe warning; strongly preferred runtime omitted",
+        "C-versus-Python difficulty and behavior-vs-API example omitted"
+      ]
+    },
+    "assessment": "Neither complete explanation passes. Different omissions, shared false causal fusion. Guidance benefit not established; no production adoption. One sample per condition, source retry later; manual semantic review only."
+  },
+  "next": "Prioritize final explanation preserving separate causal/conditional chains: inability to issue compiler warning -> preference for runtime; safety risk -> permission for documentation. Do not solve by marking every source ID covered or by supplying expected answer in prompt. Evaluate a general instruction to keep separately grounded conditions/reasons and source-only clause coverage on held-out nontechnical text as well as this reused discussion."
+}

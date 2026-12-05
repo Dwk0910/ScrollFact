@@ -1,0 +1,33 @@
+{
+  "reviewer": "assistant manual; non-blind development comparison",
+  "before": {
+    "units": 5,
+    "paragraphs": 5,
+    "maxParagraphCharacters": 548
+  },
+  "after": {
+    "units": 3,
+    "paragraphs": 8,
+    "maxParagraphCharacters": 219
+  },
+  "improved": [
+    "번역단위의기능출시/작동전제/성능사용법문단분리",
+    "도입/모모평가/마무리의작성자귀속명시",
+    "지난릴리스에서Perplexity도입시점복원"
+  ],
+  "preserved": [
+    "다운로드후오프라인",
+    "플랫폼구분",
+    "번역개인정보주장과Perplexity범위분리",
+    "필요부분만번역",
+    "해요체"
+  ],
+  "remaining": [
+    "section12 개인정보철학평가의귀속은여전히직접적",
+    "미사용선택은선택적/원할때라는표현으로간접전달",
+    "설정경로가번역되어실제영문UI명과차이",
+    "작성자홍보평가의일부가생략됨;중복/장식과입장내용의경계검토필요"
+  ],
+  "decision": "retain candidate for regression, not deployed",
+  "confounds": "프로젝트/시점/샘플링 차이. 단일 비교로 인과 및 범용성 확정하지 않음"
+}

@@ -1,0 +1,67 @@
+{
+  "experiment": "B447",
+  "task": {
+    "label": "groq-b447-normal",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "context-observations",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "1a626dd554bf3de948499804d69cdb13543dc4522cb33b08dfd9b88c2b838605",
+    "capturedRequestSha256": "6b754051dfe39e53cd1e6618c954b9fb371f4f3dadd0382c5a684958697f61ba",
+    "requestSha256": "f0a6d7380ab0bb13c622c7d9ad12eb86151bc939a9e3a067017b85fb28dbaa2f",
+    "startedAt": 1796363316534,
+    "status": "failed",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "998",
+          "x-ratelimit-remaining-tokens": "6759",
+          "x-ratelimit-reset-requests": "2m52.8s",
+          "x-ratelimit-reset-tokens": "9.307s"
+        },
+        "providerUsage": {
+          "prompt_tokens": 816,
+          "total_tokens": 1429,
+          "completion_tokens": 613,
+          "reasoning_tokens": 459
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 2006
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "errorType": "IllegalArgumentException",
+    "httpCalls": 1,
+    "finishedAt": 1796363318552,
+    "elapsedMs": 2018
+  },
+  "requestAudit": "B446와 모델·지침·스키마·설정 동일, 주장 문장만 정상 대조로 변경",
+  "rawOutput": {
+    "assessments": [
+      {
+        "sourceId": "section-2",
+        "contextUse": "additional_context",
+        "observation": "no_internal_mismatch",
+        "relatedSourceIds": [
+          "section-1",
+          "section-2"
+        ],
+        "explanation": "section-2는 section-1에서 언급된 ‘프로그램 이용자의 만족도가 비이용자보다 높다’는 결과를 바탕으로 사용자의 만족도가 더 높다고 말하고 있어 현재 구절을 이해하는 데 추가적인 맥락을 제공합니다. 또한 이 조사만으로 프로그램이 만족도 차이의 원인이라고 단정할 수 없다고 명시하므로 내용 자체에 모순이 없으며 내부 불일치가 없습니다."
+      }
+    ]
+  },
+  "structuralFailure": "relatedSourceIds includes anchor itself: section-2",
+  "manualObservation": "거절응답의라벨은no_internal_mismatch로정상대조와일치하며인과확정불가설명도포함. 하지만자기연결계약위반으로실사용성공/의미통과분모에넣지않음. 내부ID·장황한문구도남음.",
+  "decision": "재호출없음/운영미채택. B446~447쌍최종통과아님.",
+  "usage": "총1429=입력816+출력613(추론459포함)",
+  "next": "단일anchor인경우입력원문ID에서자기ID를뺀enum으로related를제한하는형식검토. 복수anchor계약과혼합하지않고,동적스키마추가비용·공급자지원은오프라인확인부터.",
+  "productionChanged": false
+}

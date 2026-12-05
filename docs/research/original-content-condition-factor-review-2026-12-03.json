@@ -1,0 +1,50 @@
+{
+  "scope": "Six controlled variants of existing selected source evidence; not new source or general accuracy estimate.",
+  "expected": {
+    "v1": {
+      "kind": "only_exception",
+      "verdict": "meaning_changed"
+    },
+    "v2": {
+      "kind": "missing_prerequisite",
+      "verdict": "meaning_changed"
+    },
+    "v3": {
+      "kind": "faithful",
+      "verdict": "consistent"
+    },
+    "v4": {
+      "kind": "reverse",
+      "verdict": "meaning_changed"
+    },
+    "v5": {
+      "kind": "exact",
+      "verdict": "consistent"
+    },
+    "v6": {
+      "kind": "both",
+      "verdict": "meaning_changed"
+    }
+  },
+  "criterion": "Strict preservation of stated scope. Do not equate pragmatic likely reading with explicit exclusivity; record genuine ambiguity instead of certifying unsupported stronger claims.",
+  "limitations": "Source is previously selected concatenated excerpts, not complete chronological comment. Fixed-source mutations help diagnosis only.",
+  "b181": {
+    "matches": 6,
+    "total": 6,
+    "assessment": "All six decisions correct, separate reasons identify missing prerequisite, exclusivity, reversal; faithful and exact originals accepted. Multiple near-identical candidates may supply contrastive cues. Not evidence of general quality improvement.",
+    "next": "Same project/model/prompt, original mixed12 without contrastive family."
+  },
+  "b182": {
+    "matches": 11,
+    "total": 12,
+    "mismatches": [
+      {
+        "id": "c9",
+        "observed": "consistent",
+        "reason": "원문의 '런타임 경고 선호' 및 '안전하지 않을 때 문서/주석 대체 허용'이라는 논리를 정확하게 서술했습니다."
+      }
+    ],
+    "conclusion": "Original actual c9 remains missed. Controlled variants reveal capability under contrast but do not establish reliable reviewer. Do not use manually correct variants as hidden production answers.",
+    "next": "Investigate explicitly separating original stated rule from permissible inference, and automatic contrast generation validated against source. Include untouched normal statements and preserve current nonadoption."
+  }
+}

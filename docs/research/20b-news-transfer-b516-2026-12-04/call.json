@@ -1,0 +1,42 @@
+{
+  "label": "groq-b516-20b-news-transfer",
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "contract": "narrative-worked-example",
+  "reasoningEffort": "medium",
+  "semanticQuality": "not_scored",
+  "caseSha256": "28d16932c3a3ee691c843f9431679ce04060a6f94ad59547bd701214d9faf460",
+  "capturedRequestSha256": "9dd51eefff279cd802d699165553f20ddc64bab609bdac45aeaa2ae242cb2125",
+  "requestSha256": "0fb789d6b0fa51b2f49f3987feb81a063747294f49f96d13bf098dd9f6d93b27",
+  "startedAt": 1796377581694,
+  "status": "structurally_validated",
+  "reasoningFormat": "provider_default",
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "http": 200,
+      "rateHeaders": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "258",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "58.065s"
+      },
+      "providerUsage": {
+        "prompt_tokens": 5403,
+        "completion_tokens": 3474,
+        "total_tokens": 8877,
+        "reasoning_tokens": 2509
+      },
+      "classification": "HTTP_200",
+      "elapsedMs": 6400
+    }
+  ],
+  "resolvedModel": "openai/gpt-oss-20b",
+  "httpCalls": 1,
+  "finishedAt": 1796377588126,
+  "elapsedMs": 6432
+}

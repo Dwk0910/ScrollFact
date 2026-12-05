@@ -1,0 +1,89 @@
+{
+  "scope": "Same full165-block source,29explicit controlled regions,prompt,contract,thinking HIGH,credential and timing budgets; model differs. Sequential one task/model; not randomized or statistically powered.",
+  "models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "checks": [
+    "Important reservation substitutes including camping/backpacking/horseback",
+    "Earlier entry and campground-specific access conditions",
+    "Correct guard direction from incomplete claim to qualification",
+    "No conflating different named campground scopes as contradiction",
+    "No invented universal walking rule",
+    "Duplicate/redundant timing-only links distinguished from useful exceptions"
+  ],
+  "metrics": "Automatic per-attempt tokens/timing and task structural outcome; semantic notes manually reviewed, not synthesized as success rate.",
+  "status": "completed; semantic comparison unavailable for failed model",
+  "sameRecordedConditions": true,
+  "results": [
+    {
+      "label": "r2-b223-matched-a",
+      "model": "gemini-3.1-flash-lite",
+      "status": "failed",
+      "httpCalls": 2,
+      "elapsedMs": 4351,
+      "caseSha256": "0b29559957d91294313a8b461e4bc8b7c0122c48b8cce03204831b5dc16d03a2",
+      "promptSha256": "45ab806d6cc2f886a424a7646b98a167f95baacd1cf2a847ac64fc90662150da",
+      "contract": "reading-relations",
+      "thinkingLevel": "HIGH",
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 165,
+      "sourceCharacters": 33015,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 1871,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.1-flash-lite",
+          "http": 503,
+          "classification": "provider_failed",
+          "elapsedMs": 1433,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "r2-b223-matched-b",
+      "model": "gemini-3.5-flash-lite",
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "elapsedMs": 13159,
+      "caseSha256": "0b29559957d91294313a8b461e4bc8b7c0122c48b8cce03204831b5dc16d03a2",
+      "promptSha256": "45ab806d6cc2f886a424a7646b98a167f95baacd1cf2a847ac64fc90662150da",
+      "contract": "reading-relations",
+      "thinkingLevel": "HIGH",
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 165,
+      "sourceCharacters": 33015,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 13086,
+          "inputTokens": 11084,
+          "outputTokens": 215,
+          "thinkingTokens": 3854
+        }
+      ]
+    }
+  ],
+  "semanticReview": {
+    "gemini-3.1-flash-lite": "503 on both attempts; no semantic output. Do not assign semantic score zero.",
+    "gemini-3.5-flash-lite": "7 relations. Five are direct FAQ questions→answers (111/112,121/122,130/131,162/163,164/165), two are repeated timing rules (10/11,15/59). Correct source association is not cross-passage missing-context detection. General entry rule→permit substitutes and campground-specific scope still absent."
+  },
+  "decision": "No model quality winner; availability observation only. Output variation vs B222 also prevents treating one relation list as stable. Next relation evaluation must distinguish FAQ navigation from substantive scope/condition relationships."
+}

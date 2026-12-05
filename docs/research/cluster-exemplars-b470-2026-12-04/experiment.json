@@ -1,0 +1,16 @@
+{
+  "experiment": "B470",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "manualExamples": 2,
+  "comments": 9,
+  "contrastiveExplanations": 6,
+  "added": "Complete grouping outputs, conditional alternatives, same-stance merge positive control, exact-source evidence for each wrong answer, explicit judgment guide",
+  "limitations": [
+    "Manual synthetic teaching material, not measured model quality",
+    "The same author wrote source and answer; not independent evaluation",
+    "Single-group-per-comment contract cannot fully represent unrelated multiple positions",
+    "B469 effect is a partial observation with historical/order confounders, not proven causal improvement"
+  ],
+  "next": "Review held-out applicability and prompt size offline. For the next limited experiment preserve current normalized request ordering and compare against B469; avoid changing first readings or treating structural pass as semantic success."
+}

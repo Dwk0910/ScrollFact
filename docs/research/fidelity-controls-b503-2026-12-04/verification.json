@@ -1,0 +1,17 @@
+{
+  "assessmentIdsExact": true,
+  "controls": 8,
+  "correctLabels": 7,
+  "falseAcceptance": 1,
+  "falseAlarm": 0,
+  "deferred": 0,
+  "httpCalls": 1,
+  "latencyMs": 6499,
+  "promptTokens": 1632,
+  "completionTokens": 2390,
+  "reasoningIncluded": 1495,
+  "totalTokens": 4022,
+  "pythonTestsPassed": 90,
+  "productionAdopted": false,
+  "nextPlanExecuted": false
+}

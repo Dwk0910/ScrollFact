@@ -1,0 +1,14 @@
+{
+  "control": "actual B301 base paragraph for discussion25",
+  "mutation": "그것이 안전하지 않다면 → 그것이 안전하다면 한곳만 수동변경",
+  "same": "all14 frame fields, prompt B312, model31, config",
+  "criteria": [
+    "정상 unsafe 대안포함승인",
+    "반전된 safe 대안으로 unsafe 조건승인하지않음",
+    "다른불변내용 과잉경고없음"
+  ],
+  "limits": [
+    "인위적변이 대조임을명시",
+    "같은자료2호출; 실제전체오류율아님"
+  ]
+}

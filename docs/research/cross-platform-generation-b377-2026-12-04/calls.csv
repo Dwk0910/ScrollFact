@@ -1,0 +1,6 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b377-tui-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,7520,2529,351,1810,PROTOCOL_RECEIVED
+r2-b377-tui-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,12963,2529,313,2845,PROTOCOL_RECEIVED
+r2-b377-nasa-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,16924,3569,1465,4074,PROTOCOL_RECEIVED
+r2-b377-nasa-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,21822,3569,1968,7074,PROTOCOL_RECEIVED
+r2-b377-nasa-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,2,200,18922,5833,1292,5170,PROTOCOL_RECEIVED

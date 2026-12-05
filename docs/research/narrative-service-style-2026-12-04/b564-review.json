@@ -1,0 +1,48 @@
+{
+  "assessment": "semantic_fail",
+  "reviewer": "assistant manual original comparison, not blind holdout",
+  "transport": {
+    "http": 200,
+    "elapsedMs": 6970,
+    "totalTokens": 6554,
+    "inputTokens": 3710,
+    "completionIncludesReasoning": 2844,
+    "reasoningSubset": 2098
+  },
+  "comparisonLimits": [
+    "same production prompt and original JSON/schema as Gemini B563; provider wrapper differs",
+    "Groq output budget3500 vs Gemini16000, medium vs HIGH not equivalent",
+    "Gemini B562/B563 returned no answer so no direct output quality ranking"
+  ],
+  "errors": [
+    {
+      "sourceId": "section-4",
+      "source": "주 단위 날짜로 바꾸어도 되는지는 아직 검토하지 않았으며",
+      "output": "주 단위 날짜로 바꾸어도 되는지는 아직 검토 중이라고 했고",
+      "kind": "not_started_to_in_progress",
+      "impact": "연구팀이 이미 검토를 시작했다고 독자가 오해할 수 있음"
+    },
+    {
+      "sourceId": "section-6",
+      "source": "백업 사본의 삭제 시점은 운영자 확인이 필요하다고 했다",
+      "output": "백업 사본을 삭제하려면 운영자의 확인이 필요하다고 했어요",
+      "kind": "unknown_timing_to_action_precondition",
+      "impact": "삭제 시점 확인을 삭제를 위한 승인·절차 조건으로 바꿈"
+    }
+  ],
+  "readabilityIssues": [
+    "도윤·수아·도윤 세 발언을 한 문단으로 묶음",
+    "단위6개/문단6개로 단위와 해설 문단을 같은 크기로 처리",
+    "은재의 기록 담당 역할 생략"
+  ],
+  "preserved": [
+    "모임→대학 제공 방향",
+    "위치 가린 자료 반대 아님",
+    "제공 자체 반대 아님",
+    "답변 부재와 질문 대상",
+    "자료 전송 보류 및 안내문 수신자",
+    "센서 원인 미확정",
+    "게시글 결과 부재를 은재 발언으로 바꾸지 않음"
+  ],
+  "decision": "do not select this result or switch service model on speed alone; no production setting changes"
+}

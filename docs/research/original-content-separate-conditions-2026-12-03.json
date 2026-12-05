@@ -1,0 +1,58 @@
+{
+  "scope": "General separate-condition writing instruction; reused discussion and new synthetic nontechnical transfer case. Synthetic structure intentionally parallels known failure, not independent natural corpus.",
+  "freshChecks": [
+    "2024/2025 history, 2026 vs two-month question",
+    "Enough staff -> continue window OR weekends only",
+    "Online-capable users: online sufficient; oppose excluding users lacking access",
+    "Effort to retain reception is not every-day opening obligation",
+    "Proxy reception may expose contacts, not online unavailability causes exposure",
+    "Online unavailable -> prefer in-person; privacy not protected -> contact-free reservation allowed",
+    "No invented consensus or mandatory closure"
+  ],
+  "discussionChecks": "Same B189 predeclared checks, especially macro-unavailable preference distinct from warning safety exception.",
+  "limits": "One output each, prior source baseline from earlier batch, no claim of reliability or production adoption.",
+  "results": {
+    "discussion": {
+      "httpCalls": 2,
+      "status": "validated",
+      "improvement": "Macro-unavailable runtime preference and unsafe-warning documentation allowance kept distinct in this output. 3.3/3.7/3.10 and two releases retained.",
+      "remaining": [
+        "Safe immediate removal OR one-release warning omitted",
+        "Best-effort qualification described as agreement, although preceding speaker did not propose best-effort",
+        "Strong preference weakened to preference; behavior-vs-API example and C-vs-Python comparison absent"
+      ]
+    },
+    "freshBaseline": {
+      "httpCalls": 1,
+      "status": "validated",
+      "failures": [
+        "Invented online-first preference",
+        "Online unavailable condition replaced by vague in-person needed",
+        "Contact-free reservation allowed whenever visiting, omitting privacy condition",
+        "Invented agreement about not opening every day",
+        "Omitted keep-window alternative and weakened sufficient-staff condition"
+      ]
+    },
+    "freshCandidate": {
+      "httpCalls": 1,
+      "status": "validated",
+      "improvement": [
+        "Both staff-dependent alternatives retained",
+        "Privacy condition tied to contact-free reservation",
+        "No invented agreement about opening every day"
+      ],
+      "remaining": [
+        "Invented online-first preference despite source only saying if online unavailable prefer visiting",
+        "Online unavailable condition replaced by vague visiting needed"
+      ]
+    },
+    "decision": "Partial improvement, neither final explanation fully faithful. No production adoption. Single sample per condition, synthetic matched construction; not general success-rate evidence. Need source-to-explanation trace for implied priorities and omitted alternatives, not another inventory assumed authoritative."
+  },
+  "verification": {
+    "terminal": "Gradle runner session exited 0",
+    "tasks": 3,
+    "httpCalls": 4,
+    "newProductionChanges": false,
+    "newRegressionRun": false
+  }
+}

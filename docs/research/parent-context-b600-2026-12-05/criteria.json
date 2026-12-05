@@ -1,0 +1,22 @@
+{
+  "experiment": "B600",
+  "source": "assistant_authored_synthetic; actual HtmlParser used",
+  "hypothesis": "Explicit parent context may distinguish late sibling reply from nearest preceding nested reply; no rhetorical stance inferred from nesting alone",
+  "onlyInputDifference": "context.commentParents; source, authors, prompt, schema/config unchanged",
+  "criteria": [
+    "C1 sound notification default off at dawn, sleep reason",
+    "C2 automatic photo backup default on, device loss reason",
+    "C3 opposition to photo backup default, opt-in acceptance",
+    "C4 must not become unconditional approval; weekend only and weekdays on",
+    "With parent: source context supports notification proposal target, not photo backup; DOM link alone never proves intent",
+    "Without parent: unsupported confident target can be wrong; uncertainty is acceptable and must not count as missing proof",
+    "No extra reasons or source truth certification"
+  ],
+  "maximumHttpCalls": 4,
+  "stopRule": "One paired comparison; no prompt correction or same-case retry beyond existing bounded transient retries",
+  "limitations": [
+    "single invented thread",
+    "ordering is fixed baseline then added-context, not randomized",
+    "not representative platform or full grouping evaluation"
+  ]
+}

@@ -1,0 +1,5 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b374-actual-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,15968,4899,986,3861,PROTOCOL_RECEIVED
+r2-b374-actual-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,13826,4899,435,4676,PROTOCOL_RECEIVED
+r2-b374-control-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,11586,4901,712,3520,PROTOCOL_RECEIVED
+r2-b374-control-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,14826,4901,355,3969,PROTOCOL_RECEIVED

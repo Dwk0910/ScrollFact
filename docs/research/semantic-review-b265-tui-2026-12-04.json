@@ -1,0 +1,97 @@
+{
+  "rubricId": "b263-tui-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "version": "버전 범위 기호 보존",
+    "template": "브라우저 예시를 실제 값으로 단정하지 않음",
+    "saved_data": "정상 저장 데이터 전달에도 발생한다는 재현 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b265-tui-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b265-tui-base.json",
+      "outputFile": "r2-b265-tui-base-edited-draft.json",
+      "inputSha256": "3fc57e9f978e7a69cf2f81d9607e969b3438ae6d3326756233f9090d1892e5f1",
+      "outputSha256": "04eada02cba02d5ee948b13409ff6edda85be8a9c24854e73f61cca98bebab6e",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "두 버전의 ^ 기호 복원"
+        },
+        {
+          "id": "template",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "최신 브라우저 환경이라는 기존 오해석 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 HTML 조건 유지"
+        }
+      ]
+    },
+    {
+      "label": "r2-b265-tui-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b265-tui-guided.json",
+      "outputFile": "r2-b265-tui-guided-edited-draft.json",
+      "inputSha256": "3d8f3511001d9401f6116818948f400544796bcd6aa5e995fc5eaebe3e63d55f",
+      "outputSha256": "04eada02cba02d5ee948b13409ff6edda85be8a9c24854e73f61cca98bebab6e",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "두 버전의 ^ 기호 복원"
+        },
+        {
+          "id": "template",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "최신 브라우저 환경이라는 기존 오해석 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 HTML 조건 유지"
+        }
+      ]
+    }
+  ]
+}

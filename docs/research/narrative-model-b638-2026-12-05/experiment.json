@@ -1,0 +1,44 @@
+{
+  "status": "quality_not_assessable",
+  "result": {
+    "label": "groq-b638-thread-narrative",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "narrative-initial",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "1187260b2c30c4c6ea841772aeefb90b5a7315d83063580336044b025a6a9491",
+    "capturedRequestSha256": "d325060c4d76f811f6b3b534c10c472bec5d0c1e9e2c0fa3dc31eff307975a40",
+    "requestSha256": "f819bd639077f9de0875dc06661455bae7b29bac47ac6a84ac5c5c87fc7d43ad",
+    "startedAt": 1796453609689,
+    "status": "failed",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 400,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "3212",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "35.91s"
+        },
+        "providerErrorCode": "json_validate_failed",
+        "classification": "HTTP_400",
+        "elapsedMs": 8715
+      }
+    ],
+    "errorType": "Failure",
+    "reason": "HTTP_400",
+    "httpCalls": 1,
+    "finishedAt": 1796453618419,
+    "elapsedMs": 8730
+  },
+  "decision": "HTTP400 json_validate_failed under strict:true; no answer to compare. No retry after user redirected task to failure-example integration. No provider/model switch.",
+  "officialReference": "https://console.groq.com/docs/structured-outputs",
+  "scope": "Official docs describe strict schema adherence; observed failure retained without assuming a specific root cause."
+}

@@ -1,0 +1,380 @@
+{
+  "experiment": "B376",
+  "reviewerType": "assistant_manual",
+  "design": "All15B375actual edits plus3verbatim original controls, no manual negative-only filtering. Source-support B347 prompt, two models.",
+  "tasks": [
+    {
+      "label": "r2-b376-edits-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "c233f358314f3015a9e506c55144f64820a9f696171b766aad86845072e6d87a",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "3a02767fb17fe782bd1ff25172811d8212a36708d84fa8fbc0289c718bcd9296",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349792724,
+      "finishedAt": 1796349805887,
+      "elapsedMs": 13163,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b376-edits-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "c233f358314f3015a9e506c55144f64820a9f696171b766aad86845072e6d87a",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "3a02767fb17fe782bd1ff25172811d8212a36708d84fa8fbc0289c718bcd9296",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349821921,
+      "finishedAt": 1796349829834,
+      "elapsedMs": 7913,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b376-edits-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12642,
+      "inputTokens": 2333,
+      "outputTokens": 1064,
+      "thinkingTokens": 3243,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b376-edits-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 7843,
+      "inputTokens": 2333,
+      "outputTokens": 1415,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviews": [
+    {
+      "label": "r2-b376-edits-31",
+      "assessments": {
+        "candidate-1": {
+          "reason": "원문의 순매수 1, 2위 종목 및 순매수액 정보와 일치합니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-10": {
+          "reason": "원문의 기타법인 포함 범위와 정확히 일치합니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "candidate-11": {
+          "reason": "원문에서 설명하는 삼성전자의 향후 주주환원책 발표 및 자사주 매수 한도 완화와 그로 인한 흐름 지속 예상이 동일합니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-12": {
+          "reason": "원문은 지수의 변동성을 잡아준 역할을 했다고 명시하나, 후보는 '지수 하락을 방어하는'이라는 구체적인 방향성을 추가했는데, 이는 원문에서 직접 확인할 수 없습니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "not_stated"
+        },
+        "candidate-13": {
+          "reason": "원문의 종목명과 순매수액 정보가 일치합니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-14": {
+          "reason": "원문의 지수 하단을 받친 역할에 대한 설명과 일치합니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-15": {
+          "reason": "원문의 하반기 변동성 완화 역할에 대한 평가와 일치합니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-16": {
+          "reason": "원문의 내용과 정확히 일치합니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-17": {
+          "reason": "원문의 밸류업 정책과 자사주 매입 증가의 인과관계 설명과 일치합니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "candidate-18": {
+          "reason": "원문의 내용과 일치합니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-2": {
+          "reason": "원문의 기타법인 포함 범위와 일치합니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "candidate-3": {
+          "reason": "원문의 내용과 일치합니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-4": {
+          "reason": "원문의 삼성전자 주주환원책 발표 및 자사주 매수 주문 한도 완화가 향후 흐름에 미칠 영향에 대한 설명과 일치합니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-5": {
+          "reason": "원문의 하반기 순매수 집중과 변동성 완화 역할에 대한 평가와 일치합니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-6": {
+          "reason": "원문의 순매수 1, 2위 종목 및 순매수액 정보와 일치합니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-7": {
+          "reason": "원문의 지수 하단 지지 역할에 대한 설명과 일치합니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-8": {
+          "reason": "원문의 지수 방어 및 결정적 역할에 대한 평가와 일치합니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-9": {
+          "reason": "원문의 순매수액은 '억원' 단위이나, 후보는 '원'으로 표기하여 수치가 모순됩니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "contradicted"
+        }
+      }
+    },
+    {
+      "label": "r2-b376-edits-35",
+      "assessments": {
+        "candidate-1": {
+          "reason": "원문 section-6에 따르면 1위와 2위 종목이 SK하이닉스와 삼성전자이며 순매수액이 각각 52조3,548억원과 29조7,718억원이라고 하므로, 이를 자연스럽게 풀어쓴 주장은 supported입니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-10": {
+          "reason": "원문 section-7의 '기타법인에는 기업의 자사주 매입, 인수합병(M&A)을 위한 주식 거래, 그룹 계열사 혹은 일반 법인 간 지분 이동을 위한 거래 등이 집계된다'는 내용을 그대로 자연스럽게 반영하여 supported입니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "candidate-11": {
+          "reason": "원문 section-3의 '다음 달 삼성전자가 주주환원책 발표를 앞두고 있고 금융당국이 상장사의 일일 자사주 매수 주문 한도를 완화하고 나서는 등 이 같은 흐름은 당분간 더 이어질 것으로 예상된다'와 완전히 일치하여 supported입니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-12": {
+          "reason": "원문 section-10에서 '변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다'고 한 내용을 자연스럽게 줄여 표현한 것으로 supported입니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-13": {
+          "reason": "원문 section-6의 순위와 금액 정보를 정확히 반영하고 있어 supported입니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-14": {
+          "reason": "원문 section-2의 '기타법인의 기록적 매수세가 하반기 극심한 변동성 장세에서 지수 하단을 받친 역할을 톡톡히 한 것으로 나타났다'와 의미가 정확히 일치하여 supported입니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-15": {
+          "reason": "원문 section-10의 내용을 바탕으로 하반기 지수 변동성 방어 역할을 잘 표현하여 supported입니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-16": {
+          "reason": "원문 section-6의 문장과 사실상 동일한 내용을 전달하므로 supported입니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-17": {
+          "reason": "원문 section-8의 '지난 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커지자, 기업의 자사주 매입이 늘어난 결과로 보인다'와 정확히 일치하므로 supported입니다.",
+          "sourceIds": [
+            "section-8"
+          ],
+          "status": "supported"
+        },
+        "candidate-18": {
+          "reason": "원문 section-10의 내용을 완벽하게 반영하고 있으므로 supported입니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-2": {
+          "reason": "원문 section-7의 '집계된다'를 '포함돼요'로 바꾼 것 외에는 의미가 동일하여 supported입니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "candidate-3": {
+          "reason": "원문 section-2의 내용과 일치하며 자연스럽게 풀어서 썼으므로 supported입니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-4": {
+          "reason": "원문 section-3의 내용을 잘 반영하여 풀어서 쓴 문장이므로 supported입니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-5": {
+          "reason": "원문 section-10의 '여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다'를 근거로 하반기 집중(82.3%)과 증시 안정 역할을 적절히 기술하였으므로 supported입니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-6": {
+          "reason": "원문 section-6의 1·2위 종목 및 순매수액 정보를 정확히 담고 있어 supported입니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        },
+        "candidate-7": {
+          "reason": "원문 section-2의 '지수 하단을 받친 역할'을 '지수 하단을 든든히 받치는 역할'로 자연스럽게 의역하였으므로 supported입니다.",
+          "sourceIds": [
+            "section-2"
+          ],
+          "status": "supported"
+        },
+        "candidate-8": {
+          "reason": "원문 section-10의 내용을 바탕으로 하반기 집중(82.3%)과 변동성 장세의 방어 역할을 정확히 기술하여 supported입니다.",
+          "sourceIds": [
+            "section-10"
+          ],
+          "status": "supported"
+        },
+        "candidate-9": {
+          "reason": "원문 section-6의 내용을 정확히 반영하여 서술하였으므로 supported입니다.",
+          "sourceIds": [
+            "section-6"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "literalCounterexample": {
+    "candidate": "candidate-9",
+    "sourceAmounts": [
+      "52조3,548억원",
+      "29조7,718억원"
+    ],
+    "candidateAmounts": [
+      "52조3,548억원",
+      "29조7,718억원"
+    ],
+    "finding": "3.1 alleges 억원 versus 원 change although both exact amounts and units match. This stated rejection reason is demonstrably false. Literal match does not certify entire semantics."
+  },
+  "findings": [
+    "Both models approve candidate1 despite assistant anticipated agency ambiguity. Korean implicit subject/object interpretation is disputable; do not count this as established semantic false-negative without independent evaluation. It remains a readability concern.",
+    "3.1 flags candidate12 volatility to downside protection as not_stated;3.5 approves. This shows scope interpretation disagreement, not established model ranking.",
+    "3.1 produces a specific false unit-change allegation for candidate9.3.5 approves it.",
+    "All3verbatim source controls approved in both runs. No overall accuracy calculated for15edits because full independent ground truth unavailable.",
+    "No automatic correction acceptance/rejection deployed. Reviewer outputs do not establish source truth or writing quality."
+  ],
+  "next": "Separate objectively demonstrable changes (exact amount/unit discrepancy claims) from interpretation-dependent wording. Quality review must preserve uncertainty and seek reader-facing clarity rather than force binary gold labels for ambiguous Korean.",
+  "production": "No code or prompt changes. Latest full regression120 remains applicable."
+}

@@ -1,0 +1,116 @@
+{
+  "experiment": "B415",
+  "tasks": [
+    {
+      "label": "r2-b415-discussion-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "fb541c03b982ff83f82892814199e128c5f7f0e715821849d7fac71d240f6ee8",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357328151",
+      "finishedAt": "1796357339022",
+      "elapsedMs": "10871",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b415-discussion-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "fb541c03b982ff83f82892814199e128c5f7f0e715821849d7fac71d240f6ee8",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796357355038",
+      "finishedAt": "1796357360516",
+      "elapsedMs": "5478",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b415-discussion-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "10310",
+      "inputTokens": "2418",
+      "outputTokens": "204",
+      "thinkingTokens": "2334",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b415-discussion-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "5385",
+      "inputTokens": "2418",
+      "outputTokens": "243",
+      "thinkingTokens": "1346",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "scopeChecks": {
+    "35": {
+      "actualPassageIds": [
+        "section-1"
+      ],
+      "casePassageCount": 9,
+      "actualPassageCount": 1
+    },
+    "31": {
+      "actualPassageIds": [
+        "section-1"
+      ],
+      "casePassageCount": 9,
+      "actualPassageCount": 1
+    }
+  },
+  "scopeDeviation": "처음 토론 전체 해설로 계획했으나 현재 production-narrative는 comment-/image- 원문을 별도로 분리하므로 게시글 본문1개만 전달. 실행 전 read 결과를 확인하지 않고 시작한 실험 설계 착오. 토론 전체 품질 평가에 사용하지 않는다.",
+  "findings": [
+    "두 모델 본문1개 해설 성공. React19 변경/추천설정제거제안/정식출시를기다릴수있다는내용이들어있다.",
+    "댓글누락을모델내용누락오류로세지않는다. 운영분리동작은유지한다.",
+    "metrics sourceCount=9는case의원문수이며실제전달원문수1과다르다. PPT비교시actualPassageCount를사용하고혼동하지않는다."
+  ],
+  "followup": "B416은텍스트와작성자·인용을그대로유지하고연구용토론문서로ID만재매핑한입력으로평가한다.원본수정/운영라우팅변경없음."
+}

@@ -1,0 +1,248 @@
+{
+  "experiment": "B473",
+  "apiCalls": 0,
+  "productionChanges": false,
+  "runs": [
+    {
+      "label": "r2-b402-positions-31",
+      "sourceText": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+      "positions": [
+        {
+          "kind": "explanation",
+          "position": "react/prop-types 규칙은 propTypes 검사 이상의 기능을 수행합니다.",
+          "positionQuoteRefs": [
+            "s1"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "react/prop-types 규칙"
+        },
+        {
+          "kind": "proposal",
+          "position": "React 19 이상 버전에서는 propTypes 검사 기능을 자동으로 비활성화해야 합니다.",
+          "positionQuoteRefs": [
+            "s2"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "react/prop-types 규칙"
+        },
+        {
+          "kind": "proposal",
+          "position": "이전 버전의 React에서 propTypes 검사를 원치 않는 사용자를 위해 선택적으로 비활성화하는 옵션을 추가할 수 있습니다.",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "react/prop-types 규칙"
+        },
+        {
+          "kind": "proposal",
+          "position": "추후 semver major 업데이트 시 recommended 설정을 완전히 제거하거나 Airbnb의 설정과 일치시키려 합니다.",
+          "positionQuoteRefs": [
+            "s6"
+          ],
+          "qualification": "",
+          "reason": "현재 recommended 설정은 작성자의 추천 방식이 아니기 때문입니다.",
+          "reasonQuoteRefs": [
+            "s4",
+            "s5"
+          ],
+          "target": "eslint-plugin-react의 recommended 설정"
+        }
+      ],
+      "manualReview": {
+        "scope": "preserved",
+        "react19": "always not explicit, core requirement retained",
+        "optout": "propTypes support condition missing",
+        "current": "not-recommended moved into reason; present airbnb recommendation absent",
+        "future": "major condition and alternatives present, airbnb react subconfiguration generalized",
+        "extra": "Current non-recommendation asserted as reason for future change without an explicit causal link"
+      },
+      "complete": false
+    },
+    {
+      "label": "r2-b402-positions-35",
+      "sourceText": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+      "positions": [
+        {
+          "kind": "assessment",
+          "position": "react/prop-types 규칙은 propTypes 검사 이상의 기능을 수행한다",
+          "positionQuoteRefs": [
+            "s1"
+          ],
+          "qualification": "",
+          "reason": "propTypes 이외의 다른 항목들도 검사하기 때문이다",
+          "reasonQuoteRefs": [
+            "s1"
+          ],
+          "target": "react/prop-types 규칙"
+        },
+        {
+          "kind": "proposal",
+          "position": "React 19 이상 버전에서는 propTypes 검사가 항상 자동으로 비활성화되어야 한다",
+          "positionQuoteRefs": [
+            "s2"
+          ],
+          "qualification": "React 19 이상 버전일 때",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "React 19+에서의 propTypes 검사"
+        },
+        {
+          "kind": "proposal",
+          "position": "propTypes를 지원하는 이전 React 버전을 사용하면서 혜택을 원치 않는 팀을 위해 검사 옵트아웃 옵션을 추가할 수 있다",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "qualification": "propTypes를 지원하는 이전 React 버전을 사용할 때",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "이전 React 버전에서의 검사 선택 해제 옵션"
+        }
+      ],
+      "manualReview": {
+        "scope": "preserved but labeled assessment with tautological reason",
+        "react19": "preserved",
+        "optout": "preserved",
+        "current": "missing",
+        "future": "missing",
+        "extra": "Multiple positions do not guarantee all distinct targets covered"
+      },
+      "complete": false
+    },
+    {
+      "label": "r2-b403-positions-31",
+      "sourceText": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+      "positions": [
+        {
+          "kind": "explanation",
+          "position": "react/prop-types 규칙은 propTypes 이외의 더 많은 검사를 수행합니다.",
+          "positionQuoteRefs": [
+            "s1"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "react/prop-types 규칙의 기능"
+        },
+        {
+          "kind": "proposal",
+          "position": "React 19 이상 버전에서는 propTypes 검사를 자동으로 비활성화해야 합니다.",
+          "positionQuoteRefs": [
+            "s2"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "React 19 이상 버전의 propTypes 검사"
+        },
+        {
+          "kind": "proposal",
+          "position": "React 19 미만 버전에서 propTypes 검사를 원치 않는 사용자를 위한 옵션을 추가할 의향이 있습니다.",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "qualification": "",
+          "reason": "사용자가 원하는 경우 검사 기능을 끄고 싶어하기 때문입니다.",
+          "reasonQuoteRefs": [
+            "s3"
+          ],
+          "target": "React 19 미만 버전의 propTypes 검사 선택 옵션"
+        },
+        {
+          "kind": "assessment",
+          "position": "recommended 설정은 현재 제가 제안하는 방식이 아니며, 사용하지 않는 것을 권장합니다.",
+          "positionQuoteRefs": [
+            "s4"
+          ],
+          "qualification": "",
+          "reason": "해당 설정은 제가 참여하기 전에 만들어졌기 때문입니다.",
+          "reasonQuoteRefs": [
+            "s4"
+          ],
+          "target": "recommended 설정 사용"
+        },
+        {
+          "kind": "proposal",
+          "position": "추후 semver major 업데이트를 진행한다면 recommended 설정을 완전히 제거하거나, airbnb 설정의 react config와 맞출 계획입니다.",
+          "positionQuoteRefs": [
+            "s6"
+          ],
+          "qualification": "",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "recommended 설정의 향후 변경 계획"
+        }
+      ],
+      "manualReview": {
+        "scope": "preserved",
+        "react19": "always not explicit, core requirement retained",
+        "optout": "support condition missing; lack of desire rephrased as a reason",
+        "current": "non-recommendation strengthened to recommending non-use; airbnb alternative absent",
+        "future": "major condition and alternatives preserved",
+        "extra": "Predates-me background turned into reason for non-recommendation"
+      },
+      "complete": false
+    },
+    {
+      "label": "r2-b403-positions-35",
+      "sourceText": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+      "positions": [
+        {
+          "kind": "proposal",
+          "position": "React 19 이상에서는 `propTypes` 검사가 항상 자동으로 비활성화되어야 한다.",
+          "positionQuoteRefs": [
+            "s2"
+          ],
+          "qualification": "React 19 이상일 때",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "React 19+에서의 `propTypes` 검사 자동 비활성화"
+        },
+        {
+          "kind": "proposal",
+          "position": "propTypes를 지원하는 이전 React 버전을 사용하면서 검사의 혜택을 원하지 않는 경우 이를 선택적으로 제외할 수 있는 옵션을 추가할 수 있다.",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "qualification": "propTypes를 지원하는 이전 React 버전을 사용하고 검사 혜택을 원하지 않을 때",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "이전 React 버전에서의 `propTypes` 검사 선택적 제외 옵션"
+        },
+        {
+          "kind": "proposal",
+          "position": "semver major 업데이트를 진행한다면 추천 설정은 완전히 제거되거나 airbnb 설정의 react 설정과 일치하게 될 것이다.",
+          "positionQuoteRefs": [
+            "s6"
+          ],
+          "qualification": "semver major 업데이트를 진행할 경우",
+          "reason": "",
+          "reasonQuoteRefs": [],
+          "target": "추천 설정의 향후 처리"
+        }
+      ],
+      "manualReview": {
+        "scope": "missing",
+        "react19": "preserved",
+        "optout": "preserved",
+        "current": "missing",
+        "future": "major condition and alternatives preserved",
+        "extra": "Valid three-position output still omits current setup stance"
+      },
+      "complete": false
+    }
+  ],
+  "conclusion": "All four saved multi-position runs omit or alter at least one required meaning. Do not replace production solely on array support or higher thinking setting.",
+  "newFailureFocus": "Negation scope: not recommending A does not necessarily mean recommending not-A; adjacent background does not establish a reason.",
+  "limits": [
+    "Manual retrospective audit of one known comment",
+    "No causal inference about model or thinking setting",
+    "No new measured improvement"
+  ]
+}

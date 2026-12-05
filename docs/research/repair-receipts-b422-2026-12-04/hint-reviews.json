@@ -1,0 +1,32 @@
+{
+  "q1" : {
+    "draftQuote" : "React 15 이상이고 TypeScript를 사용하지 않는 환경에서 해당 규칙을 자동으로 비활성화할 것을 제안했어요.",
+    "reason" : "Jimbolino가 제안한 자동 비활성화 조건을 정확히 반영하여 수정했다.",
+    "status" : "repaired"
+  },
+  "q2" : {
+    "draftQuote" : "React 19에서 제거될 propTypes를 React 18에서 왜 추천하는지, TypeScript를 사용하지 않는 사람에 대해서는 어떻게 해야 하는지 의문을 제기했어요.",
+    "reason" : "Jimbolino가 제기한 질문을 추가하여 기존 zettca의 주장과 구분하였다.",
+    "status" : "repaired"
+  },
+  "q3" : {
+    "draftQuote" : "React 19 이상에서는 관련 검사가 항상 자동으로 비활성화되어야 한다는 입장을 밝혔어요.",
+    "reason" : "구현 약속이 아닌 향후 방향성에 대한 입장임을 명확히 하였다.",
+    "status" : "repaired"
+  },
+  "q4" : {
+    "draftQuote" : "propTypes를 지원하는 이전 React 버전을 사용하면서도 그 이점을 원하지 않는 사용자를 위해 검사를 선택적으로 해제하는 옵션을 추가할 의향이 있다고 언급했어요.",
+    "reason" : "선택적 해제 옵션 추가를 위한 구체적인 조건을 명시하였다.",
+    "status" : "repaired"
+  },
+  "q5" : {
+    "draftQuote" : "현재의 추천 설정은 본인이 관리하기 전부터 존재해 왔기에 사용을 권하지 않으며, 이 플러그인은 Airbnb 설정을 통해 활용할 것을 권장했어요.",
+    "reason" : "현재의 추천 설정 사용을 권하지 않는다는 입장을 명확히 하였다.",
+    "status" : "repaired"
+  },
+  "q6" : {
+    "draftQuote" : "만약 주 버전(semver major) 업데이트를 하게 된다면, 현재의 추천 설정을 완전히 제거하거나 Airbnb의 설정과 동일하게 맞출 계획임을 밝혔어요.",
+    "reason" : "확정된 일정이 아닌 주 버전 업데이트 시의 계획임을 조건부로 명확히 하였다.",
+    "status" : "repaired"
+  }
+}

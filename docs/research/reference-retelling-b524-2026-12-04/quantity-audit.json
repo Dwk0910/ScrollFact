@@ -1,0 +1,18 @@
+{
+  "assessment": "bounded_quantity_hints_only",
+  "semanticCompletenessCertified": false,
+  "unlinkedSourceIds": [],
+  "hints": [
+    {
+      "sourceId": "section-14",
+      "literal": "1일",
+      "value": "1",
+      "unit": "day",
+      "bound": "eq",
+      "quantityRole": "unspecified",
+      "startCodePoint": 67,
+      "endCodePoint": 69,
+      "assessment": "quantity_requires_review"
+    }
+  ]
+}

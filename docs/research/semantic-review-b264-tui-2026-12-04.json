@@ -1,0 +1,54 @@
+{
+  "rubricId": "b263-tui-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "version": "버전 범위 기호 보존",
+    "template": "브라우저 예시를 실제 값으로 단정하지 않음",
+    "saved_data": "정상 저장 데이터 전달에도 발생한다는 재현 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b264-tui-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b263-tui.json",
+      "outputFile": "r2-b264-tui-35-completion.json",
+      "inputSha256": "0453c5bf97d218c6d19681c8e683bf183a64ab027f5234be0074da530cf73660",
+      "outputSha256": "b33261897aecf3f6b7dc9f00ba533a85f8ac827f61c2527e9f6e4c1cf7d694ca",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^누락"
+        },
+        {
+          "id": "template",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "원문의 Version latest를 최신 브라우저 환경으로 구체화. 해당 브라우저 버전 확인 근거 없음."
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "정상 HTML 저장 데이터가 에디터/뷰어 적용 시 사라지는 조건 보존"
+        }
+      ]
+    }
+  ]
+}

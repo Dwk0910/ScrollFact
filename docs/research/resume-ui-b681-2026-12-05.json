@@ -1,0 +1,22 @@
+{
+  "scope": "production Reader+useUpload+analyze.ts with synthetic Chrome bridge and saved original result; three injected HTTP503 GET failures",
+  "browserEvidence": [
+    "initial create POST count1",
+    "GET errors3 show 기존 분석 이어보기",
+    "resume returns completed result using only GET; final POST count1,GET count5",
+    "original4 passages/2 reading units/4 comments shown"
+  ],
+  "tests": {
+    "api": 21,
+    "hook": 3,
+    "lint": "pass",
+    "build": "pass",
+    "extension": "pass"
+  },
+  "apiGenerationCalls": 0,
+  "limits": [
+    "Resume checkpoint is memory-only in the currently open panel. Closing/reloading panel loses checkpoint.",
+    "POST response loss before receiving job ID is not covered by this resume path.",
+    "Browser evidence uses a replay, not a live provider outage."
+  ]
+}

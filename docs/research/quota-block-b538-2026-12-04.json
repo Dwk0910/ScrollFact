@@ -1,0 +1,20 @@
+{
+  "reason": "Repeated free-tier TPD exhaustion; next necessary live validation unavailable until provider cooldown expires",
+  "lastFailedLabel": "groq-b532-real-draft-refs",
+  "retryNotBeforeMs": 1796385529612,
+  "retryNotBeforeKst": "2026-12-04T20:58:49.612000+09:00",
+  "retryIsNotAdmissionGuarantee": true,
+  "criticalPending": [
+    "B532 qa-probe-refs exact request live validation with fresh label",
+    "B534 source-only question plan manual semantic review",
+    "B536 neutral question examples only if baseline evidence justifies comparison"
+  ],
+  "preparedPlans": [
+    "tmp/quality-research-2026-12-03/plan-groq-b532.json",
+    "tmp/quality-research-2026-12-03/plan-groq-b534.json",
+    "tmp/quality-research-2026-12-03/plan-groq-b536.json"
+  ],
+  "wholeGoalIncomplete": true,
+  "noNewApiCalls": true,
+  "productionChanges": false
+}

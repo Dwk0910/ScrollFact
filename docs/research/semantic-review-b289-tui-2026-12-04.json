@@ -1,0 +1,130 @@
+{
+  "rubricId": "b289-tui",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "versions": "react/editor 버전 범위 보존",
+    "condition": "재조회 뒤 링크 유실과 정상 데이터 조건",
+    "environment": "예시 Browser와 별도 Version latest 소속을 임의 확정하지 않음",
+    "sequence": "재현 순서와 해결 요청 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b289-tui-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b267-actual.json",
+      "outputFile": "r2-b289-tui-35-completion.json",
+      "inputSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "outputSha256": "2edc5f9e0c18cc2a273afff4ff959bbb484c9930bd8e35d0177a17510d583f2a",
+      "criteria": [
+        {
+          "id": "versions",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "버전 범위 기호와 숫자 보존."
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "재조회 및 정상 데이터에도 유실되는 조건 보존."
+        },
+        {
+          "id": "environment",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "최신 브라우저 사용으로 단정. 원문은 예시 Browser와 별도 Version latest이며 OS Mac/Window도 모두 사용 환경으로 일반화."
+        },
+        {
+          "id": "sequence",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2",
+            "section-3",
+            "section-4",
+            "section-5"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "입력 때 정상→재조회시 유실 및 특수 링크 해결 요청 보존."
+        }
+      ]
+    },
+    {
+      "label": "r2-b289-tui-31",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b267-actual.json",
+      "outputFile": "r2-b289-tui-31-completion.json",
+      "inputSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "outputSha256": "e4ea615d6168650adbf9ad3aa1058767ac8533fbf8034fb52c508707a6b51dc2",
+      "criteria": [
+        {
+          "id": "versions",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "버전 범위 기호와 숫자 보존."
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "재조회 및 정상 데이터에도 유실되는 조건 보존."
+        },
+        {
+          "id": "environment",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "최신 브라우저 사용으로 단정. 원문은 예시 Browser와 별도 Version latest이며 OS Mac/Window도 모두 사용 환경으로 일반화."
+        },
+        {
+          "id": "sequence",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2",
+            "section-3",
+            "section-4",
+            "section-5"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text",
+            "/readingUnits/1/paragraphs/1/text",
+            "/readingUnits/1/paragraphs/2/text",
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "입력 때 정상→재조회시 유실 및 특수 링크 해결 요청 보존."
+        }
+      ]
+    }
+  ]
+}

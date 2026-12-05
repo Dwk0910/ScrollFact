@@ -1,0 +1,36 @@
+{
+  "scope": "Opt-in research schema restricts endSourceId and paragraph sourceIds to local body IDs. Existing list boundary restrictions preserved; production grammar unchanged.",
+  "result": {
+    "status": "narrative_validated",
+    "httpCalls": 1,
+    "reason": null,
+    "location": null,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 26141,
+        "inputTokens": 13621,
+        "outputTokens": 3174,
+        "thinkingTokens": 7023
+      }
+    ]
+  },
+  "manualReview": [
+    "11 units cover nps92–131, no context-only IDs; single sample does not establish stable effect.",
+    "Restores office locations/hours and campground-specific access.",
+    "Checkout source says reentry valid all day on checkout day; output says after noon checkout time, inventing a time restriction.",
+    "Horseback entry up to 2 hours prior rendered 최대 2시간 전까지; ambiguous deadline/reversal instead of earliest entry time.",
+    "Campground confirmation paragraph omits reservation holder photo ID and named entrance locations despite attaching their IDs.",
+    "MDT mistranslated 산악 일광 절도시간. Modality and terminology remain inadequate."
+  ],
+  "decision": "Research only. Structural scope succeeds this sample but semantic quality fails. Do not substitute this into an asserted complete successful document.",
+  "regression": {
+    "tests": 303,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  }
+}

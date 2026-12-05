@@ -1,0 +1,5 @@
+﻿label,model,status,elapsedMs,httpCalls,edits,knownGrammarFixed,knownInferenceFixed,controlKnownPassagesRewritten,inputTokensObserved,inputTokensMissingAttempts,outputTokensObserved,outputTokensMissingAttempts,thinkingTokensObserved,thinkingTokensMissingAttempts
+r2-b373-actual-31,gemini-3.1-flash-lite,validated,15242,1,2,False,False,,4931,0,396,0,5013,0
+r2-b373-actual-35,gemini-3.5-flash-lite,validated,13949,1,1,False,True,,4931,0,211,0,4584,0
+r2-b373-control-31,gemini-3.1-flash-lite,validated,13155,1,1,,,False,4933,0,205,0,3908,0
+r2-b373-control-35,gemini-3.5-flash-lite,validated,16921,1,1,,,True,4933,0,128,0,5726,0

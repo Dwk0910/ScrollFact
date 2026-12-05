@@ -1,0 +1,80 @@
+{
+  "scope": "R2의 긴 실제 토론 comment-3에 대한 수동 의미 대조. 구조 검사와 별도이며 전체 정확도나 독립 사용자 평가가 아니다.",
+  "evaluator": "작업 중인 AI의 원문·저장 출력 대조",
+  "source": "https://meta.stackoverflow.com/questions/432311/when-did-questions-generated-by-ai-become-allowed",
+  "criteria": {
+    "optional_comment": "정책 안내 댓글은 선택 사항",
+    "other_abuse": "custom flag의 다른 잠재적 악용 조건",
+    "optional_ai_mention": "AI 의혹 언급도 선택 가능",
+    "appropriate_votes": "닫기/비추천은 적절한 경우",
+    "not_no_flag": "AI 질문을 신고하지 말라는 뜻이 아님"
+  },
+  "reviews": [
+    {
+      "label": "r2-b06-coverage-discussion",
+      "checks": {
+        "optional_comment": "변경/누락",
+        "other_abuse": "누락",
+        "optional_ai_mention": "누락",
+        "appropriate_votes": "누락",
+        "not_no_flag": "명시 누락"
+      },
+      "observed": "댓글과 커스텀 플래그를 다른 처리 방식과 한데 나열한다. coverage 표시만으로 조건이 보존되지 않았다."
+    },
+    {
+      "label": "r2-b07-discussion-line2",
+      "checks": {
+        "optional_comment": "보존",
+        "other_abuse": "누락",
+        "optional_ai_mention": "누락",
+        "appropriate_votes": "보존",
+        "not_no_flag": "보존"
+      },
+      "observed": "다른 악용 조건의 s27은 represented로 연결되었지만 출력 입장에는 해당 행동이 없다."
+    },
+    {
+      "label": "r2-b08-c3-lite35-r1",
+      "checks": {
+        "optional_comment": "보존",
+        "other_abuse": "부분 보존",
+        "optional_ai_mention": "누락",
+        "appropriate_votes": "명시 누락",
+        "not_no_flag": "보존"
+      },
+      "observed": "남용 시 신고와 선택적 댓글을 복원했으나 다른/잠재적이라는 범위가 줄었고 AI 의혹의 선택적 언급은 없다."
+    },
+    {
+      "label": "r2-b08-c3-lite35-r2",
+      "checks": {
+        "optional_comment": "보존",
+        "other_abuse": "부분 보존",
+        "optional_ai_mention": "강화",
+        "appropriate_votes": "명시 누락",
+        "not_no_flag": "명시 누락"
+      },
+      "observed": "AI 의혹을 언급한 플래그로 묶어, 언급 여부가 선택이라는 점이 사라졌다."
+    },
+    {
+      "label": "r2-b09-c3-r1",
+      "checks": {
+        "optional_comment": "보존",
+        "other_abuse": "부분 보존",
+        "optional_ai_mention": "누락",
+        "appropriate_votes": "명시 누락",
+        "not_no_flag": "보존"
+      },
+      "observed": "명시적으로 행동 분리를 지시했지만 행동 목록을 다시 한 입장에 합쳤다."
+    },
+    {
+      "label": "r2-b09-c3-r2",
+      "checks": {
+        "optional_comment": "보존",
+        "other_abuse": "부분 보존",
+        "optional_ai_mention": "누락",
+        "appropriate_votes": "명시 누락",
+        "not_no_flag": "보존"
+      },
+      "observed": "선택적 댓글은 보존했지만 조건부 행동 각각의 범위를 충분히 남기지 않았다."
+    }
+  ]
+}

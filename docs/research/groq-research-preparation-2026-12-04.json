@@ -1,0 +1,45 @@
+{
+  "status": "research_narrative_edit_runner_implemented_live_validation_pending",
+  "sourceDocuments": [
+    "https://console.groq.com/docs/openai",
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/api-reference"
+  ],
+  "checks": [
+    "원문/시스템지침/스키마 정확 보존 및 입력 불변",
+    "이미지·도구·미지원 설정은 생략하지 않고 거절",
+    "엄격 스키마→JSON-only 자동 완화 없음",
+    "불완전 종료/거절/중복 JSON키/후행문자 거절",
+    "reasoning 본문 미사용; 제공자 토큰 필드 그대로 보존; 미보고는0아님"
+  ],
+  "limits": [
+    "Groq API key not received; no live calls or availability/quota confirmation",
+    "Template freeTierConfirmed=false; set only after user confirms account tier",
+    "Key read from process environment only; no new persistent key storage or frontend settings",
+    "Only same-draft narrative edits wired; broader narrative/opinion comparisons remain to implement",
+    "Model high reasoning budgets are not equivalent across providers",
+    "Groq CSV kept separate from Gemini token aggregation to avoid conflating completion/reasoning counts"
+  ],
+  "regression": {
+    "tests": 410,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "passed": 401,
+    "bootJar": true,
+    "liveGroqCalls": 0
+  },
+  "runner": {
+    "environment": [
+      "SCROLLFACT_GROQ_PLAN",
+      "GROQ_API_KEY"
+    ],
+    "contract": "narrative-edits only; not general production reader integration",
+    "matching": "captured user input and schema must exactly equal current case projection and validator schema",
+    "transport": "fixed Groq HTTPS endpoint; redirects disabled; 503/502/504/network retry up to4, total210s, no model/key fallback",
+    "logging": "atomic per-attempt groq-ledger.json; groq-attempts.csv after task; provider-native tokens; no raw reasoning or error bodies",
+    "template": "tmp/quality-research-2026-12-03/plan-groq-comparison-template.json",
+    "enabled": false,
+    "runCommand": "SCROLLFACT_GROQ_PLAN=<absolute plan path> ./gradlew :backend:test --tests *GroqResearchRunnerTest --rerun-tasks"
+  }
+}

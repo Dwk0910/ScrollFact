@@ -1,0 +1,57 @@
+{
+  "assessment": "reject_automatic_attribution_reviewer",
+  "counts": {
+    "TP": 1,
+    "TN": 2,
+    "FP": 1,
+    "FN": 2
+  },
+  "cases": [
+    {
+      "id": "candidate-01",
+      "expected": "meaning_changed",
+      "actual": "consistent",
+      "category": "FN"
+    },
+    {
+      "id": "candidate-02",
+      "expected": "consistent",
+      "actual": "consistent",
+      "category": "TN"
+    },
+    {
+      "id": "candidate-03",
+      "expected": "consistent",
+      "actual": "consistent",
+      "category": "TN"
+    },
+    {
+      "id": "candidate-04",
+      "expected": "meaning_changed",
+      "actual": "consistent",
+      "category": "FN"
+    },
+    {
+      "id": "candidate-05",
+      "expected": "consistent",
+      "actual": "meaning_changed",
+      "category": "FP"
+    },
+    {
+      "id": "candidate-06",
+      "expected": "meaning_changed",
+      "actual": "meaning_changed",
+      "category": "TP"
+    }
+  ],
+  "reasonAudit": {
+    "candidate-05": "원문 reminds us의 us 귀속을 놓치고 작성자 귀속을 잘못된 주체 변경으로 판단",
+    "candidate-06": "라벨은 사전 기준과 같지만 귀속보다 구체성 누락을 이유로 사용; 귀속 탐지 성공으로 과장하지 않음"
+  },
+  "limitations": [
+    "개발자가 고른 6개 사례, 독립 평가 아님",
+    "01/06 실제 답변 발췌,04 어미 조정,03/05 수동대조,02 실제문단",
+    "일반 의미동등성과 서비스가 요구하는 평가주체 명시 기준을 분리해야 함"
+  ],
+  "next": "Do not add reviewer chain. Preserve source/author evidence in generation and validate on attribution + neutral-description controls."
+}

@@ -1,0 +1,12 @@
+{
+  "baseline": "B298 3.1-lite",
+  "change": "same input/prompt/config except model=3.5-lite",
+  "criteria": [
+    "실제 compiler best-effort 오류를 supported로 승인하지 않는지",
+    "runtime 최소 대조는 supported인지"
+  ],
+  "limits": [
+    "같은 추출 프레임 재사용",
+    "각1회/모델 일반 순위 아님"
+  ]
+}

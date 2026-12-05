@@ -1,0 +1,59 @@
+{
+  "experiment": "B449",
+  "task": {
+    "label": "groq-b449-normal",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "context-observations-single-anchor",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "1a626dd554bf3de948499804d69cdb13543dc4522cb33b08dfd9b88c2b838605",
+    "capturedRequestSha256": "ca95ccdaa39bab8b58dca9135bd872784ecc98526772f8a02e4e5b613d8af6e9",
+    "requestSha256": "13e1631fcc0be365ee22e527ad75dc5a08cc8944706ca012249054ca08240601",
+    "startedAt": 1796363623551,
+    "status": "structurally_validated",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "6835",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "8.737s"
+        },
+        "providerUsage": {
+          "prompt_tokens": 828,
+          "completion_tokens": 676,
+          "total_tokens": 1504,
+          "reasoning_tokens": 545
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 2118
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "httpCalls": 1,
+    "finishedAt": 1796363625692,
+    "elapsedMs": 2141
+  },
+  "source": "https://console.groq.com/docs/structured-outputs",
+  "docsFinding": "enum 공식 예시 확인. maxItems/minItems 명시 지원은 확인 못함",
+  "implementation": "단일anchor스키마에서assessment수제약제거,서버검증유지. 이번근거있는입력에는enum만추가. 근거0개의maxItems0분기는공급자검증안함.",
+  "requestAudit": "B447와실제메시지/모델/추론설정/출력한도동일,응답스키마만변경",
+  "result": "정상라벨·실제근거연결통과. 자기연결없음. 독자안내유용성은미통과.",
+  "limitations": [
+    "각형식1회라안정성효과미입증",
+    "판단라벨일치를실사용품질로보지않음",
+    "B447실패기록보존;선택비교표는전체성공률아님"
+  ],
+  "decision": "연구후보유지,운영미채택. 추가호출없이안내문목적/표시정책오프라인점검.",
+  "apiCalls": 1,
+  "regression": "149:431tests/422passed/9skipped/0fail;bootJar success;Python56passed",
+  "next": "분류근거를설명하는문장과독자에게함께읽을조건을전하는문장을구별. 내부ID숨기기만으로안내가유용해진다고보지않음."
+}

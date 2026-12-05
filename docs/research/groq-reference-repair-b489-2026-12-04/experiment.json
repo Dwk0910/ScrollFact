@@ -1,0 +1,27 @@
+{
+  "apiCalls": 1,
+  "preflightFailure": "Unsupported hidden reasoning option rejected before any HTTP; removed without changing validation.",
+  "model": "openai/gpt-oss-120b",
+  "http": 200,
+  "httpElapsedMs": 4510,
+  "usage": {
+    "prompt_tokens": 5022,
+    "completion_tokens": 1574,
+    "total_tokens": 6596,
+    "reasoning_tokens": 1068
+  },
+  "usageNote": "reasoning_tokens is part of completion_tokens; do not add it again to total_tokens",
+  "structure": "validated",
+  "manualReview": {
+    "threeFahrenheitUnits": "preserved",
+    "designExpectedRoles": "preserved",
+    "possibility": "not restored: can exceed rendered as 넘는",
+    "unchangedOutsideTwoSentences": true,
+    "identicalToB485OfflineAppliedCandidate": true
+  },
+  "remainingTemperatureHints": 0,
+  "notWholeAnswerCorrect": true,
+  "notGeneralModelRanking": true,
+  "adoptAsProductionDefault": false,
+  "next": "Use this transport for further bounded comparisons, but test correction of meaning conditions separately; do not infer success from repaired status or zero numeric hints."
+}

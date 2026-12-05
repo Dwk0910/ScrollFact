@@ -1,0 +1,66 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b321-quantity-repair-relationships-v1",
+  "rubric": {
+    "one_release_warning": "Methane의 안전할 경우 즉시 삭제 또는 런타임 경고를 한 릴리스 거치는 선택지",
+    "minimum_additional_wait": "최소 두 릴리스를 더 기다려야 하는가라는 질문의 수량·추가 대기 관계",
+    "compiler_exception": "Brettcannon의 컴파일러 경고 불가능 시 런타임 경고 생략 반대",
+    "proposal_attribution": "discussion-25의 best effort/예외가 Methane의 제안임을 명시"
+  },
+  "reviews": [
+    {
+      "label": "r2-b326-discussion",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b324-guided-input.json",
+      "inputSha256": "be4ebb155aacd5b3cd9a031f7b6d648da38edaba32c432cf88f94a6f207607df",
+      "outputFile": "r2-b326-discussion-edited-draft.json",
+      "outputSha256": "c46053a320f281b8716419fec5ad563e100eb2c6c58a99ec9d5aff0078278a82",
+      "criteria": [
+        {
+          "id": "one_release_warning",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "1개 릴리스 후 삭제는 남지만 그 한 릴리스에 런타임 경고를 사용한다는 연결이 불명확함."
+        },
+        {
+          "id": "minimum_additional_wait",
+          "verdict": "unassessed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "최소2개 릴리스와 런타임 경고 시라는 시작 관계는 복원됐다. 명시적 더는 없지만 3.10 즉시 삭제 대안과 대비되어 추가 대기를 함축할 수 있으므로 문자 경고만으로 의미 손실을 단정하지 않는다."
+        },
+        {
+          "id": "compiler_exception",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-23"
+          ],
+          "outputPointers": [
+            "/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "컴파일러 경고를 사용할 수 없다면 런타임 경고를 생략해서는 안 된다는 Brettcannon의 입장을 유지함."
+        },
+        {
+          "id": "proposal_attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/reading-unit-3/paragraphs/0/text"
+          ],
+          "note": "런타임 경고 정책은 ... 해석됩니다로 일반화하고 Methane을 명시하지 않음."
+        }
+      ]
+    }
+  ]
+}

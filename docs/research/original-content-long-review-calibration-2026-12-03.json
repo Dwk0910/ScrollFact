@@ -1,0 +1,29 @@
+{
+  "scope": "Research review calibration on actual long narrative; no automatic repair applied because selection reliability remained unproven.",
+  "B139": {
+    "input": "All18 unmodified paragraphs from B137 PEP binding narrative with each original sourceIds. Includes problematic and correctly preserved passages.",
+    "result": "Both reviews classify all18 consistent, including may-to-procedural-add, omitted replacement feasibility and general-to-only qualifier concerns. Not evidence of complete accurate explanation."
+  },
+  "B140": {
+    "input": "Same u6p2 paragraph alone, then lossless sentence slices using existing harness.",
+    "result": "Whole paragraph and all5 sentence slices consistent. Sentence reviewer cites may gain but calls adds faithful. Reduced context alone did not fix this example."
+  },
+  "B141": {
+    "input": "Same actual sentence, explicitly faithful may paraphrase and explicitly mandatory counterexample, all linked to exact section31.",
+    "base": "actual meaning_changed, faithful consistent, mandatory meaning_changed. Same review prompt changes actual verdict vs earlier runs; candidate composition and stochastic variation not separately isolated.",
+    "relations": "Additional source/candidate relation extraction call failed after2HTTP503; no comparison result.",
+    "assessment": "Explicit mandatory example is a clear counterexample; original procedural adds may be read as strengthening, but cannot treat all such omitted modality as equally unambiguous. Preserve needs_review option rather than forcing categorical false positives."
+  },
+  "importantDistinction": "SourceFidelityResearch prompt explicitly permits partial coverage. consistent is not completeness, externally verified truth or readiness. Evaluate semantic strengthening and missing meaningful source conditions on separate axes. Previous commentary normal/all correct was shorthand and must not be used as a completeness claim.",
+  "decision": "No auto-repair trigger or production gate from these verdicts. Next evaluate independent coverage audit and review stability; if a repair is later made, compare full paragraph before/after against original and preserve untouched text.",
+  "validation": {
+    "tasks": 6,
+    "httpCalls": 8,
+    "statuses": {
+      "fidelity_validated": 5,
+      "failed": 1
+    },
+    "latestRegression": "No Java changes. Latest full275total/267passed/8skipped/0failures/errors+bootJar success; research runner completed."
+  },
+  "preserved": "Stage1 no external verification; operating server, retry policy, account/key and frontend unchanged."
+}

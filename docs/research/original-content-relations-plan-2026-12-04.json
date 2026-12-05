@@ -1,0 +1,11 @@
+{
+  "experiment": "B233",
+  "scope": "fixed-unit diagnostic pairs, not production grouping",
+  "reviewerType": "assistant_manual",
+  "cases": {
+    "guide": "실제 안내문 오류 절차 발췌. 문의를 앞 조치 실패 때만 가능한 것으로 강화하지 않고 필수 문의 정보를 보존한다.",
+    "firefox": "실제 글 발췌. 언어모델 다운로드 후 오프라인 가능, 페이지 언어와 기기 설정 언어가 다를 때 아이콘 표시, 기기 언어로 번역 조건을 유지한다.",
+    "synthetic": "합성 대조. 첫 목록에 실패·성공 조건을 추가하지 않는다. 두 번째의 오류 지속 시에만 및 예약 시 연장 불가를 유지한다."
+  },
+  "controls": "동일 입력/고정 묶음/모델/설정. 지침의 관계 구분 문단만 추가. 실제 전체문서와 UI 정제 효과 시험은 아니다."
+}

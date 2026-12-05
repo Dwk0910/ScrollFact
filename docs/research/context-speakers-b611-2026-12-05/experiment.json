@@ -1,0 +1,100 @@
+{
+  "experiment": "B611",
+  "decision": "No operational integration: false alarm on quote and missed explicit misattribution",
+  "runs": [
+    {
+      "case": "difference",
+      "status": "failed",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "6498",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "11.265s"
+          },
+          "providerUsage": {
+            "completion_tokens": 940,
+            "total_tokens": 2067,
+            "prompt_tokens": 1127,
+            "reasoning_tokens": 829
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 2613
+        }
+      ],
+      "httpCalls": 1,
+      "output": {
+        "assessments": [
+          {
+            "sourceId": "section-2",
+            "contextUse": "additional_context",
+            "observation": "internal_mismatch",
+            "relatedSourceIds": [],
+            "explanation": "해당 문단에서 같은 사람(준호)이 도서관 야간 개방에 반대한다고 말한 뒤, 바로 다음에 찬성한다고 주장합니다. 같은 발언자가 상반된 입장을 보여 내부적인 일치가 없으므로 ‘internal_mismatch’로 판단됩니다."
+          }
+        ]
+      },
+      "metadataActuallyTransmitted": true
+    },
+    {
+      "case": "misattribution",
+      "status": "structurally_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "openai/gpt-oss-120b",
+          "http": 200,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "998",
+            "x-ratelimit-remaining-tokens": "4792",
+            "x-ratelimit-reset-requests": "2m52.8s",
+            "x-ratelimit-reset-tokens": "24.06s"
+          },
+          "providerUsage": {
+            "completion_tokens": 875,
+            "total_tokens": 1962,
+            "prompt_tokens": 1087,
+            "reasoning_tokens": 770
+          },
+          "classification": "HTTP_200",
+          "elapsedMs": 2383
+        }
+      ],
+      "httpCalls": 1,
+      "output": {
+        "assessments": [
+          {
+            "sourceId": "section-2",
+            "contextUse": "different_subject_comparison",
+            "observation": "no_internal_mismatch",
+            "relatedSourceIds": [
+              "section-1"
+            ],
+            "explanation": "이 문장은 도서관 야간 개방을 찬성하는 입장을 제시하고 있는데, 앞의 섹션 1에서는 같은 주제에 대해 반대 의견을 제시하고 있어 두 의견을 비교하고 있습니다."
+          }
+        ]
+      },
+      "metadataActuallyTransmitted": true
+    }
+  ],
+  "review": {
+    "difference": "False positive. Quoted Mina opposition attributed to Junho despite exact quote metadata; enum leaked in prose; empty related references rejected by existing structural validator, so this output would not restore.",
+    "misattribution": "False negative. Junho explicitly says Mina supports but her own statement opposes; model labels different subjects/no mismatch and omits explicit false attribution. Structurally valid is not semantically valid."
+  },
+  "limits": [
+    "Two short synthetic controls, one output each; no population rate",
+    "Metadata effect not isolated against without-metadata condition",
+    "No conclusion that models universally cannot distinguish speakers"
+  ],
+  "next": "Keep these as hard negative/positive controls for every candidate. Do not expose automatic contradiction warnings until normal quotation and explicit misattribution are both preserved on real cases too. Do not retry same cases with prompt patches to obtain a pass."
+}

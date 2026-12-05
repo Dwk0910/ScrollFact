@@ -1,0 +1,15 @@
+{
+  "experiment": "B443",
+  "httpAttempts": 1,
+  "http403": 1,
+  "completedGenerations": 0,
+  "remainingCase": "not_run",
+  "tokens": "unknown_no_usage_returned",
+  "finding": "첫 요청이 HTTP403으로 거절됨",
+  "meaningQuality": "not_evaluated",
+  "failureLocation": "HTTP before final answer parsing; no structured provider code available",
+  "cause": "unconfirmed; do not infer model quality, key invalidity, or quota exhaustion",
+  "stopRuleFollowed": true,
+  "next": "추가호출전기존Java GroqResearchCaller의성공경로와Python실험요청의전송차이를오프라인비교. 같은요청재시도/키교체없음.",
+  "productionChanged": false
+}

@@ -1,0 +1,478 @@
+{
+  "experiment": "B349",
+  "tasks": [
+    {
+      "label": "r2-b349-span-small",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "bfee0ed8732f72227d37dc2a2c975f138ce367ad4c19c209697f6dc318e60e7a",
+      "promptSha256": "70fa4d8b9544d18c1c4782c34979feb1586b8939cc3160a989759ce2a3a0dc33",
+      "requestSha256": "3bbea0aeeb2e70013cf5fb0d0389a740d0bdf871a7fb7bfed382c386e0502a28",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344987108,
+      "finishedAt": 1796344997930,
+      "elapsedMs": 10822,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b349-span-full",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "cc595d3c11e1b7becafe93a2416b586985337109caba4d8f04e4cc37bdbfca88",
+      "promptSha256": "70fa4d8b9544d18c1c4782c34979feb1586b8939cc3160a989759ce2a3a0dc33",
+      "requestSha256": "dbb1b5b892c9309cb028010f72ed786ccd48a03a7aa97d11f37ecaee43550b94",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796345013959,
+      "finishedAt": 1796345034272,
+      "elapsedMs": 20313,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b349-span-small",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10301,
+      "inputTokens": 1449,
+      "outputTokens": 436,
+      "thinkingTokens": 3737,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b349-span-full",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 20244,
+      "inputTokens": 2831,
+      "outputTokens": 2539,
+      "thinkingTokens": 3367,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "quotationAudit": {
+    "note": "Exact quotes validate attribution only, not entailment or exhaustive claim coverage.",
+    "rows": [
+      {
+        "label": "r2-b349-span-small",
+        "candidateId": "candidate-1",
+        "status": "contradicted",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "가장 중요한 물리적 과정",
+            "sourceQuote": "most of the critical physical processes",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «가장 중요한 물리적 과정» / 원문구절: «most of the critical physical processes» / 관계: 후보는 '가장 중요한'으로 단정하였으나 원문은 '대부분의 중요한' 과정을 의미하여 수량적 범위가 다름."
+      },
+      {
+        "label": "r2-b349-span-small",
+        "candidateId": "candidate-10",
+        "status": "not_stated",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "임무 장비 개발에 참여한",
+            "sourceQuote": "worked on one of the mission’s instruments",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «임무 장비 개발에 참여한» / 원문구절: «worked on one of the mission’s instruments» / 관계: 후보는 장비 '개발'에 참여했다고 특정했으나, 원문은 장비와 관련된 '작업'을 했다고만 기술하여 구체적인 활동 내용이 일치하지 않음."
+      },
+      {
+        "label": "r2-b349-span-small",
+        "candidateId": "candidate-13",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "대부분의 중요 물리적 과정이 일어나는 코로나 안에서",
+            "sourceQuote": "in the corona, where most of the critical physical processes occur",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «대부분의 중요 물리적 과정이 일어나는 코로나 안에서» / 원문구절: «in the corona, where most of the critical physical processes occur» / 관계: 후보가 원문의 내용을 정확하게 반영함."
+      },
+      {
+        "label": "r2-b349-span-small",
+        "candidateId": "candidate-21",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "이 임무의 장비 중 하나와 관련된 작업에 참여한",
+            "sourceQuote": "worked on one of the mission’s instruments",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «이 임무의 장비 중 하나와 관련된 작업에 참여한» / 원문구절: «worked on one of the mission’s instruments» / 관계: 후보가 원문의 내용을 정확하게 반영함."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-1",
+        "status": "contradicted",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "가장 중요한 물리적 과정이 일어나는",
+            "sourceQuote": "where most of the critical physical processes occur",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «가장 중요한 물리적 과정이 일어나는» / 원문구절: «where most of the critical physical processes occur» / 관계: 원문의 '대부분의 중요한 물리적 과정'(most of the critical physical processes)을 '가장 중요한 단일 과정'(the most critical)으로 한정하여 의미가 변경되었습니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-10",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자",
+            "sourceQuote": "a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «NASA 본부의 프로그램 과학자이자 임무 장비 개발에 참여한 태양물리학자» / 원문구절: «a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments» / 관계: 후보의 설명이 원문의 인물 설명과 정확히 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-11",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "이는 이전 기록을 경신한 것이에요.",
+            "sourceQuote": "Breaking its previous record",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «이는 이전 기록을 경신한 것이에요.» / 원문구절: «Breaking its previous record» / 관계: 원문에서 기록을 경신했다는 내용을 동일하게 서술하고 있습니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-12",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "또한 태양 에너지 입자에 관한 예상치 못한 발견들도 이뤄냈어요.",
+            "sourceQuote": "and other observations revealed unexpected findings about solar energetic particles.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «또한 태양 에너지 입자에 관한 예상치 못한 발견들도 이뤄냈어요.» / 원문구절: «and other observations revealed unexpected findings about solar energetic particles.» / 관계: 원문의 발견 사실과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-13",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "최초의 태양 진입 이후 탐사선은 대부분의 중요 물리적 과정이 일어나는 코로나 안에서 더 많은 시간을 보내고 있어요.",
+            "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «최초의 태양 진입 이후 탐사선은 대부분의 중요 물리적 과정이 일어나는 코로나 안에서 더 많은 시간을 보내고 있어요.» / 원문구절: «Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.» / 관계: 원문의 내용을 한국어로 정확하게 번역하여 의미를 보존했습니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-14",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "이 연구소는 메릴랜드주 로럴 캠퍼스에서 탐사선을 직접 설계하고 제작했으며 현재 운영까지 담당하고 있어요.",
+            "sourceQuote": "Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «이 연구소는 메릴랜드주 로럴 캠퍼스에서 탐사선을 직접 설계하고 제작했으며 현재 운영까지 담당하고 있어요.» / 원문구절: «Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.» / 관계: 연구소의 설계, 제작, 운영 역할과 위치가 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-15",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "뜨겁지만 저밀도인 코로나 속에서 탐사선의 방패 자체는 1,800도 화씨까지 가열될 것으로 예상돼요.",
+            "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «뜨겁지만 저밀도인 코로나 속에서 탐사선의 방패 자체는 1,800도 화씨까지 가열될 것으로 예상돼요.» / 원문구절: «In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.» / 관계: 원문의 환경 조건과 예상 온도가 정확히 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-16",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "특히 궤도 먼지 고리의 최초 완전한 이미지 촬영도 포함되었어요.",
+            "sourceQuote": "as well as the first complete image of its orbital dust ring.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «특히 궤도 먼지 고리의 최초 완전한 이미지 촬영도 포함되었어요.» / 원문구절: «as well as the first complete image of its orbital dust ring.» / 관계: 원문에서 언급된 최초의 이미지 촬영 사실과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-17",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "또한 태양 에너지 입자에 관한 예상치 못한 발견들도 드러났어요.",
+            "sourceQuote": "other observations revealed unexpected findings about solar energetic particles.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «또한 태양 에너지 입자에 관한 예상치 못한 발견들도 드러났어요.» / 원문구절: «other observations revealed unexpected findings about solar energetic particles.» / 관계: 원문의 발견 사실을 정확히 반영하고 있습니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-18",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "태양에서 분출되는 물질의 지속적인 흐름인 태양풍의 기원을 추적하고 있어요.",
+            "sourceQuote": "trace the origin of the solar wind (a constant flow of material escaping the Sun)",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «태양에서 분출되는 물질의 지속적인 흐름인 태양풍의 기원을 추적하고 있어요.» / 원문구절: «trace the origin of the solar wind (a constant flow of material escaping the Sun)» / 관계: 태양풍의 정의와 목적이 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-19",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "APL이 탐사선을 설계·제작했으며, 현재 메릴랜드주 로럴의 캠퍼스에서 운영해요.",
+            "sourceQuote": "Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «APL이 탐사선을 설계·제작했으며, 현재 메릴랜드주 로럴의 캠퍼스에서 운영해요.» / 원문구절: «Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.» / 관계: 주어와 동사, 위치 관계가 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-2",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "이 거리에서 앞으로 이어질 여러 비행 중 첫 번째인 이번 비행을 통해 탐사선은 태양에 대한 우리의 이해를 바꿀 잠재력을 지닌 독보적인 과학적 측정을 수행할 수 있어요.",
+            "sourceQuote": "This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «이 거리에서 앞으로 이어질 여러 비행 중 첫 번째인 이번 비행을 통해 탐사선은 태양에 대한 우리의 이해를 바꿀 잠재력을 지닌 독보적인 과학적 측정을 수행할 수 있어요.» / 원문구절: «This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.» / 관계: 비행 순서와 측정 목적이 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-20",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요.",
+            "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «이 타원형 궤도는 3개월마다 탐사선을 태양으로부터 이상적인 거리에 위치시키며, 태양의 신비로운 과정을 연구할 수 있을 만큼 가까우면서도 열과 해로운 복사에 압도되지 않을 정도의 거리예요. 탐사선은 1차 임무 기간 내내 이 궤도를 유지할 예정이에요.» / 원문구절: «This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. The spacecraft will remain in this orbit for the remainder of its primary mission.» / 관계: 궤도의 특성과 유지 기간에 대한 설명이 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-21",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "켈리 코렉은 NASA 본부의 프로그램 과학자이자 이 임무의 장비 중 하나와 관련된 작업에 참여한 태양물리학자예요.",
+            "sourceQuote": "Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «켈리 코렉은 NASA 본부의 프로그램 과학자이자 이 임무의 장비 중 하나와 관련된 작업에 참여한 태양물리학자예요.» / 원문구절: «Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.» / 관계: 인물의 직함과 경력이 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-3",
+        "status": "contradicted",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "APL은 앞으로 이 탐사선을 설계하고 제작할 예정이에요.",
+            "sourceQuote": "which designed, built, and operates the spacecraft",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «APL은 앞으로 이 탐사선을 설계하고 제작할 예정이에요.» / 원문구절: «which designed, built, and operates the spacecraft» / 관계: 원문은 과거형(designed, built)을 사용하고 있으나 후보는 미래형(할 예정)으로 서술하여 시제가 모순됩니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-4",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "탐사선은 남은 주 임무 기간 동안 이 궤도를 유지할 예정이에요.",
+            "sourceQuote": "The spacecraft will remain in this orbit for the remainder of its primary mission.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «탐사선은 남은 주 임무 기간 동안 이 궤도를 유지할 예정이에요.» / 원문구절: «The spacecraft will remain in this orbit for the remainder of its primary mission.» / 관계: 원문의 내용을 그대로 반영하고 있습니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-5",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "코로나 내부에서는 방패의 온도가 1,800도 화씨까지 올라갈 것으로 예상돼요.",
+            "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «코로나 내부에서는 방패의 온도가 1,800도 화씨까지 올라갈 것으로 예상돼요.» / 원문구절: «In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.» / 관계: 원문의 예상 온도가 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-6",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "코렉은 이 데이터가 과학계에 또 다른 관측 시점을 제공하기 때문에 매우 중요하다고 덧붙였어요.",
+            "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «코렉은 이 데이터가 과학계에 또 다른 관측 시점을 제공하기 때문에 매우 중요하다고 덧붙였어요.» / 원문구절: «“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck» / 관계: 원문의 데이터 중요성 이유와 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-7",
+        "status": "supported",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "APL은 메릴랜드주 로럴 캠퍼스에서 이 탐사선을 설계, 제작 및 운영하고 있어요.",
+            "sourceQuote": "Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «APL은 메릴랜드주 로럴 캠퍼스에서 이 탐사선을 설계, 제작 및 운영하고 있어요.» / 원문구절: «Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.» / 관계: 연구소의 설계, 제작, 운영 사실이 원문과 일치합니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-8",
+        "status": "contradicted",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "코로나 안에서 방패의 온도가 화씨 1,800도로 측정됐어요.",
+            "sourceQuote": "is expected to warm to 1,800 degrees Fahrenheit.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «코로나 안에서 방패의 온도가 화씨 1,800도로 측정됐어요.» / 원문구절: «is expected to warm to 1,800 degrees Fahrenheit.» / 관계: 원문은 '예상' 상태를 언급하나 후보는 '측정됨'으로 사실을 단정하여 시제가 모순됩니다."
+      },
+      {
+        "label": "r2-b349-span-full",
+        "candidateId": "candidate-9",
+        "status": "contradicted",
+        "pairCount": 1,
+        "quotes": [
+          {
+            "candidateQuote": "탐사선은 임무가 시작된 때부터 줄곧 같은 궤도를 유지해 왔어요.",
+            "sourceQuote": "With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit.",
+            "candidateExact": true,
+            "sourceExact": true
+          }
+        ],
+        "reason": "후보구절: «탐사선은 임무가 시작된 때부터 줄곧 같은 궤도를 유지해 왔어요.» / 원문구절: «With its last Venus flyby on Nov. 6, 2024, the spacecraft reached its optimal orbit.» / 관계: 원문은 2024년 11월에야 최적 궤도에 도달했다고 밝히고 있어, 임무 시작부터 줄곧 유지해 왔다는 후보의 주장은 사실과 다릅니다."
+      }
+    ]
+  },
+  "findings": {
+    "literalQuotes": "25/25 candidate/source pairs occur exactly in owned text; this is attribution, not semantic validation",
+    "small4": "quantity change flagged contradicted (overstrong); narrowed development role not_stated; 2 faithful candidates supported",
+    "full21": "quantity change flagged, but narrowed development role approved despite exact quotes exposing the gap",
+    "coverage": "each reason contains only one pair, including candidates with multiple assertions; exhaustive claim coverage not established",
+    "otherRisks": "vantage point translation, mixed tense, capability/current action, remainder scope still approved"
+  },
+  "decision": "Do not deploy as acceptance gate. Exact source quotation alone does not establish entailment. Small-batch improvement requires repeat/transfer, and quote coverage needs independent claim mapping.",
+  "next": "Research explicit atomic claim coverage before verdict; preserve ownership and original wording, do not infer omitted intent or roles."
+}

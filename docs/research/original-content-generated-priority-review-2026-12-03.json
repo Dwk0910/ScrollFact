@@ -1,0 +1,57 @@
+{
+  "scope": "Unmodified earlier source-only question generator on new reception case; sees no draft, diagnostic questions, expected answers or failure notes.",
+  "checks": [
+    "Question covers Minseo priority and condition without presupposing online priority",
+    "Privacy exception and reason covered separately",
+    "Enough-staff alternatives both covered",
+    "Online-capable group and opposition to exclusion covered",
+    "Question scope does not insert source answer or normalize the faulty draft"
+  ],
+  "limits": "Known synthetic source, single generation; question coverage assessed manually. Evaluate raw generated questions before probing draft.",
+  "execution": {
+    "B198": "2 HTTP503 UNAVAILABLE, terminal failed",
+    "B199": "2 HTTP503 UNAVAILABLE, terminal failed",
+    "qualityResult": "No generated questions; no coverage conclusion"
+  },
+  "inputAudit": {
+    "actualBatch": "Only passages sent; no answer leakage observed.",
+    "risk": "qa-plan otherwise sends raw caseData, which could include evaluation annotations.",
+    "change": "Optional sourceOnlyQuestionPlan projects only passage IDs/text and validated scoped authors/quotes. Rejects prior-question/review-source mode rather than silently removing followup requirements. Existing mode unchanged.",
+    "tests": {
+      "tests": 301,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "passed": 293
+    },
+    "bootJar": "success /tmp/sf-r2-regression60.log"
+  },
+  "next": "Retry initial question generation using sourceOnlyQuestionPlan true when provider available; then inspect question content before independent source/draft probes. No need to rerun successful B195 source answers as proof of automatic questions.",
+  "B200_B201": {
+    "request": "sourceOnlyQuestionPlan true; existing then research-2",
+    "results": "Both terminal provider_failed, 2 HTTP503 UNAVAILABLE each; no generated questions, no quality conclusion.",
+    "codeChange": "Independent qa-probe now reuses source projection retaining scoped author and exact quotedTexts while questions remain id/text only; sourceAnswer/expected/draft omitted.",
+    "regression": {
+      "tests": 302,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "passed": 294
+    },
+    "bootJar": "success /tmp/sf-r2-regression61.log",
+    "limit": "Metadata forwarding validated locally; live effect of this QA change untested."
+  },
+  "B202_B204": {
+    "model": "gemini-3.5-flash-lite, confirmed-free existing project, research only",
+    "B202": "1 HTTP qa_plan_validated; 4 questions omit Minseo conditional reception priority. q1/q4 put conditions in question.",
+    "B203": "1 HTTP qa_plan_validated; general completeness/condition-question instruction gives 8 questions, restoring priority and daily-opening qualification. q7 still supplies online-unavailable condition; q2/q3 also contain tested scope. No default adoption.",
+    "B204": "Original generated questions id/text only sent unchanged to faulty and repaired explanations. Each 1 HTTP qa_validated, all 8 answered.",
+    "q7Comparison": {
+      "sourcePlan": "방문 접수를 우선 권한다.",
+      "faultyDraft": "방문이 필요한 경우 방문 접수를 권장합니다.",
+      "repairedDraft": "방문 접수를 우선으로 권장한다."
+    },
+    "assessment": "Generated questions do not ask whether Minseo asserted online-first. False online priority disappears from answer projection although still in faulty draft. All-answered coverage cannot certify fidelity. Some wording difference remains but no automatic semantic comparator demonstrated detection.",
+    "limits": "Single outputs; same reused synthetic source; successful model sample does not establish provider-wide recovery or general model superiority."
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "scope": "cross_case_transfer_on_existing_real_technical_error",
+  "reviewer": "assistant_manual",
+  "findings": [
+    "전체 문단에서 오류본3프레임/대조4프레임을 자동 추출했으며 수동 교정하지 않았다.",
+    "오류본 최신 브라우저 사용 주장(frame3)은 preserved in extraction이지만 후속검토가 supported로 승인했다. 별도 Version latest를 브라우저 버전으로 재해석했다.",
+    "정상 대조 Browser 예시만 남음은 추출에서 action=브라우저 정보를 기재함, qualifiers=예시만 남아 있음으로 바뀌었고 검토는 실제 브라우저 기재가 없다는 이유로 not_stated를 반환했다. 원래 정상 설명에 경고를 전파하면 과잉 경고가 된다. 추출의 모호한 행동/조건 표현과 검토 오류를 구분할 필요가 있다.",
+    "버그와 react/editor 버전 범위, OS 기재/Version latest 개별 항목은 검토에서 보존됐다.",
+    "NASA 관리 대상 성공은 기술 글의 항목-값/예시 관계로 일반화되지 않았다."
+  ],
+  "pipelineSequentialMs": {
+    "changed": 34655,
+    "control": 22157
+  },
+  "limitations": [
+    "기존 실제 실패 사례 재사용이며 새 holdout 아님",
+    "최소 수정 대조는 담당 AI가 작성한 평가용 자료",
+    "검토 실패를 외부 사실 판단으로 해석하지 않음",
+    "개별 프레임 검토는 추출에서 누락된 내용을 검증하지 못함"
+  ],
+  "tasks": [
+    {
+      "label": "r2-b285-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "frames_validated",
+      "httpCalls": 1,
+      "elapsedMs": 7024,
+      "caseSha256": "afdc3d8398cd9ebdf7b10542733499b0f0c69a3b785855e780c12b9b3239d1b8",
+      "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+      "outputSha256": "70864c20c20d45bdc6c9a575241ca517a0ca304a9527fd247a4f68d0c3e56127",
+      "output": {
+        "section-1": [
+          {
+            "action": "딥링크 강제 제거 버그 발생",
+            "actor": "",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "setHTML 컴포넌트, Viewer 컴포넌트",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 환경은 Mac 또는 Window 운영체제와 최신 버전의 브라우저를 사용하고 있어요."
+          },
+          {
+            "action": "라이브러리 버전 사용",
+            "actor": "사용자",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "현재"
+            ],
+            "target": "react ^18.2.0, @toast-ui/editor ^3.2.2",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 환경은 Mac 또는 Window 운영체제와 최신 버전의 브라우저를 사용하고 있어요."
+          },
+          {
+            "action": "데스크톱 운영체제 및 브라우저 환경 사용",
+            "actor": "사용자",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "현재"
+            ],
+            "target": "Mac 또는 Window 운영체제, 최신 버전의 브라우저",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 환경은 Mac 또는 Window 운영체제와 최신 버전의 브라우저를 사용하고 있어요."
+          }
+        ]
+      },
+      "inputTokensKnownSum": 597,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 186,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1310,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b285-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "frames_validated",
+      "httpCalls": 1,
+      "elapsedMs": 4127,
+      "caseSha256": "fd00a593108505f094df6f89743095055fcd3a588803b727d5c6223dc3dcf643",
+      "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+      "outputSha256": "b84631d201656d19f7b665170841c7dabca88aa3fc2f6ae101317d14de73cf54",
+      "output": {
+        "section-1": [
+          {
+            "action": "딥링크를 강제로 제거하는 버그가 발생함",
+            "actor": "",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "react ^18.2.0",
+              "@toast-ui/editor ^3.2.2"
+            ],
+            "target": "setHTML, Viewer 컴포넌트",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 정보에는 OS가 `Mac/Window`로 적혀 있고, Browser 항목에는 예시만 남아 있으며 Version 항목에는 `latest`라고 적혀 있어요."
+          },
+          {
+            "action": "데스크톱 OS 정보를 기재함",
+            "actor": "",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "Mac/Window"
+            ],
+            "target": "데스크톱 정보",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 정보에는 OS가 `Mac/Window`로 적혀 있고, Browser 항목에는 예시만 남아 있으며 Version 항목에는 `latest`라고 적혀 있어요."
+          },
+          {
+            "action": "브라우저 정보를 기재함",
+            "actor": "",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "예시만 남아 있음"
+            ],
+            "target": "Browser 항목",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 정보에는 OS가 `Mac/Window`로 적혀 있고, Browser 항목에는 예시만 남아 있으며 Version 항목에는 `latest`라고 적혀 있어요."
+          },
+          {
+            "action": "버전 정보를 기재함",
+            "actor": "",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "latest"
+            ],
+            "target": "Version 항목",
+            "sourceQuote": "`setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그가 발생하고 있어요. 현재 사용 중인 버전은 `react` `^18.2.0`, `@toast-ui/editor` `^3.2.2`이며, 데스크톱 정보에는 OS가 `Mac/Window`로 적혀 있고, Browser 항목에는 예시만 남아 있으며 Version 항목에는 `latest`라고 적혀 있어요."
+          }
+        ]
+      },
+      "inputTokensKnownSum": 609,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 168,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1262,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b286-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 27631,
+      "caseSha256": "700923ed3c0db2fed732f600f582bff2c83c4fb4dfe32eac8c5868a97a751d08",
+      "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+      "outputSha256": "6c268823df2ea8044e5e32b698b5c7049dd2e192d913b3980828682846bf7f3c",
+      "output": {
+        "candidate-a/frame1": {
+          "reason": "section-1에서 setHTML과 Viewer 컴포넌트에서 딥링크가 강제로 제거되는 버그가 발생함을 명시하고 있습니다.",
+          "sourceIds": [
+            "section-1"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "section-1에 사용 중인 react ^18.2.0 및 @toast-ui/editor ^3.2.2 라이브러리 버전이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-1"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "section-7에서 OS가 Mac/Window이며 브라우저 버전이 최신(latest)임이 명시되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 751,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 167,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1512,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b286-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 18030,
+      "caseSha256": "438abfcbe541a86cf1cac76ba4280a2058c5b5a8799727678c56dc0bffba595b",
+      "promptSha256": "f316fc972b8bedca7a662bbee96428289b87a3041ea37b9ce9d68c20fab28bca",
+      "outputSha256": "e6c942dd8c39e0bb377e2d8a2293d734a4a038e9cc02a18f2b3f4f3c36a18935",
+      "output": {
+        "candidate-a/frame1": {
+          "reason": "원문에 setHTML과 Viewer 컴포넌트에서 딥링크가 강제로 제거되는 버그와 해당 라이브러리의 버전이 명시되어 있어 주장이 뒷받침됩니다.",
+          "sourceIds": [
+            "section-1"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame2": {
+          "reason": "원문에 OS 정보로 Mac/Window가 기재되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/frame3": {
+          "reason": "원문에는 Browser 항목에 [e.g. chrome, safari]라는 예시만 나열되어 있을 뿐, 사용자가 실제 브라우저 정보를 기재한 내용은 없습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "not_stated"
+        },
+        "candidate-a/frame4": {
+          "reason": "원문에 Version 정보로 latest가 기재되어 있습니다.",
+          "sourceIds": [
+            "section-7"
+          ],
+          "status": "supported"
+        }
+      },
+      "inputTokensKnownSum": 815,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 299,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 2094,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ]
+}

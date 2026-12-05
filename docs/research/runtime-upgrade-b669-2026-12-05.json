@@ -1,0 +1,42 @@
+{
+  "migration": {
+    "oldColumnAbsent": true,
+    "nullableColumnAdded": true,
+    "encryptedProfileRowsUnchanged": true,
+    "configuredAfter": true,
+    "modelAfter": "gemini-3.5-flash-lite",
+    "apiGenerations": 0
+  },
+  "runtime": {
+    "oldPid": 70593,
+    "newPid": 74402,
+    "jar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-upgrade-b669/scrollfact.jar",
+    "jarSha256": "26a1dca9d7a50397b49fa5d0eb17adb6163bc7b7eff3e7015a72e0a5944264bc",
+    "noRunningAnalysesBefore": true,
+    "statusPreserved": true,
+    "profilePreserved": true,
+    "configured": true,
+    "model": "gemini-3.5-flash-lite",
+    "apiGenerations": 0
+  },
+  "failureSmoke": {
+    "job": {
+      "analysisId": "f8e0deb2-f625-4b81-b340-1fb4f5afdb42",
+      "snapshotId": "46aa2454-fb78-4d7a-afe9-98bc8cf00f3a",
+      "status": "failed",
+      "error": "분석할 문단을 찾지 못했습니다.",
+      "failure": {
+        "code": "no_passages",
+        "httpStatus": 422,
+        "action": "review_input"
+      }
+    },
+    "storedMetadataMatches": true,
+    "testJobDeleted": true
+  },
+  "limitations": [
+    "operation 필드 실 AI 작업 검증은 아직 없음;단위/직렬화 검사 통과",
+    "프론트 소비 화면 변경 없음",
+    "별도 외부 검증·공개 다중 사용자 인증 미구현"
+  ]
+}

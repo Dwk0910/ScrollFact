@@ -1,0 +1,236 @@
+[
+  {
+    "candidateId": "candidate-1",
+    "verdict": "consistent",
+    "reason": "원문에서는 여울이 가람의 답에 추가 의견을 남기지 않았다고 명시하고, 후보도 동일하게 여울이 가람의 답에 추가 의견을 남기지 않았다고 서술한다. 주체·행동·대상·조건이 모두 일치한다.",
+    "evidence": [
+      {
+        "sourceId": "section-3",
+        "sourceQuote": "댓글 작성자 여울은 \"가람 님이 버튼 상태를 알고 샀다는 건 맞나요?\"라고 물었다. 가람은 \"가끔 두 번 눌러야 한다는 설명은 읽었어요. 그렇지만 전원이 아예 켜지지 않아도 괜찮다고 동의한 것은 아닙니다\"라고 답했다. 여울은 그 답에 추가 의견을 남기지 않았다.",
+        "candidateQuote": "여울은 가람의 답에 추가 의견을 남기지 않았어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "여울",
+        "relation": "남기다",
+        "object": "추가 의견",
+        "qualifiers": "그 답에, 부정"
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "여울",
+        "relation": "남기다",
+        "object": "추가 의견",
+        "qualifiers": "가람의 답에, 부정"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-2",
+    "verdict": "consistent",
+    "reason": "모래가 전원이 전혀 들어오지 않는 경우에 물건을 돌려받고 물건값을 환불할 생각이라고 밝힌 내용이 원문(section‑2)에 그대로 존재한다. 의미·조건·주체가 동일하다.",
+    "evidence": [
+      {
+        "sourceId": "section-2",
+        "sourceQuote": "모래: \"전원이 아예 안 들어오는 상태였다면 돌려받고 물건값을 환불할 생각입니다. 배송 중 생긴 문제인지는 아직 모르겠어요. 반송비까지 제가 부담하겠다는 뜻은 아닙니다.\" 가람: \"저도 단순히 마음이 바뀌어서 반품하겠다는 건 아니에요. 전원이 안 들어오니 물건값과 반송비를 모두 돌려받고 싶습니다.\"",
+        "candidateQuote": "모래는 전원이 아예 들어오지 않는 상태였다면 물건을 돌려받고 물건값을 환불할 생각이라고 했어요."
+      },
+      {
+        "sourceId": "section-1",
+        "sourceQuote": "동네 중고거래 게시판에 판매자 모래가 중고 스탠드의 반품 문제를 올렸다. 모래는 판매 글에 전원 버튼이 가끔 두 번 눌러야 작동한다고 적었고, 구매자 가람은 물건을 받은 뒤 전원이 전혀 들어오지 않는다고 답했다. 두 사람은 배송 전후 사진을 아직 함께 확인하지 않았다.",
+        "candidateQuote": "모래는 전원이 아예 들어오지 않는 상태였다면 물건을 돌려받고 물건값을 환불할 생각이라고 했어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "모래",
+        "relation": "생각하다",
+        "object": "전원이 아예 안 들어오는 상태에서 물건을 돌려받고 물건값을 환불",
+        "qualifiers": "조건"
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "모래",
+        "relation": "생각하다",
+        "object": "전원이 아예 들어오지 않는 상태에서 물건을 돌려받고 물건값을 환불",
+        "qualifiers": "조건"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-3",
+    "verdict": "meaning_changed",
+    "reason": "원문에서는 여울이 가람에게 ‘버튼 상태를 알고 샀는지’라는 질문을 했지만, 가람이 해당 사실을 주장했다는 내용은 없다. 후보는 여울이 가람이 ‘버튼 상태를 알고 샀다고 주장했다’고 서술해 원문의 질문 형태를 주장 형태로 바꾸어 의미를 변경하였다.",
+    "evidence": [
+      {
+        "sourceId": "section-3",
+        "sourceQuote": "댓글 작성자 여울은 \"가람 님이 버튼 상태를 알고 샀다는 건 맞나요?\"라고 물었다. 가람은 \"가끔 두 번 눌러야 한다는 설명은 읽었어요. 그렇지만 전원이 아예 켜지지 않아도 괜찮다고 동의한 것은 아닙니다\"라고 답했다. 여울은 그 답에 추가 의견을 남기지 않았다.",
+        "candidateQuote": "여울은 가람이 버튼 상태를 알고 샀다고 주장했어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "여울",
+        "relation": "묻다",
+        "object": "가람이 버튼 상태를 알고 샀는지",
+        "qualifiers": ""
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "여울",
+        "relation": "주장하다",
+        "object": "가람이 버튼 상태를 알고 샀다",
+        "qualifiers": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-4",
+    "verdict": "consistent",
+    "reason": "원문(section‑6)에서는 게시글에 환불이 완료됐다는 표시가 없다고 명시하고, 후보 역시 동일하게 환불 완료 표시가 없다고 서술한다. 의미가 일치한다.",
+    "evidence": [
+      {
+        "sourceId": "section-6",
+        "sourceQuote": "다음 날 가람은 반송 접수를 아직 하지 않았다고 추가했다. 모래는 물건을 받은 뒤 전원을 확인하겠다고 답했다. 게시글 끝에 환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+        "candidateQuote": "게시글에는 환불이 완료됐다는 표시가 없어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "게시글",
+        "relation": "없다",
+        "object": "환불이 끝났다는 표시",
+        "qualifiers": ""
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "게시글",
+        "relation": "없다",
+        "object": "환불이 완료됐다는 표시",
+        "qualifiers": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-5",
+    "verdict": "consistent",
+    "reason": "원문에서 여울이 ‘가람이 버튼 상태를 알고 샀는지’ 물었다는 문장과 후보의 서술이 동일하게 여울이 해당 질문을 했다고 나타낸다. 주체·행동·대상이 일치한다.",
+    "evidence": [
+      {
+        "sourceId": "section-3",
+        "sourceQuote": "댓글 작성자 여울은 \"가람 님이 버튼 상태를 알고 샀다는 건 맞나요?\"라고 물었다. 가람은 \"가끔 두 번 눌러야 한다는 설명은 읽었어요. 그렇지만 전원이 아예 켜지지 않아도 괜찮다고 동의한 것은 아닙니다\"라고 답했다. 여울은 그 답에 추가 의견을 남기지 않았다.",
+        "candidateQuote": "여울은 가람이 버튼 상태를 알고 샀는지 물었어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "여울",
+        "relation": "묻다",
+        "object": "가람이 버튼 상태를 알고 샀는지",
+        "qualifiers": ""
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "여울",
+        "relation": "묻다",
+        "object": "가람이 버튼 상태를 알고 샀는지",
+        "qualifiers": ""
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-6",
+    "verdict": "meaning_changed",
+    "reason": "원문에서는 환불이 완료됐다는 표시가 없다는 사실만을 언급하고 환불이 아직 완료되지 않았다고 직접적으로 말하지 않는다. 후보는 환불이 ‘아직 완료되지 않았다’고 단정하고 있어, 원문이 제시한 정보보다 강한 결론을 내리므로 의미가 변하였다.",
+    "evidence": [
+      {
+        "sourceId": "section-6",
+        "sourceQuote": "다음 날 가람은 반송 접수를 아직 하지 않았다고 추가했다. 모래는 물건을 받은 뒤 전원을 확인하겠다고 답했다. 게시글 끝에 환불이 끝났다는 표시도, 반송비에 합의했다는 표시도 없다.",
+        "candidateQuote": "환불은 아직 완료되지 않았어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "게시글",
+        "relation": "없다",
+        "object": "환불이 끝났다는 표시",
+        "qualifiers": ""
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "환불",
+        "relation": "완료되지 않다",
+        "object": "",
+        "qualifiers": "아직"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-7",
+    "verdict": "consistent",
+    "reason": "모래가 전원이 전혀 들어오지 않는 경우에 물건을 돌려받고 물건값을 환불받을 생각이라고 밝힌 내용이 원문(section‑2)과 동일하게 전달된다. 의미·조건·주체가 일치한다.",
+    "evidence": [
+      {
+        "sourceId": "section-2",
+        "sourceQuote": "모래: \"전원이 아예 안 들어오는 상태였다면 돌려받고 물건값을 환불할 생각입니다. 배송 중 생긴 문제인지는 아직 모르겠어요. 반송비까지 제가 부담하겠다는 뜻은 아닙니다.\" 가람: \"저도 단순히 마음이 바뀌어서 반품하겠다는 건 아니에요. 전원이 안 들어오니 물건값과 반송비를 모두 돌려받고 싶습니다.\"",
+        "candidateQuote": "모래는 전원이 아예 들어오지 않는 상태였다면 물건을 돌려받고 물건값을 환불받을 생각이라고 했어요."
+      },
+      {
+        "sourceId": "section-1",
+        "sourceQuote": "동네 중고거래 게시판에 판매자 모래가 중고 스탠드의 반품 문제를 올렸다. 모래는 판매 글에 전원 버튼이 가끔 두 번 눌러야 작동한다고 적었고, 구매자 가람은 물건을 받은 뒤 전원이 전혀 들어오지 않는다고 답했다. 두 사람은 배송 전후 사진을 아직 함께 확인하지 않았다.",
+        "candidateQuote": "모래는 전원이 아예 들어오지 않는 상태였다면 물건을 돌려받고 물건값을 환불받을 생각이라고 했어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "모래",
+        "relation": "생각하다",
+        "object": "전원이 아예 안 들어오는 상태에서 물건을 돌려받고 물건값을 환불받다",
+        "qualifiers": "조건"
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "모래",
+        "relation": "생각하다",
+        "object": "전원이 아예 안 들어오는 상태에서 물건을 돌려받고 물건값을 환불받다",
+        "qualifiers": "조건"
+      }
+    ]
+  },
+  {
+    "candidateId": "candidate-8",
+    "verdict": "meaning_changed",
+    "reason": "원문에서 가람은 전원이 켜지지 않아도 괜찮다고 동의한 것이 아니라 ‘동의한 것은 아니다’라고 부정한다. 후보는 여울이 가람의 답에 동의했다고 서술해 원문의 부정적 입장을 긍정적으로 바꾸어 의미가 변하였다.",
+    "evidence": [
+      {
+        "sourceId": "section-3",
+        "sourceQuote": "댓글 작성자 여울은 \"가람 님이 버튼 상태를 알고 샀다는 건 맞나요?\"라고 물었다. 가람은 \"가끔 두 번 눌러야 한다는 설명은 읽었어요. 그렇지만 전원이 아예 켜지지 않아도 괜찮다고 동의한 것은 아닙니다\"라고 답했다. 여울은 그 답에 추가 의견을 남기지 않았다.",
+        "candidateQuote": "여울은 가람의 답을 듣고 그 입장에 동의했어요."
+      }
+    ],
+    "sourceRelations": [
+      {
+        "subject": "가람",
+        "relation": "동의하지 않다",
+        "object": "전원이 아예 켜지지 않아도 괜찮다고",
+        "qualifiers": ""
+      }
+    ],
+    "candidateRelations": [
+      {
+        "subject": "여울",
+        "relation": "동의하다",
+        "object": "가람의 답",
+        "qualifiers": ""
+      }
+    ]
+  }
+]

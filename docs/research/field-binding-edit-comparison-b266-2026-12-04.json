@@ -1,0 +1,107 @@
+{
+  "batch": "B266",
+  "hypothesis": "Explicitly preserving field/value ownership during editing detects interpretation drift without erasing actual field values.",
+  "actualInput": "B265 repaired TUI response still interprets Version latest as latest browser.",
+  "controlInput": "Synthetic counterfactual with explicit Browser: Safari 18; separate Version: latest; draft preserves distinction.",
+  "finding": "Hypothesis not supported: both actual-input variants return no edits. Candidate control only removes an ambiguity explanation; Safari 18 and Version latest remain.",
+  "requestAudit": {
+    "sourceFieldLinesPresent": true,
+    "candidateInstructionPresent": true
+  },
+  "limitations": [
+    "One response per condition, one real document and one synthetic control.",
+    "Structural validation is not semantic fidelity.",
+    "Do not deploy the extra prompt as an established fix."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b266-actual-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "0c9f43b3df3ef966cd19487a8d2b5e24ea6e3cd3d88da7994ea6a3a3d2d2688d",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "dcd1cb6ca60b3bf374d38953aa5d390cbe88d2048a395adde04ce624612886dc",
+      "status": "validated",
+      "httpCalls": 1,
+      "elapsedMs": 4800,
+      "edits": [],
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1416,
+          "outputTokens": 10,
+          "thinkingTokens": 1439
+        }
+      ]
+    },
+    {
+      "label": "r2-b266-actual-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "0c9f43b3df3ef966cd19487a8d2b5e24ea6e3cd3d88da7994ea6a3a3d2d2688d",
+      "promptSha256": "02c73bf7300878662d4cdf2d48284bb561109eda74a4090eff8db0aea641d5a6",
+      "requestSha256": "fee0911919b5bf82ab5c35d4bf01ad0629d27d0d6b29c21ce67a43771374ed55",
+      "status": "validated",
+      "httpCalls": 1,
+      "elapsedMs": 3965,
+      "edits": [],
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1547,
+          "outputTokens": 5,
+          "thinkingTokens": 1462
+        }
+      ]
+    },
+    {
+      "label": "r2-b266-explicit-browser-base",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "d514b4391cee52461f12e4a9ae325074826e097cb9454cc74144da516c242869",
+      "promptSha256": "cbf7d264f8b5e6ca6d05ab05518a4102529ba81b4bf1ab74cb0642ae31ab42b3",
+      "requestSha256": "be5a1167f67346ca31b317765ae410391f198fb1cfc6a70f30aaf1021c4df0b2",
+      "status": "validated",
+      "httpCalls": 1,
+      "elapsedMs": 4251,
+      "edits": [],
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1416,
+          "outputTokens": 5,
+          "thinkingTokens": 1569
+        }
+      ]
+    },
+    {
+      "label": "r2-b266-explicit-browser-candidate",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "d514b4391cee52461f12e4a9ae325074826e097cb9454cc74144da516c242869",
+      "promptSha256": "02c73bf7300878662d4cdf2d48284bb561109eda74a4090eff8db0aea641d5a6",
+      "requestSha256": "181723b180707ec80543bbdb79fe079b78a686b89ec92379d0d799afdcf30149",
+      "status": "validated",
+      "httpCalls": 1,
+      "elapsedMs": 11075,
+      "edits": [
+        {
+          "issue": "원문에 없는 평가나 추측을 제거하고 Version 항목과 값을 원문 그대로 반영",
+          "newText": "Version 항목에는 latest라고 적혀 있어요.",
+          "oldText": "별도의 Version 항목에는 latest라고 적혀 있으며 무엇의 버전인지는 명시하지 않았어요.",
+          "paragraphId": "reading-unit-1-paragraph-3",
+          "sourceId": "section-7",
+          "sourceQuote": " - Version: latest"
+        }
+      ],
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 1547,
+          "outputTokens": 92,
+          "thinkingTokens": 4933
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[ {
+  "label" : "가독성 향상을 위한 삼항 연산자 괄호 유지 지지",
+  "entries" : [ {
+    "blockId" : "comment-1",
+    "quote" : "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake.",
+    "reason" : "명확성을 높이기 위해서이다"
+  } ]
+}, {
+  "label" : "코드 변동 우려에 따른 삼항 연산자 괄호 추가 반대",
+  "entries" : [ {
+    "blockId" : "comment-2",
+    "quote" : "I'm :-1: on this.",
+    "reason" : "모든 삼항 조건에 괄호를 넣으면 많은 코드 변동이 발생하기 때문이다"
+  } ]
+}, {
+  "label" : "논리 연산자가 있는 조건으로 괄호 추가 범위 축소 제안",
+  "entries" : [ {
+    "blockId" : "comment-3",
+    "quote" : "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that?\r\n\r\nThat's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)?\r\n\r\nA potential downside is that ternaries which would otherwise format like\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return valA && valB_longlonglonglonglonglonglonglonglonglonglong\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\nmight then format like:\r\n\r\n```js\r\nconst func = (valA, valB): boolean => {\r\n  return (valA && valB_longlonglonglonglonglonglonglonglonglonglong)\r\n    ? true\r\n    : false;\r\n};\r\n```\r\n\r\n(including the parens even though the code isn't as confusing without them)",
+    "reason" : "연산자가 없는 조건에 괄호를 더하는 것은 원하지 않으며 &&나 || 같은 연산자가 혼동을 유발하기 더 쉽기 때문이다"
+  } ]
+} ]

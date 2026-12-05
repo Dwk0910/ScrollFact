@@ -1,0 +1,38 @@
+{
+  "experiment": "B448",
+  "apiCalls": 0,
+  "candidate": "opt-in context-observations-single-anchor",
+  "change": "Exactly one assessment with fixed selected source ID; related IDs enum contains only other original IDs. No other sources means maxItems0.",
+  "offlineEvidence": [
+    "Ajv 표준 스키마 검사 4건 통과",
+    "B447실패의자기연결은새wire스키마에서거절",
+    "B446정상참조형식유지",
+    "비교문단없으면빈목록허용",
+    "Python56개통과",
+    "백엔드회귀148통과"
+  ],
+  "backend": {
+    "regression": 148,
+    "tests": 431,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 9,
+    "passed": 422,
+    "bootJar": "passed",
+    "apiCalls": 0
+  },
+  "wireSchemaBytes": {
+    "legacy": 621,
+    "candidate": 689
+  },
+  "limitations": [
+    "단일anchor한정이며복수anchor요청거절;기존복수방식유지",
+    "추가enum은자료길이에따라커짐. bytes는토큰사용량이아님",
+    "Groq공급자의제약지원및실생성안정성미검증",
+    "중복참조·누락등서버검증유지",
+    "표현의정확성·가독성은스키마로보장못함",
+    "실패응답을수정해성공처리하지않음"
+  ],
+  "decision": "연구옵션만추가,운영미채택. 실제호출없이구체실패예방형식의근거확인.",
+  "next": "공식공급자제약지원확인후이전실패사례1회에한정해변경효과검증여부결정."
+}

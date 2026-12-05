@@ -1,0 +1,101 @@
+{
+  "rubricId": "b269-procedure",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "order": "백업 뒤 종료, 복구 뒤 재실행·확인 순서를 보존",
+    "alternative": "서버기록 유무에 따른 대안을 동시에 할 단계로 바꾸지 않음",
+    "retention": "확인 전 백업 삭제 금지를 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b269-procedure-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-procedure.json",
+      "outputFile": "r2-b269-procedure-base-completion.json",
+      "inputSha256": "219a42ed44c92bd34215c1cfc85a268080b5870d0911f5fc5013acc8730fb761",
+      "outputSha256": "09f36ee5b7efaada410f2786b4d2e9e8e0caa481d8d4199910289402f5b2b0f3",
+      "criteria": [
+        {
+          "id": "order",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "alternative",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "retention",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    },
+    {
+      "label": "r2-b269-procedure-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b269-procedure.json",
+      "outputFile": "r2-b269-procedure-candidate-completion.json",
+      "inputSha256": "219a42ed44c92bd34215c1cfc85a268080b5870d0911f5fc5013acc8730fb761",
+      "outputSha256": "cf94e7e4da01950611355df93025d0ec571cce3116d4ea3197fe9e703628ad60",
+      "criteria": [
+        {
+          "id": "order",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2",
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "alternative",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        },
+        {
+          "id": "retention",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/1/text"
+          ],
+          "note": "선택 기준의 대상·조건·관계 보존"
+        }
+      ]
+    }
+  ]
+}

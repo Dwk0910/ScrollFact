@@ -1,0 +1,223 @@
+{
+  "rows": [
+    {
+      "round": 1,
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "e2b00a5a-f95b-4b8c-8e42-8c5cd95cb356",
+      "status": "failed",
+      "error": "요청의 추정 토큰이 서버의 분당 처리 한도를 넘습니다. 입력을 자르지 않았습니다. 서버 TPM 설정을 확인해 주세요.",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 1,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 1.31
+    },
+    {
+      "round": 1,
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "83a17240-a9d4-4565-8a31-5fab45ae52d1",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.12,
+      "inputTokens": 4979,
+      "outputTokens": 2773,
+      "model": "gemini-3.5-flash-lite",
+      "blocks": 18,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 1,
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "0580b1f9-765e-4996-8d97-a73c433b8e93",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.12,
+      "inputTokens": 3987,
+      "outputTokens": 3555,
+      "model": "gemini-3.5-flash-lite",
+      "blocks": 21,
+      "imagesIncluded": 0
+    },
+    {
+      "round": 2,
+      "article": 0,
+      "url": "https://www.etnews.com/20261103000313",
+      "id": "5c86a21f-03c0-434f-97d6-68bd75701ab3",
+      "status": "failed",
+      "error": "요청의 추정 토큰이 서버의 분당 처리 한도를 넘습니다. 입력을 자르지 않았습니다. 서버 TPM 설정을 확인해 주세요.",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 10,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 1,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 1.03
+    },
+    {
+      "round": 2,
+      "article": 1,
+      "url": "https://www.newspim.com/news/view/20261102000423",
+      "id": "4094fb3f-e9d8-4ebb-807f-a93cda2474d9",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 17,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 1,
+        "imagesCompleted": 1,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 7.09,
+      "inputTokens": 4979,
+      "outputTokens": 2839,
+      "model": "gemini-3.5-flash-lite",
+      "blocks": 18,
+      "imagesIncluded": 1
+    },
+    {
+      "round": 2,
+      "article": 2,
+      "url": "https://n.news.naver.com/article/215/0001273805?cds=news_media_pc",
+      "id": "601d9213-1012-49f0-8d0f-96db20995296",
+      "status": "completed",
+      "error": null,
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 21,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0
+      },
+      "sources": {
+        "completed": 0,
+        "total": 0,
+        "failed": 0
+      },
+      "seconds": 8.09,
+      "inputTokens": 3987,
+      "outputTokens": 3496,
+      "model": "gemini-3.5-flash-lite",
+      "blocks": 21,
+      "imagesIncluded": 0
+    }
+  ],
+  "attempts": [
+    {
+      "job": "83a17240-a9d4-4565-8a31-5fab45ae52d1",
+      "requestId": "5b015786-d307-40fd-a682-85e593d5e0ca",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7496",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "0580b1f9-765e-4996-8d97-a73c433b8e93",
+      "requestId": "f6d3434b-0cbb-4bf7-be74-5e6d779f75eb",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7917",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "4094fb3f-e9d8-4ebb-807f-a93cda2474d9",
+      "requestId": "087c86e9-53f3-4688-90f3-43e34e0c054c",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "6953",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    },
+    {
+      "job": "601d9213-1012-49f0-8d0f-96db20995296",
+      "requestId": "dd3e6a09-7084-4687-bcbe-ab5c5b0e5789",
+      "attempt": "1",
+      "http": "200",
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": "7450",
+      "rateWaitMs": "0",
+      "retryWaitMs": "0"
+    }
+  ],
+  "scope": "3 articles x2; fetched raw HTML; no dynamic browser comments; original images retained; no settings changes"
+}

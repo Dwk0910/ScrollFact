@@ -1,0 +1,24 @@
+{
+  "cause": "B669 직접 java 실행이 기존 .env.groq 로딩 절차를 생략함; Gemini 프로필 복원과 ReplyGuard 연결은 별개",
+  "fix": "기존 실행기에 --jar/--java 추가;같은검증JAR를키로딩실행기로재시작",
+  "mainProfilePreserved": true,
+  "generations": 2,
+  "http200": 2,
+  "usage": [
+    {
+      "promptTokens": 982,
+      "completionTokens": 560
+    },
+    {
+      "promptTokens": 984,
+      "completionTokens": 177
+    }
+  ],
+  "manualReview": "범위 오해를 발견하고 본인의 연장 찬성 입장을 유지. 정확한 반대는 수정하지 않음. 수정안의 감사 표현/소음 방안 질문은 선택적 제안으로 추가되어 자동적용 금지 유지.",
+  "limitations": [
+    "두 합성 사례로 전반적 의미 정확도/서비스 지연 SLA를 주장하지 않음",
+    "확장 입력창 감지/제안적용 전체UI 검증은 별도",
+    "현재 Groq 키는 기존 파일/환경 입력이며 프로필 설정 API 저장 지원은 없음"
+  ],
+  "next": "서비스 기능별 실제지원/잔여통합 감사. 반복 프롬프트 튜닝 재개하지 않음."
+}

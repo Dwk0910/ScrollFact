@@ -1,0 +1,70 @@
+{
+  "label": "r2-b563-production-community",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "research-2",
+  "startedAt": 1796395896384,
+  "contract": "production-narrative",
+  "caseSha256": "c9c4dc4736dabb8f258f9a73857c82ca2032228efe6527505b8241a9c8506070",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 9,
+  "sourceCharacters": 802,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796395896434
+    },
+    {
+      "stage": "retry_wait",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796395897835
+    },
+    {
+      "stage": "requesting",
+      "attempt": 2,
+      "maxAttempts": 2,
+      "at": 1796395898553
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "requestSha256": "fd5a43490cc680b55aa66a8e4ce85354ce9966873797f6ef3259382388190464",
+  "status": "failed",
+  "errorType": "ApiFailure",
+  "code": "provider_failed",
+  "providerHttp": 503,
+  "providerStatus": "UNAVAILABLE",
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 1400,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "provider_failed",
+      "elapsedMs": 5776,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    }
+  ],
+  "httpCalls": 2,
+  "finishedAt": 1796395904337,
+  "requestId": "8d71f18b-8a29-4524-b08a-f3e97253a60c",
+  "elapsedMs": 7953
+}

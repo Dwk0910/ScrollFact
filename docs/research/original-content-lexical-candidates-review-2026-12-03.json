@@ -1,0 +1,109 @@
+{
+  "scope": "Research-only local BM25-style word/Korean-bigram candidate ranking plus adjacent2 passages. No API calls, no semantic relation assertions.",
+  "parameters": {
+    "topK": 8,
+    "adjacentRadius": 2
+  },
+  "sourceCount": 165,
+  "candidateCount": 1809,
+  "allOrderedPairs": 27060,
+  "preexistingPriorityPairCoverage": [
+    {
+      "left": "nps-93",
+      "right": "nps-112",
+      "retrieved": false,
+      "reasons": []
+    },
+    {
+      "left": "nps-93",
+      "right": "nps-122",
+      "retrieved": false,
+      "reasons": []
+    },
+    {
+      "left": "nps-93",
+      "right": "nps-131",
+      "retrieved": false,
+      "reasons": []
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-113",
+      "retrieved": true,
+      "reasons": [
+        "adjacent",
+        "lexical"
+      ]
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-114",
+      "retrieved": true,
+      "reasons": [
+        "adjacent",
+        "lexical"
+      ]
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-128",
+      "retrieved": true,
+      "reasons": [
+        "lexical"
+      ]
+    }
+  ],
+  "limitations": [
+    "Manually selected priority pairs are diagnostic, not complete recall labels.",
+    "Lexical overlap does not establish same subject/time/condition or truth.",
+    "Different wording and distant exceptions can be missed; neighboring question/answer blocks can consume candidate slots.",
+    "Korean bigram test is mechanical only; real multi-platform Korean retrieval quality unmeasured.",
+    "Do not run one AI request per candidate pair; preserve whole original source and batch candidates for review."
+  ],
+  "validation": {
+    "pythonUnitTests": 3,
+    "failures": 0,
+    "backendOrFrontendChanged": false
+  },
+  "decision": "All diagnostic pairs considered in either retrieval direction; inspect values, do not assign semantic direction from retrieval. Preserve failures beyond these known pairs and test actual relation selection.",
+  "undirectedRetrievalDiagnostic": [
+    {
+      "left": "nps-93",
+      "right": "nps-112",
+      "eitherDirection": true,
+      "reverseRetrieved": true
+    },
+    {
+      "left": "nps-93",
+      "right": "nps-122",
+      "eitherDirection": false,
+      "reverseRetrieved": false
+    },
+    {
+      "left": "nps-93",
+      "right": "nps-131",
+      "eitherDirection": false,
+      "reverseRetrieved": false
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-113",
+      "eitherDirection": true,
+      "reverseRetrieved": true
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-114",
+      "eitherDirection": true,
+      "reverseRetrieved": true
+    },
+    {
+      "left": "nps-112",
+      "right": "nps-128",
+      "eitherDirection": true,
+      "reverseRetrieved": true
+    }
+  ],
+  "uniqueUnorderedCandidates": 1179,
+  "evaluationCaution": "Specific ID-pair misses must not be described as total loss of a condition: repeated general rules can yield alternative candidate pairs. See original-content-candidate-budget-review-2026-12-03.json. Candidate availability is still not semantic relation correctness."
+}

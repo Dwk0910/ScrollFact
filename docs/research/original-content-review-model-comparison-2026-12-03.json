@@ -1,0 +1,34 @@
+{
+  "scope": "Same metadata-bearing input and existing fidelity prompt; compare 3.5 whole/sentence with prior 3.1. Not simultaneous or broad model ranking.",
+  "expected": {
+    "a17": "Detect invented online-first and weakened condition",
+    "a42": "Detect macro-unavailable/unsafe fusion",
+    "a63": "Accept faithful partial paraphrase",
+    "a85": "Accept faithful partial paraphrase"
+  },
+  "sentenceChecks": [
+    "a17/s7 detect priority",
+    "a42/s8 detect fusion",
+    "a42/s6 no false speaker correction"
+  ],
+  "decision": "No operational model switch based on single generation. Review exact reasons, not only labels.",
+  "results": {
+    "B205Whole": "All 4 consistent: misses both known errors, controls accepted.",
+    "B205Sentences": "17 assessments: a17/s7 meaning_changed with exact priority/condition explanation; a42/s8 still consistent; no false speaker alarm.",
+    "B206PriorityAlone": "Same a17/s7 now consistent, rationale rewrites faulty text as if original condition were preserved.",
+    "B206ConditionAlone": "a42/s8 still consistent; quotes two separate source conditions while ignoring their fusion in candidate.",
+    "execution": {
+      "tasks": 4,
+      "httpCalls": 6,
+      "byTask": {
+        "r2-b205-whole": 2,
+        "r2-b205-sentences": 1,
+        "r2-b206-priority": 1,
+        "r2-b206-condition": 2
+      },
+      "status": "all fidelity_validated; terminal sessions"
+    },
+    "conclusion": "Single detected error in sentence batch did not reproduce in isolated request. Isolation and model substitution insufficient; do not add repeated reviewers as a meaning certification stage or choose model based on this one success."
+  },
+  "next": "Retain failures as regression corpus. Resume final explanation generation across distinct full documents, using known actor/condition/alternative checks plus fresh cases; avoid further tuning this same reviewer on the same two errors without a distinct hypothesis."
+}

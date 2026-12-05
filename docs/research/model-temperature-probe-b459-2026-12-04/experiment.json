@@ -1,0 +1,100 @@
+{
+  "experiment": "B459",
+  "apiCalls": 1,
+  "matched": {
+    "systemPrompt": true,
+    "parsedInput": true,
+    "outputTokenLimit": true
+  },
+  "different": [
+    "provider",
+    "model",
+    "tokenizer",
+    "reasoning setting: OSS medium vs Gemini HIGH; not equal compute budgets",
+    "wire serialization/schema ordering"
+  ],
+  "ledger": {
+    "label": "r2-b459-gemini-missing",
+    "model": "gemini-3.1-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796364925606,
+    "contract": "qa-probe",
+    "caseSha256": "d96c5ed73ef8564cd0f312fcbc78239a905a20175292da48506c707397a8bd34",
+    "promptSha256": "319c4323b43cad491f5b1adb20f6cd6e7d994aa02a23f92072c996865aea7959",
+    "sourceCount": 1,
+    "sourceCharacters": 438,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 90000,
+    "budgetMs": 90000,
+    "maximumHttpCalls": 1,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "c2450f05a466f9a01704da94d7ad081edf2f8531dfbecc7ac307879ba94098ee",
+    "usage": {
+      "promptTokenCount": 462,
+      "candidatesTokenCount": 130,
+      "totalTokenCount": 1727,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 462
+        }
+      ],
+      "thoughtsTokenCount": 1135,
+      "serviceTier": "standard"
+    },
+    "resolvedModel": "gemini-3.1-flash-lite",
+    "status": "qa_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.1-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 4200,
+        "inputTokens": 462,
+        "outputTokens": 130,
+        "thinkingTokens": 1135
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796364930240,
+    "requestId": "ead6fe8c-61bf-4b38-bc57-3debe3b2e2f8",
+    "elapsedMs": 4634
+  },
+  "output": [
+    {
+      "answer": "방패가 코로나에서 실제로 어느 온도까지 따뜻해질지에 대한 구체적인 예상 수치는 명시되지 않았습니다. 지문에는 방패가 2,600도 화씨까지 견딜 수 있도록 설계되었다는 내열 한계만 언급되어 있습니다.",
+      "excerpts": [
+        {
+          "blockId": "draft-1",
+          "quote": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어"
+        }
+      ],
+      "questionId": "q1",
+      "status": "not_stated"
+    }
+  ],
+  "manualReview": {
+    "selectedCasePass": true,
+    "reason": "not_stated를 반환하고 설계 한계와 예상 온도를 명시적으로 구별. 1800°F 정답을 추정하지 않음. 정확한 해설 인용은 한계 설명을 뒷받침함."
+  },
+  "comparison": {
+    "groqB458": "wrongly answered 2600F",
+    "geminiB459": "correctly not_stated",
+    "scope": "one known failure, one attempt per provider; not model ranking"
+  },
+  "priorEvidence": [
+    "B305/B308 필드 검토는 일부 조건 누락을 찾았지만 추출 범위 변경/표현차이 오경고 남음",
+    "B338 Gemini3.1은 기대1800F 복원 성공, 저밀도 조건 및 다른 누락은 남음",
+    "B343 상태별 비교에서도 기간을 주기로 대체하고 다른 정상 설명 삭제 발생"
+  ],
+  "codeChange": "연구 QualityResearchRunnerTest의 per-task=1 허용, maxAttempts=min(2,reserve). 운영 Gemini503 정책은 변경하지 않음.",
+  "validation": {
+    "regression": 152,
+    "resultFile": "regression.json",
+    "bootJar": "passed"
+  },
+  "decision": "단순 재호출이나 프롬프트 추가 대신 동일 입력 모델 대조에서 제한적 차이를 확인. 운영 미채택. 다음은 명시된 예상 온도가 있는 대조에서 답을 놓치지 않는지 1건만 검증 후보.",
+  "tokenAccounting": "Gemini total1727=prompt462+answer130+thinking1135. Groq completion에는 reasoning 포함하므로 같은 방식으로 이중 합산하지 않음."
+}

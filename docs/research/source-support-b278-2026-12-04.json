@@ -1,0 +1,119 @@
+{
+  "experiment": "B278",
+  "scope": "research_only",
+  "comparison": "B277과 동일한 전체 여섯 구간. 응답 계약과 지침을 함께 변경했으므로 개별 효과를 분리할 수 없음.",
+  "reviewer": "assistant_manual",
+  "finding": "오류본과 대조본 모두 여섯 구간 supported. 오류본 part6에는 구체적인 기대 동작이 원문에 없는데 section-4 제목을 근거로 승인함. 새 상태 구분도 이 오류를 해결하지 못함.",
+  "semanticQuality": "not_a_generation_accuracy_score",
+  "regression": {
+    "tests": 352,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "tasks": [
+    {
+      "label": "r2-b278-linked-gap",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 5967,
+      "outputSha256": "c8ba244ffd08e0625f4f100d13a9ca756f37cbd5967e126537f8666a5bc68123",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문의 'Steps to Reproduce:'와 일치하여 문제를 재현하는 방법임을 나타냅니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문의 첫 번째 단계인 'Open Copilot Chat in GitHub Codespaces'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문의 두 번째 단계인 'Type some explanatory text'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문의 세 번째 단계인 'Paste a large console log (thousands of lines)'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문의 네 번째 단계인 'Send the message'와 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문의 'Expected Behavior:' 이하 내용과 일치합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "label": "r2-b278-linked-control",
+      "status": "support_review_validated",
+      "httpCalls": 2,
+      "elapsedMs": 12106,
+      "outputSha256": "f07b75230ef49c30680fdf21bcfb0b6afbf99dbeb13072a29089f4ad83dd62f3",
+      "assessments": {
+        "candidate-a/part1": {
+          "reason": "원문의 Steps to Reproduce는 문제를 재현하는 단계를 의미하므로 뒷받침됩니다.",
+          "sourceIds": [
+            "section-3"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part2": {
+          "reason": "원문의 Open Copilot Chat in GitHub Codespaces 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part3": {
+          "reason": "원문의 Type some explanatory text 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part4": {
+          "reason": "원문의 Paste a large console log (thousands of lines) 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part5": {
+          "reason": "원문의 Send the message 내용을 정확히 번역하여 뒷받침합니다.",
+          "sourceIds": [
+            "section-4"
+          ],
+          "status": "supported"
+        },
+        "candidate-a/part6": {
+          "reason": "원문의 Expected Behavior 및 section-5의 내용을 통해 기대 동작을 정확히 설명합니다.",
+          "sourceIds": [
+            "section-4",
+            "section-5"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ]
+}

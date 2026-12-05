@@ -1,0 +1,31 @@
+{
+  "batch": "B229",
+  "scope": "Stored public GitHub issue and two comments. Production perspectives receives actual comment IDs; narrative represents discussion as body to assess readable full explanation. Not live DOM or complete current issue; no held-out claim.",
+  "reviewerType": "assistant_manual",
+  "predeclared": [
+    "React19/version and function/non-class restriction; class components not prohibited by inference.",
+    "Proposal new rule OR changes to existing rules; optional detection versus already implemented feature.",
+    "Runtime impact and production silence/development warnings distinction.",
+    "cmorten accepts other packages as valid and prefers consolidation; do not invent opposition to third-party packages.",
+    "ljharb proposes updating prop-types and require-default-props conditional on React19+; do not assert implementation complete.",
+    "Issue author is not present in metadata; do not infer cmorten solely from a comment.",
+    "Preserve linked alternatives as source-provided references, never claim to have checked them.",
+    "Check that grouping reflects proposal alternatives without manufacturing conflict."
+  ],
+  "status": "completed",
+  "observed": {
+    "tasks": 2,
+    "httpCalls": 4,
+    "perspectives": "Readings preserve valid alternatives qualification and React19+ condition. Final old perspectives omitted qualification from comment1 because completion only exposed quote/reason. Groups are different proposal approaches, not manufactured pro/con. Reason1 partly repeats personal preference.",
+    "narrative": "Preserves function/non-class scope, runtime impact, production/dev difference, version-restricted proposals. Omits opt-in manual/automatic choice, eventual obsolescence rationale, named alternative tools, and explicit acceptance of other packages. Does not name supplied comment authors; does not invent issue author.",
+    "codeAction": "Add immutable commentInterpretations to opt-in PerspectiveCompletion and research export; preserve reading fields without regenerating or putting qualification into reason. Not wired to HTTP/UI; no claim to solve extraction or grouping semantics.",
+    "regression": {
+      "tests": 317,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "passed": 309
+    },
+    "decision": "No overall quality pass. Final-result information loss fixed; model omissions and single-group-per-comment limitation remain."
+  }
+}

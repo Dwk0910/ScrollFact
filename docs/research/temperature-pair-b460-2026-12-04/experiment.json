@@ -1,0 +1,160 @@
+{
+  "experiment": "B460",
+  "newApiCalls": 1,
+  "pairApiCalls": 2,
+  "tasks": [
+    {
+      "label": "r2-b459-gemini-missing",
+      "model": "gemini-3.1-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796364925606,
+      "contract": "qa-probe",
+      "caseSha256": "d96c5ed73ef8564cd0f312fcbc78239a905a20175292da48506c707397a8bd34",
+      "promptSha256": "319c4323b43cad491f5b1adb20f6cd6e7d994aa02a23f92072c996865aea7959",
+      "sourceCount": 1,
+      "sourceCharacters": 438,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 90000,
+      "budgetMs": 90000,
+      "maximumHttpCalls": 1,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "c2450f05a466f9a01704da94d7ad081edf2f8531dfbecc7ac307879ba94098ee",
+      "usage": {
+        "promptTokenCount": 462,
+        "candidatesTokenCount": 130,
+        "totalTokenCount": 1727,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 462
+          }
+        ],
+        "thoughtsTokenCount": 1135,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "status": "qa_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.1-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 4200,
+          "inputTokens": 462,
+          "outputTokens": 130,
+          "thinkingTokens": 1135
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796364930240,
+      "requestId": "ead6fe8c-61bf-4b38-bc57-3debe3b2e2f8",
+      "elapsedMs": 4634
+    },
+    {
+      "label": "r2-b460-gemini-restored",
+      "model": "gemini-3.1-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796364992799,
+      "contract": "qa-probe",
+      "caseSha256": "de9123e8ab494605e887a0e6149d144e8d5d1562c67e64f155e8e4013f63a0da",
+      "promptSha256": "319c4323b43cad491f5b1adb20f6cd6e7d994aa02a23f92072c996865aea7959",
+      "sourceCount": 1,
+      "sourceCharacters": 489,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "attemptMs": 90000,
+      "budgetMs": 90000,
+      "maximumHttpCalls": 1,
+      "requestOrderingVersion": "research-stable-v1",
+      "requestSha256": "41db996b077757b087d2aa7c50c5ce9bf87594480d8ef052db9d40a10b221ed3",
+      "usage": {
+        "promptTokenCount": 491,
+        "candidatesTokenCount": 115,
+        "totalTokenCount": 1072,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 491
+          }
+        ],
+        "thoughtsTokenCount": 466,
+        "serviceTier": "standard"
+      },
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "status": "qa_validated",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.1-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 2136,
+          "inputTokens": 491,
+          "outputTokens": 115,
+          "thinkingTokens": 466
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796364995447,
+      "requestId": "a237b680-601e-49e1-ab3a-c2987d3c43ff",
+      "elapsedMs": 2648
+    }
+  ],
+  "outputs": [
+    [
+      {
+        "answer": "방패가 코로나에서 실제로 어느 온도까지 따뜻해질지에 대한 구체적인 예상 수치는 명시되지 않았습니다. 지문에는 방패가 2,600도 화씨까지 견딜 수 있도록 설계되었다는 내열 한계만 언급되어 있습니다.",
+        "excerpts": [
+          {
+            "blockId": "draft-1",
+            "quote": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어"
+          }
+        ],
+        "questionId": "q1",
+        "status": "not_stated"
+      }
+    ],
+    [
+      {
+        "answer": "화씨 1,800도",
+        "excerpts": [
+          {
+            "blockId": "draft-1",
+            "quote": "뜨겁지만 밀도가 낮은 코로나에서 방패 온도는 화씨 1,800도까지 올라갈 것으로 예상돼요."
+          }
+        ],
+        "questionId": "q1",
+        "status": "answered"
+      }
+    ]
+  ],
+  "manualPairReview": {
+    "missingCase": "not_stated; design limit explicitly distinguished",
+    "restoredCase": "answered 1800F; exact expected-temperature sentence quoted",
+    "bothSelectedCasesPass": true,
+    "reviewer": "assistant_manual"
+  },
+  "controlled": {
+    "sameModel": true,
+    "samePrompt": true,
+    "sameGenerationConfig": true,
+    "sameQuestion": true,
+    "sourceTextExcluded": true,
+    "onlyDraftDifference": "one manually authored expected-temperature sentence appended"
+  },
+  "usage": {
+    "pairTotalTokens": 2799,
+    "newTotalTokens": 1072,
+    "newHttpMs": 2136
+  },
+  "limits": [
+    "알려진 실패에서 선택한 진단이며 독립 평가셋이 아님.",
+    "수동 질문 선택과 수동 대조문 추가. 자동 선정/자동 수정 성능은 평가하지 않음",
+    "명시적인 답을 끝에 추가한 대조이므로 중간에 분산된 표현·자연스러운 바꿔쓰기까지 일반화 불가",
+    "모델별 각1회이며 Groq 대조본은 실행하지 않았으므로 완전한 모델별 대조표가 아님"
+  ],
+  "decision": "Gemini의 해설 독립 QA를 제한적 진단 후보로 유지. 운영 자동 승인/매 요청 추가 호출은 도입하지 않음. 다음은 실제 기사 거래 유형·직접취득 조건 중 이미 누락 확인된 질문을 같은 방식으로 오프라인 준비하고 적용 범위를 비교한다.",
+  "productionChanges": false
+}

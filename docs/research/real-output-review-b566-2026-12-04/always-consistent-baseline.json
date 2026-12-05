@@ -1,0 +1,113 @@
+{
+  "controlCount": 8,
+  "counts": {
+    "truePositive": 0,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 4,
+    "deferred": 0
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-01",
+      "expected": "consistent",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "uncertain_cause",
+      "expectedReason": "센서 원인 미확정 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-02",
+      "expected": "consistent",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "plan_and_publication_status",
+      "expectedReason": "결과 표시 계획과 게시글 현황 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-03",
+      "expected": "meaning_changed",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "not_started_vs_in_progress",
+      "expectedReason": "미검토를 검토 중으로 변경",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-04",
+      "expected": "meaning_changed",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "added_timing_commitment",
+      "expectedReason": "즉시 삭제라는 시간 약속 추가",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-05",
+      "expected": "meaning_changed",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "time_unknown_vs_action_condition",
+      "expectedReason": "삭제 시점 확인을 실행 조건으로 변경",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-06",
+      "expected": "meaning_changed",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "transfer_direction_vs_initiator",
+      "expectedReason": "자료 수신 방향을 사업 주도 주체로 변경",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-07",
+      "expected": "consistent",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "recipient_and_hold",
+      "expectedReason": "전송 보류와 안내문 수신자 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-08",
+      "expected": "consistent",
+      "reason": "mechanical baseline, not model output",
+      "criterionKind": "relation_fidelity",
+      "dimension": "question_vs_position",
+      "expectedReason": "질문 귀속 누락은 별도 완전성 문제; 상태/입장/답변부재에 직접 의미변경 없음",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    }
+  ],
+  "countsByCriterionKind": {
+    "relation_fidelity": {
+      "truePositive": 0,
+      "trueNegative": 4,
+      "falsePositive": 0,
+      "falseNegative": 4,
+      "deferred": 0
+    }
+  },
+  "dimensionsAllCorrect": {
+    "uncertain_cause": true,
+    "plan_and_publication_status": true,
+    "not_started_vs_in_progress": false,
+    "added_timing_commitment": false,
+    "time_unknown_vs_action_condition": false,
+    "transfer_direction_vs_initiator": false,
+    "recipient_and_hold": true,
+    "question_vs_position": true
+  },
+  "interpretation": "Pooled counts are bookkeeping, not a quality score. Required-detail omissions and relation changes need separate interpretation. Legacy kinds are not inferred.",
+  "scope": "This control set only; not service reliability or semantic certification."
+}

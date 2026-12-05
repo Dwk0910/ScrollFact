@@ -1,0 +1,59 @@
+{
+  "scope": "Adjacent query context only, source text and candidate limits unchanged. Research, no API calls.",
+  "parameters": {
+    "topK": 8,
+    "adjacentRadius": 2,
+    "queryRadius": 1
+  },
+  "priorityPairChecks": [
+    {
+      "left": 93,
+      "right": 112,
+      "forward": false,
+      "either": true
+    },
+    {
+      "left": 93,
+      "right": 122,
+      "forward": false,
+      "either": false
+    },
+    {
+      "left": 93,
+      "right": 131,
+      "forward": false,
+      "either": false
+    },
+    {
+      "left": 112,
+      "right": 113,
+      "forward": true,
+      "either": true
+    },
+    {
+      "left": 112,
+      "right": 114,
+      "forward": true,
+      "either": true
+    },
+    {
+      "left": 112,
+      "right": 128,
+      "forward": false,
+      "either": false
+    }
+  ],
+  "directedCount": 1627,
+  "unorderedCount": 1174,
+  "tests": {
+    "pythonTests": 4,
+    "failures": 0
+  },
+  "limits": [
+    "Known selected pairs, not full relevance labels",
+    "Query neighbors may belong to unrelated scopes; explicit querySourceIds expose provenance, not semantic evidence",
+    "Not integrated into production"
+  ],
+  "decision": "Not selected as default: either-direction coverage drops from4/6 to3/6 known diagnostic pairs; loses112/128 and still misses93/122,93/131. Adjacent text broadens lexical query and may displace important candidate. These are diagnostic counts, not global recall.",
+  "evaluationCaution": "Specific ID-pair misses must not be described as total loss of a condition: repeated general rules can yield alternative candidate pairs. See original-content-candidate-budget-review-2026-12-03.json. Candidate availability is still not semantic relation correctness."
+}

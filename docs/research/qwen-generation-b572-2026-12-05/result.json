@@ -1,0 +1,38 @@
+{
+  "label": "groq-b572-qwen-production-community",
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "contract": "narrative-initial",
+  "reasoningEffort": "none",
+  "semanticQuality": "not_scored",
+  "caseSha256": "3fa168b598d7ba8aaf91a675f51af418e6e2e5b7fe34a7c34b1ed2e7d3f29098",
+  "capturedRequestSha256": "f86ff0a228ff777c7203fe2acac2b97f0f90737a53e8489742333133d1308816",
+  "requestSha256": "72934f90db304e9f7d7e1638ea6cd54c59d6fbdd1acc1adf7fddf5f643ff95d6",
+  "startedAt": 1796424786316,
+  "status": "failed",
+  "reasoningFormat": "provider_default",
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "http": 400,
+      "rateHeaders": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "3995",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "30.037s"
+      },
+      "providerErrorCode": "json_validate_failed",
+      "classification": "HTTP_400",
+      "elapsedMs": 829
+    }
+  ],
+  "errorType": "Failure",
+  "reason": "HTTP_400",
+  "httpCalls": 1,
+  "finishedAt": 1796424787161,
+  "elapsedMs": 845
+}

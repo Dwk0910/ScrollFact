@@ -1,0 +1,172 @@
+{
+  "experiment": "B371",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b371-korean-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "1b68973d0d4979bb4c46023aae33d9edbb8b6fc8236c5a3b9b60cf06877c668a",
+      "requestOrderingVersion": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796348626059,
+      "finishedAt": 1796348660879,
+      "elapsedMs": 34820,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b371-korean-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "1b68973d0d4979bb4c46023aae33d9edbb8b6fc8236c5a3b9b60cf06877c668a",
+      "requestOrderingVersion": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796348676897,
+      "finishedAt": 1796348711358,
+      "elapsedMs": 34461,
+      "httpCalls": 3,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b371-korean-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 17396,
+      "inputTokens": 3001,
+      "outputTokens": 716,
+      "thinkingTokens": 4830,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b371-korean-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 16886,
+      "inputTokens": 4189,
+      "outputTokens": 817,
+      "thinkingTokens": 5074,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b371-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 16594,
+      "inputTokens": 3001,
+      "outputTokens": 981,
+      "thinkingTokens": 4216,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b371-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 2,
+      "http": 503,
+      "elapsedMs": 4064,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b371-korean-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 3,
+      "http": 200,
+      "elapsedMs": 12687,
+      "inputTokens": 3959,
+      "outputTokens": 473,
+      "thinkingTokens": 3070,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "preservationChecks": [
+    {
+      "label": "r2-b371-korean-31",
+      "protected": [
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 0,
+          "textSha256": "590701efd686fbc504a88f46c1e0f763c047b08821f651b8769a59f98ed080e5",
+          "unchanged": true
+        }
+      ],
+      "titlesUnchanged": true,
+      "finalHas82_3": true,
+      "caveat": "final82.3 is observed, not guaranteed by protection for editable paragraphs"
+    },
+    {
+      "label": "r2-b371-korean-35",
+      "protected": [
+        {
+          "unitIndex": 0,
+          "paragraphIndex": 0,
+          "textSha256": "ffe5f4a5e821a2be742e467df6d8416338c7aeae2c124f45027ac9f439ea6ff3",
+          "unchanged": true
+        },
+        {
+          "unitIndex": 1,
+          "paragraphIndex": 0,
+          "textSha256": "14a142c745d4f56e5b0e8d7fc091dfd242c617be17409b4a8dc63502397f6374",
+          "unchanged": true
+        }
+      ],
+      "titlesUnchanged": true,
+      "finalHas82_3": true,
+      "caveat": "final82.3 is observed, not guaranteed by protection for editable paragraphs"
+    }
+  ],
+  "finding": "Both models completed initial generation plus paragraph-level structural repair. Target-specific schema accepted. Protected text and titles preserved in both runs.",
+  "limitations": [
+    "New generated drafts, not fixed-draft comparison. One article per model, not universal success rate.",
+    "Edited paragraphs still can change meaning.3.5 analyst forecast loses explicit 본다; policy and earnings inference scopes merged.",
+    "3.1 final omitted 종가 기준 qualifier for highpoint. Numerical presence alone is insufficient.",
+    "Additions append to unit; repetition and placement can still need improvement.",
+    "Protected paragraph means structurally valid references, not semantically certified content.",
+    "Server not restarted. Existing runtime remains previous version; code and bootJar changed."
+  ],
+  "regression": "116:385 tests,377 passed,8 skipped,0 failures/errors,bootJar passed.503 retry and credentials unchanged."
+}

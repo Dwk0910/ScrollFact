@@ -1,0 +1,10 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+"groq-b425-composite","groq","openai/gpt-oss-120b","narrative-edits","high","structurally_validated","","not_scored","1","200","23589","HTTP_200","","","","","","","3427","10657","14084","9920"
+"groq-b425-separated","groq","openai/gpt-oss-120b","narrative-edits","high","failed","HTTP_429","not_scored","1","429","182","HTTP_429","","","","","","","","","",""
+"groq-b425-separated-retry1","groq","openai/gpt-oss-120b","narrative-edits","high","failed","HTTP_400","not_scored","1","400","26619","HTTP_400","","","","","","","","","",""
+"groq-b425-whole-fidelity","groq","openai/gpt-oss-120b","source-fidelity-refs","high","structurally_validated","","not_scored","1","200","11016","HTTP_200","","","","","","","2513","4904","7417","4413"
+"groq-b425-local-fidelity","groq","openai/gpt-oss-120b","source-fidelity-refs","high","failed","HTTP_429","not_scored","1","429","164","HTTP_429","rate_limit_exceeded","","","","","","","","",""
+"groq-b425-separated-diagnostic","groq","openai/gpt-oss-120b","narrative-edits","high","failed","HTTP_400","not_scored","1","400","25745","HTTP_400","json_validate_failed","","","8000","3536","33.48s","","","",""
+"groq-b425-local-retry1","groq","openai/gpt-oss-120b","source-fidelity-refs","high","structurally_validated","","not_scored","1","200","12467","HTTP_200","","","","8000","5403","19.477s","2136","5634","7770","5239"
+"groq-b426-separated-medium","groq","openai/gpt-oss-120b","narrative-edits","medium","structurally_validated","","not_scored","1","429","177","HTTP_429","rate_limit_exceeded","20000","20","8000","1857","46.072s","","","",""
+"groq-b426-separated-medium","groq","openai/gpt-oss-120b","narrative-edits","medium","structurally_validated","","not_scored","2","200","7598","HTTP_200","","","","8000","131","59.017s","4013","3289","7302","2558"

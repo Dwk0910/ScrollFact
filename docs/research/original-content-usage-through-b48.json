@@ -1,0 +1,22 @@
+{
+  "scope": "R2 B01-B48 연구 경로 집계; 의미 정확도나 서비스 SLA 아님",
+  "tasks": 203,
+  "httpCalls": 218,
+  "statuses": {
+    "validated": 10,
+    "reader_validated": 2,
+    "narrative_validated": 49,
+    "comment_positions_validated": 41,
+    "failed": 23,
+    "semantic_groups_validated": 4,
+    "fidelity_validated": 29,
+    "position_groups_validated": 12,
+    "comment_actions_validated": 8,
+    "qa_validated": 21,
+    "relations_validated": 4
+  },
+  "credentials": {
+    "existing": 105,
+    "research-2": 98
+  }
+}

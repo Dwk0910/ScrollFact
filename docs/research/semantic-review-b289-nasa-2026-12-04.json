@@ -1,0 +1,149 @@
+{
+  "rubricId": "b289-nasa",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "manager": "Caltech 관리 대상 JPL 보존",
+    "goal": "생명 존재 확정이 아니라 지원 조건 조사",
+    "conditional": "거주 가능 판명 시 더 많은 거주 가능 세계일 수 있다는 조건/가능성",
+    "timeline": "발행시점 및2030/2031 계획 구분",
+    "evidence": "유기물/에너지원 가능성의 증거 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b289-nasa-35",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-real-nasa-clipper.json",
+      "outputFile": "r2-b289-nasa-35-completion.json",
+      "inputSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "outputSha256": "1471230919d65bebbe89b1e48031fb5757e5de4939b6f41f47d284539c00dc61",
+      "criteria": [
+        {
+          "id": "manager",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-16"
+          ],
+          "outputPointers": [
+            "/readingUnits/3/paragraphs/0/text"
+          ],
+          "note": "Caltech 관리 하의 JPL이 개발 주도. 전체 조직 역할 완전성은 별도."
+        },
+        {
+          "id": "goal",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "생명 지원 조건 조사 목적 보존."
+        },
+        {
+          "id": "conditional",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "3.5는 조건과 가능성 유지; 3.1은 조건부 함의를 생략."
+        },
+        {
+          "id": "timeline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1",
+            "section-3",
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "2030궤도/2031과학조사 계획 구분 보존. 세부 비행 일정 누락은 별도."
+        },
+        {
+          "id": "evidence",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "3.5는 가능성 증거 유지; 3.1은 유기물/에너지원 언급 자체 누락."
+        }
+      ]
+    },
+    {
+      "label": "r2-b289-nasa-31",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-real-nasa-clipper.json",
+      "outputFile": "r2-b289-nasa-31-completion.json",
+      "inputSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "outputSha256": "d4195a7e0aa8f940501aa7d7de432e987f074b9b00d93f24d110ecf395b940cd",
+      "criteria": [
+        {
+          "id": "manager",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-16"
+          ],
+          "outputPointers": [
+            "/readingUnits/3/paragraphs/0/text"
+          ],
+          "note": "Caltech 관리 하의 JPL이 개발 주도. 전체 조직 역할 완전성은 별도."
+        },
+        {
+          "id": "goal",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "생명 지원 조건 조사 목적 보존."
+        },
+        {
+          "id": "conditional",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "3.5는 조건과 가능성 유지; 3.1은 조건부 함의를 생략."
+        },
+        {
+          "id": "timeline",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1",
+            "section-3",
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text",
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "2030궤도/2031과학조사 계획 구분 보존. 세부 비행 일정 누락은 별도."
+        },
+        {
+          "id": "evidence",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "3.5는 가능성 증거 유지; 3.1은 유기물/에너지원 언급 자체 누락."
+        }
+      ]
+    }
+  ]
+}

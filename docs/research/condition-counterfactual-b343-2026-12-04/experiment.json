@@ -1,0 +1,280 @@
+{
+  "experiment": "R2-B343",
+  "tasks": [
+    {
+      "label": "r2-b343-original",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "453e6e334b2d1252c7a100be7322d5f05d2ba711c5b52a58665f9e838b4f11b9",
+      "promptSha256": "1182db6b6c9423b56925b5502968255e810307b5256515e232525c2e886574fc",
+      "requestSha256": "0b8a87e94a95d5c1829ddc878f987952c3fa5a955553ef49f432478163336169",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "HINT_REVIEW_CONTRACT",
+      "location": "/hintReviews",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796343912671,
+      "finishedAt": 1796343923659,
+      "elapsedMs": 10988,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b343-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "428e618f6317c393b0cd68d5e060bd2cd47aad335c3738b60c308cebd31d8568",
+      "promptSha256": "1182db6b6c9423b56925b5502968255e810307b5256515e232525c2e886574fc",
+      "requestSha256": "043f0ed16d3325bcfd6e490d82835079e31db8dbd7e307e263f8fcd6b2891017",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "HINT_REVIEW_CONTRACT",
+      "location": "/hintReviews",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796343939707,
+      "finishedAt": 1796343961882,
+      "elapsedMs": 22175,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b343-original",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 10300,
+      "inputTokens": 5859,
+      "outputTokens": 1222,
+      "thinkingTokens": 2972,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b343-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 22118,
+      "inputTokens": 6102,
+      "outputTokens": 1735,
+      "thinkingTokens": 7755,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "control": "Human added only source8 orbit period/distance/primary-mission duration and source10 expected temperature/lowdensity. Other potential omissions remain.",
+  "findings": [
+    "Both responses fail HINT_REVIEW_CONTRACT: repaired receipts quote old/nonexistent text and some preserved receipts quote newly proposed text. Neither applied.",
+    "Original proposes orbit period addition but still treats period as proof of primary-mission duration.",
+    "Original temperature rewrite adds1800F but drops previously present room-temperature instrument protection.",
+    "Control correctly identifies the three explicitly repaired conditions as preserved, yet proposes additional rhetorical expansion and changes other sentences.",
+    "Receipt failure is independent of the semantic regression. Do not weaken validation merely to accept a bad edit."
+  ],
+  "decision": "Research addition-only transport for omissions, preserving original sentences byte-for-byte; contradiction repair remains separate. No operational adoption.",
+  "semanticCompletenessCertified": false,
+  "outputs": {
+    "r2-b343-original": {
+      "edits": [
+        {
+          "issue": "임무의 과학적 의의와 향후 계획에 대한 상세 정보 누락",
+          "newText": "이번 비행은 인류 최초로 별에 다가가는 역사적인 임무 중 하나로, 탐사선이 전례 없는 과학적 측정을 수행하여 태양에 대한 이해를 바꿀 잠재력을 가지고 있어요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-3",
+          "sourceQuote": "This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        },
+        {
+          "issue": "주기적인 궤도 운행 정보 누락",
+          "newText": "파커 태양 탐사선은 2018년 발사된 이후 6년 동안 이 순간을 준비해 왔으며, 앞으로 3개월마다 태양에 가까워지는 최적의 타원 궤도를 유지할 예정이에요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-8",
+          "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-1"
+        },
+        {
+          "issue": "코로나 내 예상 온도 정보 누락",
+          "newText": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되었으며, 실제 코로나 환경에서는 약 1,800도 화씨까지 가열될 것으로 예상해요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        }
+      ],
+      "hintReviews": {
+        "candidate-13": {
+          "draftQuote": "파커 태양 탐사선은 2018년 발사된 이후 6년 동안 이 순간을 준비해 왔어요.",
+          "reason": "3개월 주기의 궤도 운행 정보를 보완하여 수리함.",
+          "status": "repaired"
+        },
+        "candidate-14": {
+          "draftQuote": "파커 태양 탐사선은 2018년 발사된 이후 6년 동안 이 순간을 준비해 왔으며, 앞으로 3개월마다 태양에 가까워지는 최적의 타원 궤도를 유지할 예정이에요.",
+          "reason": "주요 임무 기간 동안 궤도를 유지한다는 정보는 수정된 문장에 포함된 3개월 주기 운행 정보로 충분히 전달됨.",
+          "status": "preserved"
+        },
+        "candidate-16": {
+          "draftQuote": "이 임무는 우주 탐사의 새로운 황금기를 열고 있으며, 태양의 가장 깊고 영속적인 미스터리를 푸는 데 한 걸음 더 다가서게 하고 있어요.",
+          "reason": "수사적인 표현이므로 반드시 포함할 필요 없음.",
+          "status": "unresolved"
+        },
+        "candidate-19": {
+          "draftQuote": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되었으며, 실제 코로나 환경에서는 약 1,800도 화씨까지 가열될 것으로 예상해요.",
+          "reason": "코로나 내 예상 온도 정보를 보완하여 수리함.",
+          "status": "repaired"
+        },
+        "candidate-20": {
+          "draftQuote": "APL의 미션 시스템 엔지니어 존 위르즈버거(John Wirzburger)는 1958년부터 과학계가 꿈꿔온 이 도전을 현실로 만들기 위해 수십 년간 기술을 발전시켜 왔다고 덧붙였어요.",
+          "reason": "이미 1958년부터 이어진 도전이라는 핵심 내용이 초안에 잘 반영되어 있음.",
+          "status": "preserved"
+        },
+        "candidate-23": {
+          "draftQuote": "NASA의 켈리 코렉(Kelly Korreck)은 직접 관측한 자료가 태양에 대한 이해를 혁명적으로 바꿨다고 말했어요.",
+          "reason": "데이터의 중요성에 대한 언급은 이미 초안 내 다른 문장들로 충분히 보완되어 있음.",
+          "status": "unresolved"
+        },
+        "candidate-28": {
+          "draftQuote": "실제로 2021년 첫 진입 당시, 예상과 달리 코로나의 외곽 경계가 뾰족하고 불규칙하다는 점을 발견했고, 태양풍의 구불구불한 구조인 스위치백의 기원을 태양 표면인 광구에서 찾아냈죠.",
+          "reason": "탐사선이 코로나 내에서 더 많은 시간을 보낸다는 사실은 이미 관측 결과 설명으로 충분히 전달됨.",
+          "status": "unresolved"
+        },
+        "candidate-32": {
+          "draftQuote": "이외에도 탐사선은 코로나 질량 방출이 먼지를 빨아들이는 모습, 금성의 대기에서 발생하는 라디오 방출과 궤도 먼지 고리 촬영 등 내태양계 전반에 걸쳐 다양한 발견을 이어오고 있어요.",
+          "reason": "초안 문장에 해당 관측 내용이 이미 모두 포함되어 있음.",
+          "status": "preserved"
+        },
+        "candidate-4": {
+          "draftQuote": "이번 비행은 인류 최초로 별에 다가가는 역사적인 임무 중 하나로, 탐사선이 전례 없는 과학적 측정을 수행하여 태양에 대한 이해를 바꿀 잠재력을 가지고 있어요.",
+          "reason": "과학적 의의와 잠재력을 보완하여 수리함.",
+          "status": "repaired"
+        }
+      }
+    },
+    "r2-b343-control": {
+      "edits": [
+        {
+          "issue": "인류 최초의 별 탐사 임무라는 점 외에 독보적인 과학 측정을 수행하여 태양에 대한 이해를 혁명적으로 바꿀 수 있다는 정보를 추가함.",
+          "newText": "이번 비행은 인류 최초로 별에 다가가는 역사적인 임무 중 하나로, 향후 이어질 근접 비행의 시작점이자 태양에 대한 이해를 혁명적으로 바꿀 독보적인 과학 측정을 가능하게 해요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-3",
+          "sourceQuote": "This pass, the first of more to come at this distance, allows the spacecraft to conduct unrivaled scientific measurements with the potential to change our understanding of the Sun.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        },
+        {
+          "issue": "태양의 비밀을 풀기 위해 가까이 다가가고 있다는 구체 정보를 보완함.",
+          "newText": "존스 홉킨스 응용물리연구소(APL)의 프로젝트 과학자 누르 라와피(Nour Rawafi)는 탐사선이 극한 환경을 견디며 기대를 뛰어넘고 있으며, 태양의 가장 깊은 비밀을 풀기 위해 그 어느 때보다 가까이 다가가고 있다고 평가했어요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-9",
+          "sourceQuote": "This mission is ushering a new golden era of space exploration, bringing us closer than ever to unlocking the Sun’s deepest and most enduring mysteries.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "issue": "기념비적인 성과라는 점을 명시함.",
+          "newText": "APL의 미션 시스템 엔지니어 존 위르즈버거(John Wirzburger)는 탐사선을 태양 가까이 보내는 것은 기념비적인 일이며, 1958년부터 과학계가 꿈꿔온 이 도전을 현실로 만들기 위해 수십 년간 기술을 발전시켜 왔다고 덧붙였어요.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-11",
+          "sourceQuote": "“It’s monumental to be able to get a spacecraft this close to the Sun,” said John Wirzburger, the Parker Solar Probe mission systems engineer at APL.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-9"
+        },
+        {
+          "issue": "자료가 과학계에 새로운 관점을 제공한다는 점을 포함함.",
+          "newText": "NASA의 켈리 코렉(Kelly Korreck)은 이 자료가 과학계에 새로운 관점을 제공하여 매우 중요하며, 태양 대기에서 벌어지는 현상을 직접 관측함으로써 태양에 대한 이해를 혁명적으로 바꿨다고 말했어요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-13",
+          "sourceQuote": "“The data is so important for the science community because it gives us another vantage point,” said Kelly Korreck, a program scientist at NASA Headquarters and heliophysicist who worked on one of the mission’s instruments.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        },
+        {
+          "issue": "코로나에서 더 많은 시간을 보내고 있다는 주요 정보를 보완함.",
+          "newText": "실제로 2021년 첫 진입 이후 탐사선은 주요 물리 현상이 일어나는 코로나에서 더 많은 시간을 보내며, 코로나의 외곽 경계가 뾰족하고 불규칙하다는 점을 발견했고, 태양풍의 구불구불한 구조인 스위치백의 기원을 태양 표면인 광구에서 찾아냈죠.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-3"
+        },
+        {
+          "issue": "태양 에너지 입자에 대한 예상치 못한 발견 내용을 추가함.",
+          "newText": "이외에도 탐사선은 코로나 질량 방출이 먼지를 빨아들이는 모습, 금성의 대기에서 발생하는 라디오 방출과 궤도 먼지 고리 촬영, 그리고 태양 에너지 입자에 대한 예상치 못한 발견 등 내태양계 전반에 걸쳐 다양한 성과를 이어오고 있어요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-17",
+          "sourceQuote": "Observations showed how giant solar explosions called coronal mass ejections vacuum up dust as they sweep across the solar system, and other observations revealed unexpected findings about solar energetic particles.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-5"
+        }
+      ],
+      "hintReviews": {
+        "candidate-13": {
+          "draftQuote": "이 타원형 궤도는 3개월마다 태양에 다가가며, 태양의 현상을 관측할 만큼 가깝지만 열과 방사선에 압도될 만큼 가깝지는 않아요.",
+          "reason": "초안 문장이 원문의 궤도 주기 및 근접 비행의 조건을 정확하게 보존하고 있음.",
+          "status": "preserved"
+        },
+        "candidate-14": {
+          "draftQuote": "탐사선은 남은 주 임무 동안 이 궤도를 유지할 예정이에요.",
+          "reason": "원문에서 언급한 주 임무 기간 동안의 궤도 유지 내용을 정확히 전달함.",
+          "status": "preserved"
+        },
+        "candidate-16": {
+          "draftQuote": "존스 홉킨스 응용물리연구소(APL)의 프로젝트 과학자 누르 라와피(Nour Rawafi)는 탐사선이 극한 환경을 견디며 기대를 뛰어넘고 있다고 평가했어요.",
+          "reason": "원문의 '비밀을 풀기 위해 가까이 다가간다'는 내용을 반영하여 보완함.",
+          "status": "repaired"
+        },
+        "candidate-19": {
+          "draftQuote": "뜨겁지만 밀도가 낮은 코로나에서는 방패가 화씨 1,800도까지 가열될 것으로 예상돼요.",
+          "reason": "원문의 수치와 환경 조건을 정확히 보존하고 있음.",
+          "status": "preserved"
+        },
+        "candidate-20": {
+          "draftQuote": "APL의 미션 시스템 엔지니어 존 위르즈버거(John Wirzburger)는 1958년부터 과학계가 꿈꿔온 이 도전을 현실로 만들기 위해 수십 년간 기술을 발전시켜 왔다고 덧붙였어요.",
+          "reason": "원문의 기념비적인 성과라는 평가를 보완함.",
+          "status": "repaired"
+        },
+        "candidate-23": {
+          "draftQuote": "NASA의 켈리 코렉(Kelly Korreck)은 직접 관측한 자료가 태양에 대한 이해를 혁명적으로 바꿨다고 말했어요.",
+          "reason": "원문의 과학계에 새로운 관점을 제공한다는 정보를 보완함.",
+          "status": "repaired"
+        },
+        "candidate-28": {
+          "draftQuote": "실제로 2021년 첫 진입 당시, 예상과 달리 코로나의 외곽 경계가 뾰족하고 불규칙하다는 점을 발견했고, 태양풍의 구불구불한 구조인 스위치백의 기원을 태양 표면인 광구에서 찾아냈죠.",
+          "reason": "원문의 코로나에서 시간을 보내며 물리적 과정이 일어난다는 내용을 보완함.",
+          "status": "repaired"
+        },
+        "candidate-32": {
+          "draftQuote": "이외에도 탐사선은 코로나 질량 방출이 먼지를 빨아들이는 모습, 금성의 대기에서 발생하는 라디오 방출과 궤도 먼지 고리 촬영 등 내태양계 전반에 걸쳐 다양한 발견을 이어오고 있어요.",
+          "reason": "원문의 태양 에너지 입자에 대한 예상치 못한 발견을 추가함.",
+          "status": "repaired"
+        },
+        "candidate-4": {
+          "draftQuote": "이번 비행은 인류 최초로 별에 다가가는 역사적인 임무 중 하나예요.",
+          "reason": "원문의 과학적 측정과 태양에 대한 이해 변화 가능성을 보완함.",
+          "status": "repaired"
+        }
+      }
+    }
+  },
+  "hashes": {
+    "r2-b343-control.json": "428e618f6317c393b0cd68d5e060bd2cd47aad335c3738b60c308cebd31d8568",
+    "r2-b343-control-manifest.json": "cd4bb7fad2e93612b7cd73f7526f8d47d4c7865c43ac74828daa24a16e45cddf",
+    "prompt-r2-b343.txt": "0c04ebe86ff1ab79b25a3de77ab3ca83b477d1f686f465626900a6fdec38840f"
+  }
+}

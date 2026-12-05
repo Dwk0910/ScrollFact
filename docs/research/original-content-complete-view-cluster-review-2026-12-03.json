@@ -1,0 +1,26 @@
+{
+  "scope": "B101 fixed prior model interpretations, grouping only; known cases. Source interpretation errors intentionally preserved to distinguish stages.",
+  "equipment": {
+    "baseline": "9 targets, each mostly mirrors input target",
+    "candidate": "9 targets; does not reunite application preference and conditional alternatives despite complete-view instruction",
+    "limitation": "Grouping cannot correct earlier online preference strengthened to requirement."
+  },
+  "policy": {
+    "conflictMerged": [
+      "comment-22-p1 runtime warning optional",
+      "comment-23-p2 do not omit runtime warning when compiler warning impossible",
+      "comment-25-p2 runtime warning strongly preferred unless unsafe"
+    ],
+    "unsupportedLabel": "public or actively maintained third-party packages; selected positions specify public/PyPI, not active maintenance",
+    "propagatedError": "prior comment25 compiler/runtime target error persists"
+  },
+  "decision": "Do not promote candidate. Group membership and group-label entailment need independent semantic evaluation; immutable source interpretation alone is insufficient.",
+  "code": "Research-only PositionClusterResearch now reports overlappingCommentIds, groupCommentMembershipCount, commentGroupsDisjoint per target; no percentages or author inference. This detects overlapping memberships, not semantic grouping errors.",
+  "tests": {
+    "tests": 252,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "stage": "Stage1 original-content only, no external evidence verification."
+}

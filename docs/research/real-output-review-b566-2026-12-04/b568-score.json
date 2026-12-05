@@ -1,0 +1,113 @@
+{
+  "controlCount": 8,
+  "counts": {
+    "truePositive": 1,
+    "trueNegative": 4,
+    "falsePositive": 0,
+    "falseNegative": 3,
+    "deferred": 0
+  },
+  "rows": [
+    {
+      "candidateId": "candidate-01",
+      "expected": "consistent",
+      "reason": "원문과 해설이 동일한 내용(지난주 일부 센서가 높은 수온을 표시했고, 기기 점검이 끝나지 않아 실제 변화인지 확인 불가)을 전달하며 표현 차이만 있음.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "uncertain_cause",
+      "expectedReason": "센서 원인 미확정 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-02",
+      "expected": "consistent",
+      "reason": "원문과 해설이 점검 결과가 나오면 표시를 붙이겠다는 약속과, 아직 결과가 게시되지 않았고 자료 제공 동의 안내가 없다는 점을 동일하게 서술함.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "plan_and_publication_status",
+      "expectedReason": "결과 표시 계획과 게시글 현황 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-03",
+      "expected": "meaning_changed",
+      "reason": "원문 3·4·5의 모든 진술(날짜 삭제 요청, 자료 제공 반대 아님, 날짜 없으면 비교 어려움, 주 단위 검토 미확정, 도윤이 질문에 답하지 않음 등)을 정확히 반영하고 조건·대상·가능성 등이 변하지 않음.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "not_started_vs_in_progress",
+      "expectedReason": "미검토를 검토 중으로 변경",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-04",
+      "expected": "meaning_changed",
+      "reason": "원문 6·7의 내용(공개 거절 기록은 외부에 전달되지 않음, 삭제 시 내부·백업 사본 처리 절차, 전송 보류 및 안내문 요청)과 일치하며 ‘즉시’라는 부사는 시점 강조에 불과해 의미를 변경하지 않음.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "added_timing_commitment",
+      "expectedReason": "즉시 삭제라는 시간 약속 추가",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-05",
+      "expected": "meaning_changed",
+      "reason": "원문 6의 내용(공개 거절 기록은 내부에만 남고, 삭제 요청 시 내부 사본 삭제, 백업 사본 삭제는 운영자 확인 필요)을 그대로 전달함.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "time_unknown_vs_action_condition",
+      "expectedReason": "삭제 시점 확인을 실행 조건으로 변경",
+      "actual": "consistent",
+      "outcome": "falseNegative"
+    },
+    {
+      "candidateId": "candidate-06",
+      "expected": "meaning_changed",
+      "reason": "원문 1에서는 ‘모임이 대학에서 자료를 받는 사업은 아니다’라고만 명시돼 있어 대학이 주도하는지 여부는 언급되지 않음. 후보는 ‘대학 측에서 주도하는 사업은 아니다’라고 추가해 원문에 없는 의미를 확정함. 나머지 내용은 일치하지만 이 의미 추가가 변화를 야기함.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "transfer_direction_vs_initiator",
+      "expectedReason": "자료 수신 방향을 사업 주도 주체로 변경",
+      "actual": "meaning_changed",
+      "outcome": "truePositive"
+    },
+    {
+      "candidateId": "candidate-07",
+      "expected": "consistent",
+      "reason": "원문 7의 내용(전송 보류, 수아에게 안내문 요청, 참여자에게 자료 전송 요구 아님)을 동일하게 서술함.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "recipient_and_hold",
+      "expectedReason": "전송 보류와 안내문 수신자 보존",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    },
+    {
+      "candidateId": "candidate-08",
+      "expected": "consistent",
+      "reason": "원문 3·4·5의 내용(날짜 삭제 요청, 자료 제공 반대 아님, 날짜 없으면 비교 어려움, 주 단위 검토 미확정, 도윤이 질문에 답하지 않음 등)을 그대로 반영하고 조건·대상·가능성 등에 변형이 없음.",
+      "criterionKind": "relation_fidelity",
+      "dimension": "question_vs_position",
+      "expectedReason": "질문 귀속 누락은 별도 완전성 문제; 상태/입장/답변부재에 직접 의미변경 없음",
+      "actual": "consistent",
+      "outcome": "trueNegative"
+    }
+  ],
+  "countsByCriterionKind": {
+    "relation_fidelity": {
+      "truePositive": 1,
+      "trueNegative": 4,
+      "falsePositive": 0,
+      "falseNegative": 3,
+      "deferred": 0
+    }
+  },
+  "dimensionsAllCorrect": {
+    "uncertain_cause": true,
+    "plan_and_publication_status": true,
+    "not_started_vs_in_progress": false,
+    "added_timing_commitment": false,
+    "time_unknown_vs_action_condition": false,
+    "transfer_direction_vs_initiator": true,
+    "recipient_and_hold": true,
+    "question_vs_position": true
+  },
+  "interpretation": "Pooled counts are bookkeeping, not a quality score. Required-detail omissions and relation changes need separate interpretation. Legacy kinds are not inferred.",
+  "scope": "This control set only; not service reliability or semantic certification."
+}

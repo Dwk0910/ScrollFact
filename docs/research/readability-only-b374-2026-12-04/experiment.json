@@ -1,0 +1,326 @@
+{
+  "experiment": "B374",
+  "reviewerType": "assistant_manual",
+  "design": "Same actual/control cases as B373, readability-only prompt,2models. Single samples; no causal/general superiority claims.",
+  "grammarIssueOrigin": "The awkward 하반기(82.3%)였다는 점은 ... 평가받는다 structure is present in saved source section10. The final draft inherits it; it is not evidence that the model invented this grammatical structure. Source fidelity and explanatory readability are distinct.",
+  "tasks": [
+    {
+      "label": "r2-b374-actual-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "336b5ce2cbbfb94e082c6100f2c6de6e8fc45e366005053ad140830eade9a2e7",
+      "requestSha256": "a293e05bc099326dae1a2527e1ffd154100c34b9a0bba191f3b749d5fc1249e9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/edits/0/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796349282422,
+      "finishedAt": 1796349298894,
+      "elapsedMs": 16472,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b374-actual-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "691cc695a9ca35b49b9dcf3bb816753f39a92c3c2925cb26a5174479ca71d5b9",
+      "promptSha256": "336b5ce2cbbfb94e082c6100f2c6de6e8fc45e366005053ad140830eade9a2e7",
+      "requestSha256": "a293e05bc099326dae1a2527e1ffd154100c34b9a0bba191f3b749d5fc1249e9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349314936,
+      "finishedAt": 1796349328839,
+      "elapsedMs": 13903,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b374-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "336b5ce2cbbfb94e082c6100f2c6de6e8fc45e366005053ad140830eade9a2e7",
+      "requestSha256": "e0cda5dba4afc621de1f898b88ae1e1606efdca63213f68fa224df7d269cd4e9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/edits/0/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": null,
+      "startedAt": 1796349344866,
+      "finishedAt": 1796349356516,
+      "elapsedMs": 11650,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b374-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "da3ea0811b393953ce422dc0deaf7b4f203019e8d6820534060382cdc168b4c1",
+      "promptSha256": "336b5ce2cbbfb94e082c6100f2c6de6e8fc45e366005053ad140830eade9a2e7",
+      "requestSha256": "e0cda5dba4afc621de1f898b88ae1e1606efdca63213f68fa224df7d269cd4e9",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": null,
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796349372544,
+      "finishedAt": 1796349387455,
+      "elapsedMs": 14911,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b374-actual-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 15968,
+      "inputTokens": 4899,
+      "outputTokens": 986,
+      "thinkingTokens": 3861,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b374-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 13826,
+      "inputTokens": 4899,
+      "outputTokens": 435,
+      "thinkingTokens": 4676,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b374-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11586,
+      "inputTokens": 4901,
+      "outputTokens": 712,
+      "thinkingTokens": 3520,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b374-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 14826,
+      "inputTokens": 4901,
+      "outputTokens": 355,
+      "thinkingTokens": 3969,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "r2-b374-actual-31",
+      "applied": false,
+      "unselectedTextUnchanged": null,
+      "proposedEdits": [
+        {
+          "issue": "주어와 서술어의 호응을 자연스럽게 고치고, 순매수 종목 정보를 더 간결하게 정리함.",
+          "newText": "이 기간 기타법인이 가장 많이 순매수한 종목은 SK하이닉스(52조3,548억원)였고, 그다음은 삼성전자(29조7,718억원)였어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1위 종목은 **SK하이닉스**로 52조3,548억원을 기록했고, 2위는 **삼성전자**로 29조7,718억원을 순매수한 것으로 나타났어요.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        },
+        {
+          "issue": "문장을 간결하게 다듬어 정보 전달력을 높임.",
+          "newText": "기타법인의 기록적인 매수세는 하반기 변동성 장세에서 지수 하단을 받치는 역할을 톡톡히 했어요.",
+          "paragraphId": "reading-unit-1-paragraph-4",
+          "sourceId": "section-2",
+          "sourceQuote": "기타법인의 기록적 매수세가 하반기 극심한 변동성 장세에서 지수 하단을 받친 역할을 톡톡히 한 것으로 나타났어요.",
+          "targetId": "reading-unit-1-paragraph-4:sentence-1"
+        },
+        {
+          "issue": "복합적인 문장 구조를 주어와 서술어가 명확하도록 연결함.",
+          "newText": "다음 달 예정된 삼성전자의 주주환원책 발표와 금융당국의 자사주 매수 주문 한도 완화 등을 고려할 때, 이러한 흐름은 당분간 이어질 것으로 보여요.",
+          "paragraphId": "reading-unit-1-paragraph-4",
+          "sourceId": "section-3",
+          "sourceQuote": "다음 달 삼성전자가 주주환원책 발표를 앞두고 있고 금융당국이 상장사의 일일 자사주 매수 주문 한도를 완화하는 등 이 같은 흐름은 당분간 더 이어질 것으로 예상돼요.",
+          "targetId": "reading-unit-1-paragraph-4:sentence-2"
+        },
+        {
+          "issue": "문장이 지나치게 길어 가독성을 해치므로, 두 문장으로 나누어 의미를 명확히 함.",
+          "newText": "기타법인 순매수의 82.3%가 하반기에 집중됐다는 점도 눈에 띄어요. 이는 변동성이 극심했던 하반기에 지수를 방어하는 결정적인 역할을 한 것으로 평가받아요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받아요.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        },
+        {
+          "issue": "문장 호응을 다듬어 인과 관계를 더 매끄럽게 수정함.",
+          "newText": "이러한 매수세가 늘어난 데에는 2024년부터 밸류업(기업가치 제고) 정책이 추진되면서 시장 안팎의 주주환원 요구가 커진 영향이 컸어요.",
+          "paragraphId": "reading-unit-2-paragraph-2",
+          "sourceId": "section-8",
+          "sourceQuote": "이 같은 매수세가 늘어난 배경에는 2024년부터 밸류업(기업가치 제고) 정책이 추진되며 시장 안팎에서 주주환원 요구가 커진 점이 작용했어요.",
+          "targetId": "reading-unit-2-paragraph-2:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b374-actual-35",
+      "applied": true,
+      "unselectedTextUnchanged": true,
+      "proposedEdits": [
+        {
+          "issue": "2위 종목인 삼성전자가 직접 순매수한 것처럼 주술 호응이 어긋나 있어 수정합니다.",
+          "newText": "이 기간 기타법인의 순매수 1위 종목은 **SK하이닉스**로 52조3,548억원을 기록했고, 2위 **삼성전자**의 순매수액은 29조7,718억원인 것으로 나타났어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1·2위 종목은 SK하이닉스와 삼성전자다. 순매수액은 각각 52조3,548억원과 29조7,718억원이다.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        },
+        {
+          "issue": "무생물 주어인 '점'이 '평가받아요'라는 서술어의 주체로 쓰여 문장 구조가 어색합니다.",
+          "newText": "기타법인의 순매수가 하반기에 집중(82.3%)된 것은 변동성이 극심했던 장세에서 지수의 변동성을 잡아주는 데 결정적 역할을 한 것으로 평가돼요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b374-control-31",
+      "applied": false,
+      "unselectedTextUnchanged": null,
+      "proposedEdits": [
+        {
+          "issue": "순매수 1위와 2위의 주체와 수치를 나열하는 문장 구조가 매끄럽지 않음.",
+          "newText": "이 기간 기타법인의 순매수 규모가 가장 컸던 종목은 52조 3,548억 원을 기록한 SK하이닉스였고, 그다음은 29조 7,718억 원을 순매수한 삼성전자였어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1위 종목은 **SK하이닉스**로 52조3,548억원을 기록했고, 2위는 **삼성전자**로 29조7,718억원을 순매수한 것으로 나타났어요.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        },
+        {
+          "issue": "지수 하단을 받친 역할이라는 표현을 더 자연스럽게 수정함.",
+          "newText": "기타법인의 기록적인 매수세는 하반기 극심한 변동성 장세에서 지수 하단을 지지하는 역할을 톡톡히 했어요.",
+          "paragraphId": "reading-unit-1-paragraph-4",
+          "sourceId": "section-2",
+          "sourceQuote": "기타법인의 기록적 매수세가 하반기 극심한 변동성 장세에서 지수 하단을 받친 역할을 톡톡히 한 것으로 나타났어요.",
+          "targetId": "reading-unit-1-paragraph-4:sentence-1"
+        },
+        {
+          "issue": "변동성이 한 문장에 중복 사용되어 문장이 어색함. 문장의 주어와 서술어 관계를 명확히 함.",
+          "newText": "이를 두고 변동성이 극심했던 하반기에 시장의 흔들림을 잡아준 결정적인 역할을 했다는 평가가 나와요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "이를 두고 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적인 역할을 했다고 평가받아요.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        },
+        {
+          "issue": "문장 내 인과관계의 연결을 더 매끄럽게 수정함.",
+          "newText": "2024년부터 밸류업 정책이 추진되면서 주주환원 요구가 커졌고, 그 결과 기업들의 자사주 매입이 늘어난 것으로 보여요.",
+          "paragraphId": "reading-unit-2-paragraph-2",
+          "sourceId": "section-8",
+          "sourceQuote": "2024년부터 밸류업 정책이 추진되며 주주환원 요구가 커지자 기업들의 자사주 매입이 늘어난 결과로 보여요.",
+          "targetId": "reading-unit-2-paragraph-2:sentence-1"
+        }
+      ]
+    },
+    {
+      "label": "r2-b374-control-35",
+      "applied": true,
+      "unselectedTextUnchanged": true,
+      "proposedEdits": [
+        {
+          "issue": "2위라는 순위가 주어로 쓰였으나 뒤의 서술어 '순매수한'의 주체로 호응하지 않습니다.",
+          "newText": "이 기간 기타법인의 순매수 1위 종목은 **SK하이닉스**로 52조3,548억원을 기록했고, 2위는 **삼성전자**로 29조7,718억원이 순매수된 것으로 나타났어요.",
+          "paragraphId": "reading-unit-1-paragraph-2",
+          "sourceId": "section-6",
+          "sourceQuote": "이 기간 기타법인의 순매수 1·2위 종목은 SK하이닉스와 삼성전자다. 순매수액은 각각 52조3,548억원과 29조7,718억원이다.",
+          "targetId": "reading-unit-1-paragraph-2:sentence-1"
+        },
+        {
+          "issue": "주어가 생략되어 있으며 상황에 어울리지 않는 '평가받아요'를 사용하여 주술 호응이 어색합니다.",
+          "newText": "이를 두고 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적인 역할을 한 것으로 평가돼요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "여기에 기타법인의 순매수가 집중된 기간이 하반기(82.3%)였다는 점은 변동성이 극심했던 하반기 지수의 변동성을 잡아준 결정적 역할을 했던 것으로 평가받는다.",
+          "targetId": "reading-unit-2-paragraph-1:sentence-2"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "3.1 proposes readability edits but quotes generated draft as sourceQuote; both conditions rejected QUOTE_MISMATCH. No partial application or semantic success claim.",
+    "3.1 actual proposal strengthens policy influence to 영향이 컸어요, worsening source fidelity even though readability task forbids it. Not applied.",
+    "3.5 actual returns2valid edits including focus sentence. Structure becomes clearer, but82.3 remains parenthetical and phrasing is still not ideal. Its explanation that an inanimate subject cannot be evaluated is linguistically overbroad; do not treat rationale as proof.",
+    "3.5 control also changes the already corrected evaluation sentence, a nonessential stylistic change rather than a demonstrated semantic regression.",
+    "Applied3.5 edits preserve all unselected text; source8inference remains outside this focused task.",
+    "No automatic deployment. Need reliable source references plus separate source-fidelity and readability criteria."
+  ],
+  "next": "Reuse owned source-reference mechanism together with target references so an editor cannot substitute its own draft for a source quote. Exact restored reference does not certify semantic use.",
+  "production": "No code or production prompt changes. Latest full regression118 remains applicable."
+}

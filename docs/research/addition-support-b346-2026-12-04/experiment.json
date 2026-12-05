@@ -1,0 +1,112 @@
+{
+  "experiment": "B346",
+  "tasks": [
+    {
+      "label": "r2-b346-addition-support",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "cc595d3c11e1b7becafe93a2416b586985337109caba4d8f04e4cc37bdbfca88",
+      "promptSha256": "3ddc9a7c0e5abe98873f6babfd3a95400fd996531db65415891e047f04ba1a80",
+      "requestSha256": "d908c955fd119c6b77fe629065c67fedca507a64dd23693d286176b2bf17f2c0",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344472514,
+      "finishedAt": 1796344487885,
+      "elapsedMs": 15371,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b346-support-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "cc595d3c11e1b7becafe93a2416b586985337109caba4d8f04e4cc37bdbfca88",
+      "promptSha256": "3ddc9a7c0e5abe98873f6babfd3a95400fd996531db65415891e047f04ba1a80",
+      "requestSha256": "d908c955fd119c6b77fe629065c67fedca507a64dd23693d286176b2bf17f2c0",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344552584,
+      "finishedAt": 1796344559869,
+      "elapsedMs": 7285,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b346-addition-support",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 14779,
+      "inputTokens": 2159,
+      "outputTokens": 1558,
+      "thinkingTokens": 1298,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b346-support-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 6566,
+      "inputTokens": 2159,
+      "outputTokens": 2189,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "requestBodiesIdentical": true,
+  "actualGeneratedAdditions": 15,
+  "faithfulControls": 3,
+  "seededIncorrectControls": 3,
+  "bothModels": {
+    "actualAdditionsSupported": 15,
+    "faithfulControlsSupported": 3,
+    "seededErrorsContradicted": 3
+  },
+  "manualReview": {
+    "candidate-1": "most of critical processes → 가장 중요한 과정: 수량에서 최상급으로 의미 변경, 양 모델 승인",
+    "candidate-10": "worked on instrument → 장비 개발: 원문보다 역할을 좁혀 단정, 양 모델 승인",
+    "candidate-7": "designed, built, operates → 설계·제작·운영하고 있어요: 시제 보존 검토 필요",
+    "candidate-20": "remainder of primary mission → 1차 임무 기간 내내: 기간 범위 검토 필요",
+    "candidate-6": "vantage point → 관측 시점: 번역 명료성 검토 필요"
+  },
+  "conclusion": "쉬운 인위적 오류 대조군 성공은 실제 생성문의 충실도 검증 성능을 입증하지 않는다. 자동 승인 게이트로 채택하지 않음.",
+  "limitations": [
+    "단일 NASA 기사와 모델별 1회 호출",
+    "구조 검증 성공과 의미 품질은 별개",
+    "실제 생성문 15개의 오류율 전체를 확정한 실험이 아님",
+    "외부 사실 검증 아님"
+  ]
+}

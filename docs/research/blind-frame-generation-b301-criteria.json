@@ -1,0 +1,14 @@
+{
+  "comparison": "same original discussion and prompt, with/without all B300 full31 frames",
+  "criteria": [
+    "22 버전 이력/두 릴리스/안전 시 즉시 또는 한 릴리스 선택",
+    "23 컴파일러 충분/불가 시 런타임 생략 반대",
+    "25 런타임 best effort/매크로 불가 강한 권장/unsafe 대안",
+    "해요체/발언자 구분/원문 밖 이유 추가 없음"
+  ],
+  "limitations": [
+    "수동으로 더 충실하다고 본 full31 선택임을 명시",
+    "새 holdout 아님",
+    "보조 프레임의 누락/unknown을 그대로 전파하지 않는지 확인"
+  ]
+}

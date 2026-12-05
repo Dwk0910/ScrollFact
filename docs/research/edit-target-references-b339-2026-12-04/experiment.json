@@ -1,0 +1,78 @@
+{
+  "experiment": "R2-B339",
+  "implementation": "Research-only NarrativeEditTargets and optional runner editTargetReferences",
+  "task": {
+    "label": "r2-b339-target-35",
+    "model": "gemini-3.5-flash-lite",
+    "resolvedModel": "gemini-3.5-flash-lite",
+    "contract": "narrative-edits",
+    "caseSha256": "d98c2a695c01516e13b6fbe30c666e134572ba3aa5a75599dd9366d1d49b5f18",
+    "promptSha256": "c131b1108f593b3ef6a69f2d575873edf651979bb8c34c1a3959157ec9beb57b",
+    "requestSha256": "7a7c55c8eb7ad1d8831d98f8e6b0851b9c771ae14d149dea04fba2a4d643358d",
+    "requestOrderingVersion": "research-stable-v1",
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "status": "validated",
+    "code": null,
+    "reason": null,
+    "location": null,
+    "errorType": null,
+    "providerStatus": null,
+    "startedAt": 1796343394894,
+    "finishedAt": 1796343412426,
+    "elapsedMs": 17532,
+    "httpCalls": 1,
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "sourceCount": 23,
+    "sourceCharacters": 5856,
+    "providerHttp": null,
+    "maximumHttpCalls": 2,
+    "semanticQuality": "not_scored"
+  },
+  "attempts": [
+    {
+      "label": "r2-b339-target-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 17087,
+      "inputTokens": 5564,
+      "outputTokens": 241,
+      "thinkingTokens": 4516,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "changes": [
+    {
+      "paragraphId": "reading-unit-3-paragraph-1",
+      "targetId": "reading-unit-3-paragraph-1:sentence-5",
+      "before": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어, 뒤쪽의 장비들을 실온 상태로 유지해 줘요.",
+      "after": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어 뒤쪽의 장비들을 실온 상태로 유지해 주며, 코로나에서는 1,800도 화씨까지 가열될 것으로 예상돼요."
+    }
+  ],
+  "exactReplayMatchesAppliedDraft": true,
+  "unchangedParagraphCount": 4,
+  "preserved": "All titles, sourceIds, unit/paragraph order and text outside one target remain exactly equal to baseline.",
+  "quality": "Expected1800F restored; lowdensity qualifier,orbitperiod/remainingmission and data-transmission-location omissions still present. No claim of complete meaning preservation.",
+  "semanticCompletenessCertified": false,
+  "limitations": [
+    "One live sample; cannot infer target IDs alone improve overall quality or latency.",
+    "B338 two models saw byte-identical requests; B339 adds target map/schema/instruction so request differs.",
+    "Boundary rule is editing aid, not semantic sentence segmentation. Abbreviations/quotes may cause imperfect boundaries.",
+    "Repeated identical target text remains rejected by existing ambiguity validator.",
+    "OldText restoration does not certify newText meaning."
+  ],
+  "validation": {
+    "reg104": "377 tests,1 failed,8 skipped; new boundary test caught numeric-next-sentence merging",
+    "reg105": "377 tests,369 passed,8 skipped,0 failed/errors; bootJar success",
+    "newTests": 4
+  },
+  "hashes": {
+    "r2-b338-case.json": "d98c2a695c01516e13b6fbe30c666e134572ba3aa5a75599dd9366d1d49b5f18",
+    "r2-b339-target-35-request.json": "7a7c55c8eb7ad1d8831d98f8e6b0851b9c771ae14d149dea04fba2a4d643358d",
+    "r2-b339-target-35-wire-edits.json": "6aa8cbe466a46f4fa5b2c98297e672ec6dafa7818c07c82d06b610bc749a7ff9",
+    "r2-b339-target-35-edited-draft.json": "59ccb23ddd7c8344654f8ff08264a954fafd830267982b82b423f0d0ff7c85a7"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "maxHttpCalls": 1,
+  "comparison": "B499와 같은 알려진 사례",
+  "change": "고정 판단 지침과 다른 주제의 오답/정답4쌍 추가",
+  "criteria": "../speaker-transfer-b498-2026-12-04/precall.json",
+  "referenceAnswerIncluded": false,
+  "heldOut": false,
+  "limits": "실패를 관찰한 사례의 재평가; 일반화 여부는 별도 미사용 자료 필요"
+}

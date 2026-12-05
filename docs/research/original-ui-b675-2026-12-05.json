@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-05",
+  "scope": "existing design, original API integration",
+  "apiTests": 14,
+  "feedTests": 6,
+  "replyGuardTests": 9,
+  "browser": "IAB, production Reader and ContentController, replayed real B666 response, Chrome messaging bridge",
+  "observed": [
+    "readingUnits 2 from 4 source passages",
+    "manual passage 2 highlight matches exact source",
+    "4 comment groups, 25 percent each",
+    "comment source jump highlights exact comment",
+    "original details initially collapsed",
+    "operation loading displayed"
+  ],
+  "extraGenerationCalls": 0,
+  "limitations": [
+    "not installed extension end-to-end live generation",
+    "not Windows runtime verification",
+    "no public multiuser authentication",
+    "external verification API not implemented"
+  ]
+}

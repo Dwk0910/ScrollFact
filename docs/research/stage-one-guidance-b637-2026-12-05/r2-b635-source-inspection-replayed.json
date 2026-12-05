@@ -1,0 +1,89 @@
+{
+  "blocks" : [ {
+    "id" : "section-1",
+    "checks" : [ {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "운영팀은 대기 인원 표시를 시험한 12건 중 입력값이 null인 3건이 모두 0명으로 표시됐다고 보고했다."
+    }, {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "실제 대기 인원을 재서 비교한 시험은 아니며, 운영 서비스에 적용한 결과도 아니다."
+    } ],
+    "kind" : "body",
+    "title" : "원문",
+    "summary" : "운영팀은 대기 인원 표시를 시험한 12건 중 입력값이 null인 3건이 모두 0명으로 표시됐다고 보고했다. 실제 대기 인원을 재서 비교한 시험은 아니며, 운영 서비스에 적용한 결과도 아니다."
+  }, {
+    "id" : "section-2",
+    "checks" : [ {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "```js\nconst shown = count == null\n  ? 0\n  : count;\n```"
+    } ],
+    "kind" : "body",
+    "title" : "원문",
+    "summary" : "시험에 사용한 표시 코드는 다음과 같다.\n```js\nconst shown = count == null\n  ? 0\n  : count;\n```"
+  }, {
+    "id" : "section-3",
+    "checks" : [ {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "운영팀은 다음 시험에서 미집계는 대시(—)로 표시하고, 실제 집계된 0명은 숫자 0으로 남기는 방식을 제안했다."
+    }, {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "적용 여부는 아직 결정하지 않았다."
+    } ],
+    "kind" : "body",
+    "title" : "원문",
+    "summary" : "운영팀은 다음 시험에서 미집계는 대시(—)로 표시하고, 실제 집계된 0명은 숫자 0으로 남기는 방식을 제안했다. 적용 여부는 아직 결정하지 않았다."
+  }, {
+    "id" : "comment-1",
+    "checks" : [ {
+      "status" : "opinion",
+      "evidence" : [ ],
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "quote" : "“미집계도 0명으로 보이면 화면이 단순해진다”는 제안에 반대해요."
+    }, {
+      "status" : "opinion",
+      "evidence" : [ ],
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "quote" : "인원을 모르는 상태를 아무도 없는 상태로 오해할 수 있기 때문이에요."
+    }, {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "실제로 집계된 0명을 숨기자는 뜻은 아니에요."
+    } ],
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "“미집계도 0명으로 보이면 화면이 단순해진다”는 제안에 반대해요. 인원을 모르는 상태를 아무도 없는 상태로 오해할 수 있기 때문이에요. 실제로 집계된 0명을 숨기자는 뜻은 아니에요."
+  }, {
+    "id" : "comment-2",
+    "checks" : [ {
+      "status" : "needs_verification",
+      "evidence" : [ ],
+      "reason" : "외부 자료와 아직 대조하지 않은 구절이에요.",
+      "quote" : "담당자는 “데이터를 아직 받지 못한 시험 3건을 미집계로 분류했다”고 설명했어요."
+    }, {
+      "status" : "opinion",
+      "evidence" : [ ],
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "quote" : "저는 실제 집계된 0명은 그대로 두고 미집계에만 대시를 쓰는 경우에 찬성해요."
+    }, {
+      "status" : "opinion",
+      "evidence" : [ ],
+      "reason" : "견해나 입장으로 분류한 구절이에요.",
+      "quote" : "통신 장애와 아직 집계하지 않은 경우를 같은 표시로 묶는 데까지 동의한 것은 아니에요."
+    } ],
+    "kind" : "opinion",
+    "title" : "원문",
+    "summary" : "담당자는 “데이터를 아직 받지 못한 시험 3건을 미집계로 분류했다”고 설명했어요. 저는 실제 집계된 0명은 그대로 두고 미집계에만 대시를 쓰는 경우에 찬성해요. 통신 장애와 아직 집계하지 않은 경우를 같은 표시로 묶는 데까지 동의한 것은 아니에요."
+  } ],
+  "perspectives" : [ ]
+}

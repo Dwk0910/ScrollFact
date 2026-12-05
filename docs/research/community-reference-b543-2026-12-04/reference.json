@@ -1,0 +1,101 @@
+{
+  "provenance": "assistant-authored reference, not model output or independent human gold",
+  "verificationStage": "original_only_not_externally_verified",
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "title": "자료를 보내자는 제안과 공개 범위",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "동네 하천 관찰 모임의 기록 담당 은재가 수온 측정 자료를 대학 연구팀에 보내자고 제안했어요. 대학에서 자료를 받는 것이 아니라, 모임의 자료를 대학에 제공하는 방향이에요."
+        },
+        {
+          "sourceIds": [
+            "section-2"
+          ],
+          "text": "은재는 참여자가 공개에 동의한 기록만 전달하겠다고 했어요. 위치를 가린 자료까지 제외하자는 뜻은 아니에요. 정확한 좌표를 지운 사본으로 비교할 수 있는지 연구팀에 먼저 물어보겠다고 했어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-2",
+      "title": "날짜를 공개할지와 연구에 필요한 정보",
+      "sourceIds": [
+        "section-3",
+        "section-4",
+        "section-5"
+      ],
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-3"
+          ],
+          "text": "도윤은 측정 날짜로 자신의 방문 일정을 추측할 수 있다며 날짜도 빼 달라고 요청했어요. 자료 제공 자체에 반대한 것은 아니에요."
+        },
+        {
+          "sourceIds": [
+            "section-4"
+          ],
+          "text": "연구팀 연락 담당 수아는 날짜가 없으면 강우 전후 차이를 비교하기 어렵다고 답했어요. 주 단위 날짜로 바꿔도 되는지는 아직 검토하지 않았고, 가능하다고 약속하지도 않았어요."
+        },
+        {
+          "sourceIds": [
+            "section-5"
+          ],
+          "text": "은재는 주 단위라면 공개해도 괜찮은지 도윤에게 물었지만 답을 받지 못했어요. 도윤은 대신 공개를 거절한 기록도 모임 안에는 보관되는지 물었어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-3",
+      "title": "기록 보관과 전송 보류",
+      "sourceIds": [
+        "section-6",
+        "section-7"
+      ],
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-6"
+          ],
+          "text": "은재는 공개를 거절한 기록은 내부에 보관하고 외부로 보내지 않는다고 설명했어요. 참여자가 삭제를 요청하면 내부 사본도 지우지만, 백업 사본을 언제 삭제하는지는 운영자 확인이 필요하다고 했어요."
+        },
+        {
+          "sourceIds": [
+            "section-7"
+          ],
+          "text": "운영자 채원은 다음 회의까지 실제 전송을 보류했어요. 수아에게 연구 목적과 보관 기간을 적은 안내문을 요청했으며, 참여자에게 자료부터 보내라고 요구한 것은 아니에요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-4",
+      "title": "측정값의 이상과 아직 남은 확인",
+      "sourceIds": [
+        "section-8",
+        "section-9"
+      ],
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-8"
+          ],
+          "text": "모임 기록에는 지난주 일부 센서가 평소보다 높은 수온을 표시했다고 적혀 있어요. 기기 점검이 끝나지 않아 실제 수온이 달라진 것인지 센서 문제인지 아직 알 수 없어요."
+        },
+        {
+          "sourceIds": [
+            "section-9"
+          ],
+          "text": "은재는 점검 결과가 나오면 해당 측정값에 표시를 붙이겠다고 했어요. 게시글에는 아직 점검 결과도, 자료 제공 동의가 끝났다는 안내도 없어요."
+        }
+      ]
+    }
+  ]
+}

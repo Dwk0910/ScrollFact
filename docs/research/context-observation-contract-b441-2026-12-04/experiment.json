@@ -1,0 +1,27 @@
+{
+  "experiment": "B441",
+  "status": "research_only_no_provider_calls",
+  "implemented": [
+    "맥락안내 필요성과 내부불일치 판단의 독립 필드",
+    "원문 필드만 투영하여 정답·평가 주석 제외",
+    "요청 스냅샷 해시 불일치 거절",
+    "선택 anchor 전체 커버리지·없는 근거·중복·자기연결 거절",
+    "원문 인용을 서버에서 그대로 복원",
+    "not_requested 및 model_interpretation_not_verified 유지"
+  ],
+  "tests": {
+    "new": 6,
+    "researchSuite": 48,
+    "failed": 0,
+    "command": "python3 -m unittest discover -s scripts/research -p 'test_*.py'"
+  },
+  "limitations": [
+    "같은 문단 안의 주장·근거 비교는 구절 계약이 필요하며 현재 자기연결 거절",
+    "문단 전체 복원은 부정·조건을 잘라내지 않지만 표시량은 큼",
+    "설명 속 의미 오류·악의추정은 이 구조검사로 판별하지 못함",
+    "SHA256은 인증이나 진위 증명이 아님",
+    "projected-cases는 개별 요청 모음이며 하나의 문서로 합쳐 모델에 보내면 안 됨",
+    "모델 실호출·품질 평가·운영API 연결 없음"
+  ],
+  "next": "새 지침을 기존 관계검토와 비교해 어떤 오류를 줄일지 정당화하고 정상/실제사례 포함 소규모 실호출 여부를 결정. 현재는 추가 호출 없음."
+}

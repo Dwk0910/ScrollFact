@@ -1,0 +1,32 @@
+{
+  "apiCalls": 1,
+  "http": 200,
+  "httpElapsedMs": 9304,
+  "usage": {
+    "prompt_tokens": 6906,
+    "completion_tokens": 3933,
+    "total_tokens": 10839,
+    "reasoning_tokens": 3261
+  },
+  "reasoningIncludedInCompletion": true,
+  "structure": "validated",
+  "spanCount": 4,
+  "untouchedTextOutsideSpans": "exactly preserved",
+  "manualReview": {
+    "attribution": "name retained; deputy corrected to division head",
+    "steelComparison": "retained",
+    "outOfScopeDates": "unchanged",
+    "roles": "design2600 and expected1800 preserved",
+    "units": "Fahrenheit restored but Korean suffix order 2600도 화씨까지 is awkward",
+    "scope": "remaining mission qualifier still not restored",
+    "possibility": "can exceed qualifier still not restored"
+  },
+  "diagnosticCaveat": "Temperature scanner does not support number+도+화씨 order; remaining two hints are unsupported wording, not proof that unit is absent. Do not treat exact scanner findings as semantic verdicts.",
+  "adopt": false,
+  "comparisonLimits": [
+    "Known source and manually selected problem locations",
+    "Single run; no independent generalization",
+    "Scope restriction and representation differ from B492, so no isolated causal attribution"
+  ],
+  "next": "Separate preservation gains from semantic and Korean-expression failures; avoid expanding repeated repair calls before a better candidate."
+}

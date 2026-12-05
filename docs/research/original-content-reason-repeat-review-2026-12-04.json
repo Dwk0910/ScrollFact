@@ -1,0 +1,105 @@
+{
+  "batch": "B247",
+  "tasks": [
+    {
+      "label": "r2-b247-guided",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "bfbf3daeb12bb4f7a4a2729f653b15c67fdc01248a02aefe54f97c0005c7b111",
+      "promptSha256": "dd738d09dcdf0bee78bf72310dffcbeb51ae0d6031e4b98e68b577952529eee3",
+      "requestSha256": "061ce73cdb230810d5bd6304c331d5a2a75cc8afb74d92445cb7cca8be2514b8",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "startedAt": "1796325806100",
+      "finishedAt": "1796325827350",
+      "elapsedMs": "21250",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1795",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b247-base",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "comment-positions",
+      "caseSha256": "bfbf3daeb12bb4f7a4a2729f653b15c67fdc01248a02aefe54f97c0005c7b111",
+      "promptSha256": "b4ef1293c2bdf3170dc564bd794496ca5027a13d7acf879e6c33bef0eae1ee85",
+      "requestSha256": "eff90ab42918782a3fdf5b4989a61ecbd85cb562392f3a2a65b15f8207f93466",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "comment_positions_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "startedAt": "1796325843384",
+      "finishedAt": "1796325865406",
+      "elapsedMs": "22022",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "3",
+      "sourceCharacters": "1795",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b247-guided",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "20720",
+      "inputTokens": "3276",
+      "outputTokens": "2233",
+      "thinkingTokens": "4419",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b247-base",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "21954",
+      "inputTokens": "3035",
+      "outputTokens": "2535",
+      "thinkingTokens": "6004",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "observations": {
+    "guided": [
+      "명시이유 연결 유지",
+      "최소두릴리스 질문 재누락",
+      "qualification 안전하지않은경우에한함 조건 강화 반복"
+    ],
+    "base": [
+      "명시이유 연결 유지",
+      "버전과최소두릴리스질문 보존",
+      "강한권장과문서대안을 분리하고 문서대안 if를 only-if로바꾸지않음"
+    ]
+  },
+  "repeatAudit": {
+    "semanticPayloadEqual": true,
+    "systemInstructionEqual": true,
+    "wireIdentical": false,
+    "differences": [
+      "contents.parts.text의JSON객체키직렬화순서",
+      "coverage.items.required필드순서"
+    ],
+    "implication": "동일바이트요청 반복으로 보고하지 않음. 스키마상 동등해도 모델 출력 영향 없다고 가정하지 않음."
+  },
+  "decision": "이유안내를 기본채택하지 않음. 두회관측에서기본도이유연결,후보조건강화지속. 전반적우열이나성공률통계로일반화불가.",
+  "next": "연구 요청의 객체키/스키마required순서를 고정하되 문단·문장·일반배열순서 보존. 실험요청 및 해시 재현성을 검증한 후 비교.",
+  "r2CumulativeTasks": 616,
+  "r2CumulativeHttpCalls": 706
+}

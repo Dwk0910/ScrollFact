@@ -1,0 +1,77 @@
+{
+  "purpose": "Diagnostic only: same source/model/schema with English output instead of Korean. English output is not final product success.",
+  "checks": [
+    "Check-out time distinct from all-day reentry",
+    "Earliest horseback entry vs deadline",
+    "May not accepted remains uncertain",
+    "Photo ID and place/organization names",
+    "Mozilla attribution and last release",
+    "No silent source omission"
+  ],
+  "limits": [
+    "Single samples, sequential requests, no causal success-rate claim",
+    "Translation back to Korean remains untested",
+    "Sources already examined; not held-out benchmark"
+  ],
+  "results": [
+    {
+      "label": "r2-b212-local-conditions",
+      "status": "narrative_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 13629,
+          "inputTokens": 13870,
+          "outputTokens": 2324,
+          "thinkingTokens": 4270
+        }
+      ]
+    },
+    {
+      "label": "r2-b212-firefox",
+      "status": "narrative_validated",
+      "httpCalls": 2,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 2399,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7513,
+          "inputTokens": 3316,
+          "outputTokens": 1052,
+          "thinkingTokens": 2042
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "nps": [
+      "All-day checkout reentry and noon checkout separated; place names and photo ID retained.",
+      "Horseback up to 2 hours prior retained verbatim; not evidence of independent correct interpretation.",
+      "2016–2023 pilot dates omitted; summer2021/winter2022–2023 feedback compressed to 2021–2023. Physical/verbal confrontations omitted.",
+      "Partial screenshots may not be accepted omitted while full screenshot asserted; semantic completeness still fails.",
+      "Wildlife office pickup before entry loses explicit first in must pick up phrasing."
+    ],
+    "firefox": [
+      "Mozilla actor preserved and last-release Perplexity timing retained, unlike preceding Korean output.",
+      "Language rollout, model prerequisite, needed portions rather than whole page at once, settings path, author handle and optional search retained.",
+      "Publisher privacy claims still stated with This ensures rather than attributed; source-relative today still used."
+    ]
+  },
+  "decision": "English diagnostic suggests translation/wording contributes to observed name errors but does not isolate causal effects or solve completeness. Do not deploy English-only or treat back-translation as automatically faithful. Future Korean candidate must be compared against original source, not only intermediate English."
+}

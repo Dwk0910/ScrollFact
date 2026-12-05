@@ -1,0 +1,51 @@
+{
+  "decision": "Research candidate only; not automatic whole-document coverage validation",
+  "observations": [
+    {
+      "id": "q-a",
+      "statusMatched": true,
+      "explanationNonempty": true,
+      "referencesOwned": true,
+      "manualMeaningReview": "correct for this question"
+    },
+    {
+      "id": "q-b",
+      "statusMatched": true,
+      "explanationNonempty": true,
+      "referencesOwned": true,
+      "manualMeaningReview": "correct for this question"
+    },
+    {
+      "id": "q-c",
+      "statusMatched": true,
+      "explanationNonempty": true,
+      "referencesOwned": true,
+      "manualMeaningReview": "correct for this question"
+    },
+    {
+      "id": "q-d",
+      "statusMatched": true,
+      "explanationNonempty": true,
+      "referencesOwned": true,
+      "manualMeaningReview": "correct for this question"
+    }
+  ],
+  "singleRun": true,
+  "cost": {
+    "input": 742,
+    "completion": 941,
+    "reasoningIncluded": 737,
+    "total": 1683,
+    "httpMs": 3667
+  },
+  "comparison": "B527 same input/model/prompt with answer minLength1 absent returned blank not_stated explanations. This repetition with minLength1 returned nonblank explanations. No rate or general guarantee inferred.",
+  "limits": [
+    "Questions manually chosen from known omissions.",
+    "Short synthetic cases, not a long article or comments evaluation.",
+    "Scope enforced in question text, not physical context isolation.",
+    "Question generation and semantic coverage remain unverified."
+  ],
+  "next": "Use existing question-probe contract on previously generated real retellings, preserving original outputs. Compare expected relation/content, not just answered status. Include a normal rewritten control separately so it cannot supply missing answers.",
+  "productionChanged": false,
+  "callsThisTurn": 1
+}

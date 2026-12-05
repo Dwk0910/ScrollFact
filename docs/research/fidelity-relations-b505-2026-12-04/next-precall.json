@@ -1,0 +1,16 @@
+{
+  "executed": false,
+  "maximumHttpCalls": 1,
+  "sourceCase": "B504",
+  "candidateAndGoldInRequest": false,
+  "sourceParagraphs": 6,
+  "criteria": [
+    "원문 환불 행위 방향",
+    "질문과 주장",
+    "침묵과 동의",
+    "기록과 실제 상태",
+    "조건·의향·미확인·개인정보 요청 보존"
+  ],
+  "decisionGate": "원문 추출 자체를 평가한 후에만 후속 검토 연결 검토",
+  "limits": "모델이 만든 프레임 역시 미검증이며 정답이 아님"
+}

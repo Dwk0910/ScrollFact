@@ -1,0 +1,4 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b355-korean-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,14587,2797,999,3372,PROTOCOL_RECEIVED
+r2-b355-korean-31,gemini-3.1-flash-lite,gemini-3.1-flash-lite,2,200,11908,3858,966,4043,PROTOCOL_RECEIVED
+r2-b355-korean-35,gemini-3.5-flash-lite,gemini-3.5-flash-lite,1,200,9969,2797,953,3964,PROTOCOL_RECEIVED

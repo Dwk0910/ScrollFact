@@ -1,0 +1,93 @@
+{
+  "experiment": "B430",
+  "design": "B429 한국어 합성 원문의 동일 요청에 reasoning_format=hidden만 추가. 입력/프롬프트/스키마/medium/출력상한 동일 확인.",
+  "tasks": [
+    {
+      "label": "groq-b430-archive-hidden",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "7a896739d07f89dfc51f9aa53e7d90f54da5014673b2e5f45c69468240d52541",
+      "capturedRequestSha256": "e17b05b90e051307a4f45f8ec092266460ab1edd4e4873f0614c21110166e347",
+      "requestSha256": "27cab4671cc8e63dd5b9b6cb1fbb588b8c19f77f4e8120b0f09702616d63372f",
+      "startedAt": 1796360929864,
+      "status": "failed",
+      "reasoningFormat": "hidden",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 429,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "999",
+            "x-ratelimit-remaining-tokens": "8000",
+            "x-ratelimit-reset-requests": "1m26.4s",
+            "x-ratelimit-reset-tokens": "1ms"
+          },
+          "providerErrorCode": "rate_limit_exceeded",
+          "classification": "HTTP_429",
+          "elapsedMs": 359
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_429",
+      "httpCalls": 1,
+      "finishedAt": 1796360930229,
+      "elapsedMs": 365
+    },
+    {
+      "label": "groq-b430-hidden-diagnostic",
+      "provider": "groq",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "narrative-initial",
+      "reasoningEffort": "medium",
+      "semanticQuality": "not_scored",
+      "caseSha256": "7a896739d07f89dfc51f9aa53e7d90f54da5014673b2e5f45c69468240d52541",
+      "capturedRequestSha256": "e17b05b90e051307a4f45f8ec092266460ab1edd4e4873f0614c21110166e347",
+      "requestSha256": "27cab4671cc8e63dd5b9b6cb1fbb588b8c19f77f4e8120b0f09702616d63372f",
+      "startedAt": 1796361009253,
+      "status": "failed",
+      "reasoningFormat": "hidden",
+      "attempts": [
+        {
+          "number": 1,
+          "provider": "groq",
+          "model": "qwen/qwen3.8-27b",
+          "http": 429,
+          "rateHeaders": {
+            "x-ratelimit-limit-requests": "1000",
+            "x-ratelimit-limit-tokens": "8000",
+            "x-ratelimit-remaining-requests": "1000",
+            "x-ratelimit-remaining-tokens": "8000",
+            "x-ratelimit-reset-requests": "1ms",
+            "x-ratelimit-reset-tokens": "1ms"
+          },
+          "providerErrorCode": "rate_limit_exceeded",
+          "rateLimitKind": "OTPM",
+          "rateLimit": 1000,
+          "rateRequested": 1623,
+          "rateRequestTooLarge": true,
+          "classification": "HTTP_429",
+          "elapsedMs": 364
+        }
+      ],
+      "errorType": "Failure",
+      "reason": "HTTP_429",
+      "httpCalls": 1,
+      "finishedAt": 1796361009625,
+      "elapsedMs": 372
+    }
+  ],
+  "outcome": "두 요청 모두 HTTP429로 모델 최종 답변 없음. hidden 효과 및 의미 품질은 평가 불가.",
+  "diagnosis": "두번째 진단 응답은 OTPM limit1000/requested1623/request-too-large. TPM잔여8000/RPD잔여1000과별개의출력토큰제한. requested값산출방식과숨김옵션관련성은미확정.",
+  "decision": "대기·동일반복중단. 입력을부분삭제하거나결과를잘라성공처리하지않음. 무료계정의출력한도에맞는완전한해설생성구성은추가검토필요.",
+  "officialReference": "https://console.groq.com/docs/rate-limits",
+  "changes": "Qwen연구전용hidden옵션추가,모델제한/원요청불변검증. rate_limit_exceeded에서허용한도종류와정수수치만추출,원시메시지/조직/키/추론미저장.",
+  "regression": "144:420tests/411passed/9skipped/0failures/bootJar성공.",
+  "scope": "운영API/서버8080/프론트/기존계정/Gemini503정책변경없음. 목표미완료."
+}

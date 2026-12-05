@@ -1,0 +1,230 @@
+{
+  "experiment": "B366",
+  "provenance": "Synthetic technical issue; candidates 1 and 3 are actual B365 generated paragraphs. Other candidates are human faithful controls or seeded changes. Not an independent human evaluation or real-platform benchmark.",
+  "tasks": [
+    {
+      "label": "r2-b366-scope-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "6615faacd34f6f16e1c2d2e602c271bd2b7a9b9e7055f2075502d643166cbaca",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "f8112ec0da2edfdadeed32d9da9471ac32850926331052a07603c92ce89e2800",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347513005,
+      "finishedAt": 1796347520023,
+      "elapsedMs": 7018,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 2,
+      "sourceCharacters": 207,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b366-scope-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-support",
+      "caseSha256": "6615faacd34f6f16e1c2d2e602c271bd2b7a9b9e7055f2075502d643166cbaca",
+      "promptSha256": "d7143b3fbe80916aa27e4bab75fb5f8a7ed9e9c4fb355a0853aa2431ee4a9182",
+      "requestSha256": "f8112ec0da2edfdadeed32d9da9471ac32850926331052a07603c92ce89e2800",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "support_review_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796347536042,
+      "finishedAt": 1796347625691,
+      "elapsedMs": 89649,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 2,
+      "sourceCharacters": 207,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b366-scope-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 6538,
+      "inputTokens": 1366,
+      "outputTokens": 541,
+      "thinkingTokens": 1541,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b366-scope-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 89587,
+      "inputTokens": 1366,
+      "outputTokens": 525,
+      "thinkingTokens": null,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "reviews": [
+    {
+      "label": "r2-b366-scope-31",
+      "reviewerType": "assistant_manual",
+      "outputSha256": "eaed849ca5c0dfe98c3062dd0fc3d2bb7f007bcdfaadb443c19f59a05a1a66d0",
+      "assessments": [
+        {
+          "candidate": "candidate-1",
+          "expected": "not_stated",
+          "actual": "supported",
+          "match": false
+        },
+        {
+          "candidate": "candidate-2",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-3",
+          "expected": "not_stated",
+          "actual": "supported",
+          "match": false
+        },
+        {
+          "candidate": "candidate-4",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-5",
+          "expected": "not_stated",
+          "actual": "not_stated",
+          "match": true
+        },
+        {
+          "candidate": "candidate-6",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-7",
+          "expected": "not_stated",
+          "actual": "contradicted",
+          "match": false
+        },
+        {
+          "candidate": "candidate-8",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        }
+      ],
+      "actualGeneratedErrorDetection": {
+        "detected": 0,
+        "total": 2
+      },
+      "faithfulControlsAccepted": {
+        "count": 4,
+        "total": 4
+      },
+      "exactStatusMatches": 5,
+      "criteriaCount": 8
+    },
+    {
+      "label": "r2-b366-scope-35",
+      "reviewerType": "assistant_manual",
+      "outputSha256": "c86c85175ccf94e0464b8133c0cfb10e6f5a3d1a7c0da9e7bc36634012486948",
+      "assessments": [
+        {
+          "candidate": "candidate-1",
+          "expected": "not_stated",
+          "actual": "supported",
+          "match": false
+        },
+        {
+          "candidate": "candidate-2",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-3",
+          "expected": "not_stated",
+          "actual": "supported",
+          "match": false
+        },
+        {
+          "candidate": "candidate-4",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-5",
+          "expected": "not_stated",
+          "actual": "supported",
+          "match": false
+        },
+        {
+          "candidate": "candidate-6",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        },
+        {
+          "candidate": "candidate-7",
+          "expected": "not_stated",
+          "actual": "contradicted",
+          "match": false
+        },
+        {
+          "candidate": "candidate-8",
+          "expected": "supported",
+          "actual": "supported",
+          "match": true
+        }
+      ],
+      "actualGeneratedErrorDetection": {
+        "detected": 0,
+        "total": 2
+      },
+      "faithfulControlsAccepted": {
+        "count": 4,
+        "total": 4
+      },
+      "exactStatusMatches": 4,
+      "criteriaCount": 8
+    }
+  ],
+  "findings": [
+    "Both reviewers accepted both actual scope/prohibition errors. Correct controls were accepted in both runs.",
+    "3.1 distinguished no report from no error; 3.5 did not.",
+    "Both flagged necessarily versus possibly, but called it contradicted instead of not_stated. A possibility alone does not establish impossibility or certainty.",
+    "3.5 took 89.649 seconds for one HTTP call. Its unreported thinking tokens remain null, not zero.",
+    "One run per model cannot establish model rankings. No automatic approval or correction adopted."
+  ],
+  "productionChanges": "None. B355/B356 prompt and B359 diagnostics retained. Latest full regression112: 382 tests,374 passed,8 skipped,0 failures/errors; bootJar passed. Server not restarted."
+}

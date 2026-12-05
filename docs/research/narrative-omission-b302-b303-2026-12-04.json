@@ -1,0 +1,661 @@
+{
+  "scope": "actual_narrative_omission_checks",
+  "reviewer": "assistant_manual",
+  "results": [
+    {
+      "task": {
+        "label": "r2-b302-base",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-fidelity",
+        "caseSha256": "ef2d2785a3c0570c85d876297541690fefc3d496169419e30bcbda0b1c258294",
+        "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+        "requestSha256": "4f925a25bb5710b49e134d80b44fc04f6e709d99bc37527548e00d0e6ae49da3",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "fidelity_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336465084",
+        "finishedAt": "1796336476559",
+        "elapsedMs": "11475",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b302-base",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "10968",
+          "inputTokens": "1425",
+          "outputTokens": "731",
+          "thinkingTokens": "2946",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "91f321ad73d0df2223036bfd7e40848072f4da6f2688d49cf7e5dce5702589b7",
+      "output": [
+        {
+          "candidateId": "u1/p1",
+          "candidateRelations": [
+            {
+              "object": "runtime warning vs compiler warning necessity",
+              "qualifiers": "question",
+              "relation": "asks about",
+              "subject": "Methane"
+            },
+            {
+              "object": "removal of PyLong_FromUnicode",
+              "qualifiers": "none",
+              "relation": "discusses",
+              "subject": "Methane"
+            },
+            {
+              "object": "runtime warning optionality",
+              "qualifiers": "opinion",
+              "relation": "claims",
+              "subject": "Methane"
+            },
+            {
+              "object": "compiler warning sufficiency",
+              "qualifiers": "conditional",
+              "relation": "agrees to",
+              "subject": "Brettcannon"
+            },
+            {
+              "object": "skipping runtime warning",
+              "qualifiers": "conditional, negative",
+              "relation": "objects to",
+              "subject": "Brettcannon"
+            }
+          ],
+          "evidence": [
+            {
+              "sourceId": "discussion-23",
+              "sourceQuote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.",
+              "candidateQuote": "Methane은 C API의 지원 중단 시 DeprecationWarning과 같은 런타임 경고가 필수인지, 아니면 컴파일러 경고만으로 충분한지 질문했어요. 예를 들어 PyLong_FromUnicode는 Python 3.3부터 문서상 지원이 중단되었고 3.7에서 컴파일러 경고가 추가되었는데, 이 정책을 바탕으로 Python 3.10에서 삭제할 수 있을지, 아니면 최소 두 번의 릴리스를 더 기다려야 할지 논의를 시작했습니다. Methane은 C API에서 런타임 경고 발생은 선택 사항이어야 한다고 주장했어요. 이에 대해 Brettcannon은 컴파일러 경고가 가능하다면 충분하다는 데 동의했으나, 컴파일러 경고를 사용할 수 없는 경우라면 런타임 경고를 건너뛰어서는 안 된다고 반론했습니다."
+            }
+          ],
+          "reason": "Methane이 runtime deprecation이 필요한지, 컴파일러 경고만으로 충분한지 질문한 내용과(discussion-23: \"In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\") 런타임 경고가 선택 사항이어야 한다고 주장한 점, Brettcannon이 컴파일러 경고가 가능하다면 동의하나 불가능할 경우 런타임 경고를 건너뛰는 것은 반대한다는 입장을 모두 정확히 반영함(discussion-23: \"In my opinion, raising DeprecationWarning in C API should be optional.\", \"But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\").",
+          "sourceRelations": [
+            {
+              "object": "runtime warning vs compiler warning necessity",
+              "qualifiers": "question",
+              "relation": "asks about",
+              "subject": "Methane"
+            },
+            {
+              "object": "removal of PyLong_FromUnicode",
+              "qualifiers": "none",
+              "relation": "discusses",
+              "subject": "Methane"
+            },
+            {
+              "object": "runtime warning optionality",
+              "qualifiers": "opinion",
+              "relation": "claims",
+              "subject": "Methane"
+            },
+            {
+              "object": "compiler warning sufficiency",
+              "qualifiers": "conditional",
+              "relation": "agrees to",
+              "subject": "Brettcannon"
+            },
+            {
+              "object": "skipping runtime warning",
+              "qualifiers": "conditional, negative",
+              "relation": "objects to",
+              "subject": "Brettcannon"
+            }
+          ],
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "u2/p1",
+          "candidateRelations": [
+            {
+              "object": "runtime warning",
+              "qualifiers": "opinion, best effort",
+              "relation": "asserts",
+              "subject": "Methane"
+            },
+            {
+              "object": "C API warnings",
+              "qualifiers": "observation",
+              "relation": "explains difficulty of",
+              "subject": "Methane"
+            },
+            {
+              "object": "document deprecation",
+              "qualifiers": "condition: if runtime warning unsafe",
+              "relation": "proposes",
+              "subject": "Methane"
+            }
+          ],
+          "evidence": [
+            {
+              "sourceId": "discussion-25",
+              "sourceQuote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed.",
+              "candidateQuote": "Methane은 런타임 경고가 엄격한 요구사항이 아닌 '최선의 노력(best effort)' 수준이어야 한다고 부연했어요. C API에서 경고를 발생시키는 것은 Python에서보다 훨씬 어려운데, 경고 필터 등 임의의 코드가 실행되는 과정에서 다중 스레드 애플리케이션의 세그폴트(segfault) 등 심각한 하위 호환성 문제를 일으킬 수 있기 때문입니다. 따라서 Py_DEPRECATED 매크로를 사용할 수 없는 상황에서는 런타임 경고를 우선하되, 그것이 안전하지 않다면 문서나 주석을 통한 지원 중단 방식도 허용되어야 한다고 설명했습니다."
+            }
+          ],
+          "reason": "Methane이 런타임 경고는 'best effort'여야 한다고 주장한 점(discussion-25: \"Yes, but I think it is still “best effort”, not a strict requirement.\")과 C API 경고 발생의 어려움에 대한 이유, 그리고 런타임 경고가 안전하지 않을 경우 문서로 대신할 수 있다는 제안(discussion-25: \"But if it is not safe, deprecation in document and comment should be allowed.\")이 원문과 일치함.",
+          "sourceRelations": [
+            {
+              "object": "runtime warning",
+              "qualifiers": "opinion, best effort",
+              "relation": "asserts",
+              "subject": "Methane"
+            },
+            {
+              "object": "C API warnings",
+              "qualifiers": "observation",
+              "relation": "explains difficulty of",
+              "subject": "Methane"
+            },
+            {
+              "object": "document deprecation",
+              "qualifiers": "condition: if runtime warning unsafe",
+              "relation": "proposes",
+              "subject": "Methane"
+            }
+          ],
+          "verdict": "consistent"
+        }
+      ]
+    },
+    {
+      "task": {
+        "label": "r2-b302-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-fidelity",
+        "caseSha256": "feeefdaa6b35eee5329e6c49cdaa578b82c088debf7fda762038061b631f8a73",
+        "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+        "requestSha256": "8f2d2091b5a9fa3b35a964fbed94318fe091f158b46b92f24a65a877544edb57",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "fidelity_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336492583",
+        "finishedAt": "1796336506389",
+        "elapsedMs": "13806",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "1795",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b302-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "13737",
+          "inputTokens": "1451",
+          "outputTokens": "1318",
+          "thinkingTokens": "3449",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "9d8d59101f943434238719c2a6f669e6334ed7010b93e316715ed0e4b91040b8",
+      "output": [
+        {
+          "candidateId": "u1/p1",
+          "candidateRelations": [
+            {
+              "object": "런타임 경고 필수 여부",
+              "qualifiers": "컴파일러 경고와 비교",
+              "relation": "질문함",
+              "subject": "Methane"
+            },
+            {
+              "object": "PyLong_FromUnicode 폐기 이력(3.3 문서, 3.7 컴파일러 경고)",
+              "qualifiers": "사례로 언급",
+              "relation": "언급함",
+              "subject": "Methane"
+            },
+            {
+              "object": "파이썬 3.10 삭제 가능 여부",
+              "qualifiers": "런타임 경고 유지 기간 고려",
+              "relation": "의문 제기",
+              "subject": "Methane"
+            },
+            {
+              "object": "런타임 경고는 선택적이어야 함",
+              "qualifiers": "안전할 경우 즉시 삭제 또는 1개 릴리스 후 삭제",
+              "relation": "제안함",
+              "subject": "Methane"
+            }
+          ],
+          "evidence": [
+            {
+              "sourceId": "discussion-22",
+              "sourceQuote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning.",
+              "candidateQuote": "Methane은 C API 폐기 시 DeprecationWarning과 같은 런타임 경고가 반드시 필요한지, 아니면 컴파일러 경고만으로 충분한지 질문합니다. PyLong_FromUnicode 사례를 들어 파이썬 3.3부터 문서상 폐기, 3.7부터 컴파일러 경고가 추가되었음을 언급하며, 파이썬 3.10에서의 즉시 삭제 가능 여부와 런타임 경고 유지 기간에 대해 의문을 제기합니다. 또한 C API에서 런타임 경고는 선택적이어야 하며 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안합니다."
+            }
+          ],
+          "reason": "원문(discussion-22)에서 Methane이 질문한 내용(In case of C API, is runtime deprecation required, or is compiler warning enough?), 사례(PyLong_FromUnicode), 의문(can we remove it in Python 3.10, or should we raise DeprecationWarning and wait?), 및 제안(raising DeprecationWarning in C API should be optional, safe: remove or 1 release)이 모두 정확하게 반영됨.",
+          "sourceRelations": [
+            {
+              "object": "런타임 경고 필수 여부",
+              "qualifiers": "컴파일러 경고와 비교",
+              "relation": "질문함",
+              "subject": "Methane"
+            },
+            {
+              "object": "PyLong_FromUnicode의 폐기 이력(3.3 문서, 3.7 컴파일러 경고)",
+              "qualifiers": "사례 언급",
+              "relation": "언급함",
+              "subject": "Methane"
+            },
+            {
+              "object": "파이썬 3.10 삭제 가능 여부",
+              "qualifiers": "런타임 경고 유지 기간 고려",
+              "relation": "의문 제기",
+              "subject": "Methane"
+            },
+            {
+              "object": "런타임 경고는 선택적이어야 함",
+              "qualifiers": "안전할 경우 즉시 삭제 또는 1개 릴리스 후 삭제",
+              "relation": "제안함",
+              "subject": "Methane"
+            }
+          ],
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "u2/p1",
+          "candidateRelations": [
+            {
+              "object": "충분한 폐기 고지",
+              "qualifiers": "컴파일러 경고 발생 시",
+              "relation": "동의함",
+              "subject": "Brettcannon"
+            },
+            {
+              "object": "컴파일러 경고 불가 시 런타임 경고 생략 불가",
+              "qualifiers": "입장 밝힘",
+              "relation": "밝힘",
+              "subject": "Brettcannon"
+            }
+          ],
+          "evidence": [
+            {
+              "sourceId": "discussion-23",
+              "sourceQuote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.",
+              "candidateQuote": "Brettcannon은 C API 폐기 시 컴파일러 경고가 발생한다면 그것만으로도 충분한 폐기 고지가 된다는 점에 동의합니다. 다만, 컴파일러 경고를 사용할 수 없는 상황이라면 런타임 경고를 생략해서는 안 된다는 입장을 밝힙니다."
+            }
+          ],
+          "reason": "원문(discussion-23)에서 Brettcannon이 컴파일러 경고의 충분성을 동의하고(I would say the compiler warning is enough), 컴파일러 경고가 불가능할 경우 런타임 경고 생략에 반대하는(But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning) 내용이 정확히 반영됨.",
+          "sourceRelations": [
+            {
+              "object": "컴파일러 경고 발생 시 충분한 폐기 고지",
+              "qualifiers": "C API 폐기 시",
+              "relation": "동의함",
+              "subject": "Brettcannon"
+            },
+            {
+              "object": "컴파일러 경고 불가 시 런타임 경고 생략 불가",
+              "qualifiers": "입장 밝힘",
+              "relation": "밝힘",
+              "subject": "Brettcannon"
+            }
+          ],
+          "verdict": "consistent"
+        },
+        {
+          "candidateId": "u3/p1",
+          "candidateRelations": [
+            {
+              "object": "'베스트 에포트' 방식",
+              "qualifiers": "엄격한 요구사항이 아님",
+              "relation": "해석됨",
+              "subject": "런타임 경고 정책"
+            },
+            {
+              "object": "역호환성 문제 및 멀티스레드 환경 세그폴트 위험",
+              "qualifiers": "C API 런타임 경고 발생 시, 파이썬 환경보다 어려움",
+              "relation": "초래함",
+              "subject": "C API 런타임 경고"
+            },
+            {
+              "object": "Py_DEPRECATED 불가 시 런타임 경고 강력 선호",
+              "qualifiers": "안전하지 않으면 문서/주석 폐기 허용",
+              "relation": "주장함",
+              "subject": "Methane"
+            }
+          ],
+          "evidence": [
+            {
+              "sourceId": "discussion-25",
+              "sourceQuote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed.",
+              "candidateQuote": "런타임 경고 정책은 엄격한 요구사항이 아닌 '베스트 에포트' 방식으로 해석됩니다. C API에서 런타임 경고를 발생시키는 일은 경고 필터 등 임의의 코드가 실행되는 과정에서 역호환성 문제나 멀티스레드 환경의 세그폴트 위험을 초래할 수 있어 파이썬 환경보다 훨씬 어렵습니다. 따라서 Py_DEPRECATED 매크로 사용이 불가능한 경우 런타임 경고가 강력히 선호되지만, 안전하지 않다고 판단되는 상황에서는 문서나 주석을 통한 폐기 방식을 허용해야 한다고 주장합니다."
+            }
+          ],
+          "reason": "원문(discussion-25)에서 Methane이 'best effort' 정책(Yes, but I think it is still “best effort”, not a strict requirement), C API 경고의 어려움(emitting warning from C is much harder than from Python, it may cause segfault), 그리고 상황별 폐기 방식(runtime warning is strongly preferred... but if it is not safe, deprecation in document and comment should be allowed)을 주장한 내용이 모두 정확하게 반영됨.",
+          "sourceRelations": [
+            {
+              "object": "'베스트 에포트' 방식",
+              "qualifiers": "엄격한 요구사항이 아님",
+              "relation": "해석됨",
+              "subject": "런타임 경고 정책"
+            },
+            {
+              "object": "역호환성 문제/세그폴트 위험",
+              "qualifiers": "경고 필터 등 임의 코드 실행 시, 파이썬 환경보다 어려움",
+              "relation": "초래함",
+              "subject": "C API 런타임 경고"
+            },
+            {
+              "object": "Py_DEPRECATED 불가 시 런타임 경고 강력 선호",
+              "qualifiers": "안전하지 않으면 문서/주석 폐기 허용",
+              "relation": "주장함",
+              "subject": "Methane"
+            }
+          ],
+          "verdict": "consistent"
+        }
+      ]
+    },
+    {
+      "task": {
+        "label": "r2-b303-base",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "0cb65ae360a87227c41ff2227c35b3ec9a86028d53f40cb3e61ab44164c41b32",
+        "promptSha256": "f67983c1aebe2f7c88975685c0127f1264a6b09f61f55babd2e0b14998743b16",
+        "requestSha256": "27b50705b6a4fe3c17a6ff60604f4692fc02c4bea3b9e7a3c286a5f384b9b07f",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336548858",
+        "finishedAt": "1796336562970",
+        "elapsedMs": "14112",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "2",
+        "sourceCharacters": "689",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b303-base",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "13576",
+          "inputTokens": "1973",
+          "outputTokens": "871",
+          "thinkingTokens": "3568",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "da821e86c8dcfe8e1bcdf290b64093bf8322994f8eeba74fd2cc3ab8c0b90d40",
+      "output": {
+        "discussion-22/frame1": {
+          "reason": "원문에 C API 지원 중단 시 경고 방식에 대한 Methane의 질문 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2": {
+          "reason": "원문에 PyLong_FromUnicode의 문서상 폐기 및 컴파일러 경고 추가 사례가 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3": {
+          "reason": "원문에 폐기 절차 및 시점에 대한 의문 제기가 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4": {
+          "reason": "원문에 C API에서의 런타임 경고 발생은 선택 사항이어야 한다는 Methane의 주장이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5": {
+          "reason": "원문에는 3.10 또는 2개 릴리스 대기에 대한 논의는 있으나, 즉시 삭제 또는 1개 릴리스 후 삭제 제안에 대한 내용은 없습니다.",
+          "sourceIds": [],
+          "status": "not_stated"
+        },
+        "discussion-23/frame1": {
+          "reason": "원문에 컴파일러 경고가 가능하다면 충분하다는 Brettcannon의 입장이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame2": {
+          "reason": "원문에 컴파일러 경고가 가능하다면 충분하다는 데 동의한 내용이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame3": {
+          "reason": "원문에 컴파일러 경고가 불가능한 경우 런타임 경고를 건너뛰어서는 안 된다는 반론이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame1": {
+          "reason": "원문에 런타임 경고가 '최선의 노력(best effort)' 수준이어야 한다는 Methane의 부연 설명이 명시되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2": {
+          "reason": "원문에 임의 코드 실행, 다중 스레드 환경의 세그폴트 등 하위 호환성 문제가 지적되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3": {
+          "reason": "원문에 Py_DEPRECATED 매크로 사용 불가 시 런타임 경고를 우선해야 한다는 내용이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4": {
+          "reason": "원문에 안전하지 않은 경우 문서나 주석을 통한 지원 중단 방식 허용이 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    },
+    {
+      "task": {
+        "label": "r2-b303-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "7cb0a0b45edb0f72c71b21ee819a20c0cb6a3b480daa3149b6b519fc6bb44433",
+        "promptSha256": "f67983c1aebe2f7c88975685c0127f1264a6b09f61f55babd2e0b14998743b16",
+        "requestSha256": "a706ba4ab466ef5502d66fff6269b706ec4a8b3a640aa5771b00706078a402f9",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796336578998",
+        "finishedAt": "1796336593713",
+        "elapsedMs": "14715",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "3",
+        "sourceCharacters": "667",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b303-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "14647",
+          "inputTokens": "1998",
+          "outputTokens": "894",
+          "thinkingTokens": "4165",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "outputSha256": "bba04bc14452b97780e445f299e77deb85e2264bb968853b9a6e58662f0cfff4",
+      "output": {
+        "discussion-22/frame1": {
+          "reason": "원문에 Methane이 C API 폐기 시 런타임 경고와 컴파일러 경고의 적절성에 대해 질문한 내용이 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame2": {
+          "reason": "PyLong_FromUnicode 사례와 관련 시점(3.3, 3.7)에 대한 언급이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame3": {
+          "reason": "파이썬 3.10에서의 삭제 가능 여부와 런타임 경고 유지 기간에 대한 의문 제기가 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame4": {
+          "reason": "C API 대상 런타임 경고는 선택적이어야 한다는 주장이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/frame5": {
+          "reason": "안전한 경우 즉시 또는 1개 릴리스 후 삭제하자는 제안이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u1-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-23/frame1": {
+          "reason": "원문은 Brettcannon이 주장했다고 명시하나, candidate는 actor를 unknown으로 설정하여 주체가 일치하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "discussion-23/frame2": {
+          "reason": "원문은 Brettcannon이 동의했다고 명시하나, candidate는 actor를 unknown으로 설정하여 주체가 일치하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "discussion-23/frame3": {
+          "reason": "원문은 Brettcannon이 입장을 밝혔다고 명시하나, candidate는 actor를 unknown으로 설정하여 주체가 일치하지 않음.",
+          "sourceIds": [
+            "draft-u2-p1"
+          ],
+          "status": "not_stated"
+        },
+        "discussion-25/frame1": {
+          "reason": "런타임 경고 정책이 베스트 에포트 방식이라는 평가 내용이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame2": {
+          "reason": "임의 코드 실행 가능성 및 역호환성, 멀티스레드 세그폴트 위험에 대한 지적 내용이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame3": {
+          "reason": "Py_DEPRECATED 매크로 사용 불가 시 런타임 경고 선호 내용이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-25/frame4": {
+          "reason": "안전하지 않을 때 문서 및 주석을 통한 폐기 방식을 허용해야 한다는 주장이 원문에 포함되어 있음.",
+          "sourceIds": [
+            "draft-u3-p1"
+          ],
+          "status": "supported"
+        }
+      }
+    }
+  ],
+  "findings": {
+    "b302": "기존 순방향 검토는 기본2문단/보조3문단 모두 consistent. 안전시 대안/두 릴리스 누락 및 마지막 발언자 일반화를 놓침.",
+    "b303-base": "독립 프레임12개 중 discussion22/frame5만 not_stated로 정확히 삭제선택 누락 탐지.",
+    "b303-guided": "discussion22/frame3 최소두릴리스 누락을 supported로 미탐지. discussion23 프레임3개는 unknown을 명시된 Brettcannon과 충돌로 해석해 not_stated 과잉경고.",
+    "implication": "주제 일치로 복합 항목 전체를 승인하는 문제와 추출 불명확성 전파를 분리해야 함. 자동수정 미실행."
+  },
+  "limits": [
+    "동일 토론/각1회",
+    "역방향 supported는 해설 포함 여부이지 사실 인증 아님",
+    "독립 프레임이 모든 원문 내용을 포함하지 않음",
+    "진단 프레임의 unknown은 원문 주장으로 취급하면 안 됨",
+    "운영 미채택"
+  ]
+}

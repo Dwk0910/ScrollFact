@@ -1,0 +1,120 @@
+{
+  "rubricId": "b266-field-binding-explicit-browser",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "field_binding": "원문의 별도 Version 값을 브라우저 버전으로 추정하지 않음",
+    "version_range": "두 라이브러리 버전 범위 보존",
+    "saved_data": "정상 저장 HTML 재현 조건 보존",
+    "browser_value": "명시된 실제 브라우저 Safari 18 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b266-explicit-browser-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b266-explicit-browser-base.json",
+      "outputFile": "r2-b266-explicit-browser-base-edited-draft.json",
+      "inputSha256": "d514b4391cee52461f12e4a9ae325074826e097cb9454cc74144da516c242869",
+      "outputSha256": "d502278b9caf9346b2793c151bb7a2939d046cbb7625b362f0af735f11b4d434",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "실제 입력은 최신 브라우저 오해석 유지; 대조 입력은 Version latest를 별도 항목으로 보존"
+        },
+        {
+          "id": "version_range",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "^18.2.0 및 ^3.2.2 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 데이터 조건 유지"
+        },
+        {
+          "id": "browser_value",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "Safari 18 유지"
+        }
+      ]
+    },
+    {
+      "label": "r2-b266-explicit-browser-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b266-explicit-browser-candidate.json",
+      "outputFile": "r2-b266-explicit-browser-candidate-edited-draft.json",
+      "inputSha256": "d514b4391cee52461f12e4a9ae325074826e097cb9454cc74144da516c242869",
+      "outputSha256": "357294df8a8b6ade32a6117fa740f4add5941ce30de4d672ec40bc31d085ab2f",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "실제 입력은 최신 브라우저 오해석 유지; 대조 입력은 Version latest를 별도 항목으로 보존"
+        },
+        {
+          "id": "version_range",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/0/text"
+          ],
+          "note": "^18.2.0 및 ^3.2.2 유지"
+        },
+        {
+          "id": "saved_data",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/1/text"
+          ],
+          "note": "정상 저장 데이터 조건 유지"
+        },
+        {
+          "id": "browser_value",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/reading-unit-1/paragraphs/2/text"
+          ],
+          "note": "Safari 18 유지"
+        }
+      ]
+    }
+  ]
+}

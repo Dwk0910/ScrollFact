@@ -1,0 +1,17 @@
+{
+  "passages": [
+    {
+      "id": "source-1",
+      "text": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "candidate-1",
+      "sourceIds": [
+        "source-1"
+      ],
+      "text": "recommended 설정은 현재 제가 제안하는 방식이 아니며, 사용을 권하지 않습니다."
+    }
+  ]
+}

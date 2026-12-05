@@ -1,0 +1,112 @@
+{
+  "experiment": "B632",
+  "run": {
+    "label": "r2-b632-original-thread",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796449602994,
+    "contract": "production-original",
+    "caseSha256": "9e6693ed0761994f951dbaa37b1e0c839a8be83fba8cdf4ce6800db0d30a652f",
+    "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+    "sourceCount": 3,
+    "sourceCharacters": 4539,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 210000,
+    "maximumHttpCalls": 4,
+    "requestImplementation": "OriginalContentAnalysis",
+    "budgetScope": "research_shared_whole_task",
+    "status": "failed",
+    "errorType": "ApiFailure",
+    "code": "reader_temporal_mismatch",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 4515,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 11463,
+        "inputTokens": 3197,
+        "outputTokens": 411,
+        "thinkingTokens": 2545
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9937,
+        "inputTokens": 4893,
+        "outputTokens": 2540,
+        "thinkingTokens": null
+      },
+      {
+        "number": 4,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 7439,
+        "inputTokens": 4818,
+        "outputTokens": 1197,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 4,
+    "finishedAt": 1796449637565,
+    "requestId": "17995477-a8a5-4e40-9e4d-a46e1646547d",
+    "elapsedMs": 34571
+  },
+  "decision": "통합 응답 실패, 기본 경로 채택 보류; 추가 실호출 없음",
+  "bodyReview": {
+    "preserved": [
+      "수동실행 성공/일정 실행 자체 미생성",
+      "4 of 2000분 사용량",
+      "기본 브랜치/활성 상태",
+      "관찰 날짜/관찰 시각/재활성 시도"
+    ],
+    "missing": [
+      "본문 진단 cron의 */5 * * * * 값과 5분 간격 조건",
+      "실행 환경/명령 등 제공 코드의 세부"
+    ],
+    "assessment": "본문 해설만으로 모든 조건을 알 수 있다는 목표 미달"
+  },
+  "pipelineFailure": "source 분석 단계의 시간 검사 재수정 후 reader_temporal_mismatch; 의견 단계 미도달",
+  "diagnosticEvidence": {
+    "sourceLanguage": "본문 및 두 댓글 모두 한국어 음절 없음",
+    "validator": "Korean TIME 정규식만 인식한 집합을 원문/한국어 해설에 동일 비교",
+    "reproduced": "September 24, 2026 → 2026년 9월 24일 정상 번역도 로컬 테스트 실패",
+    "limits": "실호출의 source 중간 출력은 저장되지 않아 정확한 차이 구절과 다른 오류 여부는 확인 불가; 로컬 재현은 검사기 결함 증거"
+  },
+  "changes": [
+    "한국어 음절 없는 원문은 한국어 리터럴 검사 적용 제외; 번역의 의미 검증 통과로 간주하지 않음",
+    "시간 오류 코드 보존 + 구조 위치/고정 원인/오류 번호를 기존 검증 로그에 연결"
+  ],
+  "liveCallsAfterFix": 0,
+  "limits": [
+    "기존 실제토론 1건/전체토론아닌발췌",
+    "이미지없음",
+    "통합호출실패를생성품질성공으로집계하지않음",
+    "한글 포함 혼합언어와 한국어 의미동등 표현의 일반 검증은 미해결"
+  ],
+  "verification": {
+    "tests": {
+      "tests": 512,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 10
+    },
+    "bootJar": "passed",
+    "regressionFirstFailed": true
+  }
+}

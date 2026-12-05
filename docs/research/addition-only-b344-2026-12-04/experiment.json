@@ -1,0 +1,172 @@
+{
+  "experiment": "R2-B344",
+  "tasks": [
+    {
+      "label": "r2-b344-original",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "2814d4a641baf4052059bfb66009f050a5a3df8a1de63520f9f5a44b1021ffac",
+      "promptSha256": "cd7e38abe014c6f554e4bdf5afd7f36c6930c4f04a4f54fc59f1bb547e69e97a",
+      "requestSha256": "c309780cc7833004043251b8fa2a30b87a4ce3e2b93432bf2dd32da681398385",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344056143,
+      "finishedAt": 1796344064747,
+      "elapsedMs": 8604,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b344-control",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "b02051c0efba647a0c30fa643388302eb64852437f9fe77a3ce8b8b239b58c5b",
+      "promptSha256": "cd7e38abe014c6f554e4bdf5afd7f36c6930c4f04a4f54fc59f1bb547e69e97a",
+      "requestSha256": "09f8e3488eb5a406197739525208181344af3dcb802a2ec18105ff8a0ab55b0c",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796344080788,
+      "finishedAt": 1796344093321,
+      "elapsedMs": 12533,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 23,
+      "sourceCharacters": 5856,
+      "providerHttp": null,
+      "maximumHttpCalls": 2,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b344-original",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 8154,
+      "inputTokens": 5753,
+      "outputTokens": 282,
+      "thinkingTokens": 2962,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b344-control",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 12470,
+      "inputTokens": 5996,
+      "outputTokens": 495,
+      "thinkingTokens": 4854,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "audits": [
+    {
+      "label": "r2-b344-original",
+      "edits": [
+        {
+          "addition": "코로나 내부에서는 방패의 온도가 1,800도 화씨까지 올라갈 것으로 예상돼요.",
+          "issue": "방패가 코로나 내부에서 도달할 것으로 예상되는 구체적인 온도가 누락되었습니다.",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-10",
+          "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "addition": "또한 태양 에너지 입자에 관한 예상치 못한 발견들도 이뤄냈어요.",
+          "issue": "태양 에너지 입자에 대한 예상치 못한 발견 내용이 누락되었습니다.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-17",
+          "sourceQuote": "and other observations revealed unexpected findings about solar energetic particles.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-5"
+        }
+      ],
+      "insertionOnlyReplayEqualsResult": true,
+      "modifiedParagraphs": 2,
+      "existingTextTitlesReferencesPreserved": true
+    },
+    {
+      "label": "r2-b344-control",
+      "edits": [
+        {
+          "addition": "이 연구소는 메릴랜드주 로럴 캠퍼스에서 탐사선을 직접 설계하고 제작했으며 현재 운영까지 담당하고 있어요.",
+          "issue": "APL의 역할 및 위치 정보 누락",
+          "paragraphId": "reading-unit-3-paragraph-1",
+          "sourceId": "section-9",
+          "sourceQuote": "“Parker Solar Probe is braving one of the most extreme environments in space and exceeding all expectations,” said Nour Rawafi, the project scientist for Parker Solar Probe at the Johns Hopkins Applied Physics Laboratory (APL), which designed, built, and operates the spacecraft from its campus in Laurel, Maryland.",
+          "targetId": "reading-unit-3-paragraph-1:sentence-5"
+        },
+        {
+          "addition": "태양에서 분출되는 물질의 지속적인 흐름인 태양풍의 기원을 추적하고 있어요.",
+          "issue": "태양풍에 대한 부가 설명 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-12",
+          "sourceQuote": "By flying through the solar corona, Parker Solar Probe can take measurements that help scientists better understand how the region gets so hot, trace the origin of the solar wind (a constant flow of material escaping the Sun), and discover how energetic particles are accelerated to half the speed of light.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-1"
+        },
+        {
+          "addition": "첫 진입 이후 탐사선은 가장 중요한 물리적 과정이 일어나는 코로나 영역에서 더 많은 시간을 보내고 있어요.",
+          "issue": "첫 진입 이후 코로나에서의 활동 시간 관련 정보 누락",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "sourceQuote": "Since that initial pass into the Sun, the spacecraft has been spending more time in the corona, where most of the critical physical processes occur.",
+          "targetId": "reading-unit-4-paragraph-1:sentence-3"
+        }
+      ],
+      "insertionOnlyReplayEqualsResult": true,
+      "modifiedParagraphs": 2,
+      "existingTextTitlesReferencesPreserved": true
+    }
+  ],
+  "semanticCompletenessCertified": false,
+  "implementation": "Research-only appendOnlyEdits with editTargetReferences. Model returns addition, server constructs exact oldText plus addition. Replacement payload or blank addition rejected.",
+  "protocolDifference": "reviewHints copied into untrusted context.reviewCandidates; no hintReviews receipt is requested or used as certification. Missing/unaddressed candidates remain unresolved; successful edit application does not mark review complete.",
+  "findings": [
+    "Original restores expected1800F and unexpectedsolarenergeticparticlefindings. Existing room-temperature protection remains exactly intact.",
+    "Original still does not add orbit period/primary-mission duration; lowdensity qualifier omitted; downlink location absent.",
+    "Control does not duplicate or alter the three repaired conditions, but adds APLrole/location,solarwind definition,and greater time in corona. It is a partially repaired control, not a fully complete document.",
+    "Control solarwind addition repeats the origin-research purpose and uses present activity phrasing; helpful definition does not establish a general absence of overediting.",
+    "Insertion-only prevents deletion of prior correct text, not unsupported additions, contradictions, verbosity or meaning drift."
+  ],
+  "validation": {
+    "backendRegression106": "378 tests,370passed,8skipped,0failure/error; bootJar succeeded",
+    "newTest": "append-only exact preservation, replacement-payload rejection, blank-addition rejection, wire-schema check"
+  },
+  "decision": "Keep research-only. Need broader omission selection and semantic review of additions; contradiction correction must use separate guarded path.",
+  "hashes": {
+    "r2-b344-original.json": "2814d4a641baf4052059bfb66009f050a5a3df8a1de63520f9f5a44b1021ffac",
+    "r2-b344-original-request.json": "c309780cc7833004043251b8fa2a30b87a4ce3e2b93432bf2dd32da681398385",
+    "r2-b344-original-wire.json": "d35eafa6ef3de7b438791a9b7b70e43c16a1833f91f0ee4f6b149c854b271184",
+    "r2-b344-original-edited-draft.json": "47bf71cbacd81b39fa77a4b72555e46eb6d2c739bf33a0229021636933dc577b",
+    "r2-b344-control.json": "b02051c0efba647a0c30fa643388302eb64852437f9fe77a3ce8b8b239b58c5b",
+    "r2-b344-control-request.json": "09f8e3488eb5a406197739525208181344af3dcb802a2ec18105ff8a0ab55b0c",
+    "r2-b344-control-wire.json": "6d82161009b097048af717dc9d88d2738636923ab62c1dcbc89817cbaa577c75",
+    "r2-b344-control-edited-draft.json": "b1dbe0b210c7da95022a5f82acecde479ace4e1b263c8f69b79b0ba65a1b1cea"
+  }
+}

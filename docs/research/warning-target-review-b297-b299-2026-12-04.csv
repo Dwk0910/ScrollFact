@@ -1,0 +1,7 @@
+﻿label,model,status,elapsedMs,httpCalls,inputTokens,outputTokens,thinkingTokens
+r2-b297-changed,gemini-3.1-flash-lite,frames_validated,6117,1,588,193,1396
+r2-b297-control,gemini-3.1-flash-lite,frames_validated,7389,1,588,162,1609
+r2-b298-changed,gemini-3.1-flash-lite,support_review_validated,6355,1,823,195,1039
+r2-b298-control,gemini-3.1-flash-lite,support_review_validated,5953,1,830,168,1450
+r2-b299-changed,gemini-3.5-flash-lite,support_review_validated,6265,1,823,221,
+r2-b299-control,gemini-3.5-flash-lite,support_review_validated,13773,1,830,205,1390

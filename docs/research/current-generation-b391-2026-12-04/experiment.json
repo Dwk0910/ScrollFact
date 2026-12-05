@@ -1,0 +1,251 @@
+{
+  "experiment": "B391",
+  "reviewerType": "assistant_manual",
+  "plan": {
+    "fixedBeforeCalls": true,
+    "mode": "Current production-narrative path,3.6flash,known-free existing project",
+    "criteria": {
+      "nasa": [
+        "may-support-life not confirmed life conditions",
+        "Galileo ocean evidence separate from organic/energy possibility",
+        "Canberra Australia not Austria",
+        "Caltech manages JPL;APL body design;Marshall program management",
+        "dates,49flybys,9instruments+gravity,dimensions andmass",
+        "all source roles/reasons/thermal purpose andURL"
+      ],
+      "korean": [
+        "79조7470억 period thisyear to2nd;no guessed year",
+        "52조3548억/29조7718억 attribution",
+        "82.3%secondhalf; assessment and inference markers",
+        "June23nextdayafterclosinghigh;95Tvs65T",
+        "January plan not completed;Nov24-Feb23order limit notactualpurchase",
+        "speaker forecast retained"
+      ]
+    },
+    "limitations": [
+      "Known real-text fixtures, not live extraction or unseen cases",
+      "One run/case; model availability observed once before experiment",
+      "Report full latency/retries; no automatic model switch"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b391-nasa-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "0e70517e1c7dee1163302618343bcbb97bf978118939ab331c38185ddfbf420d",
+      "requestOrderingVersion": null,
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796353114745,
+      "finishedAt": 1796353255419,
+      "elapsedMs": 140674,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 19,
+      "sourceCharacters": 6195,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b391-korean-36",
+      "model": "gemini-3.6-flash",
+      "resolvedModel": null,
+      "contract": "production-narrative",
+      "caseSha256": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "4f7ee874dd98c201157b090f31e4412f8b9c15d624f1a53fca853c59413b864c",
+      "requestOrderingVersion": null,
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": null,
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796353271441,
+      "finishedAt": 1796353326471,
+      "elapsedMs": 55030,
+      "httpCalls": 2,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 16,
+      "sourceCharacters": 1149,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b391-nasa-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 1,
+      "http": 0,
+      "elapsedMs": 90016,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "CLIENT_TIMEOUT"
+    },
+    {
+      "label": "r2-b391-nasa-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 49130,
+      "inputTokens": 3569,
+      "outputTokens": 1542,
+      "thinkingTokens": 5258,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b391-korean-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 36120,
+      "inputTokens": 3001,
+      "outputTokens": 818,
+      "thinkingTokens": 3332,
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b391-korean-36",
+      "requestedModel": "gemini-3.6-flash",
+      "model": "gemini-3.6-flash",
+      "number": 2,
+      "http": 200,
+      "elapsedMs": 14873,
+      "inputTokens": 4041,
+      "outputTokens": 173,
+      "thinkingTokens": 2591,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "artifacts": {
+    "case-real-nasa-clipper.json": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+    "r2-b354-korean-case.json": "25fe381c50b0b562e8f6b94fb02b1ad557d349a20f73ae60f1a500e17e0cd76b",
+    "r2-b391-nasa-36-final-units.json": "f10acbd8ff7f6cec6d5f592e9740050da822943c4c88083918ab809b01da39e6",
+    "r2-b391-korean-36-final-units.json": "9dc20f54796aa675f0901bbb5754bb166ce004cdfcedb14a1ff3670ce482c5b1"
+  },
+  "reviews": {
+    "nasa": {
+      "selectedCriteria": [
+        [
+          "opening_possibility",
+          "preserved",
+          "reading-unit-1/paragraphs/0",
+          "생명체가 살 수 있는 환경의 가능성으로 표현"
+        ],
+        [
+          "galileo_and_organic_evidence",
+          "changed",
+          "reading-unit-3/paragraphs/0",
+          "갈릴레오 자료에 따른 해양 증거와 별도 과학자들의 유기물·에너지원 가능성 증거를 한 문장으로 연결했다. may가 빠져 존재 증거로 강화된다."
+        ],
+        [
+          "country",
+          "preserved",
+          "reading-unit-2/paragraphs/0",
+          "호주 캔버라 보존"
+        ],
+        [
+          "agency_roles",
+          "partial",
+          "reading-unit-5/paragraphs/1",
+          "Caltech→JPL 관리대상은 맞다. APL 본체 설계 주도와 협력기관 구별은 함께 참여로 약화된다."
+        ],
+        [
+          "key_numbers_and_instruments",
+          "preserved",
+          "reading-unit-1,4",
+          "49회·2030/2031·9장비와 중력 실험·거리·폭·중량 보존"
+        ],
+        [
+          "reasons_and_url",
+          "partial",
+          "reading-unit-3,4,5",
+          "열 장비의 목적·URL 보존. Leshin의 미래 탐사 영감, Evans의 공통 호기심/우리는 혼자인가 질문은 누락."
+        ]
+      ],
+      "readability": [
+        "이 moments에 이른: 한국어 해설 중 불필요한 영문 잔여",
+        "과학 맥락은 연결되지만 일부 인용의 이유·목적 누락"
+      ],
+      "semanticVerdict": "not_service_ready"
+    },
+    "korean": {
+      "selectedCriteria": [
+        [
+          "period_and_total",
+          "preserved",
+          "reading-unit-1/paragraphs/0",
+          "올해부터2일까지79조7470억원, 연도 추정 없음"
+        ],
+        [
+          "stock_amounts",
+          "preserved",
+          "reading-unit-1/paragraphs/1",
+          "두종목52조3548/29조7718억 대응"
+        ],
+        [
+          "percentage_and_assessment",
+          "preserved",
+          "reading-unit-1/paragraphs/2;reading-unit-2",
+          "82.3%,결과로보여요/평가받아요 보존"
+        ],
+        [
+          "june23_comparison",
+          "preserved",
+          "reading-unit-2/paragraphs/0",
+          "종가연고점 다음날6월23일,95조넘게/65조대 구별"
+        ],
+        [
+          "plans_and_order_limits",
+          "preserved",
+          "reading-unit-3/paragraphs/0,1",
+          "1월계획,11월24일부터내년2월23일까지3개월,실제매수가아닌주문가능"
+        ],
+        [
+          "speaker_forecast",
+          "preserved",
+          "reading-unit-3/paragraphs/2",
+          "이경영/대신증권 및 본다 보존"
+        ]
+      ],
+      "readability": [
+        "16원문을3단위8해설문단으로 묶음. 발표 전망이앞뒤반복되어 구조 개선여지 있음.",
+        "원문과 가까운 재서술 비중이높아 이해증진 가치는 별도사용자검증 필요"
+      ],
+      "semanticVerdict": "selected_requirements_preserved_not_full_certification"
+    }
+  },
+  "findings": [
+    "2/2구조통과는 의미품질2/2성공이 아니다.",
+    "NASA:첫90초시간초과후성공,총140.674초. Korean:초기NARRATIVE_MISSING_REFERENCE 후부분복구,총55.030초.",
+    "무료existing만사용. 운영모델·서버·503정책변경없음.",
+    "더큰모델로전환만하면해결된다는증거없음. NASA오류는문장결합시근거귀속및가능성손실과관련. 단독검토에서관계오류를찾는능력과전체생성능력은다름.",
+    "알려진2개자료각1회이며불공정누적모델순위로해석하지않는다.",
+    "다음은검토수단추가보다 원문내 별도증거의주체/양태를합치지않는 생성설계의국소대조를 검토한다. 기존실험과중복여부확인후진행."
+  ]
+}

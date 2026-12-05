@@ -1,0 +1,25 @@
+{
+  "shellBranches": [
+    {
+      "groqFilePresent": false,
+      "simulatedStartFailure": false,
+      "passed": true
+    },
+    {
+      "groqFilePresent": true,
+      "simulatedStartFailure": false,
+      "passed": true
+    },
+    {
+      "groqFilePresent": true,
+      "simulatedStartFailure": true,
+      "passed": true
+    }
+  ],
+  "shellSyntax": "pass",
+  "windows": "CRLF and matching branch statically checked; Windows execution not performed",
+  "composeConfiguration": "docker compose -f compose.yaml -f compose.reply-guard.yaml config --quiet passed",
+  "dockerImageBuild": "not rerun; runtime containers not changed",
+  "credentials": "existing key file ignored and excluded from Docker build context; no values printed",
+  "apiCalls": 0
+}

@@ -1,0 +1,66 @@
+{
+  "rubricId": "b270-github",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "alternative": "정상 수신 또는 너무 크다는 오류 안내라는 기대 동작의 대안 관계",
+    "actual": "성공처럼 보이지만 빈 메시지 수신·유실 안내 없음이라는 실제 현상",
+    "workaround": "직접 붙여넣기 대신 파일로 저장 후 참조 또는 첨부하는 우회 방법",
+    "environment": "Codespaces/VS Code Web/Chrome143/Windows10 환경과 약6000줄 조건"
+  },
+  "reviews": [
+    {
+      "label": "r2-b270-github-candidate",
+      "reviewerType": "assistant_manual",
+      "inputFile": "case-real-github-286277.json",
+      "outputFile": "r2-b270-github-candidate-completion.json",
+      "inputSha256": "31e7badc6347a489cfc298e4b9fb3aa8f557a35f85bb7ed83f4e6c22ceeebbe9",
+      "outputSha256": "af24a529e5f4058f5f4100bc8c26d0bf809432913b11671b8523ffbe234d1842",
+      "criteria": [
+        {
+          "id": "alternative",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-5"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "actual",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "workaround",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-6"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        },
+        {
+          "id": "environment",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-2"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "선택한 내용 조건 보존. 원문 연결 정확도와 선택 기준 밖 오류는 별도 보고."
+        }
+      ]
+    }
+  ]
+}

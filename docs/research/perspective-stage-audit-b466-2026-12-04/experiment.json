@@ -1,0 +1,113 @@
+{
+  "experiment": "B466",
+  "apiCalls": 0,
+  "evidence": [
+    {
+      "modelRun": "31",
+      "commentId": "comment-3",
+      "original": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense.",
+      "reading": {
+        "target": "comment-2에서 제안한 조건부 규칙 비활성화",
+        "position": "제안된 조건(React 15 이상)은 타당하지 않다",
+        "reason": "React 15~18 버전에서는 non-TS propTypes가 정상적으로 작동하기 때문이다",
+        "qualification": "",
+        "ownQuoteRef": "s1"
+      },
+      "assignedGroup": {
+        "id": "group-3",
+        "label": "조건부 비활성화 또는 대안적 운영 제안"
+      },
+      "manualReview": {
+        "failureStage": "clustering",
+        "finding": "첫 해석은 제안 반대를 명시하나 제안 그룹에 배정하여 반대를 지지처럼 표시.",
+        "correctiveRequirement": "같은 주제라도 제안과 그 반박은 구분. 첫 해석의 부정/이유/대상 보존.",
+        "reviewer": "assistant_manual"
+      }
+    },
+    {
+      "modelRun": "31",
+      "commentId": "comment-6",
+      "original": "also for people that are not using typescript?\r\ni really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+      "reading": {
+        "target": "TypeScript 미사용 환경에서의 propTypes 사용 추천",
+        "position": "React 18 환경에서 deprecated될 propTypes 사용을 왜 추천하는지 이해할 수 없다",
+        "reason": "React 19에서 제거될 기능이기 때문이다",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "assignedGroup": {
+        "id": "group-1",
+        "label": "recommended 설정에서 deprecated 규칙 제거 찬성"
+      },
+      "manualReview": {
+        "failureStage": "reading_precision_and_clustering",
+        "finding": "원문은 비TS 사용자 범위에서 추천 이유를 묻고 의문을 드러냄. 제거 찬성/제외 요구로 확정할 명시 발언은 없음.",
+        "correctiveRequirement": "질문/의문과 명시적인 제거 요구를 구별. 수사적 질문 가능성을 이유로 구체 요구를 발명하지 않음.",
+        "reviewer": "assistant_manual"
+      }
+    },
+    {
+      "modelRun": "35",
+      "commentId": "comment-3",
+      "original": "non-TS propTypes work fine in react 15, 16, 17, and 18, so that wouldn't make sense.",
+      "reading": {
+        "target": "react 15, 16, 17, 18에서의 non-TS propTypes",
+        "position": "리액트 15, 16, 17, 18에서 non-TS propTypes는 정상 작동하므로 제안된 자동 비활성화 방식은 말이 되지 않는다.",
+        "reason": "해당 버전들에서 정상 작동하기 때문",
+        "qualification": "",
+        "ownQuoteRef": "all"
+      },
+      "assignedGroup": {
+        "id": "group-3",
+        "label": "버전별 자동 비활성화 또는 옵션 제공 제안"
+      },
+      "manualReview": {
+        "failureStage": "clustering",
+        "finding": "첫 해석은 제안 반대를 명시하나 제안 그룹에 배정하여 반대를 지지처럼 표시.",
+        "correctiveRequirement": "같은 주제라도 제안과 그 반박은 구분. 첫 해석의 부정/이유/대상 보존.",
+        "reviewer": "assistant_manual"
+      }
+    },
+    {
+      "modelRun": "35",
+      "commentId": "comment-6",
+      "original": "also for people that are not using typescript?\r\ni really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+      "reading": {
+        "target": "TypeScript를 사용하지 않는 사람들에게 propTypes를 추천하는 것",
+        "position": "리액트 19에서 제거될 예정인데 왜 리액트 18에서 사용자들에게 propTypes 추가를 권장하는지 이해할 수 없다.",
+        "reason": "리액트 19에서 제거될 예정이기 때문",
+        "qualification": "TypeScript를 사용하지 않는 사람들의 경우",
+        "ownQuoteRef": "all"
+      },
+      "assignedGroup": {
+        "id": "group-1",
+        "label": "추천 설정 유지 반대 및 규칙 제외 요구"
+      },
+      "manualReview": {
+        "failureStage": "reading_precision_and_clustering",
+        "finding": "원문은 비TS 사용자 범위에서 추천 이유를 묻고 의문을 드러냄. 제거 찬성/제외 요구로 확정할 명시 발언은 없음.",
+        "correctiveRequirement": "질문/의문과 명시적인 제거 요구를 구별. 수사적 질문 가능성을 이유로 구체 요구를 발명하지 않음.",
+        "reviewer": "assistant_manual"
+      }
+    }
+  ],
+  "codeAudit": {
+    "reading": "CommentReadingContract.INSTRUCTIONS position은 질문이면 질문임을 적도록 이미 지시",
+    "clustering": "GeminiPerspectiveReader.CLUSTERING은 제안/반대 구분을 이미 지시. 지침 부재만의 문제라고 볼 수 없음",
+    "preservation": "서버는 첫 해석의 이유/인용을 보존하지만 두 번째 그룹 제목/배정을 검증하는 것은 소유권/전체 배정 등 구조이며 의미 일치를 보장하지 않음"
+  },
+  "decision": "질문 분류와 제안-반박 묶기 실패를 구분해 후속 검증. 첫 해석이 정확한 comment3 때문에 추출 전체를 재호출할 필요는 없음. 같은 댓글에 대한 첫 해석은 고정하고 묶기 단계만 검증할 수 있음.",
+  "nextCandidateCriteria": [
+    "두 모델 첫 해석 그대로 보존한 clustering 입력 재사용",
+    "comment3은 comment2 제안과 분리되거나 반박임을 명확히 나타낼 것",
+    "comment6은 제거 요구로 확정하지 않을 것",
+    "comment8의 조건부 대안/현재 추천 설정 비추천을 지우지 않을 것",
+    "제목만 안전하게 모호해지고 실제 관점 차이를 잃는 결과도 실패"
+  ],
+  "limits": [
+    "알려진 실제8댓글 개발 자료, 새 독립 평가 아님",
+    "원문의 사실적 진위를 검증한 결과 아님",
+    "중간 해석 전체가 정확하다고 인증한 것이 아님"
+  ],
+  "productionChanges": false
+}

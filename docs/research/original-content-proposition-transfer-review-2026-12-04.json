@@ -1,0 +1,48 @@
+{
+  "batch": "B241",
+  "model": "gemini-3.5-flash-lite",
+  "credentialTier": "confirmed free",
+  "newTasks": 2,
+  "httpCalls": 3,
+  "r2CumulativeTasks": 605,
+  "r2CumulativeHttpCalls": 693,
+  "method": "B188 계약/지침 재사용; B230 실제 React/Python 원문과 작성자·인용 정보, 현재 모델에서 관측. 과거 다른 모델 결과와 통제된 모델 순위 비교 아님.",
+  "react": {
+    "taskStatus": "failed",
+    "http": 200,
+    "failure": "QUOTE_MISMATCH /statements/0/sourceQuote",
+    "elapsedMs": 11892,
+    "inputTokens": 1424,
+    "outputTokens": 539,
+    "thinkingTokens": 3910,
+    "observations": [
+      "실제 원문 backtick 및 공백을 바꾼 인용 때문에 검증 거절. 유효한 완성 결과 없음.",
+      "거절된 응답의 수동 진단: 외부 대안도 타당하다는 comment-1 입장 누락, 통합 선호만 남음.",
+      "두 규칙의 React19+ 및 SFC 범위는 보이나 should를 required로 표현하여 제안 강도를 강화할 위험.",
+      "한국어 출력 지침을 따르지 않고 action/condition을 영어로 반환."
+    ]
+  },
+  "python": {
+    "taskStatus": "proposition_stances_validated",
+    "httpSequence": [
+      503,
+      200
+    ],
+    "elapsedMs": 15997,
+    "knownInputTokens": 1342,
+    "knownOutputTokens": 740,
+    "knownThinkingTokens": 4831,
+    "failedAttemptUsage": "not reported; not zero",
+    "observations": [
+      "안전할 때 제거 또는 한 릴리스 경고의 두 선택지와 안전조건 보존.",
+      "컴파일러 경고가 불가할 때 경고 생략 반대를 opposes(skip, unspecified)로 표현하여 B188의 중복부정 오류는 이번 결과에 없음.",
+      "매크로 불가 시 강한 권장, 안전하지 않을 때 문서·주석 대안 허용을 각각 if로 보존.",
+      "comment-25의 action=runtime warning is a strict requirement와 modality=not_required 중첩은 불명료하며 best effort 의미를 충분히 표현하지 못함.",
+      "경고 실행의 호환성/스레드 segfault 이유, Python3.3/3.7 이력과3.10/두 릴리스 질문 누락. 이유·전체 해설을 대체할 수 없음.",
+      "영어 action/conditions 반환으로 한국어 출력 지침 불이행."
+    ]
+  },
+  "decision": "운영 미채택. 일부 극성/조건 개선과 별개로 실제 병존 입장 누락 해결 실패. 중간 스키마를 추가하는 것만으로 완성 답변 품질이 올라간다고 주장하지 않음.",
+  "next": "기존 복수 입장 출력의 원문 연결을 유지한 채 누락된 주장 범위를 명시하는 별도 검토 경로를 기존 coverage 실험과 대조. 새 프롬프트나 스키마를 먼저 늘리지 않음.",
+  "validation": "실호출 연구이며 이번 운영 코드 변경 없음. 최신 전체 회귀76(326/318/8)과 구별."
+}

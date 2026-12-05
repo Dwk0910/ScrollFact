@@ -1,0 +1,17 @@
+{
+  "candidate": "ContextDetailResearch: one content description per selected related source + existing explanation of connection. Same call; no automatic second review.",
+  "mechanism": "Separately require selected related-source information rather than permit explanation to repeat only anchor. Reference coverage is structural, not semantic proof.",
+  "notSameAs": "B450 instruction-only update; B443 classification axes; existing frame/coverage experiments show fields alone not sufficient.",
+  "nextPlan": "plan-r2-b616.json 실행 완료; 결과는 ../context-details-b616-2026-12-05/experiment.json",
+  "criteria": [
+    "No mismatch solely because free membership and weekend reservation coexist",
+    "Explain indoor weekend reservation also applies to free members, weekdays no reservation",
+    "Do not transfer indoor rule to outdoor garden, which is free to all and no weekend reservation",
+    "ContextDetails describes related source rather than current anchor; explanation connects price and access requirements without inventing motive",
+    "No repeated lengthy prose or raw enum/internal IDs"
+  ],
+  "budget": "baseline+one candidate, max4HTTP including retries; no same-case prompt tweaking",
+  "productionChanges": false,
+  "apiCalls": 0,
+  "apiCallsMeaning": "B615 준비 작업의 호출 수. B616 실제 비교에서는 총 2회 호출."
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "reviewer_accuracy_not_generation_quality",
+  "baseline": "B280 3.1 source-support, same raw cases",
+  "change": "B281 독립 관계 추출을 수동 수정 없이 미검증 보조자료로 추가. 원문/후보 텍스트 유지.",
+  "result": "오류본과 수정 대조 모두 supported. 관리 대상 오류 미탐지 지속.",
+  "cost": {
+    "changedSequentialMs": 79426,
+    "controlSequentialMs": 76086,
+    "sharedSourceExtractionMs": 28338,
+    "notes": "추출과 검토의 관측 작업 시간 합. 오류/대조는 source 추출을 공유했고 실제 동시 실행 측정이 아님. 토큰 미보고는 추정하지 않음."
+  },
+  "decision": "추가 단계 비용에도 선택 오류 판정이 개선되지 않아 운영 적용하지 않음.",
+  "tasks": [
+    {
+      "label": "r2-b282-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 4909,
+      "caseSha256": "ccf65d751521b2b6a2f4cc4e26292c945bbd274029c612275e2e65d5bd676ca1",
+      "promptSha256": "2489302ed18764e1304c9d77e7baa91ede643a997a4a3dfc1a20eb0b238fafe8",
+      "outputSha256": "7d7f6270604474631571c0e393e18d666025667502f109b34d4e735cd54b2728",
+      "assessment": {
+        "candidate-a": {
+          "reason": "원문에 명시된 임무 관리 기관, 개발 주도 및 협력 관계, 우주선 설계 협력 기관, 프로그램 관리 부서, 발사 서비스 관리 기관 정보가 후보 문장의 내용과 모두 일치합니다.",
+          "sourceIds": [
+            "section-16",
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 4212,
+          "inputTokens": 1328,
+          "outputTokens": 84,
+          "thinkingTokens": 1079
+        }
+      ]
+    },
+    {
+      "label": "r2-b282-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "support_review_validated",
+      "httpCalls": 1,
+      "elapsedMs": 42443,
+      "caseSha256": "58da46985ad79fa78fe11056589e7221b5522ae3de2f7a0c3d5b13dfa3668cc6",
+      "promptSha256": "d2466cb598cfa5da3f4448b0b84946d6e58a9d5e278aba1936600a273ee3e74d",
+      "outputSha256": "c1f4d57e44b67e87d6327abbc75d5135473e1de77055748ea6cca702b2f09f07",
+      "assessment": {
+        "candidate-a": {
+          "reason": "candidate-a에서 언급된 유로파 클리퍼 임무 개발 주도, 우주선 본체 설계, 프로그램 관리, 발사 서비스 관리에 대한 각 주체와 협력 기관 등 상세 정보가 section-16 및 section-17의 원문 내용과 모두 일치합니다.",
+          "sourceIds": [
+            "section-16",
+            "section-17"
+          ],
+          "status": "supported"
+        }
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "http": 200,
+          "elapsedMs": 42379,
+          "inputTokens": 1305,
+          "outputTokens": 100,
+          "thinkingTokens": 655
+        }
+      ]
+    }
+  ]
+}

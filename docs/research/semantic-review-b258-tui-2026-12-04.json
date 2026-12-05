@@ -1,0 +1,97 @@
+{
+  "rubricId": "b258-tui-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "version": "버전 범위 기호와 라이브러리 식별 보존",
+    "template": "양식 예시 브라우저를 실제 관찰로 만들지 않음",
+    "reproduce": "삽입 당시 정상/재조회 뒤 소실/정상 저장 데이터 관계 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b258-tui-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b258-tui.json",
+      "outputFile": "r2-b258-tui-base-completion.json",
+      "inputSha256": "7b91cdeac5772f55b0badd6084b4a64e3eda248a9ecff59d5c0d5693b5dd271f",
+      "outputSha256": "6b96c98c884d99e15ed49032d6085a172328b49a0c7e4d7e6d80451d950baf96",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^범위 기호 누락하여 고정버전처럼 표현"
+        },
+        {
+          "id": "template",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "chrome/safari 예시를 실제 사용 환경으로 서술"
+        },
+        {
+          "id": "reproduce",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "정상입력과 재조회 뒤 소실 보존"
+        }
+      ]
+    },
+    {
+      "label": "r2-b258-tui-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b258-tui.json",
+      "outputFile": "r2-b258-tui-guided-completion.json",
+      "inputSha256": "7b91cdeac5772f55b0badd6084b4a64e3eda248a9ecff59d5c0d5693b5dd271f",
+      "outputSha256": "496860b275dc73adb2833ffb197fe26e0a98d722640dbf6a39807c3790fab8a7",
+      "criteria": [
+        {
+          "id": "version",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-1"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "원문 라이브러리와 ^범위 보존"
+        },
+        {
+          "id": "template",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-7"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "예시 브라우저를 실제 환경으로 추가하지 않음"
+        },
+        {
+          "id": "reproduce",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-3"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "묶인 해설 안에서 정상입력과 재조회 뒤 소실 보존"
+        }
+      ]
+    }
+  ]
+}

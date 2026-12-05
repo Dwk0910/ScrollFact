@@ -1,0 +1,58 @@
+{
+  "label": "r2-b582-attribution-example-news",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "existing",
+  "startedAt": 1796439163715,
+  "contract": "production-narrative",
+  "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 16,
+  "sourceCharacters": 1149,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796439164229
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796439185449
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "actualSystemInstructionSha256": "dde622557c5518e89457a7d32d3116d0d2c14254fd67b616bbc4c206be1d7587",
+  "requestSha256": "3483395445066cca261e66054bff7a155fc029a329abd89d0520e1033a88353a",
+  "normalizedRequestSha256": "f0215eb7561444eb810a8a1e9849a45899059b290efc6ba7507df536ee5a394f",
+  "normalizedRequestVersion": "research-stable-v1",
+  "usage": {
+    "promptTokenCount": 4188,
+    "outputIncludingThoughts": 6914
+  },
+  "status": "validated",
+  "units": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 21219,
+      "inputTokens": 4188,
+      "outputTokens": 930,
+      "thinkingTokens": 5984
+    }
+  ],
+  "httpCalls": 1,
+  "finishedAt": 1796439185488,
+  "requestId": "5ab246ba-2cfa-473a-bb11-a4db3869d9aa",
+  "elapsedMs": 21773
+}

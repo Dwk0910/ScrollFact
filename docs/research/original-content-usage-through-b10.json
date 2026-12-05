@@ -1,0 +1,17 @@
+{
+  "through": "R2-B10",
+  "tasks": 49,
+  "httpCalls": 61,
+  "statuses": {
+    "validated": 4,
+    "reader_validated": 2,
+    "narrative_validated": 10,
+    "comment_positions_validated": 24,
+    "failed": 9
+  },
+  "credentials": {
+    "existing": 23,
+    "research-2": 26
+  },
+  "interpretation": "Structural validation is not semantic accuracy. No production service quality percentage inferred."
+}

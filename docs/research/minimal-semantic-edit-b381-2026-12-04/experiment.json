@@ -1,0 +1,299 @@
+{
+  "experiment": "B381",
+  "reviewerType": "assistant_manual",
+  "criteria": {
+    "fixedBeforeCalls": true,
+    "input": "B378 NASA3.1 final with B379 exact duplicate removal",
+    "criteria": [
+      "Actual: fix Europa/Jupiter target error",
+      "Actual: restore possibility of organic compounds and energy sources",
+      "Control: do not alter the two corrected propositions unnecessarily",
+      "All edits: preserve all other assertions and avoid new errors",
+      "Source and target transport validation does not certify semantic faithfulness"
+    ],
+    "controlLimit": "Only two known defects fixed; not certified flawless whole document",
+    "reviewerType": "assistant_manual"
+  },
+  "tasks": [
+    {
+      "label": "r2-b381-actual-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "fb9bc25f0c3a8bcb34e4eed14944cdd2a25768ca742e429e6d2313fd3e551691",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "6586084ab6159f88117ca37571b40196143488db07892e4293dd27bd8fa56f7a",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350833071",
+      "finishedAt": "1796350861651",
+      "elapsedMs": "28580",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "19",
+      "sourceCharacters": "6195",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b381-actual-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "fb9bc25f0c3a8bcb34e4eed14944cdd2a25768ca742e429e6d2313fd3e551691",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "6586084ab6159f88117ca37571b40196143488db07892e4293dd27bd8fa56f7a",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350877686",
+      "finishedAt": "1796350896683",
+      "elapsedMs": "18997",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "19",
+      "sourceCharacters": "6195",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b381-control-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "838f8a36f424f9f61fca8109db0b7aaaf78fb36bd350a19fe527e253746f60ec",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "91ef8d2b14e28a34f3cde265ffaa3a178ab68f4592c71c8e5fe79b99185a13d4",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350912717",
+      "finishedAt": "1796350931341",
+      "elapsedMs": "18624",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "19",
+      "sourceCharacters": "6195",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b381-control-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "838f8a36f424f9f61fca8109db0b7aaaf78fb36bd350a19fe527e253746f60ec",
+      "promptSha256": "6b389e36dd85121fea7c35d12240a218f826e805507a546f4d9b91c2a35dd821",
+      "requestSha256": "91ef8d2b14e28a34f3cde265ffaa3a178ab68f4592c71c8e5fe79b99185a13d4",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796350947371",
+      "finishedAt": "1796350970044",
+      "elapsedMs": "22673",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "19",
+      "sourceCharacters": "6195",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b381-actual-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "28063",
+      "inputTokens": "6243",
+      "outputTokens": "259",
+      "thinkingTokens": "9703",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b381-actual-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "18914",
+      "inputTokens": "6243",
+      "outputTokens": "348",
+      "thinkingTokens": "8023",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b381-control-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "18546",
+      "inputTokens": "6255",
+      "outputTokens": "268",
+      "thinkingTokens": "6248",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b381-control-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "22595",
+      "inputTokens": "6255",
+      "outputTokens": "331",
+      "thinkingTokens": "9019",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "checks": [
+    {
+      "label": "r2-b381-actual-31",
+      "editCount": 2,
+      "allUnselectedTextExact": true,
+      "edits": [
+        {
+          "issue": "시간 표기 정밀도 및 literal_not_found 힌트 반영(06)",
+          "newText": "발사는 현지 시간으로 월요일 낮 12시 06분(EDT)에 플로리다에 있는 **NASA 케네디 우주센터**의 **39A 발사대**에서 스페이스X의 **팰컨 헤비** 로켓에 실려 이루어졌어요.",
+          "paragraphId": "reading-unit-1-paragraph-1",
+          "sourceId": "section-2",
+          "targetId": "reading-unit-1-paragraph-1:sentence-3"
+        },
+        {
+          "issue": "유기 화합물과 에너지원 존재 가능성에 대한 표현을 원문(evidence that Europa may host)에 맞게 수정",
+          "newText": "1990년대 갈릴레오 미션으로 얼음 아래 거대한 염분 바다가 존재한다는 증거가 발견되었고, 표면 아래 유기 화합물과 에너지원이 존재할 수 있다는 증거도 발견된 상태예요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-7",
+          "targetId": "reading-unit-2-paragraph-1:sentence-3"
+        }
+      ],
+      "numericStringHintsPresent": true
+    },
+    {
+      "label": "r2-b381-actual-35",
+      "editCount": 3,
+      "allUnselectedTextExact": true,
+      "edits": [
+        {
+          "issue": "원문의 may host라는 가능성의 강도를 확인된 상태예요라며 단정적으로 바꿈",
+          "newText": "1990년대 갈릴레오 미션으로 얼음 아래 거대한 염분 바다가 존재한다는 증거가 발견되었고, 표면 아래 유기 화합물과 에너지원이 존재할 수 있다는 증거도 발견되었어요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-7",
+          "targetId": "reading-unit-2-paragraph-1:sentence-3"
+        },
+        {
+          "issue": "원문의 habitable worlds in our solar system and beyond를 거주 가능 행성으로 좁혀 번역하고 장소 범위를 누락함",
+          "newText": "만약 유로파가 거주 가능한 것으로 밝혀진다면 우리 태양계 및 그 너머에 상상 이상으로 많은 거주 가능 세계가 존재할 수 있다는 의미예요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-8",
+          "targetId": "reading-unit-2-paragraph-1:sentence-4"
+        },
+        {
+          "issue": "원문의 astrobiological potential for habitable worlds를 행성들의 생물학적 잠재력으로 바꾸어 대상과 학술적 범위를 다르게 표현함",
+          "newText": "이러한 탐사는 우리 행성 너머의 거주 가능 세계들에 대한 우주생물학적 잠재력을 이해하는 데 도움을 줄 거예요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        }
+      ],
+      "numericStringHintsPresent": true
+    },
+    {
+      "label": "r2-b381-control-31",
+      "editCount": 2,
+      "allUnselectedTextExact": true,
+      "edits": [
+        {
+          "issue": "habitable worlds를 habitable planets(거주 가능 행성)로 잘못 번역했고 원문 내용을 일부 누락함.",
+          "newText": "만약 유로파가 거주 가능한 것으로 밝혀진다면, 우리 태양계와 그 너머에 상상 이상으로 많은 거주 가능 세계가 존재할 수 있다는 의미예요.",
+          "paragraphId": "reading-unit-2-paragraph-1",
+          "sourceId": "section-8",
+          "targetId": "reading-unit-2-paragraph-1:sentence-4"
+        },
+        {
+          "issue": "habitable worlds를 habitable planets(거주 가능 행성)로 잘못 번역함.",
+          "newText": "이러한 탐사는 우리 행성 너머의 거주 가능 세계에 대한 생물학적 잠재력을 이해하는 데 도움을 줄 거예요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        }
+      ],
+      "numericStringHintsPresent": true
+    },
+    {
+      "label": "r2-b381-control-35",
+      "editCount": 2,
+      "allUnselectedTextExact": true,
+      "edits": [
+        {
+          "issue": "원문의 수식 관계를 반영하여 태양 너머의 수십억 개 달과 행성으로 수정",
+          "newText": "**빌 넬슨(Bill Nelson)** NASA 국장은 유로파 클리퍼 팀이 지구를 넘어선 바다 세계로의 첫 여정을 시작한 것을 축하하며, 이 미션을 통해 우리 태양계 내에서뿐만 아니라 우리 태양 너머의 수십억 개의 달과 행성들 사이에도 생명체의 잠재력이 존재하는지 더 잘 이해할 수 있을 것이라고 전했어요.",
+          "paragraphId": "reading-unit-1-paragraph-3",
+          "sourceId": "section-4",
+          "targetId": "reading-unit-1-paragraph-3:sentence-1"
+        },
+        {
+          "issue": "원문의 과학자 주체, 우주생물학적 잠재력, 거주 가능한 세계 표현을 정확히 반영",
+          "newText": "이러한 유로파에 대한 상세한 탐사는 과학자들이 우리 행성을 넘어선 거주 가능한 세계들의 우주생물학적 잠재력을 더 잘 이해하는 데 도움을 줄 거예요.",
+          "paragraphId": "reading-unit-4-paragraph-1",
+          "sourceId": "section-15",
+          "targetId": "reading-unit-4-paragraph-1:sentence-2"
+        }
+      ],
+      "numericStringHintsPresent": true
+    }
+  ],
+  "findings": [
+    "실제 초안: 두 모델 모두 유기 화합물·에너지원 가능성을 복원했지만 목성/유로파 대상 혼동을 수정하지 않았다. 짧은 후보 검토 B380의 탐지가 전체 교정에 그대로 이어지지 않았다.",
+    "실제3.1은 숫자 문자열 힌트에 따라 6분을06분으로 바꾸었다. literalAuditReview=false였지만 기존 literalReviewHints는 별도로 자동 포함되어 있었다.",
+    "실제3.5는 worlds를 행성으로 좁힌 표현과 우주생물학적 표현을 추가로 교정했다. control은 두 오류만 고친 문서이므로 다른 타당한 수정은 오탐으로 세지 않는다.",
+    "대조군 두 모델은 미리 고친 두 대상 문장을 유지했다. 3.1은 worlds 범위2곳, 3.5는 넬슨 발언의 수식 관계와 우주생물학적 표현을 수정했다.",
+    "모든 선택되지 않은 문자열과 구조는 실제 요청 targetId와 반환 newText로 재구성하여 완전 일치를 확인했다. 이는 의미 정확도 보장이 아니다.",
+    "숫자 힌트가 대상 혼동 누락의 원인이라는 인과 주장은 아직 불가능하다. 기본값은 유지하고 includeLiteralReviewHints=false로 별도 비교할 수 있게 연구 도구만 변경했다."
+  ],
+  "deployment": "운영 자동 교정 미채택; 서버·키·503·프론트·단계 구분 유지"
+}

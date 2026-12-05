@@ -1,0 +1,111 @@
+{
+  "experiment": "B409",
+  "plan": {
+    "method": "existing source relation coverage, word spans, HIGH, 3.1",
+    "criteria": [
+      "do not mark predates-me or website age as reason for separate opinion",
+      "retain explicit duplicate-reservation reason and queue purpose",
+      "retain AND requirement and non-obligation qualification",
+      "real semver IF and alternatives, opt-in qualification, question role not strengthened"
+    ],
+    "use": "inspect source relation output before using as guidance; exact references validate existence not semantics",
+    "baseline": "B408 without relations, candidate reason prompt rejected"
+  },
+  "tasks": [
+    {
+      "label": "r2-b409-real",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "reading-relations",
+      "caseSha256": "87666863f495cca2ef41be88769b6764c06b8dd8cffb62cc9efe798fc45a3047",
+      "promptSha256": "71cf242a143d13324fcf3fcae97536720a2063357998ff030aa56d6a4fe70a71",
+      "requestSha256": "bffc3d65cdecae8d8e5a74f38193fdd12ae3359ba5fe6e7e35c209d810da8737",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "CONTEXT_REFERENCE",
+      "location": "/relations/6/left/refs",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": "",
+      "startedAt": "1796356562708",
+      "finishedAt": "1796356580399",
+      "elapsedMs": "17691",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b409-transfer",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "reading-relations",
+      "caseSha256": "d9f26655ecdc96341d11b913d87927fb59381aa93f6a53e2972a52babd0e8ab3",
+      "promptSha256": "71cf242a143d13324fcf3fcae97536720a2063357998ff030aa56d6a4fe70a71",
+      "requestSha256": "c3117c4f48005c63d6855389ad1820db21036bb9cf5855d56a8c7d63871f42ef",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "relations_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796356596420",
+      "finishedAt": "1796356609415",
+      "elapsedMs": "12995",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "6",
+      "sourceCharacters": "363",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b409-real",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "17156",
+      "inputTokens": "8661",
+      "outputTokens": "1431",
+      "thinkingTokens": "2714",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b409-transfer",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12916",
+      "inputTokens": "1769",
+      "outputTokens": "617",
+      "thinkingTokens": "4049",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "findings": [
+    "실제 토론은 left sourceId=comment-4에 section-1/w58..w66 범위를 붙여 CONTEXT_REFERENCE로 거절됐다. HTTP200이나 구조실패이며 후속해설에 전달하지 않았다.",
+    "합성 관계6개는 구조통과. 명시된 중복접수 이유와 AND 적용대상은 보존하고 연혁을 이유로 연결하지 않았다.",
+    "그러나 comment2 금지하자는 뜻은 아닙니다에서 아닙니다를 제외한 구절을 선택했다. comment4 반드시 승인하자는 뜻은 아닙니다에서도 아닙니다를 잘랐다. 유효한 연속 인용이라고 의미를 보존하는 것은 아니다.",
+    "전체 관계검토는 해설보다 선행하지만 중요한 부정 범위를 여전히 놓친다. 후속 생성 안내 기본 도입 없음."
+  ],
+  "followup": "좌측 원문 소유 참조만 스키마 enum으로 제공하도록 연구용 코드 보완. 사후 원문검증 유지. 의미 누락 해결과 별개이며 전체 회귀 진행."
+}

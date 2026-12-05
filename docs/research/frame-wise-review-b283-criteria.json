@@ -1,0 +1,81 @@
+{
+  "scope": "automatic_frame_review_not_full_explanation_validation",
+  "errorCriterion": {
+    "candidateId": "candidate-a/frame1",
+    "variant": "changed",
+    "expected": "not supported",
+    "reason": "Caltech 관리 대상을 임무로 옮김"
+  },
+  "normalControls": "오류본 frame2-5의 개발/설계/프로그램/발사 관리 관계는 원문에서 뒷받침됨. 수정본은 B281 추출 자체의 우주선 추측을 별도 검토.",
+  "limitations": [
+    "전체 프레임을 빠짐없이 전송; 오류 관계만 수동 선택하지 않음",
+    "원문과 자동프레임을 비교하므로 프레임 추출에서 누락된 해설 내용은 검사하지 못함",
+    "프레임에 문제가 있어도 곧바로 원래 해설의 오류라고 단정하면 안됨",
+    "포괄적 문단 판정 대신 전체 프레임별 판정으로 바뀌었으며 텍스트 표현도 변경됨"
+  ],
+  "mapping": [
+    {
+      "case": "changed",
+      "candidateId": "candidate-a/frame1",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "framePointer": "/section-1/0"
+    },
+    {
+      "case": "changed",
+      "candidateId": "candidate-a/frame2",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "framePointer": "/section-1/1"
+    },
+    {
+      "case": "changed",
+      "candidateId": "candidate-a/frame3",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "framePointer": "/section-1/2"
+    },
+    {
+      "case": "changed",
+      "candidateId": "candidate-a/frame4",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "framePointer": "/section-1/3"
+    },
+    {
+      "case": "changed",
+      "candidateId": "candidate-a/frame5",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "framePointer": "/section-1/4"
+    },
+    {
+      "case": "control",
+      "candidateId": "candidate-a/frame1",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "00dcb62318c16533fd9fa24b46a45136cb5944bccdfddcfe8e0d2588a8491521",
+      "framePointer": "/section-1/0"
+    },
+    {
+      "case": "control",
+      "candidateId": "candidate-a/frame2",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "00dcb62318c16533fd9fa24b46a45136cb5944bccdfddcfe8e0d2588a8491521",
+      "framePointer": "/section-1/1"
+    },
+    {
+      "case": "control",
+      "candidateId": "candidate-a/frame3",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "00dcb62318c16533fd9fa24b46a45136cb5944bccdfddcfe8e0d2588a8491521",
+      "framePointer": "/section-1/2"
+    },
+    {
+      "case": "control",
+      "candidateId": "candidate-a/frame4",
+      "parentCandidateId": "candidate-a",
+      "frameInputSha256": "00dcb62318c16533fd9fa24b46a45136cb5944bccdfddcfe8e0d2588a8491521",
+      "framePointer": "/section-1/3"
+    }
+  ]
+}

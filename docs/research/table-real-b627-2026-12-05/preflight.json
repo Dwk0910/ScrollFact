@@ -1,0 +1,21 @@
+{
+  "source": {
+    "url": "https://docs.python.org/3/library/sqlite3.html#sqlite3.threadsafety",
+    "title": "Python sqlite3.threadsafety 공식 문서 항목 전체"
+  },
+  "rawSha256": "52730cf3fa748f60d1c2d719b663f73b1c40011cf1da77030c76d0b7f7e63aaa",
+  "scope": "sqlite3.threadsafety 항목의 dl 전체. 문서 전체 아님. 실제HtmlParser추출23원문/1표.",
+  "priorUse": "docs/research 및 기존case에서 SQLITE_THREADSAFE/sqlite3.threadsafety 없음",
+  "criteria": [
+    "컴파일된기본threadingmode에따른DBAPI상수라는정의",
+    "single-thread mutex비활성/동시여러스레드불가",
+    "multi-thread 동일연결을2이상스레드에서동시에쓰지않는조건",
+    "serialized의공유가능모듈·연결·커서",
+    "행별 threadsafety/SQLITE_THREADSAFE 각각 0/0,1/2,3/1 정확연결",
+    "3.11 변경은1하드코딩에서동적설정,항상3이라는주장금지",
+    "표머리만독립해설금지,원문조건과해설연결",
+    "문서밖 설정방법·보증·성능주장추가금지"
+  ],
+  "maxHttpCalls": 4,
+  "change": "context.tables유무만변경,새지침없음"
+}

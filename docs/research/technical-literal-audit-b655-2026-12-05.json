@@ -1,0 +1,19 @@
+{
+  "purpose": "중요한 코드 표기 오류의 실제 통과 경로와 수정 경계 확인",
+  "evidence": {
+    "observedFailure": "final-comments-b645-2026-12-05/reading-output.json",
+    "validator": "CommentReadingContract.validateAndRemove",
+    "delivery": "GeminiPerspectiveReader.analyze -> CommentInterpretation"
+  },
+  "finding": "현재 검증은 필드 구조, 댓글 수, 빈 입장, 원문 참조 소유권을 확인한다. 생성된 position/reason/qualification의 코드 의미 보존은 확인하지 않는다. 정확한 원문 인용과 해설의 의미 정확성은 서로 다른 조건이다.",
+  "excludedFixes": [
+    "아랍 문자 등 특정 언어 문자의 일괄 금지",
+    "관측된 오기만 문자열 치환",
+    "원문의 모든 코드가 해설에도 반드시 등장하도록 강제",
+    "이 국소 오류 하나로 정상 관점 묶음까지 모두 무효화"
+  ],
+  "nextDesign": "코드 구절을 설명에 직접 재작성할 필요가 있을 때 원문 리터럴 참조를 선택하고 서버가 복원하는 계약을 검토한다. 코드에 대한 설명 자체의 오역은 이 방법으로 해결되지 않는다. 계약 변경과 실모델 검증 전에는 보호 기능으로 주장하지 않는다.",
+  "decision": "이번 마감 단계에서 검증되지 않은 새 출력 계약이나 추가 모델 호출을 도입하지 않는다. 중요 국소 오류로 공개하고 현재 개선본을 보존한다.",
+  "productionChanged": false,
+  "apiCalls": 0
+}

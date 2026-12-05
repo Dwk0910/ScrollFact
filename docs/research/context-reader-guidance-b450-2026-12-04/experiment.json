@@ -1,0 +1,30 @@
+{
+  "experiment": "B450",
+  "apiCalls": 0,
+  "status": "offline_candidate_only",
+  "changed": "explanation 지침만 변경; 기존 판단 축·스키마·모델·운영 코드 변경 없음",
+  "baseline": "B443 prompt; B449 saved response",
+  "hypothesis": "분류 과정 해설 대신 현재 구절의 독자에게 필요한 원문 조건을 직접 전달하면 역방향 안내와 조건 누락을 줄일 수 있음",
+  "offlineReview": {
+    "examples": 6,
+    "reviewer": "assistant_manual",
+    "checks": [
+      "선택 구절에서 관련 조건으로 안내 방향 유지",
+      "정상 보충과 내부 불일치 경고 구분",
+      "대상별 적용 범위·선택지·부정 보존",
+      "저자 의도·외부 진위 단정 없음"
+    ],
+    "limitations": [
+      "수동 작성 예시의 적절성 점검이며 모델 준수율 검증이 아님",
+      "기존 실패를 보고 만든 개발 사례이므로 독립 평가셋이 아님",
+      "모델이 관련 원문을 먼저 찾지 못하면 표현 개선만으로 해결되지 않음"
+    ]
+  },
+  "nextGate": {
+    "beforeLive": "저장된 정상·위험 대조를 기준으로 후보 변경을 검토; 수동 예시는 모델 입력에 넣지 않음",
+    "firstPilot": "동일 모델/스키마/입력에서 지침만 바꾼 정상·위험 각 1건, 최대 2 HTTP 호출; 첫 구조 실패나 사용량 제한 시 중단",
+    "promotion": "정상 안내와 경고 양쪽의 근거·의미·독자 유용성을 수동 확인한 후에만 별도 실제 문서 검증. 두 건 통과로 운영 채택하지 않음"
+  },
+  "productionAdopted": false,
+  "promptSha256": "8b756499c9b57bad4d4f81b905fe342101d28ff61049f43024b5c5ad2130aec9"
+}

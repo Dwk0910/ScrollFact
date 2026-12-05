@@ -1,0 +1,57 @@
+{
+  "label": "r2-b573-production-community-35",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "existing",
+  "startedAt": 1796424881629,
+  "contract": "production-narrative",
+  "caseSha256": "c9c4dc4736dabb8f258f9a73857c82ca2032228efe6527505b8241a9c8506070",
+  "promptSha256": "b28bd5a1ee6a7093077f4e5a8fad011ae086b9cbfa0f735570f8fd2fcd60484e",
+  "sourceCount": 9,
+  "sourceCharacters": 802,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "progressEvents": [
+    {
+      "stage": "requesting",
+      "attempt": 1,
+      "maxAttempts": 2,
+      "at": 1796424882207
+    },
+    {
+      "stage": "validating",
+      "attempt": 0,
+      "maxAttempts": 0,
+      "at": 1796424892834
+    }
+  ],
+  "requestImplementation": "GeminiNarrativeReader",
+  "generationScope": "initial_and_optional_repair",
+  "requestSha256": "5854518b301b5270a3b7c5e9b09851678649c58d71cccb41c2bf3473f0e2e5b4",
+  "normalizedRequestSha256": "4fdc945ecdfaca50b89c4e275bc3e55972f36635a5dc4f4a5910d7488e8345ca",
+  "normalizedRequestVersion": "research-stable-v1",
+  "usage": {
+    "outputIncludingThoughts": 3848,
+    "promptTokenCount": 3240
+  },
+  "status": "validated",
+  "units": 4,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 10625,
+      "inputTokens": 3240,
+      "outputTokens": 957,
+      "thinkingTokens": 2891
+    }
+  ],
+  "httpCalls": 1,
+  "finishedAt": 1796424892875,
+  "requestId": "1c68bc78-1c46-4b2c-b689-d82632625bf7",
+  "elapsedMs": 11246
+}

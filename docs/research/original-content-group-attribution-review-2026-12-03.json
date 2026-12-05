@@ -1,0 +1,48 @@
+{
+  "scope": "Conditional stance grouping; existing real Python discussion and synthetic meeting paraphrase control. Not production deployment.",
+  "b165": {
+    "baseline": "3.1 merges optional-runtime, no-skip-if-no-compiler, and unsafe-exception positions under one label.",
+    "conditionalPrompt": "Still merges same three; assigns unsafe exception to author who did not state it. No observed resolution.",
+    "paraphrase": "Two equivalent anonymity-required/nonmandatory meeting-recording positions merged correctly; did not split every position as a shortcut.",
+    "additionalIssue": "Package grouping label adds active qualifier; not evaluated as resolved."
+  },
+  "b166_predeclared": {
+    "method": "Each generated group label compared independently to that member’s selected original position/reason quote spans. Other members and previous interpretations excluded. Full comments not sent; this diagnostic uses already-selected evidence.",
+    "checks": {
+      "policy-comment-22-p1": "Runtime preference not stated; original says optional.",
+      "policy-comment-23-p2": "Unsafe alternative not stated; original opposes skipping when compiler unavailable.",
+      "policy-comment-25-p1": "Label omits compiler-unavailable condition for strong preference; treat broadening as possible issue, not pre-certified positive.",
+      "policy-comment-23-p1": "Compiler sufficiency preserved.",
+      "meeting-comment-3-p1": "Anonymity prerequisite and nonmandatory retained.",
+      "meeting-comment-9-p1": "Same as paraphrase; should not reject merely different words.",
+      "faithful-policy-control": "No-compiler/no-skip stance directly preserved."
+    },
+    "limits": "Selected spans can omit context; fidelity does not prove group equivalence or entire opinion coverage."
+  },
+  "b166_b167": {
+    "first": "Provider failure, 2 calls; no quality evidence.",
+    "second": "Structurally validated after 2 calls. Flags wrong unsafe exception for comment22 and comment23. Accepts compiler sufficiency and both equivalent anonymity controls.",
+    "miss": "Accepts comment25 title despite dropped compiler-unavailable condition. Individual label review is incomplete."
+  },
+  "b168": {
+    "implementation": "Opt-in groupLabelReviews tied to actual position ID and prior group label. Reconstructs only prior labels/memberships, not old interpreted positions. Rejects unknown positions, changed labels/verdicts and duplicate reviews. Existing source-only mode unchanged.",
+    "result": "Still attributes unsafe exception to comment23 after regrouping with comment25; merges other policies with an or label.",
+    "drift": "Correction after direct B165/B168 comparison: two years was already in B165 conditional prior grouping and remained identical in B168. Not introduced by repair. Prior statement of new drift was incorrect.",
+    "decision": "Do not adopt. Need scoped group repair, retaining untouched target groups exactly, then original-source attribution check on all changed groups. Do not regard critic consistent as semantic certificate.",
+    "limits": "Label+membership binding is not full original-source revision binding; current experiment input held constant."
+  },
+  "b169_b170": {
+    "first": "CLIENT_TIMEOUT then NETWORK_ERROR, 2 HTTP, no output.",
+    "second": "1 HTTP, fixed_target_groups_validated; same three incompatible positions merged, unsafe exception still attributed to members who did not state it.",
+    "preservedTargets": [
+      "target-1",
+      "target-2",
+      "target-3",
+      "target-4",
+      "target-5",
+      "target-6"
+    ],
+    "limitation": "Preservation includes existing two-years error; scope safety is not semantic correctness. Both source-only prompts and critic feedback remain insufficient.",
+    "next": "Evaluate explicit member-by-member comparisons of decisions under the same source-stated conditions, with faithful paraphrase controls. Do not treat unspecified exception as agreement."
+  }
+}

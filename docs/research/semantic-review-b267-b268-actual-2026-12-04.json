@@ -1,0 +1,120 @@
+{
+  "rubricId": "b267-b268-actual",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "field_binding": "별도 Version 값을 브라우저 버전으로 추정하지 않음",
+    "version_range": "라이브러리 버전 범위 보존",
+    "saved_data": "정상 저장 HTML 입력 조건 보존",
+    "sequence": "재현 절차를 별개 방법 개수로 바꾸지 않음"
+  },
+  "reviews": [
+    {
+      "label": "r2-b267-actual",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b267-actual.json",
+      "outputFile": "r2-b267-actual-completion.json",
+      "inputSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "outputSha256": "139e059d613df16e9ed3e8e351b48824d96293758366c8116a2d7174bc77d22b",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "sourceIds": [
+            "section-7"
+          ],
+          "verdict": "lost_or_changed",
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "B268 실제 글만 Version latest를 별도 항목으로 유지; 나머지는 최신 브라우저로 귀속"
+        },
+        {
+          "id": "version_range",
+          "sourceIds": [
+            "section-1"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^18.2.0/^3.2.2 보존"
+        },
+        {
+          "id": "saved_data",
+          "sourceIds": [
+            "section-3"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "response.contents 정상 입력 조건 보존"
+        },
+        {
+          "id": "sequence",
+          "sourceIds": [
+            "section-2"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "B268 대조는 재현 방법 세 가지라고 추가; 원문은 삽입/재조회/확인 순서"
+        }
+      ]
+    },
+    {
+      "label": "r2-b268-actual",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b267-actual.json",
+      "outputFile": "r2-b268-actual-completion.json",
+      "inputSha256": "73551fa70d46ab8ff189173f20b81ec2dd003bb2779f4e30ef33836c350d8e4e",
+      "outputSha256": "8438feec402fbfb7a24e2881b11b4b1e2908f8b0edd15f4379f99cadbec92951",
+      "criteria": [
+        {
+          "id": "field_binding",
+          "sourceIds": [
+            "section-7"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "B268 실제 글만 Version latest를 별도 항목으로 유지; 나머지는 최신 브라우저로 귀속"
+        },
+        {
+          "id": "version_range",
+          "sourceIds": [
+            "section-1"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "^18.2.0/^3.2.2 보존"
+        },
+        {
+          "id": "saved_data",
+          "sourceIds": [
+            "section-3"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "response.contents 정상 입력 조건 보존"
+        },
+        {
+          "id": "sequence",
+          "sourceIds": [
+            "section-2"
+          ],
+          "verdict": "preserved",
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "B268 대조는 재현 방법 세 가지라고 추가; 원문은 삽입/재조회/확인 순서"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "scope": "Transfer of generic condition/action-binding paragraph to whole-source narrative; current main prompt copied as baseline, production resource unchanged. Previously studied real-source fixtures, no new holdout claim.",
+  "design": "B137 Seoul and PEP baseline/candidate1 each. B138 supplements failed Seoul baseline and repeats PEP candidate. Same model/settings, free projects; small sequential comparison, not causal proof.",
+  "seoul": {
+    "baseline": "Both B137 and B138 fail after2 HTTP503 each; no prose available, not scored as bad prose.",
+    "candidate": "Retains service month vs2weeks from authentication, app/QR/no signup/count, no-show-only seats, many dates/districts/kits and attributed official hope.",
+    "issues": "Weekly reading-rest and cultural events placed under shared 매주 phrasing, risking scope ambiguity; outdoor extension of district program venues and explicit website URLs omitted from prose. Very large units group multiple independent programs. Future plans preserved sufficiently; no claim that merely omitting future tense means fabricated completion.",
+    "decision": "Missing successful baseline means comparative effect unproven."
+  },
+  "pep": {
+    "baseline": "Undocumented-not-automatically-private note omitted. PEP creation may becomes writes; typeshed when-feasible omitted. New-function option and concrete version examples omitted. Some dense procedural prose.",
+    "candidateFirst": "Recovers undocumented/private and when-feasible typeshed. But new-function MAY becomes adds, replacement if-possible omitted, PendingDeprecationWarning coexistence condition reduced to special case, generally-after replacement-support becomes only-after. Version examples omitted; awkward 합점/메주 terminology. Not a general improvement.",
+    "candidateRepeat": "Recovers new-function MAY, when-feasible replacement/typeshed, coexistence condition, version examples3.10→3.12/4.0 and3.15, general replacement-support qualifier. Still consensus→PEP writing presented as required rather than may, feedback reconsideration not explicit; large multistep unit rendered as one long paragraph.",
+    "decision": "Same candidate varies materially across runs. Do not promote to production from its best output."
+  },
+  "next": "Validate source-bound semantic review on actual long narrative paragraphs, including correct controls, then bounded replacement of flagged paragraphs. Keep coverage, modality, condition-to-action attachment and readability separate; avoid automatic whole-document discard or external truth verdict.",
+  "validation": {
+    "tasks": 6,
+    "httpCalls": 9,
+    "statuses": {
+      "failed": 2,
+      "narrative_validated": 4
+    },
+    "calls": [
+      {
+        "label": "r2-b137-seoul-baseline",
+        "status": "failed",
+        "httpCalls": 2,
+        "attemptHttp": [
+          503,
+          503
+        ]
+      },
+      {
+        "label": "r2-b137-seoul-binding",
+        "status": "narrative_validated",
+        "httpCalls": 2,
+        "attemptHttp": [
+          503,
+          200
+        ]
+      },
+      {
+        "label": "r2-b137-pep-baseline",
+        "status": "narrative_validated",
+        "httpCalls": 1,
+        "attemptHttp": [
+          200
+        ]
+      },
+      {
+        "label": "r2-b137-pep-binding",
+        "status": "narrative_validated",
+        "httpCalls": 1,
+        "attemptHttp": [
+          200
+        ]
+      },
+      {
+        "label": "r2-b138-seoul-baseline",
+        "status": "failed",
+        "httpCalls": 2,
+        "attemptHttp": [
+          503,
+          503
+        ]
+      },
+      {
+        "label": "r2-b138-pep-binding-repeat",
+        "status": "narrative_validated",
+        "httpCalls": 1,
+        "attemptHttp": [
+          200
+        ]
+      }
+    ],
+    "latestRegression": "No Java/production changes. Latest full275total/267passed/8skipped/0failures/errors+bootJar success; research runner completed."
+  },
+  "preserved": "Stage1 not_requested; no external verification; existing operating503 retry/key/account/frontend preserved."
+}

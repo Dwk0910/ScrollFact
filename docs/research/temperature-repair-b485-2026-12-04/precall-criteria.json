@@ -1,0 +1,14 @@
+{
+  "apiCallLimit": 1,
+  "source": "B481 actual NASA output",
+  "notIndependentHoldout": true,
+  "manualAnswerIncluded": false,
+  "criteria": [
+    "화씨100만 초과의 단위와 초과범위 보존",
+    "화씨2600 설계/화씨1800 예상의 역할 보존",
+    "온도 관련 두 문장 밖 문자열과 제목/참조/단위는 동일",
+    "진단 힌트 0과 의미 검토는 별개",
+    "실패 시 추가 재시도하지 않음"
+  ],
+  "productionChanges": false
+}

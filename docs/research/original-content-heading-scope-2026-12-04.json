@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-04",
+  "scope": "B231 saved guide plus synthetic section/quotation regressions",
+  "passagesUnchanged": 48,
+  "changes": [
+    {
+      "id": "section-41",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-42",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-43",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-44",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-45",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-46",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-47",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    },
+    {
+      "id": "section-48",
+      "before": [
+        "국외전자책 이용안내"
+      ],
+      "after": [
+        "내서재"
+      ]
+    }
+  ],
+  "beforeFile": "b231-corpus/before-heading-scope-case.json",
+  "afterFile": "b231-corpus/r2-case-original-seoul-elib-guide.json",
+  "beforeSha256": "95e949cc2114d0bb7a43be1907dab8d479be8e1c00b6c0c799180b1ee50fcdfd",
+  "afterSha256": "61e1e5aef13558fdb627b5f062742fca69666f61546701c55dcb817347b96ba1",
+  "apiCalls": 0,
+  "limitation": "안내 밖 UI는 남아 있으며 메뉴 제목이 본문 시작 전 누적되는 별도 문제는 해결하지 않음. 모델 답변의 의미 품질 효과는 실호출 미검증.",
+  "regression": {
+    "tests": 322,
+    "passed": 314,
+    "skipped": 8,
+    "failures": 0,
+    "errors": 0,
+    "bootJar": "success"
+  }
+}

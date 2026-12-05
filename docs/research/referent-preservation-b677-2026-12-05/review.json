@@ -1,0 +1,21 @@
+{
+  "change": "preserve unresolved referents literally; do not normalize to article-topic actors",
+  "teachingCases": 67,
+  "actualCalls": 2,
+  "http200": 2,
+  "inputTokens": 38049,
+  "outputTokens": 771,
+  "observations": [
+    "재매이 remains 재매이 with unresolved identity qualification",
+    "explicit 개미 투자자 remains retail investors in separate group",
+    "held-out 보라별 preserved literally with unresolved identity qualification",
+    "other 2 original positions preserved"
+  ],
+  "limitations": [
+    "single targeted comparison, not overall accuracy guarantee",
+    "installed ReplyGuard title fix still requires retest"
+  ],
+  "backend": "full test and bootJar passed",
+  "frontend": "lint/build/check:extension and API14/feed6 passed; qualification shown in existing opinion detail",
+  "goal": "active"
+}

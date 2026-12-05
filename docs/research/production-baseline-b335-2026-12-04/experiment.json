@@ -1,0 +1,197 @@
+{
+  "experiment": "R2-B335",
+  "scope": "Current production GeminiNarrativeReader invoked in isolated research runner; not production server/browser extraction test",
+  "reviewerType": "assistant_manual",
+  "semanticCompletenessCertified": false,
+  "selection": "Same seven criteria selected before B327 generation; never supplied to model",
+  "task": {
+    "label": "r2-b335-production-rust",
+    "model": "gemini-3.1-flash-lite",
+    "resolvedModel": null,
+    "contract": "production-narrative",
+    "caseSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+    "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "requestSha256": "a3690bb3c43fca70737ea15112f93ae2560cca0065eadc59a33660fb2371c12c",
+    "requestOrderingVersion": null,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "status": "validated",
+    "code": null,
+    "reason": null,
+    "location": null,
+    "errorType": null,
+    "providerStatus": null,
+    "startedAt": 1796342263295,
+    "finishedAt": 1796342284982,
+    "elapsedMs": 21687,
+    "httpCalls": 1,
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "sourceCount": 103,
+    "sourceCharacters": 10246,
+    "providerHttp": null,
+    "maximumHttpCalls": 4,
+    "semanticQuality": "not_scored"
+  },
+  "attempts": [
+    {
+      "label": "r2-b335-production-rust",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 21097,
+      "inputTokens": 5386,
+      "outputTokens": 2608,
+      "thinkingTokens": 2639,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "sourceCount": 103,
+  "unitCount": 7,
+  "paragraphCount": 12,
+  "reviews": [
+    {
+      "id": "opt_in",
+      "sourceId": "section-8",
+      "definition": "Edition 전환은 선택적이며 하위 호환성 위험을 관리하는 장치임",
+      "verdict": "preserved",
+      "note": "선택적 적용과 하위 호환성 위험을 명시했다.",
+      "sourceText": "We are excited to announce that the Rust 2024 Edition is now stable! Editions are a mechanism for opt-in changes that may otherwise pose a backwards compatibility risk. See the edition guide for details on how this is achieved, and detailed instructions on how to migrate.",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0,
+          "text": "Rust 2024 에디션이 안정화되었습니다. 에디션은 하위 호환성 위험이 있는 변경 사항을 선택적으로 적용하는 메커니즘으로, 2024 에디션은 역대 가장 큰 규모의 변경이 포함되었습니다. 마이그레이션 가이드와 상세 내용은 에디션 가이드를 참고할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "capture_condition",
+      "sourceId": "section-11",
+      "definition": "use<..>가 없을 때의 기본 캡처 규칙 변경",
+      "verdict": "lost_or_changed",
+      "note": "RPIT 변경만 언급하고 use<..>가 없는 경우라는 적용 조건을 생략했다.",
+      "sourceText": "RPIT lifetime capture rules — Changes the default capturing of parameters by impl Trait types when use<..> is not present.",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 1,
+          "text": "언어 관련 변경 사항으로는 RPIT(impl Trait)의 생명주기 캡처 규칙 변경, if let 및 테일 표현식의 임시 객체 범위 변경, 매치 에르고노믹스 예약, unsafe extern 블록 및 unsafe 속성 필수화가 있습니다. 또한 unsafe_op_in_unsafe_fn 경고가 기본으로 활성화되며, static mut에 대한 참조가 오류로 처리됩니다. ! 타입의 폴백 동작이 변경되었고, 매크로 조각 지정자 관련 규칙 강화와 gen 키워드, 그리고 #\"foo\"# 같은 새로운 구문이 예약되었습니다."
+        }
+      ]
+    },
+    {
+      "id": "migration_limit",
+      "sourceId": "section-42",
+      "definition": "cargo fix는 의미 보존을 위한 보수적 변환이며 추천 방식은 아님",
+      "verdict": "preserved",
+      "note": "자동 변환은 보수적이며 반드시 추천하는 결과는 아니라고 명시했다. 구체 예시까지 전부 보존했다는 뜻은 아니다.",
+      "sourceText": "Note that automatic fixes via cargo fix are very conservative to avoid ever changing the semantics of your code. In many cases you may wish to keep your code the same and use the new semantics of Rust 2024; for instance, continuing to use the expr macro matcher, and ignoring the conversions of conditionals because you want the new 2024 drop order semantics. The result of cargo fix should not be considered a recommendation, just a conservative conversion that preserves behavior.",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 3,
+          "text": "2024 에디션으로의 전환은 많은 경우 cargo fix를 통해 자동화할 수 있습니다. 다만 cargo fix는 코드 의미 변화를 방지하기 위해 매우 보수적으로 동작하므로, 자동 수정 결과가 반드시 추천 사항은 아니라는 점을 유의해야 합니다. 작성자는 이번 에디션을 만드는 데 기여한 모든 이들에게 감사를 표했습니다."
+        }
+      ]
+    },
+    {
+      "id": "async_borrow",
+      "sourceId": "section-46",
+      "definition": "기존 closure+async block의 캡처 빌림 한계와 async closure의 차이",
+      "verdict": "unassessed",
+      "note": "기존 Future는 캡처를 빌릴 수 없다는 제약을 참조하기 어려운 경우가 있었다고 완화했다. 핵심 대조는 있으나 엄밀한 보존 판정은 유보한다.",
+      "sourceText": "In some cases, you could already approximate this with a regular closure and an asynchronous block, like || async {}. However, the future returned by such an inner block is not able to borrow from the closure captures, but this does work with async closures:",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0,
+          "text": "이제 async || {}와 같이 비동기 클로저를 사용할 수 있습니다. 이는 호출 시 Future를 반환하며, 로컬 환경의 값을 캡처할 수 있다는 점에서 일반 클로저와 async fn의 관계와 유사합니다. 표준 라이브러리 프렐루드에는 AsyncFn, AsyncFnMut, AsyncFnOnce 트레이트가 함께 추가되었습니다. 기존 일반 클로저와 비동기 블록 조합으로는 캡처된 값을 참조하기 어려운 경우가 있었으나, 이제 비동기 클로저를 통해 이를 해결할 수 있습니다. 또한, 기존 Fn 트레이트로는 표현하기 어려웠던 고차 함수 서명 문제도 AsyncFn 트레이트를 통해 해결이 가능해졌습니다."
+        }
+      ]
+    },
+    {
+      "id": "diagnostic_scope",
+      "sourceId": "section-52",
+      "definition": "진단 메시지 추천을 제어하는 속성의 범위",
+      "verdict": "preserved",
+      "note": "해당 trait 구현을 진단 메시지 제안에서 제외하도록 하는 힌트라는 범위를 보존했다.",
+      "sourceText": "The new #[diagnostic::do_not_recommend] attribute is a hint to the compiler to not show the annotated trait implementation as part of a diagnostic message. For library authors, this is a way to keep the compiler from making suggestions that may be unhelpful or misleading. For example:",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0,
+          "text": "라이브러리 작성자가 컴파일러의 진단 메시지를 더 명확하게 제어할 수 있도록 #[diagnostic::do_not_recommend] 속성이 추가되었습니다. 라이브러리 내부에서 구현한 트레이트가 사용자에게 불필요하거나 오해를 불러일으키는 제안으로 보이지 않게끔, 컴파일러가 해당 구현을 진단 메시지에서 제외하도록 힌트를 줄 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": "tuple_range",
+      "sourceId": "section-60",
+      "definition": "튜플 길이1~12 범위와 기존 쌍 지원의 확장",
+      "verdict": "preserved",
+      "note": "튜플 쌍에서 길이1~12까지 확대됨을 명시했다.",
+      "sourceText": "Earlier versions of Rust implemented convenience traits for iterators of (T, U) tuple pairs to behave like Iterator::unzip, with Extend in 1.56 and FromIterator in 1.79. These have now been extended to more tuple lengths, from singleton (T,) through to 12 items long, (T1, T2, .., T11, T12). For example, you can now use collect() to fanout into multiple collections at once:",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0,
+          "text": "이전 버전에서는 일부 튜플 쌍에 대해서만 지원되던 FromIterator와 Extend가 이제 1개에서 12개 항목을 가진 튜플까지 확대되었습니다. 이를 통해 collect()를 사용할 때 여러 컬렉션으로 동시에 데이터를 분배하는 것이 가능해졌습니다."
+        }
+      ]
+    },
+    {
+      "id": "home_timing",
+      "sourceId": "section-64",
+      "definition": "현재 동작 수정과 이후 릴리스의 deprecated 해제 시점 구분",
+      "verdict": "preserved",
+      "note": "현재 동작 수정과 향후 릴리스의 비권장 해제를 구분했다. HOME 환경 변수의 구체 조건은 별도 누락이다.",
+      "sourceText": "std::env::home_dir() has been deprecated for years, because it can give surprising results in some Windows configurations if the HOME environment variable is set (which is not the normal configuration on Windows). We had previously avoided changing its behavior, out of concern for compatibility with code depending on this non-standard configuration. Given how long this function has been deprecated, we're now updating its behavior as a bug fix, and a subsequent release will remove the deprecation for this function.",
+      "linkedOutput": [
+        {
+          "unitId": "reading-unit-6",
+          "paragraphIndex": 0,
+          "text": "오랫동안 비권장(deprecated) 상태였던 std::env::home_dir()의 동작이 수정되었습니다. 이 함수는 윈도우 환경에서 비표준 설정을 사용할 때 예기치 않은 결과를 반환할 수 있어 문제가 있었습니다. 호환성을 이유로 동작 변경을 미뤄왔으나, 이제 버그 수정 차원에서 동작을 변경하였으며 향후 릴리스에서 비권장 상태를 제거할 예정입니다."
+        }
+      ]
+    }
+  ],
+  "additionalFindings": [
+    {
+      "sourceIds": [
+        "section-27"
+      ],
+      "finding": "unsafe 함수 3개의 이름을 일부 함수로 대체했다."
+    },
+    {
+      "sourceIds": [
+        "section-31",
+        "section-34"
+      ],
+      "finding": "default-features=false의 대상과 nested include! 상대 경로 변경을 구체적으로 설명하지 않았다."
+    },
+    {
+      "sourceIds": [
+        "section-64"
+      ],
+      "finding": "HOME 환경 변수가 설정된 Windows 구성이라는 조건이 비표준 설정으로 추상화됐다."
+    },
+    {
+      "finding": "프롬프트의 해요체 요구와 달리 합니다체를 사용했다."
+    }
+  ],
+  "limitations": [
+    "한 모델의 한 문서 한 번 결과다. 전체 품질 점수나 모델 순위가 아니다.",
+    "앞선 후보와 출력 구조·지침이 달라 개별 변경의 인과 효과를 주장하지 않는다.",
+    "단위 경계와 ID 완전성은 의미 완전성이 아니다.",
+    "task.promptSha256는 비어 있는 연구 overlay 파일의 해시다. 실제 운영 지침은 아래 별도 해시와 request 파일로 식별한다."
+  ],
+  "artifacts": {
+    "r2-b327-rust185-case.json": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+    "r2-b335-production-rust-request.json": "a3690bb3c43fca70737ea15112f93ae2560cca0065eadc59a33660fb2371c12c",
+    "r2-b335-production-rust-completion.json": "053dbacc6d0f44a3a7b7bda3f32d67cc292494b97669b2a999896179f34136bd"
+  },
+  "effectiveSystemInstructionSha256": "fd5c78cb93e4e2083eef385a069b61db74f9c41f6a8df9ababeb315354b2cf53",
+  "nextAction": "목록 소유권을 내부 생성에 보존하는 후보를 전체 문서와 일반 글에서 비교한다. 기존 프롬프트에 특정 정답을 추가하지 않는다. 운영 승격 전 누락·새 오류·가독성을 함께 검토한다."
+}

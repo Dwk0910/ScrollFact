@@ -1,0 +1,26 @@
+{
+  "scope": "Source-only questions followed by independent source/draft answers. Research only; no external truth or completeness certification.",
+  "b146": {
+    "pep": "Raw plan found coexistence and document requirements but failed exact quote validation. Used only question IDs/text for the next diagnostic, never its sourceAnswer or excerpts.",
+    "schedule": "Three structurally valid questions; omitted 2026 application deadline and review notification deadline as explicit checks. Questions are not exhaustive."
+  },
+  "b147": {
+    "requests": "Inspected draft request: only passages u5p1/u6p2 and question id/text; no source answers or original passages.",
+    "source": "Failed quote mismatch; raw answers retain coexistence and if-possible.",
+    "draft": "Validated: all four answered, but q3 only special cases and q4 unconditional replacement. Answered is not equivalent to source completeness.",
+    "control": "Faithful synthetic schedule draft answers all three generated questions coherently; this does not test omitted deadlines."
+  },
+  "b148": {
+    "change": "Research-only whole source ID transport restores unchanged full passages; rejects unknown/duplicate references and extra invented quote fields. No fuzzy matching or rewriting quotes.",
+    "source": "Structurally valid original answers to same B146 questions; coexistence and if-possible retained.",
+    "plan": "Structurally valid new five-question plan, but replacement if-possible no longer asked. Planning variance remains.",
+    "limits": "Source IDs certify existence only. Source answer may introduce its own omission or strengthening."
+  },
+  "b149": {
+    "comparison": "Source answers from B148 against draft answers from B147, same B146 questions. SourceCoverage atomic prompt; model answers are intermediate evidence, not replacements for original source.",
+    "observed": "Raw response marked q3 coexistence and q4 if-possible missing, kept q2 represented. Did not separately flag usual hard-warning qualification in q1.",
+    "originalFailure": "missing state included a nonempty exact related draftQuote, rejected by old contract. Ledger failure retained.",
+    "change": "Allow missing to cite an incomplete existing draft phrase. All nonempty source/draft quotes remain exact substrings and IDs retain same bounds. Added saved-response replay test, no new provider call or changing judgments.",
+    "decision": "Promising diagnostic on known case only. No production adoption, no automatic repair. New domains, repeated runs, question omissions and generated-answer drift remain untested."
+  }
+}

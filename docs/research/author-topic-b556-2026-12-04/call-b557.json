@@ -1,0 +1,50 @@
+{
+  "label": "r2-b557-author-topic-project2",
+  "model": "gemini-3.5-flash-lite",
+  "credential": "research-2",
+  "startedAt": 1796395224873,
+  "contract": "list-boundary-narrative-soft",
+  "caseSha256": "2b314994c5658404d5e573019993a004f9580f9c5d4441e6ffdfeb97bf01c3f9",
+  "promptSha256": "8e4275d5588aae626a142979f9648bf98817d0a9ae14079832c819d37b98d36d",
+  "sourceCount": 26,
+  "sourceCharacters": 3983,
+  "thinkingLevel": "HIGH",
+  "schemaMode": "constrained",
+  "attemptMs": 60000,
+  "budgetMs": 125000,
+  "maximumHttpCalls": 2,
+  "requestOrderingVersion": "research-stable-v1",
+  "requestSha256": "3a55fbd840e0f4b968dd16125b6941765f609d23d3c3439b2b2aabd12bc5c434",
+  "usage": {
+    "promptTokenCount": 3146,
+    "candidatesTokenCount": 1249,
+    "totalTokenCount": 7085,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3146
+      }
+    ],
+    "thoughtsTokenCount": 2690,
+    "serviceTier": "standard"
+  },
+  "resolvedModel": "gemini-3.5-flash-lite",
+  "status": "narrative_validated",
+  "units": 3,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 21078,
+      "inputTokens": 3146,
+      "outputTokens": 1249,
+      "thinkingTokens": 2690
+    }
+  ],
+  "httpCalls": 1,
+  "finishedAt": 1796395246015,
+  "requestId": "08220838-d0dd-4843-a599-5d0bbd9d4f5b",
+  "elapsedMs": 21142
+}

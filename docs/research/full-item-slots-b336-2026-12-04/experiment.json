@@ -1,0 +1,248 @@
+{
+  "experiment": "R2-B336",
+  "tasks": [
+    {
+      "label": "r2-b336-full-slots",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": null,
+      "contract": "narrative",
+      "caseSha256": "40c45aa9f3b3aae472d540c8964b033acb1f7cd419299112c256a84e92cb2d6d",
+      "promptSha256": "93510c696e2b7c341867648b529f453ed4779a91bbaec04738dd7c61e564ff75",
+      "requestSha256": "02977ebe0e04b59ea36fb0e949ae479546c9035453d9f4e5b1e7eacc8c4de82a",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "provider_failed",
+      "reason": null,
+      "location": null,
+      "errorType": "ApiFailure",
+      "providerStatus": "INVALID_ARGUMENT",
+      "startedAt": 1796342434427,
+      "finishedAt": 1796342436298,
+      "elapsedMs": 1871,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 103,
+      "sourceCharacters": 10246,
+      "providerHttp": 400,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b336-json-only",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative",
+      "caseSha256": "40c45aa9f3b3aae472d540c8964b033acb1f7cd419299112c256a84e92cb2d6d",
+      "promptSha256": "2c02f20cf8c2ae12a16aba0e07d23c1370986a30e0a9a8dd946ecd37aada3884",
+      "requestSha256": "a7ca8ee78a9465fb43fc687d6ba2cb4a7c4df54ca9bfa490d2cb6f7e945b5a83",
+      "requestOrderingVersion": "research-stable-v1",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "json-only",
+      "status": "validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "errorType": null,
+      "providerStatus": null,
+      "startedAt": 1796342531227,
+      "finishedAt": 1796342566309,
+      "elapsedMs": 35082,
+      "httpCalls": 1,
+      "attemptMs": 90000,
+      "budgetMs": 210000,
+      "sourceCount": 103,
+      "sourceCharacters": 10246,
+      "providerHttp": null,
+      "maximumHttpCalls": 4,
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b336-full-slots",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 400,
+      "elapsedMs": 1340,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null,
+      "classification": "provider_failed"
+    },
+    {
+      "label": "r2-b336-json-only",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 34368,
+      "inputTokens": 6026,
+      "outputTokens": 7080,
+      "thinkingTokens": 4812,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "internalSlots": 73,
+  "sourceCount": 103,
+  "displayUnitsInHybrid": 7,
+  "hybridChanges": [
+    {
+      "unitId": "reading-unit-2",
+      "originalParagraphIndex": 1,
+      "sourceIds": [
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16",
+        "section-17",
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23"
+      ],
+      "replacementParagraphCount": 14
+    },
+    {
+      "unitId": "reading-unit-2",
+      "originalParagraphIndex": 2,
+      "sourceIds": [
+        "section-24",
+        "section-25",
+        "section-26",
+        "section-27",
+        "section-28",
+        "section-29",
+        "section-30",
+        "section-31",
+        "section-32",
+        "section-33",
+        "section-34",
+        "section-35",
+        "section-36",
+        "section-37",
+        "section-38",
+        "section-39"
+      ],
+      "replacementParagraphCount": 16
+    },
+    {
+      "unitId": "reading-unit-7",
+      "originalParagraphIndex": 0,
+      "sourceIds": [
+        "section-65",
+        "section-66",
+        "section-67",
+        "section-68",
+        "section-69",
+        "section-70",
+        "section-71",
+        "section-72",
+        "section-73",
+        "section-74",
+        "section-75"
+      ],
+      "replacementParagraphCount": 10
+    },
+    {
+      "unitId": "reading-unit-7",
+      "originalParagraphIndex": 1,
+      "sourceIds": [
+        "section-76",
+        "section-77",
+        "section-78",
+        "section-79",
+        "section-80",
+        "section-81",
+        "section-82",
+        "section-83",
+        "section-84",
+        "section-85",
+        "section-86",
+        "section-87",
+        "section-88",
+        "section-89",
+        "section-90",
+        "section-91",
+        "section-92",
+        "section-93",
+        "section-94",
+        "section-95",
+        "section-96",
+        "section-97",
+        "section-98",
+        "section-99"
+      ],
+      "replacementParagraphCount": 24
+    }
+  ],
+  "reviews": [
+    {
+      "id": "capture_condition",
+      "verdict": "preserved",
+      "note": "use<..>가 없을 때라는 조건을 남겼다."
+    },
+    {
+      "id": "migration_limit",
+      "verdict": "lost_or_changed",
+      "note": "보수적 변환은 있으나 결과가 추천이 아니라는 명시적 한계를 생략했다."
+    },
+    {
+      "id": "async_borrow",
+      "verdict": "lost_or_changed",
+      "note": "기존 방식의 빌림 불가를 더 효과적이라는 정도 차이로 바꿨다."
+    },
+    {
+      "id": "function_names",
+      "verdict": "preserved",
+      "note": "unsafe로 바뀐 함수3개 이름을 남겼다."
+    },
+    {
+      "id": "nested_include",
+      "verdict": "preserved",
+      "note": "중첩 include! 상대 경로 동작을 남겼다."
+    },
+    {
+      "id": "default_features",
+      "verdict": "preserved",
+      "note": "상속된 workspace 의존성의 default-features=false를 남겼다."
+    },
+    {
+      "id": "home_reason",
+      "verdict": "lost_or_changed",
+      "note": "Windows HOME 설정 조건과 호환성 때문에 동작 변경을 미뤘던 이유가 빠졌다."
+    },
+    {
+      "id": "readability",
+      "verdict": "unassessed",
+      "note": "해요체지만 API별 같은 문장이 반복되고 기술목록을 번역하는 수준이다. 사용자 유용성 합격으로 볼 수 없다."
+    }
+  ],
+  "reviewerType": "assistant_manual",
+  "semanticCompletenessCertified": false,
+  "limits": [
+    "선택 평가이며 전체 정확도가 아니다.",
+    "첫 요청은400 INVALID_ARGUMENT으로 실패. 상세 제공자 원인은 기록에 없어 스키마 복잡도라고 확정할 수 없다.",
+    "두 번째 요청은 schemaMode 변경과 JSON 형식 안내 추가가 함께 있어 단일요인 비교가 아니다. contents 동일 확인.",
+    "토큰 미보고 실패는0으로 계산하지 않는다.",
+    "hybrid는 이미 얻은 결과의 오프라인 결합이다. 전체 문서 생성 비용을 줄인 실제 호출을 측정한 것이 아니다.",
+    "원문 전체는 보존했으나 추출 메타데이터를 이용한 연구이며 임의 웹페이지 적용 검증은 아니다."
+  ],
+  "decision": "전체 슬롯 방식은 운영 채택하지 않음. 목록만 교체한 후보도 반복 설명과 말투 혼용이 있어 미완성. 기존 좋은 해설을 재생성하지 않는 선택 갱신 방향은 계속 검증.",
+  "hashes": {
+    "r2-b336-rust-case.json": "40c45aa9f3b3aae472d540c8964b033acb1f7cd419299112c256a84e92cb2d6d",
+    "r2-b336-slots.json": "0ab40bd68a5247615044bd69d3e301f0d608ef4e2c9c58d2a77c1568f5e61a22",
+    "r2-b336-full-slots-request.json": "02977ebe0e04b59ea36fb0e949ae479546c9035453d9f4e5b1e7eacc8c4de82a",
+    "r2-b336-json-only-request.json": "a7ca8ee78a9465fb43fc687d6ba2cb4a7c4df54ca9bfa490d2cb6f7e945b5a83",
+    "r2-b336-json-only-narrative.json": "0096e15dc8ba54935ebeb9b10364b0c13013a67f1fbd0ec23c7477d8b95fdf97",
+    "r2-b336-hybrid.json": "6bacfb2531f404d958946e2282eba8648d1ac5b6242fa2e7ffcb07a22061d8f0"
+  }
+}

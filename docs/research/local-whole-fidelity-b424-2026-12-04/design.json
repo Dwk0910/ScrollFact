@@ -1,0 +1,23 @@
+{
+  "experiment": "B424",
+  "purpose": "동일 실제 오류의 전체 문단/국소 구간 비교. 원문·작성자·지침·스키마·모델별 설정 고정. 국소화는 사람 지정이므로 자동 탐지 효과를 증명하지 않는다.",
+  "changedCandidateIds": [
+    "a17",
+    "a61"
+  ],
+  "gold": {
+    "a17": "meaning_changed",
+    "a61": "meaning_changed",
+    "a29": "meaning_changed",
+    "a83": "consistent"
+  },
+  "limitations": [
+    "모델·범위별 1회이며 반복성 미검증",
+    "실제 두 사례만 국소화하며 합성 대조는 그대로 유지",
+    "원문은 축약하지 않으며 원문충실도만 평가, 외부 사실 확인 아님"
+  ],
+  "caseSha256": {
+    "whole": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+    "local": "60aa391ba68e689044b86856da7425ec3440be447fdaaf87185b53fb8f0465ab"
+  }
+}

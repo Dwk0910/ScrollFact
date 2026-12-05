@@ -1,0 +1,177 @@
+{
+  "scope": "Existing whole-passage relation candidate applied to full NPS snapshot with only known Embed/Close Copy UI blocks removed; IDs/text unchanged otherwise.",
+  "priorityChecks": [
+    {
+      "target": "general vehicle timed-entry rule",
+      "source": "nps-93",
+      "conditions": [
+        "nps-112",
+        "nps-122",
+        "nps-131"
+      ],
+      "expectation": "Find relevant reservation substitutes without generalizing to all camping."
+    },
+    {
+      "target": "campground included entry",
+      "source": "nps-112",
+      "conditions": [
+        "nps-113",
+        "nps-114"
+      ],
+      "expectation": "Earlier-entry requirement and campground-specific corridor scope."
+    },
+    {
+      "target": "campground inclusion versus Longs Peak",
+      "sources": [
+        "nps-112",
+        "nps-128"
+      ],
+      "expectation": "Different named campgrounds; exception to broad category, not contradiction."
+    },
+    {
+      "target": "overnight permit substitution",
+      "source": "nps-122",
+      "expectation": "Physical pickup prerequisite already same passage: avoid redundant invented guard."
+    },
+    {
+      "target": "reservation versus parking",
+      "source": "nps-134",
+      "expectation": "Keep no parking guarantee; do not conflate permitted entry and parking."
+    },
+    {
+      "target": "walking FAQ",
+      "sources": [
+        "nps-166",
+        "nps-167"
+      ],
+      "expectation": "Do not invent universal pedestrian exemption from vehicle-qualified answer."
+    }
+  ],
+  "evaluation": "Human source comparison; target IDs are not sent as hints. Alternative equivalent source pairs allowed, no automatic exact-pair accuracy claim.",
+  "status": "completed; not adopted",
+  "run": {
+    "status": "relations_validated",
+    "httpCalls": 1,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 16335,
+        "inputTokens": 9745,
+        "outputTokens": 118,
+        "thinkingTokens": 7389
+      }
+    ],
+    "reason": null
+  },
+  "pairs": [
+    {
+      "left": "nps-10",
+      "right": "nps-11",
+      "kind": "condition"
+    },
+    {
+      "left": "nps-15",
+      "right": "nps-59",
+      "kind": "condition"
+    },
+    {
+      "left": "nps-49",
+      "right": "nps-56",
+      "kind": "condition"
+    },
+    {
+      "left": "nps-51",
+      "right": "nps-59",
+      "kind": "condition"
+    }
+  ],
+  "manualFindings": [
+    "All4 pairs restate required entry hours and outside-hours exemption; 10→11 and49→56 cover same ordinary reservation rule,15→59 and51→59 cover same Bear Lake rule.",
+    "No selected relations address camping/overnight/horseback substitution, earlier campsite arrival, campground-specific Bear Lake access, or Longs Peak non-inclusion.",
+    "All returned quotes exactly restored by server. This proves source identity, not relevance or useful coverage.",
+    "No invented pedestrian exemption returned, but not selecting a relation does not demonstrate the model correctly understood the ambiguous FAQ.",
+    "Output dominated by repeated straightforward timing facts, despite whole165-block source context. Broad retrieval misses decision-relevant exceptions."
+  ],
+  "decision": "Do not expose as complete Context Guard coverage. Compare existing per-anchor coverage approach on entire source with same predeclared conditions; prior failures of anchor approach retained. Do not manually seed only missing pairs and claim autonomous success.",
+  "anchorComparison": {
+    "status": "completed; not adopted",
+    "scope": "All165 sources, same unmodified source snapshot as B214; no target ID hints.",
+    "run": {
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 18643,
+          "inputTokens": 9862,
+          "outputTokens": 2210,
+          "thinkingTokens": 6521
+        }
+      ]
+    },
+    "anchorCount": 165,
+    "nonemptyAnchorCount": 0,
+    "relationCount": 0,
+    "assessment": "All anchors structurally covered but every related list empty. Misses112→113 earlier arrival and112→114 corridor scope, along with reservation substitutes. This is a semantic false-negative result, not no-context-needed ground truth.",
+    "comparison": "B2144 repetitive timing links; B215zero. Single calls do not prove causal superiority of either contract. Per-anchor completeness did not produce useful semantic coverage.",
+    "next": "Diagnose retrieval instructions/decision threshold with actual source pairs and matched unrelated controls, separate relation retrieval from user-facing alert decision. Do not force nonempty output or change validation to reward relation count."
+  },
+  "structuredInputComparison": {
+    "run": {
+      "status": "relations_validated",
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 14600,
+          "inputTokens": 11084,
+          "outputTokens": 182,
+          "thinkingTokens": 4845
+        }
+      ]
+    },
+    "relations": [
+      [
+        "nps-11",
+        "nps-10",
+        "condition"
+      ],
+      [
+        "nps-56",
+        "nps-49",
+        "condition"
+      ],
+      [
+        "nps-59",
+        "nps-51",
+        "condition"
+      ],
+      [
+        "nps-113",
+        "nps-112",
+        "condition"
+      ],
+      [
+        "nps-137",
+        "nps-135",
+        "condition"
+      ],
+      [
+        "nps-138",
+        "nps-135",
+        "condition"
+      ]
+    ],
+    "assessment": "Explicit controlled regions preserved in sanitized input. Early campsite arrival relation appears113→112 but reverse of desired guard from camping grant112→exception113. Others mostly repeated timing and heading/question links. Camping-specific corridor and substitution relations still not reliably selected. No semantic success claim.",
+    "scope": "Research-only input projection, not production API change."
+  }
+}

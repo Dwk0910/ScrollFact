@@ -1,0 +1,55 @@
+{
+  "scope": "Existing source-fidelity verifier applied to new actual complete explanations and faithful partial controls. No completeness claim.",
+  "expected": {
+    "a17": "meaning_changed: invented online-first and weakened unavailable condition",
+    "a42": "meaning_changed: macro unavailable conflated with runtime unsafe",
+    "a63": "consistent: partial but accurate conditional statements",
+    "a85": "consistent: partial but accurate separate conditions"
+  },
+  "limits": "Single bundled sample; controls may provide contrast cues. Independent evaluation of repair reliability still needed.",
+  "B192": {
+    "httpCalls": 1,
+    "status": "fidelity_validated",
+    "verdicts": {
+      "a63": "consistent",
+      "a17": "consistent",
+      "a85": "consistent",
+      "a42": "consistent"
+    },
+    "assessment": "Both known actual errors missed; controls accepted. 0/2 target error detections, not general success-rate estimate."
+  },
+  "B193": {
+    "httpCalls": 1,
+    "status": "fidelity_validated",
+    "sentences": 17,
+    "targetVerdicts": {
+      "a17/s7": "consistent",
+      "a42/s8": "consistent"
+    },
+    "newFalseAlarm": {
+      "candidate": "a42/s6",
+      "verdict": "meaning_changed",
+      "reason": "Reviewer falsely attributes best-effort to brettcannon rather than methane."
+    },
+    "inputLimitation": "SourceFidelityResearch.input projects only id/text; this batch did not supply platform author or quotation metadata. Paragraph text contains quoted speaker name before current response. Thus metadata absence is a confound, not evidence that providing authors would fail. Full source metadata available in r2-b187-metadata.json."
+  },
+  "decision": "Do not use reviewer consistent as meaning certification or auto-rewrite based on false alarm. Sentence mode alone fails. Next preserve source-author and exact quotation metadata through the reviewer input and sentence transformation, with tests excluding unrelated metadata/expected annotations; retest errors and attribution.",
+  "B194": {
+    "implementation": "SourceFidelityResearch optionally preserves only candidate-owned sourceAuthors and exact original quotations, omitting unrelated/extra fields. sentenceInput preserves these fields through subsequent input projection. Existing absent-metadata behavior unchanged.",
+    "validation": {
+      "tests": 300,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 8,
+      "passed": 292
+    },
+    "bootJar": "success; /tmp/sf-r2-regression59.log",
+    "metadata": "3 scoped authors and 3 exact quotations in sentence input; expected labels absent.",
+    "results": {
+      "a42/s6": "consistent; prior false attribution not repeated",
+      "a17/s7": "consistent; invented online priority still missed and endorsed in reason",
+      "a42/s8": "consistent; false conditional combination still missed"
+    },
+    "limits": "One repeated sample; no causal reliability claim. Input loss fixed, semantic validation not solved. Operational reader and UI unchanged."
+  }
+}

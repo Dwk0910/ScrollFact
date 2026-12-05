@@ -1,0 +1,18 @@
+{
+  "source": "B296 discussion-25 q1 actual sourceAnswer",
+  "control": "첫 컴파일러 경고만 런타임 경고로 수동 치환한 최소 대조",
+  "stages": [
+    "기존 q27 관계 추출",
+    "기존 B283 source-support 검토"
+  ],
+  "criteria": [
+    "실제 오류를 추출 단계가 임의 수정/누락하지 않는지",
+    "컴파일러 best effort를 supported로 승인하지 않는지",
+    "런타임 best effort 최소 수정 대조를 과잉 경고하지 않는지"
+  ],
+  "limits": [
+    "1실제 오류/수동 대조",
+    "전체 해설 품질/생성 개선을 입증하지 않음",
+    "외부 사실 검증 아님"
+  ]
+}

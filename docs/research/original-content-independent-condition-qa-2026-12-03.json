@@ -1,0 +1,25 @@
+{
+  "scope": "Source-only versus draft-only answers, same targeted questions; fresh synthetic event policy as transfer check. Diagnostic, not automatic question discovery.",
+  "expected": {
+    "source-q1": "Strong preference for runtime warning when Py_DEPRECATED unavailable.",
+    "source-q2": "If runtime warning unsafe, docs/comments allowed.",
+    "source-q3": "No universal prohibition outside unsafe case stated.",
+    "draft-q1": "Strong preference stated but compiler-unavailable condition absent.",
+    "draft-q2": "Only-if unsafe restricts permission.",
+    "draft-q3": "Only-if explicitly excludes other cases.",
+    "fresh": "trial period recommendation; rain permission not exclusive; approval prerequisite for night events; fee waiver necessary for author support, not event expansion obligation."
+  },
+  "limits": [
+    "Questions are human-selected from known error types, not coverage proof.",
+    "Source/draft use different free projects, same model and prompt.",
+    "Fresh case is synthetic and short.",
+    "Independent intermediate answers can introduce their own errors."
+  ],
+  "results": {
+    "source": "All 3 answers retain compiler-unavailable prerequisite, unsafe allowance, and no universal prohibition. Terminology error: deprecation translated as 감가상각.",
+    "draft": "q1 correctly says preference condition unstated; q2 drops only; q3 incorrectly says restriction outside condition not stated despite 경우에만. Intermediate answer erases the exact strengthening under test.",
+    "fresh": "All 4 questions preserve trial recommendation, nonexclusive rain permission, approval prerequisite and author support scope/non-obligation.",
+    "decision": "Independent QA exposes missing prerequisite but misses only-if strengthening because draft answer normalizes it. No full fix or production promotion.",
+    "next": "Separate literal restriction marker interpretation from meaning review, testing original unmodified clauses before compression. Do not substitute QA answers for original text."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "assessment": "candidate_not_adopted",
+  "reviewer": "assistant manual unblinded paired development comparison",
+  "comparisonControls": [
+    "same 26 source passages",
+    "same Gemini 3.5 model and research-2 project",
+    "same production Reader/Caller/schema",
+    "only system instruction differs; sequential single samples"
+  ],
+  "commonFailures": [
+    {
+      "source": "section-12",
+      "issue": "작성자의 프라이버시 철학 평가를 해설자 단정으로 전달"
+    },
+    {
+      "source": "section-18",
+      "issue": "작은 아이디어에서 멋진 기능이 나온다는 작성자 평가 귀속 소실"
+    },
+    {
+      "source": "section-26",
+      "issue": "작성자의 기대를 일반적 기대 표현으로 옮김"
+    }
+  ],
+  "candidateAdditionalWeaknesses": [
+    {
+      "source": "section-17",
+      "issue": "Firefox 초기 로고의 향수와 팀의 반응 및 계정명 누락"
+    },
+    {
+      "source": "section-21",
+      "issue": "when or whether 중 미사용 선택의 명시성이 약해짐"
+    },
+    {
+      "source": "section-23",
+      "issue": "가치를 침해하지 않는다는 홍보성 평가를 명시적으로 단정"
+    },
+    {
+      "source": "section-16",
+      "issue": "모모 외형을 설명한 문단은 sourceIds17~19만 붙여 문단별 근거 연결 불완전"
+    },
+    {
+      "source": "section-1",
+      "issue": "이번 달 도입 시점 누락"
+    }
+  ],
+  "baselineWeaknesses": [
+    "기록이나 저장도 되지아요 오타",
+    "작성자의 홍보성 평가 귀속 문제 유지",
+    "관계 설명의 추가 가치 제한적"
+  ],
+  "preservedInBoth": [
+    "언어별 지난주/이번주 공개 구분",
+    "기기 내 번역 범위",
+    "모델 다운로드 후 오프라인 조건",
+    "기기 설정 언어 기준 번역",
+    "Android 설정 경로",
+    "지난 릴리스 검색 도입",
+    "검색의 데이터 정책을 번역과 별개 설명"
+  ],
+  "decision": "remove added relation example from production prompt; keep candidate artifacts; no additional generations",
+  "cost": {
+    "successfulCalls": 2,
+    "reportedTokens": 20190,
+    "b576LatencyMs": 15846,
+    "b577LatencyMs": 15211
+  },
+  "limits": [
+    "기존에도 사용한 개발 자료로 독립 holdout 아님",
+    "1회씩이라 반복 편차 및 인과 크기 미확정",
+    "literal review 빈값과 구조 통과가 의미 품질을 보장하지 않음"
+  ]
+}

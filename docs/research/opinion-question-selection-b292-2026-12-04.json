@@ -1,0 +1,767 @@
+{
+  "scope": "opinion_inclusive_question_selection_transfer",
+  "reviewer": "assistant_manual",
+  "requestChecks": {
+    "nasa": {
+      "sameContents": true,
+      "sameGenerationConfig": true
+    },
+    "discussion": {
+      "sameContents": true,
+      "sameGenerationConfig": true,
+      "authors": {
+        "discussion-22": "methane",
+        "discussion-23": "brettcannon",
+        "discussion-25": "methane"
+      },
+      "quotedTextCounts": {
+        "discussion-22": 0,
+        "discussion-23": 2,
+        "discussion-25": 1
+      }
+    }
+  },
+  "findings": {
+    "nasa": "기본11→후보17질문. 후보 q4/6/9/13에서 네 발언자 요지·소감이 복원되고 q8에 조건부 거주 가능 함의가 포함. 하지만 q15에서 Caltech(JPL)로 기관을 혼동하고 관리 대상을 명확히 하지 못함. 비행 세부시점 등 누락도 남음.",
+    "discussion": "기본과후보각3질문, 둘 다 영어로 한국어지침 위반. 기본은3.3/3.7이력 보존하지만3.10/두릴리스질문과 즉시삭제/한릴리스선택 누락. 후보는best-effort/컴파일러경고충분과이유를 포함하나 q1이 문서만의안내를 if safe로 변경해 원문 unsafe 조건과 반대. 버전 이력도 빠지고 q3의 조건 결합과q1이 일관되지 않음.",
+    "metadata": "양조건 같은 작성자3명과 인용문구3개를 전달. 작성자 누락에 의한 비교 교란을 피했으나 올바른 조건귀속을 보장하지 못함."
+  },
+  "decision": "의견 포함 지침은 NASA 선택을 개선했지만 실제 토론 조건을 훼손하므로 전체 개선/운영 채택 근거 없음.",
+  "limits": [
+    "기존 실제 문서 재사용이며 새로운 holdout 아님",
+    "질문 수는 품질 점수가 아님",
+    "단회 비교로 일반화하지 않음",
+    "질문·답변 계획은 완성 해설이나 관점 게이지 아님"
+  ],
+  "tasks": [
+    {
+      "label": "r2-b292-nasa-base",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 15267,
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "5a23b4c275b9ba55e48d7a12de74b69756840b8930ff017bcd741d726bcb08f4",
+      "questionCount": 11,
+      "outputSha256": "70e9edb07b8ba48bcfac435b264b6294b5e53172b5ba0e27e7e9eb92c1a96c5c",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "2024년 10월 14일, 플로리다주 NASA 케네디 우주센터의 39A 발사대에서 SpaceX 팰컨 헤비 로켓에 실려 발사되었습니다.",
+          "text": "NASA의 Europa Clipper는 언제, 어디에서 발사되었습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-2",
+              "quote": "NASA’s Europa Clipper has embarked on its long voyage to Jupiter, where it will investigate Europa, a moon with an enormous subsurface ocean that may have conditions to support life. The spacecraft launched at 12:06 p.m. EDT Monday aboard a SpaceX Falcon Heavy rocket from Launch Pad 39A at NASA’s Kennedy Space Center in Florida."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "화성을 거쳐 2026년 지구로 돌아와 중력 도움을 받은 뒤, 2030년 4월 목성 궤도에 진입하는 경로로 비행합니다.",
+          "text": "Europa Clipper가 목성에 도달하기 위해 거치는 비행 경로와 일정은 어떻게 됩니까?",
+          "excerpts": [
+            {
+              "blockId": "section-3",
+              "quote": "The largest spacecraft NASA ever built for a mission headed to another planet, Europa Clipper also is the first NASA mission dedicated to studying an ocean world beyond Earth. The spacecraft will travel 1.8 billion miles (2.9 billion kilometers) on a trajectory that will leverage the power of gravity assists, first to Mars in four months and then back to Earth for another gravity assist flyby in 2026. After it begins orbiting Jupiter in April 2030, the spacecraft will fly past Europa 49 times."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "발사 약 1시간 후 우주선이 로켓에서 분리되었고, 이후 캔버라에 있는 NASA 심우주 네트워크 시설과 양방향 통신이 수립되어 우주선의 상태가 양호함이 확인되었습니다.",
+          "text": "발사 후 미션 팀은 우주선의 상태를 어떻게 확인했습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-5",
+              "quote": "Approximately five minutes after liftoff, the rocket’s second stage fired up and the payload fairing, or the rocket’s nose cone, opened to reveal Europa Clipper. About an hour after launch, the spacecraft separated from the rocket. Ground controllers received a signal soon after, and two-way communication was established at 1:13 p.m. with NASA’s Deep Space Network facility in Canberra, Australia. Mission teams celebrated as initial telemetry reports showed Europa Clipper is in good health and operating as expected."
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "sourceAnswer": "달(유로파)의 얼음 껍질 두께와 바다와의 상호작용 측정, 조성 조사, 지질학적 특성 규명입니다.",
+          "text": "Europa Clipper 미션의 세 가지 주요 과학적 목표는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-15",
+              "quote": "Europa Clipper’s three main science objectives are to determine the thickness of the moon’s icy shell and its interactions with the ocean below, to investigate its composition, and to characterize its geology. The mission’s detailed exploration of Europa will help scientists better understand the astrobiological potential for habitable worlds beyond our planet."
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "sourceAnswer": "얼음 아래에 지구의 모든 바다를 합친 것보다 많은 양의 염수 바다가 존재한다는 강력한 증거와, 유기 화합물 및 에너지원이 존재할 가능성이 있기 때문입니다.",
+          "text": "Europa가 생명 유지 가능성이 있다고 판단하는 근거는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-7",
+              "quote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "sourceAnswer": "가장 큰 태양 전지판을 사용하여 전력을 공급하며, 펼쳤을 때 폭은 100피트(30.5미터)이고 연료 포함 무게는 약 13,000파운드(5,900킬로그램)입니다.",
+          "text": "Europa Clipper 우주선의 전력 공급 방식과 크기 및 무게는 어떠합니까?",
+          "excerpts": [
+            {
+              "blockId": "section-11",
+              "quote": "To power those instruments in the faint sunlight that reaches Jupiter, Europa Clipper also carries the largest solar arrays NASA has ever used for an interplanetary mission. With arrays extended, the spacecraft spans 100 feet (30.5 meters) from end to end. With propellant loaded, it weighs about 13,000 pounds (5,900 kilograms)."
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "sourceAnswer": "얼음 관통 레이더, 카메라, 열 기기 등 9개의 과학 장비와 중력 실험 장비가 포함되어 있습니다.",
+          "text": "Europa Clipper에는 어떤 과학 장비들이 탑재되어 있습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-10",
+              "quote": "In 2031, the spacecraft will begin conducting its science-dedicated flybys of Europa. Coming as close as 16 miles (25 kilometers) to the surface, Europa Clipper is equipped with nine science instruments and a gravity experiment, including an ice-penetrating radar, cameras, and a thermal instrument to look for areas of warmer ice and any recent eruptions of water. As the most sophisticated suite of science instruments NASA has ever sent to Jupiter, they will work in concert to learn more about the moon’s icy shell, thin atmosphere, and deep interior."
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "sourceAnswer": "2031년에 시작됩니다.",
+          "text": "Europa Clipper의 본격적인 과학적 근접 비행은 언제 시작됩니까?",
+          "excerpts": [
+            {
+              "blockId": "section-10",
+              "quote": "In 2031, the spacecraft will begin conducting its science-dedicated flybys of Europa. Coming as close as 16 miles (25 kilometers) to the surface, Europa Clipper is equipped with nine science instruments and a gravity experiment, including an ice-penetrating radar, cameras, and a thermal instrument to look for areas of warmer ice and any recent eruptions of water. As the most sophisticated suite of science instruments NASA has ever sent to Jupiter, they will work in concert to learn more about the moon’s icy shell, thin atmosphere, and deep interior."
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "sourceAnswer": "NASA JPL이 주도하며 존스 홉킨스 응용물리학연구소(APL)와 협력하고, 프로그램 관리는 마셜 우주비행센터의 행성 미션 프로그램 사무국이, 발사 서비스 관리는 케네디 우주센터의 발사 서비스 프로그램이 담당합니다.",
+          "text": "Europa Clipper 미션의 개발, 프로그램 관리 및 발사 서비스를 담당하는 기관은 어디입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-16",
+              "quote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+            },
+            {
+              "blockId": "section-17",
+              "quote": "NASA’s Launch Services Program, based at NASA Kennedy, managed the launch service for the Europa Clipper spacecraft."
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "sourceAnswer": "2015년 미션 승인 이후 총 4,000명 이상의 인원이 참여했습니다.",
+          "text": "2015년 미션 승인 이후 참여한 인원은 몇 명입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-12",
+              "quote": "In all, more than 4,000 people have contributed to Europa Clipper mission since it was formally approved in 2015."
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "sourceAnswer": "Juno, Galileo, Voyager 미션입니다.",
+          "text": "Europa Clipper가 과학적 탐사의 유산을 이어받는 이전 목성 탐사 미션들은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-6",
+              "quote": "“We could not be more excited for the incredible and unprecedented science NASA’s Europa Clipper mission will deliver in the generations to come,” said Nicky Fox, associate administrator, Science Mission Directorate at NASA Headquarters in Washington. “Everything in NASA science is interconnected, and Europa Clipper’s scientific discoveries will build upon the legacy that our other missions exploring Jupiter — including Juno, Galileo, and Voyager — created in our search for habitable worlds beyond our home planet.”"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "section-1": {
+          "questionIds": [],
+          "reason": "발행 정보이므로 질문을 생성하지 않음"
+        },
+        "section-10": {
+          "questionIds": [
+            "q7",
+            "q8"
+          ],
+          "reason": "과학 장비와 근접 비행 일정 정보가 포함됨"
+        },
+        "section-11": {
+          "questionIds": [
+            "q6"
+          ],
+          "reason": "전력 공급 및 제원 정보가 포함됨"
+        },
+        "section-12": {
+          "questionIds": [
+            "q10"
+          ],
+          "reason": "참여 인원 규모 정보가 포함됨"
+        },
+        "section-13": {
+          "questionIds": [],
+          "reason": "관계자 발언이 포함되어 있어 질문에서 제외"
+        },
+        "section-14": {
+          "questionIds": [],
+          "reason": "제목이므로 질문을 생성하지 않음"
+        },
+        "section-15": {
+          "questionIds": [
+            "q4"
+          ],
+          "reason": "주요 과학적 목표 정보가 포함됨"
+        },
+        "section-16": {
+          "questionIds": [
+            "q9"
+          ],
+          "reason": "개발 및 관리 기관 정보가 포함됨"
+        },
+        "section-17": {
+          "questionIds": [
+            "q9"
+          ],
+          "reason": "발사 서비스 관리 기관 정보가 포함됨"
+        },
+        "section-18": {
+          "questionIds": [],
+          "reason": "안내 문구이므로 질문을 생성하지 않음"
+        },
+        "section-19": {
+          "questionIds": [],
+          "reason": "URL 링크이므로 질문을 생성하지 않음"
+        },
+        "section-2": {
+          "questionIds": [
+            "q1"
+          ],
+          "reason": "발사 일시와 장소 정보가 포함됨"
+        },
+        "section-3": {
+          "questionIds": [
+            "q2"
+          ],
+          "reason": "비행 경로와 일정 정보가 포함됨"
+        },
+        "section-4": {
+          "questionIds": [],
+          "reason": "인사말이 포함되어 있어 질문을 생성하지 않음"
+        },
+        "section-5": {
+          "questionIds": [
+            "q3"
+          ],
+          "reason": "발사 후 통신 연결과 상태 확인 과정이 포함됨"
+        },
+        "section-6": {
+          "questionIds": [
+            "q11"
+          ],
+          "reason": "이전 미션들에 대한 언급이 포함됨"
+        },
+        "section-7": {
+          "questionIds": [
+            "q5"
+          ],
+          "reason": "생명체 존재 가능성 판단 근거가 포함됨"
+        },
+        "section-8": {
+          "questionIds": [],
+          "reason": "미션의 함의에 대한 내용이므로 질문을 생성하지 않음"
+        },
+        "section-9": {
+          "questionIds": [],
+          "reason": "관계자 발언이 포함되어 있어 질문에서 제외"
+        }
+      },
+      "inputTokensKnownSum": 1755,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 1333,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 3739,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b292-nasa-candidate",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 14575,
+      "caseSha256": "c7a27a3044307d2dfb20137559daa8442767f79cee1ccc818d8d22a1712e72d5",
+      "promptSha256": "55fe24e4327511c6a4f4521fac05446e1ca2f6c0a17fc67f902b293e309e6781",
+      "questionCount": 17,
+      "outputSha256": "aeb9a10dbcc101e78e10bf013f2cfaeb6c682839ad6f3c3ec3607f7d2f06501c",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "2024년 10월 14일에 발표되었으며, NASA 릴리스 번호는 24-129입니다.",
+          "text": "본 릴리스의 발표 날짜와 번호는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-1",
+              "quote": "Published October 14, 2024. NASA release 24-129."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "월요일 오후 12시 6분(EDT)에 플로리다주 NASA 케네디 우주 센터의 39A 발사대에서 SpaceX 팰컨 헤비 로켓에 실려 발사되었습니다.",
+          "text": "유로파 클리퍼의 발사 일시와 장소는 어디입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-2",
+              "quote": "NASA’s Europa Clipper has embarked on its long voyage to Jupiter, where it will investigate Europa, a moon with an enormous subsurface ocean that may have conditions to support life. The spacecraft launched at 12:06 p.m. EDT Monday aboard a SpaceX Falcon Heavy rocket from Launch Pad 39A at NASA’s Kennedy Space Center in Florida."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "18억 마일(29억 킬로미터)을 여행하며 화성으로 향한 뒤 지구에서 중력 도움을 받고, 2030년 4월 목성 궤도에 진입한 후 유로파를 49회 근접 통과할 예정입니다.",
+          "text": "유로파 클리퍼의 비행 궤적과 운영 계획은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-3",
+              "quote": "The largest spacecraft NASA ever built for a mission headed to another planet, Europa Clipper also is the first NASA mission dedicated to studying an ocean world beyond Earth. The spacecraft will travel 1.8 billion miles (2.9 billion kilometers) on a trajectory that will leverage the power of gravity assists, first to Mars in four months and then back to Earth for another gravity assist flyby in 2026. After it begins orbiting Jupiter in April 2030, the spacecraft will fly past Europa 49 times."
+            }
+          ]
+        },
+        {
+          "id": "q4",
+          "sourceAnswer": "태양계 안팎의 수많은 위성과 행성 중 생명체가 존재할 잠재력이 있는지 이해하기 위해 미지의 영역을 탐사하는 것입니다.",
+          "text": "빌 넬슨 NASA 국장이 밝힌 유로파 클리퍼 임무의 의의는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-4",
+              "quote": "“Congratulations to our Europa Clipper team for beginning the first journey to an ocean world beyond Earth,” said NASA Administrator Bill Nelson. “NASA leads the world in exploration and discovery, and the Europa Clipper mission is no different. By exploring the unknown, Europa Clipper will help us better understand whether there is the potential for life not just within our solar system, but among the billions of moons and planets beyond our Sun.”"
+            }
+          ]
+        },
+        {
+          "id": "q5",
+          "sourceAnswer": "이륙 약 5분 후 로켓 2단 점화와 페어링 분리가 이루어졌고, 1시간 후 우주선이 분리되었습니다. 이후 1시 13분에 지상 관제소가 캔버라의 딥 스페이스 네트워크를 통해 통신을 수립하고 우주선 상태가 양호함을 확인했습니다.",
+          "text": "유로파 클리퍼 발사 후 첫 한 시간 동안 어떤 과정이 진행되었습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-5",
+              "quote": "Approximately five minutes after liftoff, the rocket’s second stage fired up and the payload fairing, or the rocket’s nose cone, opened to reveal Europa Clipper. About an hour after launch, the spacecraft separated from the rocket. Ground controllers received a signal soon after, and two-way communication was established at 1:13 p.m. with NASA’s Deep Space Network facility in Canberra, Australia. Mission teams celebrated as initial telemetry reports showed Europa Clipper is in good health and operating as expected."
+            }
+          ]
+        },
+        {
+          "id": "q6",
+          "sourceAnswer": "유로파 클리퍼의 발견은 주노, 갈릴레오, 보이저와 같은 이전 목성 탐사 임무들이 구축한 유산 위에서 거주 가능한 세계를 찾는 탐사를 이어가는 것이라고 설명했습니다.",
+          "text": "니키 폭스는 유로파 클리퍼 임무가 이전의 목성 탐사 임무들과 어떻게 연결된다고 보았습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-6",
+              "quote": "“We could not be more excited for the incredible and unprecedented science NASA’s Europa Clipper mission will deliver in the generations to come,” said Nicky Fox, associate administrator, Science Mission Directorate at NASA Headquarters in Washington. “Everything in NASA science is interconnected, and Europa Clipper’s scientific discoveries will build upon the legacy that our other missions exploring Jupiter — including Juno, Galileo, and Voyager — created in our search for habitable worlds beyond our home planet.”"
+            }
+          ]
+        },
+        {
+          "id": "q7",
+          "sourceAnswer": "지구의 모든 바다를 합친 것보다 많은 물을 가진 거대한 염수 바다가 얼음 아래 존재할 가능성이 높으며, 유기 화합물과 에너지원도 존재할 증거가 있기 때문입니다.",
+          "text": "유로파가 탐사 대상인 이유와 과학자들이 알고 있는 위성 내부의 특성은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-7",
+              "quote": "The main goal of the mission is to determine whether Europa has conditions that could support life. Europa is about the size of our own Moon, but its interior is different. Information from NASA’s Galileo mission in the 1990s showed strong evidence that under Europa’s ice lies an enormous, salty ocean with more water than all of Earth’s oceans combined. Scientists also have found evidence that Europa may host organic compounds and energy sources under its surface."
+            }
+          ]
+        },
+        {
+          "id": "q8",
+          "sourceAnswer": "태양계와 그 너머에 예상했던 것보다 더 많은 거주 가능한 세계가 존재할 수 있음을 의미합니다.",
+          "text": "만약 유로파가 거주 가능한 것으로 판명된다면 과학적으로 어떤 의미를 가집니까?",
+          "excerpts": [
+            {
+              "blockId": "section-8",
+              "quote": "If the mission determines Europa is habitable, it may mean there are more habitable worlds in our solar system and beyond than imagined."
+            }
+          ]
+        },
+        {
+          "id": "q9",
+          "sourceAnswer": "잠재적 거주 가능성을 탐사하게 되어 매우 기쁘고 파트너들에게 감사하며, 수년간 노력해온 우주선을 떠나보내는 것은 아쉽지만 탐사 범위를 확장할 것이라는 기대를 밝혔습니다.",
+          "text": "로리 레신은 이번 임무 시작에 대해 어떤 소감을 밝혔습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-9",
+              "quote": "“We’re ecstatic to send Europa Clipper on its way to explore a potentially habitable ocean world, thanks to our colleagues and partners who’ve worked so hard to get us to this day,” said Laurie Leshin, director, NASA’s Jet Propulsion Laboratory in Southern California. “Europa Clipper will undoubtedly deliver mind-blowing science. While always bittersweet to send something we’ve labored over for years off on its long journey, we know this remarkable team and spacecraft will expand our knowledge of our solar system and inspire future exploration.”"
+            }
+          ]
+        },
+        {
+          "id": "q10",
+          "sourceAnswer": "2031년부터 16마일(25킬로미터)까지 근접하는 비행을 수행하며, 얼음 관통 레이더, 카메라, 열 기기 등 9개의 과학 장비와 중력 실험 장비를 사용하여 얼음 껍질, 대기, 내부를 연구할 것입니다.",
+          "text": "2031년에 수행할 과학 임무와 우주선이 탑재한 장비의 목적은 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-10",
+              "quote": "In 2031, the spacecraft will begin conducting its science-dedicated flybys of Europa. Coming as close as 16 miles (25 kilometers) to the surface, Europa Clipper is equipped with nine science instruments and a gravity experiment, including an ice-penetrating radar, cameras, and a thermal instrument to look for areas of warmer ice and any recent eruptions of water. As the most sophisticated suite of science instruments NASA has ever sent to Jupiter, they will work in concert to learn more about the moon’s icy shell, thin atmosphere, and deep interior."
+            }
+          ]
+        },
+        {
+          "id": "q11",
+          "sourceAnswer": "가장 거대한 태양 전지판을 사용하여 전력을 공급하며, 펼쳤을 때 양 끝 길이가 100피트(30.5미터)이고 연료 포함 무게는 약 13,000파운드(5,900킬로그램)입니다.",
+          "text": "유로파 클리퍼의 전력 공급 방식과 크기 및 무게는 어떻게 됩니까?",
+          "excerpts": [
+            {
+              "blockId": "section-11",
+              "quote": "To power those instruments in the faint sunlight that reaches Jupiter, Europa Clipper also carries the largest solar arrays NASA has ever used for an interplanetary mission. With arrays extended, the spacecraft spans 100 feet (30.5 meters) from end to end. With propellant loaded, it weighs about 13,000 pounds (5,900 kilograms)."
+            }
+          ]
+        },
+        {
+          "id": "q12",
+          "sourceAnswer": "2015년 공식 승인 이후 4,000명 이상의 인원이 기여했습니다.",
+          "text": "유로파 클리퍼 임무에 참여한 인원 규모는 어느 정도입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-12",
+              "quote": "In all, more than 4,000 people have contributed to Europa Clipper mission since it was formally approved in 2015."
+            }
+          ]
+        },
+        {
+          "id": "q13",
+          "sourceAnswer": "오랜 시간의 헌신과 팀워크의 산물이며, '우리는 혼자인가'라는 질문에 답을 찾기 위한 노력과 탐사의 다음 장을 여는 도약이라고 평가했습니다.",
+          "text": "조던 에반스는 이번 발사가 프로젝트에 어떤 의미를 가진다고 보았습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-13",
+              "quote": "“As Europa Clipper embarks on its journey, I’ll be thinking about the countless hours of dedication, innovation, and teamwork that made this moment possible,” said Jordan Evans, project manager, NASA JPL. “This launch isn’t just the next chapter in our exploration of the solar system; it’s a leap toward uncovering the mysteries of another ocean world, driven by our shared curiosity and continued search to answer the question, ‘are we alone?’”"
+            }
+          ]
+        },
+        {
+          "id": "q14",
+          "sourceAnswer": "얼음 껍질의 두께와 바다와의 상호작용 측정, 구성 성분 조사, 그리고 지질학적 특성 규명입니다.",
+          "text": "유로파 클리퍼의 3대 주요 과학 목표는 무엇입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-14",
+              "quote": "More About Europa Clipper"
+            },
+            {
+              "blockId": "section-15",
+              "quote": "Europa Clipper’s three main science objectives are to determine the thickness of the moon’s icy shell and its interactions with the ocean below, to investigate its composition, and to characterize its geology. The mission’s detailed exploration of Europa will help scientists better understand the astrobiological potential for habitable worlds beyond our planet."
+            }
+          ]
+        },
+        {
+          "id": "q15",
+          "sourceAnswer": "캘텍(JPL)이 관리하며, JPL이 주도하고 APL, 고다드 우주 비행 센터, 마샬 우주 비행 센터, 랭리 연구 센터가 협력하여 개발했습니다.",
+          "text": "유로파 클리퍼 임무의 관리 및 개발 주체는 어디입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-16",
+              "quote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+            }
+          ]
+        },
+        {
+          "id": "q16",
+          "sourceAnswer": "NASA 케네디 우주 센터에 기반을 둔 NASA의 발사 서비스 프로그램(Launch Services Program)이 관리했습니다.",
+          "text": "유로파 클리퍼의 발사 서비스를 관리한 곳은 어디입니까?",
+          "excerpts": [
+            {
+              "blockId": "section-17",
+              "quote": "NASA’s Launch Services Program, based at NASA Kennedy, managed the launch service for the Europa Clipper spacecraft."
+            }
+          ]
+        },
+        {
+          "id": "q17",
+          "sourceAnswer": "NASA의 공식 미션 페이지(https://science.nasa.gov/mission/europa-clipper)에서 확인할 수 있습니다.",
+          "text": "유로파 클리퍼 임무에 대한 추가 정보를 어디에서 찾을 수 있습니까?",
+          "excerpts": [
+            {
+              "blockId": "section-18",
+              "quote": "Find more information about NASA’s Europa Clipper mission here:"
+            },
+            {
+              "blockId": "section-19",
+              "quote": "https://science.nasa.gov/mission/europa-clipper"
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "section-1": {
+          "questionIds": [
+            "q1"
+          ],
+          "reason": "발표 날짜와 번호를 확인하는 질문을 생성함"
+        },
+        "section-10": {
+          "questionIds": [
+            "q10"
+          ],
+          "reason": "2031년 과학 임무 내용과 장비를 확인하는 질문을 생성함"
+        },
+        "section-11": {
+          "questionIds": [
+            "q11"
+          ],
+          "reason": "우주선의 크기와 동력원 정보를 확인하는 질문을 생성함"
+        },
+        "section-12": {
+          "questionIds": [
+            "q12"
+          ],
+          "reason": "참여 인원 규모를 확인하는 질문을 생성함"
+        },
+        "section-13": {
+          "questionIds": [
+            "q13"
+          ],
+          "reason": "프로젝트 매니저의 소감을 확인하는 질문을 생성함"
+        },
+        "section-14": {
+          "questionIds": [
+            "q14"
+          ],
+          "reason": "과학적 목표에 대한 질문을 생성함"
+        },
+        "section-15": {
+          "questionIds": [
+            "q14"
+          ],
+          "reason": "과학적 목표에 대한 질문을 생성함"
+        },
+        "section-16": {
+          "questionIds": [
+            "q15"
+          ],
+          "reason": "개발 및 관리 주체를 확인하는 질문을 생성함"
+        },
+        "section-17": {
+          "questionIds": [
+            "q16"
+          ],
+          "reason": "발사 서비스 담당 주체를 확인하는 질문을 생성함"
+        },
+        "section-18": {
+          "questionIds": [
+            "q17"
+          ],
+          "reason": "추가 정보 확인처를 묻는 질문을 생성함"
+        },
+        "section-19": {
+          "questionIds": [
+            "q17"
+          ],
+          "reason": "추가 정보 확인처를 묻는 질문을 생성함"
+        },
+        "section-2": {
+          "questionIds": [
+            "q2"
+          ],
+          "reason": "발사 일시와 장소 등 발사 관련 정보를 확인하는 질문을 생성함"
+        },
+        "section-3": {
+          "questionIds": [
+            "q3"
+          ],
+          "reason": "비행 궤적과 운영 계획을 확인하는 질문을 생성함"
+        },
+        "section-4": {
+          "questionIds": [
+            "q4"
+          ],
+          "reason": "임무의 의의에 대한 빌 넬슨의 의견을 확인하는 질문을 생성함"
+        },
+        "section-5": {
+          "questionIds": [
+            "q5"
+          ],
+          "reason": "발사 직후 일련의 과정을 확인하는 질문을 생성함"
+        },
+        "section-6": {
+          "questionIds": [
+            "q6"
+          ],
+          "reason": "기존 임무와의 연관성에 대한 니키 폭스의 의견을 확인하는 질문을 생성함"
+        },
+        "section-7": {
+          "questionIds": [
+            "q7"
+          ],
+          "reason": "목표와 위성의 특성을 확인하는 질문을 생성함"
+        },
+        "section-8": {
+          "questionIds": [
+            "q8"
+          ],
+          "reason": "거주 가능성 확인 시의 의미를 확인하는 질문을 생성함"
+        },
+        "section-9": {
+          "questionIds": [
+            "q9"
+          ],
+          "reason": "로리 레신의 소감을 확인하는 질문을 생성함"
+        }
+      },
+      "inputTokensKnownSum": 1929,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 2042,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 2807,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b292-discussion-base",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 9387,
+      "caseSha256": "145de56e27befd0ed1193268bd9e56ba45ee7c9d4affa589fc39f5c77af22b3e",
+      "promptSha256": "5a23b4c275b9ba55e48d7a12de74b69756840b8930ff017bcd741d726bcb08f4",
+      "questionCount": 3,
+      "outputSha256": "fe28c5faa2d65fd3a128d3e7167451f888298cb7fae9d074ffec6d90101cdf84",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "PyLong_FromUnicode was deprecated in the documentation since Python 3.3, and a compiler warning was added in Python 3.7.",
+          "text": "Regarding C API deprecation, what example involving PyLong_FromUnicode does methane use to question the necessity of runtime deprecation versus compiler warnings?",
+          "excerpts": [
+            {
+              "blockId": "discussion-22",
+              "quote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "If a compiler warning is not possible, the runtime warning should not be skipped.",
+          "text": "According to brettcannon, what is the required approach if a compiler warning is not possible for C API deprecation?",
+          "excerpts": [
+            {
+              "blockId": "discussion-23",
+              "quote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "Emitting warnings from C can execute arbitrary code (e.g., warning filters), which can cause backward compatibility issues like segfaults in multi-threaded applications; if Py_DEPRECATED cannot be used and runtime warnings are unsafe, deprecation in documentation and comments should be allowed.",
+          "text": "Why does methane contend that using runtime warnings in C APIs can be unsafe and when does he suggest relying on documentation instead?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "discussion-22": {
+          "questionIds": [
+            "q1"
+          ],
+          "reason": "Reflects methane's query about the deprecation policy and the provided example of PyLong_FromUnicode."
+        },
+        "discussion-23": {
+          "questionIds": [
+            "q2"
+          ],
+          "reason": "Addresses brettcannon's stance on the necessity of runtime warnings when compiler warnings are unavailable."
+        },
+        "discussion-25": {
+          "questionIds": [
+            "q3"
+          ],
+          "reason": "Captures methane's concerns regarding the safety of runtime warnings in C APIs and the alternative approach suggested."
+        }
+      },
+      "inputTokensKnownSum": 892,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 352,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 2080,
+      "thinkingTokensMissingAttempts": 0
+    },
+    {
+      "label": "r2-b292-discussion-candidate",
+      "model": "gemini-3.1-flash-lite",
+      "status": "qa_plan_validated",
+      "httpCalls": 1,
+      "elapsedMs": 10398,
+      "caseSha256": "145de56e27befd0ed1193268bd9e56ba45ee7c9d4affa589fc39f5c77af22b3e",
+      "promptSha256": "55fe24e4327511c6a4f4521fac05446e1ca2f6c0a17fc67f902b293e309e6781",
+      "questionCount": 3,
+      "outputSha256": "b51f17f802b59350746bb97dbbc98c8d414c35324a708c5d72626dcf506133e5",
+      "questions": [
+        {
+          "id": "q1",
+          "sourceAnswer": "Methane proposes that runtime DeprecationWarning for C API should be optional and that compiler warnings or even documentation-only deprecation should be allowed if safe. Brettcannon agrees that compiler warnings are sufficient for deprecation, but insists that if a compiler warning is not possible, a runtime warning should not be skipped. Methane later clarifies that runtime warnings are 'best effort' rather than a strict requirement.",
+          "text": "What are the differing perspectives on whether runtime deprecation (like DeprecationWarning) is required for C APIs versus using compiler warnings or documentation?",
+          "excerpts": [
+            {
+              "blockId": "discussion-22",
+              "quote": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+            },
+            {
+              "blockId": "discussion-23",
+              "quote": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+            },
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        },
+        {
+          "id": "q2",
+          "sourceAnswer": "Methane explains that emitting warnings from C can execute arbitrary code (e.g., through warning filters), which can lead to serious backward compatibility issues and segfaults that are difficult to reproduce, particularly in multi-threaded applications.",
+          "text": "Why does methane consider emitting runtime warnings from C APIs technically challenging?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        },
+        {
+          "id": "q3",
+          "sourceAnswer": "When it is not safe to emit a runtime warning and it is impossible to use the Py_DEPRECATED macro (such as when removing a specific behavior instead of the API itself).",
+          "text": "According to methane, under what conditions should deprecation via documentation and comments be permitted?",
+          "excerpts": [
+            {
+              "blockId": "discussion-25",
+              "quote": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+            }
+          ]
+        }
+      ],
+      "coverage": {
+        "discussion-22": {
+          "questionIds": [
+            "q1"
+          ],
+          "reason": "C API deprecation mechanisms and the desire for optional runtime warnings are discussed."
+        },
+        "discussion-23": {
+          "questionIds": [
+            "q1"
+          ],
+          "reason": "The sufficiency of compiler warnings versus runtime warnings is debated."
+        },
+        "discussion-25": {
+          "questionIds": [
+            "q1",
+            "q2",
+            "q3"
+          ],
+          "reason": "Technical difficulties of C API warnings and conditions for allowing document-only deprecation are detailed."
+        }
+      },
+      "inputTokensKnownSum": 1066,
+      "inputTokensMissingAttempts": 0,
+      "outputTokensKnownSum": 389,
+      "outputTokensMissingAttempts": 0,
+      "thinkingTokensKnownSum": 1610,
+      "thinkingTokensMissingAttempts": 0
+    }
+  ]
+}

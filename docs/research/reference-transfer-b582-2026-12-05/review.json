@@ -1,0 +1,36 @@
+{
+  "assessment": "not_adopted_insufficient_quality_gain",
+  "reviewer": "assistant manual known article not independent holdout",
+  "preserved": [
+    "연초부터2일까지 집계 및79조7470억원",
+    "2000년 이후 기준",
+    "상위2종목 각각의 순매수액",
+    "기타법인 정의 계열사 또는 일반법인",
+    "하반기82.3%",
+    "종가 연고점 다음날6월23일과외국인/기타법인대조",
+    "내년1월/올해잔여재원/구체실행계획",
+    "11월24일~내년2월23일3개월",
+    "직접취득조건/1일매수주문한도",
+    "연구원전망의주체"
+  ],
+  "remaining": [
+    "section8 정책→주주환원요구→기업자사주매입증가라는 구체적 경로에서 매입증가 설명 약화",
+    "section8추정과section9영향진술을한문장으로합쳐확실성구분약화",
+    "2단위4문단으로주제별설명거대화,두번째문단이전망/정의/원인/평가/비교를모두다룸",
+    "기사평가·전망이자연스러운작성자귀속으로일관되게표현되지는않음"
+  ],
+  "limits": [
+    "단회샘플이며예시효과의인과증명아님",
+    "다른글예시를썼으나평가기사는기존개발자료",
+    "단순참조검사통과와의미품질완료구별"
+  ],
+  "decision": "restore prior production prompt; preserve example and output as research artifacts",
+  "usage": {
+    "calls": 1,
+    "input": 4188,
+    "visibleOutput": 930,
+    "thinking": 5984,
+    "total": 11102,
+    "latencyMs": 21219
+  }
+}

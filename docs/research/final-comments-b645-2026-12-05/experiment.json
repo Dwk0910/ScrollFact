@@ -1,0 +1,84 @@
+{
+  "run": {
+    "label": "r2-b645-final-comments-only",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796455401299,
+    "contract": "production-perspectives",
+    "caseSha256": "6db24f58ce553626fe2e779fd86d40b1c8b6ee69a911e1dcba15d455d3aa2699",
+    "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+    "sourceCount": 4,
+    "sourceCharacters": 2222,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 120000,
+    "maximumHttpCalls": 2,
+    "requestImplementation": "GeminiPerspectiveReader",
+    "usage": {
+      "outputIncludingThoughts": 601,
+      "promptTokenCount": 35410
+    },
+    "status": "perspectives_validated",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 2527,
+        "inputTokens": 17561,
+        "outputTokens": 388,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 3500,
+        "inputTokens": 17849,
+        "outputTokens": 213,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 2,
+    "finishedAt": 1796455407924,
+    "requestId": "8aa2e0f0-cc1a-41e2-a1b8-00a6db73fc3b",
+    "elapsedMs": 6625
+  },
+  "checks": {
+    "allCommentsAssignedExactlyOnce": true,
+    "quotesExact": true,
+    "threeDistinctPositionsPreserved": true,
+    "quotedOppositionNotAssignedAsOwnPosition": true,
+    "halfSplitPreservedAsAuthorsEstimate": true
+  },
+  "review": {
+    "opinionGrouping": "usable_with_notes",
+    "commentInterpretations": "core_positions_preserved_with_local_technical_error",
+    "issues": [
+      {
+        "field": "comment-1.target",
+        "severity": "minor_wording",
+        "observation": "주인의 괄호라는 어색한 표현. 그룹 제목과 본문으로 뜻 파악 가능."
+      },
+      {
+        "field": "comment-3.position",
+        "severity": "important_technical_literal",
+        "observation": "원문의 &&를 وو로 바꾸고 infix를 이중으로 번역. 조건부 제안의 방향은 유지하지만 정확한 코드 연산자가 손상됨.",
+        "decision": "기술 글 코드 표기 보존의 미해결 문제. 원문 출력은 수정하지 않고 보존; 임의 문자열 치환이나 같은 사례 재호출 안 함."
+      }
+    ]
+  },
+  "apiCalls": 2,
+  "elapsedMs": 6625,
+  "scope": "실제 운영 GeminiPerspectiveReader 경로의 단독 검증. B644 실패한 전체 작업을 완료로 바꾸지 않음.",
+  "limitations": [
+    "동일 과거 자료 재사용이며 독립 일반화 성능 아님.",
+    "전체63예시의 인과 개선율 아님.",
+    "프론트엔드/서버 재시작 없음.",
+    "추론 토큰 미보고는 0이라고 단정하지 않음."
+  ],
+  "productionChanges": false
+}

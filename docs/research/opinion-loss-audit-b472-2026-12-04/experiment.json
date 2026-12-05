@@ -1,0 +1,86 @@
+{
+  "experiment": "B472",
+  "apiCalls": 0,
+  "source": "B401 actual public GitHub comment-8",
+  "sourceText": "@zettca the rule checks for more than just propTypes. The propTypes checks should be always automatically disabled in react 19+. I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.\r\n\r\nAs for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.\r\n\r\nIf I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+  "reviewer": "assistant_manual",
+  "claims": [
+    {
+      "id": "scope",
+      "sourceQuote": "the rule checks for more than just propTypes.",
+      "manualExpectedMeaning": "규칙은 propTypes 외의 검사도 한다.",
+      "speechRole": "설명",
+      "target": "대상 범위",
+      "firstReading31": "preserved",
+      "firstReading35": "preserved"
+    },
+    {
+      "id": "react19",
+      "sourceQuote": "The propTypes checks should be always automatically disabled in react 19+.",
+      "manualExpectedMeaning": "React 19 이상에서는 propTypes 검사가 항상 자동으로 비활성화되어야 한다.",
+      "speechRole": "제안/규범적 입장",
+      "target": "검사 동작",
+      "firstReading31": "weakened",
+      "firstReading35": "preserved"
+    },
+    {
+      "id": "optout",
+      "sourceQuote": "I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version, if you're using a react that supports propTypes and don't wish to benefit from them.",
+      "manualExpectedMeaning": "propTypes를 지원하는 이전 React 버전을 사용하면서 해당 기능을 원하지 않는 경우, 검사에서 빠질 수 있는 옵션 추가를 받아들인다.",
+      "speechRole": "조건부 옵션 추가 수용",
+      "target": "검사 동작",
+      "firstReading31": "conditions_missing",
+      "firstReading35": "preserved"
+    },
+    {
+      "id": "current",
+      "sourceQuote": "As for the recommended config, it predates me and I don't suggest people use it. The thing I recommend people do is use this plugin via the airbnb config.",
+      "manualExpectedMeaning": "recommended 설정은 작성자가 참여하기 전부터 있었으며 작성자는 그 설정 사용을 권하지 않는다. 대신 airbnb 설정을 통해 플러그인을 쓰도록 권한다.",
+      "speechRole": "현재 설정에 대한 권고",
+      "target": "설정 선택",
+      "firstReading31": "provenance_missing",
+      "firstReading35": "missing"
+    },
+    {
+      "id": "future",
+      "sourceQuote": "If I ever do a semver major, the recommended config is going to either be removed entirely, or, just match the airbnb config's react config.",
+      "manualExpectedMeaning": "작성자가 향후 semver major 변경을 한다면, recommended 설정을 전부 제거하거나 airbnb의 React 설정과 일치시킬 계획이다. 둘 중 어느 쪽인지는 이 발언에서 정하지 않았다.",
+      "speechRole": "조건부 향후 계획과 대안",
+      "target": "설정 변경",
+      "firstReading31": "missing",
+      "firstReading35": "major_condition_missing"
+    }
+  ],
+  "savedFirstReadings": {
+    "31": {
+      "target": "react/prop-types 규칙 및 recommended 설정",
+      "position": "React 19 이상에서는 propTypes 체크를 자동 비활성화하고, 옵션 추가를 고려하겠다",
+      "reason": "해당 규칙이 propTypes 외에도 다른 기능을 검사하기 때문이다",
+      "qualification": "이미 권장하지 않는 recommended 설정보다는 airbnb 설정을 사용하는 것을 제안한다",
+      "ownQuoteRef": "all"
+    },
+    "35": {
+      "target": "react/prop-types rule과 recommended config",
+      "position": "propTypes 검사는 리액트 19+에서 자동으로 비활성화되어야 하며, 추천 설정은 향후 제거되거나 airbnb 설정과 일치하게 바뀔 수 있다.",
+      "reason": "해당 규칙이 propTypes 외에도 다른 검사를 수행하기 때문",
+      "qualification": "프로젝트가 propTypes를 지원하는 이전 리액트 버전을 사용하고 이득을 얻고 싶지 않은 경우 옵트아웃 옵션 추가 가능",
+      "ownQuoteRef": "all"
+    }
+  },
+  "findings": [
+    "Loss occurs before clustering too: B401 3.1 loses the opt-out conditions and future alternatives; 3.5 preserves different details but omits current recommendation and major-version prerequisite.",
+    "B469/B471 reuse the 3.1 reading. Source text remains available, but groupId-only assignments cannot repair missing detailed interpretation fields. A long group label is not a substitute.",
+    "Question comment-6 is a separate clustering failure; multiple-target support alone does not explain or fix its reassignment.",
+    "Original full quotes remain accessible, so this is interpretation/summary loss, not deletion of source data."
+  ],
+  "correctionToEarlierReviews": "A short group title need not contain every condition. Grade label for unsupported stance/scope/modality; grade detail preservation against commentInterpretations as well. comment-8 still fails because omitted conditions/alternatives are absent from the reused detailed reading, not merely because they are missing from its title.",
+  "existingResearch": "CommentPositionsResearch and PositionClusterResearch already support multiple interpreted targets and server-owned position restoration. B22/B59 documented condition-splitting and omission failures; do not present a duplicate schema as a new proven solution.",
+  "nextAction": "Use these five source-anchored requirements to review existing multi-position outputs first. If a new extraction candidate is justified, use a small complete dialogue exemplar and keep conditions inside their governing position. Evaluate the full first reading before clustering. No production switch yet.",
+  "limits": [
+    "Manual reference is not an independent annotation",
+    "Cannot infer actual React behavior from source-only reading",
+    "Not a proof that one-position-per-comment makes every detail impossible; it creates an inadequate grouping unit for genuinely distinct targets",
+    "Five review items are not five votes or five people"
+  ],
+  "productionChanges": false
+}

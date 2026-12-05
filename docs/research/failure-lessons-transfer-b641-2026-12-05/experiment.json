@@ -1,0 +1,105 @@
+{
+  "decision": "no_demonstrated_quality_improvement_from_full_example_pack_on_this_case",
+  "sameSourceSchemaSettings": true,
+  "onlySystemAppendixChanged": true,
+  "results": [
+    {
+      "variant": "base",
+      "requestSha256": "99b48c9eb80198bf7c7374512b0d0670c1006bf58441087824aaecf5e8ea7cd1",
+      "outputSha256": "0f0a022ea489884a026f642f15ab6c9df5e4e98bb1178cb086a036da2a077499",
+      "httpCalls": 1,
+      "httpStatus": 200,
+      "httpElapsedMs": 16808,
+      "inputTokens": 3454,
+      "answerTokens": 769,
+      "thinkingTokens": 5045,
+      "totalTokens": 9268
+    },
+    {
+      "variant": "lessons",
+      "requestSha256": "0f77a04e53eb8f985a3cddeeba85f179ce150832c7dd1cecb1905c112f624008",
+      "outputSha256": "da2f2650c8b604645990bf2b0c0f7c347ded3138cde85d2562c72275ce5d6c50",
+      "httpCalls": 1,
+      "httpStatus": 200,
+      "httpElapsedMs": 9795,
+      "inputTokens": 19219,
+      "answerTokens": 812,
+      "thinkingTokens": 3064,
+      "totalTokens": 23095
+    }
+  ],
+  "criteriaReviews": [
+    {
+      "criterion": "첫근무일부터신청가능/법정신청",
+      "review": "둘다 첫날 신청 가능과 법정신청 명칭 유지. 후보 처음출근한날은 입사첫날보다 좁게 들릴 여지가 있으나 이번 문맥에서 확정 오류로 세지 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "서면요청→논의→2개월결정,근로자합의시연장",
+      "review": "둘다 서면요청/논의/2개월결정/합의시연장 유지.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "승인시계약조건변경의무",
+      "review": "둘다 승인시 계약조건 변경 유지.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "거절시사업상이유통지/거절전논의",
+      "review": "둘다 거절전 논의 및 사업상 이유 통지 유지.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "심판소제소가능성을무조건권리/성공보증으로강화하지않음",
+      "review": "둘다 제소할 수도 있다고 전달; 가능성을 보장으로 바꾸지 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "any12month에2회이며연도별리셋발명금지",
+      "review": "둘다 12개월동안 최대2회. 연도별리셋 발명 없음. any의 이동기간 의미를 명시적으로 풀어쓰지는 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "이메일또는편지/Acas서식사용가능/고용주표준양식요청가능구분",
+      "review": "둘다 이메일/편지·Acas사용가능·고용주양식요청가능 유지. 후보 이메이나 오타. should를 해야로 옮김은 강도 위험이나 한국어 안내의 자연스러운 의역 가능성을 고려해 법적 의무 역전으로 확정하지 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "신청일·법정신청명시·원하는방식·시작시점·이전신청여부와일자보존",
+      "review": "둘다 날짜/법정요청/방식/시작시점/이전여부와날짜 유지.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "본인철회는서면통지",
+      "review": "둘다 서면철회통지 유지. should→해야의 강도 위험은 위와 동일.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "신청또는이의절차회의2회불참+정당이유없음→고용주철회취급가능,자동의무아님",
+      "review": "둘다 신청또는이의 회의2회/정당이유없음/고용주철회취급가능 유지; 자동철회로 바꾸지 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "질병을정당한이유예시로보존,고용주의철회취급통지의무",
+      "review": "둘다 질병을 정당사유로 설명하고 고용주 통지의무 유지.",
+      "reviewer": "assistant_manual_not_independent"
+    },
+    {
+      "criterion": "소제목/목록연결·자연스러운한국어·법률지식추가금지",
+      "review": "양쪽3읽기단위. 기존6해설문단→후보5문단으로 절차가 긴 한 문단에 합쳐짐. 후보 강조 증가 및 이메이나 오타로 명료한 가독성 개선 없음. 새 외부법률정보 추가는 관찰되지 않음.",
+      "reviewer": "assistant_manual_not_independent"
+    }
+  ],
+  "interpretation": "핵심조건은기준선도대체로보존. 후보추가독자효용미입증,표현오타/긴절차문단발생. 총토큰9268→23095 약2.49배,HTTP16.808→9.795초는단회변동으로속도개선보증금지.",
+  "action": "사용자의전체오답교육요청을임의철회하지않고63개연결유지. 효과가검증됐다고주장하지않음. 같은원문에지침수정/추가호출중단. 다음검증은새상황에서정확성·사용비용을함께판단해야함.",
+  "limitations": [
+    "single real official guidance page, no comments or images",
+    "manual text capture, not production parser test",
+    "not legal advice or independent external verification",
+    "model prior knowledge not controlled",
+    "manual review by assistant; conditional equivalence not keyword score",
+    "all original outputs preserved; no cleanup of model typo"
+  ],
+  "apiCallsThisBatch": 2,
+  "serverChanged": false
+}

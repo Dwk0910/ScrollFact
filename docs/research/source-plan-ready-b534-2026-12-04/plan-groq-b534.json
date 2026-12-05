@@ -1,0 +1,17 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 1,
+  "allowedModels": [
+    "openai/gpt-oss-120b"
+  ],
+  "tasks": [
+    {
+      "label": "groq-b534-source-question-plan",
+      "model": "openai/gpt-oss-120b",
+      "contract": "qa-plan-refs",
+      "case": "r2-b534-case.json",
+      "request": "r2-b534-request.json",
+      "reasoningEffort": "medium"
+    }
+  ]
+}

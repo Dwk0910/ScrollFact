@@ -1,0 +1,16 @@
+{
+  "maxHttpCalls": 1,
+  "model": "openai/gpt-oss-120b",
+  "effort": "medium",
+  "maxCompletion": 3000,
+  "originalsProvided": false,
+  "expectedAnswersProvided": false,
+  "inputFile": "r2-b527-case.json",
+  "prompt": "unchanged B458 candidate-only probe",
+  "limits": [
+    "Manual questions chosen from observed failures; not automatic discovery.",
+    "Two unrelated positive controls replace matching full versions to avoid giving missing answers in companion texts.",
+    "All four candidates visible in one request; per-question scope specified, not physical isolation.",
+    "B526 vs B527 differ in task and input; not a causal isolation of source removal alone."
+  ]
+}

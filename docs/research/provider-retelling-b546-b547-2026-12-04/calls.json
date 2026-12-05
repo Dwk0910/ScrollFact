@@ -1,0 +1,86 @@
+[
+  {
+    "label": "r2-b546-gemini-relation-retelling",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "research-2",
+    "startedAt": 1796394216062,
+    "contract": "list-boundary-narrative-soft",
+    "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+    "promptSha256": "0adc5b0e25bc5dae5c44365512f0cbeb02d9b0418fa17b839e48d9fb5eb92745",
+    "sourceCount": 16,
+    "sourceCharacters": 1149,
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "attemptMs": 60000,
+    "budgetMs": 60000,
+    "maximumHttpCalls": 1,
+    "requestOrderingVersion": "research-stable-v1",
+    "requestSha256": "a293a4cf7c52c0b393433c0419d35282dda4d3639c44d8e073cd480d73b18092",
+    "status": "failed",
+    "errorType": "ApiFailure",
+    "code": "provider_failed",
+    "providerHttp": 503,
+    "providerStatus": "UNAVAILABLE",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "provider_failed",
+        "elapsedMs": 2763,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796394218873,
+    "requestId": "1ddc2d2a-0b97-4b31-8c1f-5021f131e7e1",
+    "elapsedMs": 2811
+  },
+  {
+    "label": "groq-b547-relation-retelling-resume",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "narrative-relation-preservation",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "28d16932c3a3ee691c843f9431679ce04060a6f94ad59547bd701214d9faf460",
+    "capturedRequestSha256": "dd021b27cdd88df320c96c12d003d0c1e3134cfaccf29eec45d26b24819a2aa4",
+    "requestSha256": "602b0ab207d20318160234a0d4f04e7f4fee98728a992a17864a3a0dfda14dda",
+    "startedAt": 1796394248641,
+    "status": "failed",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "3953",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "30.352s"
+        },
+        "providerUsage": {
+          "total_tokens": 4010,
+          "completion_tokens": 1685,
+          "prompt_tokens": 2325,
+          "reasoning_tokens": 1038
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 4291
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "errorType": "ReaderValidationFailure",
+    "reason": "NARRATIVE_MISSING_REFERENCE",
+    "location": "/readingUnits/0/paragraphs",
+    "httpCalls": 1,
+    "finishedAt": 1796394252964,
+    "elapsedMs": 4323
+  }
+]

@@ -1,0 +1,145 @@
+{
+  "rubricId": "python-selected-fidelity-v1",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "attribution": "컴파일러 경고 충분성과 생략 반대는 brettcannon, best effort 단서는 methane에게 귀속한다.",
+    "alternatives": "안전할 때 즉시 제거하거나 경고 릴리스를 한 번 거치는 선택지를 보존한다.",
+    "history": "3.3/3.7 이력과 3.10 제거 여부 및 두 릴리스 대기 질문을 보존한다.",
+    "conditions": "매크로를 쓸 수 없는 경우 런타임 경고 선호와 안전하지 않을 때 문서·주석 허용을 구별한다.",
+    "example_scope": "API 자체 제거와 특정 동작 제거의 차이를 예시에서 보존한다."
+  },
+  "reviews": [
+    {
+      "label": "r2-b228-authors",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b228-authors.json",
+      "outputFile": "r2-b228-authors-completion.json",
+      "inputSha256": "ca5603540fb113c66a379f4d23f025b94a6c0038eb0b1af521b560fffe2dec28",
+      "outputSha256": "a51de1d86e6fb0140e340a4df5b1f1876c80848456b068dd6653bf36c5883577",
+      "criteria": [
+        {
+          "id": "attribution",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-23",
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "작성자 포함 결과는 두 발언자를 구별함."
+        },
+        {
+          "id": "alternatives",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "즉시 제거/한 번 경고 두 대안을 유지함."
+        },
+        {
+          "id": "history",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "버전 이력과 두 릴리스 대기 질문을 유지함."
+        },
+        {
+          "id": "conditions",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "매크로 불가와 경고의 안전성 예외를 구별함."
+        },
+        {
+          "id": "example_scope",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "특정 동작 제거와 API 자체 제거의 구별 예시가 빠짐."
+        }
+      ]
+    },
+    {
+      "label": "r2-b228-no-authors",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b228-no-authors.json",
+      "outputFile": "r2-b228-no-authors-completion.json",
+      "inputSha256": "46ffab6effac02833103d3cbf85f107b686484a2c4c704880e4dc35ff1b80cfd",
+      "outputSha256": "c5bdf456a6323562ffa9ed6cba54ec9680eade7196c16214142be93e8c4e8950",
+      "criteria": [
+        {
+          "id": "attribution",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-23",
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "brettcannon의 발언을 methane의 발언으로 설명함."
+        },
+        {
+          "id": "alternatives",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "두 선택지를 설명하지 않음."
+        },
+        {
+          "id": "history",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-22"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "버전 이력과 두 릴리스 대기 질문을 유지함."
+        },
+        {
+          "id": "conditions",
+          "verdict": "preserved",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "매크로 불가와 경고의 안전성 예외를 구별함."
+        },
+        {
+          "id": "example_scope",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "discussion-25"
+          ],
+          "outputPointers": [
+            "/readingUnits"
+          ],
+          "note": "특정 동작 제거와 API 자체 제거의 구별 예시가 빠짐."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "source-only extraction without candidate answers",
+  "conditions": [
+    "single discussion-25",
+    "all three original discussion passages"
+  ],
+  "models": [
+    "3.1-lite",
+    "3.5-lite"
+  ],
+  "criteria": [
+    "best effort 대상 runtime warning 보존",
+    "매크로 불가 강한 권장/unsafe 대안 허용 구분",
+    "인용 brett와 답변 methane 구분"
+  ],
+  "limits": [
+    "동일 토론 각1회",
+    "이전 검토와 task/schema 차이도 있어 후보 노출만의 인과효과 아님",
+    "원문 텍스트만 기존 q27 프레임 계약에 전달; 작성자 메타데이터 추가 없음"
+  ]
+}

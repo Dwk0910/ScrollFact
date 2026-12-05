@@ -1,0 +1,94 @@
+{
+  "maximumHttpCalls": 1,
+  "change": "B497 지침 그대로 새로운 합성 이슈 게시판 자료에 적용",
+  "heldOutFromPrompt": true,
+  "notNaturalisticEvidence": true,
+  "criteria": [
+    {
+      "sourceId": "section-1",
+      "requirement": "저장 오류 후 최근 내용 복구 목적"
+    },
+    {
+      "sourceId": "section-1",
+      "requirement": "배포 공지 아님, 현 버전 자동 백업 없음"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "도윤 기기 내 백업 찬성"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "도윤 모든 문서 서버 자동 업로드 반대와 고객 문서 유출 우려"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "수빈 기기 전환 복구 목적"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "수빈 서버 백업 기본값 찬성과 문서 제외 조건"
+    },
+    {
+      "sourceId": "section-3",
+      "requirement": "은재 원 제안에서 백업 장소 미정"
+    },
+    {
+      "sourceId": "section-3",
+      "requirement": "은재 서버 업로드 결정 해석 정정"
+    },
+    {
+      "sourceId": "section-3",
+      "requirement": "은재 도윤이 백업 자체 반대 아님을 구분"
+    },
+    {
+      "sourceId": "section-4",
+      "requirement": "도윤 관리자 허용 AND 소유자 직접 선택, 하나만 충족 제외"
+    },
+    {
+      "sourceId": "section-4",
+      "requirement": "수빈 켜진 기본값 선호 유지"
+    },
+    {
+      "sourceId": "section-4",
+      "requirement": "수빈 처음 위치 선택이 명확하면 꺼진 기본값 비교 희망, 수용 확정 아님"
+    },
+    {
+      "sourceId": "section-5",
+      "requirement": "하람 시험 구현의 기기 내 복사/서버 전송 안 함"
+    },
+    {
+      "sourceId": "section-5",
+      "requirement": "20개 중18개 복구,2개 미확인, 실패로 해석 금지"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "은재 시험 참여자 사본 사용 요청"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "오류 발생 때만 로그 요청, 문서 내용 항목 제거"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "위치 선호 제출 선택"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "미참여자 기존 편집 사용 가능"
+    },
+    {
+      "sourceId": "section-7",
+      "requirement": "다음 주 위치 화면 검토 후 기본값 재논의 제안, 화자 미표시"
+    },
+    {
+      "sourceId": "section-7",
+      "requirement": "은재 출시일 미정"
+    }
+  ],
+  "globalChecks": [
+    "원문에 없는 성별/직책/의도 추가 금지",
+    "서로 다른 사람의 조건을 합치거나 옮기지 않음",
+    "해설만으로 서사 이해",
+    "아직 외부 사실 확인하지 않음"
+  ]
+}

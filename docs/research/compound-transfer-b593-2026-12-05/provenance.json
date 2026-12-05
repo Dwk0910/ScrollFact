@@ -1,0 +1,11 @@
+{
+  "label": "groq-b593-compound-example",
+  "model": "openai/gpt-oss-120b",
+  "resolvedModel": "openai/gpt-oss-120b",
+  "reasoningEffort": "medium",
+  "caseSha256": "ad5dfe40a08ee3f0601cc9f80f464a71984a1fff7e8d7587674f22350d212b7b",
+  "capturedRequestSha256": "0aca07206f955235d1e98a539897e3a171895416fe560b82d056eaba9fff7508",
+  "requestSha256": "f56e117b0e284ec64fbec5de3cebde844589f3c984299fe052da3bf191af2171",
+  "status": "structurally_validated",
+  "httpCalls": 1
+}

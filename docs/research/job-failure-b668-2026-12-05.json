@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-05",
+  "change": "Persistent optional JobView.failure with recovery action; legacy error preserved",
+  "backend": {
+    "tests": 537,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 10
+  },
+  "bootJar": "passed",
+  "clientTests": 13,
+  "apiContract": "15routes/6result examples/failed JobView/strict types pass",
+  "aiCalls": 0,
+  "runtimeUpdated": false,
+  "migration": "Nullable TEXT failure_json added through existing Hibernate update; production database upgrade not yet exercised",
+  "tests": [
+    "Typed provider 429 stays distinct from backend 502",
+    "Provider 400/401/402/403/404 settings guidance",
+    "Transient 429/503/504 retry-later guidance",
+    "Legacy error-only rows readable",
+    "Restart marks interrupted job with server_restarted",
+    "Completed failed job keeps structured metadata through recovery",
+    "Client preserves metadata without retries",
+    "Provider response free text excluded"
+  ],
+  "limitations": [
+    "errorId remains in human-readable error; not a new separate field",
+    "Actions are suggestions, not success guarantees",
+    "No frontend visual changes",
+    "Live server remains B663 until controlled upgrade"
+  ]
+}

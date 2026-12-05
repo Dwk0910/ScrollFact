@@ -1,0 +1,17 @@
+{
+  "apiCallLimit": 1,
+  "sourceDraftAndHints": "B492 unchanged",
+  "changes": "span replacement output and instruction; restrictEditsToReviewHints enabled",
+  "criteria": [
+    "remaining mission scope",
+    "possibility",
+    "Fahrenheit units",
+    "design/expected distinction",
+    "attribution/title",
+    "steel comparison retained",
+    "no unrequested edits"
+  ],
+  "notIndependentHoldout": true,
+  "manualCorrectedAnswerSent": false,
+  "notSingleVariableComparison": true
+}

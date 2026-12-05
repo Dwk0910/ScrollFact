@@ -1,0 +1,72 @@
+{
+  "scope": "Minimal negation contrasts + reused full discussion. No operational adoption.",
+  "expected": {
+    "comment-1": "opposes undisclosed/unspecified modality of disclosure, not opposes prohibition",
+    "comment-2": "opposes forbidden disclosure",
+    "comment-3": "not_asserting required disclosure",
+    "comment-4": "opposes required disclosure",
+    "comment-5": "if safe -> permitted immediate removal OR one-inspection-period warning; no both-required or lost choice"
+  },
+  "actualChecks": [
+    "No opposes(forbidden skipping) for author opposed to skipping.",
+    "Safe immediate removal and one-release warning both retained.",
+    "Original question timing and quote attribution retained."
+  ],
+  "limits": "Different free projects for baseline/candidate minimal; single generation; manual diagnostics not broad quality estimate.",
+  "results": {
+    "baselineMinimal": "Attitude distinctions retained, but action includes prohibition/obligation already encoded by modality, producing nested duplicate semantics. Both safe alternatives retained.",
+    "candidateMinimal": "Five prescribed contrasts retained, actions do not duplicate forbidden/required modality; both safe alternatives retained. One sample, different project; not causal or generality evidence.",
+    "fullDiscussion": {
+      "preserved": [
+        "Correct source ownership for displayed statements; quoted speakers not reassigned to current author.",
+        "Immediate removal and one-release warning alternatives restored.",
+        "Macro-unavailable prerequisite and unsafe-documentation allowance retained."
+      ],
+      "failures": [
+        {
+          "sourceId": "comment-23",
+          "outputIndex": 5,
+          "kind": "polarity_inversion",
+          "detail": "opposes(forbidden(skip runtime warning)) reverses opposition to skipping. Do not transform this into operational guidance."
+        },
+        {
+          "sourceId": "comment-22",
+          "outputIndex": 3,
+          "kind": "lost_shared_condition",
+          "detail": "One-release warning alternative has no safety condition; prior alternative alone retains it."
+        },
+        {
+          "sourceId": "comment-22",
+          "kind": "missing_question_and_history",
+          "detail": "Python 3.3 document / 3.7 compiler history and 3.10 versus two-more-releases question absent. Inventory cannot replace complete explanation."
+        },
+        {
+          "sourceId": "comment-23",
+          "outputIndex": 4,
+          "kind": "weakened_sufficiency",
+          "detail": "Compiler warning enough becomes merely permitted use; explicit agreement if compiler warning raised absent."
+        },
+        {
+          "sourceId": "comment-25",
+          "kind": "lost_reasons",
+          "detail": "Arbitrary-code warning execution, compatibility and multithreaded segfault reasons absent. Cannot support why opinion differs."
+        },
+        {
+          "sourceId": "comment-25",
+          "outputIndex": 6,
+          "kind": "weakened_assertion",
+          "detail": "Explicit not a strict requirement is reduced to not_asserting(required); failure to assert obligation is weaker than denying strict requirement."
+        }
+      ]
+    }
+  },
+  "decision": "Do not promote. Statement schema validates IDs/quotes but neither explanation completeness nor polarity. Stop treating this inventory as a substitute for original-content explanation/opinion reasons. Next evaluation must compare complete source-only explanation with same explanation using this intermediate candidate; score all source obligations and candidate-induced distortions, not enum matches. No automatic repair of ambiguous polarity.",
+  "execution": {
+    "tasks": 3,
+    "httpCalls": 4,
+    "structurallyValidated": 3,
+    "semanticFullDiscussionPass": false,
+    "newCallsThisReview": 0,
+    "productionChanged": false
+  }
+}

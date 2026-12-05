@@ -1,0 +1,95 @@
+{
+  "experiment": "B422",
+  "design": "기존B324 NarrativeHintReviewResearch 재사용. B419동일초안/수동진단6개에 처리상태·초안인용 요구를 추가. 무료3.1HIGH 한 번. 자동오류탐지실험아님.",
+  "priorEvidence": "B324에서도포괄어를보존이라오판했음;이번에는화자·조건·인과문제에서검토영수증한계를재확인.",
+  "findings": [
+    {
+      "gap": "q1",
+      "model": "repaired",
+      "manual": "경험과React15+AND비TS제안복원"
+    },
+    {
+      "gap": "q2",
+      "model": "repaired",
+      "manual": "실패:올바른Jimbolino질문추가후기존zettca에게같은질문귀속한문장도유지. 추가가교정을대체함."
+    },
+    {
+      "gap": "q3",
+      "model": "repaired",
+      "manual": "구현예정에서19+항상비활성화되어야한다는입장으로수정"
+    },
+    {
+      "gap": "q4",
+      "model": "repaired",
+      "manual": "이전버전propTypes지원및이점원치않음조건복원"
+    },
+    {
+      "gap": "q5",
+      "model": "repaired",
+      "manual": "일부복원이나새오류:현재설정비추천을명시하면서존재해왔기에라는근거없는인과추가"
+    },
+    {
+      "gap": "q6",
+      "model": "repaired",
+      "manual": "주버전업데이트가정과두대안복원"
+    }
+  ],
+  "decision": "구조통과/모든repaired라벨로의미수정완료판정금지. 운영자동승인·재시도트리거로미채택. 다음검토는추가된올바른문장뿐아니라기존잘못된주장잔존·신규모순까지확인해야함.",
+  "limits": [
+    "작업AI수동원문대조,독립사용자평가아님",
+    "선정된실제오류1건·단회",
+    "범용모델순위/정확도아님",
+    "계정/503/UI/서버운영변경없음"
+  ],
+  "tasks": [
+    {
+      "label": "r2-b422-receipts",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "narrative-edits",
+      "caseSha256": "c166167479490aaac1a7ccf3d058bc84468c255f273001746c0c885ded9bc173",
+      "promptSha256": "3cbde472d8a6a9171c7706a02bbdc304156c220eea5d57f18500216b5c43a1dc",
+      "requestSha256": "2d4ecb962cac1590a2ba9d77746c53df567e361f7a533bb0d915c785ba9ea405",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359213853",
+      "finishedAt": "1796359235834",
+      "elapsedMs": "21981",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "9",
+      "sourceCharacters": "3582",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b422-receipts",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "21464",
+      "inputTokens": "5254",
+      "outputTokens": "1387",
+      "thinkingTokens": "6489",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "preservation": {
+    "unit1Exact": true,
+    "unit2Paragraph2Exact": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "batch": "B251",
+  "attempts": [
+    {
+      "label": "r2-b251-missing",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "22559",
+      "inputTokens": "3779",
+      "outputTokens": "560",
+      "thinkingTokens": "5442",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b251-restored",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "15164",
+      "inputTokens": "3747",
+      "outputTokens": "236",
+      "thinkingTokens": "3748",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "changes": {
+    "missing": [
+      [
+        "reading-unit-1",
+        0
+      ]
+    ],
+    "restored": []
+  },
+  "observations": [
+    "누락본은2일을missing으로탐지하고한구절교체에성공했으나기존올해를삭제했다. 2일이라는집계발표일만으로올해들어그날까지의누적기간을보존했다고볼수없음.",
+    "복원대조본은edits없고모든문단/제목/참조불변.",
+    "반올림80조/정확금액및뒤단위기간의이미보존된정보를중복삽입하지않음. 다만대조본covered_elsewhere가동일단위인경우도있어분류명정확성한계.",
+    "누락본도나머지6문단/모든제목/원문참조불변. 추정단정화는수치검토범위밖으로남음."
+  ],
+  "decision": "자동수정운영미채택. 누락탐지성공과수정내용완전성실패를분리.",
+  "next": "새AI호출전수정전후시간표현손실을연구보고서에서노출. 기존GeminiTemporalContract를재사용하되정상동의표현도있으므로차이만으로의미오류판정/자동원복하지않음.",
+  "r2CumulativeTasks": 622,
+  "r2CumulativeHttpCalls": 715
+}

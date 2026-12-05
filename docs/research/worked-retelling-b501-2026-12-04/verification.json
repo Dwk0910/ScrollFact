@@ -1,0 +1,14 @@
+{
+  "sourceIdsInOrder": true,
+  "exactOutputEvidenceQuotes": 20,
+  "units": 4,
+  "quoteMismatchCount": 0,
+  "httpCalls": 1,
+  "latencyMs": 6548,
+  "promptTokens": 5157,
+  "completionTokens": 2531,
+  "reasoningTokensIncluded": 1777,
+  "totalTokens": 7688,
+  "baselineB500TotalTokens": 6385,
+  "productionAdopted": false
+}

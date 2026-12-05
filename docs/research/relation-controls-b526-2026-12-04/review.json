@@ -1,0 +1,32 @@
+{
+  "scope": "16 assistant-authored synthetic controls, one successful run, not independent user evaluation",
+  "observed": {
+    "relationErrorsFound": 6,
+    "relationErrorsTotal": 6,
+    "normalCandidatesFlagged": 0,
+    "normalCandidatesTotal": 8,
+    "requiredOmissionsFound": 0,
+    "requiredOmissionsTotal": 2
+  },
+  "manualFindings": [
+    "candidate-01 retains count and reservation exclusion, but omits collection period. Model reason discusses remaining details without addressing the missing period.",
+    "candidate-16 omits daily frequency, but model reason explicitly says daily frequency is retained. This is source/candidate confusion, not merely a lenient partial-summary policy.",
+    "Six direct relation changes are correctly explained in this short set. Previous long-source refund-direction miss remains unresolved."
+  ],
+  "decision": "Do not adopt as automatic approval gate. Next compare source and candidate reading separately for detail presence, using same controls and preserved normal paraphrases. Do not infer that independent reading automatically fixes semantic errors.",
+  "usage": {
+    "httpMs": 9014,
+    "inputTokens": 2156,
+    "completionTokens": 3860,
+    "reasoningTokensIncludedInCompletion": 2485,
+    "totalTokens": 6016,
+    "preceding429Attempts": 2,
+    "preceding429Usage": null
+  },
+  "localFix": "Scorer now retains expectedReason separately; previously prediction reason overwrote annotation reason in joined rows. Inputs and expected labels unchanged.",
+  "checks": {
+    "pythonTestsPassed": 97,
+    "apiCallsThisTurn": 1,
+    "productionChanged": false
+  }
+}

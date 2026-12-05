@@ -1,0 +1,16 @@
+{
+  "qualityEvaluable": false,
+  "responseAvailable": false,
+  "http": 413,
+  "providerCode": "rate_limit_exceeded",
+  "kind": "TPM",
+  "reportedRequested": 9634,
+  "reportedLimit": 8000,
+  "reportedRetryAfterSeconds": 13,
+  "usage": null,
+  "latencyMs": 399,
+  "conclusion": "제공자 한도 거절. 의미 품질 평가 불가. 요청량은 제공자 보고값이며 실제 소비 토큰으로 합산하지 않음.",
+  "limitations": "지침 문자 수 감소만으로 제공자 토큰 계산을 설명할 수 없음. 출력 예산·최근 호출 상태 등 원인은 이번 증거로 특정하지 않음.",
+  "next": "한도 오류를 품질 실패로 세지 않는다. 다음 재시험 전 실제 wire 요청의 출력 예산과 제공자 한도 처리 코드를 확인한다. 원문 일부 삭제나 해설 길이 강제 축소로 우회하지 않는다.",
+  "productionAdopted": false
+}

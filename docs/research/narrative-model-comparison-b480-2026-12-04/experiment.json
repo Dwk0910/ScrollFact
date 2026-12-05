@@ -1,0 +1,66 @@
+{
+  "experiment": "B480",
+  "status": "completed_partial_improvement",
+  "baseline": "B474",
+  "maximumHttpCalls": 1,
+  "intendedDifference": "gemini-3.1-flash-lite to gemini-3.5-flash-lite; unchanged prompt/case/fixed ranges/HIGH/output limit",
+  "criteriaSource": "B474 manual review and B475 per-source requirements; not supplied to model",
+  "limits": [
+    "One historical sample versus one new model sample",
+    "HIGH does not imply identical computation across models",
+    "Fixed grouping supplied; not an automatic grouping test",
+    "No model ranking or release readiness inferred from one article"
+  ],
+  "productionChanges": false,
+  "apiCalls": 1,
+  "requestBytesEqual": true,
+  "usage": {
+    "promptTokenCount": 4807,
+    "candidatesTokenCount": 868,
+    "totalTokenCount": 10432,
+    "cachedContentTokenCount": 3117,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4807
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3117
+      }
+    ],
+    "thoughtsTokenCount": 4757,
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 14098,
+      "inputTokens": 4807,
+      "outputTokens": 868,
+      "thinkingTokens": 4757
+    }
+  ],
+  "elapsedMs": 14618,
+  "comparison": {
+    "baselineTotalTokens": 8286,
+    "candidateTotalTokens": 10432,
+    "increasePercent": 25.9,
+    "baselineHttpMs": 11215,
+    "candidateHttpMs": 14098,
+    "cacheNote": "Cached content 3117 is a subset of input4807, not additional tokens; no billing inference."
+  },
+  "findings": [
+    "Ordinary-corporation share transfers and M&A stock transactions retained",
+    "Annual maximum basis, net selling, next-day relation, direct acquisition and can-buy wording retained",
+    "Opening still states index support as fact and adds emphatic 든든하게",
+    "Unit3 changes volatility stabilization into index defense; buyback-growth causal explanation compressed and unclear",
+    "This-year residual-funds qualifier absent in unit5; units2/6 bold proper names contrary to restrained formatting guidance"
+  ],
+  "decision": "Preserve promising comparison, not production adoption. Next compare unchanged candidate on a different real-source genre before deciding model preference; do not keep tuning this one article."
+}

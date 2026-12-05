@@ -1,0 +1,96 @@
+{
+  "experiment": "B239",
+  "reviewerType": "assistant_manual",
+  "tasks": [
+    {
+      "label": "r2-b239-targets",
+      "status": "position_targets_validated",
+      "code": "",
+      "httpCalls": "1",
+      "elapsedMs": "25794",
+      "caseSha256": "dde28d14f6570ea07271f9c21852541f39e471bd4ebbd4e87b839f439c1cb919"
+    },
+    {
+      "label": "r2-b239-fixed",
+      "status": "failed",
+      "code": "provider_failed",
+      "httpCalls": "2",
+      "elapsedMs": "7691",
+      "caseSha256": "9397fb8a4abd049ece5595a82921332d4a79f0c17c11405f9ba0ed1c8f6ebeec"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b239-targets",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "25028",
+      "inputTokens": "1477",
+      "outputTokens": "102",
+      "thinkingTokens": "2340",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b239-fixed",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "503",
+      "elapsedMs": "1379",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "HTTP_503"
+    },
+    {
+      "label": "r2-b239-fixed",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "2",
+      "http": "503",
+      "elapsedMs": "5169",
+      "inputTokens": "",
+      "outputTokens": "",
+      "thinkingTokens": "",
+      "classification": "provider_failed"
+    }
+  ],
+  "targetPlan": [
+    {
+      "id": "target-1",
+      "label": "함수형 컴포넌트의 defaultProps 금지 기능에 대한 패키지 범위 및 대안 솔루션 활용",
+      "positionIds": [
+        "comment-1-p1",
+        "comment-1-p2"
+      ]
+    },
+    {
+      "id": "target-2",
+      "label": "React 19 환경에서의 prop-types 규칙 동작 변경",
+      "positionIds": [
+        "comment-2-p1"
+      ]
+    },
+    {
+      "id": "target-3",
+      "label": "React 19 환경에서의 require-default-props 규칙 동작 변경",
+      "positionIds": [
+        "comment-2-p2"
+      ]
+    }
+  ],
+  "findings": [
+    "기존B115대상정리로4대상에서3대상이되었고같은댓글의외부대안수용과통합선호가함께비교가능해졌다.",
+    "두규칙제안은독립동작을가져별도대상유지.4입장필드와조건/참조모두동일함을프로그램으로확인.",
+    "후속고정대상관점묶기는제공자실패로결과없음. targetPlan은관점분류완료가아니며최종게이지로쓸수없음."
+  ],
+  "decision": "대상정리의구체적개선만확인. 최종묶기품질/운영승격은미검증.",
+  "next": "미완료고정대상묶기를후속검증하되,같은작성자의병존관점·집계중복·제안양태보존을우선확인한다.",
+  "limitations": [
+    "단일실자료2댓글의저장된해석재사용",
+    "첫읽기의전제표현문제는미해결",
+    "API실패를의미품질실패로계산하지않음"
+  ]
+}

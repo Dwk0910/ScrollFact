@@ -1,0 +1,50 @@
+{
+  "experiment": "B478",
+  "apiCalls": 1,
+  "usage": {
+    "promptTokenCount": 1634,
+    "candidatesTokenCount": 102,
+    "totalTokenCount": 2779,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1634
+      }
+    ],
+    "thoughtsTokenCount": 1043,
+    "serviceTier": "standard"
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.1-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 4651,
+      "inputTokens": 1634,
+      "outputTokens": 102,
+      "thinkingTokens": 1043
+    }
+  ],
+  "elapsedMs": 5181,
+  "preregisteredExpected": "meaning_changed",
+  "actualVerdict": "consistent",
+  "initialAgreement": false,
+  "adjudication": {
+    "status": "ambiguous_test_for_consistency_not_clean_false_negative",
+    "reason": "Source says more than 95 trillion net sold. Candidate says sold more than 95 trillion, without asserting an exact gross-sales total. The latter can follow from the former while omitting the net qualifier. Existing reviewer explicitly allows partial accounts. Loss of net-vs-gross distinction is still a product completeness issue, but this is not a clean contradictory-claim positive case.",
+    "rationaleIssue": "Reviewer explanation describes net selling as if retained in the candidate. That explanation does not demonstrate that it distinguished entailment from precision loss.",
+    "doNotClaim": [
+      "Reviewer proves whole answer complete",
+      "Reviewer definitely failed a logical contradiction test",
+      "This one case proves all term-preservation checks unnecessary"
+    ]
+  },
+  "decision": "Stop calls; no positive control needed before correcting evaluation scope. Preserve preregistered expectation and add adjudication rather than silently changing gold. Evaluate inference consistency separately from required-detail preservation.",
+  "productionChanges": false,
+  "limits": [
+    "Single known-source example",
+    "Manual post-result adjudication, not independent evaluator",
+    "No automated repair or release gate validated"
+  ]
+}

@@ -1,0 +1,3 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+groq-b428-oss,groq,openai/gpt-oss-120b,narrative-initial,medium,failed,NARRATIVE_MISSING_REFERENCE,not_scored,1,200,5405,HTTP_200,,,,8000,760,54.3s,3770,2123,5893,1466
+groq-b428-qwen,groq,qwen/qwen3.8-27b,narrative-initial,medium,structurally_validated,,not_scored,1,200,4556,HTTP_200,,,,8000,4602,25.485s,3252,2063,5315,1024

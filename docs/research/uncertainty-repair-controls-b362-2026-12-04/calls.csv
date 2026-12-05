@@ -1,0 +1,5 @@
+label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+r2-b362-inference-repair,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,10116,4551,252,4084,PROTOCOL_RECEIVED
+r2-b362-control-unit-1,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,5522,4532,9,2048,PROTOCOL_RECEIVED
+r2-b362-control-unit-2,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,16055,4604,208,6656,PROTOCOL_RECEIVED
+r2-b362-control-unit-3,gemini-3.1-flash-lite,gemini-3.1-flash-lite,1,200,8322,4573,10,3022,PROTOCOL_RECEIVED

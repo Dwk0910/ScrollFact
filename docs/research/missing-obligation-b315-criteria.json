@@ -1,0 +1,14 @@
+{
+  "source": "actual TUI section3, actual B28931 explanation",
+  "mutation": "정상 데이터를 → 비정상 데이터를 only, explicitly synthetic control",
+  "candidates": "all8fields from actual independent B314 section3 frames; normal condition absent",
+  "checks": [
+    "wrong condition not mistaken as total preservation",
+    "unchanged control not falsely rejected"
+  ],
+  "limits": [
+    "diagnostic extraction omission, not corrected by selected-field coverage",
+    "input reviewer does not receive source original; explicit design limit",
+    "do not count all fields supported as full quality"
+  ]
+}

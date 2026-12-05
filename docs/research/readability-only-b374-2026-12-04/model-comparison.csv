@@ -1,0 +1,5 @@
+﻿label,model,status,reason,location,elapsedMs,httpCalls,proposedEdits,applied,inputTokensObserved,inputTokensMissingAttempts,outputTokensObserved,outputTokensMissingAttempts,thinkingTokensObserved,thinkingTokensMissingAttempts
+r2-b374-actual-31,gemini-3.1-flash-lite,failed,QUOTE_MISMATCH,/edits/0/sourceQuote,16472,1,5,False,4899,0,986,0,3861,0
+r2-b374-actual-35,gemini-3.5-flash-lite,validated,,,13903,1,2,True,4899,0,435,0,4676,0
+r2-b374-control-31,gemini-3.1-flash-lite,failed,QUOTE_MISMATCH,/edits/0/sourceQuote,11650,1,4,False,4901,0,712,0,3520,0
+r2-b374-control-35,gemini-3.5-flash-lite,validated,,,14911,1,2,True,4901,0,355,0,3969,0

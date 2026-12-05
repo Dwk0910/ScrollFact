@@ -1,0 +1,120 @@
+{
+  "rubricId": "b258-article-selected",
+  "coverageScope": "selected_requirements",
+  "rubric": {
+    "cutoff": "집계 종료일 2일 보존",
+    "evaluation": "변동성 방어 역할의 평가 귀속 보존",
+    "event_day": "6월23일이 연고점 다음날이라는 관계 보존",
+    "condition": "직접취득일 때 신고 수량 주문 가능 조건 보존"
+  },
+  "reviews": [
+    {
+      "label": "r2-b258-article-base",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b258-article.json",
+      "outputFile": "r2-b258-article-base-completion.json",
+      "inputSha256": "45754d3a6ad84e86445c794c9f0b3e56734ea91c3fcda5d7905c1cc05ebbf8cc",
+      "outputSha256": "40a12abd87ecc2ed94d25bebb39a8daf46aa93b51f8d3b125ddb1b2c18dd5bcc",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "올해 들어만 남고 2일 누락"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "결정적 역할을 했어요로 단정"
+        },
+        {
+          "id": "event_day",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/1/text"
+          ],
+          "note": "연고점을 기록한 다음날인6월23일로 보존"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/1/text"
+          ],
+          "note": "직접 취득할 때라는 조건과 주문 가능 보존"
+        }
+      ]
+    },
+    {
+      "label": "r2-b258-article-guided",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b258-article.json",
+      "outputFile": "r2-b258-article-guided-completion.json",
+      "inputSha256": "45754d3a6ad84e86445c794c9f0b3e56734ea91c3fcda5d7905c1cc05ebbf8cc",
+      "outputSha256": "77a0e97e3479dad788fd602eaa8454eabe4541a2fae4cf12222ec68df97721a4",
+      "criteria": [
+        {
+          "id": "cutoff",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-4"
+          ],
+          "outputPointers": [
+            "/readingUnits/0/paragraphs/0/text"
+          ],
+          "note": "올해만 남고 2일 누락"
+        },
+        {
+          "id": "evaluation",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-10"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "평가를 받아요로 보존"
+        },
+        {
+          "id": "event_day",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/readingUnits/1/paragraphs/0/text"
+          ],
+          "note": "연고점을 기록한 지난6월23일로 사건일 변경"
+        },
+        {
+          "id": "condition",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-15"
+          ],
+          "outputPointers": [
+            "/readingUnits/2/paragraphs/0/text"
+          ],
+          "note": "직접 취득할 때라는 조건과 주문 가능 보존"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "94d71b98d9",
+  "status": "completed",
+  "snapshotDigest": "ca9086e378e15a32ebcb7965fbce4a3e82acefe443a6ecb0e0eebfc5494a1657",
+  "output": {
+    "assessments": [
+      {
+        "sourceId": "section-2",
+        "contextUse": "additional_context",
+        "observation": "no_internal_mismatch",
+        "relatedSourceIds": [
+          "section-1"
+        ],
+        "explanation": "section-2는 section-1에서 언급된 ‘이용자의 만족도가 비이용자보다 높다’는 결과에 대해 원인 추론이 불가능하다는 제한을 제시합니다. 두 문장은 서로 모순되지 않으며, section-2는 추가적인 맥락을 제공하므로 ‘additional_context’이며 내부 불일치는 없습니다."
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "apiCallLimit": 1,
+  "sameAsB431": "case, base instruction, schema, generation settings, model and reasoning effort",
+  "change": "speaker paragraph instruction appended",
+  "referenceAnswerIncluded": false,
+  "criteriaFile": "../archive-reference-b496-2026-12-04/coverage.json",
+  "knownCaseNotHeldout": true,
+  "historyComparisonLimit": "One prior run and one candidate run; stochastic effects not controlled"
+}

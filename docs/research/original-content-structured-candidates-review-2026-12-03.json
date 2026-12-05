@@ -1,0 +1,62 @@
+{
+  "scope": "Optional explicit controlled region candidates and query label supplementation. Original source unchanged; no semantic assertions.",
+  "parameters": {
+    "topK": 8,
+    "adjacentRadius": 2,
+    "queryRadius": 0,
+    "explicitRegions": 29
+  },
+  "priorityChecks": [
+    {
+      "left": 93,
+      "right": 112,
+      "forward": false,
+      "either": true
+    },
+    {
+      "left": 93,
+      "right": 122,
+      "forward": false,
+      "either": false
+    },
+    {
+      "left": 93,
+      "right": 131,
+      "forward": false,
+      "either": false
+    },
+    {
+      "left": 112,
+      "right": 113,
+      "forward": true,
+      "either": true
+    },
+    {
+      "left": 112,
+      "right": 114,
+      "forward": true,
+      "either": true
+    },
+    {
+      "left": 112,
+      "right": 128,
+      "forward": false,
+      "either": true
+    }
+  ],
+  "directedCandidates": 2135,
+  "uniqueUnorderedCandidates": 1353,
+  "validation": {
+    "pythonTests": 8,
+    "failures": 0,
+    "newApiCalls": 0
+  },
+  "limits": [
+    "Region membership is UI structure, not proof of common condition scope.",
+    "Known priority6 pairs not exhaustive labels.",
+    "Large panels can create many structural candidates.",
+    "Other platforms and malformed HTML remain untested.",
+    "No production integration."
+  ],
+  "evaluationCaution": "Specific ID-pair misses must not be described as total loss of a condition: repeated general rules can yield alternative candidate pairs. See original-content-candidate-budget-review-2026-12-03.json. Candidate availability is still not semantic relation correctness."
+}

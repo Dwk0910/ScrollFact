@@ -1,0 +1,57 @@
+{
+  "experiment": "B446",
+  "task": {
+    "label": "groq-b446-causal",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "contract": "context-observations",
+    "reasoningEffort": "medium",
+    "semanticQuality": "not_scored",
+    "caseSha256": "6fdb60a9523c8a08102af56159526f1016b89603e4d9adba39ff1168509f8c14",
+    "capturedRequestSha256": "703d75556e8710c08a12cf1b63c5a22a15c499899fa351c7a6ab60b8c9bc631f",
+    "requestSha256": "1685f1357fabd137ceeb03275ba676d6eb7daa097155904e32252e8b9bcc3b4b",
+    "startedAt": 1796363232111,
+    "status": "structurally_validated",
+    "reasoningFormat": "provider_default",
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 200,
+        "rateHeaders": {
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "999",
+          "x-ratelimit-remaining-tokens": "6864",
+          "x-ratelimit-reset-requests": "1m26.4s",
+          "x-ratelimit-reset-tokens": "8.52s"
+        },
+        "providerUsage": {
+          "prompt_tokens": 800,
+          "total_tokens": 1647,
+          "completion_tokens": 847,
+          "reasoning_tokens": 724
+        },
+        "classification": "HTTP_200",
+        "elapsedMs": 2506
+      }
+    ],
+    "resolvedModel": "openai/gpt-oss-120b",
+    "httpCalls": 1,
+    "finishedAt": 1796363234634,
+    "elapsedMs": 2523
+  },
+  "manualFindings": [
+    "인과강화판정및대조근거적절",
+    "외부진위확인·악의추정없음",
+    "사용자문구에section-2/section-1내부ID노출",
+    "보고서체와증명됐다고주장중복표현으로가독성미완성"
+  ],
+  "decision": "운영미채택. 선별합성양성1건의미통과이며정상오탐·장문·플랫폼일반성미검증. 같은입력반복호출없음.",
+  "comparisonToB443": "기존Java경로의다른입력에서HTTP200. 같은요청쌍비교가아니므로Python403원인해결을주장하지않음.",
+  "usageNote": "completion847에reasoning724포함;total1647에추론토큰을다시더하지않음",
+  "next": "현재지침을유지한정상대조한건으로오경고여부를우선평가. 사용자문구수정은근거/판단과분리해오프라인설계.",
+  "apiCalls": 1,
+  "productionChanged": false
+}

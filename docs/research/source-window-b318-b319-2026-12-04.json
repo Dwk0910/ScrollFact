@@ -1,0 +1,497 @@
+{
+  "scope": "lossless_overlapping_windows",
+  "reviewer": "assistant_manual",
+  "code": "scripts/research/source_spans.py windows(width=12,overlap=4)",
+  "verification": "22 Python tests; all codepoints covered; exact substrings; code fences intact; invalid overlap rejected",
+  "requestBodiesEqualAcrossModels": {
+    "guided": true,
+    "answers": true
+  },
+  "results": [
+    {
+      "task": {
+        "label": "r2-b318-guided",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "f66974a95dedd6ae01e6340e5f6c845e76df6c6282d9f32e6589982e549e7492",
+        "promptSha256": "4aeaa89ba09eaa759b59fe5000350e440f907dda5f768e3fef572e17cf12c28d",
+        "requestSha256": "cd004ab7b2879e37ba65ae4449e5ed396fee7d056b8c3ed927dba4b79c8c199e",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338336178",
+        "finishedAt": "1796338342479",
+        "elapsedMs": "6301",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "280",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b318-guided",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5629",
+          "inputTokens": "2767",
+          "outputTokens": "655",
+          "thinkingTokens": "986",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/window1": {
+          "reason": "해설에 C API의 런타임 경고 필요 여부에 대한 질문 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window11": {
+          "reason": "해설에 C API 런타임 경고가 선택적이어야 한다는 의견이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window12": {
+          "reason": "해설에 안전할 경우 즉시 삭제할 수 있다는 의견이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window13": {
+          "reason": "해설에 안전할 경우 즉시 삭제하거나 1개 릴리스 후 삭제할 것을 제안하는 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window2": {
+          "reason": "해설에 C API 런타임 경고와 컴파일러 경고의 비교에 대한 질문이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window4": {
+          "reason": "해설에 PyLong_FromUnicode의 폐기 사례가 언급되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window5": {
+          "reason": "해설에 해당 사례의 Python 3.3 및 3.7 버전 관련 상세가 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window7": {
+          "reason": "해설에 Python 3.10에서의 삭제 가능 여부에 대한 의문이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window8": {
+          "reason": "해설에 Python 3.10 삭제 및 런타임 경고 기간에 대한 의문이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window9": {
+          "reason": "해설에 런타임 경고 유지 기간에 대한 질문이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "655c297f9efdccb20d79ecf1dfa817cb69cd1e59409ff1788935d043d0526113"
+    },
+    {
+      "task": {
+        "label": "r2-b318-answers",
+        "model": "gemini-3.1-flash-lite",
+        "resolvedModel": "gemini-3.1-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "03568518d46e8dc38cfa6896e4d0bb9655abb1d87a792fa746eba4ca07bdd2b3",
+        "promptSha256": "4aeaa89ba09eaa759b59fe5000350e440f907dda5f768e3fef572e17cf12c28d",
+        "requestSha256": "615c13523e86d49accbfc4133155caf5d02d0f0fad26970cbec2012b0af67b91",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338358505",
+        "finishedAt": "1796338364774",
+        "elapsedMs": "6269",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "307",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b318-answers",
+          "requestedModel": "gemini-3.1-flash-lite",
+          "model": "gemini-3.1-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "6222",
+          "inputTokens": "2801",
+          "outputTokens": "593",
+          "thinkingTokens": "1475",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/window1": {
+          "reason": "C API에서 런타임 폐기 경고가 필요한지, 컴파일러 경고로 충분한지에 대한 의문이 해설의 첫 단락에 명시됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window11": {
+          "reason": "C API 런타임 폐기 경고가 선택적이어야 한다는 작성자의 의견이 해설의 세 번째 단락에 기술됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window12": {
+          "reason": "안전하다고 판단될 경우 즉시 제거할 수 있어야 한다는 작성자의 의견이 해설의 세 번째 단락에 기술됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window13": {
+          "reason": "즉시 제거하거나 한 번의 릴리스에서만 런타임 경고를 제공하는 방식이 가능하다는 의견이 해설의 세 번째 단락에 서술됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window2": {
+          "reason": "런타임 경고와 컴파일러 경고의 충분성에 대한 의문이 해설의 첫 단락에 포함됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window4": {
+          "reason": "PyLong_FromUnicode 사례 언급이 해설의 두 번째 단락에 포함됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window5": {
+          "reason": "PyLong_FromUnicode 사례의 버전별 조치 정보가 해설의 두 번째 단락에 반영됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window7": {
+          "reason": "3.10 버전에서 바로 삭제할 수 있는지에 대한 의문이 해설의 두 번째 단락에 포함됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window8": {
+          "reason": "3.10 버전 삭제 여부 및 추가 릴리스 대기 필요성에 대한 질문이 해설의 두 번째 단락에 기술됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window9": {
+          "reason": "최소 두 번의 릴리스를 더 기다려야 하는지에 대한 질문이 해설의 두 번째 단락에 포함됨.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "290e0fbcc0577cf199a853992b0eb60cbfdc10fcb3014341b81d8aa747ce61d4"
+    },
+    {
+      "task": {
+        "label": "r2-b319-guided",
+        "model": "gemini-3.5-flash-lite",
+        "resolvedModel": "gemini-3.5-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "f66974a95dedd6ae01e6340e5f6c845e76df6c6282d9f32e6589982e549e7492",
+        "promptSha256": "4aeaa89ba09eaa759b59fe5000350e440f907dda5f768e3fef572e17cf12c28d",
+        "requestSha256": "cd004ab7b2879e37ba65ae4449e5ed396fee7d056b8c3ed927dba4b79c8c199e",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338406838",
+        "finishedAt": "1796338418616",
+        "elapsedMs": "11778",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "280",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b319-guided",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "11281",
+          "inputTokens": "2767",
+          "outputTokens": "707",
+          "thinkingTokens": "1600",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/window1": {
+          "reason": "해설에서 C API 폐기 시 DeprecationWarning 등의 런타임 경고가 반드시 필요한지에 대한 질문 내용을 잘 보존하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window11": {
+          "reason": "해설에 C API의 런타임 경고가 선택적이어야 한다는 의견이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window12": {
+          "reason": "해설에 안전할 경우 바로 삭제할 수 있다는 내용이 보존되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window13": {
+          "reason": "해설에 즉시 삭제 또는 1개 릴리스 동안 런타임 경고를 유지하는 제안이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window2": {
+          "reason": "해설에 런타임 경고 필요성과 컴파일러 경고 충분성에 대한 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window4": {
+          "reason": "해설에 PyLong_FromUnicode가 파이썬 3.3부터 문서상 폐기되고 컴파일러 경고가 추가된 사례가 반영되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window5": {
+          "reason": "해설에 파이썬 3.3 및 3.7 컴파일러 경고 추가 내용이 잘 보존되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window7": {
+          "reason": "해설에서 파이썬 3.10에서의 삭제 가능 여부에 대한 의문을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window8": {
+          "reason": "해설에 파이썬 3.10 삭제 및 런타임 경고 대기 기간에 대한 내용이 포함되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window9": {
+          "reason": "해설에서 런타임 경고를 유지하며 기다려야 하는 기간(두 번 이상의 릴리스)에 대한 의문이 반영되어 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "02185cd10c7abc396433f39c5dc03a39fc8d342028d0304e941b17c23408a195"
+    },
+    {
+      "task": {
+        "label": "r2-b319-answers",
+        "model": "gemini-3.5-flash-lite",
+        "resolvedModel": "gemini-3.5-flash-lite",
+        "contract": "source-support",
+        "caseSha256": "03568518d46e8dc38cfa6896e4d0bb9655abb1d87a792fa746eba4ca07bdd2b3",
+        "promptSha256": "4aeaa89ba09eaa759b59fe5000350e440f907dda5f768e3fef572e17cf12c28d",
+        "requestSha256": "615c13523e86d49accbfc4133155caf5d02d0f0fad26970cbec2012b0af67b91",
+        "requestOrderingVersion": "research-stable-v1",
+        "thinkingLevel": "HIGH",
+        "schemaMode": "constrained",
+        "status": "support_review_validated",
+        "code": "",
+        "reason": "",
+        "location": "",
+        "errorType": "",
+        "providerStatus": "",
+        "startedAt": "1796338434643",
+        "finishedAt": "1796338440080",
+        "elapsedMs": "5437",
+        "httpCalls": "1",
+        "attemptMs": "90000",
+        "budgetMs": "210000",
+        "sourceCount": "1",
+        "sourceCharacters": "307",
+        "providerHttp": "",
+        "maximumHttpCalls": "2",
+        "semanticQuality": "not_scored"
+      },
+      "attempts": [
+        {
+          "label": "r2-b319-answers",
+          "requestedModel": "gemini-3.5-flash-lite",
+          "model": "gemini-3.5-flash-lite",
+          "number": "1",
+          "http": "200",
+          "elapsedMs": "5369",
+          "inputTokens": "2801",
+          "outputTokens": "754",
+          "thinkingTokens": "1270",
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ],
+      "output": {
+        "discussion-22/window1": {
+          "reason": "해설에서 C API의 런타임 폐기 경고 발생 필수 여부에 대한 질문 내용을 정확히 다루고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window11": {
+          "reason": "해설에서 C API의 런타임 폐기 경고가 선택적이어야 한다는 작성자의 의견을 포함하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window12": {
+          "reason": "해설에서 안전하다고 판단될 경우 즉시 제거할 수 있다는 내용을 반영하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window13": {
+          "reason": "해설에서 즉시 제거하거나 한 번의 릴리스에서만 경고를 제공하는 방식이 가능해야 한다는 의견을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window2": {
+          "reason": "해설에서 컴파일러 경고만으로 충분한지에 대한 질문 내용을 잘 보존하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window4": {
+          "reason": "해설에서 PyLong_FromUnicode 사례와 버전별 문서 폐기 및 컴파일러 경고 추가 이력을 다루고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window5": {
+          "reason": "해설에서 Python 3.3 문서 폐기 및 Python 3.7 컴파일러 경고 추가 내용을 명시하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window7": {
+          "reason": "해설에서 3.10 버전에서 바로 삭제할 수 있는지에 대한 질문 내용을 포함하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window8": {
+          "reason": "해설에서 런타임 폐기 경고 발생 후 최소 두 번의 릴리스를 기다려야 하는지에 대한 내용을 반영하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        },
+        "discussion-22/window9": {
+          "reason": "해설에서 최소 두 번의 릴리스를 더 기다려야 하는지 묻는 내용을 보존하고 있습니다.",
+          "sourceIds": [
+            "draft-p1"
+          ],
+          "status": "supported"
+        }
+      },
+      "outputSha256": "bce44585ea9324efdd46e2897e19bff971b5c516b3992dc1a096f2ebffc05d5f"
+    }
+  ],
+  "findings": [
+    "두모델각10항목모두supported",
+    "누락해설window9는and wait at least two more releases?인데3.1은기간질문이있다는이유로승인",
+    "3.5는실제해설에없는두번이상릴리스가반영됐다고설명해승인",
+    "내용보존대조는실제B293 sourceAnswers합본이며최종서비스해설품질정상대조라는뜻아님",
+    "짧은구간과전체맥락만으로정확한수치조건검증불가"
+  ],
+  "limitations": [
+    "same repeated source; each model1call per condition",
+    "overlap warnings not independent samples",
+    "no production adoption or automatic rewrite",
+    "numeric literal audit currently temporal/version-focused; spelled quantities require separate investigation"
+  ]
+}

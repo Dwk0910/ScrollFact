@@ -1,0 +1,19 @@
+{
+  "experiment": "B601",
+  "status": "prepared_not_called",
+  "apiCalls": 0,
+  "publicApiChanged": false,
+  "mechanism": "Replace five classification fields per comment with one reader-facing explanation; preserve comment IDs on server. Not extra fields, not a review/correction chain.",
+  "inputs": "Same original-only source/metadata projection as current reading. No prepared gold or old model answers forwarded.",
+  "priorEvidence": "GroupedReadingResearch is body/semantic-unit explanation, not per-comment stance typing. B25–27 focused extraction already failed, so no repeated window calls. Existing multi-position reason-reference trials failed and are not recreated.",
+  "evaluation": "Frozen B597 hard failures plus B595 criteria and B401 existing all-comment review. Explanation must preserve roles/conditions/alternatives without inventing reasons, not merely be longer.",
+  "nextPlan": "tmp/quality-research-2026-12-03/plan-r2-b602.json",
+  "maximumHttpCallsNextBatch": 4,
+  "promptSha256": "c94a41933cfba905cdf7ab4970cce53742caa3645251e5a1e9cb5244a072bc31",
+  "stopRule": "One candidate, two known development cases, no rewrite until passing. Reject material regression; independent real source required before promotion.",
+  "limitations": [
+    "No semantic improvement yet",
+    "Same source with different prompt+schema, so individual influence cannot be separated",
+    "Grouping/public API adaptation intentionally pending evidence, not declared complete"
+  ]
+}

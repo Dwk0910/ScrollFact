@@ -1,0 +1,16 @@
+{
+  "baseline": "B401 Gemini3.5 captured clustering request and output",
+  "change": "thinkingConfig HIGH only; request serialization may differ",
+  "criteria": [
+    "comment3 rebuttal separate from comment2 proposal",
+    "comment6 question not invented removal demand",
+    "comment8 label must not reverse retained position; missing initial conditions remain a separate unresolved failure",
+    "same-target same-position reasons may merge; all singleton output alone is not proof of useful clustering"
+  ],
+  "limitations": [
+    "known development issue",
+    "one trial versus historical single baseline, not causal proof",
+    "no improvement to first-stage omissions tested"
+  ],
+  "maximumHttpCalls": 2
+}

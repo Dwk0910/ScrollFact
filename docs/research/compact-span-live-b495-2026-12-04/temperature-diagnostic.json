@@ -1,0 +1,278 @@
+{
+  "assessment": "linked_temperature_diagnostic_only",
+  "semanticCompletenessCertified": false,
+  "unlinkedSourceIds": [],
+  "analyzedSources": [
+    {
+      "sourceId": "section-1",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-1",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-2",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-1",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-3",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-4",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-5",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-6",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-7",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-2",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-8",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-9",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-10",
+      "sourceTemperatureCount": 3,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-11",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-12",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-13",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-14",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-15",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-16",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-17",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-4",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-18",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-19",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-20",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-21",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-22",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    },
+    {
+      "sourceId": "section-23",
+      "sourceTemperatureCount": 0,
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-5",
+          "paragraphIndex": 0
+        }
+      ]
+    }
+  ],
+  "hints": [
+    {
+      "sourceId": "section-10",
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ],
+      "literal": "2,600 degrees Fahrenheit",
+      "value": "2600",
+      "unit": "F",
+      "absoluteCelsius": "4280/3",
+      "interpretation": "explicit_absolute_candidate",
+      "startCodePoint": 245,
+      "endCodePoint": 269,
+      "kind": "temperature_value_or_explicit_unit_not_found"
+    },
+    {
+      "sourceId": "section-10",
+      "paragraphLocations": [
+        {
+          "unitId": "reading-unit-3",
+          "paragraphIndex": 0
+        }
+      ],
+      "literal": "1,800 degrees Fahrenheit",
+      "value": "1800",
+      "unit": "F",
+      "absoluteCelsius": "8840/9",
+      "interpretation": "explicit_absolute_candidate",
+      "startCodePoint": 463,
+      "endCodePoint": 487,
+      "kind": "temperature_value_or_explicit_unit_not_found"
+    }
+  ],
+  "limits": [
+    "Only linked paragraph bodies inspected; titles are not inspected.",
+    "No hints is not proof of source coverage or correct temperature role.",
+    "Unlinked sources are reported separately, not treated as successful."
+  ]
+}

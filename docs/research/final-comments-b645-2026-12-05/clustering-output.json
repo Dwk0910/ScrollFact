@@ -1,0 +1,23 @@
+{
+  "perspectiveGroups" : [ {
+    "label" : "가독성을 위한 삼항 연산자 조건식 괄호 추가 지지",
+    "groupId" : "group-1"
+  }, {
+    "label" : "과도한 코드 변동 우려에 따른 모든 삼항 연산자 괄호 추가 반대",
+    "groupId" : "group-2"
+  }, {
+    "label" : "논리 연산자가 있는 조건식에만 한정한 괄호 추가 제안",
+    "groupId" : "group-3"
+  } ],
+  "commentAssignments" : {
+    "comment-1" : {
+      "groupId" : "group-1"
+    },
+    "comment-2" : {
+      "groupId" : "group-2"
+    },
+    "comment-3" : {
+      "groupId" : "group-3"
+    }
+  }
+}

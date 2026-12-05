@@ -1,0 +1,5 @@
+﻿label,model,status,elapsedMs,httpCalls,editReferenceMode,editCount,inputTokensObserved,inputTokensMissingAttempts,outputTokensObserved,outputTokensMissingAttempts,thinkingTokensObserved,thinkingTokensMissingAttempts
+r2-b375-actual-31,gemini-3.1-flash-lite,validated,13092,1,source_paragraph_and_target_sentence,5,4982,0,695,0,3826,0
+r2-b375-actual-35,gemini-3.5-flash-lite,validated,20122,2,source_paragraph_and_target_sentence,3,4982,1,450,1,4558,1
+r2-b375-control-31,gemini-3.1-flash-lite,validated,11124,1,source_paragraph_and_target_sentence,4,4984,0,583,0,3135,0
+r2-b375-control-35,gemini-3.5-flash-lite,validated,17771,1,source_paragraph_and_target_sentence,3,4984,0,330,0,5441,0

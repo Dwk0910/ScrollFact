@@ -1,0 +1,45 @@
+{
+  "batch": "B245",
+  "attempts": [
+    {
+      "label": "r2-b245-python",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12359",
+      "inputTokens": "1293",
+      "outputTokens": "69",
+      "thinkingTokens": "2899",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b245-control",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "7786",
+      "inputTokens": "749",
+      "outputTokens": "63",
+      "thinkingTokens": "827",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "observations": [
+    "실제 Python 토론에서 comment-25 best-effort/비의무 구절→임의 코드 실행·호환성·segfault 위험 구절 reason1개 반환. 두 구절은 같은 댓글의 원문 범위에서 정확히 복원.",
+    "합성 야간운영 선호→낮 근무 이유1개, 무관한 회의시각/우편함 문장에는 관계 없음.",
+    "Python 다른 조건·인용관계는 반환되지 않음. 원문 전체 관계 검토 완료나 의미 완전성 성공 아님."
+  ],
+  "decision": "연구 단계의 원문 이유 연결 후보는 확인. 최종 입장/해설이 개선되는지는 아직 미검증. 운영 API 연결 없음.",
+  "next": "연구 comment-positions 입력에 미검증 원문 관계 안내를 선택적으로 전달해, 원문만 읽기와 완성 답변을 대조. 기존 narrative 전용 relationGuidance와 중복 구현하지 않도록 공유 경로 검토.",
+  "regression": {
+    "tests": 328,
+    "passed": 320,
+    "skipped": 8,
+    "failed": 0,
+    "bootJar": "success"
+  },
+  "r2CumulativeTasks": 612,
+  "r2CumulativeHttpCalls": 701
+}

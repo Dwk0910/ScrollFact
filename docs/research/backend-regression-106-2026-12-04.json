@@ -1,0 +1,11 @@
+{
+  "command": "./gradlew --init-script /private/tmp/scrollfact-r2-build.gradle :backend:test :backend:bootJar",
+  "exitCode": 0,
+  "counts": {
+    "tests": 378,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "buildLog": "/tmp/sf-reg106.log"
+}

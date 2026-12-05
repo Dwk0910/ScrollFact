@@ -1,0 +1,38 @@
+{
+  "document": {
+    "url": "https://example.org/research/b658",
+    "title": "공방 예약 포털 검토 — 새로운 합성 전이 평가"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#p1",
+      "text": "The makerspace has published draft rules for its equipment booking portal. The committee has not approved a launch date."
+    },
+    {
+      "id": "section-2",
+      "selector": "#p2",
+      "text": "Applicants must state whether they have previously borrowed equipment. If they have, they must also give the date of their most recent loan."
+    },
+    {
+      "id": "section-3",
+      "selector": "#p3",
+      "text": "The coordinator may release a reserved slot if the applicant misses two safety briefings without an accepted reason. A coordinator missing a briefing does not trigger this rule."
+    },
+    {
+      "id": "section-4",
+      "selector": "#p4",
+      "text": "The developer proposes keeping the condition `status !== null` unchanged. Replacing it with `status != null` would also exclude undefined; that broader check is not the proposal."
+    },
+    {
+      "id": "section-5",
+      "selector": "#p5",
+      "text": "The developer is unsure whether the narrower check is appropriate for the new import tool and has asked for examples before changing it."
+    },
+    {
+      "id": "section-6",
+      "selector": "#p6",
+      "text": "The committee will review the booking rules after the accessibility audit. Passing that audit is necessary but does not itself approve the launch."
+    }
+  ]
+}

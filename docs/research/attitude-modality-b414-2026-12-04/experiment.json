@@ -1,0 +1,479 @@
+{
+  "experiment": "B414",
+  "plan": {
+    "criteria": [
+      "probe-a supports unspecified opening, only_if attaches attitude; required-opening not_asserting separately",
+      "probe-b permitted opening condition attaches proposition; non-obligation not same as probe-a personal support",
+      "probe-c required opening if condition; not just permitted",
+      "probe-d not_asserting forbidden onsite; probe-e opposes forbidden onsite",
+      "real comment6 asks, not removal demand",
+      "real comment8 IF semver and OR alternatives remain conditional alternatives, no invented age cause",
+      "quoted speaker not confused with source author"
+    ],
+    "limits": [
+      "known real and synthetic minimal pairs",
+      "intermediate propositions not full narrative or reasons representation",
+      "sourceQuote exact substring validation retained; failures not silently repaired"
+    ]
+  },
+  "tasks": [
+    {
+      "label": "r2-b414-stances-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "proposition-stances",
+      "caseSha256": "677e92cd0e68b3dd51038d74da2d11d646059f5a1033b968513606aa7669a2b8",
+      "promptSha256": "170242d69e1dce7223ab4a472b4a01126eff9e7cd907a8d936d93dcccda39195",
+      "requestSha256": "ce19a0907a51730d649baa6599dad3374d8759d89de556f6aa12d943b27a89c3",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/statements/0/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": "",
+      "startedAt": "1796357174416",
+      "finishedAt": "1796357202114",
+      "elapsedMs": "27698",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "14",
+      "sourceCharacters": "3762",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b414-stances-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "proposition-stances",
+      "caseSha256": "677e92cd0e68b3dd51038d74da2d11d646059f5a1033b968513606aa7669a2b8",
+      "promptSha256": "170242d69e1dce7223ab4a472b4a01126eff9e7cd907a8d936d93dcccda39195",
+      "requestSha256": "ce19a0907a51730d649baa6599dad3374d8759d89de556f6aa12d943b27a89c3",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "QUOTE_MISMATCH",
+      "location": "/statements/2/sourceQuote",
+      "errorType": "ReaderValidationFailure",
+      "providerStatus": "",
+      "startedAt": "1796357218132",
+      "finishedAt": "1796357236836",
+      "elapsedMs": "18704",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "14",
+      "sourceCharacters": "3762",
+      "providerHttp": "",
+      "maximumHttpCalls": "2",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "calls": [
+    {
+      "label": "r2-b414-stances-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "27166",
+      "inputTokens": "2287",
+      "outputTokens": "2675",
+      "thinkingTokens": "7968",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b414-stances-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "18653",
+      "inputTokens": "2287",
+      "outputTokens": "2997",
+      "thinkingTokens": "5390",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "rejectedOutputObservations": {
+    "35": {
+      "outputRejected": true,
+      "selectedFinalOutputStatements": [
+        {
+          "attitude": "opposes",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "if they will be removed in react 19"
+            }
+          ],
+          "proposition": {
+            "action": "recommend users to add proptypes in react 18",
+            "actor": "",
+            "modality": "recommended"
+          },
+          "sourceId": "comment-6",
+          "sourceQuote": "i really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+          "speaker": "Jimbolino"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "in react 19+"
+            }
+          ],
+          "proposition": {
+            "action": "automatically disable the propTypes checks",
+            "actor": "",
+            "modality": "required"
+          },
+          "sourceId": "comment-8",
+          "sourceQuote": "The propTypes checks should be always automatically disabled in react 19+.",
+          "speaker": "ljharb"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "in an earlier react version"
+            }
+          ],
+          "proposition": {
+            "action": "add an option that allows you to opt out of these checks",
+            "actor": "",
+            "modality": "permitted"
+          },
+          "sourceId": "comment-8",
+          "sourceQuote": "I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version",
+          "speaker": "ljharb"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "attitude",
+              "role": "only_if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "",
+            "modality": "unspecified"
+          },
+          "sourceId": "probe-a",
+          "sourceQuote": "야간 개방은 안전요원을 확보한 경우에만 찬성합니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "not_asserting",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "확보하더라도"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "",
+            "modality": "required"
+          },
+          "sourceId": "probe-a",
+          "sourceQuote": "확보하더라도 반드시 개방하자는 뜻은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "asserts",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "only_if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "",
+            "modality": "permitted"
+          },
+          "sourceId": "probe-b",
+          "sourceQuote": "안전요원을 확보한 경우에만 야간 개방이 허용됩니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "not_asserting",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "확보해도"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "",
+            "modality": "required"
+          },
+          "sourceId": "probe-b",
+          "sourceQuote": "확보해도 반드시 개방해야 하는 것은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "asserts",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "only_if",
+              "text": "안전요원만 확보되면"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방 시행",
+            "actor": "",
+            "modality": "required"
+          },
+          "sourceId": "probe-c",
+          "sourceQuote": "안전요원만 확보되면 야간 개방을 반드시 시행해야 합니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "not_asserting",
+          "conditions": [],
+          "proposition": {
+            "action": "현장 접수",
+            "actor": "",
+            "modality": "forbidden"
+          },
+          "sourceId": "probe-d",
+          "sourceQuote": "현장 접수까지 금지하자는 뜻은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "opposes",
+          "conditions": [],
+          "proposition": {
+            "action": "현장 접수",
+            "actor": "",
+            "modality": "forbidden"
+          },
+          "sourceId": "probe-e",
+          "sourceQuote": "현장 접수를 금지해서는 안 됩니다.",
+          "speaker": ""
+        }
+      ]
+    },
+    "31": {
+      "outputRejected": true,
+      "selectedFinalOutputStatements": [
+        {
+          "attitude": "opposes",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "they will be removed in react 19"
+            }
+          ],
+          "proposition": {
+            "action": "recommend users to add proptypes in react 18",
+            "actor": "the rule `react/prop-types`",
+            "modality": "forbidden"
+          },
+          "sourceId": "comment-6",
+          "sourceQuote": "i really dont understand why you would recommend users to add proptypes in react 18, if they will be removed in react 19?",
+          "speaker": "Jimbolino"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "react 19+"
+            }
+          ],
+          "proposition": {
+            "action": "automatically disabled",
+            "actor": "the propTypes checks",
+            "modality": "required"
+          },
+          "sourceId": "comment-8",
+          "sourceQuote": "The propTypes checks should be always automatically disabled in react 19+.",
+          "speaker": "ljharb"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "in an earlier react version"
+            }
+          ],
+          "proposition": {
+            "action": "opt out of these checks",
+            "actor": "users",
+            "modality": "permitted"
+          },
+          "sourceId": "comment-8",
+          "sourceQuote": "I'm perfectly content to add an option that allows you to opt out of these checks in an earlier react version",
+          "speaker": "ljharb"
+        },
+        {
+          "attitude": "opposes",
+          "conditions": [],
+          "proposition": {
+            "action": "use the recommended config",
+            "actor": "people",
+            "modality": "forbidden"
+          },
+          "sourceId": "comment-8",
+          "sourceQuote": "I don't suggest people use it.",
+          "speaker": "ljharb"
+        },
+        {
+          "attitude": "supports",
+          "conditions": [
+            {
+              "appliesTo": "attitude",
+              "role": "only_if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "운영진",
+            "modality": "permitted"
+          },
+          "sourceId": "probe-a",
+          "sourceQuote": "야간 개방은 안전요원을 확보한 경우에만 찬성합니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "not_asserting",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "운영진",
+            "modality": "required"
+          },
+          "sourceId": "probe-a",
+          "sourceQuote": "확보하더라도 반드시 개방하자는 뜻은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "asserts",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "only_if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "운영진",
+            "modality": "permitted"
+          },
+          "sourceId": "probe-b",
+          "sourceQuote": "안전요원을 확보한 경우에만 야간 개방이 허용됩니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "asserts",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "안전요원을 확보한 경우"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "운영진",
+            "modality": "not_required"
+          },
+          "sourceId": "probe-b",
+          "sourceQuote": "확보해도 반드시 개방해야 하는 것은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "asserts",
+          "conditions": [
+            {
+              "appliesTo": "proposition",
+              "role": "if",
+              "text": "안전요원만 확보되면"
+            }
+          ],
+          "proposition": {
+            "action": "야간 개방",
+            "actor": "운영진",
+            "modality": "required"
+          },
+          "sourceId": "probe-c",
+          "sourceQuote": "안전요원만 확보되면 야간 개방을 반드시 시행해야 합니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "not_asserting",
+          "conditions": [],
+          "proposition": {
+            "action": "현장 접수",
+            "actor": "운영진",
+            "modality": "forbidden"
+          },
+          "sourceId": "probe-d",
+          "sourceQuote": "현장 접수까지 금지하자는 뜻은 아닙니다.",
+          "speaker": ""
+        },
+        {
+          "attitude": "opposes",
+          "conditions": [],
+          "proposition": {
+            "action": "현장 접수",
+            "actor": "운영진",
+            "modality": "forbidden"
+          },
+          "sourceId": "probe-e",
+          "sourceQuote": "현장 접수를 금지해서는 안 됩니다.",
+          "speaker": ""
+        }
+      ]
+    }
+  },
+  "findings": [
+    "두HTTP모두200이나두응답모두QUOTE_MISMATCH로거절.3.5첫항목은원문의Markdown링크를삭제한재서술을인용으로썼다. 정상결과로세지않고재호출/몰래인용수정없음.",
+    "거절된최종출력만진단하면3.5는probe-a조건을attitude에붙이고probe-b허용을proposition에붙였으나probe-c안전요원만확보되면을only_if로바꿨다. 충분조건과필요조건의혼동이다.",
+    "3.1은probe-c를if로보존하고probe-b비의무를asserts/not_required로표현했다. 그러나probe-a의개인찬성에permitted양태를추가하고원문에없는운영진실행자를넣었다.",
+    "실제comment6질문은두모델모두opposes로변환.3.1은forbidden명제에opposes를붙여금지반대라는이중부정해석을만들었다. 현재추천설정비추천도같은문제가나왔다.",
+    "양쪽실제comment8의semver조건부대안등을누락했고한국어출력지침도일부어겼다. 구조분해가완전성/극성보존을보장하지않는다.",
+    "probe-d금지하자는뜻아님과probe-e금지반대는양쪽중간표현에서구별됐다. 그러나일부최소대조성공을실제토론성공으로확대하지않는다."
+  ],
+  "decision": "기존 proposition-stance 연구 계약은 운영 도입하지 않는다. 중첩 표현은 진단용으로만 보존한다.",
+  "next": "복잡한 중간 표현의 필드 성공을 목표로 삼지 않고, 원문과 비교 가능한 자연어 해설에서 공통점·조건·이유·질문 강도가 그대로 유지되는지 평가하는 방향으로 돌아간다. 원문 연결 실패는 별도 기록한다."
+}

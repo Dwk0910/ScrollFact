@@ -1,0 +1,75 @@
+{
+  "experiment": "B327",
+  "sourceUrl": "https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/",
+  "sourceHtmlSha256": "639057003f6e848a9a0c441ebf831ae85594de30e69db4774adde91e6917e265",
+  "inputSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+  "outputSha256": "f678905fd3adf8cad3af8ec8e65666aa212e4cd964334eeda1bb1d81faed6b21",
+  "preflight": {
+    "initialPlanError": "Requested 24000 output tokens, research runner limit 16000",
+    "providerCalls": 0,
+    "resolution": "Corrected plan to existing 16000 cap before retry; no server change"
+  },
+  "task": {
+    "label": "r2-b327-rust185",
+    "model": "gemini-3.1-flash-lite",
+    "resolvedModel": "gemini-3.1-flash-lite",
+    "contract": "semantic-groups",
+    "caseSha256": "3d49524aa35b5318093558b0b2f18285d6986670dc2f993bb3d6d05516c44f9b",
+    "promptSha256": "07aeba61f6b5f50d265f17e162ee5bfe2c64a0c19f711879c227cb042f7ea78f",
+    "requestSha256": "ffa563bdde1685291a9b2496510f039cee11d1ba126df00c5c6b28cd4629f597",
+    "requestOrderingVersion": "research-stable-v1",
+    "thinkingLevel": "HIGH",
+    "schemaMode": "constrained",
+    "status": "semantic_groups_validated",
+    "code": null,
+    "reason": null,
+    "location": null,
+    "errorType": null,
+    "providerStatus": null,
+    "startedAt": 1796340746486,
+    "finishedAt": 1796340758634,
+    "elapsedMs": 12148,
+    "httpCalls": 1,
+    "attemptMs": 90000,
+    "budgetMs": 210000,
+    "sourceCount": 103,
+    "sourceCharacters": 10246,
+    "providerHttp": null,
+    "maximumHttpCalls": 2,
+    "semanticQuality": "not_scored"
+  },
+  "attempts": [
+    {
+      "label": "r2-b327-rust185",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": 1,
+      "http": 200,
+      "elapsedMs": 11613,
+      "inputTokens": 4175,
+      "outputTokens": 2635,
+      "thinkingTokens": 2780,
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ],
+  "sourceBlocks": 103,
+  "generatedUnits": 5,
+  "generatedParagraphs": 5,
+  "sourceLinksPerParagraph": [
+    5,
+    22,
+    16,
+    15,
+    45
+  ],
+  "semanticReview": "Seven selected original-based checks: one preserved, six lost or changed; not whole-output accuracy.",
+  "readabilityReview": "Titles organize topics, but dense change-name lists provide little explanation of significance or distinctions. Style mixes 해요체 and 합니다체.",
+  "limitations": [
+    "One new document, one model generation.",
+    "No corrective hints or answer key were provided to generation.",
+    "Research HTML extraction, not a browser extension end-to-end test.",
+    "Source-ID coverage is not semantic coverage.",
+    "Editorial unit boundaries were not validated by an independent human.",
+    "Full output remains in ignored research artifacts; report contains hashes and selected judgments only."
+  ]
+}

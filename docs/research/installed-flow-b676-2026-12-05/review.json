@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-05",
+  "flow": "actual installed unpacked ScrollFact in NAVER Whale, real Naver page and existing local backend",
+  "url": "https://n.news.naver.com/article/215/0001274787",
+  "analysisId": "4502f614-fe10-42b3-9719-95f4ea083fb0",
+  "counts": {
+    "passages": 16,
+    "readingUnits": 3,
+    "comments": 3,
+    "images": 1
+  },
+  "providerAttempts": 6,
+  "http200": 5,
+  "http503": 1,
+  "generationElapsedApproxSeconds": 82,
+  "inputTokens": 97898,
+  "outputTokens": 11947,
+  "observed": [
+    "normal analysis sends original",
+    "original response displayed, no source mismatch notice",
+    "paragraph 2 manual navigation highlights original text",
+    "3 loaded comments grouped with 33.3% each",
+    "image included true",
+    "existing profile/key preserved",
+    "503 recovered with existing retry policy, rate waiting visible"
+  ],
+  "bodyReview": "Major numbers, dates, scope, conditions, attribution and forecasts preserved; 16 passages covered in 3 units. Not external fact verification.",
+  "issues": [
+    {
+      "severity": "blocking quality",
+      "source": "재매이는 한게 없쥬",
+      "actualInterpretation": "개미는 한 게 없다고 평가한다",
+      "reason": "changed actor from an unresolved nickname to retail investors; ambiguous actor must be preserved rather than repaired from article topic",
+      "status": "not yet corrected"
+    },
+    {
+      "severity": "integration",
+      "issue": "ReplyGuard did not activate on Naver contenteditable title=댓글",
+      "cause": "commentField omitted title from semantic hints",
+      "fix": "generic title attribute detection added; no site-specific selector",
+      "checks": "10 ReplyGuard tests and lint/build/extension passed",
+      "status": "installed-browser retest pending"
+    }
+  ],
+  "commentDraft": "temporary test draft cleared; no comment published",
+  "goal": "active; not service-ready completion"
+}

@@ -1,0 +1,102 @@
+{
+  "coverageScope": "selected_requirements",
+  "rubricId": "b327-new-source-conditions-v1",
+  "rubric": {
+    "opt_in": "Edition 전환은 선택적이며 하위 호환성 위험을 관리하는 장치임",
+    "capture_condition": "use<..>가 없을 때의 기본 캡처 규칙 변경",
+    "migration_limit": "cargo fix는 의미 보존을 위한 보수적 변환이며 추천 방식은 아님",
+    "async_borrow": "기존 closure+async block의 캡처 빌림 한계와 async closure의 차이",
+    "diagnostic_scope": "진단 메시지 추천을 제어하는 속성의 범위",
+    "tuple_range": "튜플 길이1~12 범위와 기존 쌍 지원의 확장",
+    "home_timing": "현재 동작 수정과 이후 릴리스의 deprecated 해제 시점 구분"
+  },
+  "reviews": [
+    {
+      "label": "r2-b328-rust185",
+      "reviewerType": "assistant_manual",
+      "inputFile": "r2-b328-rust185-case.json",
+      "inputSha256": "613a52e35f2e17d19660c09b1bbd5d66d1364a62dc6e0d400547a1cdb7a9aa77",
+      "outputFile": "r2-b328-rust185-narrative.json",
+      "outputSha256": "f1d65f0fa248ca2437bbb745dd0ebae25be54172172193dd32e608afd0d43f49",
+      "criteria": [
+        {
+          "id": "opt_in",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-8"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-2/paragraphs/0/text"
+          ],
+          "note": "사용자가 선택적으로 변경을 적용한다는 의미를 유지함."
+        },
+        {
+          "id": "capture_condition",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-11"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-2/paragraphs/1/text"
+          ],
+          "note": "규칙 이름만 남고 use<..> 부재라는 적용 조건은 여전히 빠짐."
+        },
+        {
+          "id": "migration_limit",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-42"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-3/paragraphs/0/text"
+          ],
+          "note": "의미 보존과 새 의미를 선택하는 대안은 보완됐지만 결과가 추천은 아니라는 제한은 명확하지 않음."
+        },
+        {
+          "id": "async_borrow",
+          "verdict": "lost_or_changed",
+          "sourceIds": [
+            "section-46"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-4/paragraphs/0/text"
+          ],
+          "note": "캡처에서 빌림의 차이를 단순한 환경 값 캡처 가능 여부로 설명하는 오류 반복."
+        },
+        {
+          "id": "diagnostic_scope",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-52"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-5/paragraphs/0/text"
+          ],
+          "note": "특정 trait 구현의 진단 추천을 제어한다는 범위가 명확해짐."
+        },
+        {
+          "id": "tuple_range",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-60"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-6/paragraphs/0/text"
+          ],
+          "note": "1개부터12개라는 범위가 복원됨."
+        },
+        {
+          "id": "home_timing",
+          "verdict": "preserved",
+          "sourceIds": [
+            "section-64"
+          ],
+          "outputPointers": [
+            "/readingUnits/reading-unit-7/paragraphs/0/text"
+          ],
+          "note": "현재 동작 수정과 이후 폐기 권고 해제 시점을 구분함."
+        }
+      ]
+    }
+  ]
+}

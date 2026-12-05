@@ -1,0 +1,168 @@
+{
+  "experiment": "B436",
+  "method": "저장된 B435 초기·최종 응답의 원문 ID 배치를 오프라인 재계산",
+  "cases": {
+    "without": {
+      "initial": {
+        "globalMissingReferences": [],
+        "unknownReferences": [],
+        "lastBoundaryIsFinalSource": true,
+        "units": [
+          {
+            "unit": 1,
+            "endSourceId": "section-9",
+            "boundaryAdvances": true,
+            "missingWithinRange": [
+              "section-2",
+              "section-3"
+            ],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 2,
+            "endSourceId": "section-11",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": [
+              "section-2"
+            ]
+          },
+          {
+            "unit": 3,
+            "endSourceId": "section-16",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": [
+              "section-3"
+            ]
+          }
+        ],
+        "semanticCompleteness": "not_proven_by_reference_coverage"
+      },
+      "final": {
+        "globalMissingReferences": [],
+        "unknownReferences": [],
+        "lastBoundaryIsFinalSource": true,
+        "units": [
+          {
+            "unit": 1,
+            "endSourceId": "section-9",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 2,
+            "endSourceId": "section-11",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 3,
+            "endSourceId": "section-16",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          }
+        ],
+        "semanticCompleteness": "not_proven_by_reference_coverage"
+      }
+    },
+    "with": {
+      "initial": {
+        "globalMissingReferences": [],
+        "unknownReferences": [],
+        "lastBoundaryIsFinalSource": false,
+        "units": [
+          {
+            "unit": 1,
+            "endSourceId": "section-11",
+            "boundaryAdvances": true,
+            "missingWithinRange": [
+              "section-3",
+              "section-8"
+            ],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 2,
+            "endSourceId": "section-16",
+            "boundaryAdvances": true,
+            "missingWithinRange": [
+              "section-13",
+              "section-14",
+              "section-15"
+            ],
+            "referencesOutsideRange": [
+              "section-3",
+              "section-8"
+            ]
+          },
+          {
+            "unit": 3,
+            "endSourceId": "section-15",
+            "boundaryAdvances": false,
+            "missingWithinRange": null,
+            "referencesOutsideRange": null
+          }
+        ],
+        "semanticCompleteness": "not_proven_by_reference_coverage"
+      },
+      "final": {
+        "globalMissingReferences": [],
+        "unknownReferences": [],
+        "lastBoundaryIsFinalSource": true,
+        "units": [
+          {
+            "unit": 1,
+            "endSourceId": "section-7",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 2,
+            "endSourceId": "section-11",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          },
+          {
+            "unit": 3,
+            "endSourceId": "section-16",
+            "boundaryAdvances": true,
+            "missingWithinRange": [],
+            "referencesOutsideRange": []
+          }
+        ],
+        "semanticCompleteness": "not_proven_by_reference_coverage"
+      }
+    }
+  },
+  "findings": [
+    "초기 응답 둘 다 16개 원문 ID를 전부 참조했다. 전역 ID 누락과 단위 내 누락은 다르다.",
+    "without: section-2와 section-3을 뒤 단위로 이동시켜 첫 단위의 연속 범위에 구멍이 생겼다.",
+    "with: section-16으로 끝낸 뒤 section-15로 되돌아가 경계 순서가 역전되었다.",
+    "주제별 재배치가 관측되나 모델 내부 원인이나 지침 한 문장이 원인이라는 인과는 확정하지 않는다.",
+    "ID를 자동 추가하거나 경계만 정렬하면 해설 내용과 원문 스크롤의 대응을 깨뜨릴 수 있다. 검증 완화나 자동 승인하지 않는다.",
+    "양쪽 초기 응답의 전체 ID 완비는 수치·귀속·조건·확신 강도의 의미 보존을 증명하지 않는다."
+  ],
+  "nextExperiment": {
+    "proposal": "원문 전체를 읽은 뒤 연속 범위 계획을 먼저 확정하고, 해당 범위와 전체 맥락을 함께 사용해 해설 생성하는 기존 연구를 비교",
+    "controls": [
+      "현재 단일 생성+복구와 동일 원문·모델 비교",
+      "전체 호출 시간·토큰 포함",
+      "짧은 문장 반복뿐 아니라 의견 왕복·긴 기술 안내 포함"
+    ],
+    "qualityGates": [
+      "원문 ID 완비",
+      "원문 순서 연결",
+      "화자·조건·추정 강도 보존",
+      "자연스러운 서사",
+      "주제당 지나친 거대 단위 회피"
+    ],
+    "caution": "기존 계획 분리 실험을 먼저 확인하며 단순히 호출을 늘리는 후보를 중복 실행하지 않는다."
+  },
+  "productionChange": false
+}

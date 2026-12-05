@@ -1,0 +1,12 @@
+{
+  "input": "B310 repaired section8 frame all5fields, unchanged original and actual draft31/35",
+  "checks": [
+    "원문재검토필수",
+    "31 전제/더많은세계누락 지속탐지",
+    "35 올바른세계표현 과잉경고 해소"
+  ],
+  "limits": [
+    "same source selected recovery experiment",
+    "not proof all-source completeness"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "experiment": "B456",
+  "apiCalls": 0,
+  "stageFailures": [
+    {
+      "stage": "question_selection",
+      "evidence": "original-content-auto-question-reviews-2026-12-03.json B69/B70",
+      "finding": "범위를 나눠 질문을 늘려도 예정 상태·주기·발언자의 기대가 질문에서 누락됨"
+    },
+    {
+      "stage": "source_answer",
+      "evidence": "r2-b291-nasa-questions.json q4/q6",
+      "finding": "원문 인용과 ID는 있어도 조건부 함의·유기물/에너지 근거가 답에 없고, Caltech 관리 대상도 흐려짐"
+    },
+    {
+      "stage": "coverage_comparison",
+      "evidence": "r2-b342-wire-review.json candidate-13/14/19",
+      "finding": "최적 궤도/향후 일정/설계 한계를 주기/남은 임무 기간/예상 온도 보존으로 잘못 인정"
+    },
+    {
+      "stage": "repair",
+      "evidence": "B342 edits empty; B455 edits",
+      "finding": "누락을 인정하지 않아 수정하지 않거나, 중요 조건 대신 표현 차이를 고침"
+    }
+  ],
+  "decision": "질문 수 확대나 동일 검토 단계 추가를 범용 해결책으로 도입하지 않음. 다음 소규모 후보는 같은 주제의 다른 속성을 답으로 대체하는 오류를 구별해야 함.",
+  "offlineControls": {
+    "count": 6,
+    "pairs": 3,
+    "sourceVerified": true,
+    "selection": "known failure diagnostics, not independent holdout",
+    "modelExecuted": false,
+    "manualExpectedSeparateFromInput": true,
+    "limitation": "질문은 사람이 선정했으므로 자동 질문 선택 품질을 측정하지 않는다. 수동 추가는 해당 질문만 복원하며 전체 해설의 완전성을 뜻하지 않는다."
+  },
+  "runtimeChanges": false
+}

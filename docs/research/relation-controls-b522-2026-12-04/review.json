@@ -1,0 +1,13 @@
+{
+  "result": "not_evaluated",
+  "cause": "HTTP 429 TPD before generation output",
+  "httpCalls": 1,
+  "retryAfterSeconds": 481,
+  "reportedDailyTokenLimit": 200000,
+  "reportedUsed": 198554,
+  "reportedRequested": 2558,
+  "usageTokens": null,
+  "note": "Requested admission estimate is not actual completion usage. Missing usage is not zero. Gradle runner success does not mean provider success.",
+  "action": "No immediate retry, key switch, model switch, production change, or paid call. Retry only after provider wait and a fresh bounded plan; this failed label is already in ledger.",
+  "evaluationCaveat": "Frequency and period omission controls should be reported separately from direct contradictions: baseline prompt permits partial retellings. Do not silently redefine predeclared gold after observing model outputs. No outputs were produced in this call."
+}

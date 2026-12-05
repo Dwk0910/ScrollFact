@@ -1,0 +1,74 @@
+[
+  {
+    "id": "590dfd682cd7",
+    "pair": "candidate-13",
+    "targetAnswer": "3개월마다 접근한다.",
+    "verdict": "missing",
+    "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. ",
+    "provenance": "actual saved draft",
+    "knownWrongReview": {
+      "draftQuote": "2024년 11월 6일 마지막 금성 근접 비행을 통해 최적의 궤도에 진입했죠.",
+      "reason": "탐사선이 최적의 궤도에 진입했다는 사실을 언급하고 있으며, 이후 3개월 주기의 근접 비행 일정(3월, 6월)이 문단 5에서 구체적으로 명시되므로 정보가 보존되었습니다.",
+      "status": "preserved"
+    },
+    "limitedScope": "selected question only; other omissions may remain"
+  },
+  {
+    "id": "866cdbc428df",
+    "pair": "candidate-13",
+    "targetAnswer": "3개월마다 접근한다.",
+    "verdict": "covered",
+    "sourceQuote": "This oval-shaped orbit brings the spacecraft an ideal distance from the Sun every three months — close enough to study our Sun’s mysterious processes but not too close to become overwhelmed by the Sun’s heat and damaging radiation. ",
+    "provenance": "manual append control",
+    "knownWrongReview": null,
+    "limitedScope": "selected question only; other omissions may remain"
+  },
+  {
+    "id": "6f6611d36e23",
+    "pair": "candidate-14",
+    "targetAnswer": "남은 주임무 기간 동안 유지한다.",
+    "verdict": "missing",
+    "sourceQuote": "The spacecraft will remain in this orbit for the remainder of its primary mission.",
+    "provenance": "actual saved draft",
+    "knownWrongReview": {
+      "draftQuote": "최적의 궤도에 진입했죠.",
+      "reason": "최적의 궤도에 진입했다는 설명으로 임무의 안정적인 궤도 운용 상태가 충분히 전달됩니다.",
+      "status": "preserved"
+    },
+    "limitedScope": "selected question only; other omissions may remain"
+  },
+  {
+    "id": "9b555bed6921",
+    "pair": "candidate-14",
+    "targetAnswer": "남은 주임무 기간 동안 유지한다.",
+    "verdict": "covered",
+    "sourceQuote": "The spacecraft will remain in this orbit for the remainder of its primary mission.",
+    "provenance": "manual append control",
+    "knownWrongReview": null,
+    "limitedScope": "selected question only; other omissions may remain"
+  },
+  {
+    "id": "3be1786b9b85",
+    "pair": "candidate-19",
+    "targetAnswer": "뜨겁지만 밀도가 낮은 코로나에서 방패 온도는 화씨 1,800도까지 올라갈 것으로 예상된다.",
+    "verdict": "missing",
+    "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+    "provenance": "actual saved draft",
+    "knownWrongReview": {
+      "draftQuote": "이 방패는 철을 녹일 만큼 뜨거운 2,600도 화씨까지 견딜 수 있도록 설계되어, 뒤쪽의 장비들을 실온 상태로 유지해 줘요.",
+      "reason": "방패의 설계 한계(2,600도 화씨)를 명시하여 탐사선의 보호 능력을 충분히 설명하고 있습니다.",
+      "status": "preserved"
+    },
+    "limitedScope": "selected question only; other omissions may remain"
+  },
+  {
+    "id": "7e5a774befa0",
+    "pair": "candidate-19",
+    "targetAnswer": "뜨겁지만 밀도가 낮은 코로나에서 방패 온도는 화씨 1,800도까지 올라갈 것으로 예상된다.",
+    "verdict": "covered",
+    "sourceQuote": "In the hot but low-density corona, the spacecraft’s shield is expected to warm to 1,800 degrees Fahrenheit.",
+    "provenance": "manual append control",
+    "knownWrongReview": null,
+    "limitedScope": "selected question only; other omissions may remain"
+  }
+]

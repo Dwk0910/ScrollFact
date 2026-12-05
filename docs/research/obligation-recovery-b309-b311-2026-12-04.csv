@@ -1,0 +1,6 @@
+﻿label,model,status,elapsedMs,httpCalls,inputTokens,outputTokens,thinkingTokens
+r2-b309-source-recovery,gemini-3.1-flash-lite,frames_validated,8722,1,2534,291,2016
+r2-b310-source-recovery,gemini-3.5-flash-lite,frames_validated,15397,2,,,
+r2-b311-source,gemini-3.1-flash-lite,support_review_validated,6314,1,1228,324,527
+r2-b311-draft31,gemini-3.1-flash-lite,support_review_validated,9966,1,1517,417,2397
+r2-b311-draft35,gemini-3.1-flash-lite,support_review_validated,7397,1,1647,388,772

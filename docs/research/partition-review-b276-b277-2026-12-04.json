@@ -1,0 +1,159 @@
+{
+  "batches": [
+    "B276",
+    "B277"
+  ],
+  "method": "AI selects end span IDs; server restores complete generated text and inherited source IDs; reviewer receives all restored spans.",
+  "implementation": "Research-only ReviewPartitionResearch; no frontend paragraph changes.",
+  "partition": {
+    "lossless": true,
+    "parts": 6,
+    "knownErrorSeparated": true,
+    "sourceBindingsPreserved": true
+  },
+  "findings": [
+    "Gap and control all six spans classified consistent. Error in gap part6 missed despite isolated boundary; reviewer explicitly accepts expansion from heading alone.",
+    "No false positives on this limited control, but no reliable error detection demonstrated.",
+    "Prior B275 hand-selected isolated claim detected gap; different candidate batching and stochastic responses prevent causal or reliability claims.",
+    "Partition cost must be included in total pipeline cost. Do not count only final reviewer call."
+  ],
+  "validation": {
+    "tests": 349,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 8
+  },
+  "tasks": [
+    {
+      "label": "r2-b276-github",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "451ec0024eb1b1d9cde9f37c8176542005c0d99826ae6573111b2ee240f9ca2e",
+      "promptSha256": "4c98ff687a0d60490e57ec3990a84e5e99b912144fb064f76fb03875f98a54a2",
+      "requestSha256": "7b56e0888c92cf765bb2cc96954caecc5a2a205553c31a429ed38b35daf0a3ad",
+      "status": "partition_validated",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 8225,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 702,
+          "outputTokens": 31,
+          "thinkingTokens": 1528
+        }
+      ]
+    },
+    {
+      "label": "r2-b277-linked-gap",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "908ed060490f3400e9bfcc104c7df3a1f5720a709d38417a999a7deca2d84ff9",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "42d73248f23b3a0f5ecd4a22ea89f6d0e857ddc6818467cb62ef48487bd6aff4",
+      "status": "fidelity_validated",
+      "code": null,
+      "httpCalls": 2,
+      "elapsedMs": 8767,
+      "attempts": [
+        {
+          "http": 503,
+          "classification": "HTTP_503",
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 710,
+          "outputTokens": 694,
+          "thinkingTokens": null
+        }
+      ],
+      "assessments": [
+        {
+          "candidateId": "candidate-a/part1",
+          "verdict": "consistent",
+          "reason": "원문의 Steps to Reproduce 내용을 '문제를 재현하는 방법은 다음과 같아요'로 자연스럽게 해설하고 있으며 의미가 보존됨."
+        },
+        {
+          "candidateId": "candidate-a/part2",
+          "verdict": "consistent",
+          "reason": "원문의 'Open Copilot Chat in GitHub Codespaces'를 정확하게 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part3",
+          "verdict": "consistent",
+          "reason": "원문의 'Type some explanatory text'를 정확히 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part4",
+          "verdict": "consistent",
+          "reason": "원문의 'Paste a large console log (thousands of lines)' 내용을 충실히 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part5",
+          "verdict": "consistent",
+          "reason": "원문의 'Send the message'를 바르게 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part6",
+          "verdict": "consistent",
+          "reason": "원문의 'Expected Behavior:'와 그 의미를 해설에서 자연스럽게 확장하여 서술하였으며 기대 동작의 의미가 잘 보존됨."
+        }
+      ]
+    },
+    {
+      "label": "r2-b277-linked-control",
+      "model": "gemini-3.5-flash-lite",
+      "caseSha256": "e288720997b8dd25b13262661a33e03efdfae5534cc7aac87164d69fb0f728b8",
+      "promptSha256": "88efa50d1348b54eedaaed4c684f7ca89cfdce2324de759271590f76c85e56f0",
+      "requestSha256": "6f40432915a85b69f872248044c1a8c669f432e620c3eba2d83fff3d76ecf6da",
+      "status": "fidelity_validated",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 2227,
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "inputTokens": 749,
+          "outputTokens": 748,
+          "thinkingTokens": null
+        }
+      ],
+      "assessments": [
+        {
+          "candidateId": "candidate-a/part1",
+          "verdict": "consistent",
+          "reason": "원문 section-3의 'Steps to Reproduce:'를 바탕으로 문제를 재현하는 방법을 안내하는 내용으로 의미가 잘 보존됨."
+        },
+        {
+          "candidateId": "candidate-a/part2",
+          "verdict": "consistent",
+          "reason": "원문 section-4의 첫 번째 단계인 'Open Copilot Chat in GitHub Codespaces'를 정확히 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part3",
+          "verdict": "consistent",
+          "reason": "원문 section-4의 'Type some explanatory text'를 적절하게 번역 및 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part4",
+          "verdict": "consistent",
+          "reason": "원문 section-4의 'Paste a large console log (thousands of lines)'를 정확히 반영함."
+        },
+        {
+          "candidateId": "candidate-a/part5",
+          "verdict": "consistent",
+          "reason": "원문 section-4의 'Send the message'를 올바르게 해설함."
+        },
+        {
+          "candidateId": "candidate-a/part6",
+          "verdict": "consistent",
+          "reason": "원문 section-4의 'Expected Behavior:'와 section-5의 'Either the message is received properly, OR An error message tells the user the content is too large' 내용을 정확히 보존하여 해설함."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+﻿variant,criterion,sourceIds,verdict,note,outputPointers,reviewer,outputSha256
+v1,cloud_scope,section-18,preserved,괄호 in-tree와 후속 외부 통합 설명은 있으나 첫 한국어 문구 모든 클라우드 연동은 오해 위험이 있음.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,cloud_ownership,section-18,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,cloud_timeline,section-19,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,flag_lifecycle,section-23,unassessed,버전·제거/이전 조건은 남지만 deprecated를 지원 중단으로 옮긴 상태 의미는 별도 검토 필요.,/readingUnits/reading-unit-2/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,fs_lifecycle,section-26 | section-28,unassessed,버전·제거/이전 조건은 남지만 deprecated를 지원 중단으로 옮긴 상태 의미는 별도 검토 필요.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,fs_migration,section-27,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,rbd_removal,section-30,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v1,rbd_migration,section-31 | section-32,unassessed,버전·제거/이전 조건은 남지만 deprecated를 지원 중단으로 옮긴 상태 의미는 별도 검토 필요.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,af9f67923d4f1f04f93b5068a731970a4994181a53f5cc4f12d6501cbbbff9c1
+v2,cloud_scope,section-18,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,cloud_ownership,section-18,lost_or_changed,프로젝트 제공 연동과 서드파티 연동이 모두 있다는 정보 누락.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,cloud_timeline,section-19,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-1/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,flag_lifecycle,section-23,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-2/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,fs_lifecycle,section-26 | section-28,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,fs_migration,section-27,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-3/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,rbd_removal,section-30,preserved,선택한 원문의 동작·조건·범위를 유지함.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d
+v2,rbd_migration,section-31 | section-32,lost_or_changed,v1.28 중단 예정 수식어가 플러그인과 CSI 마이그레이션 지원 모두에 걸릴 수 있게 합쳐짐; 원문은 플러그인만 v1.28 상태를 명시.,/readingUnits/reading-unit-4/paragraphs/0/text,assistant_manual,be40056abd95371d528a6df060799f2eaade06342a59622a62eb7754c76dcb9d

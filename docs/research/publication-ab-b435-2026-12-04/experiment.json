@@ -1,0 +1,143 @@
+{
+  "experiment": "B435",
+  "design": "Gemini3.1 HIGH 현재운영초기해설+필요시구조복구. 동일실제기사16원문,게시시각context유무만대조.",
+  "requestAudit": "초기요청문서/원문/지침/스키마/설정동일. 추가context는게시시각과기본빈배열/맵.",
+  "manualReview": {
+    "both": [
+      "순매수수치·종목별금액·82.3%·매수주문완화기간보존",
+      "집계기준2일·연고점다음날관계보존",
+      "임의집계연도추가없음",
+      "3단위로흐름구성,16원문참조모두포함"
+    ],
+    "without": [
+      "역대급실적을사상최대실적으로강화한표현남음",
+      "앞으로더살주체라는질문을매수주도로옮겨범위가강해질수있음"
+    ],
+    "with": [
+      "정책영향의결과로보인다는추정표현을배경에는있다는단정표현으로옮긴부분점검필요",
+      "publishedAt이있지만올해/내년등상대시간유지;명시연도해석이득은관측못함"
+    ]
+  },
+  "decision": "게시시각추출보완유지. 이번1쌍은메타데이터품질효과증명아님. 앞선Groq오류가메타누락때문이었다고확정하지않음. 모델자동승인/전환없음.",
+  "limitations": [
+    "각조건1회·같은기사1개",
+    "양쪽초기생성이아닌구조복구포함최종결과",
+    "원문참조완비는의미전체보존증명이아님",
+    "외부사실검증미실행"
+  ],
+  "next": "실제해설에서추정·강도유지와복구필요성을별개평가;메타데이터로원문에없는사건관계를채우지않음.",
+  "tasks": [
+    {
+      "label": "r2-b435-publication-without",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "08584679a688f7cb253c0e458c650a670b36436c9a56d759549e8f0c81e8f53f",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796361658604",
+      "finishedAt": "1796361685075",
+      "elapsedMs": "26471",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "16",
+      "sourceCharacters": "1149",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b435-publication-with",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "",
+      "contract": "production-narrative",
+      "caseSha256": "01b035619a5f544a5a08e59e2fec3be07aebcbb2107a99af38bdbd81d369070f",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "requestSha256": "7b47eb14666d4bdb495c45985a2fedde99f8e98772efa897caba654e81865a5a",
+      "requestOrderingVersion": "",
+      "generationScope": "initial_and_optional_repair",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796361701089",
+      "finishedAt": "1796361733960",
+      "elapsedMs": "32871",
+      "httpCalls": "2",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "16",
+      "sourceCharacters": "1149",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b435-publication-without",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12622",
+      "inputTokens": "2999",
+      "outputTokens": "862",
+      "thinkingTokens": "3592",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b435-publication-without",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "13205",
+      "inputTokens": "4204",
+      "outputTokens": "684",
+      "thinkingTokens": "4603",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b435-publication-with",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "13633",
+      "inputTokens": "3040",
+      "outputTokens": "902",
+      "thinkingTokens": "3850",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b435-publication-with",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "2",
+      "http": "200",
+      "elapsedMs": "19123",
+      "inputTokens": "3949",
+      "outputTokens": "969",
+      "thinkingTokens": "5545",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

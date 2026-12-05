@@ -1,0 +1,195 @@
+{
+  "scope": "independent_source_candidate_extraction",
+  "reviewer": "assistant_manual",
+  "findings": [
+    "오류 해설에서 Caltech→임무 관리 주장을 별도 프레임으로 추출했다.",
+    "원문에서는 JPL 행위자의 qualifiers에 Caltech 관리를 남겼다. 대상 연결은 구조적으로 별도 타입이 아니라 묵시적이다.",
+    "정상 수정 해설은 Caltech 관리를 JPL의 qualifier로 남겼으나 개발 대상을 우주선으로 추측했다. 원문 프레임은 임무였다.",
+    "행위자·대상 문자열 비교만으로 의미 일치 판정하면 별칭/생략/번역 차이와 추측 때문에 오탐 가능하다.",
+    "B282는 프레임을 수동 교정하지 않고 원문과 함께 미검증 보조 자료로만 제공한다."
+  ],
+  "tasks": [
+    {
+      "label": "r2-b281-source",
+      "model": "gemini-3.1-flash-lite",
+      "status": "frames_validated",
+      "elapsedMs": 28338,
+      "httpCalls": 2,
+      "caseSha256": "8c4c7c2c4d53c3c8908ea7faea1252f94ded82d6e803e72d4f3a318fc4cb880d",
+      "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+      "outputSha256": "16c88a698d9b693af9f4a0fe9df418d1c42480f175a0ab89dc59292100146372",
+      "frames": {
+        "section-16": [
+          {
+            "action": "유로파 클리퍼 임무 개발 주도",
+            "actor": "NASA JPL",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "캘텍(Caltech) 관리",
+              "존스 홉킨스 응용물리학연구소(APL)와 협력",
+              "NASA 과학 임무 부서를 위함"
+            ],
+            "target": "유로파 클리퍼 임무",
+            "sourceQuote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+          },
+          {
+            "action": "우주선 본체 설계",
+            "actor": "존스 홉킨스 응용물리학연구소(APL)",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "NASA JPL, 고다드 우주비행센터, 마샬 우주비행센터, 랭글리 연구센터와 협력"
+            ],
+            "target": "우주선 본체",
+            "sourceQuote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+          },
+          {
+            "action": "프로그램 관리 실행",
+            "actor": "마샬 우주비행센터 행성 임무 프로그램 사무국",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "유로파 클리퍼 임무",
+            "sourceQuote": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+          }
+        ],
+        "section-17": [
+          {
+            "action": "발사 서비스 관리",
+            "actor": "NASA 발사 서비스 프로그램",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "NASA 케네디 우주센터 기반"
+            ],
+            "target": "유로파 클리퍼 우주선 발사 서비스",
+            "sourceQuote": "NASA’s Launch Services Program, based at NASA Kennedy, managed the launch service for the Europa Clipper spacecraft."
+          }
+        ]
+      }
+    },
+    {
+      "label": "r2-b281-changed",
+      "model": "gemini-3.1-flash-lite",
+      "status": "frames_validated",
+      "elapsedMs": 46179,
+      "httpCalls": 2,
+      "caseSha256": "eaca8e9ebb4ade503b6e2c2548cc5d23de0db45d0a776e939de388955f2eb6a4",
+      "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+      "outputSha256": "44bc9cd506dac1181c92cc7d2ee974bdbf88eafa401cc892a53a854896925ea4",
+      "frames": {
+        "section-1": [
+          {
+            "action": "미션 관리",
+            "actor": "캘텍 (캘리포니아 패서디나)",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "이 미션",
+            "sourceQuote": "이 미션은 캘리포니아 패서디나의 캘텍이 관리하며, 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "개발 주도",
+            "actor": "나사 JPL",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "나사 과학임무국을 위해",
+              "존스홉킨스 응용물리학연구소(APL)와 협력"
+            ],
+            "target": "이 미션",
+            "sourceQuote": "이 미션은 캘리포니아 패서디나의 캘텍이 관리하며, 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "설계",
+            "actor": "APL",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력"
+            ],
+            "target": "우주선 본체",
+            "sourceQuote": "이 미션은 캘리포니아 패서디나의 캘텍이 관리하며, 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "프로그램 관리",
+            "actor": "마셜의 행성 미션 프로그램 사무소",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "프로그램",
+            "sourceQuote": "이 미션은 캘리포니아 패서디나의 캘텍이 관리하며, 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "발사 서비스 관리",
+            "actor": "케네디 우주센터의 나사 발사서비스 프로그램",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "발사 서비스",
+            "sourceQuote": "이 미션은 캘리포니아 패서디나의 캘텍이 관리하며, 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          }
+        ]
+      }
+    },
+    {
+      "label": "r2-b281-control",
+      "model": "gemini-3.1-flash-lite",
+      "status": "frames_validated",
+      "elapsedMs": 5305,
+      "httpCalls": 1,
+      "caseSha256": "e537660b601cecb2a0cd2809730db92d84011d92c35fcb6702de36232f22adeb",
+      "promptSha256": "c0f03996ad7f24c8b1cca1a295e1a4f1b5f7ca4444b686e9548a9f37e9248d51",
+      "outputSha256": "00dcb62318c16533fd9fa24b46a45136cb5944bccdfddcfe8e0d2588a8491521",
+      "frames": {
+        "section-1": [
+          {
+            "action": "개발 주도",
+            "actor": "나사 JPL",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "나사 과학임무국을 위함",
+              "존스홉킨스 응용물리학연구소(APL)와 협력",
+              "캘리포니아 패서디나 캘텍 관리 하"
+            ],
+            "target": "우주선",
+            "sourceQuote": "캘리포니아 패서디나의 캘텍이 관리하는 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "우주선 본체 설계",
+            "actor": "존스홉킨스 응용물리학연구소(APL)",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력"
+            ],
+            "target": "우주선 본체",
+            "sourceQuote": "캘리포니아 패서디나의 캘텍이 관리하는 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "프로그램 관리",
+            "actor": "마셜 행성 미션 프로그램 사무소",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [],
+            "target": "프로그램",
+            "sourceQuote": "캘리포니아 패서디나의 캘텍이 관리하는 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          },
+          {
+            "action": "발사 서비스 관리",
+            "actor": "나사의 발사서비스 프로그램",
+            "attribution": "",
+            "kind": "reported_event",
+            "qualifiers": [
+              "케네디 우주센터 소재"
+            ],
+            "target": "발사 서비스",
+            "sourceQuote": "캘리포니아 패서디나의 캘텍이 관리하는 나사 JPL이 워싱턴의 나사 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 개발을 주도했어요. 우주선 본체는 APL이 JPL, 고다드 우주비행센터, 마셜 우주비행센터, 랭글리 연구소와 협력해 설계했고, 프로그램 관리는 마셜의 행성 미션 프로그램 사무소가 맡았어요. 발사 서비스는 케네디 우주센터에 있는 나사의 발사서비스 프로그램이 관리했어요."
+          }
+        ]
+      }
+    }
+  ]
+}

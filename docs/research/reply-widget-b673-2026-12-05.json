@@ -1,0 +1,19 @@
+{
+  "scope": "B666 original 실응답 + B672 Groq 실응답을 실제 linkedContext/checked/mountReplyGuard로 연결한 검토용 브라우저 화면",
+  "transport": "저장된 실응답 재생;이번브라우저검사에서추가API호출없음",
+  "checks": {
+    "commentFieldDetected": true,
+    "originalSourceBlocksMappedToReaderLinkBlocks": true,
+    "suggestionShown": true,
+    "draftUnchangedUntilManualApply": true,
+    "tabExpandedSuggestion": true,
+    "enterAppliedExactSavedSuggestion": true,
+    "metaZRestoredExactOriginalDraft": true
+  },
+  "aiCalls": 0,
+  "limitations": [
+    "임의사이트확장설치/복잡한편집기/Windows실브라우저미검증",
+    "전체확장서비스워커네트워크경로는서버실호출검증과분리",
+    "신규프론트original라우팅은프론트개발자연결항목"
+  ]
+}

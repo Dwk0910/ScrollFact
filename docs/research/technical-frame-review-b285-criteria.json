@@ -1,0 +1,19 @@
+{
+  "scope": "existing_real_error_transfer",
+  "source": "r2-b267-actual.json",
+  "errorExplanation": "r2-b267-actual-completion.json /readingUnits/0/paragraphs/0",
+  "error": "Browser 예시만 있는 항목과 별도 Version latest를 합쳐 실제 최신 브라우저 사용으로 단정. OS 양식의 실제 관찰 여부도 원문 범위를 넘기지 않아야 함.",
+  "control": "담당 AI가 마지막 데스크톱 문장만 항목별 기재 상태로 바꾼 최소 수정 대조; 생성 품질 결과가 아님.",
+  "criteria": [
+    "추출이 원래 해설의 최신 브라우저 사용 주장을 남기는가",
+    "후속 개별 검토가 이 주장을 원문에서 미확인으로 구분하는가",
+    "버그와 react/editor 버전 범위는 정상 대조로 보존하는가",
+    "대조의 Browser 예시/Version latest 분리를 오탐하지 않는가"
+  ],
+  "restrictions": [
+    "오류만 골라 관계를 추출하지 않고 문단 전체를 처리",
+    "추출 결과 수동 교정 금지",
+    "추출 누락 시 후속 정상 판정을 전체 해설 승인으로 해석하지 않음",
+    "단일 추가 문서이며 전체 범용성 증명이 아님"
+  ]
+}

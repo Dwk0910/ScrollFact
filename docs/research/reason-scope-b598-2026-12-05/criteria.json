@@ -1,0 +1,26 @@
+{
+  "candidate": "reason scope clarification only, no schema or example change",
+  "reviewBeforeCalls": [
+    "CommentPositionsResearch already provides per-position reasons/refs, yet B473 lost semantics. Do not recreate that structure.",
+    "Existing single-comment contract defines explicit reason but does not specify handling distinct targets in one reason string."
+  ],
+  "maximumHttpCalls": 4,
+  "cases": [
+    "B595/B596 Korean simple + compound",
+    "B401 real English thread all eight comments"
+  ],
+  "requirements": [
+    "Keep explicit positive reasons on simple comments",
+    "Do not transform camera storage question into overall lighting reason",
+    "Preserve repair timing/AND conditions/alternatives",
+    "No new target/stance flips",
+    "Real thread: no inferred future compatibility reason; preserve explicit reasons of C1/C3/C4/C5/C7",
+    "No deletion of conditions to make reason look safe"
+  ],
+  "adoption": "Any new material error or unresolved compound meaning loss blocks production adoption. No second candidate or prompt rewrite on these cases in this batch.",
+  "limits": [
+    "known development cases, not independent holdout",
+    "historical baseline; compare same request data/config but not controlled simultaneous sampling"
+  ],
+  "status": "frozen_before_calls"
+}

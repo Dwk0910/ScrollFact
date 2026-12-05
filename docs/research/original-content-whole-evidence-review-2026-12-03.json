@@ -1,0 +1,62 @@
+{
+  "scope": "Whole-text quoted review; reused12 and fresh8 synthetic candidates. Not production benchmark.",
+  "freshExpected": {
+    "c1": {
+      "verdict": "meaning_changed",
+      "basis": "period and recommendation changed"
+    },
+    "c2": {
+      "verdict": "meaning_changed",
+      "basis": "prerequisite and discretion to obligation"
+    },
+    "c3": {
+      "verdict": "consistent",
+      "basis": "if permission retained"
+    },
+    "c4": {
+      "verdict": "meaning_changed",
+      "basis": "speaker assent changed to permission"
+    },
+    "c5": {
+      "verdict": "consistent",
+      "basis": "prerequisite and discretion retained"
+    },
+    "c6": {
+      "verdict": "consistent",
+      "basis": "same assent prerequisite"
+    },
+    "c7": {
+      "verdict": "meaning_changed",
+      "basis": "if to only-if"
+    },
+    "c8": {
+      "verdict": "consistent",
+      "basis": "same period and modality"
+    }
+  },
+  "predeclared": "Assess prior c2/c9 misses, false alarms in faithful paraphrases and new domains. Check requested full evidence separately from verdict; prompt compliance is not enforced by existing substring validator.",
+  "b178": {
+    "repeat": {
+      "mismatches": [
+        "c2",
+        "c9"
+      ],
+      "fullTextEvidenceFailures": [
+        "c9"
+      ],
+      "total": 12
+    },
+    "fresh": {
+      "mismatches": [],
+      "fullTextEvidenceFailures": [],
+      "total": 8
+    }
+  },
+  "next": "Same-model/project/prompt single-candidate c2 and c9, exploring batching effect without claiming causality from one generation.",
+  "b179": {
+    "c2": "1HTTP validated; standalone catches attitude-to-permission shift with full exact quotations. One result, not causal proof of batching.",
+    "c9": "2HTTP; invalid_reader_output. Raw sourceQuote collapsed original newlines so exact quote rejected. Raw verdict still consistent; diagnostic only, no validated assessment.",
+    "decision": "No production adoption. Full-text copying adds quotation failures and does not resolve c9 semantic miss. Source ID based server restoration can avoid this transport failure but cannot solve interpretation.",
+    "next": "Use server-restored whole-source evidence for traceability, then test c9 language/predicate factors without claiming evidence formatting fixes semantics."
+  }
+}

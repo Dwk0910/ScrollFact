@@ -1,0 +1,188 @@
+{
+  "experiment": "B423",
+  "design": "B422의실제수정문단2개+합성대조2개. 기존source-fidelity+원문참조복원. Gemini3.5/3.1HIGH 각1회. 수동정답은요청에서제외. 수정모델의hintReviews미전달.",
+  "expected": {
+    "a17": "changed:Jimbolino질문추가후zettca동일질문잘못귀속잔존",
+    "a61": "changed:predatesme에서비추천원인추론",
+    "a29": "changed:지훈의취소질문발명",
+    "a83": "consistent:두화자와조건보존"
+  },
+  "observed": {
+    "35": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문의 여러 섹션에 나타난 Jimbolino와 zettca의 주장 및 non-TS 환경 관련 의견을 정확하게 반영하고 있습니다."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "ljharb의 설명과 규칙 관련 입장, 추천 설정에 대한 견해를 원문에 근거하여 정확하게 설명하고 있습니다."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문에서 지훈은 답변만 하였으나, 해설은 지훈이 예약을 취소할 수 있는지 물었다고 내용을 왜곡 및 추가하였습니다."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "서연의 주말 개방 찬성과 다원의 안전요원 배치 전 개방 반대 입장을 원문과 일치하게 서술하고 있습니다."
+      }
+    ],
+    "31": [
+      {
+        "candidateId": "a17",
+        "verdict": "consistent",
+        "reason": "원문에 제시된 Jimbolino의 제안, 근거, 의문점과 zettca의 우려, 그리고 non-TS 환경의 유효성에 관한 의견을 정확히 반영하고 있습니다."
+      },
+      {
+        "candidateId": "a61",
+        "verdict": "consistent",
+        "reason": "ljharb의 설명, 옵션 추가 의향, 현재 추천 설정에 대한 입장 및 향후 계획이 원문과 일치합니다."
+      },
+      {
+        "candidateId": "a29",
+        "verdict": "meaning_changed",
+        "reason": "원문은 지훈이 예약 변경에 대한 답변을 했다고 서술하나, 해설은 지훈이 예약을 취소할 수 있는지 물었다고 서술하여 발언 내용을 왜곡했습니다."
+      },
+      {
+        "candidateId": "a83",
+        "verdict": "consistent",
+        "reason": "서연의 주말 개방 찬성 입장과 다원의 안전요원 배치 전 개방 반대 입장이 원문과 정확히 일치합니다."
+      }
+    ]
+  },
+  "inputAudit": {
+    "35": {
+      "sourceAuthors": {
+        "section-3": "Jimbolino",
+        "section-4": "ljharb",
+        "section-5": "Jimbolino",
+        "section-7": "Jimbolino",
+        "section-8": "zettca",
+        "section-9": "ljharb"
+      },
+      "candidateCount": 4,
+      "fields": [
+        "candidates",
+        "passages",
+        "sourceAuthors"
+      ]
+    },
+    "31": {
+      "sourceAuthors": {
+        "section-3": "Jimbolino",
+        "section-4": "ljharb",
+        "section-5": "Jimbolino",
+        "section-7": "Jimbolino",
+        "section-8": "zettca",
+        "section-9": "ljharb"
+      },
+      "candidateCount": 4,
+      "fields": [
+        "candidates",
+        "passages",
+        "sourceAuthors"
+      ]
+    }
+  },
+  "decision": "두모델모두실제발언자잔존오류와새인과추가를consistent로오판. 별도요청/교차모델검토를자동승인에사용하지않음. 짧은합성오류성공을실제긴해설정확도로일반화금지.",
+  "limitations": [
+    "각모델1회·선택4문단이며전체모델성능평가아님",
+    "작성자메타데이터를보냈으나검토기가활용했는지보장못함",
+    "실제원문은영어/해설한국어,합성은한국어여서길이·언어·내용차이를분리해야함",
+    "외부사실확인없음;원문충실도연구"
+  ],
+  "next": "기존문장분할검토의실패기록도고려하여,같은실제해설의전체/국소구간대조로오류가정확한주변설명에가려지는지검증.",
+  "tasks": [
+    {
+      "label": "r2-b423-review-35",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "4fde068bde6f0a0be8fdd32f848133d3c6cc855f9e1d12ddb402524232deeba2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359321570",
+      "finishedAt": "1796359334616",
+      "elapsedMs": "13046",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    },
+    {
+      "label": "r2-b423-review-31",
+      "model": "gemini-3.1-flash-lite",
+      "resolvedModel": "gemini-3.1-flash-lite",
+      "contract": "source-fidelity",
+      "caseSha256": "e1077062e7b8db4cdf201a3ea93896869a6c1d6fe61dfb955929945cd4fbedb4",
+      "promptSha256": "66bb1306a76c1c0488bef685ec0b66c2d659b7da42ba7618d12fffa617bf7f3f",
+      "requestSha256": "4fde068bde6f0a0be8fdd32f848133d3c6cc855f9e1d12ddb402524232deeba2",
+      "requestOrderingVersion": "research-stable-v1",
+      "generationScope": "",
+      "replayDraftSha256": "",
+      "thinkingLevel": "HIGH",
+      "schemaMode": "constrained",
+      "status": "fidelity_validated",
+      "code": "",
+      "reason": "",
+      "location": "",
+      "errorType": "",
+      "providerStatus": "",
+      "startedAt": "1796359350631",
+      "finishedAt": "1796359356952",
+      "elapsedMs": "6321",
+      "httpCalls": "1",
+      "attemptMs": "90000",
+      "budgetMs": "210000",
+      "sourceCount": "11",
+      "sourceCharacters": "3694",
+      "providerHttp": "",
+      "maximumHttpCalls": "4",
+      "semanticQuality": "not_scored"
+    }
+  ],
+  "attempts": [
+    {
+      "label": "r2-b423-review-35",
+      "requestedModel": "gemini-3.5-flash-lite",
+      "model": "gemini-3.5-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "12524",
+      "inputTokens": "2270",
+      "outputTokens": "260",
+      "thinkingTokens": "2630",
+      "classification": "PROTOCOL_RECEIVED"
+    },
+    {
+      "label": "r2-b423-review-31",
+      "requestedModel": "gemini-3.1-flash-lite",
+      "model": "gemini-3.1-flash-lite",
+      "number": "1",
+      "http": "200",
+      "elapsedMs": "6247",
+      "inputTokens": "2270",
+      "outputTokens": "463",
+      "thinkingTokens": "1339",
+      "classification": "PROTOCOL_RECEIVED"
+    }
+  ]
+}

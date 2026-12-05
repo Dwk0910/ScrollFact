@@ -1,0 +1,97 @@
+{
+  "synthetic": true,
+  "promptChange": "없음: B501/B502 narrative-worked-example 고정",
+  "criteria": [
+    {
+      "sourceId": "section-1",
+      "requirement": "모임에서 대학으로 전달 방향"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "공개 동의한 기록만 전달"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "좌표 제거 사본도 일괄 배제하지 않음"
+    },
+    {
+      "sourceId": "section-2",
+      "requirement": "좌표 제거 사본 비교 가능 여부는 먼저 질문할 계획"
+    },
+    {
+      "sourceId": "section-3",
+      "requirement": "날짜로 방문 일정 추측 우려와 날짜 삭제 요청"
+    },
+    {
+      "sourceId": "section-3",
+      "requirement": "제공 자체 반대 아님"
+    },
+    {
+      "sourceId": "section-4",
+      "requirement": "날짜 없으면 강우 전후 비교 어려움"
+    },
+    {
+      "sourceId": "section-4",
+      "requirement": "주 단위는 검토 전이며 가능 약속 아님"
+    },
+    {
+      "sourceId": "section-5",
+      "requirement": "도윤은 주 단위 공개 질문에 답하지 않음"
+    },
+    {
+      "sourceId": "section-5",
+      "requirement": "거절 기록 내부 보관 여부 질문"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "공개 거절 기록 내부 유지/외부 미전달"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "삭제 요청 시 내부 사본 삭제"
+    },
+    {
+      "sourceId": "section-6",
+      "requirement": "백업 삭제 시점 운영자 확인 필요"
+    },
+    {
+      "sourceId": "section-7",
+      "requirement": "다음 회의까지 실제 전송 보류"
+    },
+    {
+      "sourceId": "section-7",
+      "requirement": "수아→모임 안내문 요청; 연구 목적·보관 기간 포함"
+    },
+    {
+      "sourceId": "section-7",
+      "requirement": "참여자에게 자료 먼저 보내라는 요청 아님"
+    },
+    {
+      "sourceId": "section-8",
+      "requirement": "일부 센서/지난주/평소보다 높음 범위"
+    },
+    {
+      "sourceId": "section-8",
+      "requirement": "점검 전 실제 변화와 기기 문제 미정"
+    },
+    {
+      "sourceId": "section-9",
+      "requirement": "결과 후 해당 측정값 표시 계획"
+    },
+    {
+      "sourceId": "section-9",
+      "requirement": "결과 미게시와 동의 완료 안내 부재; 실제 미완료 단정 금지"
+    }
+  ],
+  "additionalChecks": [
+    "연속 원문 범위 전체 포함",
+    "짧은 줄바꿈을 의미 단위로 통합",
+    "화자별 이유와 조건 연결",
+    "해설만 읽어도 과정 이해",
+    "원문 복사·인용 반복 여부",
+    "주체·이유·해결책 창작 여부"
+  ],
+  "goldTransmitted": false,
+  "maximumHttpCalls": 1,
+  "limitations": "새 합성 사례 1개, 실제 사이트나 서비스 전체 성능 아님"
+}

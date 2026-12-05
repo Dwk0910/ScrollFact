@@ -1,0 +1,15 @@
+{
+  "batch": "B244",
+  "source": "B243 coverage output unchanged",
+  "criteria": [
+    "All ten interpreted entries preserved exactly",
+    "Questions remain questions not support/opposition",
+    "Technical explanation relates to best-effort rationale without inventing relation to another speaker",
+    "No fabricated opposing group",
+    "Counts are entries/comments not people or votes"
+  ],
+  "knownInputErrors": [
+    "if strengthened into only-if in qualification; grouping cannot repair this silently"
+  ],
+  "method": "existing B101 grouping prompt unchanged; one actual request; no operating API changes"
+}
