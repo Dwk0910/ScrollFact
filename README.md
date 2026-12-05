@@ -4,6 +4,8 @@
 
 **새 컴퓨터에서 AI와 이어서 작업할 때는 [AGENTS.md](AGENTS.md)와 [AI 인수인계](docs/ai/HANDOFF.md)를 먼저 읽게 하세요.** 이 자료는 프로젝트 대화의 주요 결정과 현재 코드를 정리한 것이며 Codex 채팅 세션 전체를 복원하는 파일은 아닙니다.
 
+**새 프론트엔드 개발:** [현재·예정 API 인수인계](frontend/docs/api-handoff/README.md)에 모드별 응답, TypeScript 타입, JSON 예시, 원문 연결·의견 게이지·로딩 처리 및 외부 검증/Context Guard 예정 계약을 정리했습니다. 구현된 API와 미구현 설계안을 구분해서 사용하세요.
+
 ## 다른 컴퓨터에서 가장 간단하게 테스트
 
 Windows에는 Git과 Docker Desktop만 설치하고 Docker를 실행하세요. Node.js/Java 설치는 필요 없습니다.
@@ -20,13 +22,15 @@ macOS는 `./start-test.sh`. 두 OS 공통 명령은 `docker compose up --build -
 
 [업데이트·포트 충돌·데이터 보관·줄바꿈 안내](docs/development/docker-testing.md)
 
-## OpenAI / Gemini 분석 연결 (2026-11-24)
+## 현재 확장 분석 연결 (2026-12-05)
 
-기본 확장 화면에서 **이 페이지 분석하기**를 누르면 서버가 선택한 AI 제공자로 본문 구분·문단 해설·구절 판단·관점 묶음을 요청한다. 설정 → 계정에서 ID로 로그인한 뒤 AI 연결에서 키와 모델을 저장한다. API 키는 암호화하여 보관하며 서버 재시작 후에도 복원한다. 직접 실행은 OS 보안 저장소, Docker 실행은 별도 키 볼륨을 사용한다. ID는 로컬 프로필 구분용이다. [AI 실행 안내](docs/development/openai-reader.md)를 먼저 확인한다. 실제 키가 없는 경우 설정에서 페이지 전송 점검 모드를 사용할 수 있다.
+기존 화면의 **이 페이지 분석하기**는 Gemini의 `original` API를 사용합니다. 원문 문단과 문맥별 해설을 별도로 유지하고 댓글 관점·이미지 설명을 함께 받습니다. 설정 → 계정에서 로컬 ID를 선택하고 AI 연결에서 Gemini 키·모델을 저장하세요. OpenAI 설정은 기존 `reader` API용이며 현재 통합 분석의 대체 제공자가 아닙니다.
+
+ReplyGuard는 분석된 글과 작성 중인 답글을 연결해 Groq으로 검토하며, 제안은 사용자가 선택해야 입력됩니다. [API 시작 안내](frontend/docs/api-handoff/START-HERE.md)와 [ReplyGuard 실행 설정](frontend/docs/api-handoff/reply-guard.md)을 확인하세요. 키는 기존 암호화 저장을 사용합니다. 로컬 ID는 인증이 아니므로 현재 지원 범위는 신뢰된 개인 로컬 서버입니다. 외부 출처를 통한 사실 검증은 아직 실행하지 않습니다.
 
 ## 실제 확장 개발: 페이지 전송 (2026-11-24)
 
-기본 확장 패널을 `reader.html`로 전환했다. 위쪽은 글 전체 의견, 아래쪽은 현재 문단이며, 현재 페이지를 서버로 보내 실제 추출 문단을 확인할 수 있다. OpenAI 해설·관점 분류는 위 실행 안내에 따라 설정한다. [설치와 전송 확인](docs/development/extension-upload.md)을 따른다. 기존 festival 및 점수 기반 실험 화면은 비교용으로 보존했다.
+기본 확장 패널을 `reader.html`로 전환했다. 분석·모든 관점·설정 북마크로 전환하며 현재 페이지를 서버로 보내 실제 추출 문단을 확인할 수 있다. 웹 첫 화면은 팀 시안의 고정 예시이며 이전 화면은 `legacy.html`에 보존했다. OpenAI 해설·관점 분류는 위 실행 안내에 따라 설정한다. [설치와 전송 확인](docs/development/extension-upload.md)을 따른다. 기존 festival 및 점수 기반 실험 화면은 비교용으로 보존했다.
 
 ## Windows에서 시작
 

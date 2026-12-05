@@ -1,0 +1,88 @@
+{
+  "analysisId": "example-perspectives",
+  "snapshotId": "33333333-3333-4333-8333-333333333333",
+  "document": {
+    "url": "https://example.org/library",
+    "title": "도서관 일요일 운영 안내"
+  },
+  "schemaVersion": "1.0",
+  "kind": "perspectives",
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다."
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "selector": "#comments > p:nth-of-type(1)",
+      "text": "평일에는 시간이 없어 일요일 개방에 찬성해요."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#comments > p:nth-of-type(2)",
+      "text": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요."
+    }
+  ],
+  "commentAreaDetected": true,
+  "perspectives": [
+    {
+      "label": "일요일 이용 기회 확대",
+      "entries": [
+        {
+          "blockId": "comment-1",
+          "quote": "평일에는 시간이 없어 일요일 개방에 찬성해요.",
+          "reason": "평일에 이용할 시간이 없다고 밝혔어요."
+        }
+      ]
+    },
+    {
+      "label": "직원 충원을 전제로 검토",
+      "entries": [
+        {
+          "blockId": "comment-2",
+          "quote": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요.",
+          "reason": "직원을 충원하지 않은 상태에서 운영을 늘리는 데 반대했어요."
+        }
+      ]
+    }
+  ],
+  "commentInterpretations": [
+    {
+      "blockId": "comment-1",
+      "target": "일요일 개방",
+      "position": "찬성",
+      "reason": "평일에는 시간이 없음",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-2",
+      "target": "직원 충원 없는 일요일 운영",
+      "position": "반대",
+      "reason": "",
+      "qualification": "직원 충원 없이 운영하는 경우"
+    }
+  ],
+  "analysisStatus": "analyzed",
+  "model": "example-model-not-a-selection",
+  "inputTokens": 1200,
+  "outputTokens": 400,
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {
+      "comment-1": "독자A",
+      "comment-2": "독자B"
+    }
+  }
+}

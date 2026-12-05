@@ -1,0 +1,369 @@
+{
+  "generatedAtUtc": "2026-12-05T08:10:56.749321+00:00",
+  "newApiCalls": 0,
+  "sources": [
+    {
+      "file": "ledger.json",
+      "sha256": "57a5d56d70b72eab5253ceefb160ff88af013f93b2f20a6a9dd6e0e93964cfda",
+      "taskRecords": 1535,
+      "recordedAttempts": 1511,
+      "declaredCallsWithoutAttemptRecord": 315
+    },
+    {
+      "file": "groq-ledger.json",
+      "sha256": "878c117e33569c2996453dd59a8f5399e2aecf02a39f2b6948f31d896db98f65",
+      "taskRecords": 83,
+      "recordedAttempts": 84,
+      "declaredCallsWithoutAttemptRecord": 0
+    }
+  ],
+  "models": [
+    {
+      "provider": "Gemini",
+      "model": "gemini-2.5-flash",
+      "recordedAttempts": 2,
+      "http2xx": 0,
+      "http2xxRateOverRecordedAttempts": 0.0,
+      "httpStatusCounts": {
+        "404": 2
+      },
+      "successLatencyP50Ms": null,
+      "successLatencyP95Ms": null,
+      "successLatencySamples": 0,
+      "tokens": {
+        "input": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        },
+        "outputProviderNative": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        },
+        "reasoning": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "recordedAttempts": 427,
+      "http2xx": 372,
+      "http2xxRateOverRecordedAttempts": 0.8711943793911007,
+      "httpStatusCounts": {
+        "0": 15,
+        "200": 372,
+        "503": 37,
+        "400": 3
+      },
+      "successLatencyP50Ms": 9847,
+      "successLatencyP95Ms": 21464,
+      "successLatencySamples": 372,
+      "tokens": {
+        "input": {
+          "knownSum": 943937,
+          "reportedAttempts": 372,
+          "unreportedAttempts": 55
+        },
+        "outputProviderNative": {
+          "knownSum": 263215,
+          "reportedAttempts": 372,
+          "unreportedAttempts": 55
+        },
+        "reasoning": {
+          "knownSum": 980587,
+          "reportedAttempts": 363,
+          "unreportedAttempts": 64
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.5-flash-lite",
+      "recordedAttempts": 1040,
+      "http2xx": 884,
+      "http2xxRateOverRecordedAttempts": 0.85,
+      "httpStatusCounts": {
+        "200": 884,
+        "503": 139,
+        "0": 13,
+        "400": 4
+      },
+      "successLatencyP50Ms": 9346,
+      "successLatencyP95Ms": 21451,
+      "successLatencySamples": 884,
+      "tokens": {
+        "input": {
+          "knownSum": 3283134,
+          "reportedAttempts": 884,
+          "unreportedAttempts": 156
+        },
+        "outputProviderNative": {
+          "knownSum": 703101,
+          "reportedAttempts": 884,
+          "unreportedAttempts": 156
+        },
+        "reasoning": {
+          "knownSum": 2554128,
+          "reportedAttempts": 698,
+          "unreportedAttempts": 342
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.6-flash",
+      "recordedAttempts": 20,
+      "http2xx": 7,
+      "http2xxRateOverRecordedAttempts": 0.35,
+      "httpStatusCounts": {
+        "503": 9,
+        "0": 4,
+        "200": 7
+      },
+      "successLatencyP50Ms": 36120,
+      "successLatencyP95Ms": 49130,
+      "successLatencySamples": 7,
+      "tokens": {
+        "input": {
+          "knownSum": 16915,
+          "reportedAttempts": 7,
+          "unreportedAttempts": 13
+        },
+        "outputProviderNative": {
+          "knownSum": 4333,
+          "reportedAttempts": 7,
+          "unreportedAttempts": 13
+        },
+        "reasoning": {
+          "knownSum": 18517,
+          "reportedAttempts": 7,
+          "unreportedAttempts": 13
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.8-flash",
+      "recordedAttempts": 14,
+      "http2xx": 0,
+      "http2xxRateOverRecordedAttempts": 0.0,
+      "httpStatusCounts": {
+        "0": 4,
+        "503": 10
+      },
+      "successLatencyP50Ms": null,
+      "successLatencyP95Ms": null,
+      "successLatencySamples": 0,
+      "tokens": {
+        "input": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 14
+        },
+        "outputProviderNative": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 14
+        },
+        "reasoning": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 14
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemma-4-26b-a4b-it",
+      "recordedAttempts": 6,
+      "http2xx": 0,
+      "http2xxRateOverRecordedAttempts": 0.0,
+      "httpStatusCounts": {
+        "0": 2,
+        "503": 4
+      },
+      "successLatencyP50Ms": null,
+      "successLatencyP95Ms": null,
+      "successLatencySamples": 0,
+      "tokens": {
+        "input": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 6
+        },
+        "outputProviderNative": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 6
+        },
+        "reasoning": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 6
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemma-4-31b-it",
+      "recordedAttempts": 2,
+      "http2xx": 0,
+      "http2xxRateOverRecordedAttempts": 0.0,
+      "httpStatusCounts": {
+        "503": 1,
+        "0": 1
+      },
+      "successLatencyP50Ms": null,
+      "successLatencyP95Ms": null,
+      "successLatencySamples": 0,
+      "tokens": {
+        "input": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        },
+        "outputProviderNative": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        },
+        "reasoning": {
+          "knownSum": null,
+          "reportedAttempts": 0,
+          "unreportedAttempts": 2
+        }
+      },
+      "outputSemantics": "candidate output excludes separately reported thinking",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-120b",
+      "recordedAttempts": 73,
+      "http2xx": 55,
+      "http2xxRateOverRecordedAttempts": 0.7534246575342466,
+      "httpStatusCounts": {
+        "200": 55,
+        "429": 9,
+        "400": 6,
+        "413": 2,
+        "unreported": 1
+      },
+      "successLatencyP50Ms": 6435,
+      "successLatencyP95Ms": 17867,
+      "successLatencySamples": 55,
+      "tokens": {
+        "input": {
+          "knownSum": 159449,
+          "reportedAttempts": 55,
+          "unreportedAttempts": 18
+        },
+        "outputProviderNative": {
+          "knownSum": 146737,
+          "reportedAttempts": 55,
+          "unreportedAttempts": 18
+        },
+        "reasoning": {
+          "knownSum": 113391,
+          "reportedAttempts": 55,
+          "unreportedAttempts": 18
+        }
+      },
+      "outputSemantics": "completion includes reasoning; do not add reasoning again",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "recordedAttempts": 4,
+      "http2xx": 3,
+      "http2xxRateOverRecordedAttempts": 0.75,
+      "httpStatusCounts": {
+        "400": 1,
+        "200": 3
+      },
+      "successLatencyP50Ms": 4484,
+      "successLatencyP95Ms": 6400,
+      "successLatencySamples": 3,
+      "tokens": {
+        "input": {
+          "knownSum": 12205,
+          "reportedAttempts": 3,
+          "unreportedAttempts": 1
+        },
+        "outputProviderNative": {
+          "knownSum": 7840,
+          "reportedAttempts": 3,
+          "unreportedAttempts": 1
+        },
+        "reasoning": {
+          "knownSum": 5497,
+          "reportedAttempts": 3,
+          "unreportedAttempts": 1
+        }
+      },
+      "outputSemantics": "completion includes reasoning; do not add reasoning again",
+      "semanticAccuracy": null
+    },
+    {
+      "provider": "Groq",
+      "model": "qwen/qwen3.8-27b",
+      "recordedAttempts": 7,
+      "http2xx": 1,
+      "http2xxRateOverRecordedAttempts": 0.14285714285714285,
+      "httpStatusCounts": {
+        "400": 4,
+        "200": 1,
+        "429": 2
+      },
+      "successLatencyP50Ms": 4556,
+      "successLatencyP95Ms": 4556,
+      "successLatencySamples": 1,
+      "tokens": {
+        "input": {
+          "knownSum": 3252,
+          "reportedAttempts": 1,
+          "unreportedAttempts": 6
+        },
+        "outputProviderNative": {
+          "knownSum": 2063,
+          "reportedAttempts": 1,
+          "unreportedAttempts": 6
+        },
+        "reasoning": {
+          "knownSum": 1024,
+          "reportedAttempts": 1,
+          "unreportedAttempts": 6
+        }
+      },
+      "outputSemantics": "completion includes reasoning; do not add reasoning again",
+      "semanticAccuracy": null
+    }
+  ],
+  "notes": [
+    "Accumulated research observations, not a controlled model ranking or production SLA.",
+    "HTTP success is not structural or semantic success. Semantic accuracy is not inferred.",
+    "Token sums contain reported attempts only; missing is not zero. Task usage is not added.",
+    "Gemini candidate output excludes separately reported thinking; Groq completion includes reasoning.",
+    "Latency is per successful HTTP attempt, not time to complete an article or a multistage task.",
+    "Model names are recorded historical request names, not a recommendation of current availability.",
+    "This HTML/JSON is a snapshot. The research runners continue recording their own ledgers automatically."
+  ]
+}

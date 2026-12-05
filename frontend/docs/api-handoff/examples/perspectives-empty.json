@@ -1,0 +1,38 @@
+{
+  "analysisId": "example-no-comments",
+  "snapshotId": "44444444-4444-4444-8444-444444444444",
+  "document": {
+    "url": "https://example.org/library",
+    "title": "도서관 일요일 운영 안내"
+  },
+  "schemaVersion": "1.0",
+  "kind": "perspectives",
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다."
+    }
+  ],
+  "comments": [],
+  "commentAreaDetected": true,
+  "perspectives": [],
+  "commentInterpretations": [],
+  "analysisStatus": "no_comments",
+  "model": "",
+  "inputTokens": 0,
+  "outputTokens": 0,
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  }
+}

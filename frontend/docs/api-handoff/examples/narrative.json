@@ -1,0 +1,59 @@
+{
+  "analysisId": "example-narrative",
+  "snapshotId": "22222222-2222-4222-8222-222222222222",
+  "document": {
+    "url": "https://example.org/library",
+    "title": "도서관 일요일 운영 안내"
+  },
+  "schemaVersion": "1.0",
+  "kind": "narrative",
+  "htmlBytes": 2048,
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다."
+    }
+  ],
+  "model": "example-model-not-a-selection",
+  "inputTokens": 1000,
+  "outputTokens": 300,
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  },
+  "linkedSourceUrls": [],
+  "scope": {
+    "analyzedContent": "body_text",
+    "commentsNotAnalyzed": 2,
+    "imagesNotAnalyzed": 0,
+    "verificationStatus": "not_requested"
+  },
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "title": "직원 충원을 전제로 한 일요일 운영",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "text": "도서관은 다음 달부터 일요일에도 문을 열 계획이라고 밝혔어요. 다만 **직원 충원이 완료되어야** 운영을 시작한다는 조건이 붙어 있어요."
+        }
+      ]
+    }
+  ]
+}

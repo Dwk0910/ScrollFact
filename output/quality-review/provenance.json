@@ -1,0 +1,73 @@
+{
+  "generatedFromExistingOutputs": true,
+  "apiCalls": 0,
+  "files": [
+    {
+      "file": "r2-b01-naver-input.json",
+      "sha256": "9a9f200f954df24ad2a30b3ceefcea128aec841fc2a20024d06bb1e28b9734cf"
+    },
+    {
+      "file": "r2-b508-input.json",
+      "sha256": "c9c4dc4736dabb8f258f9a73857c82ca2032228efe6527505b8241a9c8506070"
+    },
+    {
+      "file": "r2-b549-direct-text.json",
+      "sha256": "651efee2f52f1730adcdfdc26e36399f55c494241e0e61812ed995b7ec900977"
+    },
+    {
+      "file": "groq-b547-relation-retelling-resume-groq-output.json",
+      "sha256": "1c95f732d218f56b37afa4ef4603809419e5a022ac331822945b39654e911888"
+    },
+    {
+      "file": "r2-b550-gemini-community-transfer-completion.json",
+      "sha256": "5fab350b888780ffc747231f7596622608aa4b165593de2941ae4285017db37c"
+    },
+    {
+      "file": "groq-b512-concise-budget-groq-reading-units.json",
+      "sha256": "350364c870d913ef8920f721e9825d7d99225e181febb677cf1ba6918bd2a7e4"
+    },
+    {
+      "file": "r2-b554-style-project-control-completion.json",
+      "sha256": "419e9836e55042f0b4885ef2dc0ef0e8fd8c13f83d2a7aa353b0509a6f83c046"
+    },
+    {
+      "file": "r2-b573-production-community-35-initial-output.json",
+      "sha256": "6b9f5bad5dd7d5381f3d4c1976d66e1c315a48c19ed2133441759b72ad04ac1e"
+    },
+    {
+      "file": "r2-b574-relational-explanation-community-initial-output.json",
+      "sha256": "c8e43c440b955359b16c7afebe0aaff09f04ecd387ef59c7854e7be6f9e26dac"
+    },
+    {
+      "file": "r2-b576-relational-firefox-resume-initial-output.json",
+      "sha256": "89e7ddd21d6987d74d2fe9174e7e9b324ec0737aabce0b47cba9645e276b42a2"
+    },
+    {
+      "file": "r2-b577-firefox-baseline-initial-output.json",
+      "sha256": "fa97acdaac6f1452e7141d0ebe4b5f7f4e5d32754c12f559e67d50c6a9bf0e4a"
+    },
+    {
+      "file": "docs/research/attributed-reference-b581-2026-12-05/reference.json",
+      "sha256": "3c8ba19a7f9bc853e00a1b3ce6818bcc5ac5042624a2ecf2c6e9427dc9776aaf",
+      "kind": "assistant_authored_reference_not_model_response"
+    }
+  ],
+  "productionStyle": {
+    "source": "docs/research/narrative-service-style-2026-12-04/production-repaired.json",
+    "sha256": "eb6c7f2aaf7b987752d66e660760692a8c84bdd601621ca7c65ccf1aedaf6505",
+    "section": "production-style",
+    "verbatimText": true
+  },
+  "groqProductionCommunity": {
+    "source": "docs/research/narrative-service-style-2026-12-04/b564-answer.json",
+    "sha256": "fb7d4805eb4b7d8e1fa4070cd3a907f4b620899d87f15c2850b1a3b188f46555",
+    "section": "groq-production-community",
+    "verbatimText": true
+  },
+  "gemini31Community": {
+    "source": "docs/research/narrative-service-style-2026-12-04/b565-answer.json",
+    "sha256": "11d910d8f8993cf6d1387522dc95eb8589ea3ef9c4a4258ca2bfb63d46fa1c17",
+    "section": "gemini31-community",
+    "verbatimText": true
+  }
+}

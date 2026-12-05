@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.0",
+  "htmlBytes": 2048,
+  "document": {
+    "url": "https://example.org/library",
+    "title": "도서관 일요일 운영 안내"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다."
+    }
+  ],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "title": "직원 충원을 전제로 한 일요일 운영",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "text": "도서관은 다음 달부터 일요일에도 문을 열 계획이라고 밝혔어요. 다만 **직원 충원이 완료되어야** 운영을 시작한다는 조건이 붙어 있어요."
+        }
+      ]
+    }
+  ],
+  "linkedSourceUrls": [],
+  "kind": "original",
+  "analysisId": "55555555-5555-4555-8555-555555555555",
+  "snapshotId": "66666666-6666-4666-8666-666666666666",
+  "comments": [
+    {
+      "id": "comment-1",
+      "selector": "#comments > p:nth-of-type(1)",
+      "text": "평일에는 시간이 없어 일요일 개방에 찬성해요."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#comments > p:nth-of-type(2)",
+      "text": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요."
+    }
+  ],
+  "commentAreaDetected": true,
+  "images": [],
+  "perspectives": [
+    {
+      "label": "일요일 이용 기회 확대",
+      "entries": [
+        {
+          "blockId": "comment-1",
+          "quote": "평일에는 시간이 없어 일요일 개방에 찬성해요.",
+          "reason": "평일에 이용할 시간이 없다고 밝혔어요."
+        }
+      ]
+    },
+    {
+      "label": "직원 충원을 전제로 검토",
+      "entries": [
+        {
+          "blockId": "comment-2",
+          "quote": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요.",
+          "reason": "직원을 충원하지 않은 상태에서 운영을 늘리는 데 반대했어요."
+        }
+      ]
+    }
+  ],
+  "commentInterpretations": [
+    {
+      "blockId": "comment-1",
+      "target": "일요일 개방",
+      "position": "찬성",
+      "reason": "평일에는 시간이 없음",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-2",
+      "target": "직원 충원 없는 일요일 운영",
+      "position": "반대",
+      "reason": "",
+      "qualification": "직원 충원 없이 운영하는 경우"
+    }
+  ],
+  "opinionStatus": "analyzed",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {
+      "comment-1": "독자A",
+      "comment-2": "독자B"
+    }
+  },
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다.",
+      "checks": [
+        {
+          "quote": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다.",
+      "checks": [
+        {
+          "quote": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-1",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "평일에는 시간이 없어 일요일 개방에 찬성해요.",
+      "checks": [
+        {
+          "quote": "평일에는 시간이 없어 일요일 개방에 찬성해요.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-2",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요.",
+      "checks": [
+        {
+          "quote": "직원 충원 없이 일요일까지 일하게 해서는 안 돼요.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "example-model-not-a-selection",
+      "inputTokens": 1000,
+      "outputTokens": 300
+    },
+    {
+      "stage": "sources",
+      "model": "example-model-not-a-selection",
+      "inputTokens": 900,
+      "outputTokens": 200
+    },
+    {
+      "stage": "opinions",
+      "model": "example-model-not-a-selection",
+      "inputTokens": 1200,
+      "outputTokens": 400
+    }
+  ],
+  "inputTokens": 3100,
+  "outputTokens": 900
+}

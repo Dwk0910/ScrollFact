@@ -1,0 +1,12 @@
+{
+  "analysisId": "55555555-5555-4555-8555-555555555555",
+  "snapshotId": "66666666-6666-4666-8666-666666666666",
+  "status": "failed",
+  "error": "분석에 실패했습니다. 이 문구는 화면 개발용 합성 예시입니다.",
+  "failure": {
+    "code": "provider_failed",
+    "httpStatus": 502,
+    "providerHttpStatus": 503,
+    "action": "retry_later"
+  }
+}

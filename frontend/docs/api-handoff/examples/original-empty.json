@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "htmlBytes": 2048,
+  "document": {
+    "url": "https://example.org/library",
+    "title": "도서관 일요일 운영 안내"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다."
+    }
+  ],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "title": "직원 충원을 전제로 한 일요일 운영",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1",
+            "section-2"
+          ],
+          "text": "도서관은 다음 달부터 일요일에도 문을 열 계획이라고 밝혔어요. 다만 **직원 충원이 완료되어야** 운영을 시작한다는 조건이 붙어 있어요."
+        }
+      ]
+    }
+  ],
+  "linkedSourceUrls": [],
+  "kind": "original",
+  "analysisId": "77777777-7777-4777-8777-777777777777",
+  "snapshotId": "66666666-6666-4666-8666-666666666666",
+  "comments": [],
+  "commentAreaDetected": false,
+  "images": [],
+  "perspectives": [],
+  "commentInterpretations": [],
+  "opinionStatus": "no_comments",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  },
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다.",
+      "checks": [
+        {
+          "quote": "도서관은 다음 달부터 일요일에도 문을 열겠다고 밝혔다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다.",
+      "checks": [
+        {
+          "quote": "일요일 운영은 직원 충원이 완료되는 경우에 시작한다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "example-model-not-a-selection",
+      "inputTokens": 1000,
+      "outputTokens": 300
+    },
+    {
+      "stage": "sources",
+      "model": "example-model-not-a-selection",
+      "inputTokens": 900,
+      "outputTokens": 200
+    }
+  ],
+  "inputTokens": 1900,
+  "outputTokens": 500
+}

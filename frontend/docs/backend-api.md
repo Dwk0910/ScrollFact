@@ -1,5 +1,7 @@
 # ScrollFact REST API · v1
 
+> **2026-12-04 새 프론트 개발 안내:** [현재·예정 API 인수인계](api-handoff/README.md)를 먼저 읽으세요. 이 문서 아래에는 과거 점수형 `analysis/1.0` 계약이 함께 남아 있습니다. 새 `narrative`, `perspectives`, 1단계 `not_requested` 및 외부 검증 예정 계약은 인수인계 문서를 기준으로 합니다. 현재 reader 응답을 점수형 sections/overview로 읽지 마세요.
+
 > 최신 확장은 `mode: reader`로 설정에서 선택한 OpenAI/Gemini 분석을 요청합니다. 로컬 프로필에 저장한 키·모델 또는 서버 환경 설정을 사용합니다. 아래 diagnostic 설명은 전송 점검 모드에 해당합니다. 실행 및 schemaVersion 2.0 계약은 [OpenAI 안내](../../docs/development/openai-reader.md)를 참고하세요.
 
 기계 판독용 계약: [OpenAPI 3.1](../../backend/ScrollFact/src/main/resources/static/openapi.yaml). 구현: Spring Boot + SQLite. AI 제공자는 `AnalysisEvaluator` 인터페이스로 교체한다.

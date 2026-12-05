@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-05",
+  "scope": "초기 계약 검증과 날짜별 후속 기록. 현재 배포/연결 상태는 READINESS.md를 따른다. 과거 기록의 당시 미완료 사항을 현재 상태로 해석하지 않는다.",
+  "endpoints": {
+    "count": 15,
+    "comparison": "실제SpringController method/path와일치"
+  },
+  "resultExamples": {
+    "count": 6,
+    "dtoTopLevelFields": "Java record와일치",
+    "sourceReferences": "pass",
+    "stageTokenSums": "pass"
+  },
+  "typescript": "strict tsc current-api/client/6예시 통과",
+  "clientTests": {
+    "passed": 13,
+    "failed": 0,
+    "coverage": [
+      "UTF8/gzip/multipart",
+      "멱등키보존",
+      "비동기실패",
+      "완료결과조회",
+      "HTTP오류/RetryAfter",
+      "폴링취소와서버삭제구분",
+      "설정키생략",
+      "동기ReplyGuard",
+      "네트워크실패중복방지",
+      "작업/캡처ID불일치차단"
+    ]
+  },
+  "existingApiTests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "frontendChecks": {
+    "lint": "passed",
+    "build": "passed;기존500kB청크경고",
+    "checkExtension": "passed;91files"
+  },
+  "apiCalls": 0,
+  "limitations": [
+    "참고클라이언트의DTO타입은전체런타임스키마검증기가아님",
+    "공개다중사용자보안/서비스SLA미검증",
+    "planned-api는미구현"
+  ],
+  "commands": [
+    "node --test frontend/docs/api-handoff/tests/client.test.mjs",
+    "python3 frontend/docs/api-handoff/tests/verify-contract.py",
+    "npm run lint",
+    "npm run build",
+    "npm run test:api",
+    "npm run check:extension"
+  ],
+  "progressOperationUpdate": {
+    "date": "2026-12-05",
+    "change": "WorkProgress.operation retains original body/sources/opinions operation during provider events",
+    "backend": {
+      "tests": 533,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 10
+    },
+    "bootJar": "passed",
+    "apiContract": "15 routes / 6 examples / strict TypeScript passed",
+    "clientTests": 12,
+    "aiCalls": 0,
+    "runtimeUpdated": false,
+    "runningJarPreserved": true,
+    "uiUpdated": false,
+    "limitations": [
+      "프론트에서 operation을 표시하도록 연결 필요",
+      "실행 서버는 아직 B663 빌드"
+    ]
+  },
+  "structuredFailureUpdate": {
+    "date": "2026-12-05",
+    "change": "Persistent optional JobView.failure with recovery action; legacy error preserved",
+    "backend": {
+      "tests": 537,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 10
+    },
+    "bootJar": "passed",
+    "clientTests": 13,
+    "apiContract": "15routes/6result examples/failed JobView/strict types pass",
+    "aiCalls": 0,
+    "runtimeUpdated": false,
+    "migration": "Nullable TEXT failure_json added through existing Hibernate update; production database upgrade not yet exercised",
+    "tests": [
+      "Typed provider 429 stays distinct from backend 502",
+      "Provider 400/401/402/403/404 settings guidance",
+      "Transient 429/503/504 retry-later guidance",
+      "Legacy error-only rows readable",
+      "Restart marks interrupted job with server_restarted",
+      "Completed failed job keeps structured metadata through recovery",
+      "Client preserves metadata without retries",
+      "Provider response free text excluded"
+    ],
+    "limitations": [
+      "errorId remains in human-readable error; not a new separate field",
+      "Actions are suggestions, not success guarantees",
+      "No frontend visual changes",
+      "Live server remains B663 until controlled upgrade"
+    ]
+  },
+  "runtimeUpgrade": "B669: 기존DB복사본스키마추가/프로필동일/새서버빈본문실패저장 확인, 추가생성0",
+  "current": {
+    "runtime": "B679",
+    "frontend": "B681",
+    "contractRoutes": 15,
+    "resultExamples": 6,
+    "clientTests": 13,
+    "appApiTests": 21,
+    "uploadResumeTests": 3,
+    "installedOriginalReplyGuard": "B678 verified",
+    "technicalOriginalHttp": "B682 verified",
+    "readiness": "READINESS.md"
+  }
+}

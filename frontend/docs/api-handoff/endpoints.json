@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-05",
+  "baseUrl": "http://127.0.0.1:8080",
+  "authentication": "로컬 프로필; 사용자 인증/소유권 보호 아님",
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/v1/analyses",
+      "successStatus": 202,
+      "request": "Metadata + gzip multipart",
+      "response": "JobView",
+      "controller": "AnalysisController",
+      "localOnly": false
+    },
+    {
+      "method": "GET",
+      "path": "/v1/analyses/{id}",
+      "successStatus": 200,
+      "request": "",
+      "response": "JobView",
+      "controller": "AnalysisController",
+      "localOnly": false
+    },
+    {
+      "method": "GET",
+      "path": "/v1/analyses/{id}/result",
+      "successStatus": 200,
+      "request": "",
+      "response": "Result",
+      "controller": "AnalysisController",
+      "localOnly": false
+    },
+    {
+      "method": "DELETE",
+      "path": "/v1/analyses/{id}",
+      "successStatus": 204,
+      "request": "",
+      "response": "void",
+      "controller": "AnalysisController",
+      "localOnly": false
+    },
+    {
+      "method": "GET",
+      "path": "/v1/reader/status",
+      "successStatus": 200,
+      "request": "",
+      "response": "ReaderStatus",
+      "controller": "ReaderSettingsController",
+      "localOnly": false
+    },
+    {
+      "method": "GET",
+      "path": "/v1/reader/profile",
+      "successStatus": 200,
+      "request": "",
+      "response": "ProfileStatus",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/profile/login",
+      "successStatus": 200,
+      "request": "ProfileInput",
+      "response": "ProfileStatus",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/profile/logout",
+      "successStatus": 204,
+      "request": "{}",
+      "response": "void",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/profile/preferences",
+      "successStatus": 200,
+      "request": "PreferencesInput",
+      "response": "ProfileStatus",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/profile/forget-key",
+      "successStatus": 204,
+      "request": "ProfileInput",
+      "response": "void",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/models",
+      "successStatus": 200,
+      "request": "ModelListInput",
+      "response": "ModelItem[]",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/configuration",
+      "successStatus": 200,
+      "request": "ConfigurationInput",
+      "response": "ReaderStatus",
+      "controller": "ReaderSettingsController",
+      "localOnly": true
+    },
+    {
+      "method": "GET",
+      "path": "/v1/reader/gemini-limits",
+      "successStatus": 200,
+      "request": "",
+      "response": "GeminiLimits",
+      "controller": "GeminiLimitsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/gemini-limits",
+      "successStatus": 200,
+      "request": "GeminiLimitsInput",
+      "response": "GeminiLimits",
+      "controller": "GeminiLimitsController",
+      "localOnly": true
+    },
+    {
+      "method": "POST",
+      "path": "/v1/reader/reply-guard",
+      "successStatus": 200,
+      "request": "ReplyGuardInput",
+      "response": "ReplyGuardResult",
+      "controller": "ReplyGuardController",
+      "localOnly": false
+    }
+  ]
+}
