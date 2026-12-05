@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko" data-reply-demo>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reply Guard by ScrollFact</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7fb;color:#192437;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.025em}
+main{width:min(760px,94%);margin:auto}
+.line{display:flex;align-items:center;gap:10px}
+button{border:0;border-radius:9px;padding:9px 15px;font:inherit;font-size:14px;font-weight:600;background:#eef3fc;color:#2352ac;cursor:pointer}
+button:hover{filter:brightness(.95)}
+#reset{margin-left:auto;background:none;color:#536177}
+article{margin:clamp(22px,7vh,82px) 0 16px;padding:clamp(18px,5vw,40px);background:white;border:1px solid #e1e6ed;border-radius:20px;box-shadow:0 5px 18px #23345206}
+small,footer{font-size:13px;color:#697589}
+.category{color:#215fe4;font-size:14px;font-weight:700}
+h1{font-size:clamp(22px,4vw,29px);line-height:1.4;letter-spacing:-.045em;margin:7px 0 26px}
+select{font:inherit;font-size:14px;color:#213454;background:white;border:1px solid #d5deec;border-radius:8px;padding:6px;max-width:100%}
+.thread{border-top:1px solid #e7ebf2;padding-top:24px}
+.avatar{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#ddf3ec;color:#24765c;font-weight:bold}
+p{margin:10px 0 18px;word-break:keep-all}
+#posts{white-space:pre-wrap;overflow-wrap:anywhere}
+.composer{position:relative;margin-top:78px;border:1px solid #bbc6d6;border-radius:15px;padding:16px}
+.composer:focus-within{border-color:#3575f6;box-shadow:0 0 0 3px #eaf1ff}
+textarea{width:100%;display:block;font:inherit;border:0;outline:0;resize:vertical;min-height:90px;background:white;color:inherit}
+#motionPreview{position:absolute;left:-1px;bottom:calc(100% + 7px);width:42px;height:0}
+#motionPreview[hidden]{display:none!important}
+#motionToggle[aria-pressed=true]{background:#245be6;color:white}
+.composer .line{flex-wrap:wrap}
+#send{margin-left:auto;color:white;background:#202c40}
+#send:disabled{opacity:.45;cursor:default}
+footer{text-align:center;margin-bottom:40px}
+@media(max-width:480px){button{padding:8px 10px}}
+</style>
+<main><article data-reply-thread>
+<div class="line"><div class="category">교육 · 자유토론</div><button id="reset">처음으로</button></div>
+<h1>학교에서 스마트폰 사용을 금지해야 할까요?</h1>
+<label>토론 예시 <select id="scenario"><option>일괄 금지에 반대하는 이유</option><option>수업 중 제한에 찬성하는 이유</option><option>수업 시간과 쉬는 시간의 구분</option></select></label>
+<p data-reply-article>현재는 수업 시간에만 스마트폰 사용을 제한합니다. 학교는 제한 시간을 쉬는 시간까지 늘리는 방안을 검토하고 있습니다.</p>
+<div class="thread"><div class="line"><span class="avatar">김</span><b>김하늘</b><small>12분 전</small></div>
+<p data-reply-context>수업 중 사용 제한에는 찬성하지만, 쉬는 시간까지 일괄 금지하는 데는 반대해요. 쉬는 시간에는 가족과 연락할 수 있어야 하니까요.</p></div>
+<div id="posts"></div>
+<div class="composer" data-reply-anchor><div id="motionPreview" hidden></div><textarea data-reply-guard aria-label="답글 작성" placeholder="여기를 눌러 답글을 작성해 보세요."></textarea>
+<div class="line"><button id="sample">예시 입력</button><button id="motionToggle" aria-pressed="false">로딩과 체크 보기</button><button id="undo" hidden>되돌리기</button><button id="send" disabled>답글 등록</button></div></div>
+</article><footer>체험 화면 · 답글은 이 화면에만 표시됩니다.<br>준비된 원문과 관점을 사용합니다. 체험용 체크는 수정 제안이 없다는 뜻입니다. 예시 입력 후 Tab으로 근거를 보고, 다시 Tab으로 답글을 바꿔 보세요.</footer></main>
+<script type="module">
+__WIDGET__
+const brand='__LOGO__',guardCSS=__CSS__
+const scenarios=[
+  {name:'김하늘',comment:'일괄 금지에는 반대해요. 급할 때 가족과 연락할 수도 있어야 하고, 학생이 스스로 사용을 조절할 기회도 필요하다고 봐요.',
+   draft:'수업 중에는 스마트폰을 금지해야죠. 반대하는 사람들은 공부할 생각이 없는 거 아닌가요?',
+   label:'일괄 금지 반대',quote:'학생이 스스로 사용을 조절할 기회',reason:'급한 가족 연락과 스스로 사용을 조절할 기회를 중요하게 봐요.'},
+  {name:'이민준',comment:'수업 중에는 스마트폰 사용을 제한하면 좋겠어요. 옆자리에서 계속 화면이 켜지면 저도 수업에 집중하기 어렵더라고요.',
+   draft:'저는 사용 금지에 반대해요. 찬성하는 사람들은 학생들을 통제하고 싶은 거 아닌가요?',
+   label:'수업 중 제한 찬성',quote:'저도 수업에 집중하기 어렵더라고요',reason:'다른 학생의 화면이 자신의 수업 집중에도 영향을 준다고 봐요.'},
+  {name:'김하늘',comment:document.querySelector('[data-reply-context]').textContent,
+   draft:'수업 중에도 스마트폰 사용을 허용하자는 의견에는 동의하기 어렵습니다. 저는 수업 시간에는 사용을 제한해야 한다고 생각합니다.',
+   label:'시간대 구분',quote:'쉬는 시간까지 일괄 금지하는 데는 반대해요',reason:'수업 중 제한에는 찬성하지만 쉬는 시간에는 가족과 연락할 수 있어야 한다고 봐요.'}
+]
+const current=()=>scenarios[document.querySelector('#scenario').selectedIndex]
+const articleNode=document.querySelector('[data-reply-article]'),articleText=articleNode.textContent
+function showScenario(){
+  const item=current()
+  document.querySelector('.thread b').textContent=item.name
+  document.querySelector('.avatar').textContent=item.name[0]
+  document.querySelector('[data-reply-context]').textContent=item.comment
+}
+showScenario()
+// Feed prepared observations through the same source matching as the extension.
+mountReplyGuard(brand,guardCSS,(field,draft)=>{
+  const item=current()
+  const link={passages:[{id:'article',selector:'[data-reply-article]',text:articleText}],
+    comments:[{id:'reply',selector:'[data-reply-context]',text:item.comment}],blocks:[],
+    perspectives:[{label:item.label,entries:[{blockId:'reply',quote:item.quote,reason:item.reason}]}]}
+  const context=linkedContext(link,field,draft,selector=>{
+    const element=document.querySelector(selector)
+    return element?{element,text:element.textContent}:null
+  })
+  return {...context,origin:'체험 예시'}
+})
+const draft=document.querySelector('textarea'),byId=id=>document.getElementById(id)
+const demoMotion=byId('motionPreview'),toggleMotion=byId('motionToggle')
+demoMotion.attachShadow({mode:'open'}).innerHTML=`<style>${guardCSS}:host{position:absolute;z-index:1}</style><div class="shell busy"><div class="row"><span class="logo">${guardMark(brand)}</span></div></div>`
+let motionTimer
+function showMotion(on){
+  clearTimeout(motionTimer)
+  const shell=demoMotion.shadowRoot.querySelector('.shell')
+  function cycle(busy){
+    shell.classList.toggle('busy',busy)
+    shell.classList.toggle('settled',!busy)
+    motionTimer=setTimeout(()=>cycle(!busy),busy?2150:1450)
+  }
+  if(on)cycle(true)
+  demoMotion.hidden=!on
+  toggleMotion.setAttribute('aria-pressed',String(on))
+  toggleMotion.textContent=on?'반복 중지':'로딩과 체크 보기'
+}
+toggleMotion.onclick=()=>{draft.blur();showMotion(demoMotion.hidden)}
+draft.addEventListener('focus',()=>showMotion(false))
+draft.addEventListener('input',()=>{
+  byId('undo').hidden=true
+  byId('send').disabled=!draft.value.trim()
+})
+draft.addEventListener('scrollfact-reply-applied',()=>{byId('undo').hidden=false})
+function setDraft(value){draft.focus();draft.value=value;draft.dispatchEvent(new InputEvent('input',{bubbles:true}))}
+byId('sample').onclick=()=>setDraft(current().draft)
+byId('scenario').onchange=()=>{
+  showMotion(false);showScenario()
+  draft.value=drafts.get(current())||''
+  draft.dispatchEvent(new InputEvent('input',{bubbles:true}))
+}
+const drafts=new Map()
+draft.addEventListener('input',()=>drafts.set(current(),draft.value))
+byId('undo').onclick=()=>{draft.focus();document.execCommand('undo')}
+byId('send').onclick=()=>{
+  const p=document.createElement('p')
+  p.textContent='나 · 방금 전\n'+draft.value
+  byId('posts').append(p);setDraft('');draft.blur()
+}
+byId('reset').onclick=()=>{byId('posts').replaceChildren();setDraft('');draft.blur()}
+</script></html>
