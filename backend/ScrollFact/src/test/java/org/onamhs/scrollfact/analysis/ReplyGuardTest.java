@@ -17,6 +17,17 @@ class ReplyGuardTest {
         "draftQuote":"모든 사용에 반대하네요","reason":"상대도 수업 중 제한에는 찬성해요. 반대하는 범위를 구분했어요.",
         "text":"저도 수업 중 제한에 찬성합니다. 쉬는 시간 금지에 반대하시는 건가요?"}
         """); }
+    @Test void explicitPersonalStanceNeverTurnsIntoAnAttributionErrorOrCallsTheProvider() throws Exception {
+        for(String draft:java.util.List.of("나는 실명 공개 의무에도 찬성이야.","저는 선택 참여에도 반대합니다.","난 무료 이용에는 동의해요.")) {
+            assertTrue(ReplyGuardController.personalPositionOnly(draft));
+            var value=input().deepCopy();((com.fasterxml.jackson.databind.node.ObjectNode)value).put("draft",draft);
+            var controller=new ReplyGuardController(json,"","unused",URI.create("http://127.0.0.1:1/unreachable"));
+            assertFalse(controller.review(value).getBody().path("needed").asBoolean());
+        }
+        for(String draft:java.util.List.of("나는 상대가 무료 이용도 반대한다고 해서 반대야.","당신은 무료 이용도 반대하네요.","나는 인상이 확정이라서 반대야.","나는 찬성이야. 상대도 찬성한다는 뜻이네."))
+            assertFalse(ReplyGuardController.personalPositionOnly(draft));
+    }
+
     @Test
     @org.junit.jupiter.api.condition.EnabledIfEnvironmentVariable(named="SCROLLFACT_REPLY_GUARD_LIVE",matches="true")
     void liveGroqSmoke() throws Exception {

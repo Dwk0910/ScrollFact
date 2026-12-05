@@ -99,3 +99,7 @@ textarea:focus{outline:1px solid #aec8fc;outline-offset:4px}
 #reason{margin:5px 0 0;font-size:14px;line-height:1.55;word-break:keep-all}
 .comparison{margin-top:10px;padding-top:10px;border-top:1px solid #dfe5ef}
 @container (max-width:360px){.comparison div{grid-template-columns:1fr;gap:1px}}
+
+.review-state{font-size:11px;color:#64748b;white-space:nowrap;padding:0 9px;order:1;line-height:1.4}.review-state:empty{display:none}.shell:has(.review-state:not(:empty)){min-width:180px}
+
+.row>.logo{order:0}.row>.actions{order:2}.shell:not(.wide) .actions{display:none}.wide .review-state{display:none}

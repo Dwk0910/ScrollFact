@@ -46,7 +46,14 @@ public class ReplyGuardController {
         '제가 확인한 바에 따르면', '검증 결과', '사실과 다릅니다'처럼 별도 확인을 했다는 말은 새로 넣지 않는다.
         원문의 예측·평가·주장도 확정 사실로 바꾸지 않는다. 작성자가 초안에서 직접 확인했다고 쓴 내용은
         그 자기 보고를 유지할 수 있지만 AI가 확인한 것으로 설명하거나 확인 범위를 늘리면 안 된다.
-        고칠 구절만 최소한으로 고친다. 나머지 초안의 입장·말투는 보존한다.
+        고칠 구절만 최소한으로 고친다. 나머지 초안의 입장·이유·확신 정도는 보존한다.
+        reason과 text의 새 문장은 항상 자연스러운 존댓말로 작성한다. 입력이 반말이어도 제안 전문은 존댓말이다.
+        draftQuote와 quote는 원문 인용이므로 말투를 바꾸지 않는다. 반말이라는 이유만으로 needed=true로 만들지 않는다.
+        개입하려면 (1) 초안의 특정 표현, (2) 이를 바로잡을 원문 구절, (3) 둘 사이의 범위·조건·발언자·확실성 차이를 모두 설명할 수 있어야 한다.
+        막연히 공격적이거나 불편하다는 이유, 원문에 없는 의도를 AI가 추측한 경우에는 개입하지 않는다.
+        예: 상대가 선택 참여에 찬성하고 초안이 “나는 선택 참여도 반대야”이면 needed=false다.
+        예: 원문이 “인상을 검토한다”인데 초안이 “인상 확정이네. 난 반대야”이면
+        “기사에서는 인상을 검토한다고 설명합니다. 저는 인상에 반대합니다.”처럼 오독만 고치고 반대 입장은 유지한다.
         원문에 있는 이유라도 초안 작성자의 찬성 근거·효과 주장으로 덧붙이지 않는다.
         style은 오해를 풀어 쓰는 방식이지 새 신념·양보·정중한 훈계·불필요한 질문을 만들라는 뜻이 아니다.
         다음 예시는 판단 원칙 참고용이며 현재 자료의 근거가 아니다.
@@ -79,6 +86,11 @@ public class ReplyGuardController {
     @PostMapping(consumes="application/json")
     public ResponseEntity<JsonNode> review(@RequestBody JsonNode input) {
         validateInput(input);
+        if(personalPositionOnly(input.path("draft").asText())) {
+            var answer=json.createObjectNode().put("needed",false).put("basis","explicit_personal_position");
+            for(String name:List.of("issue","draftQuote","sourceId","quote","reason","text"))answer.put(name,"");
+            return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(answer);
+        }
         if(key.isBlank()) throw new ApiFailure(503,"reply_guard_not_configured","ReplyGuard 전용 Groq 키가 서버에 설정되지 않았습니다.");
         if(!capacity.tryAcquire()) throw new ApiFailure(429,"reply_guard_busy","앞선 답글 검토가 진행 중입니다. 잠시 후 다시 시도해 주세요.");
         long started=System.nanoTime();
@@ -108,6 +120,13 @@ public class ReplyGuardController {
         } catch(Exception e) { throw new ApiFailure(502,"reply_guard_invalid_response","Groq 응답을 안전하게 읽지 못했습니다.");
         } finally { capacity.release(); }
     }
+    /** Narrow exclusion: a single explicit personal stance is not a claim about another speaker. */
+    static boolean personalPositionOnly(String draft) {
+        String text=draft.strip();
+        if(text.matches("(?s).*(?:상대|당신|너|기사|본문|원문|말|주장|때문|해서|라서|니까|다고|라는|거짓|사기|확정|이미).*"))return false;
+        return text.matches("^(?:저는|나는|전|난)\\s+[^.!?…\\n\"“”‘’]{1,120}?(?:찬성|반대|동의)(?:합니다|해요|해|야|이야|입니다|이다|한다|함)?[.!?。]*$");
+    }
+
     static void validateInput(JsonNode v) {
         if(v==null || !v.isObject() || !text(v,"draft",4000) || !v.path("style").isIntegralNumber() || v.path("style").asInt()<0 || v.path("style").asInt()>2
             || !v.path("sources").isArray() || v.path("sources").isEmpty() || v.path("sources").size()>4

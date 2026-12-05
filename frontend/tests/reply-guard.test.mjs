@@ -253,6 +253,11 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   events.input(event);await flush()
   assert.ok(box.classes.has('settled'))
   delete globalThis.LanguageModel
+  // An unchanged reviewed draft keeps its result without another AI call.
+  events.input(event);await flush()
+  assert.ok(box.classes.has('settled'))
+  assert.equal(nodes.get('.review-state').textContent,'수정 제안 없음')
+  el.value='다르게 작성한 답글'
   events.input(event)
   assert.ok(box.classes.has('busy') && !box.classes.has('settled'))
   await flush()

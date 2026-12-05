@@ -64,7 +64,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
       <textarea rows="1" aria-label="추천 답글 직접 수정"></textarea>
       <span id="source" role="status"></span>
     </div></div></div>
-    <div class="row"><button class="logo" aria-label="Reply Guard">${guardMark(logo)}</button>
+    <div class="row"><span class="review-state" aria-live="polite"></span><button class="logo" aria-label="Reply Guard">${guardMark(logo)}</button>
     <div class="actions" inert><span class="kind" hidden></span><button class="preview" hidden></button>
     <kbd hidden>Tab</kbd><button id="dismiss" hidden title="제안 닫기" aria-label="제안 닫기"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
     <button class="apply" hidden title="입력창에 적용" aria-label="입력창에 적용" aria-keyshortcuts="Enter"><span class="keycap" aria-hidden="true">Enter</span><svg viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></button></div></div>
@@ -72,7 +72,10 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
   const get=<T extends HTMLElement=HTMLElement>(s:string)=>root.querySelector<T>(s)!
   const box=get('.shell'),icon=get('button.logo'),preview=get('.preview'),apply=get<HTMLButtonElement>('.apply')
   const detail=get('.detail'),editor=get<HTMLTextAreaElement>('textarea'),dismiss=get('#dismiss')
-  const status=get('.sr'),source=get('#source')
+  const status=get('.sr'),source=get('#source'),stateLabel=get('.review-state')
+  const completed=new WeakMap<HTMLElement,{key:string;data:Result|'clear'}>()
+  let failed=false
+  function state(text:string){stateLabel.textContent=text;stateLabel.hidden=!text}
   const intro=get('.intro'),row=get('.row')
   get<HTMLImageElement>('.brand img').src=logo
   icon.setAttribute('aria-controls','intro')
@@ -202,6 +205,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
   let settled=false
   function reset(busy=false){
     showIntro(false)
+    failed=false;state('')
     settled=false
     box.classList.remove('settled')
     icon.setAttribute('aria-label','Reply Guard')
@@ -214,7 +218,8 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     setWide(false);box.classList.toggle('busy',busy)
     icon.title=busy?'답글을 살펴보고 있어요':field && read(field).trim()?'연결된 원문 확인':'Reply Guard 소개'
     icon.setAttribute('aria-label',icon.title)
-    status.textContent=busy?'답글 검토 중':''
+    status.textContent=busy?'입력이 끝나면 원문과 대조합니다.':''
+    state(busy?'입력 중':'')
   }
   // Detach input handling immediately, but keep the last frame intact until
   // the exit finishes. A quick refocus can then reverse the same transition.
@@ -255,6 +260,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     apply.disabled=loading || !editor.value.trim()
   }
   function display(slot:number,data:Result){
+    state('오해 지점 제안')
     const cycling=!detail.inert && !!result
     const animate=cycling && !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
     // Keep the two text areas stable across the whole Tab cycle. A short
@@ -321,14 +327,20 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     source.textContent=''
     try{
       const signal=AbortSignal.any([controller.signal,AbortSignal.timeout(20000)])
-      const data=await reviewer(draft,context,signal,slot,[...versions.values()].map(v=>v.text))
+      state('원문과 대조 중')
+      const cacheKey=JSON.stringify([draft,key,slot])
+      const saved=completed.get(target)
+      const data=saved?.key===cacheKey?structuredClone(saved.data):await reviewer(draft,context,signal,slot,[...versions.values()].map(v=>v.text))
+      if(!controller.signal.aborted && (data==='clear' || data && typeof data!=='string'))completed.set(target,{key:cacheKey,data:structuredClone(data)})
       if(controller.signal.aborted || field!==target)return
       if(!fresh()){schedule();return}
       if(!data || typeof data==='string'){
         if(!result){
           reset()
           contextKey=key
-          settled=!!data
+          settled=data==='clear'
+          failed=!data
+          state(settled?'수정 제안 없음':data==='example-only'?'AI 검사 미실행':'검토 실패 · 눌러 재시도')
           box.classList.toggle('settled',settled)
           const message=data==='clear'?'이번 검토에서 제안할 수정이 없어요.':
             data==='example-only'?'체험 예시에 해당하는 수정 제안이 없어요. AI 검사는 실행되지 않았어요.':
@@ -347,7 +359,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     }catch(error){
       if(controller.signal.aborted)return
       if(result){loading=false;requested=index;controls();source.textContent='새 제안을 불러오지 못했어요. 다시 시도해 주세요.'}
-      else{reset();status.textContent=icon.title=error instanceof Error?error.message:'답글 검토를 완료하지 못했어요.'}
+      else{reset();failed=true;state('검토 실패 · 눌러 재시도');status.textContent=icon.title=error instanceof Error?error.message:'답글 검토를 완료하지 못했어요.'}
     }finally{if(job===controller)job=undefined}
   }
   function schedule(){
@@ -355,13 +367,13 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     original=read(field)
     reset(!!original.trim())
     if(!original.trim() || composing)return
-    timer=window.setTimeout(()=>{timer=0;return load(0)},550)
+    timer=window.setTimeout(()=>{timer=0;return load(0)},1000)
   }
   function activate(target:EventTarget|null){
     if(target===host)return
     if(target instanceof HTMLElement && target.isContentEditable) target=target.closest('[contenteditable="true"],[contenteditable=""]')
     if(requireAnalysis && target instanceof HTMLElement && readContext(target,'').origin!=='ScrollFact'){hide();return}
-    if(!commentField(target)){leave();return}
+    if(!commentField(target)){if(!job)leave();return}
     if(field===target)return
     if(target===leaving){
       cancelExit()
@@ -380,7 +392,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
   }
   document.addEventListener('focusin',e=>activate(e.target),true)
   document.addEventListener('focusout',()=>window.setTimeout(()=>{
-    if(field && document.activeElement!==host && document.activeElement!==field)leave()
+    if(field && document.activeElement!==host && document.activeElement!==field && !job)leave()
   }),true)
   document.addEventListener('input',e=>{if(e.target===field)schedule()},true)
   document.addEventListener('compositionstart',e=>{if(e.target===field){composing=true;reset(true)}},true)
@@ -443,6 +455,7 @@ export function mountReplyGuard(logo:string,css:string,readContext:ContextReader
     if(result)toggleReview()
     else if(inspecting || introducing)dismiss.click()
     else if(field && !job && !timer && !composing){
+      if(failed){schedule();return}
       if(read(field).trim())inspectContext()
       else showIntro(true)
     }
