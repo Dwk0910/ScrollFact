@@ -1,3 +1,4 @@
+import { analysisEvents } from './events.ts'
 import {
   isAnalysisJob,
   isAnalysisResponse,
@@ -99,6 +100,8 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
     const endpoint = `${baseUrl.replace(/\/$/, '')}/v1/analyses`
     let jobId: string | undefined = resumeJobId
     let terminal = false
+    let streamAvailable: boolean
+    let preview: AnalysisProgress['preview']
     const request = (url: string, init: RequestInit = {}) =>
       fetch(url, {
         ...init,
@@ -130,7 +133,9 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
       let job: AnalysisJob
       if (resumeJobId) {
         onProgress?.({ phase: 'queued' })
-        job = await readJob(await readRequest(`${endpoint}/${encodeURIComponent(resumeJobId)}`))
+        const resumed = await readRequest(`${endpoint}/${encodeURIComponent(resumeJobId)}`)
+        streamAvailable = resumed.headers.get('X-ScrollFact-Events') === '1'
+        job = await readJob(resumed)
         if (job.analysisId !== resumeJobId) throw new Error('다른 분석 작업이 도착했습니다.')
       } else {
         onProgress?.({ phase: 'compressing' })
@@ -176,12 +181,35 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
         })
         if (accepted.ok && accepted.status !== 202)
           throw new Error('서버가 비동기 분석 접수 형식을 지원하지 않습니다.')
+        streamAvailable = accepted.headers.get('X-ScrollFact-Events') === '1'
         job = await readJob(accepted)
         uploadedBytes = compressed.size
       }
       if (job.snapshotId !== snapshot.snapshotId)
         throw new Error('다른 페이지의 분석 작업이 도착했습니다.')
       jobId = job.analysisId
+      if (streamAvailable && mode === 'original' && !['completed','failed'].includes(job.status)) {
+        const streamController = new AbortController()
+        const streamSignal = AbortSignal.any([signal, streamController.signal])
+        let idle = setTimeout(() => streamController.abort(), 25_000)
+        try {
+          const response = await fetch(`${endpoint}/${encodeURIComponent(jobId)}/events`, {signal: streamSignal, cache: 'no-store'})
+          for await (const frame of analysisEvents(response, streamSignal, () => {
+            clearTimeout(idle); idle = setTimeout(() => streamController.abort(), 25_000)
+          })) {
+            if (!isRecord(frame) || !isAnalysisJob(frame.job)) throw new Error('Invalid stream frame')
+            if (frame.job.analysisId !== jobId || frame.job.snapshotId !== snapshot.snapshotId)
+              throw new Error('Invalid stream identity')
+            job = frame.job
+            if (isReadingPreview(frame.preview)) preview = frame.preview
+            if (job.status === 'completed' || job.status === 'failed') break
+            onProgress?.({phase: job.phase, sources: job.sources, detail: job.progress, preview, originalBytes: html.size, uploadedBytes})
+          }
+        } catch {
+          signal.throwIfAborted()
+          // Resume read-only polling of this same job; never create a second generation.
+        } finally { clearTimeout(idle); streamController.abort() }
+      }
       for (;;) {
         signal.throwIfAborted()
         if (job.snapshotId !== snapshot.snapshotId || job.analysisId !== jobId)
@@ -216,6 +244,7 @@ function createJobRunner<T extends { analysisId: string; snapshotId: string; doc
           phase: job.phase,
           sources: job.sources,
           detail: job.progress,
+          preview,
           originalBytes: html.size,
           uploadedBytes,
         })
@@ -375,4 +404,11 @@ export function isOriginalResult(value: unknown): value is OriginalResult {
 }
 export function createOriginalAnalyzer(baseUrl: string) {
   return createJobRunner<OriginalResult>(baseUrl, 'original', isOriginalResult)
+}
+
+function isReadingPreview(value: unknown): value is NonNullable<AnalysisProgress['preview']> {
+  return isRecord(value) && Array.isArray(value.readingUnits) && value.readingUnits.length <= 200
+    && value.readingUnits.every(unit => isRecord(unit) && typeof unit.id === 'string'
+      && typeof unit.title === 'string' && Array.isArray(unit.paragraphs) && unit.paragraphs.length <= 200
+      && unit.paragraphs.every(p => isRecord(p) && typeof p.text === 'string' && p.text.length <= 200_000))
 }

@@ -39,15 +39,17 @@ function setup(fetch) {
     FormData,
     CompressionStream,
     AbortSignal,
+    AbortController,
     DOMException,
     TypeError,
     setTimeout: (fn, ms) => setTimeout(fn, [750, 1000, 2000].includes(ms) ? 1 : ms),
     clearTimeout,
     fetch,
+    TextDecoder,
   })
   vm.runInContext(
     stripTypeScriptTypes(source('types/index.ts').replaceAll('export ', '')) +
-      '\n' +
+      '\n' + stripTypeScriptTypes(source('api/events.ts').replaceAll('export ', '')) + '\n' +
       stripTypeScriptTypes(
         source('api/analyze.ts')
           .replace(/^import[\s\S]*?from '\.\.\/types'\n/, '')
@@ -400,4 +402,38 @@ test('a resumed request must match both job and snapshot identities', async () =
 test('exhausted result reads retain the original job ID for resume', async () => {
   const api = setup(async (url, init) => url.endsWith('/result') ? response({},503) : response(completed,init.method==='POST'?202:200))
   await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal), error => error.name==='AnalysisReadInterrupted' && error.analysisId===fixture.analysisId)
+})
+
+test('streams body preview before completion, preserving one generation and final validation', async () => {
+  const data=originalFixtures[0], calls=[], progress=[]
+  const input={...snapshot,snapshotId:data.snapshotId,url:data.document.url}
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+  const finished={...running,status:'completed'}
+  const api=setup(async (url,init)=>{
+    calls.push([url,init.method??'GET'])
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events')){
+      const bytes=new TextEncoder().encode('event:analysis\r\ndata:'+JSON.stringify({job:running,preview:{readingUnits:data.readingUnits}})+'\r\n\r\n:heartbeat\n\nevent:analysis\ndata:'+JSON.stringify({job:finished})+'\n\n')
+      return new Response(new ReadableStream({start(c){for(let i=0;i<bytes.length;i+=7)c.enqueue(bytes.slice(i,i+7));c.close()}}),{headers:{'Content-Type':'text/event-stream'}})
+    }
+    if(url.endsWith('/result'))return response(data)
+    throw new Error('unexpected poll')
+  })
+  const result=await api.createOriginalAnalyzer('https://api.example.test')(input,new AbortController().signal,p=>progress.push(p))
+  assert.equal(result.analysisId,data.analysisId)
+  assert.ok(progress.some(p=>p.preview?.readingUnits[0].title===data.readingUnits[0].title))
+  assert.deepEqual(calls.map(c=>c[1]),['POST','GET','GET'])
+})
+
+test('a broken stream resumes polling without a second POST or DELETE',async()=>{
+  const data=originalFixtures[0],calls=[]
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+  const api=setup(async(url,init)=>{
+    calls.push(init.method??'GET')
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events'))return new Response('event:analysis\ndata:{broken}\n\n',{headers:{'Content-Type':'text/event-stream'}})
+    return response(url.endsWith('/result')?data:{...running,status:'completed'})
+  })
+  await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal)
+  assert.deepEqual(calls,['POST','GET','GET','GET'])
 })

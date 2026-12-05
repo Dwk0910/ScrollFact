@@ -484,3 +484,5 @@
 :is(html.night, html.dark-mode) .brand-logo-svg {
   content: url('../../../assets/branding/scrollfact-logo-dark.png');
 }
+
+.stream-progress-details>summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;padding:8px 0;color:var(--muted,#64748b);font-size:13px}.stream-progress-details>summary::-webkit-details-marker{display:none}.stream-progress-details[open]>summary svg{transform:rotate(180deg)}

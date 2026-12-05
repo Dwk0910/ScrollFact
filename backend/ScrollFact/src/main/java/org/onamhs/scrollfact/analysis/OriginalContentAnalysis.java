@@ -27,7 +27,11 @@ final class OriginalContentAnalysis {
         this.sourceReader=sourceReader; this.narrativeReader=narrativeReader; this.perspectiveReader=perspectiveReader;
     }
 
-    Completion analyze(EvaluationInput input) throws Exception {
+    Completion analyze(EvaluationInput input) throws Exception { return analyze(input, units -> {}); }
+
+    Completion analyze(EvaluationInput input, java.util.function.Consumer<List<ReadingNarrative.Unit>> ready) throws Exception { return analyze(input,ready,null); }
+
+    Completion analyze(EvaluationInput input, java.util.function.Consumer<List<ReadingNarrative.Unit>> ready, java.util.concurrent.ExecutorService executor) throws Exception {
         // Strip external evidence even for direct callers. Stage 2 is a separate user action.
         var original=new EvaluationInput(input.document(),input.passages(),List.of(),input.images(),input.progress(),input.context());
         var body=ReadingNarrative.body(original.passages());
@@ -39,23 +43,45 @@ final class OriginalContentAnalysis {
             var result=narrativeReader.analyze(new EvaluationInput(original.document(),body,List.of(),List.of(),original.progress(),
                 original.context()==null?null:original.context().forSourceIds(ids)));
             units=result.readingUnits();
+            ready.accept(units);
             stages.add(new StageUsage("body",result.model(),result.inputTokens(),result.outputTokens()));
         }
         // Keep source-level checks and image interpretation; never use their per-source summaries as the reading units.
-        stage(original,"reading_sources");
+        boolean hasComments=original.passages().stream().anyMatch(p->p.id().startsWith("comment-"));
+        // Both stages read the same original input, never each other's generated answer.
+        // The provider's existing shared rate gate and retries still apply to every request.
+        java.util.concurrent.Future<PerspectiveCompletion> opinionTask=null;
+        stage(original,hasComments && executor!=null?"reading_details":"reading_sources");
+        if(hasComments && executor!=null) {
+            var loggingContext=org.slf4j.MDC.getCopyOfContextMap();
+            opinionTask=executor.submit(()->{
+                var previous=org.slf4j.MDC.getCopyOfContextMap();
+                try {
+                    if(loggingContext!=null)org.slf4j.MDC.setContextMap(loggingContext);else org.slf4j.MDC.clear();
+                    return perspectiveReader.analyze(original);
+                } finally {if(previous!=null)org.slf4j.MDC.setContextMap(previous);else org.slf4j.MDC.clear();}
+            });
+        }
+        try {
         var sources=sourceReader.analyze(original);
         ReaderContract.validateSourceBlocks(sources.output(),original);
         var preserved=ReaderContract.preserveParagraphs(sources.output(),original);
         stages.add(new StageUsage("sources",sources.model(),sources.inputTokens(),sources.outputTokens()));
         List<Perspective> perspectives=List.of(); List<CommentInterpretation> interpretations=List.of();
-        if(original.passages().stream().anyMatch(p->p.id().startsWith("comment-"))) {
-            stage(original,"reading_opinions");
-            var result=perspectiveReader.analyze(original);
+        if(hasComments) {
+            if(opinionTask==null)stage(original,"reading_opinions");
+            PerspectiveCompletion result;
+            try {result=opinionTask==null?perspectiveReader.analyze(original):opinionTask.get();}
+            catch(java.util.concurrent.ExecutionException failure){
+                if(failure.getCause() instanceof Exception cause)throw cause;
+                throw failure;
+            }
             perspectives=result.perspectives(); interpretations=result.commentInterpretations();
             stages.add(new StageUsage("opinions",result.model(),result.inputTokens(),result.outputTokens()));
         }
         return new Completion(units,preserved.blocks(),perspectives,interpretations,List.copyOf(stages),
             stages.stream().mapToLong(StageUsage::inputTokens).sum(),stages.stream().mapToLong(StageUsage::outputTokens).sum());
+        } finally {if(opinionTask!=null)opinionTask.cancel(true);}
     }
     private static void stage(EvaluationInput input,String stage) {
         if(Thread.currentThread().isInterrupted()) throw new java.util.concurrent.CancellationException();

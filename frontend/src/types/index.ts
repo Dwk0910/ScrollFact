@@ -154,13 +154,14 @@ export interface SourceProgress {
   failed: number
 }
 export interface WorkProgress {
-  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | null
+  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
   stage: string
   paragraphs: number; comments: number; commentAreaDetected: boolean
   images: number; imagesCompleted: number; imagesFailed: number
   attempt: number; maxAttempts: number; retryAt: number
 }
 export interface AnalysisProgress {
+  preview?: { readingUnits: { id: string; title: string; paragraphs: { text: string }[] }[] }
   detail?: WorkProgress
   phase: AnalysisPhase
   sources?: SourceProgress
@@ -188,7 +189,7 @@ export function isAnalysisJob(value: unknown): value is AnalysisJob {
     return false
   if (value.progress !== undefined && value.progress !== null) {
     const p = value.progress
-    if (!isRecord(p) || typeof p.stage !== 'string' || (p.operation != null && !['reading_body','reading_sources','reading_opinions'].includes(String(p.operation)))
+    if (!isRecord(p) || typeof p.stage !== 'string' || (p.operation != null && !['reading_body','reading_sources','reading_opinions','reading_details'].includes(String(p.operation)))
       || typeof p.commentAreaDetected !== 'boolean'
       || !['paragraphs','comments','images','imagesCompleted','imagesFailed','attempt','maxAttempts','retryAt'].every(k => Number.isSafeInteger(p[k]) && Number(p[k]) >= 0)
       || Number(p.imagesCompleted) > Number(p.images) || Number(p.imagesFailed) > Number(p.imagesCompleted) || Number(p.attempt) > Number(p.maxAttempts)) return false

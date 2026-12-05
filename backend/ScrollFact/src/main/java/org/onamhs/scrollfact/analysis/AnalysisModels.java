@@ -104,7 +104,7 @@ public final class AnalysisModels {
         public WorkProgress ai(AiProgress p) {
             // Provider events describe activity within an operation, not a new top-level operation.
             String nextOperation = switch (p.stage()) {
-                case "reading_body", "reading_sources", "reading_opinions" -> p.stage();
+                case "reading_body", "reading_sources", "reading_opinions", "reading_details" -> p.stage();
                 default -> operation;
             };
             return new WorkProgress(p.stage(), paragraphs, comments, commentAreaDetected, images,

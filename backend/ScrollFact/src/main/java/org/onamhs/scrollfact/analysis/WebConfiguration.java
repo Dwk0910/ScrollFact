@@ -16,6 +16,6 @@ public class WebConfiguration implements WebMvcConfigurer {
         registry.addMapping("/v1/**").allowedOriginPatterns(origins)
             .allowedMethods("GET", "POST", "DELETE", "OPTIONS")
             .allowedHeaders("Content-Type", "Idempotency-Key")
-            .exposedHeaders("Location", "Retry-After").maxAge(3600);
+            .exposedHeaders("Location", "Retry-After", "X-ScrollFact-Events").maxAge(3600);
     }
 }

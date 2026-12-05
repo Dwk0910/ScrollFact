@@ -8,6 +8,25 @@ import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 import static org.onamhs.scrollfact.analysis.ReaderModels.*;
 
 class OriginalContentAnalysisTest {
+    @Test void publishesBodyBeforeIndependentChecksAndOverlapsOpinions() throws Exception {
+        var pool=java.util.concurrent.Executors.newFixedThreadPool(1);
+        var started=new java.util.concurrent.CountDownLatch(1);
+        var bodyReady=new java.util.concurrent.atomic.AtomicBoolean();
+        var body=new Passage("section-1","p","본문");var comment=new Passage("comment-1","aside","의견");
+        ActiveReader.NarrativeReader narrative=input->new ReadingNarrative.Completion(List.of(new ReadingNarrative.Unit("u",List.of(body.id()),"제목",List.of(new ReadingNarrative.Paragraph(List.of(body.id()),"해설")))),"n",1,2);
+        ActiveReader.PerspectiveReader opinion=input->{assertThat(bodyReady.get()).isTrue();started.countDown();return new PerspectiveCompletion(List.of(),"p",3,4);};
+        ActiveReader.RequestReader source=input->{
+            assertThat(bodyReady.get()).isTrue();
+            assertThat(started.await(2,java.util.concurrent.TimeUnit.SECONDS)).isTrue();
+            return new Completion(new Output(List.of(new Block(body.id(),"body","본문","본문",List.of()),new Block(comment.id(),"opinion","댓글","의견",List.of())),List.of()),"s",5,6);
+        };
+        try {
+            var result=new OriginalContentAnalysis(source,narrative,opinion).analyze(new EvaluationInput(new DocumentInfo("https://example.com","글"),List.of(body,comment),List.of()),units->{assertThat(units).hasSize(1);bodyReady.set(true);},pool);
+            assertThat(result.inputTokens()).isEqualTo(9);
+            assertThat(result.stages()).extracting(OriginalContentAnalysis.StageUsage::stage).containsExactly("body","sources","opinions");
+        } finally {pool.shutdownNow();}
+    }
+
     @Test void capturedJobKeepsAllProvidersAndStripsEvidenceForDirectInvocation() throws Exception {
         var gemini=mock(GeminiReader.class); when(gemini.configured()).thenReturn(true);
         var active=new ActiveReader("gemini",mock(OpenAiReader.class),gemini);

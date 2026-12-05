@@ -22,6 +22,17 @@ public class AnalysisService {
     private final ObjectMapper mapper;
     private final ThreadPoolExecutor workers = new ThreadPoolExecutor(2, 2, 0, TimeUnit.SECONDS, new ArrayBlockingQueue<>(8));
     private final ExecutorService sources = Executors.newFixedThreadPool(4);
+    record Preview(List<ReadingNarrative.Unit> readingUnits) {}
+    record StreamFrame(JobView job, Preview preview) {}
+    private final ConcurrentMap<String, Preview> previews = new ConcurrentHashMap<>();
+    private synchronized void preview(String id,List<ReadingNarrative.Unit> units) {
+        if(Thread.currentThread().isInterrupted() || terminal(find(id))) throw new CancellationException();
+        previews.put(id,new Preview(List.copyOf(units)));
+    }
+    public synchronized StreamFrame frame(String id) {
+        var job=get(id);
+        return new StreamFrame(job, previews.get(id));
+    }
     private final ConcurrentMap<String, WorkProgress> details = new ConcurrentHashMap<>();
     private final ConcurrentMap<String, Future<?>> running = new ConcurrentHashMap<>();
     public AnalysisService(AnalysisRepository repository, AnalysisEvaluator evaluator, HtmlParser parser,
@@ -66,7 +77,7 @@ public class AnalysisService {
         catch (Exception e) { throw new ApiFailure(500, "invalid_stored_result", "저장된 결과를 읽지 못했습니다."); }
     }
     public synchronized void delete(String id) {
-        details.remove(id);
+        details.remove(id); previews.remove(id);
         Future<?> task = running.remove(id);
         if (task != null) task.cancel(true);
         workers.purge();
@@ -179,7 +190,7 @@ public class AnalysisService {
                     details.computeIfPresent(id, (key, value) -> value.ai(event));
                 }, page.context());
                 if (selectedOriginal != null) {
-                    var result=selectedOriginal.analyze(evaluationInput);
+                    var result=selectedOriginal.analyze(evaluationInput, units -> preview(id,units), sources);
                     complete(id,new OriginalContentAnalysis.Result("1.0","original",id,meta.snapshotId(),evaluationInput.document(),
                         meta.htmlBytes(),page.passages(),page.comments(),page.commentAreaDetected(),
                         imageInputs.stream().map(image -> new ImageResult(image.material().id(),image.material().selector(),image.material().url(),
