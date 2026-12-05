@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "original",
+  "analysisId": "1176138e-3841-4913-9fdf-630473113587",
+  "snapshotId": "8f0ae5c2-2048-4db9-ae5b-6890f62c8647",
+  "document": {
+    "url": "https://github.com/prettier/prettier/issues/3805",
+    "title": "Retain parentheses around conditional"
+  },
+  "htmlBytes": 2769,
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > article > p:nth-of-type(1)",
+      "text": "**Prettier 1.10.2** [Playground link](https://prettier.io/playground/#N4Igxg9gdgLgprEAuc0DOMAEAzArlMTAXkwAoA3AQwBsBBAGkyuoCEBKJTAIwgmrkpRiAPkzAAOkMwAnODFzShFGrUwAyNUxrtJmPZgD8mGNNxxd+zthpo4AbkkBfEPRAQADjACW6ZKErS0hAA7gAKAQhoyCCU5BBeACYuMRjI1tS2rlzSlGAA1nIAyu65XlAA5sgmZq4JEGBpNnCuZbbSMKE55QC2lI0ZzSAAVmgAHiw5+UWU3XAAMmVw-ZluuDDuawBMy4Ml0m3RMACe7nBoYNJensnul7AA6okwABbIABwADK63ELb3Oe5orcznBpOQlq5ZABHXBeWSdSg9PpIdIrWzdLxVUyDNBlcr8ACKuAg8B2rhglC4jwSL2Qm3JOS81DxAGEIN1etEoNAISBcLYACqUqIopqORxAA) ```sh --parser typescript ``` **Input:** ```tsx const func = (valA, valB): boolean => { return (valA && valB) ? true : false; } ``` **Output:** ```tsx const func = (valA, valB): boolean => { return valA && valB ? true : false; }; ``` **Expected behavior:** Retain parentheses around conditional"
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > article > p:nth-of-type(2)",
+      "text": "Related discussion"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment-1",
+      "selector": "html > body > section > div:nth-of-type(1) > p",
+      "text": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake. See https://github.com/prettier/prettier/issues/187 for more discussion of \"unnecessary parentheses\"."
+    },
+    {
+      "id": "comment-2",
+      "selector": "html > body > section > div:nth-of-type(2) > p",
+      "text": "Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? I'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't. I'm :-1: on this."
+    },
+    {
+      "id": "comment-3",
+      "selector": "html > body > section > div:nth-of-type(3) > p",
+      "text": "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? That's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)? A potential downside is that ternaries which would otherwise format like ```js const func = (valA, valB): boolean => { return valA && valB_longlonglonglonglonglonglonglonglonglonglong ? true : false; }; ``` might then format like: ```js const func = (valA, valB): boolean => { return (valA && valB_longlonglonglonglonglonglonglonglonglonglong) ? true : false; }; ``` (including the parens even though the code isn't as confusing without them)"
+    }
+  ],
+  "commentAreaDetected": true,
+  "images": [],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "title": "Prettier 조건식 주변 괄호 유지 이슈",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "Prettier 1.10.2 버전에서 `--parser typescript` 옵션을 사용할 때 조건식 주변의 괄호가 사라지는 문제가 제기되었어요. 입력 코드로 `const func = (valA, valB): boolean => { return (valA && valB) ? true : false; }`를 넣었을 때, 출력 코드는 괄호가 빠진 `const func = (valA, valB): boolean => { return valA && valB ? true : false; };` 형태로 변환돼요. 작성자는 조건식 주변의 괄호가 그대로 유지되는 것을 기대한다고 명시했어요."
+        },
+        {
+          "sourceIds": [
+            "section-2"
+          ],
+          "text": "이슈와 관련해 참고할 수 있는 토론 내용이 이어져요."
+        }
+      ]
+    }
+  ],
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "**Prettier 1.10.2** [Playground link](https://prettier.io/playground/#N4Igxg9gdgLgprEAuc0DOMAEAzArlMTAXkwAoA3AQwBsBBAGkyuoCEBKJTAIwgmrkpRiAPkzAAOkMwAnODFzShFGrUwAyNUxrtJmPZgD8mGNNxxd+zthpo4AbkkBfEPRAQADjACW6ZKErS0hAA7gAKAQhoyCCU5BBeACYuMRjI1tS2rlzSlGAA1nIAyu65XlAA5sgmZq4JEGBpNnCuZbbSMKE55QC2lI0ZzSAAVmgAHiw5+UWU3XAAMmVw-ZluuDDuawBMy4Ml0m3RMACe7nBoYNJensnul7AA6okwABbIABwADK63ELb3Oe5orcznBpOQlq5ZABHXBeWSdSg9PpIdIrWzdLxVUyDNBlcr8ACKuAg8B2rhglC4jwSL2Qm3JOS81DxAGEIN1etEoNAISBcLYACqUqIopqORxAA) ```sh --parser typescript ``` **Input:** ```tsx const func = (valA, valB): boolean => { return (valA && valB) ? true : false; } ``` **Output:** ```tsx const func = (valA, valB): boolean => { return valA && valB ? true : false; }; ``` **Expected behavior:** Retain parentheses around conditional",
+      "checks": []
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Related discussion",
+      "checks": []
+    },
+    {
+      "id": "comment-1",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake. See https://github.com/prettier/prettier/issues/187 for more discussion of \"unnecessary parentheses\".",
+      "checks": [
+        {
+          "quote": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "See https://github.com/prettier/prettier/issues/187 for more discussion of \"unnecessary parentheses\".",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-2",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? I'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't. I'm :-1: on this.",
+      "checks": [
+        {
+          "quote": "Adding parens around every ternary condition would cause a lot of churn.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Are we sure we want to do that?",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "I'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "I'm :-1: on this.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "comment-3",
+      "kind": "opinion",
+      "title": "원문",
+      "summary": "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? That's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)? A potential downside is that ternaries which would otherwise format like ```js const func = (valA, valB): boolean => { return valA && valB_longlonglonglonglonglonglonglonglonglonglong ? true : false; }; ``` might then format like: ```js const func = (valA, valB): boolean => { return (valA && valB_longlonglonglonglonglonglonglonglonglonglong) ? true : false; }; ``` (including the parens even though the code isn't as confusing without them)",
+      "checks": [
+        {
+          "quote": "> Adding parens around every ternary condition would cause a lot of churn.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Are we sure we want to do that?",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "That's a good point.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "We definitely don't want to add parens to conditions without operators.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?)",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "likely to cause confusion (as opposed to e.g.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "`valA > valB ? true : false`)?",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "A potential downside is that ternaries which would otherwise format like ```js const func = (valA, valB): boolean => { return valA && valB_longlonglonglonglonglonglonglonglonglonglong ? true : false; }; ``` might then format like: ```js const func = (valA, valB): boolean => { return (valA && valB_longlonglonglonglonglonglonglonglonglonglong) ? true : false; }; ``` (including the parens even though the code isn't as confusing without them)",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "perspectives": [
+    {
+      "label": "가독성을 위한 삼항 연산자 주변 괄호 추가 찬성",
+      "entries": [
+        {
+          "blockId": "comment-1",
+          "quote": "Even though these parentheses don't change the semantics of the program, I think there's a good argument to add them back in for clarity's sake.",
+          "reason": "가독성을 높일 수 있는 좋은 근거가 있기 때문이다."
+        }
+      ]
+    },
+    {
+      "label": "코드 변경 부담과 취향 차이를 이유로 한 전면 괄호 추가 반대",
+      "entries": [
+        {
+          "blockId": "comment-2",
+          "quote": "Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? I'd say there's roughly a 50/50 split among people who surround ternary conditions with parens and those who don't. I'm :-1: on this.",
+          "reason": "모든 삼항 연산자 조건에 괄호를 넣으면 코드 변경(churn)이 많이 발생할 수 있기 때문이며, 삼항 연산자 조건에 괄호를 쓰는 사람과 쓰지 않는 사람이 대략 반반 정도로 나뉜다고 본다."
+        }
+      ]
+    },
+    {
+      "label": "혼동하기 쉬운 논리 연산자가 있는 조건에만 괄호를 추가하는 절충안 제안",
+      "entries": [
+        {
+          "blockId": "comment-3",
+          "quote": "> Adding parens around every ternary condition would cause a lot of churn. Are we sure we want to do that? That's a good point. We definitely don't want to add parens to conditions without operators. Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion (as opposed to e.g. `valA > valB ? true : false`)? A potential downside is that ternaries which would otherwise format like ```js const func = (valA, valB): boolean => { return valA && valB_longlonglonglonglonglonglonglonglonglonglong ? true : false; }; ``` might then format like: ```js const func = (valA, valB): boolean => { return (valA && valB_longlonglonglonglonglonglonglonglonglonglong) ? true : false; }; ``` (including the parens even though the code isn't as confusing without them)",
+          "reason": "이러한 연산자들이 혼동을 일으킬 가능성이 더 크기 때문이다."
+        }
+      ]
+    }
+  ],
+  "commentInterpretations": [
+    {
+      "blockId": "comment-1",
+      "target": "삼항 연산자 주변의 괄호 유지 여부",
+      "position": "괄호가 프로그램의 의미를 바꾸지 않더라도 가독성을 위해 괄호를 다시 추가하는 편이 좋다고 생각한다.",
+      "reason": "가독성을 높일 수 있는 좋은 근거가 있기 때문이다.",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-2",
+      "target": "모든 삼항 연산자 조건 주변에 괄호를 추가하는 것",
+      "position": "이 제안에 대해 반대(-1)한다.",
+      "reason": "모든 삼항 연산자 조건에 괄호를 넣으면 코드 변경(churn)이 많이 발생할 수 있기 때문이며, 삼항 연산자 조건에 괄호를 쓰는 사람과 쓰지 않는 사람이 대략 반반 정도로 나뉜다고 본다.",
+      "qualification": ""
+    },
+    {
+      "blockId": "comment-3",
+      "target": "괄호 추가 대상의 범위를 연산자가 있는 조건으로 좁히는 방안과 잠재적 단점",
+      "position": "모든 조건에 괄호를 더하는 것에는 반대하는 의견에 동의하면서도, `&&`나 `||` 같은 중위 논리 연산자가 있는 조건에만 괄호를 추가하는 방안을 제안한다.",
+      "reason": "이러한 연산자들이 혼동을 일으킬 가능성이 더 크기 때문이다.",
+      "qualification": "길이가 아주 긴 조건에서는 괄호가 불필요해 보이는 경우에도 괄호가 포함되어 포맷될 수 있는 잠재적 단점이 있다."
+    }
+  ],
+  "opinionStatus": "analyzed",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  },
+  "linkedSourceUrls": [
+    "https://github.com/prettier/prettier/issues/187"
+  ],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 19835,
+      "outputTokens": 2213
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 18235,
+      "outputTokens": 595
+    },
+    {
+      "stage": "opinions",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 36857,
+      "outputTokens": 636
+    }
+  ],
+  "inputTokens": 74927,
+  "outputTokens": 3444
+}

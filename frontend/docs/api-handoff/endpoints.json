@@ -23,6 +23,15 @@
     },
     {
       "method": "GET",
+      "path": "/v1/analyses/{id}/events",
+      "successStatus": 200,
+      "request": "",
+      "response": "text/event-stream: AnalysisStreamFrame",
+      "controller": "AnalysisController",
+      "localOnly": false
+    },
+    {
+      "method": "GET",
       "path": "/v1/analyses/{id}/result",
       "successStatus": 200,
       "request": "",

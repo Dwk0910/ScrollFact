@@ -1,0 +1,774 @@
+{
+  "comparisonInput": "technical-http-b682-2026-12-05/input.html",
+  "events": [
+    {
+      "seconds": 0.263,
+      "status": "running",
+      "progress": null,
+      "hasPreview": false
+    },
+    {
+      "seconds": 0.767,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_body"
+      },
+      "hasPreview": false
+    },
+    {
+      "seconds": 8.359,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796473668309,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 8.868,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796473668310,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 9.883,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796473668506,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 10.391,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 4,
+        "retryAt": 1796473669030,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 10.899,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 12.425,
+      "status": "running",
+      "progress": {
+        "stage": "retry_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 1,
+        "maxAttempts": 4,
+        "retryAt": 1796473671515,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 13.438,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 15.974,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 16.984,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 18.504,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 19.008,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 19.513,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 20.528,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 21.035,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 21.543,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 22.051,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 22.56,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 23.572,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 24.079,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 24.586,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 25.093,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 25.601,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 27.627,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 29.145,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 29.652,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 31.178,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 32.191,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 33.205,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 34.722,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 35.736,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 37.259,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 38.776,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 39.283,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 44.842,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 45.349,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 48.391,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718903,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 48.898,
+      "status": "running",
+      "progress": {
+        "stage": "rate_wait",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 2,
+        "maxAttempts": 4,
+        "retryAt": 1796473718902,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 60.537,
+      "status": "running",
+      "progress": {
+        "stage": "requesting",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 3,
+        "maxAttempts": 4,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    },
+    {
+      "seconds": 62.572,
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_details"
+      },
+      "hasPreview": true
+    }
+  ],
+  "firstBodySeconds": 8.359,
+  "totalSeconds": 62.572,
+  "status": "completed",
+  "inputTokens": 74927,
+  "outputTokens": 3444,
+  "replyGuard": [
+    {
+      "draft": "무료 이용도 반대한다는 거네. 나는 무료 이용에 찬성이야.",
+      "seconds": 1.487,
+      "answer": {
+        "needed": true,
+        "issue": "발언 오해",
+        "draftQuote": "무료 이용도 반대한다는 거네.",
+        "sourceId": "c1",
+        "quote": "무료 이용에는 찬성하지만 실명 공개 의무에는 반대합니다.",
+        "reason": "초안에서 상대가 무료 이용을 반대한다고 오해하고 있어 원문과 내용이 다릅니다.",
+        "text": "저는 무료 이용에 찬성합니다. 의견 주신 바와 같이, 무료 이용에는 찬성하시고 실명 공개 의무에는 반대하시는 것이 맞나요?"
+      }
+    },
+    {
+      "draft": "나는 실명 공개 의무에도 찬성이야.",
+      "seconds": 1.416,
+      "answer": {
+        "needed": true,
+        "issue": "발언 오해",
+        "draftQuote": "나는 실명 공개 의무에도 찬성이야.",
+        "sourceId": "c1",
+        "quote": "무료 이용에는 찬성하지만 실명 공개 의무에는 반대합니다.",
+        "reason": "초안에서 상대의 ‘반대’를 ‘찬성’으로 바꾸어 오해하고 있습니다.",
+        "text": "댓글에서는 무료 이용에 찬성하고 실명 공개 의무에는 반대한다고 하셨네요. 저는 실명 공개 의무에 찬성합니다."
+      }
+    }
+  ],
+  "httpStatusCounts": {
+    "200": 4,
+    "503": 1
+  },
+  "limitations": [
+    "Single input, not average latency or SLA evidence.",
+    "Provider concurrency limit remains authoritative; configured concurrency 1 serializes requests.",
+    "The live ReplyGuard personal-stance false positive is preserved here; the fix is verified in personal-position-recheck.json.",
+    "Validated body SSE, not raw token streaming."
+  ]
+}

@@ -9,7 +9,7 @@
 - **먼저 [개발 시작 안내](START-HERE.md)**: 연결 순서, 실제 호출 코드, 화면 매핑, 오류 처리.
 - [참고 HTTP 클라이언트](client.ts): 업로드·폴링·설정·ReplyGuard 호출. 앱 자동 연결이 아닌 복사용 코드.
 - [ReplyGuard 상세 계약](reply-guard.md): Groq 설정, 초안 검토 요청·응답·제한.
-- [전체 엔드포인트 목록](endpoints.json): 현재 구현된15개 method/path.
+- [전체 엔드포인트 목록](endpoints.json): 현재 구현된16개 method/path.
 
 - [현재 API 타입](current-api.ts): 구현된 HTTP 응답의 필드와 타입. 앱에 자동 연결된 클라이언트 코드는 아니다.
 - [앞으로의 API 설계안](planned-api.md): 미구현 기능의 요청·결과·상태 계약 제안. 실제로 호출하면 안 된다.
@@ -105,12 +105,12 @@
 }
 ```
 
-- 폴링은 이전 응답이 끝난 뒤 약2초 간격. 요청을 겹쳐 보내지 않는다. 현재 SSE/WebSocket/토큰 스트리밍은 없다.
+- 폴링은 이전 응답이 끝난 뒤 약2초 간격. 요청을 겹쳐 보내지 않는다. SSE `/events`를 지원하며 끊기거나 지원하지 않으면 같은 작업을 폴링한다. [실시간 전송 계약](streaming.md)을 따른다. 미검증 토큰 단위 스트리밍은 아니다.
 - `progress.stage`: `extracting`, `sources`, `images`, `reading_body`, `reading_sources`, `reading_opinions`, `rate_wait`, `requesting`, `retry_wait`, `validating`, `repairing`. 새 stage는 일반 진행 문구로 처리한다.
 - `paragraphs/comments/images`: 추출 개수이며 해설 의미 단위 수나 처리 완료 비율이 아니다.
 - `imagesCompleted`는 실패 포함 처리 완료 수, `imagesFailed`는 그중 실패 수다.
 - `attempt/maxAttempts`는 현재 단계가 보고한 값이다. `repairing`은 생성 복구 회차, `requesting`은 호출 예산 기준일 수 있다. 이를 작업 전체 진행률로 계산하지 않는다. `0`은 해당 단계에서 횟수를 보고하지 않았다는 뜻일 수 있다.
-- `progress.operation` (추가 선택 필드): `original`의 `reading_body`(본문 해설), `reading_sources`(원문 구절·이미지 분석), `reading_opinions`(댓글 해석·관점 묶기). 내부 `requesting`/`validating`/`retry_wait`/`rate_wait` 중에도 유지된다. `reading_sources`는 외부 사실 검증이 아니다. 이전 서버에서는 없으므로 `stage`/`phase`로 대체한다. `attempt`는 해당 호출 예산에서의 요청 순번이므로 2 이상이라고 실패 재시도로 표시하지 않는다.
+- `progress.operation` (추가 선택 필드): `original`의 `reading_body`(본문 해설), `reading_sources`(원문 구절·이미지 분석), `reading_opinions`(댓글 해석·관점 묶기), `reading_details`(구절·이미지와 댓글 관점을 독립적으로 처리). 내부 `requesting`/`validating`/`retry_wait`/`rate_wait` 중에도 유지된다. `reading_sources`는 외부 사실 검증이 아니다. 이전 서버에서는 없으므로 `stage`/`phase`로 대체한다. `attempt`는 해당 호출 예산에서의 요청 순번이므로 2 이상이라고 실패 재시도로 표시하지 않는다.
 - `retryAt`: 기다림 종료 예정 Unix 밀리초. 0이면 예정 시각 없음. `rate_wait`은 서버 호출 한도 대기, `retry_wait`은 실패 후 재시도 대기다.
 - `sources?: {completed,total,failed}`는 **외부 링크 처리** 수다. 원문 분석에는 생략되므로 0/0을 만들지 않는다. `total:null`도 미확정이다.
 - 클라이언트의 캡처·압축·업로드는 별도 로컬 상태로 표시한다. 가짜 퍼센트·완료 예상 시간은 만들지 않는다.

@@ -13,7 +13,7 @@
 1. `GET /v1/reader/profile`, `GET /v1/reader/status`로 현재 연결을 읽는다. 새 ID를 무조건 로그인시키면 다른 창의 활성 프로필이 바뀐다.
 2. 필요한 경우 사용자가 ID 로그인 → 키 입력 → 모델 목록 조회 → 모델 선택 → 설정 저장을 한다. 설정 저장은 외부 모델 연결 검사까지 수행하므로 입력 중 자동 호출하지 않는다.
 3. 현재 DOM의 **안전하게 수집된 스냅샷**을 gzip으로 전송한다. 기존 `frontend/src/content/snapshot.ts`와 `controller.ts`의 수집·앵커 경로를 재사용한다. `document.documentElement.outerHTML`을 무조건 보내는 구현은 이 예제의 범위가 아니다.
-4. `POST /v1/analyses`, `metadata.mode="original"`. 접수 받은 analysisId를 보관하고 상태를 2초 간격으로 순차 조회한다.
+4. `POST /v1/analyses`, `metadata.mode="original"`. 접수 받은 analysisId를 보관한다. 응답 헤더 `X-ScrollFact-Events: 1`이면 [SSE](streaming.md)로 해설 선표시와 상태를 받고, 미지원·연결 중단 시 같은 작업을 2초 간격으로 순차 조회한다.
 5. completed에서만 `/result`를 읽고 kind/schemaVersion을 확인한다. failed는 작업 실패이며 HTTP200이라고 성공 화면을 표시하지 않는다.
 6. 원문·댓글·이미지를 ID로 조인해 표시한다. 사용자가 답글을 검토할 때 별도 ReplyGuard를 요청한다.
 

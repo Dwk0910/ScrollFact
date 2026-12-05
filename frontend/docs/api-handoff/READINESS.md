@@ -18,7 +18,7 @@
 
 | 요구 | 현재 근거 | 근거의 범위 |
 |---|---|---|
-| API 사용법·설정·요청·응답·오류 문서 | `tests/verify-contract.py`, `tests/client.test.mjs` | 15개 실제 경로, 6종 결과 DTO/타입/인용 연결, 참고 클라이언트 13검사 일치 |
+| API 사용법·설정·요청·응답·오류 문서 | `tests/verify-contract.py`, `tests/client.test.mjs` | 16개 실제 경로, 6종 결과 DTO/타입/인용 연결, 참고 클라이언트 13검사 일치 |
 | 문맥별 해설·댓글 해석 품질 | `docs/research/final-semantic-regression-b664-2026-12-05/`, `meaning-transfer-b658-2026-12-05/` | 과거 중요 오류 회귀와 새 합성 자료를 구분. 사소한 표현 문제 허용 |
 | 현재 통합 HTTP·중복 접수·삭제 | `docs/research/limited-service-http-b666-2026-12-05/` | 같은 UUID 재접수는 추가 생성 없이 기존 작업 반환, 삭제 후 404 확인 |
 | 실제 설치 확장의 원문·댓글·이미지 연결 | `docs/research/installed-flow-b676-2026-12-05/`, `installed-flow-b678-2026-12-05/` | macOS Whale 실제 네이버 기사, 본문16→해설3, 댓글3, 이미지1, 문단 이동/하이라이트 |
@@ -47,3 +47,9 @@
 기본 실행은 저장소 README의 `./start-test.sh` 또는 `.\start-test.cmd`를 따른다. Groq는 별도 `.env.groq` 또는 환경변수 설정이 필요하다. 직접 실행은 `python3 scripts/run-backend-with-groq.py`로 기존 키를 로딩한다. 비밀키 파일·DB·개인 설정을 인수인계 ZIP이나 Git에 넣지 않는다.
 
 문서 읽기 순서: `START-HERE.md` → `README.md` → `current-api.ts`/`client.ts` → `reply-guard.md`. 예정 기능은 `planned-api.md`에서만 확인한다. 최신 수정은 로컬 작업 트리와 배포 ZIP에 있으며 원격 저장소 반영 여부와는 별개다.
+
+## B684: 대기 경험과 ReplyGuard 기준 보완
+
+본문 해설은 원문 연결 검사 후 SSE로 먼저 보낸다. 구절·이미지와 댓글 분석은 독립 실행하며 공용 호출 한도를 지킨다. 실제 비교 입력 한 건에서 첫 해설8.359초, 전체62.572초. 503재시도·무료 호출 한도 대기로 전체 지연이 남았다. 평균 성능 개선이나 SLA의 증거가 아니다. 제공자 토큰 단위 스트리밍은 미구현이다.
+
+ReplyGuard는 입력 종료1초 후 검토하며 같은 입력·맥락의 완료 결과를 재사용한다. 단순 자기 찬반 표현은 개입하지 않도록 좁은 배제 규칙을 추가했다. 모든 의견·혼합 문장을 정확히 판정한다는 보장은 아니다.

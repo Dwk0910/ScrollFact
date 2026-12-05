@@ -22,8 +22,8 @@ export interface DocumentContext {
 }
 export interface WorkProgress {
   /** Current original-mode operation, retained during provider activity; absent on older servers. */
-  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | null
-  stage: 'extracting' | 'sources' | 'images' | 'reading_body' | 'reading_sources' | 'reading_opinions' | 'rate_wait' | 'requesting' | 'retry_wait' | 'validating' | 'repairing' | (string & {})
+  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
+  stage: 'extracting' | 'sources' | 'images' | 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | 'rate_wait' | 'requesting' | 'retry_wait' | 'validating' | 'repairing' | (string & {})
   paragraphs: number; comments: number; commentAreaDetected: boolean
   images: number; imagesCompleted: number; imagesFailed: number
   attempt: number; maxAttempts: number; retryAt: number
@@ -138,5 +138,8 @@ export interface ReplyGuardInput {
 }
 export type ReplyGuardIssue = '범위 확대' | '조건 누락' | '의도 추측' | '발언 오해' | '사실과 의견 혼동' | '확실성 과장' | '서로 다른 쟁점'
 export type ReplyGuardResult =
-  | { needed: false; issue?: string; draftQuote?: string; sourceId?: string; quote?: string; reason?: string; text?: string }
+  | { needed: false; basis?: 'explicit_personal_position'; issue?: string; draftQuote?: string; sourceId?: string; quote?: string; reason?: string; text?: string }
   | { needed: true; issue: ReplyGuardIssue; draftQuote: string; sourceId: string; quote: string; reason: string; text: string }
+
+/** A validated body preview is partial, not a completed original result or external verification. */
+export interface AnalysisStreamFrame { job: JobView; preview: { readingUnits: ReadingUnit[] } | null }
