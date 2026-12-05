@@ -1,0 +1,45 @@
+{
+  "document": {
+    "url": "https://example.com/support-actions",
+    "title": "지원 조치에 관한 토론"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#topic",
+      "text": "사용자들은 앱 오류 대응 절차를 논의하고 있다."
+    },
+    {
+      "id": "comment-1",
+      "selector": "#c1",
+      "text": "Please try the following steps\nrestart only if no upload is in progress\nattach a diagnostic log (optional)\nif the issue persists after restart, open a support ticket\nDo not reinstall the app at this stage."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#c2",
+      "text": "I support restarting when no upload is active, but I do not support making logs mandatory. They may contain private details."
+    },
+    {
+      "id": "comment-3",
+      "selector": "#c3",
+      "text": "I would only support this\nchange if users can opt out.\nIt must remain optional."
+    },
+    {
+      "id": "comment-4",
+      "selector": "#c4",
+      "text": "The manager wrote: Restart immediately.\nI disagree: an upload is still running."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [
+      {
+        "sourceId": "comment-4",
+        "text": "Restart immediately."
+      }
+    ]
+  }
+}

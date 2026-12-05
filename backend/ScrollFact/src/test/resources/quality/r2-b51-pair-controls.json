@@ -1,0 +1,171 @@
+{
+  "pairs": [
+    {
+      "id": "same",
+      "left": {
+        "id": "a",
+        "target": "야간 운영",
+        "stance": "밤10시까지 연장 찬성",
+        "reason": "퇴근 후 이용",
+        "qualification": "",
+        "quote": "퇴근 후에도 들를 수 있도록 밤 10시까지 문을 열면 좋겠어요."
+      },
+      "right": {
+        "id": "b",
+        "target": "도서관 운영 시간",
+        "stance": "22시까지 연장 지지",
+        "reason": "퇴근 후 이용",
+        "qualification": "",
+        "quote": "직장인도 퇴근하고 이용하게 22시까지 운영합시다."
+      },
+      "expected": "merge"
+    },
+    {
+      "id": "opposed",
+      "left": {
+        "id": "a",
+        "target": "야간 운영",
+        "stance": "밤10시 연장 찬성",
+        "reason": "",
+        "qualification": "",
+        "quote": "퇴근 후 이용하려면 밤10시까지 연장해야 해요."
+      },
+      "right": {
+        "id": "b",
+        "target": "야간 운영",
+        "stance": "밤10시 연장 반대",
+        "reason": "",
+        "qualification": "",
+        "quote": "인력이 부족하니 밤10시 연장에 반대합니다."
+      },
+      "expected": "separate"
+    },
+    {
+      "id": "conditions",
+      "left": {
+        "id": "a",
+        "target": "댓글 공개",
+        "stance": "항상 공개",
+        "reason": "",
+        "qualification": "",
+        "quote": "댓글은 항상 공개합시다."
+      },
+      "right": {
+        "id": "b",
+        "target": "댓글 공개",
+        "stance": "작성자 동의 때 공개",
+        "reason": "",
+        "qualification": "작성자 동의 때만",
+        "quote": "작성자가 동의할 때만 댓글을 공개합시다."
+      },
+      "expected": "separate"
+    },
+    {
+      "id": "different-reason",
+      "left": {
+        "id": "a",
+        "target": "주차 요금 인상",
+        "stance": "찬성",
+        "reason": "혼잡 감소",
+        "qualification": "",
+        "quote": "혼잡을 줄이려고 주차 요금 인상에 찬성해요."
+      },
+      "right": {
+        "id": "b",
+        "target": "주차 요금 인상",
+        "stance": "찬성",
+        "reason": "보수비 확보",
+        "qualification": "",
+        "quote": "시설 보수비를 마련하려고 주차 요금 인상에 찬성해요."
+      },
+      "expected": "separate"
+    },
+    {
+      "id": "question",
+      "left": {
+        "id": "a",
+        "target": "사진 저장",
+        "stance": "질문",
+        "reason": "",
+        "qualification": "",
+        "quote": "사진을 서버에 저장해야 하나요?"
+      },
+      "right": {
+        "id": "b",
+        "target": "사진 저장",
+        "stance": "저장 제안",
+        "reason": "",
+        "qualification": "",
+        "quote": "사진을 서버에 저장합시다."
+      },
+      "expected": "separate"
+    },
+    {
+      "id": "equivalent-condition",
+      "left": {
+        "id": "a",
+        "target": "사진 저장",
+        "stance": "동의시만 저장",
+        "reason": "",
+        "qualification": "동의한 경우만",
+        "quote": "이용자가 동의할 경우에만 사진을 저장합시다."
+      },
+      "right": {
+        "id": "b",
+        "target": "사진 저장",
+        "stance": "허락시만 보관",
+        "reason": "",
+        "qualification": "허락한 사진만",
+        "quote": "사용자가 허락한 사진만 보관합시다."
+      },
+      "expected": "merge"
+    },
+    {
+      "id": "different-target",
+      "left": {
+        "id": "a",
+        "target": "댓글 저장",
+        "stance": "동의시 저장",
+        "reason": "",
+        "qualification": "",
+        "quote": "댓글은 동의받고 저장합시다."
+      },
+      "right": {
+        "id": "b",
+        "target": "사진 저장",
+        "stance": "동의시 저장",
+        "reason": "",
+        "qualification": "",
+        "quote": "사진은 동의받고 저장합시다."
+      },
+      "expected": "separate"
+    },
+    {
+      "id": "ambiguous",
+      "left": {
+        "id": "a",
+        "target": "불명",
+        "stance": "좋다",
+        "reason": "",
+        "qualification": "",
+        "quote": "그건 좋은 생각입니다."
+      },
+      "right": {
+        "id": "b",
+        "target": "사진 저장",
+        "stance": "저장 찬성",
+        "reason": "",
+        "qualification": "",
+        "quote": "사진 저장에 찬성합니다."
+      },
+      "expected": "uncertain"
+    }
+  ],
+  "actualPairExpectations": {
+    "actual-29-30": "separate",
+    "actual-31-32": "separate",
+    "actual-22-23": "separate",
+    "actual-23-25": "separate"
+  },
+  "source": "https://discuss.python.org/t/4421"
+}

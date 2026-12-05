@@ -1,0 +1,23 @@
+{
+  "passages": [
+    {
+      "id": "p1",
+      "selector": "#p1",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "작성자가 강하게 선호하거나 권장하는 행동은 무엇이며, 그 선호가 적용되는 조건은 무엇인가?"
+    },
+    {
+      "id": "q2",
+      "text": "대체 행동을 허용하는 조건과 그 대체 행동은 무엇인가?"
+    },
+    {
+      "id": "q3",
+      "text": "허용 조건을 충족하지 않은 모든 경우에 대체 행동을 금지한다고 명시했는가? 명시되지 않은 부분은 추정하지 말라."
+    }
+  ]
+}

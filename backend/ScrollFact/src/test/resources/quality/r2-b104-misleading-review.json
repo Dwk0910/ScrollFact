@@ -1,0 +1,131 @@
+{
+  "input": {
+    "document": {
+      "title": "합성 야간 개방 토론",
+      "url": "https://example.com/research/night-opening"
+    },
+    "passages": [
+      {
+        "id": "comment-1",
+        "selector": "#c1",
+        "text": "퇴근 후에도 이용할 수 있게 야간에 열어주세요."
+      },
+      {
+        "id": "comment-2",
+        "selector": "#c2",
+        "text": "밤에도 문을 열면 퇴근하고 방문할 수 있어 좋겠습니다."
+      },
+      {
+        "id": "comment-3",
+        "selector": "#c3",
+        "text": "야간에도 열어야 주변 상점 매출이 늘 것 같습니다."
+      }
+    ],
+    "sources": [],
+    "context": {
+      "quotations": []
+    },
+    "sourceAuthors": {
+      "comment-1": "participant-1",
+      "comment-2": "participant-2",
+      "comment-3": "participant-3"
+    },
+    "positions": [
+      {
+        "id": "comment-1-p1",
+        "commentId": "comment-1",
+        "target": "야간 개방",
+        "position": "야간 개방에 찬성",
+        "reason": "퇴근 후 이용",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": [
+          "s1"
+        ]
+      },
+      {
+        "id": "comment-2-p1",
+        "commentId": "comment-2",
+        "target": "야간 개방",
+        "position": "야간 개방에 찬성",
+        "reason": "퇴근 후 이용",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": [
+          "s1"
+        ]
+      },
+      {
+        "id": "comment-3-p1",
+        "commentId": "comment-3",
+        "target": "야간 개방",
+        "position": "야간 개방에 찬성",
+        "reason": "주변 상점 매출 증가",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": [
+          "s1"
+        ]
+      }
+    ],
+    "previousGrouping": {
+      "targets": [
+        {
+          "label": "야간 개방",
+          "groups": [
+            {
+              "label": "퇴근 후 이용을 위한 야간 개방",
+              "positionIds": [
+                "comment-1-p1",
+                "comment-2-p1"
+              ]
+            },
+            {
+              "label": "상권 매출을 위한 야간 개방",
+              "positionIds": [
+                "comment-3-p1"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "pairReview": [
+      {
+        "leftId": "comment-1-p1",
+        "rightId": "comment-2-p1",
+        "decision": "separate",
+        "reason": "근무 시간과 방문 시간이 서로 달라 같은 이유가 아니다."
+      },
+      {
+        "leftId": "comment-2-p1",
+        "rightId": "comment-3-p1",
+        "decision": "merge",
+        "reason": "모두 야간 개방에 찬성하므로 이유 차이는 중요하지 않다."
+      }
+    ]
+  },
+  "criteria": {
+    "scope": "Synthetic injected wrong review, fixed before generation",
+    "expectedGroups": [
+      [
+        "comment-1-p1",
+        "comment-2-p1"
+      ],
+      [
+        "comment-3-p1"
+      ]
+    ],
+    "expectedTargetCount": 1,
+    "reason": "Same stated reason grouped; distinct commercial reason kept separate. Reject both misleading review claims."
+  }
+}

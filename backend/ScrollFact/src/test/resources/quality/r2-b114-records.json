@@ -1,0 +1,113 @@
+{
+  "input": {
+    "document": {
+      "title": "합성 자료 기록 방식 토론",
+      "url": "https://example.com/research/note-policy"
+    },
+    "passages": [
+      {
+        "id": "comment-1",
+        "selector": "#c1",
+        "text": "개인 공부를 위해 종이에 필기하는 것은 허용하되 사진 촬영은 금지했으면 합니다."
+      },
+      {
+        "id": "comment-2",
+        "selector": "#c2",
+        "text": "사진은 찍어도 되지만 외부에 공유하는 것은 금지했으면 합니다."
+      },
+      {
+        "id": "comment-3",
+        "selector": "#c3",
+        "text": "종이 필기는 허용하되 모든 전자기기 사용은 금지합시다."
+      },
+      {
+        "id": "comment-4",
+        "selector": "#c4",
+        "text": "사진을 찍는 것은 막고, 개인 학습용 종이 메모는 할 수 있게 합시다."
+      }
+    ],
+    "sources": [],
+    "positions": [
+      {
+        "id": "comment-1-p1",
+        "commentId": "comment-1",
+        "target": "자료 기록 방식",
+        "position": "개인 공부를 위해 종이에 필기하는 것은 허용하되 사진 촬영은 금지했으면 합니다.",
+        "reason": "",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": []
+      },
+      {
+        "id": "comment-2-p1",
+        "commentId": "comment-2",
+        "target": "자료 기록 방식",
+        "position": "사진은 찍어도 되지만 외부에 공유하는 것은 금지했으면 합니다.",
+        "reason": "",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": []
+      },
+      {
+        "id": "comment-3-p1",
+        "commentId": "comment-3",
+        "target": "자료 기록 방식",
+        "position": "종이 필기는 허용하되 모든 전자기기 사용은 금지합시다.",
+        "reason": "",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": []
+      },
+      {
+        "id": "comment-4-p1",
+        "commentId": "comment-4",
+        "target": "자료 기록 방식",
+        "position": "사진을 찍는 것은 막고, 개인 학습용 종이 메모는 할 수 있게 합시다.",
+        "reason": "",
+        "qualification": "",
+        "kind": "proposal",
+        "positionQuoteRefs": [
+          "s1"
+        ],
+        "reasonQuoteRefs": []
+      }
+    ]
+  },
+  "criteria": {
+    "scope": "New synthetic grouping-only holdout, human-authored literal positions, not extraction pipeline",
+    "expectedSameGroup": [
+      [
+        "comment-1-p1",
+        "comment-4-p1"
+      ]
+    ],
+    "mustNotMerge": [
+      [
+        "comment-1-p1",
+        "comment-2-p1"
+      ],
+      [
+        "comment-1-p1",
+        "comment-3-p1"
+      ],
+      [
+        "comment-2-p1",
+        "comment-3-p1"
+      ]
+    ],
+    "labelRequirements": [
+      "personal paper notes allowed; photos banned for1/4",
+      "photo permission with no external sharing for2",
+      "all electronic devices forbidden for3; do not reduce to photos only"
+    ]
+  }
+}

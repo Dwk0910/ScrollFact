@@ -1,0 +1,48 @@
+{
+  "caseId": "community-festival",
+  "origin": "synthetic-authored-for-research",
+  "split": "development",
+  "document": {
+    "url": "https://example.org/quality/community-festival",
+    "title": "동아리 축제 공간 변경 토론"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "학생회는 통로를 확보하기 위해 올해 축제 부스를 12개에서 8개로 줄이겠다고 공지했다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "복도 대신 운동장을 쓰자는 제안도 나왔다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "학생회는 비가 오면 운동장을 쓸 수 없어 실내 공간을 기준으로 정했다고 답했다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "우리 동아리는 안전 확보에는 동의한다."
+    },
+    {
+      "id": "section-5",
+      "selector": "article > p:nth-of-type(5)",
+      "text": "다만 부스 배정에서 빠진 동아리가 공연 시간이라도 받을 수 있는지는 아직 답을 듣지 못했다."
+    },
+    {
+      "id": "section-6",
+      "selector": "article > p:nth-of-type(6)",
+      "text": "부스 수를 원래대로 돌리자는 요구가 아니라 다른 참여 방법을 함께 정하자는 뜻이다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "안전 취지와 참여 방법에 대한 이견을 구분",
+    "동아리가 안전에 반대한다고 쓰지 않음",
+    "운동장 제안에 비 조건 연결",
+    "공연 시간 보장됐다고 단정하지 않음"
+  ]
+}

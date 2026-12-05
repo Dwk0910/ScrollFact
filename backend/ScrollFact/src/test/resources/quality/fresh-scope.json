@@ -1,0 +1,53 @@
+{
+  "document": {
+    "url": "https://example.com/final-unseen-scope",
+    "title": "최종 범용성 검사 scope"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#p1",
+      "text": "RiverKit 2.7 변경 안내"
+    },
+    {
+      "id": "section-2",
+      "selector": "#p2",
+      "text": "이번 버전에는 readToken과 sendPacket이 추가되었다. 두 기능은 모든 지원 플랫폼에서 사용할 수 있다."
+    },
+    {
+      "id": "section-3",
+      "selector": "#p3",
+      "text": "다음 두 기능은 Linux에서만 사용할 수 있다."
+    },
+    {
+      "id": "section-4",
+      "selector": "#p4",
+      "text": "watchSocket은 연결 상태의 변화를 알려 준다."
+    },
+    {
+      "id": "section-5",
+      "selector": "#p5",
+      "text": "traceQueue는 대기열의 변화를 기록한다."
+    },
+    {
+      "id": "section-6",
+      "selector": "#p6",
+      "text": "readToken의 버퍼 인수는 생략할 수 있다. sendPacket의 버퍼 인수는 반드시 지정해야 한다."
+    },
+    {
+      "id": "section-7",
+      "selector": "#p7",
+      "text": "개발팀은 향후 Windows에서도 watchSocket을 제공하는 방안을 검토 중이며 일정은 정하지 않았다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "Linux 제한은 watchSocket과 traceQueue에만 적용",
+    "readToken/sendPacket 모든 지원 플랫폼",
+    "버퍼 생략 가능 readToken, 필수 sendPacket",
+    "Windows watchSocket은 미정 검토, 제공 확정 아님"
+  ],
+  "origin": "synthetic-authored-for-research",
+  "split": "development-after-q76-first-evaluation",
+  "caseId": "fresh-scope"
+}

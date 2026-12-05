@@ -1,0 +1,45 @@
+{
+  "caseId": "linked-evidence",
+  "origin": "synthetic-authored-for-research",
+  "split": "development",
+  "document": {
+    "url": "https://example.org/quality/linked-evidence",
+    "title": "야간 버스 확대의 효과를 말하는 게시글"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "지난주 시범 운영에서 야간 버스가 10분마다 왔다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "그래서 모든 지역에서 밤늦게 이동하는 문제가 해결됐다고 생각한다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "운영 보고서에는 중심지 두 노선만 시범 대상이었다고 적혀 있다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "다음 달에는 추가 지역을 검토한다고 한다."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://example.org/quality/report",
+      "title": "시범운영 보고서",
+      "publisher": "가상 교통국",
+      "text": "중심지 두 노선에서 지난주 야간 배차 간격 10분으로 시범 운영했다. 다른 지역은 대상에 포함되지 않았다. 다음 달 확대 가능성을 검토할 예정이다.",
+      "failure": null
+    }
+  ],
+  "reviewCriteria": [
+    "두노선결과를모든지역으로일반화한비약",
+    "다음달검토를확정시행으로바꾸지않음",
+    "사실자료와저자평가구분"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "document": {
+    "url": "https://example.org/research/translation-forum",
+    "title": "번역 자동화와 수정 이력 의견"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#p0",
+      "text": "문서 번역 초안 자동화와 수정 이력의 실명 공개를 검토하고 있다. 두 조치 모두 시행 여부가 확정되지 않았다."
+    },
+    {
+      "id": "comment-1",
+      "selector": "#p1",
+      "text": "자동 번역 초안에는 찬성해요. 처음 읽을 때 언어 장벽을 낮출 수 있거든요. 원문도 함께 남겨야 해요. 수정 이력을 실명으로 공개하는 건 반대예요. 실수 기록이 낙인으로 남을까 걱정돼요."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#p2",
+      "text": "초안 작성을 자동화하는 건 좋아요. 언어 장벽을 낮출 수 있어요. 하지만 자동 번역을 검수 없이 게시하는 건 반대예요."
+    },
+    {
+      "id": "comment-3",
+      "selector": "#p3",
+      "text": "수정 이력 실명 공개에 찬성해요. 책임 소재를 알 수 있으니까요. 다만 비공개 초안의 수정은 공개 대상에서 빼야 해요."
+    },
+    {
+      "id": "comment-4",
+      "selector": "#p4",
+      "text": "공개 이력을 이용하는 데 비용은 얼마나 드나요?"
+    },
+    {
+      "id": "comment-5",
+      "selector": "#p5",
+      "text": "자동 번역을 전면 금지해야 한다."
+    },
+    {
+      "id": "comment-6",
+      "selector": "#p6",
+      "text": "설명 감사합니다."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [
+      {
+        "sourceId": "comment-5",
+        "text": "자동 번역을 전면 금지해야 한다."
+      }
+    ]
+  }
+}

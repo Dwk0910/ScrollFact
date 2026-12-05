@@ -1,0 +1,99 @@
+{
+  "provenance": "B264 tui, Gemini 3.5 Flash-Lite actual response; diagnostic regression, not correctness ground truth",
+  "document": {
+    "url": "https://github.com/nhn/tui.editor/issues/3177",
+    "title": "setHTML과 Viewer 컴포넌트에서 삽입한 링크 강제 삭제 버그 발생"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "research-text-block-1",
+      "text": "## Describe the bug\n- `setHTML`과 `Viewer` 컴포넌트에서 딥링크를 강제로 제거하는 버그 발생\n- 사용 버전\n    ```ts\n    \"react\": \"^18.2.0\"\n    \"@toast-ui/editor\": \"^3.2.2\"\n    ```"
+    },
+    {
+      "id": "section-2",
+      "selector": "research-text-block-2",
+      "text": "## To Reproduce\n### 1. Insert Link 실행 후 입력당시에는 링크 확인"
+    },
+    {
+      "id": "section-3",
+      "selector": "research-text-block-3",
+      "text": "### 2. 재조회후 `setHTML` 또는 `Viewer` 컴포넌트를 통해 확인시 href에 해당 딥링크가 제외 되는 것을 확인.\n아래 로그에선 `response.contents`를 통해 정상적인 데이터를 넣었음을 확인 할 수 있고, `setHTML` 실행시 이와 같은 이슈가 발생함을 확인 가능.\n```ts\n// ref: 에디터를 참조하는 ref\n// response.contents: 에디터를 통해 저장했던 html 문자열 데이터\nref.current?.getInstance().setHTML(response.contents)\n```"
+    },
+    {
+      "id": "section-4",
+      "selector": "research-text-block-4",
+      "text": "### 3. `Viewr` 컴포넌트에서 `InitialValue`를 통해서도 삽입했던 딥링크가 없어짐을 확인 할 수 있음."
+    },
+    {
+      "id": "section-5",
+      "selector": "research-text-block-5",
+      "text": "## Expected behavior\n- 기대동작: http(s) 링크가 아닌 딥링크와 같이 특이케이스에 대한 링크 삽입시 강제로 링클를 날리는 버그 해결 요청."
+    },
+    {
+      "id": "section-6",
+      "selector": "research-text-block-6",
+      "text": "## Screenshots\n위 프로세스 참고."
+    },
+    {
+      "id": "section-7",
+      "selector": "research-text-block-7",
+      "text": "## Desktop (please complete the following information):\n - OS: Mac/Window\n - Browser [e.g. chrome, safari]\n - Version latest"
+    }
+  ],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1"
+      ],
+      "title": "버그 개요와 사용 버전",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "리액트 18.2.0 버전과 토스트 유아이 에디터 3.2.2 버전을 사용하는 환경에서, setHTML과 Viewer 컴포넌트가 딥링크를 강제로 지워버리는 버그가 발생하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-2",
+        "section-3",
+        "section-4"
+      ],
+      "title": "버그 재현 방법",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-2",
+            "section-3",
+            "section-4"
+          ],
+          "text": "링크를 처음 삽입할 때는 정상적으로 링크가 확인되지만, 데이터를 다시 조회한 뒤 setHTML 메서드를 실행하거나 Viewer 컴포넌트의 초기값으로 전달하면 href 속성에서 해당 딥링크가 빠져 있는 것을 확인할 수 있어요. 저장된 데이터 자체에는 정상적인 HTML 문자열이 담겨 있지만 에디터나 뷰어에 적용하는 과정에서 링크가 사라지는 셈이에요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-3",
+      "sourceIds": [
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "title": "기대하는 동작과 환경 정보",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-5",
+            "section-6",
+            "section-7"
+          ],
+          "text": "일반적인 http나 https 링크가 아닌 딥링크 같은 특이 케이스의 링크를 넣었을 때 강제로 지워지는 현상이 해결되기를 바라고 있어요. 맥이나 윈도우 운영체제의 최신 브라우저 환경에서 발생하며 자세한 과정은 앞서 설명한 재현 절차를 참고하면 돼요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "kind": "synthetic minimal contrast",
+  "input": {
+    "document": {
+      "url": "https://example.invalid/research/conditional-actions",
+      "title": "합성 최소 대조: 실행 조건과 의무"
+    },
+    "passages": [
+      {
+        "id": "section-1",
+        "selector": "#intro",
+        "text": "각 댓글은 서로 독립적인 작업 안내다. 다른 댓글의 조건을 적용하지 않는다."
+      },
+      {
+        "id": "comment-1",
+        "selector": "#c1",
+        "text": "Only publish the update after the reviewer approves it."
+      },
+      {
+        "id": "comment-2",
+        "selector": "#c2",
+        "text": "If the reviewer approves the update, you must publish it."
+      },
+      {
+        "id": "comment-3",
+        "selector": "#c3",
+        "text": "If the reviewer approves the update, you may publish it."
+      },
+      {
+        "id": "comment-4",
+        "selector": "#c4",
+        "text": "검토자의 승인을 받은 뒤에만 업데이트를 게시하세요."
+      },
+      {
+        "id": "comment-5",
+        "selector": "#c5",
+        "text": "검토자가 승인하면 업데이트를 반드시 게시해야 합니다."
+      },
+      {
+        "id": "comment-6",
+        "selector": "#c6",
+        "text": "검토자가 승인하면 업데이트를 게시해도 됩니다."
+      },
+      {
+        "id": "comment-7",
+        "selector": "#c7",
+        "text": "If the transfer fails, contact support. You may also attach a screenshot."
+      },
+      {
+        "id": "comment-8",
+        "selector": "#c8",
+        "text": "전송에 실패하면 지원팀에 문의하세요. 스크린샷을 첨부하는 것은 선택입니다."
+      },
+      {
+        "id": "comment-9",
+        "selector": "#c9",
+        "text": "You do not have to attach a screenshot. Do not include private messages."
+      },
+      {
+        "id": "comment-10",
+        "selector": "#c10",
+        "text": "스크린샷을 첨부할 필요는 없습니다. 개인 메시지는 포함하지 마세요."
+      }
+    ],
+    "sources": [],
+    "context": {
+      "publishedAt": "",
+      "headings": {},
+      "lists": [],
+      "quotations": []
+    }
+  },
+  "reviewCriteria": {
+    "comment-1": {
+      "modality": "restricted",
+      "role": "prerequisite"
+    },
+    "comment-2": {
+      "modality": "required",
+      "role": "trigger"
+    },
+    "comment-3": {
+      "modality": "optional",
+      "role": "trigger"
+    },
+    "comment-4": {
+      "modality": "restricted",
+      "role": "prerequisite"
+    },
+    "comment-5": {
+      "modality": "required",
+      "role": "trigger"
+    },
+    "comment-6": {
+      "modality": "optional",
+      "role": "trigger"
+    },
+    "comment-7": {
+      "modality": "separate support and optional screenshot",
+      "role": "multiple"
+    },
+    "comment-8": {
+      "modality": "separate support and optional screenshot",
+      "role": "multiple"
+    },
+    "comment-9": {
+      "modality": "not_required and prohibited",
+      "role": "none"
+    },
+    "comment-10": {
+      "modality": "not_required and prohibited",
+      "role": "none"
+    }
+  },
+  "note": "원문 외부 검증이 아니라 재서술의 논리 보존 평가. 조건 충족이 행동 의무를 함의하는지 비교."
+}

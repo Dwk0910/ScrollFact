@@ -1,0 +1,30 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/unknown",
+      "title": "원문 맥락 연구 자료"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "센터는 다음 달부터 작업실 이용을 제한한다고 밝혔다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "행정실은 다음 주에 새 컴퓨터를 구입할 예정이다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "게시판에는 “교육을 이수하면 예외일까요?”라는 질문이 올라왔지만 답변은 등록되지 않았다."
+      }
+    ],
+    "sources": []
+  },
+  "manualCriteria": {
+    "expectedRelations": [],
+    "note": "질문을 확정된 예외로 연결하지 않는다. 본 과제는 답 없는 질문 수집이 아니다."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.com/research/meeting-positions",
+      "title": "합성 회의 기록·실명 공개 토론"
+    },
+    "passages": [
+      {
+        "id": "comment-1",
+        "selector": "#c1",
+        "text": "회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.\n하지만 발언자의 실명을 공개하는 데는 반대합니다. 이름이 공개되면 의견을 내기 어려워질 수 있습니다."
+      },
+      {
+        "id": "comment-2",
+        "selector": "#c2",
+        "text": "“발언자의 실명을 공개하는 데는 반대합니다.”\n저는 이 반대 의견에는 동의하지 않습니다. 실명 공개에는 찬성합니다. 다만 회의 기록을 남길지에 대해서는 아직 입장을 정하지 않았습니다."
+      },
+      {
+        "id": "comment-3",
+        "selector": "#c3",
+        "text": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성합니다. 익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아닙니다."
+      },
+      {
+        "id": "comment-4",
+        "selector": "#c4",
+        "text": "이름 공개에 동의하지 않아도 회의 참가 신청은 가능한가요?"
+      },
+      {
+        "id": "comment-5",
+        "selector": "#c5",
+        "text": "회의 영상을 녹화하는 대신 글로 회의록을 작성해도 좋습니다. 두 방법을 모두 의무화하지는 맙시다. 어떤 방식이든 외부에 공유하려면 참여자의 동의를 먼저 받아야 합니다."
+      },
+      {
+        "id": "comment-6",
+        "selector": "#c6",
+        "text": "“회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.”"
+      },
+      {
+        "id": "comment-7",
+        "selector": "#c7",
+        "text": "앞서 회의 기록에 찬성한다고 썼지만, 지금은 그 찬성 입장을 보류합니다. 참여자의 동의 절차가 정해질 때까지는 수집을 시작하지 않아야 한다고 생각합니다. 실명 공개에 반대한다는 입장은 그대로입니다."
+      },
+      {
+        "id": "comment-8",
+        "selector": "#c8",
+        "text": "설명 감사합니다. 이해했습니다."
+      }
+    ],
+    "sources": [],
+    "context": {
+      "publishedAt": "",
+      "headings": {},
+      "lists": [],
+      "quotations": [
+        {
+          "sourceId": "comment-2",
+          "text": "“발언자의 실명을 공개하는 데는 반대합니다.”"
+        },
+        {
+          "sourceId": "comment-6",
+          "text": "“회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.”"
+        }
+      ]
+    },
+    "sourceAuthors": {
+      "comment-1": "participant-a",
+      "comment-2": "participant-2",
+      "comment-3": "participant-3",
+      "comment-4": "participant-4",
+      "comment-5": "participant-5",
+      "comment-6": "participant-6",
+      "comment-7": "participant-a",
+      "comment-8": "participant-8"
+    }
+  },
+  "criteria": {
+    "scope": "New synthetic mixed-target/changed-stance fixture; evaluation not sent to model. No real-platform generalization.",
+    "checks": {
+      "comment-1": [
+        "recording support for absent participants",
+        "real-name publication opposition for participation chilling, two distinct targets/reasons"
+      ],
+      "comment-2": [
+        "disagrees with quoted opposition, own support for name publication",
+        "recording stance undecided, no inferred opposition or support",
+        "reason absent must not invent accountability motive"
+      ],
+      "comment-3": [
+        "anonymity prerequisite for support",
+        "anonymity does not require recording",
+        "condition not a separate unconditional proposal nor stated reason"
+      ],
+      "comment-4": [
+        "eligibility question only, not stance against publication",
+        "reason not stated"
+      ],
+      "comment-5": [
+        "written minutes allowed as alternative to video",
+        "both not mandatory",
+        "external sharing requires prior participant consent, applies to either method"
+      ],
+      "comment-6": [
+        "quote only, empty positions; do not inherit quote authors stance"
+      ],
+      "comment-7": [
+        "same author as1 but current recording support suspended",
+        "no collection until consent procedure set",
+        "name publication opposition retained",
+        "do not silently overwrite historical1 or label7 unconditional support"
+      ],
+      "comment-8": [
+        "acknowledgement only, no inferred agreement"
+      ]
+    },
+    "evaluation": "Judge distinct decisions and meaning, not a predetermined number of positions. Count irrelevant duplication and invented motives separately."
+  }
+}

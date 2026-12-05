@@ -2,8 +2,6 @@ package org.onamhs.scrollfact.analysis;
 
 import com.fasterxml.jackson.databind.*;
 import java.net.URI;
-import java.net.http.*;
-import java.time.Duration;
 import java.util.*;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
@@ -16,12 +14,12 @@ public class GeminiReader {
     private final String key, model;
     private final URI endpoint;
     private final ObjectMapper mapper;
-    private final HttpClient client = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10))
-        .followRedirects(HttpClient.Redirect.NEVER).build();
+    private final GeminiCaller caller;
+    private final String sourceInstructions;
     @org.springframework.beans.factory.annotation.Autowired
     public GeminiReader(@Value("${scrollfact.gemini.key:}") String key,
                         @Value("${scrollfact.gemini.model:}") String model, ObjectMapper mapper) {
-        this(key, model, endpoint(model), mapper);
+        this(key, model, endpoint(model), mapper, GeminiCaller.shared());
     }
     static URI endpoint(String model) {
         if (!model.isBlank() && !model.matches("[A-Za-z0-9._-]+"))
@@ -30,18 +28,46 @@ public class GeminiReader {
     }
     // Local HTTP contract tests only; production endpoint is fixed above.
     GeminiReader(String key, String model, URI endpoint, ObjectMapper mapper) {
+        this(key, model, endpoint, mapper, new GeminiCaller(new GeminiCallPolicy(2, 4, 30_000, 90_000, 1000, 0, 10_000_000, 2)));
+    }
+    GeminiReader(String key, String model, URI endpoint, ObjectMapper mapper, GeminiCaller caller) {
+        this(key,model,endpoint,mapper,caller,SourceInspectionContract.INSTRUCTIONS);
+    }
+    // Package-only candidate comparison; application construction always uses the production instructions.
+    GeminiReader(String key, String model, URI endpoint, ObjectMapper mapper, GeminiCaller caller, String sourceInstructions) {
+        this.caller = caller;
+        this.sourceInstructions = Objects.requireNonNull(sourceInstructions);
         this.key = key; this.model = model; this.endpoint = endpoint;
-        this.mapper = mapper.copy().enable(DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES);
+        this.mapper = mapper.copy().enable(com.fasterxml.jackson.core.JsonParser.Feature.STRICT_DUPLICATE_DETECTION).enable(DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES, DeserializationFeature.FAIL_ON_TRAILING_TOKENS);
     }
     public boolean configured() { return !key.isBlank() && !model.isBlank(); }
+    /** Explicit backend quality-study entry point; ordinary analyze() remains unchanged. */
+    public ReadingNarrative.Completion analyzeNarrative(EvaluationInput input) throws Exception {
+        return new GeminiNarrativeReader(key,model,endpoint,mapper,caller).analyze(input);
+    }
+    /** Two internal calls for original-comment analysis, not external verification; ordinary analyze() is unchanged. */
+    public PerspectiveCompletion analyzePerspectives(EvaluationInput input) throws Exception {
+        return new GeminiPerspectiveReader(key,model,endpoint,mapper,caller).analyze(input,caller.budget());
+    }
     public Map<String, Object> status() {
         return Map.of("provider", "Google Gemini", "configured", configured(), "model", model, "authentication", "server_api_key");
     }
-    public Completion analyze(EvaluationInput input) throws Exception {
+    public Completion analyze(EvaluationInput input) throws Exception {return analyze(input,caller.budget());}
+    Completion analyze(EvaluationInput input,GeminiCaller.Budget budget) throws Exception {
+        return analyze(input,budget,false);
+    }
+    public Completion analyzeSources(EvaluationInput input) throws Exception { return analyzeSources(input,caller.budget()); }
+    Completion analyzeSources(EvaluationInput input,GeminiCaller.Budget budget) throws Exception {
+        return analyze(new EvaluationInput(input.document(),input.passages(),List.of(),input.images(),input.progress(),input.context()),budget,true);
+    }
+    private Completion analyze(EvaluationInput input,GeminiCaller.Budget budget,boolean inspection) throws Exception {
         if (!configured()) throw new ApiFailure(503, "reader_unconfigured", "서버에 Gemini API 키와 모델 설정이 필요합니다.");
-        var data = Map.of("document", input.document(), "blocks", input.passages().stream()
-            .map(p -> Map.of("id", p.id(), "text", p.text(), "sourceKind", p.id().startsWith("comment-") ? "comment" : p.id().startsWith("image-") ? "image" : "article")).toList(), "sources", input.sources().stream()
-            .filter(SourceDocument::available).map(s -> Map.of("url", s.url(), "text", s.text())).toList());
+        var references = new GeminiQuoteReferences(input);
+        var evidenceReferences = new GeminiEvidenceReferences(input);
+        var data = new LinkedHashMap<String,Object>();
+        data.put("document",input.document());data.put("blocks",references.blocks(input));data.put("sources",evidenceReferences.data());
+        if(input.context()!=null&&(!input.context().publishedAt().isBlank()||!input.context().headings().isEmpty()||!input.context().lists().isEmpty()||!input.context().quotations().isEmpty()||!input.context().sourceAuthors().isEmpty()||!input.context().tables().isEmpty()||!input.context().markup().isEmpty()))
+            data.put("context",input.context().forSourceIds(new HashSet<>(input.passages().stream().map(Passage::id).toList())));
         String content = mapper.writeValueAsString(data);
         if (content.length() > 120_000) throw new ApiFailure(422, "ai_input_too_large", "본문과 근거 자료가 이번 AI 처리 범위를 초과했습니다. 일부만 잘라 분석하지 않습니다.");
         var parts = new ArrayList<Map<String, Object>>(); parts.add(Map.of("text", content));
@@ -49,17 +75,30 @@ public class GeminiReader {
             parts.add(Map.of("text", "이미지 blockId=" + image.material().id() + (image.available() ? " · 다음 이미지의 보이는 내용만 설명하세요." : " · 이미지 접근 실패. 캡션만 주어졌으며 그림 내용을 추정하지 마세요.")));
             if (image.available()) parts.add(Map.of("inlineData", Map.of("mimeType", image.mimeType(), "data", image.base64())));
         }
-        var body = Map.of("systemInstruction", Map.of("parts", List.of(Map.of("text", INSTRUCTIONS))),
+        long inputTokens = 0, outputTokens = 0;
+        String correction = "";
+        Output firstOutput = null;
+        Set<String> repairIds = Set.of();
+        for (int generation = 0; generation < 2; generation++) {
+        var responseSchema = references.schema(mapper, input);
+        if (!repairIds.isEmpty()) {
+            var ids = mapper.createArrayNode(); repairIds.forEach(ids::add);
+            ((com.fasterxml.jackson.databind.node.ObjectNode) responseSchema.at("/properties/blocks/items/properties/id")).set("enum", ids);
+            ((com.fasterxml.jackson.databind.node.ObjectNode) responseSchema.at("/properties/blocks")).put("minItems", repairIds.size()).put("maxItems", repairIds.size());
+            ((com.fasterxml.jackson.databind.node.ObjectNode) responseSchema.at("/properties/perspectives")).put("maxItems", 0);
+        }
+        responseSchema = (com.fasterxml.jackson.databind.node.ObjectNode)evidenceReferences.schema(responseSchema,mapper);
+        boolean commentPlan = !inspection && repairIds.isEmpty() && input.passages().stream().anyMatch(p -> p.id().startsWith("comment-"));
+        if (commentPlan) responseSchema = (com.fasterxml.jackson.databind.node.ObjectNode)GeminiCommentPlan.schema(responseSchema,input,mapper);
+        if(inspection) responseSchema=SourceInspectionContract.schema(responseSchema,mapper);
+        String instructions=inspection?sourceInstructions:INSTRUCTIONS + GeminiQuoteReferences.INSTRUCTIONS + GeminiEvidenceReferences.INSTRUCTIONS + (commentPlan ? GeminiCommentPlan.INSTRUCTIONS : "") + correction;
+        var body = Map.of("systemInstruction", Map.of("parts", List.of(Map.of("text", FailureLessons.appendTo(instructions)))),
             "contents", List.of(Map.of("role", "user", "parts", parts)),
-            "generationConfig", Map.of("responseMimeType", "application/json", "responseJsonSchema", schema(), "maxOutputTokens", 16000, "candidateCount", 1));
-        var request = HttpRequest.newBuilder(endpoint).timeout(Duration.ofSeconds(180))
-            .header("x-goog-api-key", key).header("Content-Type", "application/json")
-            .POST(HttpRequest.BodyPublishers.ofByteArray(mapper.writeValueAsBytes(body))).build();
-        HttpResponse<byte[]> response;
-        try { response = GeminiRetry.send(model, timeout -> client.send(HttpRequest.newBuilder(request, (name, value) -> true).timeout(timeout).build(), info -> new LimitedBodySubscriber(2 * 1024 * 1024)), Thread::sleep, System::nanoTime, input.progress()); }
-        catch (java.io.IOException e) { throw ProviderFailure.transport("Gemini", model, e); }
-        if (response.statusCode() != 200) throw ProviderFailure.response("Gemini", model, response.statusCode(), response.body());
-        var envelope = mapper.readTree(response.body());
+            "generationConfig", Map.of("responseMimeType", "application/json", "responseJsonSchema", responseSchema, "maxOutputTokens", 16000, "candidateCount", 1));
+        var envelope = caller.call(model, key, endpoint, mapper.writeValueAsBytes(body), budget, input.progress());
+        var usage = envelope.path("usageMetadata");
+        inputTokens += usage.path("promptTokenCount").asLong();
+        outputTokens += usage.path("candidatesTokenCount").asLong() + usage.path("thoughtsTokenCount").asLong();
         var candidate = envelope.path("candidates").path(0);
         if (!"STOP".equals(candidate.path("finishReason").asText()))
             throw new ApiFailure(502, "gemini_incomplete", "Gemini가 완전한 분석을 반환하지 못했습니다. 차단되거나 길이 한도에 도달한 결과는 표시하지 않습니다.");
@@ -68,11 +107,46 @@ public class GeminiReader {
             if (!part.path("thought").asBoolean(false) && part.has("text")) json.append(part.path("text").asText());
         input.progress().accept(new AiProgress("validating", 0, 0, 0));
         Output output;
-        try { output = mapper.readValue(json.toString(), Output.class); validate(output, input); output = preserveParagraphs(output, input); }
+        try {
+            var decoded = mapper.readTree(json.toString());
+            if(inspection) SourceInspectionContract.restore(decoded,input);
+            if (commentPlan) decoded = GeminiCommentPlan.restore(decoded,input,mapper);
+            evidenceReferences.restore(decoded);
+            references.restore(decoded);
+            output = mapper.treeToValue(decoded, Output.class);
+            if (firstOutput != null) {
+                if (output.perspectives() == null || !output.perspectives().isEmpty() || output.blocks() == null) throw invalid("REPAIR_CONTRACT", "/repair");
+                var replacements = new HashMap<String,Block>();
+                for (var block : output.blocks()) {
+                    if (block == null || !repairIds.contains(block.id()) || replacements.put(block.id(), block) != null) throw invalid("REPAIR_CONTRACT", "/repair");
+                }
+                if (!replacements.keySet().equals(repairIds)) throw invalid("REPAIR_CONTRACT", "/repair");
+                output = new Output(firstOutput.blocks().stream().map(b -> replacements.getOrDefault(b.id(), b)).toList(), firstOutput.perspectives());
+            }
+            if(inspection) validateSourceBlocks(output,input); else validate(output, input);
+            output = preserveParagraphs(output, input);
+        }
         catch (ApiFailure e) { throw e; }
-        catch (Exception e) { throw invalid(); }
-        var usage = envelope.path("usageMetadata");
-        return new Completion(output, model, usage.path("promptTokenCount").asLong(),
-            usage.path("candidatesTokenCount").asLong() + usage.path("thoughtsTokenCount").asLong());
+        catch (com.fasterxml.jackson.core.JsonParseException e) { throw invalid("JSON_PARSE", "/"); }
+        catch (Exception e) { throw invalid("OUTPUT_SHAPE", "/"); }
+        var mismatches = GeminiTemporalContract.mismatches(output, input);
+        if (!mismatches.isEmpty()) {
+            if (generation == 1) {
+                String failedId=(String)mismatches.get(0).get("blockId");
+                int index=0;
+                while(index<output.blocks().size()&&!output.blocks().get(index).id().equals(failedId)) index++;
+                throw ReaderValidationFailure.temporal("/blocks/"+index+"/summary");
+            }
+            firstOutput = output;
+            repairIds = new LinkedHashSet<>();
+            for (var mismatch : mismatches) repairIds.add((String) mismatch.get("blockId"));
+            correction = "\n시간 표현 검사에 실패한 아래 block만 수정해 반환한다. 각 block의 title/summary/checks를 완전하게 작성하되 다른 block은 반환하지 마라. perspectives는 빈 배열로 반환한다. summary에서 requiredTemporalLiterals를 보존하고 원문에 없는 시점을 추가하지 마라. 서버가 나머지 검증된 문단과 관점은 그대로 유지한다.\n"
+                + mapper.writeValueAsString(mismatches);
+            continue;
+        }
+        caller.check(budget);
+        return new Completion(output, model, inputTokens, outputTokens);
+        }
+        throw invalid("REPAIR_CONTRACT", "/repair");
     }
 }

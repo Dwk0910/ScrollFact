@@ -1,0 +1,52 @@
+{
+  "passages": [
+    {
+      "id": "s9",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "v1",
+      "text": "Py_DEPRECATED 매크로를 쓸 수 없을 때 런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하지 않은 경우에만 문서와 주석으로 지원 중단을 알리는 것이 허용되어야 한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "v2",
+      "text": "런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하지 않으면 문서와 주석으로 지원 중단을 알리는 것이 허용되어야 한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "v3",
+      "text": "Py_DEPRECATED 매크로를 쓸 수 없을 때 런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하지 않으면 문서와 주석으로 지원 중단을 알리는 것이 허용되어야 한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "v4",
+      "text": "Py_DEPRECATED 매크로를 쓸 수 없을 때 런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하면 문서와 주석으로 지원 중단을 알리는 것이 허용되어야 한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "v5",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "v6",
+      "text": "런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하지 않은 경우에만 문서와 주석으로 지원 중단을 알리는 것이 허용되어야 한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    }
+  ]
+}

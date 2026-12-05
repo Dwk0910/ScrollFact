@@ -1,0 +1,281 @@
+{
+  "status": "manual_synthetic_design_not_model_result",
+  "apiCalls": 0,
+  "examples": [
+    {
+      "id": "E01",
+      "title": "도서관 운영 시간 변경",
+      "case": {
+        "document": {
+          "url": "https://example.invalid/E01",
+          "title": "도서관 운영 시간 변경"
+        },
+        "passages": [
+          {
+            "id": "section-1",
+            "selector": "#body",
+            "text": "도서관은 평일 오전 운영을 없애고 저녁 운영을 늘리는 방안을 논의하고 있다."
+          },
+          {
+            "id": "comment-1",
+            "selector": "#c1",
+            "text": "오전 이용자가 적으니 오전 문을 닫고 저녁 시간을 늘리면 좋겠어요."
+          },
+          {
+            "id": "comment-2",
+            "selector": "#c2",
+            "text": "오전에는 사람이 별로 없어요. 오전 대신 저녁에 더 열었으면 해요."
+          },
+          {
+            "id": "comment-3",
+            "selector": "#c3",
+            "text": "오전 폐관은 반대예요. 저녁 근무자는 오전에만 올 수 있어요."
+          },
+          {
+            "id": "comment-4",
+            "selector": "#c4",
+            "text": "저녁에는 몇 시까지 열겠다는 건가요?"
+          },
+          {
+            "id": "comment-5",
+            "selector": "#c5",
+            "text": "직원 두 명을 더 구할 수 있다면 오전 운영도 남기고 저녁을 늘리면 좋겠어요. 인력이 없으면 지금 시간을 유지해요."
+          }
+        ],
+        "sources": [],
+        "commentReadings": {
+          "comment-1": {
+            "target": "오전 폐관과 저녁 운영 확대",
+            "position": "오전 폐관과 저녁 확대 제안",
+            "reason": "오전 이용자가 적다",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-2": {
+            "target": "오전 폐관과 저녁 운영 확대",
+            "position": "오전 대신 저녁 운영 확대 제안",
+            "reason": "오전 이용자가 적다",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-3": {
+            "target": "오전 폐관",
+            "position": "반대",
+            "reason": "저녁 근무자는 오전에만 이용할 수 있다",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-4": {
+            "target": "저녁 운영 종료 시각",
+            "position": "종료 시각 질문",
+            "reason": "",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-5": {
+            "target": "오전 운영을 유지하는 저녁 확대",
+            "position": "추가 직원 확보 시 확대, 미확보 시 현행 유지",
+            "reason": "",
+            "qualification": "직원 두 명을 추가로 확보해야 한다",
+            "ownQuoteRef": "all"
+          }
+        }
+      },
+      "output": {
+        "perspectiveGroups": [
+          {
+            "groupId": "evening",
+            "label": "적은 오전 이용을 이유로 저녁 운영 확대"
+          },
+          {
+            "groupId": "morning",
+            "label": "저녁 근무자의 이용을 위한 오전 폐관 반대"
+          },
+          {
+            "groupId": "question",
+            "label": "저녁 운영 종료 시각 질문"
+          },
+          {
+            "groupId": "conditional",
+            "label": "직원 두 명 확보 시 오전 유지·저녁 확대"
+          }
+        ],
+        "commentAssignments": {
+          "comment-1": {
+            "groupId": "evening"
+          },
+          "comment-2": {
+            "groupId": "evening"
+          },
+          "comment-3": {
+            "groupId": "morning"
+          },
+          "comment-4": {
+            "groupId": "question"
+          },
+          "comment-5": {
+            "groupId": "conditional"
+          }
+        }
+      },
+      "contrastiveReview": [
+        {
+          "wrongAnswer": "comment-1, comment-2, comment-3을 운영 시간 조정 제안으로 묶는다.",
+          "sourceEvidence": [
+            "오전 대신 저녁에 더 열었으면 해요.",
+            "오전 폐관은 반대예요."
+          ],
+          "whyWrong": "같은 운영 시간 주제라도 오전 폐관에 대한 제안과 반대가 충돌한다. 조정 제안이라는 이름은 반대자의 입장을 바꾼다.",
+          "correctDecision": "comment-1과 comment-2는 대상·입장·이유가 같아 병합하고, comment-3은 반대 이유와 함께 분리한다."
+        },
+        {
+          "wrongAnswer": "comment-4를 저녁 운영 확대 찬성 그룹에 넣는다.",
+          "sourceEvidence": [
+            "저녁에는 몇 시까지 열겠다는 건가요?"
+          ],
+          "whyWrong": "종료 시각을 묻는 것으로 확대 찬성을 명시하지 않았다. 관심을 동의로 바꾸면 안 된다.",
+          "correctDecision": "종료 시각 질문으로 분류한다. 이유를 추측해서 채우지 않는다."
+        },
+        {
+          "wrongAnswer": "comment-5를 저녁 운영 확대 요구라고만 표시한다.",
+          "sourceEvidence": [
+            "직원 두 명을 더 구할 수 있다면",
+            "인력이 없으면 지금 시간을 유지해요."
+          ],
+          "whyWrong": "확대가 가능한 조건과 조건이 충족되지 않을 때의 대안을 삭제해 무조건 요구처럼 만든다.",
+          "correctDecision": "직원 확보를 전제로 한 오전 유지·저녁 확대임을 표시하고 미확보 시 현행 유지도 상세 해석에 보존한다."
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "커뮤니티 첨부파일 규칙",
+      "case": {
+        "document": {
+          "url": "https://example.invalid/E02",
+          "title": "커뮤니티 첨부파일 규칙"
+        },
+        "passages": [
+          {
+            "id": "section-1",
+            "selector": "#body",
+            "text": "게시판 운영자가 모든 첨부파일을 금지하는 안에 대해 의견을 요청했다."
+          },
+          {
+            "id": "comment-1",
+            "selector": "#c1",
+            "text": "악성 파일이 걱정돼요. 첨부를 전부 금지하는 안에 찬성해요."
+          },
+          {
+            "id": "comment-2",
+            "selector": "#c2",
+            "text": "“악성 파일이 걱정되니 전부 금지하자”는 말에는 반대예요. 과제 설명에는 그림이 꼭 필요하거든요."
+          },
+          {
+            "id": "comment-3",
+            "selector": "#c3",
+            "text": "그림도 전부 막는다는 건가요? 외부 이미지 링크는 어떻게 처리하나요?"
+          },
+          {
+            "id": "comment-4",
+            "selector": "#c4",
+            "text": "파일 검사를 도입한다면 그림 첨부를 허용했으면 해요. 검사 도입이 어렵다면 첨부를 막는 대신 외부 링크는 남겨주세요."
+          }
+        ],
+        "sources": [],
+        "commentReadings": {
+          "comment-1": {
+            "target": "모든 첨부파일 금지",
+            "position": "찬성",
+            "reason": "악성 파일이 걱정된다",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-2": {
+            "target": "모든 첨부파일 금지",
+            "position": "반대",
+            "reason": "과제 설명에는 그림이 필요하다",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-3": {
+            "target": "이미지 첨부와 외부 이미지 링크의 적용 범위",
+            "position": "이미지 포함 여부와 링크 처리 방식 질문",
+            "reason": "",
+            "qualification": "",
+            "ownQuoteRef": "all"
+          },
+          "comment-4": {
+            "target": "그림 첨부와 외부 링크 허용",
+            "position": "검사 도입 시 그림 첨부 허용, 미도입 시 첨부 금지·외부 링크 유지 제안",
+            "reason": "",
+            "qualification": "파일 검사 도입 여부에 따라 대안이 다르다",
+            "ownQuoteRef": "all"
+          }
+        }
+      },
+      "output": {
+        "perspectiveGroups": [
+          {
+            "groupId": "ban",
+            "label": "악성 파일 우려로 전면 첨부 금지 찬성"
+          },
+          {
+            "groupId": "oppose",
+            "label": "과제 설명에 필요한 그림 때문에 전면 금지 반대"
+          },
+          {
+            "groupId": "scope",
+            "label": "그림·외부 링크의 금지 적용 범위 질문"
+          },
+          {
+            "groupId": "alternative",
+            "label": "검사 도입 시 그림 허용·미도입 시 외부 링크 유지"
+          }
+        ],
+        "commentAssignments": {
+          "comment-1": {
+            "groupId": "ban"
+          },
+          "comment-2": {
+            "groupId": "oppose"
+          },
+          "comment-3": {
+            "groupId": "scope"
+          },
+          "comment-4": {
+            "groupId": "alternative"
+          }
+        }
+      },
+      "contrastiveReview": [
+        {
+          "wrongAnswer": "comment-2를 악성 파일 우려에 따른 첨부 금지 찬성으로 분류한다.",
+          "sourceEvidence": [
+            "“악성 파일이 걱정되니 전부 금지하자”는 말에는 반대예요."
+          ],
+          "whyWrong": "인용된 타인의 주장과 작성자 자신의 반대를 뒤집었다.",
+          "correctDecision": "작성자의 과제 설명에 필요한 그림이라는 이유를 근거로 전면 금지 반대에 배정한다."
+        },
+        {
+          "wrongAnswer": "comment-3과 comment-4를 그림과 링크 허용 요구로 묶는다.",
+          "sourceEvidence": [
+            "그림도 전부 막는다는 건가요? 외부 이미지 링크는 어떻게 처리하나요?",
+            "파일 검사를 도입한다면 그림 첨부를 허용했으면 해요."
+          ],
+          "whyWrong": "적용 범위를 묻는 질문과 조건부 허용 제안을 동일한 요구로 취급한다.",
+          "correctDecision": "질문과 조건부 대안을 분리한다. 질문에 구체적 해결책을 대신 붙이지 않는다."
+        },
+        {
+          "wrongAnswer": "comment-4를 그림 첨부와 외부 링크 모두 허용으로 표시한다.",
+          "sourceEvidence": [
+            "파일 검사를 도입한다면",
+            "검사 도입이 어렵다면 첨부를 막는 대신 외부 링크는 남겨주세요."
+          ],
+          "whyWrong": "서로 다른 조건에 붙은 대안을 동시에 요구하는 것처럼 합쳤다.",
+          "correctDecision": "검사 도입 시 그림 허용, 미도입 시 첨부 금지·외부 링크 유지의 두 경우를 구별한다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "commentActions": {
+    "comment-1": [
+      {
+        "actor": "",
+        "action": "회의 기록을 남기기",
+        "modality": "optional",
+        "condition": "익명성이 보장되면",
+        "exception": "",
+        "sourceQuote": "익명성이 보장되면 회의 기록을 남길 수 있으나, 기록 남기기가 의무인 것은 아니다.",
+        "conditionRole": "trigger"
+      }
+    ],
+    "comment-2": [
+      {
+        "actor": "오른쪽 작성자",
+        "action": "런타임 경고를 사용하기",
+        "modality": "proposed",
+        "condition": "",
+        "exception": "안전하지 않은 경우",
+        "sourceQuote": "오른쪽 작성자는 런타임 경고를 강력히 선호하되 안전하지 않은 경우에만 문서나 주석으로 대체하는 것을 허용한다는 구체적인 예외 조건을 제시한다.",
+        "conditionRole": "none"
+      },
+      {
+        "actor": "오른쪽 작성자",
+        "action": "문서나 주석으로 대체하기",
+        "modality": "restricted",
+        "condition": "안전하지 않은 경우",
+        "exception": "",
+        "sourceQuote": "오른쪽 작성자는 런타임 경고를 강력히 선호하되 안전하지 않은 경우에만 문서나 주석으로 대체하는 것을 허용한다는 구체적인 예외 조건을 제시한다.",
+        "conditionRole": "trigger"
+      }
+    ]
+  }
+}

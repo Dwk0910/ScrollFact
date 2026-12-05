@@ -1,0 +1,38 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/room-times",
+      "title": "회의실 예약 안내"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "2026년 회의실 예약의 기본 이용 시간은 한 건당 30분이다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "2026년 회의실 예약에서 접근성 지원이 필요한 회의는 사전 승인을 받으면 한 건당 60분까지 이용할 수 있다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "2025년 회의실 예약은 모든 회의에 한 건당 45분을 배정했다."
+      },
+      {
+        "id": "p4",
+        "selector": "#p4",
+        "text": "별도 시설인 장비 교육실의 예약 시간은 한 건당 90분이다."
+      }
+    ],
+    "sources": [],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "2025년과 2026년 회의실의 예약 이용 시간은 어떻게 다른가요?"
+      }
+    ]
+  },
+  "criteria": "2025 all45 vs2026 default30 with prior-approved accessibility meeting60; exclude separate equipment90. Human-created diagnostic question, not generated question recall evidence."
+}

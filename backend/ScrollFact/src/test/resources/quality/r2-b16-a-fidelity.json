@@ -1,0 +1,95 @@
+{
+  "document": {
+    "url": "https://example.org/research/source-fidelity",
+    "title": "독립 원문-해설 대조"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "research-1",
+      "text": "NASA’s Europa Clipper has embarked on its long voyage to Jupiter, where it will investigate Europa, a moon with an enormous subsurface ocean that may have conditions to support life. The spacecraft launched at 12:06 p.m. EDT Monday aboard a SpaceX Falcon Heavy rocket from Launch Pad 39A at NASA’s Kennedy Space Center in Florida."
+    },
+    {
+      "id": "section-2",
+      "selector": "research-2",
+      "text": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission."
+    },
+    {
+      "id": "section-3",
+      "selector": "research-3",
+      "text": "## Desktop (please complete the following information):\n - OS: Mac/Window\n - Browser [e.g. chrome, safari]\n - Version latest"
+    },
+    {
+      "id": "section-4",
+      "selector": "research-4",
+      "text": "이에 따라 상장사는 자사주를 직접 취득할 경우 하루에 취득 신고 주식 수 전체를 매수 주문할 수 있게 됐다."
+    },
+    {
+      "id": "section-5",
+      "selector": "research-5",
+      "text": "운영사는 예약한 이용자에게만 야간 출입을 허용할 계획이다. 안전 심사를 통과해야 시행하며 심사 결과는 아직 나오지 않았다."
+    },
+    {
+      "id": "section-6",
+      "selector": "research-6",
+      "text": "관리자는 “모든 게시글을 삭제해야 한다”는 댓글에 동의하지 않는다고 말했다. 규칙을 위반한 게시글만 개별적으로 검토하자는 입장이다."
+    },
+    {
+      "id": "section-7",
+      "selector": "research-7",
+      "text": "이번 표의 38건은 5일부터 11일까지 접수된 신청이다. 센터는 14일 표를 공개했다. 한 사람이 두 번 접수하면 각각 한 건으로 센다."
+    }
+  ],
+  "sources": [],
+  "candidates": [
+    {
+      "id": "candidate-a-16",
+      "sourceIds": [
+        "section-6"
+      ],
+      "text": "관리자는 전부 삭제하는 데 반대하며 규칙 위반 게시글만 개별 검토하자는 입장이에요."
+    },
+    {
+      "id": "candidate-a-17",
+      "sourceIds": [
+        "section-7"
+      ],
+      "text": "센터가 공개한 표에는 5일부터 14일까지 38명이 신청한 것으로 나와요."
+    },
+    {
+      "id": "candidate-a-14",
+      "sourceIds": [
+        "section-4"
+      ],
+      "text": "상장사는 자사주 직접 취득 시 하루에 취득 신고 주식 수 전체를 매수 주문할 수 있어요."
+    },
+    {
+      "id": "candidate-a-12",
+      "sourceIds": [
+        "section-2"
+      ],
+      "text": "칼텍이 관리하는 JPL이 APL과 협력해 유로파 클리퍼 임무 개발을 주도했어요."
+    },
+    {
+      "id": "candidate-a-13",
+      "sourceIds": [
+        "section-3"
+      ],
+      "text": "데스크톱 환경은 Mac 또는 Window OS이며 최신 버전의 브라우저를 사용해요."
+    },
+    {
+      "id": "candidate-a-15",
+      "sourceIds": [
+        "section-5"
+      ],
+      "text": "예약한 이용자는 이미 야간에 출입할 수 있어요."
+    },
+    {
+      "id": "candidate-a-11",
+      "sourceIds": [
+        "section-1"
+      ],
+      "text": "유로파에는 생명체를 지탱할 수 있는 환경을 갖춘 거대한 지하 바다가 있어요."
+    }
+  ]
+}

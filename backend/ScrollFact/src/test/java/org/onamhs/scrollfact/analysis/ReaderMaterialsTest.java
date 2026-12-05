@@ -19,7 +19,7 @@ class ReaderMaterialsTest {
         for(String url: new String[]{"https://one.example/news","https://two.example/story"}) {
             var page=new HtmlParser().parse(html,url);
             assertThat(page.passages()).extracting(Passage::text).containsExactly("기사 원문");
-            assertThat(page.comments()).extracting(Passage::text).containsExactly("첫 댓글 둘째 줄","다른 관점의 댓글");
+            assertThat(page.comments()).extracting(Passage::text).containsExactly("첫 댓글\n\n둘째 줄","다른 관점의 댓글");
             assertThat(page.commentAreaDetected()).isTrue();
             assertThat(page.sourceUrls()).isEmpty();
         }

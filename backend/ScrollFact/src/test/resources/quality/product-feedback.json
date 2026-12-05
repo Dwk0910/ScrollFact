@@ -1,0 +1,42 @@
+{
+  "caseId": "product-feedback",
+  "origin": "synthetic-authored-for-research",
+  "split": "holdout",
+  "document": {
+    "url": "https://example.org/quality/product-feedback",
+    "title": "협업 도구 알림 개선 요청"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "알림이 너무 많아 중요한 요청을 놓칩니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "모든 알림을 끄자는 뜻은 아닙니다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "나를 직접 언급한 요청과 마감일이 바뀐 알림은 바로 받고 싶습니다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "파일 이름 변경 알림은 하루에 한 번 모아 볼 수 있으면 좋겠습니다."
+    },
+    {
+      "id": "section-5",
+      "selector": "article > p:nth-of-type(5)",
+      "text": "팀원은 파일 변경도 즉시 알아야 하는 업무가 있다며 선택권을 달라고 했습니다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "전체알림차단과우선순위분리구분",
+    "사용자간업무조건차이",
+    "요구된알림세부범주보존"
+  ]
+}

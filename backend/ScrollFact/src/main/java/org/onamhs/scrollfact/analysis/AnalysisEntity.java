@@ -14,6 +14,7 @@ public class AnalysisEntity {
     Integer totalSources;
     int failedSources;
     String error;
+    @Column(columnDefinition = "TEXT") String failureJson;
     long createdAt;
     Long finishedAt;
     @Column(columnDefinition = "TEXT") String resultJson;

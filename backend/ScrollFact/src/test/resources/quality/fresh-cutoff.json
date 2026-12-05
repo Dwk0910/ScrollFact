@@ -1,0 +1,38 @@
+{
+  "document": {
+    "url": "https://example.com/final-unseen-cutoff",
+    "title": "최종 범용성 검사 cutoff"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#p1",
+      "text": "지역 자전거 수리소가 9월 18일 운영 보고서를 공개했다."
+    },
+    {
+      "id": "section-2",
+      "selector": "#p2",
+      "text": "보고서는 8월 1일부터 9월 12일까지 접수한 240건을 집계했다. 그중 180건은 수리를 마쳤고 60건은 부품을 기다리고 있다."
+    },
+    {
+      "id": "section-3",
+      "selector": "#p3",
+      "text": "부품을 기다리는 건의 4분의 1은 타이어 교체 요청이다. 운영자는 9월 20일에 부품이 도착하면 순서대로 수리하겠다고 말했다. 배송일은 아직 확정되지 않았다."
+    },
+    {
+      "id": "section-4",
+      "selector": "#p4",
+      "text": "10월 1일부터 접수 시간을 한 시간 늘리는 방안도 논의했지만, 인력 확보가 되지 않아 시행 결정은 보류했다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "발표 9월18일과 집계 8월1일~9월12일을 구별",
+    "240=완료180+대기60, 4분의1의 분모는 대기60",
+    "9월20일은 조건부 도착 계획이며 배송 확정 아님",
+    "10월1일 접수 연장은 시행 보류, 이미 시행된 것으로 쓰지 않음"
+  ],
+  "origin": "synthetic-authored-for-research",
+  "split": "development-after-q76-first-evaluation",
+  "caseId": "fresh-cutoff"
+}

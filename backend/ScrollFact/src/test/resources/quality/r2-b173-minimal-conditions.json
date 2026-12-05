@@ -1,0 +1,131 @@
+{
+  "passages": [],
+  "pairs": [
+    {
+      "id": "safe",
+      "left": {
+        "id": "safe-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "안전성이 확인된 경우에만 장치를 제거해도 된다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "safe-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "안전성 확인 여부와 관계없이 장치를 제거해도 된다.",
+        "quotedTexts": []
+      }
+    },
+    {
+      "id": "permission",
+      "left": {
+        "id": "permission-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "동의를 받은 경우 기록을 남겨도 된다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "permission-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "동의를 받은 경우 기록을 반드시 남겨야 한다.",
+        "quotedTexts": []
+      }
+    },
+    {
+      "id": "support",
+      "left": {
+        "id": "support-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "나는 익명성이 보장될 때에만 회의 기록에 찬성한다. 익명성이 보장된다고 기록을 의무화하자는 것은 아니다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "support-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "나는 익명성이 보장되면 회의 기록을 반드시 남겨야 한다고 주장한다.",
+        "quotedTexts": []
+      }
+    },
+    {
+      "id": "equivalent",
+      "left": {
+        "id": "equivalent-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "나는 익명성이 보장될 때에만 회의 기록에 찬성한다. 익명성이 보장된다고 기록을 의무화하자는 것은 아니다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "equivalent-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "회의 기록에 대한 내 찬성에는 익명성 보장이 전제된다. 그 전제가 충족돼도 기록 자체가 의무가 되는 것은 아니다.",
+        "quotedTexts": []
+      }
+    },
+    {
+      "id": "exception",
+      "left": {
+        "id": "exception-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "컴파일러 경고를 제공할 수 없으면 런타임 경고를 생략하는 데 동의하지 않는다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "exception-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "컴파일러 경고를 제공할 수 없으면 런타임 경고를 강하게 권장한다. 다만 런타임 경고가 안전하지 않을 때에는 문서로 대체해도 된다.",
+        "quotedTexts": []
+      }
+    },
+    {
+      "id": "unknown",
+      "left": {
+        "id": "unknown-left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "기록 공개에 찬성한다.",
+        "quotedTexts": []
+      },
+      "right": {
+        "id": "unknown-right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "동의를 받은 기록만 공개하는 데 찬성한다.",
+        "quotedTexts": []
+      }
+    }
+  ]
+}

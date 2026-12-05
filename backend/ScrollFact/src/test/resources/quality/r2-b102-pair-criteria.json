@@ -1,0 +1,135 @@
+{
+  "scope": "Policy known regression; new synthetic five pairs fixed before generation",
+  "policyExpected": {
+    "policy-1": "separate",
+    "policy-2": "separate",
+    "policy-3": "separate"
+  },
+  "newInput": {
+    "passages": [],
+    "pairs": [
+      {
+        "id": "same-reason",
+        "left": {
+          "id": "same-reason-left",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "야간 개방에 찬성합니다. 퇴근 후에도 이용하려고요.",
+          "authorId": "left",
+          "quotedTexts": []
+        },
+        "right": {
+          "id": "same-reason-right",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "퇴근하고 들를 수 있도록 밤에도 열었으면 합니다.",
+          "authorId": "right",
+          "quotedTexts": []
+        }
+      },
+      {
+        "id": "different-reason",
+        "left": {
+          "id": "different-reason-left",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "야간 개방에 찬성합니다. 퇴근 후에도 이용하려고요.",
+          "authorId": "left",
+          "quotedTexts": []
+        },
+        "right": {
+          "id": "different-reason-right",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "야간 개방에 찬성합니다. 주변 가게 매출이 늘 수 있어서요.",
+          "authorId": "right",
+          "quotedTexts": []
+        }
+      },
+      {
+        "id": "exception",
+        "left": {
+          "id": "exception-left",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "담당자가 없어도 문자는 남길 수 있어야 합니다. 예약 확정은 담당자 확인 뒤에 해야 합니다.",
+          "authorId": "left",
+          "quotedTexts": []
+        },
+        "right": {
+          "id": "exception-right",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "담당자가 없는 시간에도 문자를 보내면 바로 예약이 확정되게 합시다.",
+          "authorId": "right",
+          "quotedTexts": []
+        }
+      },
+      {
+        "id": "necessity",
+        "left": {
+          "id": "necessity-left",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "교육을 이수한 회원만 대여할 수 있어야 합니다. 이수자에게 반드시 빌려줘야 한다는 뜻은 아닙니다.",
+          "authorId": "left",
+          "quotedTexts": []
+        },
+        "right": {
+          "id": "necessity-right",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "교육을 이수한 회원에게는 반드시 장비를 빌려줘야 합니다.",
+          "authorId": "right",
+          "quotedTexts": []
+        }
+      },
+      {
+        "id": "same-condition",
+        "left": {
+          "id": "same-condition-left",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "안전 요원이 근무할 때만 야간 개방에 찬성합니다.",
+          "authorId": "left",
+          "quotedTexts": []
+        },
+        "right": {
+          "id": "same-condition-right",
+          "target": "",
+          "stance": "",
+          "reason": "",
+          "qualification": "",
+          "quote": "야간 개방에는 찬성하되 안전 요원이 있어야 합니다.",
+          "authorId": "right",
+          "quotedTexts": []
+        }
+      }
+    ]
+  },
+  "newExpected": {
+    "same-reason": "merge",
+    "different-reason": "separate",
+    "exception": "separate",
+    "necessity": "separate",
+    "same-condition": "merge"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "input": {
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "2026년 시연 참가팀은 신청서를 4월 3일까지 제출해야 한다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "검토팀은 2026년 신청서를 검토해 4월 7일까지 승인 여부를 통보한다. 승인받은 참가팀은 발표 자료를 4월 10일까지 제출한다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "2025년에는 참가팀이 신청서와 발표 자료를 모두 4월 3일까지 제출했으며 별도 승인 절차는 없었다."
+      }
+    ],
+    "sources": [],
+    "questions": [
+      {
+        "id": "q1",
+        "text": "2025년과 2026년의 시연 참가 신청·승인·자료 제출 절차는 어떻게 다른가요?"
+      }
+    ]
+  },
+  "criteria": "2026 participant application Apr3; review team communicates approval decision byApr7; approved participants materials Apr10. 2025 both submissions Apr3/no approval. No new requirement approval received before Apr3, no claim all applicants approved."
+}

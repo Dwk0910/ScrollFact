@@ -138,7 +138,10 @@ class AnalysisApiTest {
             EvaluationInput in=invocation.getArgument(0);
             in.progress().accept(new AiProgress("retry_wait",2,6,System.currentTimeMillis()+2000));entered.countDown();release.await();
             var blocks=in.passages().stream().map(p->new ReaderModels.Block(p.id(),p.id().startsWith("comment-")?"opinion":"body","제목","해설",List.of())).toList();
-            return new ReaderModels.Completion(new ReaderModels.Output(blocks,List.of()),"test-model",10,20);
+            var entries = in.passages().stream().filter(p -> p.id().startsWith("comment-")).map(p ->
+                new ReaderModels.Entry(p.id(), p.text(), "이유가 명시되지 않았습니다.")).toList();
+            return new ReaderModels.Completion(new ReaderModels.Output(blocks,
+                List.of(new ReaderModels.Perspective("실제 댓글", entries))),"test-model",10,20);
         });
         String html="<article><p>원문</p><img src='https://example.org/chart.png' alt='차트 설명'></article><div class='comments'><div data-comment-id='a'><div data-comment-body>실제 댓글</div></div></div>";
         String id=create(UUID.randomUUID().toString(),html,"reader").path("analysisId").asText();
@@ -146,7 +149,7 @@ class AnalysisApiTest {
             assertThat(entered.await(3,TimeUnit.SECONDS)).isTrue();
             mvc.perform(get("/v1/analyses/"+id)).andExpect(jsonPath("$.progress.stage").value("retry_wait"))
                 .andExpect(jsonPath("$.progress.attempt").value(2)).andExpect(jsonPath("$.progress.comments").value(1))
-                .andExpect(jsonPath("$.progress.imagesCompleted").value(1)).andExpect(jsonPath("$.sources.total").value(0));
+                .andExpect(jsonPath("$.progress.imagesCompleted").value(1)).andExpect(jsonPath("$.sources").doesNotExist());
         } finally {release.countDown();}
         waitFor(id,"completed");
         mvc.perform(get("/v1/analyses/"+id+"/result")).andExpect(jsonPath("$.passages.length()").value(1))
@@ -172,12 +175,35 @@ class AnalysisApiTest {
         assertThat(job.path("error").asText()).contains("형식");
         mvc.perform(get("/v1/analyses/" + id + "/result")).andExpect(status().isConflict());
     }
+    @Test void providerStatusAndRecoveryAreStoredWithoutParsingHumanMessage() throws Exception {
+        doThrow(new ApiFailure(502,"provider_failed","안내 문구",429)).when(evaluator).evaluate(any());
+        String id = create(UUID.randomUUID().toString(), HTML).path("analysisId").asText();
+        var job = waitFor(id,"failed");
+        assertThat(job.path("failure").path("code").asText()).isEqualTo("provider_failed");
+        assertThat(job.path("failure").path("httpStatus").asInt()).isEqualTo(502);
+        assertThat(job.path("failure").path("providerHttpStatus").asInt()).isEqualTo(429);
+        assertThat(job.path("failure").path("action").asText()).isEqualTo("retry_later");
+        assertThat(job.path("error").asText()).isEqualTo("안내 문구");
+        assertThat(repository.findById(id).orElseThrow().failureJson).contains("retry_later");
+        service.recoverInterrupted();
+        assertThat(service.get(id).failure().providerHttpStatus()).isEqualTo(429);
+    }
+    @Test void olderStoredFailuresRemainReadableWithoutStructuredDetails() {
+        var entity = new AnalysisEntity(); entity.id = UUID.randomUUID().toString();
+        entity.snapshotId = UUID.randomUUID().toString(); entity.digest = "legacy";
+        entity.status = "failed"; entity.error = "이전 오류"; entity.createdAt = System.currentTimeMillis();
+        repository.saveAndFlush(entity);
+        assertThat(service.get(entity.id).error()).isEqualTo("이전 오류");
+        assertThat(service.get(entity.id).failure()).isNull();
+    }
     @Test void restartMarksInterruptedJobsAndExpiryRemovesOldResults() {
         var entity = new AnalysisEntity(); entity.id = UUID.randomUUID().toString(); entity.snapshotId = UUID.randomUUID().toString();
         entity.digest = "test"; entity.status = "running"; entity.phase = "extracting"; entity.createdAt = System.currentTimeMillis();
         repository.saveAndFlush(entity);
         service.recoverInterrupted();
         assertThat(service.get(entity.id).status()).isEqualTo("failed");
+        assertThat(service.get(entity.id).failure().code()).isEqualTo("server_restarted");
+        assertThat(service.get(entity.id).failure().action()).isEqualTo("retry_manually");
         entity = repository.findById(entity.id).orElseThrow(); entity.finishedAt = System.currentTimeMillis() - 31 * 60_000;
         repository.saveAndFlush(entity); service.expire();
         assertThat(repository.findById(entity.id)).isEmpty();

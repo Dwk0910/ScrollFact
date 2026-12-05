@@ -1,0 +1,21 @@
+{
+  "scope": "B87 context scope and B88 materiality instruction known-source regression",
+  "comparisons": [
+    "B86 own-unit context only",
+    "B87 full source/draft with server-enforced target scope",
+    "B88 same as B87 plus general materiality/no-copy criterion"
+  ],
+  "risks": [
+    "B87 modifies context and prompt simultaneously; cannot isolate causes",
+    "B88 based on observed errors, not a blinded holdout",
+    "one source cannot prove general quality"
+  ],
+  "checks": [
+    "planned status restored",
+    "weekly only appropriate program",
+    "introduction not duplicate later details",
+    "faithful synonym compression left alone",
+    "speaker hopes and no-show admission condition remain",
+    "reference ownership and exact original text edit enforced"
+  ]
+}

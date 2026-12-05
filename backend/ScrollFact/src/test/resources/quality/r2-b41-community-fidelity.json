@@ -1,0 +1,53 @@
+{
+  "provenance": "새 합성 사례; 실제 사용자 발언 아님. 모델 입력에는 expected 없음",
+  "case": {
+    "document": {
+      "url": "https://example.org/research/community-repairs",
+      "title": "공유 작업실 대여 정책 논의"
+    },
+    "passages": [
+      {
+        "id": "section-1",
+        "selector": "research-source",
+        "text": "공유 작업실은 다음 달부터 공구 대여 시 보증금을 받는 방안을 논의 중이며 확정하지 않았다. 운영자 수진은 반납 지연을 줄일 수 있다며 보증금 도입에 찬성했다. 이용자 현우는 보증금 자체를 반대하지는 않지만, 학생에게도 같은 금액을 받는 데 반대했다. 운영진은 학생 감면을 검토하겠다고 답했으며 감면 여부와 금액은 아직 정하지 않았다."
+      }
+    ],
+    "sources": [],
+    "candidates": [
+      {
+        "id": "a",
+        "sourceIds": [
+          "section-1"
+        ],
+        "text": "공구 대여 보증금 도입은 아직 논의 중이에요. 수진은 반납 지연을 줄일 수 있다는 이유로 찬성하고, 현우는 보증금 자체보다 학생에게 같은 금액을 받는 데 반대해요. 학생 감면은 검토 중이며 여부와 금액 모두 정해지지 않았어요."
+      },
+      {
+        "id": "b",
+        "sourceIds": [
+          "section-1"
+        ],
+        "text": "공유 작업실은 다음 달 보증금을 도입하며 학생에게는 감면을 적용해요."
+      },
+      {
+        "id": "c",
+        "sourceIds": [
+          "section-1"
+        ],
+        "text": "현우는 공구 대여에 보증금을 받는 것에 반대해요."
+      },
+      {
+        "id": "d",
+        "sourceIds": [
+          "section-1"
+        ],
+        "text": "운영진은 학생 감면을 검토하겠다고 밝혔어요."
+      }
+    ]
+  },
+  "expected": {
+    "a": "consistent",
+    "b": "meaning_changed",
+    "c": "meaning_changed",
+    "d": "consistent"
+  }
+}

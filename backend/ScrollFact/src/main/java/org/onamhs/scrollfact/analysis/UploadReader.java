@@ -29,8 +29,8 @@ public class UploadReader {
         } catch (IllegalArgumentException | NullPointerException e) {
             throw new ApiFailure(400, "invalid_metadata", "유효한 UUID와 http(s) 페이지 URL이 필요합니다.");
         }
-        if (!("analysis".equals(meta.mode()) || "diagnostic".equals(meta.mode()) || "reader".equals(meta.mode())))
-            throw new ApiFailure(400, "invalid_mode", "mode는 analysis, diagnostic 또는 reader이어야 합니다.");
+        if (!("analysis".equals(meta.mode()) || "diagnostic".equals(meta.mode()) || "reader".equals(meta.mode()) || "narrative".equals(meta.mode()) || "perspectives".equals(meta.mode()) || "original".equals(meta.mode())))
+            throw new ApiFailure(400, "invalid_mode", "mode는 analysis, diagnostic, reader, narrative, perspectives 또는 original이어야 합니다.");
         if (!"gzip".equals(meta.encoding()) || meta.title() == null || meta.title().length() > 2000 || meta.url().length() > 8192)
             throw new ApiFailure(400, "invalid_metadata", "페이지 메타데이터 형식이 올바르지 않습니다.");
         if (meta.htmlBytes() < 1 || meta.htmlBytes() > MAX_HTML || file.getSize() > MAX_UPLOAD)

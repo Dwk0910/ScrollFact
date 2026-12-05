@@ -1,0 +1,111 @@
+{
+  "document": {
+    "url": "https://example.com/equipment-conditions",
+    "title": "장비와 공간 이용 안내"
+  },
+  "passages": [
+    {
+      "id": "s1",
+      "selector": "#p1",
+      "text": "장비 대여는 다음 조건을 따른다."
+    },
+    {
+      "id": "s2",
+      "selector": "#p2",
+      "text": "일반 회원은 다음 장비를 빌릴 수 있다."
+    },
+    {
+      "id": "s3",
+      "selector": "#p3",
+      "text": "삼각대: 하루 1개"
+    },
+    {
+      "id": "s4",
+      "selector": "#p4",
+      "text": "마이크: 하루 2개"
+    },
+    {
+      "id": "s5",
+      "selector": "#p5",
+      "text": "촬영 교육 수료자는 다음 장비를 추가로 빌릴 수 있다."
+    },
+    {
+      "id": "s6",
+      "selector": "#p6",
+      "text": "카메라: 하루 1대"
+    },
+    {
+      "id": "s7",
+      "selector": "#p7",
+      "text": "조명: 하루 2대"
+    },
+    {
+      "id": "s8",
+      "selector": "#p8",
+      "text": "모든 장비의 대여 기간은 최대 이틀이다. 연체 중에는 추가 대여할 수 없다."
+    },
+    {
+      "id": "s9",
+      "selector": "#p9",
+      "text": "다음 공간은 장비 대여와 별도로 운영한다."
+    },
+    {
+      "id": "s10",
+      "selector": "#p10",
+      "text": "휴게실은 예약 없이 이용한다."
+    },
+    {
+      "id": "s11",
+      "selector": "#p11",
+      "text": "녹음실은 사전 예약이 필요하지만 촬영 교육 수료는 요구하지 않는다."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [
+      {
+        "id": "outer",
+        "kind": "ul",
+        "sourceIds": [
+          "s2",
+          "s3",
+          "s4",
+          "s5",
+          "s6",
+          "s7"
+        ],
+        "precedingSourceId": "s1"
+      },
+      {
+        "id": "normal",
+        "kind": "ul",
+        "sourceIds": [
+          "s3",
+          "s4"
+        ],
+        "precedingSourceId": "s2"
+      },
+      {
+        "id": "trained",
+        "kind": "ul",
+        "sourceIds": [
+          "s6",
+          "s7"
+        ],
+        "precedingSourceId": "s5"
+      },
+      {
+        "id": "rooms",
+        "kind": "ul",
+        "sourceIds": [
+          "s10",
+          "s11"
+        ],
+        "precedingSourceId": "s9"
+      }
+    ],
+    "quotations": []
+  }
+}

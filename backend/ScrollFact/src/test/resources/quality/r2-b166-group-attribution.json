@@ -1,0 +1,140 @@
+{
+  "passages": [
+    {
+      "id": "policy-comment-23-p1-s3",
+      "text": "I would say the compiler warning is enough of a deprecation."
+    },
+    {
+      "id": "policy-comment-22-p1-s5",
+      "text": "In my opinion, raising DeprecationWarning in C API should be optional."
+    },
+    {
+      "id": "policy-comment-22-p1-s6",
+      "text": "When it seems safe, we can just remove it, or just have one release with runtime warning."
+    },
+    {
+      "id": "policy-comment-23-p2-s6",
+      "text": "If you had a compiler warning being raised then yes, I agree."
+    },
+    {
+      "id": "policy-comment-23-p2-s7",
+      "text": "But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+    },
+    {
+      "id": "policy-comment-25-p1-s4",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement."
+    },
+    {
+      "id": "policy-comment-25-p1-s11",
+      "text": "When we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred."
+    },
+    {
+      "id": "policy-comment-25-p1-s12",
+      "text": "But if it is not safe, deprecation in document and comment should be allowed."
+    },
+    {
+      "id": "policy-comment-25-p1-s5",
+      "text": "Some C APIs are expected that doesn’t call arbitrary code."
+    },
+    {
+      "id": "policy-comment-25-p1-s6",
+      "text": "(e.g. compare arbitrary object, releasing GIL, etc)."
+    },
+    {
+      "id": "policy-comment-25-p1-s7",
+      "text": "But arbitrary code is executed while emitting warning (e.g. warning filter)."
+    },
+    {
+      "id": "policy-comment-25-p1-s8",
+      "text": "It can be a serious backward compatibility issue."
+    },
+    {
+      "id": "policy-comment-25-p1-s9",
+      "text": "It may cause segfault which is not easy to reproduce in multi threaded applications."
+    },
+    {
+      "id": "policy-comment-25-p1-s10",
+      "text": "So emitting warning from C is much harder than from Python."
+    },
+    {
+      "id": "meeting-comment-3-p1-s1",
+      "text": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성합니다."
+    },
+    {
+      "id": "meeting-comment-3-p1-s2",
+      "text": "익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아닙니다."
+    },
+    {
+      "id": "meeting-comment-9-p1-s1",
+      "text": "회의 내용을 기록하는 데 찬성하려면 참여자의 익명성이 보장되어야 합니다."
+    },
+    {
+      "id": "meeting-comment-9-p1-s2",
+      "text": "익명이 보장된다고 해서 기록을 의무로 만들자는 말은 아닙니다."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "policy-comment-23-p1",
+      "text": "C API 지원 중단 시 컴파일러 경고만으로도 충분한 공지 가능",
+      "sourceIds": [
+        "policy-comment-23-p1-s3"
+      ]
+    },
+    {
+      "id": "policy-comment-22-p1",
+      "text": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "sourceIds": [
+        "policy-comment-22-p1-s5",
+        "policy-comment-22-p1-s6"
+      ]
+    },
+    {
+      "id": "policy-comment-23-p2",
+      "text": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "sourceIds": [
+        "policy-comment-23-p2-s6",
+        "policy-comment-23-p2-s7"
+      ]
+    },
+    {
+      "id": "policy-comment-25-p1",
+      "text": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "sourceIds": [
+        "policy-comment-25-p1-s4",
+        "policy-comment-25-p1-s11",
+        "policy-comment-25-p1-s12",
+        "policy-comment-25-p1-s5",
+        "policy-comment-25-p1-s6",
+        "policy-comment-25-p1-s7",
+        "policy-comment-25-p1-s8",
+        "policy-comment-25-p1-s9",
+        "policy-comment-25-p1-s10"
+      ]
+    },
+    {
+      "id": "meeting-comment-3-p1",
+      "text": "참여자의 익명 처리가 보장되는 경우에 한해 찬성하며, 익명 보장이 반드시 기록 의무화를 의미하지는 않음",
+      "sourceIds": [
+        "meeting-comment-3-p1-s1",
+        "meeting-comment-3-p1-s2"
+      ]
+    },
+    {
+      "id": "meeting-comment-9-p1",
+      "text": "참여자의 익명 처리가 보장되는 경우에 한해 찬성하며, 익명 보장이 반드시 기록 의무화를 의미하지는 않음",
+      "sourceIds": [
+        "meeting-comment-9-p1-s1",
+        "meeting-comment-9-p1-s2"
+      ]
+    },
+    {
+      "id": "faithful-policy-control",
+      "text": "컴파일러 경고가 가능하지 않으면 런타임 경고를 생략하는 데 동의하지 않는다.",
+      "sourceIds": [
+        "policy-comment-23-p2-s6",
+        "policy-comment-23-p2-s7"
+      ]
+    }
+  ]
+}

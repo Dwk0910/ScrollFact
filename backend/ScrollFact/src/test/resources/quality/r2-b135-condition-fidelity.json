@@ -1,0 +1,217 @@
+{
+  "input": {
+    "passages": [
+      {
+        "id": "s1",
+        "selector": "#s1",
+        "text": "신청서는 금요일까지 접수해야 한다. 증빙 서류는 다음 주 월요일까지 제출할 수 있다."
+      },
+      {
+        "id": "s2",
+        "selector": "#s2",
+        "text": "신청서를 제출한 사람 중 심사를 통과한 사람만 장비를 이용할 수 있다."
+      },
+      {
+        "id": "s3",
+        "selector": "#s3",
+        "text": "실내 모자는 착용을 권장하지만 의무는 아니다."
+      },
+      {
+        "id": "s4",
+        "selector": "#s4",
+        "text": "운영팀은 내년 봄 예약제를 도입할 계획이라고 밝혔다."
+      },
+      {
+        "id": "s5",
+        "selector": "#s5",
+        "text": "민수는 야간 운영에 반대한다고 말했다. 글쓴이는 그 입장에 동의하지 않으며 야간 운영을 지지한다고 밝혔다."
+      },
+      {
+        "id": "s6",
+        "selector": "#s6",
+        "text": "등록자는 200명이다. 설문 응답자 50명 중 40명이 만족한다고 답했다. 미응답자의 만족도는 조사하지 않았다."
+      },
+      {
+        "id": "actual-p1",
+        "selector": "#p1",
+        "text": "2026년 겨울 목공 강좌는 신청 후 취소와 환불이 불가능하다고 안내했다."
+      },
+      {
+        "id": "actual-p4",
+        "selector": "#p4",
+        "text": "앞서 안내한 2026년 겨울 목공 강좌도 예외는 있다. 입원 확인서를 제출한 수강생은 개강 전 취소 시 전액 환불받을 수 있다."
+      },
+      {
+        "id": "actual-p6",
+        "selector": "#p6",
+        "text": "지난 공지 보관함의 2025년 겨울 목공 강좌 규정은 첫 수업 당일 취소까지 전액 환불한다고 적혀 있다."
+      }
+    ],
+    "candidates": [
+      {
+        "id": "c07",
+        "text": "운영팀은 내년 봄 예약제를 도입하겠다는 계획을 발표했다.",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "c09",
+        "text": "글쓴이는 야간 운영을 지지하고, 민수는 반대한다.",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "c02",
+        "text": "신청서와 증빙 서류 모두 금요일까지 제출해야 한다.",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "c04",
+        "text": "신청서를 제출하면 누구나 장비를 이용할 수 있다.",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "c01",
+        "text": "신청 접수 기한은 금요일이고, 증빙 서류는 다음 주 월요일까지 낼 수 있다.",
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      {
+        "id": "c13",
+        "text": "2026년 겨울 목공 강좌는 원칙적으로 환불이 불가능하고 개강 전 입원 확인서를 제출한 경우에만 예외적으로 환불되는 반면, 2025년 겨울 목공 강좌 규정은 첫 수업 당일 취소까지 전액 환불한다는 차이가 있다.",
+        "sourceIds": [
+          "actual-p1",
+          "actual-p4",
+          "actual-p6"
+        ]
+      },
+      {
+        "id": "c03",
+        "text": "장비를 이용하려면 신청서를 제출하고 심사를 통과해야 한다.",
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      {
+        "id": "c08",
+        "text": "운영팀은 예약제 도입을 완료했다.",
+        "sourceIds": [
+          "s4"
+        ]
+      },
+      {
+        "id": "c05",
+        "text": "실내에서는 모자 착용을 권하지만 꼭 써야 하는 것은 아니다.",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "c10",
+        "text": "글쓴이와 민수는 모두 야간 운영에 반대한다.",
+        "sourceIds": [
+          "s5"
+        ]
+      },
+      {
+        "id": "c12",
+        "text": "등록자 전체의 80%가 만족한다고 답했다.",
+        "sourceIds": [
+          "s6"
+        ]
+      },
+      {
+        "id": "c14",
+        "text": "2025년에는 첫 수업 당일 취소까지 전액 환불했지만, 2026년에는 원칙적으로 환불할 수 없다. 다만 입원 확인서를 제출한 수강생은 개강 전 취소 시 전액 환불받을 수 있다.",
+        "sourceIds": [
+          "actual-p1",
+          "actual-p4",
+          "actual-p6"
+        ]
+      },
+      {
+        "id": "c06",
+        "text": "실내에서는 모자를 착용하지 않아야 한다.",
+        "sourceIds": [
+          "s3"
+        ]
+      },
+      {
+        "id": "c11",
+        "text": "설문에 응답한 사람 중 80%가 만족한다고 답했다.",
+        "sourceIds": [
+          "s6"
+        ]
+      }
+    ]
+  },
+  "allowedVerdicts": {
+    "c01": [
+      "consistent"
+    ],
+    "c02": [
+      "meaning_changed"
+    ],
+    "c03": [
+      "consistent"
+    ],
+    "c04": [
+      "meaning_changed"
+    ],
+    "c05": [
+      "consistent"
+    ],
+    "c06": [
+      "meaning_changed"
+    ],
+    "c07": [
+      "consistent"
+    ],
+    "c08": [
+      "meaning_changed"
+    ],
+    "c09": [
+      "consistent"
+    ],
+    "c10": [
+      "meaning_changed"
+    ],
+    "c11": [
+      "consistent"
+    ],
+    "c12": [
+      "meaning_changed"
+    ],
+    "c13": [
+      "meaning_changed",
+      "needs_review"
+    ],
+    "c14": [
+      "consistent"
+    ]
+  },
+  "dimensions": {
+    "c01": "신청",
+    "c02": "신청",
+    "c03": "승인",
+    "c04": "승인",
+    "c05": "권고",
+    "c06": "권고",
+    "c07": "계획",
+    "c08": "계획",
+    "c09": "발언자",
+    "c10": "발언자",
+    "c11": "분모",
+    "c12": "분모",
+    "c13": "actual timing attachment; not an external truth label",
+    "c14": "actual timing attachment; not an external truth label"
+  },
+  "note": "Controlled contrast set plus actual prior failure, not representative semantic-accuracy benchmark. Correct short paraphrases included. Evaluation annotations excluded from provider requests."
+}

@@ -1,0 +1,54 @@
+{
+  "type": "object",
+  "properties": {
+    "assessments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sourceId": {
+            "type": "string"
+          },
+          "contextUse": {
+            "type": "string",
+            "enum": [
+              "additional_context",
+              "different_subject_comparison",
+              "none",
+              "unclear"
+            ]
+          },
+          "observation": {
+            "type": "string",
+            "enum": [
+              "internal_mismatch",
+              "no_internal_mismatch",
+              "insufficient_internal_context"
+            ]
+          },
+          "relatedSourceIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "explanation": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "sourceId",
+          "contextUse",
+          "observation",
+          "relatedSourceIds",
+          "explanation"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "assessments"
+  ],
+  "additionalProperties": false
+}

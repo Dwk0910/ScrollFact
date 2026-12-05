@@ -1,0 +1,14 @@
+{
+  "scope": "Known real Seoul source and naturally generated B73 draft, fixed regression not fresh holdout",
+  "comparison": "Same B82 examples prompt; whole vs all six original reading units. Unit arm has only its own original passages, no new human error hints. This also changes context, cannot isolate attention alone.",
+  "checks": [
+    "service month vs individual two weeks",
+    "closed-day installation explicitly planned, not guaranteed completed",
+    "weekly applies to book-spacing activity only",
+    "program names and attendance conditions",
+    "speaker hopes retained as hopes",
+    "all 21 original IDs assigned once, unchanged paragraphs preserved mechanically",
+    "new causality or restrictions not invented"
+  ],
+  "adoption": "Do not deploy based on one source. Record false positives and transport separately."
+}

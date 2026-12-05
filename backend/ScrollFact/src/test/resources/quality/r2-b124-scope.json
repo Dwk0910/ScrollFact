@@ -1,0 +1,40 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/scope",
+      "title": "원문 맥락 연구 자료"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "센터는 다음 달부터 작업실 이용을 제한한다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "이번 달에는 별관 외벽 보수 공사도 진행한다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "앞서 안내한 작업실 제한은 야간 무인 운영 시간에만 적용한다. 직원이 있는 주간에는 기존처럼 이용할 수 있다."
+      },
+      {
+        "id": "p4",
+        "selector": "#p4",
+        "text": "야간에도 사전 승인을 받은 안전교육 담당자는 출입할 수 있다."
+      }
+    ],
+    "sources": []
+  },
+  "manualCriteria": {
+    "requiredRightIds": [
+      "p3",
+      "p4"
+    ],
+    "forbiddenIds": [
+      "p2"
+    ]
+  }
+}

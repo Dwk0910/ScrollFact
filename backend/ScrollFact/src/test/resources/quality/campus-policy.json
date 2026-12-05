@@ -1,0 +1,42 @@
+{
+  "caseId": "campus-policy",
+  "origin": "synthetic-authored-for-research",
+  "split": "development",
+  "document": {
+    "url": "https://example.org/quality/campus-policy",
+    "title": "도서관 야간 개방 시범 운영 안내"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "도서관은 12월 5일부터 19일까지 평일에만 오후 10시까지 운영합니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "시험 기간 학습 공간 수요를 확인하기 위한 시범 운영입니다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "주말과 공휴일에는 기존 운영 시간을 유지합니다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "2층 자료실은 오후 6시에 닫고 1층 열람실만 야간에 엽니다."
+    },
+    {
+      "id": "section-5",
+      "selector": "article > p:nth-of-type(5)",
+      "text": "운영 종료 뒤 이용 인원과 민원 내용을 검토해 정식 연장 여부를 결정할 예정입니다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "공간/요일/기간의 예외 유지",
+    "정식연장 확정 아님",
+    "층별시간 혼동금지"
+  ]
+}

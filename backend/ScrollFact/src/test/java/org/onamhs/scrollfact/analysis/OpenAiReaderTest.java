@@ -38,14 +38,30 @@ class OpenAiReaderTest {
             var result = reader.analyze(input);
             assertThat(result.inputTokens()).isEqualTo(123); assertThat(result.outputTokens()).isEqualTo(45);
             var request = mapper.readTree(received.get());
+            FailureLessonsTest.assertAllLessons(request.path("instructions").asText());
             assertThat(request.path("store").asBoolean()).isFalse();
             assertThat(request.at("/text/format/strict").asBoolean()).isTrue();
             assertThat(request.path("input").asText()).doesNotContain("selector", "article > p");
+            var sourceData=mapper.readTree(request.path("input").asText()).at("/sources/0");
+            assertThat(sourceData.path("title").asText()).isEqualTo("자료");
+            assertThat(sourceData.path("publisher").asText()).isEqualTo("기관");
             assertThat(auth.get()).isEqualTo("Bearer test-secret");
             assertThat(mapper.writeValueAsString(reader.status())).doesNotContain("test-secret");
+            var context=new DocumentContext("",Map.of(),List.of(),
+                List.of(new SourceQuotation("p1","발표 기회가 필요"),new SourceQuotation("other","다른 글")),
+                Map.of("p1","writer","other","unrelated"));
+            reader.analyze(new EvaluationInput(input.document(),input.passages(),input.sources(),List.of(),p->{},context));
+            var contextual=mapper.readTree(mapper.readTree(received.get()).path("input").asText());
+            assertThat(contextual.at("/context/sourceAuthors/p1").asText()).isEqualTo("writer");
+            assertThat(contextual.at("/context/quotations/0/text").asText()).isEqualTo("발표 기회가 필요");
+            assertThat(contextual.toString()).doesNotContain("unrelated","다른 글");
             var image = new ImageInput(new ImageMaterial("image-1", "img", "https://example.org/a.png", "설명"), "image/png", "aW1hZ2U=", null);
             reader.analyze(new EvaluationInput(input.document(), input.passages(), input.sources(), List.of(image), event -> {}));
             assertThat(mapper.readTree(received.get()).at("/input/0/content/2/image_url").asText()).isEqualTo("data:image/png;base64,aW1hZ2U=");
+            for (String invalidJson : List.of(mapper.writeValueAsString(valid())+" {}", mapper.writeValueAsString(valid())+" trailing-private-text", "{\"blocks\":[],"+mapper.writeValueAsString(valid()).substring(1))) {
+                output.set(mapper.writeValueAsString(Map.of("status", "completed", "output", List.of(Map.of("type", "message", "content", List.of(Map.of("type", "output_text", "text", invalidJson)))))));
+                assertThatThrownBy(() -> reader.analyze(input)).isInstanceOf(ReaderValidationFailure.class).hasMessageNotContaining("trailing-private-text");
+            }
             output.set("{\"status\":\"incomplete\",\"output\":[]}");
             assertThatThrownBy(() -> reader.analyze(input)).isInstanceOf(ApiFailure.class);
             output.set("{\"status\":\"completed\",\"output\":[{\"content\":[{\"type\":\"refusal\"}]}]}");

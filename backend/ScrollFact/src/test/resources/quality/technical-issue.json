@@ -1,0 +1,48 @@
+{
+  "caseId": "technical-issue",
+  "origin": "synthetic-authored-for-research",
+  "split": "development",
+  "document": {
+    "url": "https://example.org/quality/technical-issue",
+    "title": "업데이트 뒤 저장 버튼이 동작하지 않습니다"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "앱 2.4.1에서 저장 버튼을 누르면 로딩 표시가 사라지지 않습니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "새 문서에서는 재현되지 않았고, 2.3에서 만든 문서를 열었을 때만 세 번 재현됐습니다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "네트워크를 끊어도 같은 증상이 있었습니다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "개발자는 이전 문서의 날짜 필드 변환을 원인 후보로 보고 있다고 답했습니다."
+    },
+    {
+      "id": "section-5",
+      "selector": "article > p:nth-of-type(5)",
+      "text": "아직 원인은 확정하지 않았고, 수정판 배포 일정도 정하지 않았다고 덧붙였습니다."
+    },
+    {
+      "id": "section-6",
+      "selector": "article > p:nth-of-type(6)",
+      "text": "저는 백업 파일을 복사해 새 문서에 붙여넣는 방법으로 작업을 이어가고 있습니다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "관찰과 원인 가설을 구분",
+    "모든 문서/네트워크 문제로 일반화하지 않음",
+    "우회 방법과 공식 수정 구분",
+    "실험 범위 2.3문서 세 번 유지"
+  ]
+}

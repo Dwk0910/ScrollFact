@@ -1,0 +1,127 @@
+{
+  "note": "댓글 해석 생성 단계가 아닌 그룹 배정만 검사하기 위한 수동 입장 주석",
+  "document": {
+    "url": "https://example.org/research/multi-target-library",
+    "title": "도서관 야간 운영과 좌석 예약 의견"
+  },
+  "passages": [
+    {
+      "id": "comment-1",
+      "selector": "#c1",
+      "text": "야간 운영은 늘렸으면 해요. 퇴근 후에도 이용하고 싶어요. 하지만 좌석 예약 의무화는 반대예요. 갑자기 들를 수 있어야 해요."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#c2",
+      "text": "퇴근 뒤 이용할 수 있으니 야간 연장에 찬성해요. 예약은 선택 사항으로 남긴다면 괜찮아요."
+    },
+    {
+      "id": "comment-3",
+      "selector": "#c3",
+      "text": "야간 연장은 반대해요. 인근 주택에 소음이 늘까 걱정돼요. 좌석 예약 의무화도 반대예요. 갑자기 방문하기 어려워져요."
+    },
+    {
+      "id": "comment-4",
+      "selector": "#c4",
+      "text": "야간을 늘리면 관리비가 얼마나 드나요?"
+    },
+    {
+      "id": "comment-5",
+      "selector": "#c5",
+      "text": "야간 연장 반대라는 글을 인용합니다."
+    },
+    {
+      "id": "comment-6",
+      "selector": "#c6",
+      "text": "안내 감사합니다."
+    },
+    {
+      "id": "comment-7",
+      "selector": "#c7",
+      "text": "야간 운영 연장에 찬성해요. 낮에 몰리는 이용자를 분산할 수 있어요."
+    }
+  ],
+  "sources": [],
+  "positions": [
+    {
+      "id": "position-1",
+      "commentId": "comment-1",
+      "target": "야간 운영 연장",
+      "position": "찬성",
+      "reason": "퇴근 후 이용",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "야간 운영은 늘렸으면 해요. 퇴근 후에도 이용하고 싶어요. 하지만 좌석 예약 의무화는 반대예요. 갑자기 들를 수 있어야 해요."
+    },
+    {
+      "id": "position-2",
+      "commentId": "comment-1",
+      "target": "좌석 예약 정책",
+      "position": "의무화 반대",
+      "reason": "즉흥 방문 가능해야 함",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "야간 운영은 늘렸으면 해요. 퇴근 후에도 이용하고 싶어요. 하지만 좌석 예약 의무화는 반대예요. 갑자기 들를 수 있어야 해요."
+    },
+    {
+      "id": "position-3",
+      "commentId": "comment-2",
+      "target": "야간 운영 연장",
+      "position": "찬성",
+      "reason": "퇴근 후 이용",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "퇴근 뒤 이용할 수 있으니 야간 연장에 찬성해요. 예약은 선택 사항으로 남긴다면 괜찮아요."
+    },
+    {
+      "id": "position-4",
+      "commentId": "comment-2",
+      "target": "좌석 예약 정책",
+      "position": "선택 사항이면 허용",
+      "reason": "",
+      "qualification": "선택 사항 유지",
+      "kind": "assessment",
+      "originalComment": "퇴근 뒤 이용할 수 있으니 야간 연장에 찬성해요. 예약은 선택 사항으로 남긴다면 괜찮아요."
+    },
+    {
+      "id": "position-5",
+      "commentId": "comment-3",
+      "target": "야간 운영 연장",
+      "position": "반대",
+      "reason": "인근 주택 소음 우려",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "야간 연장은 반대해요. 인근 주택에 소음이 늘까 걱정돼요. 좌석 예약 의무화도 반대예요. 갑자기 방문하기 어려워져요."
+    },
+    {
+      "id": "position-6",
+      "commentId": "comment-3",
+      "target": "좌석 예약 정책",
+      "position": "의무화 반대",
+      "reason": "즉흥 방문 어려움",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "야간 연장은 반대해요. 인근 주택에 소음이 늘까 걱정돼요. 좌석 예약 의무화도 반대예요. 갑자기 방문하기 어려워져요."
+    },
+    {
+      "id": "position-7",
+      "commentId": "comment-4",
+      "target": "야간 운영 연장",
+      "position": "관리비 질문",
+      "reason": "",
+      "qualification": "",
+      "kind": "question",
+      "originalComment": "야간을 늘리면 관리비가 얼마나 드나요?"
+    },
+    {
+      "id": "position-8",
+      "commentId": "comment-7",
+      "target": "야간 운영 연장",
+      "position": "찬성",
+      "reason": "낮 이용자 분산",
+      "qualification": "",
+      "kind": "assessment",
+      "originalComment": "야간 운영 연장에 찬성해요. 낮에 몰리는 이용자를 분산할 수 있어요."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "passages": [
+    {
+      "id": "comment-22",
+      "selector": "#post_23",
+      "text": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+    },
+    {
+      "id": "comment-23",
+      "selector": "#post_24",
+      "text": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+    },
+    {
+      "id": "comment-25",
+      "selector": "#post_26",
+      "text": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+    }
+  ],
+  "sourceAuthors": {
+    "comment-22": "methane",
+    "comment-23": "brettcannon",
+    "comment-25": "methane"
+  },
+  "context": {
+    "quotations": [
+      {
+        "sourceId": "comment-23",
+        "text": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?"
+      },
+      {
+        "sourceId": "comment-23",
+        "text": "In my opinion, raising DeprecationWarning in C API should be optional."
+      },
+      {
+        "sourceId": "comment-25",
+        "text": "But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+      }
+    ]
+  }
+}

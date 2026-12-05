@@ -1,0 +1,43 @@
+{
+  "scope": "Existing real-source fixture, new to this context-link experiment; not a fresh unseen document for project research. Manual checkpoints, not exhaustive gold labels.",
+  "checkpoints": [
+    {
+      "name": "offline prerequisite",
+      "sources": [
+        "section-5",
+        "section-6",
+        "section-10"
+      ],
+      "meaning": "On-device translation does not imply first use offline: model download prerequisite explicit."
+    },
+    {
+      "name": "translation processing scope",
+      "sources": [
+        "section-6",
+        "section-11"
+      ],
+      "meaning": "Local processing and only translating needed parts describe different dimensions; must not turn into whole page translated at once."
+    },
+    {
+      "name": "feature separation",
+      "sources": [
+        "section-5",
+        "section-8",
+        "section-20",
+        "section-22"
+      ],
+      "meaning": "Translation local/privacy assertions must not be attributed to Perplexity search."
+    },
+    {
+      "name": "platform separation",
+      "sources": [
+        "section-2",
+        "section-3",
+        "section-14",
+        "section-15",
+        "section-16"
+      ],
+      "meaning": "iOS translation and Android icon choice differ; prior iOS icon release is history."
+    }
+  ]
+}

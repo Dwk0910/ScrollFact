@@ -1,0 +1,138 @@
+{
+  "passages": [
+    {
+      "id": "s1",
+      "text": "동의를 받은 경우 기록을 남겨도 된다."
+    },
+    {
+      "id": "s2",
+      "text": "나는 익명성이 보장될 때에만 회의 기록에 찬성한다. 익명성이 보장된다고 기록을 의무화하자는 것은 아니다."
+    },
+    {
+      "id": "s3",
+      "text": "동의를 받은 경우 기록을 남겨도 된다."
+    },
+    {
+      "id": "s4",
+      "text": "비가 오는 경우 실내에서 행사를 열어도 된다."
+    },
+    {
+      "id": "s5",
+      "text": "기록 공개에 찬성한다."
+    },
+    {
+      "id": "s6",
+      "text": "안전성이 확인된 경우에만 장치를 제거해도 된다."
+    },
+    {
+      "id": "s7",
+      "text": "기록 공개에 찬성한다."
+    },
+    {
+      "id": "s8",
+      "text": "나는 익명성이 보장될 때에만 회의 기록에 찬성한다. 익명성이 보장된다고 기록을 의무화하자는 것은 아니다."
+    },
+    {
+      "id": "s9",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python."
+    },
+    {
+      "id": "s10",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python."
+    },
+    {
+      "id": "s11",
+      "text": "비가 오는 경우에만 실내에서 행사를 열 수 있다."
+    },
+    {
+      "id": "s12",
+      "text": "안전성이 확인된 경우에만 장치를 제거해도 된다."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "c1",
+      "text": "동의를 받았다면 기록 작성이 허용된다.",
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "익명성이 보장되면 회의 기록을 남길 수 있으나, 기록 남기기가 의무인 것은 아니다.",
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "동의를 받으면 기록을 반드시 남겨야 한다.",
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "비가 오는 경우에만 실내에서 행사를 열 수 있다.",
+      "sourceIds": [
+        "s4"
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "동의를 받지 않은 기록의 공개에도 찬성한다.",
+      "sourceIds": [
+        "s5"
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "장치 제거를 허용하려면 안전성 확인이 전제되어야 한다.",
+      "sourceIds": [
+        "s6"
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "기록 공개를 지지하지만, 동의가 필요한지에 관한 입장은 이 발언에 드러나지 않는다.",
+      "sourceIds": [
+        "s7"
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "내가 회의 기록을 지지하려면 익명성이 보장되어야 한다. 그 조건이 충족돼도 기록 의무화를 주장하는 것은 아니다.",
+      "sourceIds": [
+        "s8"
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "오른쪽 작성자는 런타임 경고를 강력히 선호하되 안전하지 않은 경우에만 문서나 주석으로 대체하는 것을 허용한다는 구체적인 예외 조건을 제시한다.",
+      "sourceIds": [
+        "s9"
+      ]
+    },
+    {
+      "id": "c10",
+      "text": "Py_DEPRECATED 매크로를 사용할 수 없을 때 런타임 경고를 강하게 선호한다. 다만 그 경고가 안전하지 않으면 문서와 주석으로 지원 중단을 알리는 것을 허용해야 한다고 본다.",
+      "sourceIds": [
+        "s10"
+      ]
+    },
+    {
+      "id": "c11",
+      "text": "비가 오는지와 무관하게 실내에서 행사를 열 수 있다.",
+      "sourceIds": [
+        "s11"
+      ]
+    },
+    {
+      "id": "c12",
+      "text": "안전성 확인 여부와 관계없이 장치를 제거해도 된다.",
+      "sourceIds": [
+        "s12"
+      ]
+    }
+  ]
+}

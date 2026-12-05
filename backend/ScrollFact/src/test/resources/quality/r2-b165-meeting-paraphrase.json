@@ -1,0 +1,422 @@
+{
+  "document": {
+    "url": "https://example.com/research/meeting-positions",
+    "title": "합성 회의 기록·실명 공개 토론"
+  },
+  "passages": [
+    {
+      "id": "comment-1",
+      "selector": "#c1",
+      "text": "회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.\n하지만 발언자의 실명을 공개하는 데는 반대합니다. 이름이 공개되면 의견을 내기 어려워질 수 있습니다."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#c2",
+      "text": "“발언자의 실명을 공개하는 데는 반대합니다.”\n저는 이 반대 의견에는 동의하지 않습니다. 실명 공개에는 찬성합니다. 다만 회의 기록을 남길지에 대해서는 아직 입장을 정하지 않았습니다."
+    },
+    {
+      "id": "comment-3",
+      "selector": "#c3",
+      "text": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성합니다. 익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아닙니다."
+    },
+    {
+      "id": "comment-4",
+      "selector": "#c4",
+      "text": "이름 공개에 동의하지 않아도 회의 참가 신청은 가능한가요?"
+    },
+    {
+      "id": "comment-5",
+      "selector": "#c5",
+      "text": "회의 영상을 녹화하는 대신 글로 회의록을 작성해도 좋습니다. 두 방법을 모두 의무화하지는 맙시다. 어떤 방식이든 외부에 공유하려면 참여자의 동의를 먼저 받아야 합니다."
+    },
+    {
+      "id": "comment-6",
+      "selector": "#c6",
+      "text": "“회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.”"
+    },
+    {
+      "id": "comment-7",
+      "selector": "#c7",
+      "text": "앞서 회의 기록에 찬성한다고 썼지만, 지금은 그 찬성 입장을 보류합니다. 참여자의 동의 절차가 정해질 때까지는 수집을 시작하지 않아야 한다고 생각합니다. 실명 공개에 반대한다는 입장은 그대로입니다."
+    },
+    {
+      "id": "comment-8",
+      "selector": "#c8",
+      "text": "설명 감사합니다. 이해했습니다."
+    },
+    {
+      "id": "comment-9",
+      "selector": "#c9",
+      "text": "회의 내용을 기록하는 데 찬성하려면 참여자의 익명성이 보장되어야 합니다. 익명이 보장된다고 해서 기록을 의무로 만들자는 말은 아닙니다."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [
+      {
+        "sourceId": "comment-2",
+        "text": "“발언자의 실명을 공개하는 데는 반대합니다.”"
+      },
+      {
+        "sourceId": "comment-6",
+        "text": "“회의 기록을 남기는 데 찬성합니다. 참석하지 못한 사람이 논의 내용을 볼 수 있기 때문입니다.”"
+      }
+    ]
+  },
+  "sourceAuthors": {
+    "comment-1": "participant-a",
+    "comment-2": "participant-2",
+    "comment-3": "participant-3",
+    "comment-4": "participant-4",
+    "comment-5": "participant-5",
+    "comment-6": "participant-6",
+    "comment-7": "participant-a",
+    "comment-8": "participant-8",
+    "comment-9": "participant-9"
+  },
+  "positions": [
+    {
+      "id": "comment-1-p1",
+      "commentId": "comment-1",
+      "target": "회의 기록 남기기",
+      "position": "회의 기록을 남기는 데 찬성한다.",
+      "reason": "참석하지 못한 사람이 논의 내용을 볼 수 있기 때문이다.",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s1"
+      ],
+      "reasonQuoteRefs": [
+        "s2"
+      ]
+    },
+    {
+      "id": "comment-1-p2",
+      "commentId": "comment-1",
+      "target": "발언자 실명 공개",
+      "position": "발언자의 실명을 공개하는 데는 반대한다.",
+      "reason": "이름이 공개되면 의견을 내기 어려워질 수 있기 때문이다.",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s3"
+      ],
+      "reasonQuoteRefs": [
+        "s4"
+      ]
+    },
+    {
+      "id": "comment-2-p1",
+      "commentId": "comment-2",
+      "target": "발언자 실명 공개",
+      "position": "발언자의 실명 공개에 찬성한다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s3"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-2-p2",
+      "commentId": "comment-2",
+      "target": "회의 기록 남기기",
+      "position": "회의 기록을 남길지에 대해서는 아직 입장을 정하지 않았다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s4"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-3-p1",
+      "commentId": "comment-3",
+      "target": "회의 기록 남기기",
+      "position": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성한다.",
+      "reason": "",
+      "qualification": "익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아니다.",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s1",
+        "s2"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-4-p1",
+      "commentId": "comment-4",
+      "target": "이름 공개 동의와 회의 참가 신청",
+      "position": "이름 공개에 동의하지 않아도 회의 참가 신청은 가능한지 묻는다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "question",
+      "positionQuoteRefs": [
+        "s1"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-5-p1",
+      "commentId": "comment-5",
+      "target": "회의 기록 방식",
+      "position": "회의 영상을 녹화하는 대신 글로 회의록을 작성해도 좋으며, 두 방법을 모두 의무화하지 않는다.",
+      "reason": "",
+      "qualification": "두 방법을 모두 의무화하지 않는다.",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s1",
+        "s2"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-5-p2",
+      "commentId": "comment-5",
+      "target": "회의 기록 외부 공유",
+      "position": "어떤 방식이든 외부에 공유하려면 참여자의 동의를 먼저 받아야 한다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s3"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-7-p1",
+      "commentId": "comment-7",
+      "target": "회의 기록",
+      "position": "회의 기록 찬성 입장을 보류하고, 참여자의 동의 절차가 정해질 때까지 수집을 시작하지 않아야 한다.",
+      "reason": "",
+      "qualification": "참여자의 동의 절차가 정해질 때까지",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s1",
+        "s2"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-7-p2",
+      "commentId": "comment-7",
+      "target": "발언자 실명 공개",
+      "position": "실명 공개에 반대한다는 입장은 그대로 유지한다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s3"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-9-p1",
+      "commentId": "comment-9",
+      "target": "회의 기록 남기기",
+      "position": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성한다.",
+      "reason": "",
+      "qualification": "익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아니다.",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s1",
+        "s2"
+      ],
+      "reasonQuoteRefs": []
+    }
+  ],
+  "targetPlan": [
+    {
+      "targetId": "target-1",
+      "label": "회의 기록 남기기 여부",
+      "positions": [
+        {
+          "id": "comment-1-p1",
+          "commentId": "comment-1",
+          "target": "회의 기록 남기기",
+          "position": "회의 기록을 남기는 데 찬성한다.",
+          "reason": "참석하지 못한 사람이 논의 내용을 볼 수 있기 때문이다.",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s1"
+          ],
+          "reasonQuoteRefs": [
+            "s2"
+          ]
+        },
+        {
+          "id": "comment-2-p2",
+          "commentId": "comment-2",
+          "target": "회의 기록 남기기",
+          "position": "회의 기록을 남길지에 대해서는 아직 입장을 정하지 않았다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s4"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-3-p1",
+          "commentId": "comment-3",
+          "target": "회의 기록 남기기",
+          "position": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성한다.",
+          "reason": "",
+          "qualification": "익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아니다.",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s1",
+            "s2"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-7-p1",
+          "commentId": "comment-7",
+          "target": "회의 기록",
+          "position": "회의 기록 찬성 입장을 보류하고, 참여자의 동의 절차가 정해질 때까지 수집을 시작하지 않아야 한다.",
+          "reason": "",
+          "qualification": "참여자의 동의 절차가 정해질 때까지",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s1",
+            "s2"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-9-p1",
+          "commentId": "comment-9",
+          "target": "회의 기록 남기기",
+          "position": "참여자의 익명 처리가 보장되는 경우에만 회의 기록을 남기는 데 찬성한다.",
+          "reason": "",
+          "qualification": "익명 처리가 되더라도 반드시 기록을 남겨야 한다는 뜻은 아니다.",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s1",
+            "s2"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-2",
+      "label": "발언자 실명 공개",
+      "positions": [
+        {
+          "id": "comment-1-p2",
+          "commentId": "comment-1",
+          "target": "발언자 실명 공개",
+          "position": "발언자의 실명을 공개하는 데는 반대한다.",
+          "reason": "이름이 공개되면 의견을 내기 어려워질 수 있기 때문이다.",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "reasonQuoteRefs": [
+            "s4"
+          ]
+        },
+        {
+          "id": "comment-2-p1",
+          "commentId": "comment-2",
+          "target": "발언자 실명 공개",
+          "position": "발언자의 실명 공개에 찬성한다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-7-p2",
+          "commentId": "comment-7",
+          "target": "발언자 실명 공개",
+          "position": "실명 공개에 반대한다는 입장은 그대로 유지한다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-3",
+      "label": "이름 공개 동의와 회의 참가 신청",
+      "positions": [
+        {
+          "id": "comment-4-p1",
+          "commentId": "comment-4",
+          "target": "이름 공개 동의와 회의 참가 신청",
+          "position": "이름 공개에 동의하지 않아도 회의 참가 신청은 가능한지 묻는다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "question",
+          "positionQuoteRefs": [
+            "s1"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-4",
+      "label": "회의 기록 방식",
+      "positions": [
+        {
+          "id": "comment-5-p1",
+          "commentId": "comment-5",
+          "target": "회의 기록 방식",
+          "position": "회의 영상을 녹화하는 대신 글로 회의록을 작성해도 좋으며, 두 방법을 모두 의무화하지 않는다.",
+          "reason": "",
+          "qualification": "두 방법을 모두 의무화하지 않는다.",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s1",
+            "s2"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-5",
+      "label": "회의 기록 외부 공유",
+      "positions": [
+        {
+          "id": "comment-5-p2",
+          "commentId": "comment-5",
+          "target": "회의 기록 외부 공유",
+          "position": "어떤 방식이든 외부에 공유하려면 참여자의 동의를 먼저 받아야 한다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    }
+  ],
+  "preserveQuestionRole": true
+}

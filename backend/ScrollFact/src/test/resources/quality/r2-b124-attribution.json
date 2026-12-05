@@ -1,0 +1,37 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/attribution",
+      "title": "원문 맥락 연구 자료"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "게시글은 다음과 같은 이용자의 주장을 인용했다. “온라인 신청을 못 하는 사람은 접수하지 말아야 한다.”"
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "이용자는 오래 기다려야 했다는 불만도 전했다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "글쓴이는 이 배제 주장에 반대하며, 온라인 신청이 어려운 사람을 위해 전화 접수를 유지해야 한다고 썼다."
+      }
+    ],
+    "sources": []
+  },
+  "manualCriteria": {
+    "requiredPairs": [
+      [
+        "p1",
+        "p3"
+      ]
+    ],
+    "forbiddenIds": [
+      "p2"
+    ]
+  }
+}

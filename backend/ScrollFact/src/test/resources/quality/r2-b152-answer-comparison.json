@@ -1,0 +1,80 @@
+{
+  "input": {
+    "passages": [
+      {
+        "id": "q1",
+        "text": "파이썬에서 대입문은 객체를 복사하지 않고 대상과 객체 간의 바인딩을 생성합니다. 반면, 가변적인 컬렉션이나 가변적인 항목을 포함하는 컬렉션의 경우 한쪽 복사본을 변경해도 다른 쪽이 변경되지 않도록 복사가 필요할 수 있습니다."
+      },
+      {
+        "id": "q2",
+        "text": "얕은 복사는 새로운 복합 객체를 생성한 후 원본 객체에 있는 객체들에 대한 참조를 삽입하지만, 깊은 복사는 새로운 복합 객체를 생성한 후 원본 객체에 있는 객체들의 복사본을 재귀적으로 삽입합니다."
+      },
+      {
+        "id": "q3",
+        "text": "모듈, 메서드, 스택 트레이스, 스택 프레임, 파일, 소켓, 윈도우 또는 이와 유사한 유형은 복사하지 않습니다."
+      },
+      {
+        "id": "q4",
+        "text": "deepcopy() 함수는 재귀적 객체로 인한 재귀적 루프 문제와 의도하지 않게 데이터를 너무 많이 복사하는 문제를 방지하기 위해, 현재 복사 과정에서 이미 복사된 객체들의 메모 딕셔너리를 유지하고, 사용자 정의 클래스가 복사 작업이나 복사할 구성 요소 집합을 재정의할 수 있게 합니다."
+      },
+      {
+        "id": "q5",
+        "text": "클래스가 자체적인 복사 방식을 정의하려면 __copy__()와 __deepcopy__()라는 특수 메서드를 구현해야 합니다."
+      },
+      {
+        "id": "q6",
+        "text": "namedtuple()로 생성된 명명된 튜플, 데이터클래스, 그리고 __replace__() 메서드를 정의하는 다른 클래스들을 지원합니다."
+      }
+    ],
+    "candidates": [
+      {
+        "id": "q1",
+        "text": "파이썬에서 변수에 값을 할당하는 것은 객체를 복사하는 것이 아니라 대상과 객체 사이의 연결을 만드는 작업이며, 가변 객체 등을 다룰 때 한쪽을 수정해도 다른 쪽에 영향이 없게 하려면 별도의 복사가 필요합니다.",
+        "sourceIds": [
+          "q1"
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "얕은 복사는 새로운 복합 객체를 만든 뒤 원본 객체에 있던 하위 객체들에 대한 참조를 삽입하며, 깊은 복사는 새로운 복합 객체를 만들고 원본 객체에서 발견된 객체들까지 재귀적으로 복사하여 삽입합니다.",
+        "sourceIds": [
+          "q2"
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "copy 모듈은 모듈, 메서드, 스택 트레이스, 파일, 소켓, 윈도우 등의 타입을 복사하지 않습니다.",
+        "sourceIds": [
+          "q3"
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "deepcopy() 함수는 재귀적 객체가 참조 고리를 만들어 루프에 빠지는 문제와 공유 데이터까지 모두 복사되어 의도보다 과하게 복사되는 문제를 방지하기 위해, 복사 과정에서 이미 복사한 객체를 memo 딕셔너리에 저장하여 추적하고, 사용자가 정의한 클래스에서 복사 작업이나 복사할 구성 요소 집합을 직접 지정할 수 있도록 지원합니다.",
+        "sourceIds": [
+          "q4"
+        ]
+      },
+      {
+        "id": "q5",
+        "text": "클래스가 자체적인 복사 방식을 정의하려면 특수 메서드인 __copy__()와 __deepcopy__()를 구현해야 합니다.",
+        "sourceIds": [
+          "q5"
+        ]
+      },
+      {
+        "id": "q6",
+        "text": "copy.replace() 함수는 namedtuple()로 만든 네임드 튜플, 데이터클래스, 그리고 __replace__() 메서드를 정의한 클래스를 지원합니다.",
+        "sourceIds": [
+          "q6"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "followup": "Computed reviewSourceIds as original IDs not referenced by initial questions. Sent all original passages plus previous question ID/text only. Generated 4 questions adding copy.Error, subclass/base-type distinction, component/memo argument order, replace role.",
+    "limits": "Referenced paragraph p28 still has opaque memo requirement not addressed by q9. Versions and copyreg also not explicitly tested. Source ID coverage cannot certify proposition coverage.",
+    "comparison": "Correctly identified missing stack-frame item. Also falsely called similar-types scope missing despite draft ending with 등의 타입. All other question answers represented.",
+    "interpretation": "An explicit omitted named item and a broader category phrase must be scored separately; the second flag is a likely paraphrase false positive."
+  }
+}

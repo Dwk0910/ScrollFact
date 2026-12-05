@@ -1,0 +1,14 @@
+{
+  "passages": [
+    {
+      "id": "comment-1",
+      "selector": "#c1",
+      "text": "나는 익명성이 보장될 때에만 회의 기록에 찬성한다. 익명성이 보장된다고 기록을 의무화하자는 것은 아니다."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#c2",
+      "text": "Yes, but I think it is still “best effort”, not a strict requirement.\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred.\nBut if it is not safe, deprecation in document and comment should be allowed.\nSome C APIs are expected that doesn’t call arbitrary code.\n(e.g. compare arbitrary object, releasing GIL, etc).\nBut arbitrary code is executed while emitting warning (e.g. warning filter).\nIt can be a serious backward compatibility issue.\nIt may cause segfault which is not easy to reproduce in multi threaded applications.\nSo emitting warning from C is much harder than from Python."
+    }
+  ]
+}

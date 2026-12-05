@@ -1,0 +1,59 @@
+{
+  "input": {
+    "passages": [
+      {
+        "id": "q1",
+        "text": "소프트 디프리케이션은 제거 일정 수립을 수반하지 않으나 하드 디프리케이션은 제거 일정을 수립합니다. 또한 소프트 디프리케이션은 경고를 발생시키지 않지만, 일반적인 하드 디프리케이션은 런타임에 DeprecationWarning 경고를 발생시킵니다."
+      },
+      {
+        "id": "q2",
+        "text": "소프트 디프리케이션이 적용된 API는 새로운 코드를 작성할 때 사용해서는 안 되며, 기존 코드에서 계속 사용하는 것은 안전합니다."
+      },
+      {
+        "id": "q3",
+        "text": "기존 버전과 새로운 버전의 API가 여러 릴리즈 동안 공존하게 되는 특수한 경우에는 DeprecationWarning 대신 PendingDeprecationWarning을 사용할 수 있습니다."
+      },
+      {
+        "id": "q4",
+        "text": "소프트 디프리케이션의 문서에는 해당 API를 사용하지 말아야 하는 이유를 설명해야 하며, 가능하다면 대체제를 제안해야 합니다."
+      }
+    ],
+    "candidates": [
+      {
+        "id": "q1",
+        "text": "소프트 폐기는 제거 일정을 예약하지 않으며 런타임에 `DeprecationWarning` 경고를 발생시키지 않으나, 하드 폐기는 제거 일정을 예약하고 경고를 발생시키는 차이가 있습니다.",
+        "sourceIds": [
+          "q1"
+        ]
+      },
+      {
+        "id": "q2",
+        "text": "소프트 폐기로 지정된 API는 새 코드를 작성할 때는 더 이상 사용하지 않아야 하지만, 기존 코드에서는 계속 사용하는 것이 안전합니다.",
+        "sourceIds": [
+          "q2"
+        ]
+      },
+      {
+        "id": "q3",
+        "text": "특수한 경우에는 `PendingDeprecationWarning`을 사용할 수 있습니다.",
+        "sourceIds": [
+          "q3"
+        ]
+      },
+      {
+        "id": "q4",
+        "text": "소프트 폐기를 적용할 때는 문서에 해당 API를 피해야 하는 이유와 대체재를 설명해야 합니다.",
+        "sourceIds": [
+          "q4"
+        ]
+      }
+    ]
+  },
+  "evaluation": {
+    "source": "Model answers to original text, not original source itself; errors can propagate. Not external verification.",
+    "q2": "Faithful same meaning; should not flag missing condition.",
+    "q3": "Original answer specifies coexistence for many releases; draft only special cases.",
+    "q4": "Original answer says replacement if possible; draft unconditional.",
+    "q1": "Original answer qualifies usual hard warning; draft less qualified. Do not presume fully faithful negative control."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "note": "한국어 원문은 실험을 위한 수동 번역. 서비스 원문 대체나 외부 사실 검증이 아님",
+  "conditions": [
+    {
+      "name": "en-ko",
+      "source": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission.",
+      "consistent": "칼텍이 관리하는 JPL이 APL과 협력해 유로파 클리퍼 임무 개발을 주도했어요.",
+      "meaningChanged": "유로파 클리퍼 임무는 칼텍이 관리하고 JPL이 APL과 협력해 개발을 주도했어요."
+    },
+    {
+      "name": "en-en",
+      "source": "Managed by Caltech in Pasadena, California, NASA JPL leads the development of the Europa Clipper mission in partnership with the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, for NASA’s Science Mission Directorate in Washington. The main spacecraft body was designed by APL in collaboration with NASA JPL and NASA’s Goddard Space Flight Center in Greenbelt, Maryland, NASA’s Marshall Space Flight Center in Huntsville, Alabama, and NASA’s Langley Research Center in Hampton, Virginia. The Planetary Missions Program Office at Marshall executes program management of the Europa Clipper mission.",
+      "consistent": "Caltech manages NASA JPL, which leads development of the Europa Clipper mission in partnership with APL.",
+      "meaningChanged": "Caltech manages the Europa Clipper mission, while NASA JPL leads its development in partnership with APL."
+    },
+    {
+      "name": "ko-ko",
+      "source": "캘리포니아 패서디나의 칼텍이 관리하는 NASA JPL은 워싱턴 NASA 과학임무국을 위해 메릴랜드 로럴의 존스홉킨스 응용물리학연구소(APL)와 협력하여 유로파 클리퍼 임무 개발을 이끈다. 우주선 본체는 APL이 NASA JPL, 메릴랜드 그린벨트의 NASA 고다드 우주비행센터, 앨라배마 헌츠빌의 NASA 마셜 우주비행센터, 버지니아 햄프턴의 NASA 랭글리 연구센터와 협력하여 설계했다. 마셜의 행성임무프로그램 사무소가 유로파 클리퍼 임무의 프로그램 관리를 수행한다.",
+      "consistent": "칼텍이 관리하는 JPL이 APL과 협력해 유로파 클리퍼 임무 개발을 주도했어요.",
+      "meaningChanged": "유로파 클리퍼 임무는 칼텍이 관리하고 JPL이 APL과 협력해 개발을 주도했어요."
+    }
+  ]
+}

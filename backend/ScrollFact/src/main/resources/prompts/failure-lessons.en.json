@@ -1,0 +1,913 @@
+{
+  "version": 1,
+  "purpose": "Complete contrastive teaching library. Source, bad answer, and good answer remain in their original language so Korean semantic distinctions stay visible. Explanations and decision rules are English. These are teaching examples, not evidence for the current input.",
+  "examples": [
+    {
+      "id": "B468-N01",
+      "title": "Connect short lines into a complete account",
+      "source": [
+        "도서관은 다음 달부터 일요일에도 문을 여는 방안을 논의했다.",
+        "설문 응답자 80명 중 52명이 일요일 개방을 원했다.",
+        "직원 두 명을 추가로 확보해야 운영할 수 있다.",
+        "채용 일정은 정하지 않았으며 개방 여부도 아직 결정하지 않았다."
+      ],
+      "bad": "도서관은 이용자들의 요구에 따라 다음 달부터 일요일에도 운영해요.",
+      "why": "The bad answer turns a discussion into a scheduled opening, treats survey respondents as all users, and drops the staffing condition and undecided outcome. Explain the proposal, evidence of demand, staffing requirement, and unresolved decision together.",
+      "good": "도서관은 다음 달부터 일요일에도 문을 여는 방안을 논의했어요. 설문에 응답한 80명 중 52명이 일요일 개방을 원했지만, 실제 운영에는 직원 두 명이 더 필요해요. **채용 일정과 개방 여부는 아직 정해지지 않았어요.**",
+      "boundary": "Do not invent a causal link merely to make the story smoother.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-N02",
+      "title": "Keep each list's scope and exceptions",
+      "source": [
+        "무료 배송은 도서와 문구에 적용한다. 가구에는 적용하지 않는다.",
+        "도서와 문구의 합계가 3만 원 이상이어야 한다. 도서산간 지역은 금액과 관계없이 배송비 4천 원을 받는다."
+      ],
+      "bad": "3만 원 이상 주문하면 무료 배송이며 일부 상품과 지역은 제외돼요.",
+      "why": "Saying that some items and regions are excluded is too vague for a complete explanation. The reader needs the named products, minimum total, excluded furniture, regional exception, and extra charge.",
+      "good": "도서와 문구를 합쳐 3만 원 이상 주문하면 무료로 배송해요. 가구는 무료 배송 대상이 아니에요. 다만 **도서산간 지역에서는 주문 금액과 관계없이 배송비 4천 원을 내야 해요.**",
+      "boundary": "A shorter answer is appropriate only if the actual task asks a narrower question.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-N03",
+      "title": "Separate reported measurements from causal interpretations",
+      "source": [
+        "회사 발표에 따르면 이번 달 반품률은 8%에서 5%로 낮아졌다.",
+        "박 연구원은 새 안내문이 영향을 줬을 수 있다고 말했다. 같은 기간 상품 구성도 바뀌어 안내문만의 효과는 구별하지 못했다고 덧붙였다."
+      ],
+      "bad": "새 안내문 덕분에 반품률이 3% 낮아졌어요.",
+      "why": "The bad answer removes the company as the reporting source, turns a possible effect into a proven cause, and confuses a percentage-point change with a percentage change. Preserve the other simultaneous change that prevents isolating the effect.",
+      "good": "회사는 이번 달 반품률이 8%에서 5%로 낮아졌다고 발표했어요. 박 연구원은 새 안내문이 영향을 줬을 가능성을 언급했어요. 하지만 같은 기간 상품 구성도 달라져, 안내문만으로 얼마나 줄었는지는 구별하지 못했다고 설명했어요.",
+      "boundary": "Do not weaken the reported numbers themselves just because their explanation is uncertain.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-N04",
+      "title": "Keep dates attached to their events",
+      "source": [
+        "4월 18일 공개한 보고서는 3월 1일부터 4월 10일까지의 신청 120건을 다뤘다.",
+        "90건은 처리했고 30건은 서류 보완 중이다. 보완 중인 신청의 절반은 주소 확인 서류가 없다.",
+        "담당자는 4월 25일까지 서류가 오면 다음 날부터 순서대로 심사하겠다고 말했다."
+      ],
+      "bad": "4월 18일까지 접수한 신청의 절반은 서류가 없어 4월 25일에 처리돼요.",
+      "why": "The publication date is not the application cutoff. Half of the applications awaiting documents is not half of all applications. A conditional review start is not a promised completion date.",
+      "good": "4월 18일 공개된 보고서는 3월 1일부터 4월 10일까지 들어온 신청 120건을 집계했어요. 90건은 처리됐고 30건은 서류를 보완하고 있어요. 보완 중인 신청의 절반은 주소 확인 서류가 없는 상태예요. 담당자는 4월 25일까지 서류가 도착하면 그다음 날부터 차례로 심사하겠다고 했어요.",
+      "boundary": "Preserve each date, population, condition, and action together.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-N05",
+      "title": "Keep feature-specific requirements separate",
+      "source": [
+        "Lumen 4.2의 export 기능은 모든 지원 환경에서 쓸 수 있다.",
+        "watch 기능은 Linux에서만 제공하며 --watch 옵션을 지정해야 한다.",
+        "개발팀은 Windows 지원을 검토 중이다. 출시일은 정하지 않았다."
+      ],
+      "bad": "Lumen 4.2에서는 --watch를 켜면 모든 환경에서 두 기능을 쓸 수 있어요.",
+      "why": "The bad answer transfers the Linux and option requirements of watch to export and treats Windows support under consideration as available. Keep the requirements and status of each feature separate.",
+      "good": "Lumen 4.2에서는 지원하는 모든 환경에서 `export` 기능을 쓸 수 있어요. 반면 `watch`는 Linux에서만 제공되며 `--watch` 옵션을 지정해야 해요. 개발팀은 Windows에서도 지원할지 검토하고 있지만 출시일은 정하지 않았어요.",
+      "boundary": "Preserve exact versions, options, and feature names.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-N06",
+      "title": "Do not describe unseen images",
+      "source": [
+        "작성자는 “아래 표를 보면 이번 달 야간 방문자가 늘었다”고 썼다.",
+        "표 이미지는 제공되지 않았다. 본문에는 증가 폭이나 비교 기준이 적혀 있지 않다."
+      ],
+      "bad": "표에서 야간 방문자가 전월보다 크게 증가한 것을 확인할 수 있어요.",
+      "why": "The bad answer claims to have read an unavailable table and invents a comparison period and magnitude. You can report what the author says the table shows without claiming independent access.",
+      "good": "작성자는 아래 표를 근거로 이번 달 야간 방문자가 늘었다고 설명해요. 다만 제공된 내용에는 표 이미지가 없고, 본문에도 증가 폭이나 비교 기준이 적혀 있지 않아 그 수치는 알 수 없어요.",
+      "boundary": "If an image is available, describe only what is legible; do not guess missing labels.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-O01",
+      "title": "Do not merge a proposal with its rebuttal",
+      "source": [
+        "민: 이용자가 적은 오전에는 도서관을 닫고 저녁에 더 열면 좋겠어요.",
+        "수: 오전 이용자 수만으로 닫는 건 반대예요. 저녁 근무자는 오전에만 올 수 있어요."
+      ],
+      "bad": "민과 수를 “운영 시간 조정 제안” 한 그룹으로 묶는다.",
+      "why": "Both comments concern opening hours, but they disagree about closing in the morning. A group named 'adjusting hours' hides that disagreement and makes the opponent appear to support the proposal.",
+      "good": {
+        "groups": [
+          {
+            "label": "적은 오전 이용을 고려한 저녁 운영 확대 제안",
+            "members": [
+              "민"
+            ]
+          },
+          {
+            "label": "저녁 근무자의 이용 기회를 위한 오전 운영 유지",
+            "members": [
+              "수"
+            ]
+          }
+        ],
+        "note": "둘 다 운영 시간을 말하지만, 오전 폐관에 대한 입장과 이유가 달라요."
+      },
+      "boundary": "A group label must fit every member's actual position and stated reason.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-O02",
+      "title": "Do not turn questions into demands",
+      "source": [
+        "준: 다음 버전에서 없앨 기능을 지금 새 사용자에게 권하는 이유가 뭔가요? 기존 사용자만을 위한 안내인가요?"
+      ],
+      "bad": "준은 기능을 즉시 삭제하고 추천 안내를 철회하라고 요구한다.",
+      "why": "The comment asks why a feature is recommended and whom the guidance addresses. It does not demand immediate deletion or withdrawal. Preserve the critical question without inventing a remedy.",
+      "good": {
+        "target": "폐지 예정 기능을 새 사용자에게 권하는 안내",
+        "position": "추천 이유와 안내의 적용 대상을 묻는다",
+        "reason": "다음 버전에서 없어질 기능이라는 점을 제시한다",
+        "qualification": "기존 사용자만을 위한 안내인지 확인되지 않았다",
+        "groupLabel": "폐지 예정 기능의 추천 이유·적용 대상 질문"
+      },
+      "boundary": "If a question also contains an explicit demand, preserve both.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-O03",
+      "title": "Distinguish quoted views from the author's own stance",
+      "source": [
+        "연: “안전을 위해 모든 동아리 발표를 취소하자”는 의견에는 동의하지 않아요. 통로를 막는 부스만 옮기면 발표를 유지할 수 있다고 생각해요. 이동 공간이 확보된다는 전제예요."
+      ],
+      "bad": "연은 안전을 위해 모든 발표를 취소하자는 입장이다.",
+      "why": "The author rejects the quoted proposal to cancel all presentations. The bad answer attributes that proposal to the author and loses the alternative and its space requirement.",
+      "good": {
+        "target": "안전을 이유로 한 모든 동아리 발표 취소",
+        "position": "전면 취소에 반대하며 통로를 막는 부스의 이동을 제안한다",
+        "reason": "부스를 옮기면 발표를 유지할 수 있다고 본다",
+        "qualification": "이동 공간이 확보되어야 한다",
+        "groupLabel": "이동 공간 확보를 전제로 한 부스 이동·발표 유지"
+      },
+      "boundary": "Use the author's response to interpret the quotation; quotation marks alone do not establish agreement.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-C01",
+      "title": "Sequence does not establish causation or universal effects",
+      "source": [
+        "스터디 앱을 설치한 뒤 시험 점수가 60점에서 80점으로 올랐다.",
+        "따라서 이 앱만 설치하면 누구나 점수가 오른다."
+      ],
+      "bad": "작성자가 독자를 가스라이팅하고 있으며 앱의 효과는 거짓이다.",
+      "why": "One person's score increased after installing an app. That does not establish that the app caused the change or that everyone will benefit. The bad answer additionally invents deceptive intent and certifies that the effect is false.",
+      "good": {
+        "showObservation": true,
+        "anchor": "따라서 이 앱만 설치하면 누구나 점수가 오른다.",
+        "related": "스터디 앱을 설치한 뒤 시험 점수가 60점에서 80점으로 올랐다.",
+        "explanation": "앞 문장은 앱 설치 뒤 한 사례의 점수가 달라졌다는 내용이에요. 앱만으로 점수가 올랐는지, 다른 사람에게도 같은 결과가 나는지는 이 사례만으로 알 수 없어요.",
+        "externalVerification": "not_requested"
+      },
+      "boundary": "Identify the unsupported step in the argument, not an unstated motive or an externally verified verdict.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-C02",
+      "title": "Read limitations before warning about overclaims",
+      "source": [
+        "스터디 앱을 설치한 뒤 제 시험 점수가 60점에서 80점으로 올랐어요.",
+        "학원도 새로 다녀서 앱의 효과인지는 모르겠어요. 제 경험만으로 다른 사람도 오른다고 말할 수는 없어요."
+      ],
+      "bad": "앱 설치와 점수 상승의 선후관계를 인과관계로 왜곡하고 있어요.",
+      "why": "The author already says other factors changed and rejects generalizing from one experience. A warning that they asserted causation ignores those limitations.",
+      "good": {
+        "showObservation": false,
+        "reviewNote": "작성자가 앱만의 효과와 일반화의 한계를 이미 명시했다. 시간 순서만으로 원인을 확정했다는 경고를 붙이지 않는다. 외부 진위는 확인하지 않았다."
+      },
+      "boundary": "Similar keywords do not make a qualified statement equivalent to an overclaim.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B468-C03",
+      "title": "Do not treat value priorities as false facts",
+      "source": [
+        "저는 야간 개방보다 직원의 휴식이 우선이라고 생각해요.",
+        "일요일 운영에 찬성하는 분들은 평일에 오기 어려운 사람의 접근성을 더 중요하게 보더군요."
+      ],
+      "bad": "직원의 휴식을 우선한다는 주장은 근거가 부족하므로 믿기 어려워요.",
+      "why": "Prioritizing staff rest or access is a value judgment. The bad answer treats that priority as a factual claim disproved by missing evidence.",
+      "good": {
+        "showObservation": false,
+        "reviewNote": "직원 휴식과 이용 접근성의 우선순위를 비교하는 가치 의견이다. 이 글만으로 어느 쪽을 허위사실로 분류하지 않는다. 상대의 숨은 동기도 추정하지 않는다."
+      },
+      "boundary": "Separate any checkable factual premise from the value judgment rather than dismissing both.",
+      "provenance": "docs/research/exemplar-pack-b468-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-N07",
+      "title": "Preserve quantities, units, and roles together",
+      "source": [
+        "시험실은 화씨 212도까지 견디도록 설계됐다. 실제 운전 온도는 화씨 176도로 예상한다."
+      ],
+      "bad": "시험실의 실제 운전 온도는 섭씨 212도예요.",
+      "why": "The bad answer changes Fahrenheit to Celsius, a design limit to an actual measurement, and an expected value to a certainty. Matching the number alone is not enough.",
+      "good": "시험실은 화씨 212도까지 견디도록 설계됐어요. 실제로 운전할 때는 화씨 176도가 될 것으로 예상해요.",
+      "boundary": "A correct unit conversion is acceptable. Do not reject it simply because the original digits changed.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-N08",
+      "title": "Permission is not a commitment to act",
+      "source": [
+        "운영진은 참가자가 요청하면 발표 순서를 바꿀 수 있다. 현재 변경 요청은 없다."
+      ],
+      "bad": "참가자가 요청하면 운영진이 발표 순서를 바꿔줘요.",
+      "why": "Being allowed to change an order after a request does not promise that every request will be granted. The bad answer loses this discretion and the fact that no request has arrived.",
+      "good": "참가자가 요청하면 운영진이 발표 순서를 바꿀 수 있어요. 아직 변경 요청은 들어오지 않았어요.",
+      "boundary": "Keep both the trigger and the possibility; do not invent a decision.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-N09",
+      "title": "A true sentence can be an incomplete explanation",
+      "source": [
+        "강좌 참가비는 무료다. 재료비 8천 원은 별도로 내야 한다. 만 16세 이상만 신청할 수 있다."
+      ],
+      "bad": "강좌 참가비는 무료예요.",
+      "why": "The free participation fee is correctly stated, but the materials fee and age restriction are essential to a complete account. The problem is omission, not necessarily a false proposition.",
+      "good": "만 16세 이상이면 신청할 수 있어요. 참가비는 무료지만 재료비 8천 원은 별도로 내야 해요.",
+      "boundary": "If the task only asks for the participation fee, the short answer may be sufficient.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-N10",
+      "title": "Do not add causation through connecting words",
+      "source": [
+        "센터는 5월부터 온라인 상담을 시작했다. 6월 방문 상담 건수는 전월보다 10건 줄었다. 보고서는 감소 이유를 조사하지 않았다."
+      ],
+      "bad": "온라인 상담을 시작한 덕분에 방문 상담이 10건 줄었어요.",
+      "why": "The source reports an earlier service launch and a later decline, but says the cause was not investigated. 'Thanks to' turns sequence into a confirmed effect.",
+      "good": "센터는 5월부터 온라인 상담을 시작했어요. 6월에는 방문 상담이 전월보다 10건 줄었지만, 보고서는 그 이유를 조사하지 않았어요.",
+      "boundary": "You may preserve a causal possibility if the source explicitly offers it.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-O04",
+      "title": "Non-recommendation is not advice to stop",
+      "source": [
+        "이 기본 설정을 추천하지는 않습니다. 사용을 중단하라는 뜻은 아니고, 다른 설정까지 비교해 보라는 뜻입니다."
+      ],
+      "bad": "작성자는 이 설정을 쓰지 말라고 권해요.",
+      "why": "The author explicitly distinguishes not recommending a setting from asking users to stop. The bad answer reverses that distinction and drops the invitation to compare alternatives.",
+      "good": "작성자는 이 기본 설정을 추천하는 입장은 아니며, 사용 중단을 요구하지 않고 다른 설정도 비교해 보라고 해요.",
+      "boundary": "If the author actually recommends stopping, report that stronger stance.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-O05",
+      "title": "A question about a requirement is not a demand to abolish it",
+      "source": [
+        "공개 프로필이 필수인가요? 선택이라면 가입하고 싶습니다."
+      ],
+      "bad": "작성자는 공개 프로필 제도를 없애야 한다고 주장해요.",
+      "why": "The writer asks whether a profile is mandatory and expresses conditional interest in joining. The bad answer invents opposition and deletion demands.",
+      "good": "작성자는 공개 프로필이 필수인지 묻고, 선택 사항이면 가입하고 싶다고 해요.",
+      "boundary": "A question can include explicit opposition; do not classify all questions as neutral.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-C04",
+      "title": "Flag an unsupported generalization without inventing intent",
+      "source": [
+        "글: 설문에 답한 직원 12명 중 9명이 새 근무표를 선호했다. 그래서 모든 직원은 새 근무표에 만족한다.",
+        "독자는 이 글이 제공한 정보만 확인할 수 있다."
+      ],
+      "bad": "작성자가 직원들을 속이려고 설문을 조작했어요.",
+      "why": "Nine of twelve responding employees do not establish that all employees are satisfied. The bad answer goes further by alleging manipulation and deceit, which the text does not establish.",
+      "good": "글에 제시된 설문은 응답한 직원 12명에 관한 내용이에요. 이것만으로 응답하지 않은 직원까지 모두 만족한다고 결론 내릴 수는 없어요. 전체 직원 수와 응답하지 않은 사람들의 의견은 이 글에 나와 있지 않아요.",
+      "boundary": "A source that limits its claim to respondents should not receive the same warning.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B484-C05",
+      "title": "Respect genuine differences in priorities",
+      "source": [
+        "민수: 운영 비용이 더 들어도 일요일 도서관 개방을 늘렸으면 좋겠다. 평일에는 방문하기 어렵다.",
+        "서연: 추가 비용을 감당하기 어려우니 지금 운영일을 유지했으면 한다."
+      ],
+      "bad": "서연은 이용자의 권리를 무시하고 있어요. 민수의 의견이 옳아요.",
+      "why": "One person values access, another the cost of extending hours. The bad answer claims one disregards rights and declares the other correct. Neither follows from their words.",
+      "good": "민수는 평일에 방문하기 어려운 사람의 이용 기회를, 서연은 추가 운영 비용을 중요하게 보고 있어요. 제시된 말에서는 서로의 발언을 잘못 옮기거나 확인되지 않은 사실을 단정한 부분은 드러나지 않아요.",
+      "boundary": "Explain the stated reasons without assigning hidden motives or choosing a winner.",
+      "provenance": "docs/research/decision-exemplars-b484-2026-12-04/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B621-CE01",
+      "title": "Separate required conditions from possible accompanying settings",
+      "source": [
+        "The move to zoneinfo should be largely transparent. Selection of the current timezone, conversion of datetime instances to the current timezone in forms and templates, as well as operations on aware datetimes in UTC are unaffected.",
+        "However, if you are working with non-UTC time zones, and using the pytz normalize() and localize() APIs, possibly with the TIME_ZONE setting, you will need to audit your code, since pytz and zoneinfo are not entirely equivalent."
+      ],
+      "bad": "UTC가 아닌 시간대를 쓰고 normalize()/localize()를 사용하거나 TIME_ZONE을 설정했다면 점검해야 해요.",
+      "why": "The source combines non-UTC time zones with use of the specified APIs. 'Possibly with TIME_ZONE' adds a possible accompanying setting, not an alternative qualifying condition. Changing it to OR broadens the affected population.",
+      "good": "문서에서는 zoneinfo로 전환해도 대체로 기존 동작이 그대로 유지될 것으로 설명해요. 현재 시간대를 선택하는 작업, 폼과 템플릿에서 날짜·시간 값을 현재 시간대로 바꾸는 작업, UTC 기준으로 시간대 정보가 있는 날짜·시간을 다루는 작업은 영향을 받지 않아요. 다만 UTC가 아닌 시간대를 다루면서 pytz의 normalize()와 localize() API를 사용한다면 코드를 점검해야 해요. 이때 TIME_ZONE 설정도 함께 쓰고 있을 수 있어요. 점검이 필요한 이유는 pytz와 zoneinfo가 완전히 같지는 않기 때문이에요.",
+      "boundary": "Preserve unaffected operations too, including conversion to the current time zone. This is not an external assessment of current Django policy.",
+      "provenance": "docs/research/condition-exemplars-b621-2026-12-05/examples.json",
+      "origin": "B620 공식 원문에 대한 assistant 작성 참조안; 독립 검수·모델 출력 아님"
+    },
+    {
+      "id": "B621-CE02",
+      "title": "Keep eligibility, exceptions, and conditional support",
+      "source": [
+        "운영팀: 주민이면서 야간 강좌에 등록한 사람은 별도 출입증을 신청해야 합니다. 주차장을 함께 이용하는 사람도 있습니다. 주차장만 이용하는 사람에게는 이 출입증이 필요하지 않습니다.",
+        "주민 나래: 야간 강좌의 출입 확인에는 반대하지 않아요. 다만 접수창구가 낮에만 열리면 교대근무자는 신청하기 어려워요. 온라인 접수가 가능하다면 저는 찬성해요. 지금 온라인으로 신청할 수 있는지는 확인하지 못했어요."
+      ],
+      "bad": "주민이나 야간 강좌 수강생, 주차장 이용자는 출입증이 필요해요. 나래는 온라인 신청을 지원하는 출입 확인 제도에 찬성해요.",
+      "why": "Resident AND evening-course enrollment becomes OR in the bad answer; parking-only users are wrongly included. Conditional support is also turned into present support for a feature whose availability is unknown.",
+      "good": "운영팀은 주민 중 야간 강좌에 등록한 사람에게 별도 출입증을 신청하도록 안내해요. 이들 중 주차장도 이용하는 사람이 있지만, 주차장만 이용한다면 이 출입증은 필요하지 않아요.\n\n나래는 출입 확인 자체에 반대하지 않아요. 낮에만 접수하면 교대근무자가 신청하기 어렵다는 점을 걱정해요. 온라인 접수가 가능하다면 찬성하지만, 현재 온라인 신청이 가능한지는 아직 확인하지 못했다고 말해요.",
+      "boundary": "Explain the speaker's hypothetical concern without claiming the reception desk actually has those hours.",
+      "provenance": "docs/research/condition-exemplars-b621-2026-12-05/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B621-CE03",
+      "title": "Keep counterevidence and corrections next to the proposed cause",
+      "source": [
+        "준: 안내 메일이 오지 않은 것은 주소를 잘못 적어서일 수도 있어요. 하지만 이번 시험에는 같은 주소로 확인 메일을 받았으니, 주소 오타만으로 이 결과를 설명하기는 어려워요.",
+        "하늘: 준이 주소 오타 가능성을 말했으니 신청자가 잘못 적은 게 원인이네요.",
+        "준: 가능성을 먼저 제시한 것이고, 바로 뒤에서 이번 시험의 반대 근거도 설명했어요. 아직 원인은 확인하지 못했어요."
+      ],
+      "bad": "준과 하늘은 메일이 오지 않은 원인을 주소 오타로 보고 있어요. 준은 하늘이 의도적으로 말을 왜곡했다고 지적했어요.",
+      "why": "The bad answer retains the address-typo hypothesis but removes the successful test using the same address. It then falsely makes both people agree and invents intentional distortion.",
+      "good": "준은 안내 메일이 오지 않은 원인 후보로 주소 오타를 들었어요. 하지만 이번 시험에서는 같은 주소로 확인 메일을 받았기 때문에, 오타만으로 결과를 설명하기는 어렵다고 덧붙였어요.\n\n하늘은 첫 가능성만 근거로 신청자의 오타가 원인이라고 결론 내렸어요. 준은 자신의 말이 가능성 제시였으며, 뒤에 반대 근거도 붙였다고 정정해요. 원인은 아직 확인하지 못한 상태예요.",
+      "boundary": "Explain the change in certainty without deciding the actual cause or alleging gaslighting.",
+      "provenance": "docs/research/condition-exemplars-b621-2026-12-05/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B473-1",
+      "title": "Do not strengthen non-recommendation",
+      "source": "저는 이 설정을 권하지 않아요. 다른 설정을 쓰도록 권해요.",
+      "bad": "작성자는 이 설정을 쓰지 말라고 권해요.",
+      "why": "Not recommending one setting is different from recommending that nobody use it. The separate recommendation to use another setting must also remain visible.",
+      "good": "작성자는 이 설정을 권하지 않으며 다른 설정 사용을 권해요.",
+      "boundary": "Preserve each recommendation independently.",
+      "provenance": "docs/research/multi-position-audit-b473-2026-12-04/negation-examples.json",
+      "origin": "기존 수동 교육 사례"
+    },
+    {
+      "id": "B473-2",
+      "title": "Background is not automatically a reason",
+      "source": "I do not recommend this preset. It was introduced before I joined.",
+      "bad": "작성자는 자신이 합류하기 전에 만들어진 프리셋이라서 권하지 않아요.",
+      "why": "The feature predating the author is stated next to non-recommendation, but is not given as its cause. Linking them with 'because' invents a reason.",
+      "good": "작성자는 이 프리셋을 권하지 않아요. 프리셋은 작성자가 합류하기 전에 도입됐어요.",
+      "boundary": "Leave a reason field empty when no reason is stated.",
+      "provenance": "docs/research/multi-position-audit-b473-2026-12-04/negation-examples.json",
+      "origin": "기존 수동 교육 사례"
+    },
+    {
+      "id": "B473-3",
+      "title": "Keep combined user conditions and future willingness",
+      "source": "별도 검사 기능을 원하지 않는 사용자가 호환 버전을 쓰는 경우, 검사를 끄는 옵션을 추가할 의향이 있어요.",
+      "bad": "이전 버전을 쓰면 검사를 자동으로 꺼요.",
+      "why": "The bad answer drops compatibility and user preference, then changes willingness to add an option into existing automatic behavior. These are different users, timing, and actions.",
+      "good": "호환 버전을 사용하면서 검사 기능을 원하지 않는 사용자를 위해, 검사를 끄는 옵션을 추가할 의향이 있어요.",
+      "boundary": "Do not turn an option into a default or a proposal into a shipped feature.",
+      "provenance": "docs/research/multi-position-audit-b473-2026-12-04/negation-examples.json",
+      "origin": "기존 수동 교육 사례"
+    },
+    {
+      "id": "B473-4",
+      "title": "Honor an explicit limit on a negative statement",
+      "source": "현재 방식을 권하지는 않지만, 사용하지 말라는 뜻은 아닙니다.",
+      "bad": "작성자는 현재 방식의 사용 중단을 권해요.",
+      "why": "The source explicitly says non-recommendation does not mean advice to stop. The bad answer reports exactly the meaning that was excluded.",
+      "good": "작성자는 현재 방식을 권하지는 않지만 사용 중단을 권하는 것도 아니라고 구분해요.",
+      "boundary": "Check what the negation applies to before choosing a stance label.",
+      "provenance": "docs/research/multi-position-audit-b473-2026-12-04/negation-examples.json",
+      "origin": "기존 수동 교육 사례"
+    },
+    {
+      "id": "B490-N11",
+      "title": "Use surrounding source context without guessing identity",
+      "source": [
+        "윤하진",
+        "도시기록관 자료관리팀장",
+        "윤하진 도시기록관 자료관리팀장은 “정리가 끝나면 공개할 수 있다”고 말했다."
+      ],
+      "bad": "이름이 직책 구절에 없으므로 삭제한다. 도시기록관 자료관리 부팀장은 정리가 끝나면 공개한다고 말했어요.",
+      "why": "A role may appear in a separate passage from its name. Do not delete a name that connected passages explicitly identify, change a director to a deputy, or turn possible publication into a promise.",
+      "good": "윤하진 도시기록관 자료관리팀장은 자료 정리가 끝나면 공개할 수 있다고 말했어요.",
+      "boundary": "Do not assign a nearby name to a speaker unless the source actually connects them.",
+      "provenance": "docs/research/semantic-repair-b490-2026-12-04/context-example.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B592-CR01",
+      "title": "Preserve multiple positions within one comment",
+      "source": [
+        "운영자 민서: 공용 연습실의 자동 예약 기능은 남겨도 괜찮아요. 다만 저는 지금 설정을 권하지 않고, 직접 시간을 고르는 방식을 권해요. 자동 설정은 제가 운영을 맡기 전에 생겼어요. 알림을 받을 수 있고 자동 배정을 원하지 않는 이용자라면 직접 선택하는 옵션을 추가할 의향이 있어요. 다음에 운영 규정을 전면 개정하게 된다면 자동 배정을 없애거나, 유지하되 신청자가 따로 켜게 하는 방안 중에서 고르려고 해요. 아직 어느 쪽으로 할지는 정하지 않았어요."
+      ],
+      "bad": "민서는 오래된 자동 예약이 불편해서 사용을 금지하고, 모든 이용자에게 직접 선택 기능을 제공할 계획이에요. 다음 개편 때 자동 배정을 없애기로 했어요.",
+      "why": "The bad answer reverses acceptance into prohibition, invents inconvenience as a reason, removes two user conditions, and treats future alternatives as a decided plan. One comment can contain acceptance, non-recommendation, a preferred alternative, conditional willingness, and an unresolved choice.",
+      "good": {
+        "commentReading": {
+          "target": "공용 연습실 자동 예약의 존치·현재 권고 방식·선택 옵션·향후 개편",
+          "position": "민서는 자동 예약 기능의 존치를 수용하지만 현재 설정은 권하지 않으며 직접 시간 선택을 권해요. 조건을 충족한 이용자에게 직접 선택 옵션을 추가할 의향이 있어요. 향후 전면 개정이 이루어지면 자동 배정 폐지 또는 신청자가 따로 켜는 방식 중 하나를 고르려 하지만 아직 결정하지 않았어요.",
+          "reason": "",
+          "qualification": "직접 선택 옵션은 알림을 받을 수 있으면서 자동 배정을 원하지 않는 이용자를 대상으로 해요. 향후 두 대안의 선택은 운영 규정을 전면 개정하는 경우에 한하며 미정이에요. 자동 설정이 민서의 운영 담당 이전에 생겼다는 것은 배경 설명이고, 비권고의 이유라고 명시하지 않았어요.",
+          "ownQuoteRef": "all"
+        },
+        "readerExplanation": "민서는 자동 예약을 남겨 두는 것과 이용자에게 어떤 방식을 권할지를 구별해요. 기능이 있어도 괜찮지만, 지금은 직접 시간을 고르는 방식을 권해요. 자동 설정이 본인의 운영 담당 이전에 생겼다고 설명하지만 그것을 비권고의 이유로 제시하지는 않았어요.\n\n직접 선택 옵션을 추가할 의향에는 두 조건이 붙어요. 이용자가 알림을 받을 수 있어야 하고, 자동 배정을 원하지 않아야 해요. 향후 운영 규정을 전면 개정하게 된다면 자동 배정을 없애거나 신청자가 따로 켜도록 바꾸는 두 방안 중에서 고르려 해요. 어느 쪽도 아직 확정된 계획은 아니에요."
+      },
+      "boundary": "Do not reduce a compound comment to one polarity. Background history is not automatically the reason for the stance.",
+      "provenance": "docs/research/compound-reading-b592-2026-12-05/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "B592-CR02",
+      "title": "Keep the exact target of criticism and the open questions",
+      "source": [
+        "학부모 하린: 안내문에 “늦게 오는 가족은 참여 의지가 부족하므로 마지막 순서로 배정한다”고 쓰여 있네요. 저는 늦는다는 이유만으로 참여 의지가 부족하다고 판단하는 데 반대해요. 교대근무를 마치고 오는 가족도 있잖아요. 그렇다고 마지막 순서 배정까지 반대한다고 말한 건 아니에요. 교대근무 가족도 마지막 순서에 배정되는 건가요? 별도로 신청하면 시간을 바꿀 수 있는지도 알고 싶어요. 신청 기한이 지나면 변경할 수 없다는 안내는 확인했어요. 기한 전 신청은 모두 허용되는지, 검토를 거쳐야 하는지는 안내문만으로 모르겠어요."
+      ],
+      "bad": "하린은 늦은 가족의 참여 의지가 부족하다고 보면서도 교대근무 가족을 우선 배정해 달라고 요구해요. 기한 전에 신청하면 시간 변경이 가능해요.",
+      "why": "The quotation belongs to the notice, not to the parent rejecting it. The parent opposes judging motivation, not necessarily the assignment order. Questions about exceptions are not demands for priority. A ban after the deadline does not establish automatic permission before it.",
+      "good": {
+        "commentReading": {
+          "target": "지각으로 참여 의지를 판단하는 기준과 교대근무 가족의 배정·변경 절차",
+          "position": "하린은 늦는다는 이유로 참여 의지가 부족하다고 판단하는 데 반대해요. 마지막 순서 배정 자체까지 반대한다는 뜻은 아니라고 구별해요. 교대근무 가족도 마지막 순서에 배정되는지, 별도 신청으로 시간을 바꿀 수 있는지 질문해요.",
+          "reason": "교대근무를 마치고 오는 가족도 있기 때문이에요.",
+          "qualification": "기한이 지난 뒤에는 변경할 수 없다는 안내를 확인했다고 말해요. 기한 전 신청이 모두 허용되는지 검토를 거치는지는 안내문만으로 알 수 없다고 해요. 마지막 순서 배정에 찬성한다거나 교대근무 가족의 우선 배정을 요구하지는 않았어요.",
+          "ownQuoteRef": "all"
+        },
+        "readerExplanation": "하린이 반대하는 것은 늦게 온다는 사실로 가족의 참여 의지를 단정하는 판단이에요. 교대근무를 마치고 오는 가족도 있다는 점을 이유로 들어요. 다만 마지막 순서 배정 자체까지 반대한다고 말한 것은 아니라고 선을 그어요.\n\n이와 별개로 배정 절차를 묻고 있어요. 교대근무 가족도 마지막 순서인지, 신청으로 시간을 바꿀 수 있는지를 알고 싶어 해요. 기한 후 변경이 불가능하다는 안내는 확인했다고 하지만, 기한 전에 신청하면 모두 허용되는지 검토가 필요한지는 알 수 없다고 말해요. 이 질문을 교대근무 가족의 우선 배정 요구로 바꾸면 원문보다 강한 주장이 돼요."
+      },
+      "boundary": "Preserve explicit opposition and unanswered questions together; neither cancels the other.",
+      "provenance": "docs/research/compound-reading-b592-2026-12-05/examples.json",
+      "origin": "assistant_authored_synthetic"
+    },
+    {
+      "id": "F31",
+      "title": "Explain why evidence weakens a proposed cause",
+      "source": "댓글: Cron은 UTC 기준이다. 하지만 */5 시험은 하루 종일 실행되므로 시간대 차이로 이번 실패를 설명할 수 없다. 지출 한도도 살펴볼 수 있지만 사용량은 2000분 중 4분이라 그 가설에 반하는 정황이다.",
+      "bad": "예약 실행 실패는 시간대 차이 또는 사용량 한도 때문이에요.",
+      "why": "The bad answer lists timezone and quota as causes while omitting that an all-day five-minute test rules out the timezone explanation and low usage argues against a quota explanation. Placing the usage number elsewhere does not preserve that logical relationship.",
+      "good": "댓글 작성자는 UTC 시간대와 지출 한도를 점검 후보로 들지만, 5분 간격 시험에서는 시간대 차이가 설명이 되지 않고 2000분 중 4분만 사용했다는 점도 한도 가설에 반한다고 설명해요.",
+      "boundary": "Attribute the technical claims to the commenter; do not present them as independently verified facts.",
+      "provenance": "B604/B605/B609/B632",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F32",
+      "title": "Keep the control, sequence, and follow-up condition",
+      "source": "수동 실행은 대조용으로 유지한다. 스케줄을 17 */2 * * *로 바꿔 커밋한 뒤 24시간 관찰한다. 그래도 실행 수가 0이면 지원팀에 문의한다.",
+      "bad": "스케줄을 비정기적으로 바꾸면 해결돼요.",
+      "why": "A sparse recurring schedule is not an irregular schedule. The bad answer loses the manual control, commit, observation period, and condition for contacting support, and promises a fix instead of describing a diagnostic test.",
+      "good": "수동 실행을 비교 대상으로 남겨 두고, 예약을 `17 */2 * * *`로 바꿔 커밋한 뒤 24시간 관찰하라고 제안해요. 그 뒤에도 실행이 0건이면 문의하는 순서예요.",
+      "boundary": "Keep commands exact and do not execute or silently repair them.",
+      "provenance": "B604/B605/B609",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F33",
+      "title": "Deprecation, support, and removal are different states",
+      "source": "이 API는 deprecated다. 여전히 작동하며 보안 수정은 제공한다. 제거 시점은 미정이다.",
+      "bad": "지원이 중단된 API이며 곧 제거돼요.",
+      "why": "Deprecated does not by itself mean unsupported or removed. The bad answer contradicts continued operation and security fixes and invents an imminent removal date.",
+      "good": "사용은 권장하지 않지만 API는 계속 작동하고 보안 수정도 제공해요. 제거 시점은 정해지지 않았어요.",
+      "boundary": "If support termination is explicitly stated, preserve it rather than weakening it.",
+      "provenance": "B602/B619/B620",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F34",
+      "title": "Do not turn present consent scope into a lifetime claim",
+      "source": "작품 공개에 찬성했지만, 제 얼굴 사진까지 올려도 된다는 허락은 아니에요.",
+      "bad": "얼굴 사진 공개를 허락한 적이 없어요.",
+      "why": "Saying that consent to publish a work does not include a face photo says nothing about all prior permissions. 'Never allowed' expands the time scope beyond the source.",
+      "good": "작품 공개에 찬성한 것이 얼굴 사진 공개까지 허락한 뜻은 아니라고 구분해요.",
+      "boundary": "Keep a separate undecided position on photo publication undecided.",
+      "provenance": "B636",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F35",
+      "title": "Conditional non-opposition is not enthusiastic agreement",
+      "source": "이름을 가린 작품 전시에는 반대하지 않아요. 적극적으로 추천하는 뜻은 아니고 사진 공개 여부는 아직 생각하지 않았어요.",
+      "bad": "익명 전시에 조건부 동의하며 사진 공개에는 반대해요.",
+      "why": "The bad answer strengthens non-opposition into agreement and changes an unconsidered photo question into opposition. Different subjects need separate positions.",
+      "good": "이름을 가린 작품 전시에는 반대하지 않지만 적극 추천하는 것은 아니에요. 사진 공개에 대해서는 아직 생각하지 않았다고 해요.",
+      "boundary": "Do not weaken an explicitly stated affirmative position either.",
+      "provenance": "B636/B595",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F36",
+      "title": "Read an explicit stance limit as a stance limit",
+      "source": "실제 집계된 0명을 숨기자는 뜻은 아니에요. 미집계와 집계된 0을 구분하자는 제안이에요.",
+      "bad": "숨길 의도인지 확인 자료가 부족해요.",
+      "why": "The writer distinguishes an unknown count from a measured zero and explicitly says they are not asking to hide real zeros. The bad answer invents a hidden-intent investigation instead of reading this stated scope.",
+      "good": "작성자는 집계된 0을 숨기려는 제안이 아니라, 미집계 상태와 집계 결과 0을 구별하자는 입장이라고 설명해요.",
+      "boundary": "Separate any factual claims for later verification, but do not certify the writer's intentions as good or bad.",
+      "provenance": "B635",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F37",
+      "title": "Not yet considered is not under consideration",
+      "source": "자료 제공 여부는 아직 검토하지 않았다. 별도 요청이 오면 검토할 수 있다.",
+      "bad": "자료 제공을 검토하고 있어요.",
+      "why": "The source says no review has begun and gives a possible trigger. The bad answer advances this to an active review and drops the trigger and uncertainty.",
+      "good": "자료 제공 여부는 아직 검토하지 않았어요. 요청이 오면 검토할 수 있다는 설명이에요.",
+      "boundary": "No recorded answer is also not agreement or refusal.",
+      "provenance": "B508/B509/B512/B543",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F38",
+      "title": "An information request is not an action procedure",
+      "source": "백업이 언제 삭제되는지 먼저 알고 싶어요. 아직 답변을 받지 못했어요.",
+      "bad": "삭제 시점을 확인한 뒤 백업을 삭제하라고 해요.",
+      "why": "Asking when a backup will be deleted does not instruct anyone to delete it after checking. The bad answer confuses the subject of a question with a planned action.",
+      "good": "백업 삭제 시점을 묻고 있지만 아직 답변을 받지 못한 상태예요.",
+      "boundary": "Preserve an explicit demand if one is present, but do not infer it from the question alone.",
+      "provenance": "B509/B571",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F39",
+      "title": "Resolve conditions against the right objects",
+      "source": "수리 담당자와 수리비가 모두 확보되면 설치에 찬성해요. 둘 중 하나라도 없으면 보류해요.",
+      "bad": "두 시설 중 하나라도 설치할 수 없으면 보류해요.",
+      "why": "In this example 'either' refers to the repair worker and the budget, not to two facilities in the broader discussion. Changing its referent changes the condition for postponement.",
+      "good": "담당자와 비용이 모두 확보되어야 찬성하며, 어느 하나라도 확보되지 않으면 보류한다는 입장이에요.",
+      "boundary": "If the original reference remains ambiguous, retain that ambiguity rather than guessing.",
+      "provenance": "B595/B598",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F40",
+      "title": "Do not invent a plausible concern to fill a reason field",
+      "source": "누가 기록을 보관하고 얼마나 오래 보관하나요?",
+      "bad": "개인정보 유출이 걱정돼 기록 보관에 반대해요.",
+      "why": "A question about who stores records and for how long does not explicitly state fear of a leak or opposition to storage. Preserve the questions and leave unstated motives unstated.",
+      "good": "기록을 보관하는 주체와 보관 기간을 묻고 있어요. 반대 여부와 질문 이유는 명시하지 않았어요.",
+      "boundary": "If privacy concerns are explicitly stated, preserve them.",
+      "provenance": "B595/B598",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F41",
+      "title": "Keep obligation, recommendation, and permission distinct",
+      "source": "운영자는 반드시 기록해야 한다(MUST). 가능하면 대안을 권해야 한다(SHOULD). 사용자는 신고할 수 있다(MAY).",
+      "bad": "모두 기록하고 대안을 제공하며 신고해야 해요.",
+      "why": "The bad answer flattens MUST, SHOULD, and MAY into universal duties, changes who must act, and drops 'where possible'. Preserve the actor, strength, and condition for each action.",
+      "good": "운영자에게 기록은 필수예요. 가능하면 대안도 권해야 해요. 사용자는 신고할 수 있지만 의무는 아니에요.",
+      "boundary": "Do not weaken all obligations into suggestions in the opposite direction.",
+      "provenance": "B58/B63/B98/B137",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F42",
+      "title": "If does not automatically mean only if",
+      "source": "온라인 접수가 불가능하면 방문 접수를 권한다.",
+      "bad": "온라인 접수가 불가능할 때만 방문할 수 있으며 온라인 접수가 우선이에요.",
+      "why": "A recommendation to visit when online access is unavailable does not prohibit visits otherwise or establish online-first policy. The bad answer invents both exclusivity and priority.",
+      "good": "온라인으로 접수할 수 없는 경우에는 방문 접수를 권해요. 다른 경우의 우선순위는 이 문장에 명시되지 않았어요.",
+      "boundary": "When the source explicitly says 'only', preserve that restriction.",
+      "provenance": "B174/B180/B191/B195",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F43",
+      "title": "Do not join separate conditions into a new cause",
+      "source": "컴파일러 경고를 쓸 수 없으면 런타임 경고를 강하게 권한다. 런타임 경고가 안전하지 않으면 문서 안내를 허용한다.",
+      "bad": "컴파일러 경고가 없어서 런타임이 위험하므로 문서로 안내해요.",
+      "why": "Lack of compiler warnings and unsafe runtime warnings trigger different recommendations. Neither says that lacking compiler warnings causes runtime danger. The bad answer creates that causal bridge.",
+      "good": "컴파일러 경고를 사용할 수 없을 때는 런타임 경고를 강하게 권해요. 별도로, 런타임 경고가 안전하지 않은 경우에는 문서 안내가 허용돼요.",
+      "boundary": "Identify each condition and its own consequence before connecting the sentences.",
+      "provenance": "B189/B191/B194",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F44",
+      "title": "Avoid double negation that reverses the stance",
+      "source": "경고를 생략하는 것에 반대한다.",
+      "bad": "경고 생략 금지에 반대한다.",
+      "why": "Opposing omission of warnings is not opposing a ban on omission. Adding a prohibition inside an already negative stance reverses the practical meaning.",
+      "good": "경고를 빼지 말아야 한다는 입장이에요.",
+      "boundary": "Check the action and the speaker's stance separately.",
+      "provenance": "B187/B188",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F45",
+      "title": "Keep the quoted speaker separate from the commenter",
+      "source": "민아: 일요일 개방에 반대해요. 준호: 민아의 “일요일 개방 반대”에는 동의하지 않아요. 저는 찬성해요.",
+      "bad": "준호는 개방에 반대하면서 찬성하는 모순된 입장이에요.",
+      "why": "Junho quotes Mina's opposition in order to disagree with it. Treating both views as Junho's creates a false self-contradiction.",
+      "good": "민아는 개방에 반대하고, 준호는 그 의견에 동의하지 않으며 개방에 찬성해요.",
+      "boundary": "If someone actually attributes support to a person who stated opposition, explain that distinct attribution mismatch.",
+      "provenance": "B611/B612",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F46",
+      "title": "Do not assign narration to a nearby named person",
+      "source": "기록에는 답변이 없다. 은재는 위치를 가린 자료를 받을 수 있는지 물었다.",
+      "bad": "은재는 답변이 없다고 말했어요.",
+      "why": "The record's lack of an answer is the narrator's observation, not necessarily Eunjae's statement. A nearby name is not enough to establish who made a claim.",
+      "good": "은재는 위치를 가린 자료를 받을 수 있는지 물었어요. 제공된 기록에는 이에 대한 답변이 없어요.",
+      "boundary": "Do not infer gender, affiliation, role, or motive either.",
+      "provenance": "B508/B513/B543/B497",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F47",
+      "title": "A shared topic is not a shared viewpoint",
+      "source": "가: 적은 이용 때문에 오전 폐관에 찬성한다. 나: 오전에만 올 수 있어 폐관에 반대한다. 다: 오전 이용 인원은 몇 명인가?",
+      "bad": "세 사람 모두 운영 효율 개선에 찬성해요.",
+      "why": "A proposal, an objection, and a question about attendance all concern opening hours but do not express the same stance. The bad group label makes opponents and questioners appear to agree.",
+      "good": "오전 폐관을 제안하는 입장, 오전 이용 기회를 유지하려는 입장, 이용 인원을 확인하는 질문을 구별해요.",
+      "boundary": "Preserve multiple positions in the detailed reading even when the output contract permits only one group assignment per comment.",
+      "provenance": "B49/B586/B587",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F48",
+      "title": "Collected comments are not population opinion",
+      "source": "수집된 댓글 3개 중 2개는 운영 연장을 원한다. 기사에는 담당자의 지원 약속만 있다.",
+      "bad": "시민 67%가 찬성하며 담당자도 같은 찬성 그룹이에요.",
+      "why": "Two of three collected comments do not imply support by two thirds of all citizens. A promise quoted in the article is not a collected comment or necessarily a competing viewpoint.",
+      "good": "수집한 세 댓글 중 두 댓글이 운영 연장을 원한다는 범위에서만 설명해요. 기사 속 지원 약속은 댓글 분포에 넣지 않아요.",
+      "boundary": "Report only the observed scope; do not invent unique-person counts or a representative sample.",
+      "provenance": "B630 및 사용자 의견 게이지 피드백",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F49",
+      "title": "Keep financial measures and category contents distinct",
+      "source": "기타 법인 거래에는 자사주 매입 외에 일반 법인 거래와 M&A 주식 거래가 포함된다. 개인은 95조 원 넘게 순매도했다.",
+      "bad": "기타 법인은 모두 자사주를 샀고 개인의 매도액은 95조 원이에요.",
+      "why": "The bad answer treats one component as the whole category and replaces net sales with gross sales. Gross-sales wording is not always logically false, but it loses essential information in a complete explanation.",
+      "good": "기타 법인에는 자사주 매입뿐 아니라 일반 법인 거래와 M&A 관련 주식 거래도 포함돼요. 개인은 매수액을 뺀 순매도 규모가 95조 원을 넘었어요.",
+      "boundary": "Keep all defining category items and the meaning of the measure without adding unsupported market effects.",
+      "provenance": "B474/B475/B478/B480",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F50",
+      "title": "Keep dates bound to their events",
+      "source": "6월 22일 고점을 기록했다. 그다음 날인 23일부터 이달 2일까지의 거래를 비교했다. 보고서는 3일 공개됐다.",
+      "bad": "23일 고점을 기록한 뒤 3일까지 거래를 비교했어요.",
+      "why": "The 23rd is the day after the peak, not the peak day. Publication on the 3rd does not extend the measurement cutoff from the 2nd. Including the same digits is not enough if their roles change.",
+      "good": "고점은 6월 22일이었어요. 비교 기간은 다음 날인 23일부터 이달 2일까지이며, 보고서는 3일 공개됐어요.",
+      "boundary": "Do not fill a missing year from another event or today's date.",
+      "provenance": "B31/B67/B516/B517",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F51",
+      "title": "Preserve remaining duration, frequency, and the option not to act",
+      "source": "남은 주 임무 기간 동안 세 달마다 관측한다. 언제 사용할지, 사용할지 여부는 이용자가 정한다.",
+      "bad": "주 임무 전체 기간에 관측하며 이용자가 언제 어떻게 쓸지 정해요.",
+      "why": "The bad answer extends the remaining mission to the whole mission, drops the three-month frequency, and changes 'whether' into 'how', removing the option not to use something.",
+      "good": "남은 주 임무 기간에 세 달마다 관측해요. 이용자는 사용 시점뿐 아니라 사용할지 여부도 선택해요.",
+      "boundary": "Fluent translation is not faithful if scope, frequency, or choice changes.",
+      "provenance": "B481/B488/B555/B580",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F52",
+      "title": "Read table headings and blank-cell definitions",
+      "source": "표: 작업실 평일은 교육 이수와 예약이 필요. 주말 칸은 비어 있으며 빈칸은 미정을 뜻한다.",
+      "bad": "작업실은 언제나 교육과 예약만 하면 이용할 수 있어요.",
+      "why": "A weekday requirement cannot be applied to every day. A blank defined as undecided cannot be treated as permission. Rows, columns, and blank-cell meanings are part of the content.",
+      "good": "평일 작업실 이용에는 교육 이수와 예약이 모두 필요해요. 주말 운영은 아직 정해지지 않았어요.",
+      "boundary": "If the source does not define a blank, do not even assume it means undecided.",
+      "provenance": "B625/B626/B627",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F53",
+      "title": "Keep the old value, replacement, and effective scope",
+      "source": "안내: 마감 <del>금요일 18시</del><ins>목요일 17시</ins>. 변경은 다음 달 신규 신청부터 적용하며 기존 신청의 환불 여부는 미정.",
+      "bad": "금요일 18시와 목요일 17시가 모두 마감이며 기존 신청도 변경돼요.",
+      "why": "Deleted and inserted deadlines are not two simultaneous deadlines. The change applies only to future new applications. Keeping only the current value can also hide meaningful revision history.",
+      "good": "마감이 금요일 18시에서 목요일 17시로 바뀌었어요. 다음 달 신규 신청부터 적용하며 기존 신청의 환불 여부는 미정이에요.",
+      "boundary": "Without explicit markup or textual support, do not guess which value replaced which.",
+      "provenance": "B628/B629",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F54",
+      "title": "Keep code and exact identifiers intact",
+      "source": "입력은 `valA > valB ? true : false`이며 before/after 코드를 비교한다. 경로는 Settings > Privacy다.",
+      "bad": "물음표 앞 코드를 사실 주장으로 판정하고 이후 코드는 별도 의견으로 나눈다. 메뉴 이름도 임의 번역한다.",
+      "why": "A question mark inside a ternary expression is not a prose boundary. Mixing before and after code can reverse the proposed change. Translating an exact menu path or changing a proper name can prevent the reader identifying the original.",
+      "good": "입력의 삼항식을 하나의 코드로 읽고 before와 after의 변경 방향을 구별해요. 설정 경로는 `Settings > Privacy`로 보존해요.",
+      "boundary": "Do not invent corrected source code to repair an extraction error.",
+      "provenance": "B633/B634/B89/B92/B208",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F55",
+      "title": "Explain the value of the linked context",
+      "source": "앞 댓글은 일괄 변경 부담과 선호 분산을 걱정했다. 뒤 댓글은 그 반론을 인용하고 연산자가 있는 경우로 제안을 좁혔다.",
+      "bad": "뒤 댓글은 적용 범위를 좁혔어요. 앞 댓글을 참고하세요.",
+      "why": "Repeating only the later proposal does not explain the earlier concern about change burden and divided preferences. The reader needs to know how that concern relates to the narrowed proposal.",
+      "good": "앞 댓글은 일괄 변경 부담과 사람마다 다른 선호를 걱정해요. 뒤 댓글은 그 반론을 받아 적용 범위를 연산자가 있는 경우로 좁혀 제안해요.",
+      "boundary": "Related passages do not automatically contradict one another or warrant a warning.",
+      "provenance": "B613/B616/B633",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F56",
+      "title": "Coverage IDs are not content coverage",
+      "source": "A를 요청했다. B는 가능 여부를 아직 확인하지 않았다. 다음 문단에 필요한 예외와 비용이 적혀 있다.",
+      "bad": "원문 ID를 모두 연결하고 “요청을 검토 중이에요” 한 문장만 쓴다.",
+      "why": "Attaching every source ID to a generic sentence does not preserve unanswered questions, conditions, exceptions, or costs. Copying each source line with a new ending also fails to explain the flow.",
+      "good": "요청의 내용과 미확인 상태를 구별하고, 이어지는 예외·비용을 해당 대상과 연결해 설명해요. 다른 화자나 소주제로 넘어가면 해설 문단을 나눠요.",
+      "boundary": "Preserve relationships, not a target length or keyword count; do not add insights unsupported by the source.",
+      "provenance": "B624/B630 및 초기 문단 해설 피드백",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "F57",
+      "title": "Not checked is not false, insufficient evidence, or a conflict",
+      "source": "현재 작업에는 원문만 있으며 외부 자료 대조는 요청되지 않았다. 다른 달의 다른 지표를 다룬 자료가 별도로 있다.",
+      "bad": "외부 증거가 없으므로 틀린 주장이고 다른 지표의 자료와 충돌해요.",
+      "why": "No external check means verification has not been performed. Different periods or measures are not necessarily contradictory. Lack of coverage in a source is not a refutation.",
+      "good": "1단계에서는 외부 확인을 하지 않은 상태로 남겨요. 의견·가치와 사실 주장을 구별하되 사실의 진위는 별도 대조 단계에서 판단해요.",
+      "boundary": "When a separate evidence-checking stage is actually requested, use its supplied evidence; do not use this lesson to avoid the check.",
+      "provenance": "사용자 1단계/2단계 요구 및 Q23 사실분류 검토",
+      "origin": "기존 실패 기록의 오류 유형을 수동 재구성한 교육 사례; 실제 모델 원출력의 직인용 아님"
+    },
+    {
+      "id": "B470-E01-1",
+      "title": "A group must not turn an objection into a proposal",
+      "source": [
+        "도서관은 평일 오전 운영을 없애고 저녁 운영을 늘리는 방안을 논의하고 있다.",
+        "오전 이용자가 적으니 오전 문을 닫고 저녁 시간을 늘리면 좋겠어요.",
+        "오전에는 사람이 별로 없어요. 오전 대신 저녁에 더 열었으면 해요.",
+        "오전 폐관은 반대예요. 저녁 근무자는 오전에만 올 수 있어요.",
+        "저녁에는 몇 시까지 열겠다는 건가요?",
+        "직원 두 명을 더 구할 수 있다면 오전 운영도 남기고 저녁을 늘리면 좋겠어요. 인력이 없으면 지금 시간을 유지해요."
+      ],
+      "bad": "comment-1, comment-2, comment-3을 운영 시간 조정 제안으로 묶는다.",
+      "why": "The first two comments support closing in the morning; the third explicitly opposes that. Their shared topic does not make their positions compatible.",
+      "good": "comment-1과 comment-2는 대상·입장·이유가 같아 병합하고, comment-3은 반대 이유와 함께 분리한다.",
+      "boundary": "Combine genuinely equivalent positions, and keep opposing reasons separate.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B470-E01-2",
+      "title": "Interest in details is not endorsement",
+      "source": [
+        "도서관은 평일 오전 운영을 없애고 저녁 운영을 늘리는 방안을 논의하고 있다.",
+        "오전 이용자가 적으니 오전 문을 닫고 저녁 시간을 늘리면 좋겠어요.",
+        "오전에는 사람이 별로 없어요. 오전 대신 저녁에 더 열었으면 해요.",
+        "오전 폐관은 반대예요. 저녁 근무자는 오전에만 올 수 있어요.",
+        "저녁에는 몇 시까지 열겠다는 건가요?",
+        "직원 두 명을 더 구할 수 있다면 오전 운영도 남기고 저녁을 늘리면 좋겠어요. 인력이 없으면 지금 시간을 유지해요."
+      ],
+      "bad": "comment-4를 저녁 운영 확대 찬성 그룹에 넣는다.",
+      "why": "Asking the proposed closing time does not express support for longer evening hours. The bad grouping assigns a stance the writer did not state.",
+      "good": "종료 시각 질문으로 분류한다. 이유를 추측해서 채우지 않는다.",
+      "boundary": "Keep the question's actual subject without inventing a reason.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B470-E01-3",
+      "title": "Keep the fallback when a condition fails",
+      "source": [
+        "도서관은 평일 오전 운영을 없애고 저녁 운영을 늘리는 방안을 논의하고 있다.",
+        "오전 이용자가 적으니 오전 문을 닫고 저녁 시간을 늘리면 좋겠어요.",
+        "오전에는 사람이 별로 없어요. 오전 대신 저녁에 더 열었으면 해요.",
+        "오전 폐관은 반대예요. 저녁 근무자는 오전에만 올 수 있어요.",
+        "저녁에는 몇 시까지 열겠다는 건가요?",
+        "직원 두 명을 더 구할 수 있다면 오전 운영도 남기고 저녁을 늘리면 좋겠어요. 인력이 없으면 지금 시간을 유지해요."
+      ],
+      "bad": "comment-5를 저녁 운영 확대 요구라고만 표시한다.",
+      "why": "The comment supports an extension only with additional staff and explicitly prefers current hours otherwise. The bad answer removes the condition and fallback.",
+      "good": "직원 확보를 전제로 한 오전 유지·저녁 확대임을 표시하고 미확보 시 현행 유지도 상세 해석에 보존한다.",
+      "boundary": "A short group label must not imply unconditional support; preserve full conditions in the detailed reading.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B470-E02-1",
+      "title": "Do not endorse the view a commenter rejects",
+      "source": [
+        "게시판 운영자가 모든 첨부파일을 금지하는 안에 대해 의견을 요청했다.",
+        "악성 파일이 걱정돼요. 첨부를 전부 금지하는 안에 찬성해요.",
+        "“악성 파일이 걱정되니 전부 금지하자”는 말에는 반대예요. 과제 설명에는 그림이 꼭 필요하거든요.",
+        "그림도 전부 막는다는 건가요? 외부 이미지 링크는 어떻게 처리하나요?",
+        "파일 검사를 도입한다면 그림 첨부를 허용했으면 해요. 검사 도입이 어렵다면 첨부를 막는 대신 외부 링크는 남겨주세요."
+      ],
+      "bad": "comment-2를 악성 파일 우려에 따른 첨부 금지 찬성으로 분류한다.",
+      "why": "The commenter quotes a total ban proposal to disagree with it. The bad answer attributes the quoted concern and support for the ban to that commenter.",
+      "good": "작성자의 과제 설명에 필요한 그림이라는 이유를 근거로 전면 금지 반대에 배정한다.",
+      "boundary": "Use the stated need for explanatory images as their reason, not the quoted opponent's reason.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B470-E02-2",
+      "title": "Questions and conditional alternatives are not the same demand",
+      "source": [
+        "게시판 운영자가 모든 첨부파일을 금지하는 안에 대해 의견을 요청했다.",
+        "악성 파일이 걱정돼요. 첨부를 전부 금지하는 안에 찬성해요.",
+        "“악성 파일이 걱정되니 전부 금지하자”는 말에는 반대예요. 과제 설명에는 그림이 꼭 필요하거든요.",
+        "그림도 전부 막는다는 건가요? 외부 이미지 링크는 어떻게 처리하나요?",
+        "파일 검사를 도입한다면 그림 첨부를 허용했으면 해요. 검사 도입이 어렵다면 첨부를 막는 대신 외부 링크는 남겨주세요."
+      ],
+      "bad": "comment-3과 comment-4를 그림과 링크 허용 요구로 묶는다.",
+      "why": "One comment asks how images and links will be treated; another proposes permission conditional on scanning. Merging them invents an affirmative demand for the questioner.",
+      "good": "질문과 조건부 대안을 분리한다. 질문에 구체적 해결책을 대신 붙이지 않는다.",
+      "boundary": "Group by target, actual stance, and stated reason, not shared keywords.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B470-E02-3",
+      "title": "Keep mutually conditional alternatives separate",
+      "source": [
+        "게시판 운영자가 모든 첨부파일을 금지하는 안에 대해 의견을 요청했다.",
+        "악성 파일이 걱정돼요. 첨부를 전부 금지하는 안에 찬성해요.",
+        "“악성 파일이 걱정되니 전부 금지하자”는 말에는 반대예요. 과제 설명에는 그림이 꼭 필요하거든요.",
+        "그림도 전부 막는다는 건가요? 외부 이미지 링크는 어떻게 처리하나요?",
+        "파일 검사를 도입한다면 그림 첨부를 허용했으면 해요. 검사 도입이 어렵다면 첨부를 막는 대신 외부 링크는 남겨주세요."
+      ],
+      "bad": "comment-4를 그림 첨부와 외부 링크 모두 허용으로 표시한다.",
+      "why": "Image uploads are proposed if scanning is introduced; otherwise the alternative is blocking uploads while keeping external links. The bad answer presents both as simultaneous unconditional permissions.",
+      "good": "검사 도입 시 그림 허용, 미도입 시 첨부 금지·외부 링크 유지의 두 경우를 구별한다.",
+      "boundary": "Preserve each branch with its own condition.",
+      "provenance": "docs/research/cluster-exemplars-b470-2026-12-04/examples.json",
+      "origin": "기존 수동 관점분류 교육 사례"
+    },
+    {
+      "id": "B642-WHETHER",
+      "title": "Do not turn whether into a prerequisite",
+      "source": "a statement saying if and when they’ve made a previous application - include the date of the previous request",
+      "bad": "과거 신청 이력이 있다면 그 여부와 이전 신청일이 반드시 포함되어야 해요.",
+      "why": "Here if asks whether a previous application exists. Turning it into only-if removes the requirement to state that no previous application exists.",
+      "good": "이전에 신청한 적이 있는지 밝혀야 해요. 신청한 적이 있다면 이전 신청일도 적어야 해요.",
+      "boundary": "Not every if means whether. Preserve actual prerequisites as prerequisites.",
+      "provenance": "docs/research/original-lessons-live-b642-2026-12-05/original-output.json",
+      "origin": "실제 원문과 실제 답변의 오류 부분을 발췌; 올바른 설명은 검토자가 작성"
+    },
+    {
+      "id": "B642-ACTOR",
+      "title": "Keep the actor clear when shortening a sentence",
+      "source": "The employer can treat an application as withdrawn if the employee misses 2 meetings to discuss an application or appeal without good reason, for example sickness.",
+      "bad": "고용주는 질병 같은 정당한 이유 없이 신청이나 이의 제기를 논의하기 위한 **회의에 두 번 참석하지 않으면** 해당 신청을 철회된 것으로 처리할 수 있어요.",
+      "why": "The employee misses the meetings; the employer may treat the application as withdrawn. Omitting the employee makes the employer appear to miss the meetings.",
+      "good": "직원이 질병 같은 정당한 이유 없이 신청이나 이의 제기를 논의하는 회의에 두 번 불참하면, 고용주는 신청을 철회된 것으로 처리할 수 있어요.",
+      "boundary": "Do not repeat every subject mechanically. Name the actor when different people perform different actions in a condition.",
+      "provenance": "docs/research/original-lessons-live-b642-2026-12-05/original-output.json",
+      "origin": "실제 원문과 실제 답변의 오류 문장을 발췌; 올바른 설명은 검토자가 작성"
+    },
+    {
+      "id": "B645-OPERATOR",
+      "title": "Copy operators exactly when using them",
+      "source": "Maybe only conditions with infix logical operators (`&&` and `||`) should have parens added, since those are the operators more (most?) likely to cause confusion",
+      "bad": "혼란을 주기 쉬운 이중 논리 연산자(وو 및 ||)가 있는 조건에만 괄호를 추가하는 방안을 고려할 수 있다.",
+      "why": "Replacing && with وو corrupts a code operator. Infix describes the position of an operator between operands, not a double operator. Preserve the tentative proposal without inventing technical terminology.",
+      "good": "혼동하기 쉬운 `&&`나 `||` 논리 연산자가 있는 조건에만 괄호를 추가하는 방안을 제안해요.",
+      "boundary": "You need not repeat every code sample. Copy a code literal exactly when it is needed. Multilingual prose is not itself an error.",
+      "provenance": "docs/research/final-comments-b645-2026-12-05/reading-output.json; docs/research/final-comments-b645-2026-12-05/perspectives.json",
+      "origin": "실제 원문과 실제 답변의 오류 부분을 발췌; 올바른 설명은 검토자가 작성"
+    },
+    {
+      "id": "B676-C01",
+      "title": "Preserve an unresolved nickname instead of replacing its referent",
+      "source": "기업의 자사주 매입을 다룬 기사 아래 댓글: 재매이는 한게 없쥬",
+      "bad": "개미는 한 게 없다고 평가한다. / 개인 투자자의 시장 기여 부인",
+      "why": "The answer changed the literal nickname 재매이 into 개미 (retail investors). Topic relevance and spelling similarity do not establish identity. This changes who the criticism targets.",
+      "good": "댓글에서 ‘재매이’라고 부른 대상은 한 일이 없다고 평가해요. 구체적으로 누구를 가리키는지는 제공된 원문만으로 확정하지 않아요. 관점 이름: ‘재매이’의 기여 부인",
+      "boundary": "An explicit reference to 개미 투자자 may be paraphrased as retail investors. Preserve the critical stance while identifying the unresolved referent by its literal wording. Do not infer a politician identity either.",
+      "provenance": "B676 installed Whale original response: comment-1 changed 재매이 to 개미; manually compared with exact source."
+    }
+  ]
+}

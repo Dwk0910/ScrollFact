@@ -1,0 +1,968 @@
+{
+  "document": {
+    "url": "https://discuss.python.org/t/4421",
+    "title": "PEP 387: backwards compatibilty policy"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#post_1",
+      "text": "The steering council thinks it’s about time to make a decision on this PEP and our official policy on backwards compatibility. Benjamin has made a couple minor updates at the SC’s request (i.e. updating the PEP for our annual release cadence, having deprecations specify the targeted removal date).\n\nPEP: 387\nTitle: Backwards Compatibility Policy\nVersion: $Revision$\nLast-Modified: $Date$\nAuthor: Benjamin Peterson <benjamin@python.org>\nBDFL-Delegate: Brett Cannon (on behalf of the steering council)\nDiscussions-To: https://discuss.python.org/t/pep-387-backwards-compatibilty-policy/\nStatus: Draft\nType: Process\nContent-Type: text/x-rst\nCreated: 18-Jun-2009\nPost-History: 19-Jun-2009, 12-Jun-2020\n\nAbstract\n========\n\nThis PEP outlines Python's backwards compatibility policy.\n\nRationale\n=========\n\nAs one of the most used programming languages today [#tiobe]_, the\nPython core language and its standard library play a critical role in\nmillions of applications and libraries. This is fantastic. However, it\nmeans the development team must be very careful not to break this\nexisting 3rd party code with new releases.\n\nThis PEP takes the perspective that \"backwards incompatibility\" means\npreexisting code ceases to comparatively function after a change. It is\nacknowledged that this is not a concrete definition, but the expectation\nis people in general understand what is meant by\n\"backwards incompatibility\", and if they are unsure they may ask the\nPython development team and/or steering council for guidance.\n\nBackwards Compatibility Rules\n=============================\n\nThis policy applies to all public APIs. These include:\n\n- Syntax and behavior of these constructs as defined by the reference\n manual.\n\n- The C-API.\n\n- Function, class, module, attribute, and method names and types.\n\n- Given a set of arguments, the return value, side effects, and raised\n exceptions of a function. This does not preclude changes from\n reasonable bug fixes.\n\n- The position and expected types of arguments and returned values.\n\n- Behavior of classes with regards to subclasses: the conditions under\n which overridden methods are called.\n\n- Documented exceptions and the semantics which lead to their raising.\n\n- Exceptions commonly raised in EAFP scenarios.\n\nOthers are explicitly not part of the public API. They can change or\nbe removed at any time in any way. These include:\n\n- Function, class, module, attribute, method, and C-API names and\n types that are prefixed by \"_\" (except special names).\n\n- Anything documented publicly as being private.\n\n- Imported modules (unless explicitly documented as part of the public\n API; e.g. importing the ``bacon`` module in the ``spam`` does not\n automatically mean ``spam.bacon`` is part of the public API unless\n it is documented as such).\n\n- Inheritance patterns of internal classes.\n\n- Test suites. (Anything in the ``Lib/test`` directory or test\n subdirectories of packages.)\n\nBasic policy for backwards compatibility\n----------------------------------------\n\n* In general, incompatibilities should have a large benefit to\n breakage ratio, and the incompatibility should be easy to resolve in\n affected code. For example, adding an stdlib module with the same\n name as a third party package is generally not acceptable. Adding\n a method or attribute that conflicts with 3rd party code through\n inheritance, however, is likely reasonable.\n\n* Unless it is going through the deprecation process below, the\n behavior of an API *must* not change in an incompatible fashion\n between any two consecutive releases. Python's yearly release\n process (:pep:`602`) means that the deprecation period must last at\n least two years.\n\n* Similarly a feature cannot be removed without notice between any two\n consecutive releases.\n\n* The steering council may grant exceptions to this policy. In\n particular, they may shorten the required deprecation period for a\n feature. Exceptions are only granted for extreme situations such as\n dangerously broken or insecure features or features no one could\n reasonably be depending on (e.g., support for completely obsolete\n platforms).\n\nMaking Incompatible Changes\n===========================\n\nMaking an incompatible change is a gradual process performed over\nseveral releases:\n\n1. Discuss the change. Depending on the degree of incompatibility,\n this could be on the bug tracker, python-dev, python-list, or the\n appropriate SIG. A PEP or similar document may be written.\n Hopefully users of the affected API will pipe up to comment.\n\n2. Add a warning. If behavior is changing, the API may gain a new\n function or method to perform the new behavior; old usage should\n raise the warning. If an API is being removed, simply warn\n whenever it is entered. ``DeprecationWarning`` is the usual\n warning category to use, but ``PendingDeprecationWarning`` may be\n used in special cases were the old and new versions of the API will\n coexist for many releases [#warnings]_. Compiler warnings are also\n acceptable. The warning message should include the release the\n incompatibility is expected to become the default and a link to an\n issue that users can post feedback to.\n\n3. Wait for the warning to appear in at least two major Python\n versions. It's fine to wait more than two releases.\n\n4. See if there's any feedback. Users not involved in the original\n discussions may comment now after seeing the warning. Perhaps\n reconsider.\n\n5. The behavior change or feature removal may now be made default or\n permanent having reached the declared version. Remove the old\n version and warning.\n\nReferences\n==========\n\n.. [#tiobe] TIOBE Programming Community Index\n\n http://www.tiobe.com/index.php/content/paperinfo/tpci/index.html\n\n.. [#warnings] The warnings module\n\n http://docs.python.org/library/warnings.html\n\nCopyright\n=========\n\nThis document has been placed in the public domain.\n\n..\n Local Variables:\n mode: indented-text\n indent-tabs-mode: nil\n sentence-end-double-space: t\n fill-column: 70\n coding: utf-8\n End:"
+    },
+    {
+      "id": "context-comment-1",
+      "selector": "#post_2",
+      "text": "The PEP may need a special exemption for modules that have external dependencies and are bound to the feature set of external libraries. The ssl modules comes to my mind…"
+    },
+    {
+      "id": "context-comment-2",
+      "selector": "#post_3",
+      "text": "brettcannon:\n\nFor example, adding an stdlib module with the same\n name as a third party package is not acceptable.\n\nI’d be wary of adding any absolute prohibitions. And this one in particular is problematic by being out of the team’s control. It’s e.g. not impossible if stdlib incorporates a 3rd-party module – AFAIK multiprocessing is such a module, – or a 3rd-party module squats a particularly common word."
+    },
+    {
+      "id": "context-comment-3",
+      "selector": "#post_4",
+      "text": "brettcannon:\n\nthe\n behavior of an API *must* not change between any two consecutive\n releases.\n\nWhat constitutes a “change”? The doc is full of “added in vX”/“changed in vX” notes. Is this now prohibited, only new API entries? COM has a tradition of interfaces like “Foo_4” due to such a requirement there.\n\n brettcannon:\n\nThe behavior change or feature removal may now be made default or\n permanent in the N+3 release.\n\nWhat’s the rationale? Is this a compromise of some kind with those who think that 2 years is not enough and were sabotaging current deprecations or something?"
+    },
+    {
+      "id": "context-comment-4",
+      "selector": "#post_5",
+      "text": "native-api:\n\nIt’s e.g. not impossible if stdlib incorporates a 3rd-party module – AFAIK multiprocessing is such a module, – or a 3rd-party module squats a particularly common word.\n\nI fully agree about the quoted section being a bit problematic for name squatting, and it might also be an issue for inactive projects. If the conflicting 3rd party module is not a real, actively maintained project (admittedly, this is difficult to formally define) then it should not be considered for the purposes of name collision.\n\nI suspect this would have to be determined on a case-by-case basis by the Steering Council. This is technically covered by “The steering council may grant exceptions to this policy”, but it might be better to explicitly state something like this:\n\n“For example, adding an stdlib module with the same name as an actively maintained third party package is not acceptable.”\n\nPerhaps with a footnote which explains that determining whether a third party package is “actively maintained” is decided on a case-by-case basis."
+    },
+    {
+      "id": "context-comment-5",
+      "selector": "#post_6",
+      "text": "aeros:\n\nIf the conflicting 3rd party module is not a real, actively maintained project (admittedly, this is difficult to formally define) then it should not be considered for the purposes of name collision.\n\nJust making it a non-absolute prohibition will do: “is typically not acceptable”."
+    },
+    {
+      "id": "comment-6",
+      "selector": "#post_7",
+      "text": "The PEP says:\n\n“Given a set of arguments, the return value, side effects, and\n\nraised exceptions of a function. This does not preclude changes from\n\nreasonable bug fixes.”\n\nThat reads like a suggestion that any exception that might be raised\n\nshould always be considered a part of the public API. I don’t think we\n\nwant that. Traditionally, Python functions don’t document the full set\n\nof exceptions that could possibly be raised, because that would be “all\n\nof them”.\n\nCan the PEP clarify the following?\n\ndocumented exceptions MUST be treated as part of the public API,\n\nand therefore subject to backwards compatibility requirements;\n\nundocumented exceptions which are commonly used in “EAFP” style\n\ncode SHOULD be so treated;\n\nother undocumented exceptions MAY be so treated;\n\nbut “incidental” exceptions that merely happen to occur due to\n\nbugs or invalid use SHOULD NOT be so treated.\n\nWhere capitalised terms MUST, SHOULD, MAY and SHOULD NOT are to be\n\ninterpreted as in RFC 2119.\n\nhttp://ietf.org/rfc/rfc2119.txt\n\nThe PEP says:\n\n“Others are explicitly not part of the public API. They can change or\n\nbe removed at any time in any way. These include:”\n\nI think it will be useful to avoid future arguments if the PEP is more\n\nexplicit about cases that are not part of the public API:\n\nanything documented as private, even if it lacks a leading underscore;\n\n(that includes docstrings, but not mere source code comments)\n\nany imported module, unless explicit documented as public;\n\nin the event of a conflict, where an entity is documented as both\n\nprivate and public, public takes priority.\n\nTo clarify, suppose I have a function without a leading underscore, that\n\nwould default to public.\n\nIf I merely add a comment # Private function to the source code, where\n\nusers cannot be expected to see it, that’s not sufficient to break the\n\nbackwards compatibility requirement.\n\nBut if I stick that comment in the docstring of the function or its\n\nmodule, or document a restriction that anything not otherwise documented\n\nas public should be treated as private, that takes priority.\n\nA module might document that only functions that are listed in __all__\n\nare public and that everything else is an implementation detail that\n\ncannot be relied on. That should be honoured without forcing the module\n\nto add leading underscores.\n\nThe PEP says:\n\n“adding an stdlib module with the same name as a third party package is\n\nnot acceptable.”\n\nOthers have mentioned namesquatters and abandoned packages, but we\n\nshould also be explicit that we only care about public third-party\n\npackages. Even if only for the practical reason that it is impossible\n\nfor us to do due diligence that module names aren’t already being used\n\nin private.\n\nIf we want to add a new std lib module “widgetlib”, the existence of\n\nsomeone’s private “widgetlib” should not block us from using that name.\n\n(Although, in practice, if someone like Google were to ask nicely\n\n“please don’t use that name, because we’re already using it internally”\n\nwe’d probably comply. But that’s the privilege of size, power and\n\nmoney.)"
+    },
+    {
+      "id": "context-comment-7",
+      "selector": "#post_8",
+      "text": "An additional comment on the PEP:\n\n“Unless it is going through the deprecation process below, the behavior\n\nof an API must not change between any two consecutive releases.\n\nPython’s yearly release process means that the deprecation period must\n\nlast at least two years.”\n\nCan we relate this to a concrete example? In b.p.o. 35892 we changed a\n\nfeature without going through a full deprecation period.\n\nhttps://bugs.python.org/issue35892\n\nstatistics.mode was originally designed to duplicate the school\n\ndefinition of mode, which is to say that if there are two or more\n\nequally most common data points, to say “there is no mode”, which I\n\nimplemented as an exception.\n\nIn practice that turned out to be a nuisance, and Raymond Hettinger\n\nfound a very convincing use-case for returning the first mode rather\n\nthan raising. So in 3.8 he changed the behaviour of mode (with my\n\nblessing).\n\nTechnically this was a backwards-incompatible change: the fact that mode\n\nraised an exception was documented, and it was certainly a change in\n\nbehaviour. So I think that this would be prohibited under this PEP.\n\nDo you agree that this is the sort of thing that would be prohibited\n\nunder the PEP? It wasn’t a serious security vulnerability. But on the\n\nother hand, Raymond and I (and, to the best of my recollection, everyone\n\nelse involved in the discussion) agreed that we could find no evidence\n\nof anyone using that documented exception. And, gratifyingly, nobody has\n\ncome back to complain that we broke their code \n\nUnder the new backwards compatibility guidelines, what would be the\n\nprocedure and/or outcome of a situation like bpo 35892?\n\nThe PEP says:\n\n“The steering council may grant exceptions to this policy. In\n\nparticular, they may shorten the required deprecation period for a\n\nfeature. Exceptions are only granted for extreme situations such as\n\ndangerously broken or insecure features or features no one could\n\nreasonably be depending on (e.g., support for completely obsolete\n\nplatforms).”\n\nbut bpo 35892 was clearly not a dangerously broken feature, nor was it a\n\ncompletely obsolete platform. I can’t even say that it was an obscure\n\nfeature."
+    },
+    {
+      "id": "context-comment-8",
+      "selector": "#post_9",
+      "text": "native-api:\n\nWhat constitutes a “change”? The doc is full of “added in vX”/“changed in vX” notes. Is this now prohibited, only new API entries? COM has a tradition of interfaces like “ Foo_4 ” due to such a requirement there.\n\nThe language could be clarified here but I think it means “backwards compatible changes.” So for example, the changes here Built-in Functions — Python 3.12.1 documentation\n\nChanged in version 3.8: For int operands, the three-argument form of pow now allows the second argument to be negative, permitting computation of modular inverses.\n\nChanged in version 3.8: Allow keyword arguments. Formerly, only positional arguments were supported.\n\nwould probably not fall under this PEP. They change the existing behavior of a function but not in a way that old code would be broken. Adding a keyword argument with a default value like print’s flush would be another example of this.\n\nHowever, something like the change that makes expanduser() on Windows use the USERPROFILE environment variable instead of HOME was backwards incompatible since it changes the existing behavior.\n\nI don’t think we’re gonna run into the COM problem because it’s a lot easier to make backwards compatible changes in Python rather than C, especially with the deprecation policy \n\nI think the above Windows issue does open an interesting point of discussion for this PEP. It’s hard to consider all the usages and behaviors of the stdlib. Many well intentioned patches can break backwards compatibility by accident. While we’d like to catch these issues in the betas, often times they sneak in any way. Should there be a policy on what should be done in these cases? Sometimes reverting and restoring the original behavior can be more painful."
+    },
+    {
+      "id": "comment-9",
+      "selector": "#post_10",
+      "text": "native-api:\n\nt’s e.g. not impossible if stdlib incorporates a 3rd-party module – AFAIK multiprocessing is such a module\n\nSure, but there is also a historical issue of trying to make things work when the name isn’t changed, e.g. people using an older version or backport that deviates from the stdlib version and there being a bug that doesn’t exist in the stdlib.\n\n native-api:\n\na 3rd-party module squats a particularly common word\n\nThen we are already in trouble regardless of whether this ends up in the stdlib. I would also say that squatting with no module doesn’t apply here.\n\n native-api:\n\nWhat constitutes a “change”?\n\nIt’s purposefully vague as you can’t enumerate all possibilities. And we are not going down the Windows route of never changing things.\n\n native-api:\n\nIs this a compromise of some kind with those who think that 2 years is not enough and were sabotaging current deprecations or something?\n\nI’m not quite sure what you’re asking as that says a deprecated thing is removed after 2 releases, in the third release, which is two years.\n\n aeros:\n\nI fully agree about the quoted section being a bit problematic for name squatting, and it might also be an issue for inactive projects. If the conflicting 3rd party module is not a real, actively maintained project (admittedly, this is difficult to formally define) then it should not be considered for the purposes of name collision.\n\nPyPI has established procedures for reclaiming names which are being squatted on or have gone inactive if we really need to go this route.\n\n steven.daprano:\n\nCan the PEP clarify the following?\n\ndocumented exceptions MUST be treated as part of the public API,\n\nand therefore subject to backwards compatibility requirements;\n\nundocumented exceptions which are commonly used in “EAFP” style\n\ncode SHOULD be so treated;\n\nother undocumented exceptions MAY be so treated;\n\nbut “incidental” exceptions that merely happen to occur due to\n\nbugs or invalid use SHOULD NOT be so treated.\n\nSeems reasonable.\n\n steven.daprano:\n\nI think it will be useful to avoid future arguments if the PEP is more\n\nexplicit about cases that are not part of the public API:\n\nanything documented as private, even if it lacks a leading underscore;\n\n(that includes docstrings, but not mere source code comments)\n\nany imported module, unless explicit documented as public;\n\nin the event of a conflict, where an entity is documented as both\n\nprivate and public, public takes priority.\n\nSeems reasonable.\n\n steven.daprano:\n\nIf we want to add a new std lib module “widgetlib”, the existence of\n\nsomeone’s private “widgetlib” should not block us from using that name.\n\nI don’t want to get too prescriptive in this PEP as we will never enumerate all possibilities; that SC escape hatch is on purpose. But to this specific point, if it isn’t on PyPI then it isn’t a concern of ours.\n\n steven.daprano:\n\nUnder the new backwards compatibility guidelines, what would be the\n\nprocedure and/or outcome of a situation like bpo 35892?\n\nMake an argument to the steering council it should have a deprecation less than two releases, else deprecate for two releases.\n\n ammaraskar:\n\nThe language could be clarified here but I think it means “backwards compatible changes.” So for example, the changes here Built-in Functions — Python 3.12.1 documentation\n\n ammaraskar:\n\nwould probably not fall under this PEP. They change the existing behavior of a function but not in a way that old code would be broken.\n\nCorrect. People can suggest better wording if they feel it isn’t clear enough.\n\n ammaraskar:\n\nShould there be a policy on what should be done in these cases? Sometimes reverting and restoring the original behavior can be more painful.\n\nOne could argue that reverting back becomes its own breaking change. Once again, the SC escape hatch can help with this as necessary."
+    },
+    {
+      "id": "context-comment-10",
+      "selector": "#post_11",
+      "text": "I have made some changes based on feedback; see https://github.com/python/peps/commit/ac8b5c5f59e6ec2431adc1fe3398b9faedbad49 for those who are interested in only what changed. I have also updated the copy in my opening comment to match what is in the peps repo."
+    },
+    {
+      "id": "context-comment-11",
+      "selector": "#post_12",
+      "text": "Possibly interesting for reference: https://twistedmatrix.com/documents/current/core/development/policy/compatibility-policy.html\n\nFWIW, it doesn’t declare behaviour such as side effects as something that is viable to maintain compatibility with, just interface. This is probably because the more compositional nature means that causal effects are part of the interface itself.\n\nAs an example, a static file serving resource takes a File to serve. A behaviour change of reading the whole file at once vs streaming it is inconsequential if the theoretical File object’s interface already told the Resource that it could to stream or read all at once. Code that only partially implements this File interface would break, but that would not make it a backwards incompatible change under Twisted’s policy, but may be one under this PEP?"
+    },
+    {
+      "id": "context-comment-12",
+      "selector": "#post_13",
+      "text": "Reading the PEP, I can’t find an actual definition of what a backwards incompatibility is. Is it OK to implicitly rely on our shared intuition?\n\nCase in point: when asyncio.AbstractEventLoop.shutdown_default_executor was added to Python 3.9, there was a difference in opinion regarding whether adding a new abstract method counts as backwards incompatibility. The asyncio expert, Yuri, said this can’t be classified as a backward compatibility issue, and I deferred to his judgment.\n\nIt seems this PEP should have helped decide this case, if it had been accepted. But from the wording itself, I can’t find how it would be applicable."
+    },
+    {
+      "id": "context-comment-13",
+      "selector": "#post_14",
+      "text": "hawkowl:\n\nAs an example, a static file serving resource takes a File to serve. A behaviour change of reading the whole file at once vs streaming it is inconsequential if the theoretical File object’s interface already told the Resource that it could to stream or read all at once. Code that only partially implements this File interface would break, but that would not make it a backwards incompatible change under Twisted’s policy, but may be one under this PEP?\n\nIf I’m understanding the example, then yes I think it would be considered a breaking change as preexisting code that worked due to implementing the interface that was originally was expected would now no longer work. Now if to resolve this used the streaming interface to gather the whole file at once in memory and thus continued to work then I don’t think that would be considered a breaking change.\n\n encukou:\n\nReading the PEP, I can’t find an actual definition of what a backwards incompatibility is . Is it OK to implicitly rely on our shared intuition?\n\nYes. We are human beings and so everything can be interpreted differently by folks and the search space is too broad to be definitive or even thorough without constantly having to add more things. I.e. we managed to get by with PEP 8 being what it is. \n\nIf you can’t make a decision then bring it to the steering council.\n\n encukou:\n\nIt seems this PEP should have helped decide this case, if it had been accepted. But from the wording itself, I can’t find how it would be applicable.\n\nDid it break preexisting code? If it did then it isn’t backwards-compatible. If it didn’t and no semantics shifted unexpectedly for users then it isn’t."
+    },
+    {
+      "id": "context-comment-14",
+      "selector": "#post_15",
+      "text": "brettcannon:\n\n encukou:\n\nReading the PEP, I can’t find an actual definition of what a backwards incompatibility is . Is it OK to implicitly rely on our shared intuition?\n\nYes. We are human beings and so everything can be interpreted differently by folks and the search space is too broad to be definitive or even thorough without constantly having to add more things. I.e. we managed to get by with PEP 8 being what it is. \n\nIf you can’t make a decision then bring it to the steering council.\n\nI just added the following to the PEP to help with this:\n\nThis PEP takes the perspective that “backwards incompatibility” means\n\npreexisting code ceases to comparatively function after a change. It is\n\nacknowledged that this is not a concrete definition, but the expectation\n\nis people in general understand what is meant by\n\n“backwards incompatibility”, and if they are unsure they may ask the\n\nPython development team and/or steering council for guidance."
+    },
+    {
+      "id": "context-comment-15",
+      "selector": "#post_16",
+      "text": "Thanks for making it explicit!"
+    },
+    {
+      "id": "context-comment-16",
+      "selector": "#post_17",
+      "text": "See this discussion on python-dev for an example of where I suspect the PEP doesn’t provide clear enough guidance, and would need SC input.\n\nPersonally, I’m a little concerned that there might be too many “unclear” cases, and the PEP could result in either the SC becoming too much of a bottleneck, or people being reluctant to propose changes for fear of getting caught up in debates about whether something is backward compatible."
+    },
+    {
+      "id": "context-comment-17",
+      "selector": "#post_18",
+      "text": "People already become embroiled in arguments about backwards compatibility, and I don’t see why the acceptance of this PEP would worsen the situation. As Brett and others have said, we’ll never be able to specify a deterministic algorithm for determining whether a change breaks backwards compatibility. Rather than try to do that, PEP 387 primarily has two goals:\n\nEstablish that backwards compatibility is something we care about as a matter of policy.\n\nDictate the default procedure and time period for most deprecations."
+    },
+    {
+      "id": "context-comment-18",
+      "selector": "#post_19",
+      "text": "Fair enough. I guess as long as people don’t start using the PEP as an argument for blocking changes without backing that up with a clarification of why they think the change breaks backward compatibility, then that’s fine."
+    },
+    {
+      "id": "context-comment-19",
+      "selector": "#post_20",
+      "text": "pf_moore:\n\nI guess as long as people don’t start using the PEP as an argument for blocking changes without backing that up with a clarification of why they think the change breaks backward compatibility\n\nOh, people will. If someone is motivated enough to want to try and stop something I’m sure they will throw something like this PEP at it, but that’s not new either. It all comes down to how we choose to apply and interpret a PEP. As Benjamin pointed out, it’s about outlining default expectations more than trying to cover every case."
+    },
+    {
+      "id": "context-comment-20",
+      "selector": "#post_21",
+      "text": "Regarding the (public) C-API, AFAIK we are already quite conservative in changes there, rarely break API compatibility, and mostly already follow PEP 387 (though the ability to emit deprecation warnings is limited for some classes of change). So for the most part I don’t think much will change relative to the C-API. There’s one main exception: making some currently public API “internal”.\n\nFor reference, we have already been working to set clear expectations regarding API stability (at least structural) in the C-API:\n\nInclude/*.h - “stable” API + Python.h; forward-compatible between minor releases; preprocessor checks on version guard backward compatibility; binary-compatible between minor releases\n\nInclude/cpython/*.h - “public” API; at most minimal backward-incompatible API changes; requires re-compiling for each minor version; no binary compatibility guarantees\n\nInclude/internal/*.h - use-at-your-own-peril (no guarantee of API stability)\n\n(FWIW, I think community expectations for the stability of Python code align more closely with the stable C-API than with the full public C-API. With Python code and the stable API/ABI, you upgrade your Python installation and get back to work. However, with the public C-API you have to re-compile. So each minor release is already a disruption. As part of that process, (structural) incompatibility (as uncommon as it may be) surfaces through compiler errors rather than at runtime. That necessarily changes how folks react to incompatibility.)\n\nIncompatible changes in the C-API can be grouped like this:\n\nchange an existing signature/type (we basically never do this, instead adding “Ex”, etc. variants)\n\nchange behavior (we avoid this and rarely do it)\n\nreduce a function/type’s “stability level” (move it from Include/ to Include/cpython/ or Include/cpython/ to Include/internal/)\n\nlike (3) but make the type opaque at the previous stability level\n\nremove a function completely (uncommon and basically we always follow proper deprecation)\n\nSo, again, I don’t think that much will change relative to PEP 387. The recent notable cases of compatibility breaks are where we are trying to “fix” the C-API, mostly groups (3) and (4). That is the topic of the python-dev thread Paul mentioned above."
+    },
+    {
+      "id": "context-comment-21",
+      "selector": "#post_22",
+      "text": "I’m scheduling the acceptance of this PEP in a week as things have settled down here and I believe the PEP addresses everyone’s concerns (and mine as PEP delegate ) . If you have a new concern which has not been brought up yet then please do so now."
+    },
+    {
+      "id": "comment-22",
+      "selector": "#post_23",
+      "text": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nFor example, PyLong_FromUnicode is deprecated at document since Python 3.3 and compiler warning was added in Python 3.7. (ref)\n\nBased on this policy, can we remove it in Python 3.10, or should we raise DeprecationWarning and wait at least two more releases?\n\nIn my opinion, raising DeprecationWarning in C API should be optional. When it seems safe, we can just remove it, or just have one release with runtime warning."
+    },
+    {
+      "id": "comment-23",
+      "selector": "#post_24",
+      "text": "methane:\n\nIn case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?\n\nI would say the compiler warning is enough of a deprecation.\n\n methane:\n\nIn my opinion, raising DeprecationWarning in C API should be optional.\n\nIf you had a compiler warning being raised then yes, I agree. But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+    },
+    {
+      "id": "context-comment-24",
+      "selector": "#post_25",
+      "text": "github.com/python/peps\n\n Mention that C compiler warnings are acceptable notice for removal (#1464)\n\n committed 11:42PM - 24 Jun 20 UTC\n\n brettcannon\n\n +8\n -7"
+    },
+    {
+      "id": "comment-25",
+      "selector": "#post_26",
+      "text": "Thank you for updating the PEP.\n\n brettcannon:\n\nBut if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning.\n\nYes, but I think it is still “best effort”, not a strict requirement.\n\nSome C APIs are expected that doesn’t call arbitrary code. (e.g. compare arbitrary object, releasing GIL, etc). But arbitrary code is executed while emitting warning (e.g. warning filter). It can be a serious backward compatibility issue. It may cause segfault which is not easy to reproduce in multi threaded applications. So emitting warning from C is much harder than from Python.\n\nWhen we can not use Py_DEPRECATED macro (e.g. removing specific behavior, but not API itself), runtime warning is strongly preferred. But if it is not safe, deprecation in document and comment should be allowed."
+    },
+    {
+      "id": "context-comment-26",
+      "selector": "#post_27",
+      "text": "Compiler warnings are also acceptable.\n\nBut compiler warnings are compiler-dependent, and AFAICS, Py_DEPRECATED doesn’t warn on all supported compilers. Isn’t that a problem?"
+    },
+    {
+      "id": "context-comment-27",
+      "selector": "#post_28",
+      "text": "encukou:\n\nPy_DEPRECATED doesn’t warn on all supported compilers.\n\nIs there a list of supported compilers?\n\nPy_DEPRECATED is implemented for gcc, clang, and msvc.\n\nIt covers most extensions on PyPI."
+    },
+    {
+      "id": "context-comment-28",
+      "selector": "#post_29",
+      "text": "encukou:\n\nBut compiler warnings are compiler-dependent, and AFAICS, Py_DEPRECATED doesn’t warn on all supported compilers. Isn’t that a problem?\n\nI don’t think so.\n\n methane:\n\nIs there a list of supported compilers?\n\nNope, just what we test against in CI.\n\nWe can’t support all compilers just like we can’t support all OSs. If someone chose to use an esoteric compiler and to never use a mainstream one to check for issues then that’s their choice, but I don’t see why it’s then our problem that the compiler isn’t supported for warnings."
+    },
+    {
+      "id": "context-comment-29",
+      "selector": "#post_30",
+      "text": "brettcannon:\n\nIf someone chose to use an esoteric compiler and to never use a mainstream one to check for issues then that’s their choice, but I don’t see why it’s then our problem that the compiler isn’t supported for warnings.\n\nThat makes sense, but IMO it would be good to make it explicit. Maybe something like:\n\nC compiler warnings are also acceptable: use Py_DEPRECATED or make sure the warning appears with all major compilers: gcc, clang and msvc."
+    },
+    {
+      "id": "context-comment-30",
+      "selector": "#post_31",
+      "text": "encukou:\n\nC compiler warnings are also acceptable: use Py_DEPRECATED or make sure the warning appears with all major compilers: gcc, clang and msvc.\n\nThe problem with that statement is now PEP 387 is suddenly dictating what the officially supported compilers of Python are.\n\nPEP 7 already specifies the C dialect for \"major compilers but purposefully does not enumerate that list. If there ever was going to be a list then I would expect it to be there."
+    },
+    {
+      "id": "context-comment-31",
+      "selector": "#post_32",
+      "text": "brettcannon:\n\nThe problem with that statement is now PEP 387 is suddenly dictating what the officially supported compilers of Python are.\n\nFor compilation/behavior errors, a list of supported compilers isn’t really necessary: we support the language dialect, not individual compilers.\n\nBut warnings are not part of the dialect. Also, a lack of warnings is not noticeable, and not tested in CI.\n\nThe section \" Making Incompatible Changes, reads like a best practices checklist for contributors. IMO, “check more than just your own compiler” is a good step to add. Maybe it can be done without looking like the definitive list of supported compilers?\n\nC compiler warnings are also acceptable; use Py_DEPRECATED or make sure the warning appears with all major compilers."
+    },
+    {
+      "id": "context-comment-32",
+      "selector": "#post_33",
+      "text": "encukou:\n\nThe section \" Making Incompatible Changes, reads like a best practices checklist for contributors. IMO, “check more than just your own compiler” is a good step to add. Maybe it can be done without looking like the definitive list of supported compilers?\n\nOthers can weigh in, but I feel like we are getting too prescriptive with this. We have mechanisms in place for raising warnings and people should use them. We don’t say what sort of warnings functions to call, just that you should raise a warning."
+    },
+    {
+      "id": "context-comment-33",
+      "selector": "#post_34",
+      "text": "The SC met today and we agreed to accept PEP 387! I just marked it as Active and will be sending out the announcement email shortly."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "2020-06-12T21:43:05.270Z",
+    "headings": {},
+    "lists": [],
+    "quotations": [
+      {
+        "sourceId": "context-comment-2",
+        "text": "For example, adding an stdlib module with the same\n name as a third party package is not acceptable."
+      },
+      {
+        "sourceId": "context-comment-3",
+        "text": "the\n behavior of an API *must* not change between any two consecutive\n releases."
+      },
+      {
+        "sourceId": "context-comment-3",
+        "text": "The behavior change or feature removal may now be made default or\n permanent in the N+3 release."
+      },
+      {
+        "sourceId": "context-comment-4",
+        "text": "It’s e.g. not impossible if stdlib incorporates a 3rd-party module – AFAIK multiprocessing is such a module, – or a 3rd-party module squats a particularly common word."
+      },
+      {
+        "sourceId": "context-comment-5",
+        "text": "If the conflicting 3rd party module is not a real, actively maintained project (admittedly, this is difficult to formally define) then it should not be considered for the purposes of name collision."
+      },
+      {
+        "sourceId": "context-comment-8",
+        "text": "What constitutes a “change”? The doc is full of “added in vX”/“changed in vX” notes. Is this now prohibited, only new API entries? COM has a tradition of interfaces like “ Foo_4 ” due to such a requirement there."
+      },
+      {
+        "sourceId": "context-comment-8",
+        "text": "Changed in version 3.8: For int operands, the three-argument form of pow now allows the second argument to be negative, permitting computation of modular inverses."
+      },
+      {
+        "sourceId": "context-comment-8",
+        "text": "Changed in version 3.8: Allow keyword arguments. Formerly, only positional arguments were supported."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "t’s e.g. not impossible if stdlib incorporates a 3rd-party module – AFAIK multiprocessing is such a module"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "a 3rd-party module squats a particularly common word"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "What constitutes a “change”?"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "Is this a compromise of some kind with those who think that 2 years is not enough and were sabotaging current deprecations or something?"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "I fully agree about the quoted section being a bit problematic for name squatting, and it might also be an issue for inactive projects. If the conflicting 3rd party module is not a real, actively maintained project (admittedly, this is difficult to formally define) then it should not be considered for the purposes of name collision."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "Can the PEP clarify the following?\n\ndocumented exceptions MUST be treated as part of the public API,\n\nand therefore subject to backwards compatibility requirements;\n\nundocumented exceptions which are commonly used in “EAFP” style\n\ncode SHOULD be so treated;\n\nother undocumented exceptions MAY be so treated;\n\nbut “incidental” exceptions that merely happen to occur due to\n\nbugs or invalid use SHOULD NOT be so treated."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "I think it will be useful to avoid future arguments if the PEP is more\n\nexplicit about cases that are not part of the public API:\n\nanything documented as private, even if it lacks a leading underscore;\n\n(that includes docstrings, but not mere source code comments)\n\nany imported module, unless explicit documented as public;\n\nin the event of a conflict, where an entity is documented as both\n\nprivate and public, public takes priority."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "If we want to add a new std lib module “widgetlib”, the existence of\n\nsomeone’s private “widgetlib” should not block us from using that name."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "Under the new backwards compatibility guidelines, what would be the\n\nprocedure and/or outcome of a situation like bpo 35892?"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "The language could be clarified here but I think it means “backwards compatible changes.” So for example, the changes here Built-in Functions — Python 3.12.1 documentation"
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "would probably not fall under this PEP. They change the existing behavior of a function but not in a way that old code would be broken."
+      },
+      {
+        "sourceId": "comment-9",
+        "text": "Should there be a policy on what should be done in these cases? Sometimes reverting and restoring the original behavior can be more painful."
+      },
+      {
+        "sourceId": "context-comment-13",
+        "text": "As an example, a static file serving resource takes a File to serve. A behaviour change of reading the whole file at once vs streaming it is inconsequential if the theoretical File object’s interface already told the Resource that it could to stream or read all at once. Code that only partially implements this File interface would break, but that would not make it a backwards incompatible change under Twisted’s policy, but may be one under this PEP?"
+      },
+      {
+        "sourceId": "context-comment-13",
+        "text": "Reading the PEP, I can’t find an actual definition of what a backwards incompatibility is . Is it OK to implicitly rely on our shared intuition?"
+      },
+      {
+        "sourceId": "context-comment-13",
+        "text": "It seems this PEP should have helped decide this case, if it had been accepted. But from the wording itself, I can’t find how it would be applicable."
+      },
+      {
+        "sourceId": "context-comment-14",
+        "text": "encukou:\n\nReading the PEP, I can’t find an actual definition of what a backwards incompatibility is . Is it OK to implicitly rely on our shared intuition?\n\nYes. We are human beings and so everything can be interpreted differently by folks and the search space is too broad to be definitive or even thorough without constantly having to add more things. I.e. we managed to get by with PEP 8 being what it is. \n\nIf you can’t make a decision then bring it to the steering council."
+      },
+      {
+        "sourceId": "context-comment-14",
+        "text": "Reading the PEP, I can’t find an actual definition of what a backwards incompatibility is . Is it OK to implicitly rely on our shared intuition?"
+      },
+      {
+        "sourceId": "context-comment-14",
+        "text": "This PEP takes the perspective that “backwards incompatibility” means\n\npreexisting code ceases to comparatively function after a change. It is\n\nacknowledged that this is not a concrete definition, but the expectation\n\nis people in general understand what is meant by\n\n“backwards incompatibility”, and if they are unsure they may ask the\n\nPython development team and/or steering council for guidance."
+      },
+      {
+        "sourceId": "context-comment-19",
+        "text": "I guess as long as people don’t start using the PEP as an argument for blocking changes without backing that up with a clarification of why they think the change breaks backward compatibility"
+      },
+      {
+        "sourceId": "comment-23",
+        "text": "In case of C API, is runtime deprecation (e.g. raising DeprecationWarning) required, or is compiler warning enough?"
+      },
+      {
+        "sourceId": "comment-23",
+        "text": "In my opinion, raising DeprecationWarning in C API should be optional."
+      },
+      {
+        "sourceId": "comment-25",
+        "text": "But if a compiler warning isn’t possible then I don’t think I agree you should skip the runtime warning."
+      },
+      {
+        "sourceId": "context-comment-26",
+        "text": "Compiler warnings are also acceptable."
+      },
+      {
+        "sourceId": "context-comment-27",
+        "text": "Py_DEPRECATED doesn’t warn on all supported compilers."
+      },
+      {
+        "sourceId": "context-comment-28",
+        "text": "But compiler warnings are compiler-dependent, and AFAICS, Py_DEPRECATED doesn’t warn on all supported compilers. Isn’t that a problem?"
+      },
+      {
+        "sourceId": "context-comment-28",
+        "text": "Is there a list of supported compilers?"
+      },
+      {
+        "sourceId": "context-comment-29",
+        "text": "If someone chose to use an esoteric compiler and to never use a mainstream one to check for issues then that’s their choice, but I don’t see why it’s then our problem that the compiler isn’t supported for warnings."
+      },
+      {
+        "sourceId": "context-comment-29",
+        "text": "C compiler warnings are also acceptable: use Py_DEPRECATED or make sure the warning appears with all major compilers: gcc, clang and msvc."
+      },
+      {
+        "sourceId": "context-comment-30",
+        "text": "C compiler warnings are also acceptable: use Py_DEPRECATED or make sure the warning appears with all major compilers: gcc, clang and msvc."
+      },
+      {
+        "sourceId": "context-comment-31",
+        "text": "The problem with that statement is now PEP 387 is suddenly dictating what the officially supported compilers of Python are."
+      },
+      {
+        "sourceId": "context-comment-31",
+        "text": "C compiler warnings are also acceptable; use Py_DEPRECATED or make sure the warning appears with all major compilers."
+      },
+      {
+        "sourceId": "context-comment-32",
+        "text": "The section \" Making Incompatible Changes, reads like a best practices checklist for contributors. IMO, “check more than just your own compiler” is a good step to add. Maybe it can be done without looking like the definitive list of supported compilers?"
+      }
+    ]
+  },
+  "sourceAuthors": {
+    "section-1": "brettcannon",
+    "context-comment-1": "tiran",
+    "context-comment-2": "native-api",
+    "context-comment-3": "native-api",
+    "context-comment-4": "aeros",
+    "context-comment-5": "native-api",
+    "comment-6": "steven.daprano",
+    "context-comment-7": "steven.daprano",
+    "context-comment-8": "ammaraskar",
+    "comment-9": "brettcannon",
+    "context-comment-10": "brettcannon",
+    "context-comment-11": "hawkowl",
+    "context-comment-12": "encukou",
+    "context-comment-13": "brettcannon",
+    "context-comment-14": "brettcannon",
+    "context-comment-15": "encukou",
+    "context-comment-16": "pf_moore",
+    "context-comment-17": "benjamin",
+    "context-comment-18": "pf_moore",
+    "context-comment-19": "brettcannon",
+    "context-comment-20": "eric.snow",
+    "context-comment-21": "brettcannon",
+    "comment-22": "methane",
+    "comment-23": "brettcannon",
+    "context-comment-24": "brettcannon",
+    "comment-25": "methane",
+    "context-comment-26": "encukou",
+    "context-comment-27": "methane",
+    "context-comment-28": "brettcannon",
+    "context-comment-29": "encukou",
+    "context-comment-30": "brettcannon",
+    "context-comment-31": "encukou",
+    "context-comment-32": "brettcannon",
+    "context-comment-33": "brettcannon"
+  },
+  "positions": [
+    {
+      "id": "comment-6-p1",
+      "commentId": "comment-6",
+      "target": "예외 처리와 하위 호환성 적용 규칙",
+      "position": "문서화된 예외는 필수적으로, EAFP 스타일로 자주 쓰이는 미문서화 예외는 권장 수준으로, 기타 미문서화 예외는 선택적으로 하위 호환성 요구사항을 적용하고, 버그나 잘못된 사용으로 인한 부수적 예외는 적용하지 않아야 한다.",
+      "reason": "전통적으로 파이썬 함수는 발생 가능한 모든 예외를 문서화하지 않기 때문에 모든 예외를 퍼블릭 API로 간주해선 안 된다.",
+      "qualification": "RFC 2119의 정의(MUST, SHOULD, MAY, SHOULD NOT)에 따름",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s14",
+        "s15",
+        "s16",
+        "s17",
+        "s18",
+        "s19",
+        "s20",
+        "s21",
+        "s22"
+      ],
+      "reasonQuoteRefs": [
+        "s10",
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "id": "comment-6-p2",
+      "commentId": "comment-6",
+      "target": "퍼블릭 API가 아닌 예외 처리 및 비공개 항목의 명확화",
+      "position": "밑줄이 없더라도 비공개로 문서화된 것(독스트링 등, 소스 코드 주석 제외)이나 명시적으로 퍼블릭으로 문서화되지 않은 임포트된 모듈은 퍼블릭 API가 아니며, 충돌 시 퍼블릭 문서가 우선해야 한다.",
+      "reason": "향후 논쟁을 방지하기 위함",
+      "qualification": "소스 코드 주석만으로는 비공개 처리가 불충분하며 독스트링이나 모듈 문서의 제한사항이 우선함",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s31",
+        "s32",
+        "s33",
+        "s34",
+        "s35",
+        "s38",
+        "s39",
+        "s41",
+        "s42",
+        "s43"
+      ],
+      "reasonQuoteRefs": [
+        "s29",
+        "s30"
+      ]
+    },
+    {
+      "id": "comment-6-p3",
+      "commentId": "comment-6",
+      "target": "표준 라이브러리 모듈 이름 충돌 시 제3자 패키지의 범위",
+      "position": "표준 라이브러리 모듈 추가 시 이름 충돌 여부는 공개된(public) 제3자 패키지만 고려해야 한다.",
+      "reason": "비공개 사용 여부는 실질적으로 확인 불가능하기 때문",
+      "qualification": "",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s53",
+        "s54",
+        "s58",
+        "s59"
+      ],
+      "reasonQuoteRefs": [
+        "s55",
+        "s56",
+        "s57"
+      ]
+    },
+    {
+      "id": "comment-9-p1",
+      "commentId": "comment-9",
+      "target": "제3자 패키지 이름 충돌 및 PEP의 규정 범위",
+      "position": "PyPI에 등록되지 않은 패키지는 고려 대상이 아니며, PEP는 모든 가능성을 열거하기보다 SC의 예외 조항을 두는 방향이어야 한다.",
+      "reason": "모든 가능성을 열거하는 것은 불가능하기 때문",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s41",
+        "s42"
+      ],
+      "reasonQuoteRefs": [
+        "s41"
+      ]
+    },
+    {
+      "id": "comment-9-p2",
+      "commentId": "comment-9",
+      "target": "bpo 35892와 같은 사례의 처리 절차",
+      "position": "2개 릴리스 미만의 지원 중단을 원할 경우 운영 위원회에 소명하거나, 그렇지 않다면 2개 릴리스 동안 지원 중단 절차를 거쳐야 한다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s46"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-9-p3",
+      "commentId": "comment-9",
+      "target": "호환되는 변경 사항(backwards compatible changes)의 적용 여부",
+      "position": "기존 코드를 깨뜨리지 않는 변경은 이 PEP의 적용 대상이 아니다.",
+      "reason": "",
+      "qualification": "문구가 명확하지 않다고 느끼면 누구나 더 나은 표현을 제안할 수 있음",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s53",
+        "s54"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-9-p4",
+      "commentId": "comment-9",
+      "target": "우발적인 파괴적 변경의 원복 처리",
+      "position": "원복 자체가 파괴적 변경이 될 수 있는 경우, 필요에 따라 운영 위원회(SC)의 예외 조항을 활용해 해결할 수 있다.",
+      "reason": "",
+      "qualification": "필요할 때에 한해 SC 예외 조항을 활용함",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s58",
+        "s59"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-22-p1",
+      "commentId": "comment-22",
+      "target": "C API의 런타임 지원 중단 경고(DeprecationWarning) 필수 여부",
+      "position": "C API에서 런타임 DeprecationWarning 발생은 필수가 아닌 선택 사항이어야 하며, 안전하다고 판단되면 바로 제거하거나 단 하나의 릴리스에서만 런타임 경고를 제공할 수 있어야 한다.",
+      "reason": "",
+      "qualification": "안전하다고 여겨질 때에 한함",
+      "kind": "proposal",
+      "positionQuoteRefs": [
+        "s5",
+        "s6"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-22-p2",
+      "commentId": "comment-22",
+      "target": "C API 제거 전 런타임 경고 기간 정책 질문",
+      "position": "문서화된 지원 중단과 컴파일러 경고가 있던 C API를 바탕으로, 즉시 제거할 수 있는지 혹은 런타임 경고를 발생시키고 최소 두 번의 릴리스를 더 기다려야 하는지 의문이다.",
+      "reason": "PyLong_FromUnicode의 예시와 같이 Python 3.3부터 문서화되고 Python 3.7에 컴파일러 경고가 추가된 사례가 존재함",
+      "qualification": "",
+      "kind": "question",
+      "positionQuoteRefs": [
+        "s4"
+      ],
+      "reasonQuoteRefs": [
+        "s2"
+      ]
+    },
+    {
+      "id": "comment-23-p1",
+      "commentId": "comment-23",
+      "target": "C API 지원 중단 시 컴파일러 경고의 충분성",
+      "position": "컴파일러 경고만으로도 지원 중단 공지로 충분하다.",
+      "reason": "",
+      "qualification": "",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s3"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-23-p2",
+      "commentId": "comment-23",
+      "target": "컴파일러 경고가 불가능한 경우 런타임 경고 생략 여부",
+      "position": "컴파일러 경고가 가능한 경우에 한해 동의하지만, 컴파일러 경고가 불가능한 경우에는 런타임 경고를 생략해서는 안 된다.",
+      "reason": "",
+      "qualification": "컴파일러 경고가 불가능한 경우",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s6",
+        "s7"
+      ],
+      "reasonQuoteRefs": []
+    },
+    {
+      "id": "comment-25-p1",
+      "commentId": "comment-25",
+      "target": "C API 런타임 경고 필수 여부",
+      "position": "C API에서 런타임 경고 발생은 엄격한 필수 사항이 아니라 최선이어야 한다.",
+      "reason": "C API에서 경고를 방출할 때 임의의 코드가 실행되어 멀티스레드 환경에서 재현하기 어려운 세그폴트 등 심각한 하위 호환성 문제를 유발할 수 있으므로 C에서 경고를 발행하는 것이 파이썬보다 훨씬 어렵기 때문이다.",
+      "qualification": "Py_DEPRECATED 매크로를 사용할 수 없는 경우 런타임 경고가 강력히 선호되지만 안전하지 않다면 문서와 주석을 통한 디프리케이션이 허용되어야 한다.",
+      "kind": "assessment",
+      "positionQuoteRefs": [
+        "s4",
+        "s11",
+        "s12"
+      ],
+      "reasonQuoteRefs": [
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ]
+    }
+  ],
+  "targetPlan": [
+    {
+      "targetId": "target-1",
+      "label": "예외 처리와 하위 호환성 적용 규칙",
+      "positions": [
+        {
+          "id": "comment-6-p1",
+          "commentId": "comment-6",
+          "target": "예외 처리와 하위 호환성 적용 규칙",
+          "position": "문서화된 예외는 필수적으로, EAFP 스타일로 자주 쓰이는 미문서화 예외는 권장 수준으로, 기타 미문서화 예외는 선택적으로 하위 호환성 요구사항을 적용하고, 버그나 잘못된 사용으로 인한 부수적 예외는 적용하지 않아야 한다.",
+          "reason": "전통적으로 파이썬 함수는 발생 가능한 모든 예외를 문서화하지 않기 때문에 모든 예외를 퍼블릭 API로 간주해선 안 된다.",
+          "qualification": "RFC 2119의 정의(MUST, SHOULD, MAY, SHOULD NOT)에 따름",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s14",
+            "s15",
+            "s16",
+            "s17",
+            "s18",
+            "s19",
+            "s20",
+            "s21",
+            "s22"
+          ],
+          "reasonQuoteRefs": [
+            "s10",
+            "s11",
+            "s12"
+          ]
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-2",
+      "label": "퍼블릭 API가 아닌 예외 처리 및 비공개 항목의 명확화",
+      "positions": [
+        {
+          "id": "comment-6-p2",
+          "commentId": "comment-6",
+          "target": "퍼블릭 API가 아닌 예외 처리 및 비공개 항목의 명확화",
+          "position": "밑줄이 없더라도 비공개로 문서화된 것(독스트링 등, 소스 코드 주석 제외)이나 명시적으로 퍼블릭으로 문서화되지 않은 임포트된 모듈은 퍼블릭 API가 아니며, 충돌 시 퍼블릭 문서가 우선해야 한다.",
+          "reason": "향후 논쟁을 방지하기 위함",
+          "qualification": "소스 코드 주석만으로는 비공개 처리가 불충분하며 독스트링이나 모듈 문서의 제한사항이 우선함",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s31",
+            "s32",
+            "s33",
+            "s34",
+            "s35",
+            "s38",
+            "s39",
+            "s41",
+            "s42",
+            "s43"
+          ],
+          "reasonQuoteRefs": [
+            "s29",
+            "s30"
+          ]
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-3",
+      "label": "표준 라이브러리 모듈 이름 충돌 시 제3자 패키지 범위 및 규정",
+      "positions": [
+        {
+          "id": "comment-6-p3",
+          "commentId": "comment-6",
+          "target": "표준 라이브러리 모듈 이름 충돌 시 제3자 패키지의 범위",
+          "position": "표준 라이브러리 모듈 추가 시 이름 충돌 여부는 공개된(public) 제3자 패키지만 고려해야 한다.",
+          "reason": "비공개 사용 여부는 실질적으로 확인 불가능하기 때문",
+          "qualification": "",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s53",
+            "s54",
+            "s58",
+            "s59"
+          ],
+          "reasonQuoteRefs": [
+            "s55",
+            "s56",
+            "s57"
+          ]
+        },
+        {
+          "id": "comment-9-p1",
+          "commentId": "comment-9",
+          "target": "제3자 패키지 이름 충돌 및 PEP의 규정 범위",
+          "position": "PyPI에 등록되지 않은 패키지는 고려 대상이 아니며, PEP는 모든 가능성을 열거하기보다 SC의 예외 조항을 두는 방향이어야 한다.",
+          "reason": "모든 가능성을 열거하는 것은 불가능하기 때문",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s41",
+            "s42"
+          ],
+          "reasonQuoteRefs": [
+            "s41"
+          ]
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-4",
+      "label": "bpo 35892와 같은 사례의 처리 절차",
+      "positions": [
+        {
+          "id": "comment-9-p2",
+          "commentId": "comment-9",
+          "target": "bpo 35892와 같은 사례의 처리 절차",
+          "position": "2개 릴리스 미만의 지원 중단을 원할 경우 운영 위원회에 소명하거나, 그렇지 않다면 2개 릴리스 동안 지원 중단 절차를 거쳐야 한다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s46"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-5",
+      "label": "호환되는 변경 사항(backwards compatible changes)의 적용 여부",
+      "positions": [
+        {
+          "id": "comment-9-p3",
+          "commentId": "comment-9",
+          "target": "호환되는 변경 사항(backwards compatible changes)의 적용 여부",
+          "position": "기존 코드를 깨뜨리지 않는 변경은 이 PEP의 적용 대상이 아니다.",
+          "reason": "",
+          "qualification": "문구가 명확하지 않다고 느끼면 누구나 더 나은 표현을 제안할 수 있음",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s53",
+            "s54"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-6",
+      "label": "우발적인 파괴적 변경의 원복 처리",
+      "positions": [
+        {
+          "id": "comment-9-p4",
+          "commentId": "comment-9",
+          "target": "우발적인 파괴적 변경의 원복 처리",
+          "position": "원복 자체가 파괴적 변경이 될 수 있는 경우, 필요에 따라 운영 위원회(SC)의 예외 조항을 활용해 해결할 수 있다.",
+          "reason": "",
+          "qualification": "필요할 때에 한해 SC 예외 조항을 활용함",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s58",
+            "s59"
+          ],
+          "reasonQuoteRefs": []
+        }
+      ],
+      "stanceGroupingComplete": false
+    },
+    {
+      "targetId": "target-7",
+      "label": "C API 지원 중단 시 경고 방식과 필수 여부",
+      "positions": [
+        {
+          "id": "comment-22-p1",
+          "commentId": "comment-22",
+          "target": "C API의 런타임 지원 중단 경고(DeprecationWarning) 필수 여부",
+          "position": "C API에서 런타임 DeprecationWarning 발생은 필수가 아닌 선택 사항이어야 하며, 안전하다고 판단되면 바로 제거하거나 단 하나의 릴리스에서만 런타임 경고를 제공할 수 있어야 한다.",
+          "reason": "",
+          "qualification": "안전하다고 여겨질 때에 한함",
+          "kind": "proposal",
+          "positionQuoteRefs": [
+            "s5",
+            "s6"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-22-p2",
+          "commentId": "comment-22",
+          "target": "C API 제거 전 런타임 경고 기간 정책 질문",
+          "position": "문서화된 지원 중단과 컴파일러 경고가 있던 C API를 바탕으로, 즉시 제거할 수 있는지 혹은 런타임 경고를 발생시키고 최소 두 번의 릴리스를 더 기다려야 하는지 의문이다.",
+          "reason": "PyLong_FromUnicode의 예시와 같이 Python 3.3부터 문서화되고 Python 3.7에 컴파일러 경고가 추가된 사례가 존재함",
+          "qualification": "",
+          "kind": "question",
+          "positionQuoteRefs": [
+            "s4"
+          ],
+          "reasonQuoteRefs": [
+            "s2"
+          ]
+        },
+        {
+          "id": "comment-23-p1",
+          "commentId": "comment-23",
+          "target": "C API 지원 중단 시 컴파일러 경고의 충분성",
+          "position": "컴파일러 경고만으로도 지원 중단 공지로 충분하다.",
+          "reason": "",
+          "qualification": "",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s3"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-23-p2",
+          "commentId": "comment-23",
+          "target": "컴파일러 경고가 불가능한 경우 런타임 경고 생략 여부",
+          "position": "컴파일러 경고가 가능한 경우에 한해 동의하지만, 컴파일러 경고가 불가능한 경우에는 런타임 경고를 생략해서는 안 된다.",
+          "reason": "",
+          "qualification": "컴파일러 경고가 불가능한 경우",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s6",
+            "s7"
+          ],
+          "reasonQuoteRefs": []
+        },
+        {
+          "id": "comment-25-p1",
+          "commentId": "comment-25",
+          "target": "C API 런타임 경고 필수 여부",
+          "position": "C API에서 런타임 경고 발생은 엄격한 필수 사항이 아니라 최선이어야 한다.",
+          "reason": "C API에서 경고를 방출할 때 임의의 코드가 실행되어 멀티스레드 환경에서 재현하기 어려운 세그폴트 등 심각한 하위 호환성 문제를 유발할 수 있으므로 C에서 경고를 발행하는 것이 파이썬보다 훨씬 어렵기 때문이다.",
+          "qualification": "Py_DEPRECATED 매크로를 사용할 수 없는 경우 런타임 경고가 강력히 선호되지만 안전하지 않다면 문서와 주석을 통한 디프리케이션이 허용되어야 한다.",
+          "kind": "assessment",
+          "positionQuoteRefs": [
+            "s4",
+            "s11",
+            "s12"
+          ],
+          "reasonQuoteRefs": [
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10"
+          ]
+        }
+      ],
+      "stanceGroupingComplete": false
+    }
+  ],
+  "preserveQuestionRole": true,
+  "previousFixedGrouping": {
+    "targets": [
+      {
+        "targetId": "target-1",
+        "groups": [
+          {
+            "label": "예외의 특성에 따라 퍼블릭 API 포함 여부와 호환성 유지 의무를 세분화하여 규정할 것",
+            "positionIds": [
+              "comment-6-p1"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-2",
+        "groups": [
+          {
+            "label": "퍼블릭 API 정의에서 제외할 비공개 항목(문서화된 private, 임포트 모듈 등)을 명시하고, 충돌 시 public 우선 원칙을 확립할 것",
+            "positionIds": [
+              "comment-6-p2"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-3",
+        "groups": [
+          {
+            "label": "표준 라이브러리 모듈 이름 충돌 고려 범위를 PyPI 등에 공개된 활성 패키지로 한정할 것",
+            "positionIds": [
+              "comment-6-p3",
+              "comment-9-p1"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-4",
+        "groups": [
+          {
+            "label": "2년 미만의 deprecation 기간이 필요한 경우 Steering Council에 제안하여 승인받는 절차를 따를 것",
+            "positionIds": [
+              "comment-9-p2"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-5",
+        "groups": [
+          {
+            "label": "기존 코드의 파괴를 유발하지 않는 하위 호환적 변경은 PEP의 규제 대상이 아님에 동의",
+            "positionIds": [
+              "comment-9-p3"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-6",
+        "groups": [
+          {
+            "label": "파괴적 변경의 원복 시 발생하는 또 다른 파괴적 변경을 고려하여 Steering Council을 통한 case-by-case 판단을 권장",
+            "positionIds": [
+              "comment-9-p4"
+            ]
+          }
+        ]
+      },
+      {
+        "targetId": "target-7",
+        "groups": [
+          {
+            "label": "C API 지원 중단 시 컴파일러 경고만으로도 충분한 공지 가능",
+            "positionIds": [
+              "comment-23-p1"
+            ]
+          },
+          {
+            "label": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+            "positionIds": [
+              "comment-22-p1",
+              "comment-23-p2",
+              "comment-25-p1"
+            ]
+          },
+          {
+            "label": "문서화된 API를 C API 정책에 따라 삭제할 수 있는 시기 및 절차에 대한 질의",
+            "positionIds": [
+              "comment-22-p2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "groupLabelReviews": [
+    {
+      "positionId": "comment-23-p1",
+      "groupLabel": "C API 지원 중단 시 컴파일러 경고만으로도 충분한 공지 가능",
+      "verdict": "consistent",
+      "reason": "원문의 'compiler warning is enough of a deprecation'이라는 주장을 적절히 옮겼습니다."
+    },
+    {
+      "positionId": "comment-22-p1",
+      "groupLabel": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "verdict": "meaning_changed",
+      "reason": "원문은 C API에서의 경고를 선택 사항으로 보고 있으나, 해설에서 언급된 '안전하지 않은 경우 문서화 또는 주석으로 대체 허용'에 대한 내용은 원문에 존재하지 않습니다."
+    },
+    {
+      "positionId": "comment-23-p2",
+      "groupLabel": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "verdict": "meaning_changed",
+      "reason": "원문은 컴파일러 경고 사용 여부에 따른 런타임 경고의 필요성을 논하고 있으나, 해설에서 언급된 '안전하지 않은 경우 문서화 또는 주석으로 대체 허용'에 대한 내용은 원문에 존재하지 않습니다."
+    },
+    {
+      "positionId": "comment-25-p1",
+      "groupLabel": "C API 지원 중단 시 런타임 경고를 우선하되, 안전하지 않은 경우 문서화 또는 주석으로 대체 허용",
+      "verdict": "consistent",
+      "reason": "원문에서 Py_DEPRECATED 매크로를 사용하지 못할 때 런타임 경고를 선호하고, 안전하지 않은 경우 문서나 주석을 통한 지원 중단을 허용한다는 내용을 정확히 반영했습니다."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "assessments": [
+    {
+      "candidateId": "q1",
+      "items": [
+        {
+          "sourceId": "q1",
+          "sourceQuote": "소프트 디프리케이션은 제거 일정 수립을 수반하지 않으나",
+          "draftQuote": "소프트 폐기는 제거 일정을 예약하지 않으며",
+          "coverage": "represented",
+          "reason": "소프트 폐기에 대한 제거 일정 미수립 정보가 적절히 보존됨."
+        },
+        {
+          "sourceId": "q1",
+          "sourceQuote": "하드 디프리케이션은 제거 일정을 수립합니다",
+          "draftQuote": "하드 폐기는 제거 일정을 예약하고",
+          "coverage": "represented",
+          "reason": "하드 폐기에 대한 제거 일정 수립 정보가 적절히 보존됨."
+        },
+        {
+          "sourceId": "q1",
+          "sourceQuote": "소프트 디프리케이션은 경고를 발생시키지 않지만, 일반적인 하드 디프리케이션은 런타임에 DeprecationWarning 경고를 발생시킵니다",
+          "draftQuote": "런타임에 `DeprecationWarning` 경고를 발생시키지 않으나, 하드 폐기는 제거 일정을 예약하고 경고를 발생시키는 차이가 있습니다",
+          "coverage": "represented",
+          "reason": "소프트와 하드 폐기 간의 경고 발생 여부 차이가 명시됨."
+        }
+      ]
+    },
+    {
+      "candidateId": "q2",
+      "items": [
+        {
+          "sourceId": "q2",
+          "sourceQuote": "소프트 디프리케이션이 적용된 API는 새로운 코드를 작성할 때 사용해서는 안 되며",
+          "draftQuote": "소프트 폐기로 지정된 API는 새 코드를 작성할 때는 더 이상 사용하지 않아야 하지만",
+          "coverage": "represented",
+          "reason": "신규 코드 작성 시 사용 금지 지침이 보존됨."
+        },
+        {
+          "sourceId": "q2",
+          "sourceQuote": "기존 코드에서 계속 사용하는 것은 안전합니다",
+          "draftQuote": "기존 코드에서는 계속 사용하는 것이 안전합니다",
+          "coverage": "represented",
+          "reason": "기존 코드 사용의 안전성에 대한 정보가 보존됨."
+        }
+      ]
+    },
+    {
+      "candidateId": "q3",
+      "items": [
+        {
+          "sourceId": "q3",
+          "sourceQuote": "기존 버전과 새로운 버전의 API가 여러 릴리즈 동안 공존하게 되는 특수한 경우에는",
+          "draftQuote": "특수한 경우에는",
+          "coverage": "missing",
+          "reason": "해당 경고를 사용할 수 있는 구체적인 조건(기존/새 버전의 다수 릴리즈 공존)이 생략됨."
+        },
+        {
+          "sourceId": "q3",
+          "sourceQuote": "DeprecationWarning 대신 PendingDeprecationWarning을 사용할 수 있습니다",
+          "draftQuote": "`PendingDeprecationWarning`을 사용할 수 있습니다",
+          "coverage": "represented",
+          "reason": "사용 가능한 경고 종류가 명시됨."
+        }
+      ]
+    },
+    {
+      "candidateId": "q4",
+      "items": [
+        {
+          "sourceId": "q4",
+          "sourceQuote": "소프트 디프리케이션의 문서에는 해당 API를 사용하지 말아야 하는 이유를 설명해야 하며",
+          "draftQuote": "소프트 폐기를 적용할 때는 문서에 해당 API를 피해야 하는 이유와",
+          "coverage": "represented",
+          "reason": "문서에 이유를 설명해야 한다는 내용이 보존됨."
+        },
+        {
+          "sourceId": "q4",
+          "sourceQuote": "가능하다면 대체제를 제안해야 합니다",
+          "draftQuote": "대체재를 설명해야 합니다",
+          "coverage": "missing",
+          "reason": "'가능하다면'이라는 조건이 생략되어 필수 사항으로 표현됨."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/unrelated",
+      "title": "원문 맥락 연구 자료"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "A센터 작업실은 야간 이용을 제한하며 주간에는 이용할 수 있다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "B학교의 실험실은 안전교육 수료자만 이용할 수 있다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "C도서관은 토요일 오후 2시에 낭독회를 연다. 장소는 1층 강당이다."
+      }
+    ],
+    "sources": []
+  },
+  "manualCriteria": {
+    "expectedRelations": []
+  }
+}

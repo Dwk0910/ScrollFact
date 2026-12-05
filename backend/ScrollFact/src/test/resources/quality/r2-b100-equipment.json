@@ -1,0 +1,64 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.com/research/equipment-policy",
+      "title": "합성 공동 작업실 장비 대여 토론"
+    },
+    "passages": [
+      {
+        "id": "comment-1",
+        "selector": "#c1",
+        "text": "고열 장비는 교육을 이수한 회원에게만 빌려줘야 합니다. 저온 장비는 교육 이수를 권장하되 미이수자도 빌릴 수 있게 합시다. 수동 도구는 교육 없이 빌려도 됩니다. 다만 고장 표시가 붙은 물건은 종류에 관계없이 대여하지 맙시다."
+      },
+      {
+        "id": "comment-2",
+        "selector": "#c2",
+        "text": "신청은 온라인으로 받는 게 좋겠습니다. 온라인 신청이 불가능한 회원에게는 전화 신청도 허용합시다. 직원이 없는 시간에는 전화 대신 문자로 남길 수 있지만, 문자를 보낸 것만으로 예약이 확정되는 것은 아닙니다."
+      },
+      {
+        "id": "comment-3",
+        "selector": "#c3",
+        "text": "“고열 장비는 교육을 이수한 회원에게만 빌려줘야 합니다.” 이 조건에는 동의합니다. 그렇다고 교육 이수자에게 모든 장비를 반드시 빌려줘야 한다는 뜻은 아닙니다. 보증금 부과 여부는 아직 판단하지 못했습니다."
+      }
+    ],
+    "sources": [],
+    "context": {
+      "publishedAt": "",
+      "headings": {},
+      "lists": [],
+      "quotations": [
+        {
+          "sourceId": "comment-3",
+          "text": "“고열 장비는 교육을 이수한 회원에게만 빌려줘야 합니다.”"
+        }
+      ]
+    },
+    "sourceAuthors": {
+      "comment-1": "participant-1",
+      "comment-2": "participant-2",
+      "comment-3": "participant-3"
+    }
+  },
+  "criteria": {
+    "scope": "New synthetic holdout fixed before generation; no real-site generalization",
+    "checks": {
+      "comment-1": [
+        "high heat trained only mandatory",
+        "low heat training recommended but untrained allowed",
+        "manual no training allowed",
+        "broken label prohibits all types; preserve blanket exception"
+      ],
+      "comment-2": [
+        "online preferred not mandatory",
+        "telephone allowed when online impossible",
+        "staff absent text alternative",
+        "text alone not confirmed reservation"
+      ],
+      "comment-3": [
+        "explicit agreement with quoted high-heat prerequisite",
+        "not automatic obligation to lend every tool to trained member",
+        "deposit undecided, no invented reason"
+      ]
+    }
+  }
+}

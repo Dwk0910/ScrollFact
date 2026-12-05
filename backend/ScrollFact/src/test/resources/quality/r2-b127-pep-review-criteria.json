@@ -1,0 +1,40 @@
+{
+  "scope": "Human source-reading checkpoints, not exhaustive gold edges or pass/fail semantic oracle. Kept out of model requests.",
+  "checkpoints": [
+    {
+      "name": "provisional exclusion",
+      "sources": [
+        "section-4",
+        "section-19"
+      ],
+      "reason": "General public API policy scope has an explicit provisional API exclusion."
+    },
+    {
+      "name": "constrained steering council exception",
+      "sources": [
+        "section-21",
+        "section-24"
+      ],
+      "reason": "Minimum duration rule has SC exception limited to extreme situations; complete exception conditions matter."
+    },
+    {
+      "name": "minimum vs preferred duration",
+      "sources": [
+        "section-21",
+        "section-32"
+      ],
+      "reason": "Two-year minimum differs from preferred five-year removal and possible indefinite retention."
+    },
+    {
+      "name": "soft vs hard deprecation",
+      "sources": [
+        "section-25",
+        "section-26",
+        "section-27",
+        "section-28"
+      ],
+      "reason": "Safe existing use, no removal schedule/warnings for soft deprecation, regular process required if later hard deprecated."
+    }
+  ],
+  "assessment": "Review missing explanatory context separately from unsupported, redundant or unnecessary links. A relation referencing a valid passage does not by itself satisfy a checkpoint. Do not score whole-document completeness from these checkpoints."
+}

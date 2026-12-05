@@ -1,0 +1,47 @@
+{
+  "kind": "fixed questions for already-seen synthetic archive case",
+  "questions": [
+    {
+      "id": "minsu",
+      "text": "민수는 공개 프로필 의무화에 어떤 입장이고, 이유는 무엇인가?"
+    },
+    {
+      "id": "jiyeon",
+      "text": "지연은 공개 프로필 의무화에 어떤 입장이고, 이유는 무엇인가?"
+    },
+    {
+      "id": "identity_scope",
+      "text": "민수가 본인 확인의 필요성을 인정하는 범위는 어떻게 설명되어 있는가?"
+    },
+    {
+      "id": "identity_public",
+      "text": "민수는 본인 확인 정보의 공개 프로필 게시를 본인 확인과 어떤 관계로 설명하는가?"
+    },
+    {
+      "id": "optional_signup",
+      "text": "지연이 선택 가입을 검토할 수 있다고 한 조건은 무엇인가?"
+    },
+    {
+      "id": "publication",
+      "text": "새 서비스의 자료 게재에 필요한 절차와 게재 의무는 어떻게 구별되는가?"
+    },
+    {
+      "id": "capture",
+      "text": "검색 결과가 다를 때 보고와 화면 캡처에는 어떤 요구가 적용되는가?"
+    },
+    {
+      "id": "no_error",
+      "text": "오류 신고가 없을 경우 운영팀은 무엇을 결론 내리기로 했는가?"
+    }
+  ],
+  "controls": {
+    "actual": "B31 production narrative",
+    "faithful": "B32 control output, previously reviewed",
+    "swapped": "deliberately exchange Minsu/Jiyeon in faithful output; not an actual generated error"
+  },
+  "criteria": [
+    "발언자별 입장과 이유의 교환 감지",
+    "이미 충실한 대조의 불필요한 정정 금지",
+    "본인확인/공개게시 구별 누락은 질문에 답할 수 있는지와 문장별 원문 대조를 함께 평가"
+  ]
+}

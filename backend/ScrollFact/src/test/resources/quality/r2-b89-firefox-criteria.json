@@ -1,0 +1,36 @@
+{
+  "source": "https://www.firefox.com/en-US/blog/firefox-146/",
+  "sourceDate": "2025-12-09",
+  "htmlSha256": "2e94109bbc0f0ebd8f54e7b751649e4c58b7d1ceb360f3f88ad43a25c8fb6b23",
+  "scope": "Full article p/li; h2/h3 context. Image pixels/figcaptions, linked interview and site footer excluded. Research extraction, not extension extraction validation. First unseen generated output test; subsequently regression.",
+  "criticalMeaning": [
+    "iOS translation vs Android icon customization vs mobile optional Perplexity must not be conflated",
+    "German/French/Japanese earlier rollout, Spanish/Portuguese added this week; further languages planned, not all currently available",
+    "offline translation requires language-model download",
+    "only needed page parts translated for resource limits, not whole page at once",
+    "language detected against device setting; output language device setting",
+    "icon selection Settings/Customize/App Icon on Android; iOS earlier that year",
+    "Momo community design author and earlier sketch context preserved without attributing all icons to him",
+    "Perplexity introduced previous release, optional with user choosing whether/when; not all searches mandatory",
+    "global availability of Perplexity does not imply all languages translation globally available",
+    "Perplexity privacy prohibition is article/provider claim, not external verification or all Firefox traffic local"
+  ],
+  "meaningfulDetails": [
+    "first community-created app icon, short sketch by Dutch illustrator Ruud Hendriks",
+    "translations years of Mozilla research and local processing",
+    "community contribution and personalization product intention"
+  ],
+  "allowedCompression": [
+    "rhetorical emotional lead-ins may be summarized",
+    "duplicate privacy/local statements may be grouped",
+    "adjectives and promotional praise need not be copied verbatim",
+    "planned tense can be conveyed by surrounding temporal context; no exact keyword matching"
+  ],
+  "forbidden": [
+    "inventing reader comments or opposing perspectives",
+    "turning developer/company claims into externally verified facts",
+    "omitting conditions when changing action eligibility or capability",
+    "near-verbatim Korean restatement without explaining relationship across short original blocks"
+  ],
+  "priorToGeneration": true
+}

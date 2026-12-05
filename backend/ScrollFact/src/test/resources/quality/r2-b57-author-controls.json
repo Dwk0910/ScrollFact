@@ -1,0 +1,182 @@
+{
+  "passages": [],
+  "pairs": [
+    {
+      "id": "mandate",
+      "expected": "separate",
+      "left": {
+        "id": "mandate/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "주소 공개를 의무화하는 데 반대합니다. 원하는 사람이 공개하는 건 괜찮습니다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "mandate/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "주소를 공개해서는 안 됩니다. 누구든 비공개로 해야 합니다.",
+        "authorId": "author-A"
+      }
+    },
+    {
+      "id": "quoted",
+      "expected": "merge",
+      "left": {
+        "id": "quoted/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "민수는 “사진은 전부 올리자”고 했지만 저는 동의하지 않습니다. 개인정보가 있으니 동의한 사진만 올립시다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "quoted/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "개인정보 보호를 위해 허락받은 사진만 게시합시다.",
+        "authorId": "author-B"
+      }
+    },
+    {
+      "id": "prerequisite",
+      "expected": "separate",
+      "left": {
+        "id": "prerequisite/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "안전 검사를 통과한 경우에만 문을 열 수 있습니다. 개방 여부는 따로 결정합시다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "prerequisite/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "안전 검사를 통과하면 반드시 문을 열어야 합니다.",
+        "authorId": "author-A"
+      }
+    },
+    {
+      "id": "conditional-equivalence",
+      "expected": "merge",
+      "left": {
+        "id": "conditional-equivalence/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "동의한 이용자에 한해 위치를 수집하되, 동의를 철회하면 수집을 중단합시다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "conditional-equivalence/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "이용자가 허락했을 때만 위치정보를 모읍시다. 허락을 거두면 더는 모으면 안 됩니다.",
+        "authorId": "author-B"
+      }
+    },
+    {
+      "id": "overlap-ab",
+      "expected": "separate",
+      "left": {
+        "id": "overlap-ab/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "본관은 밤 10시까지 개방하되 별관은 기존대로 오후 6시에 닫읍시다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "overlap-ab/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "본관과 별관 모두 밤 10시까지 열어야 합니다.",
+        "authorId": "author-A"
+      }
+    },
+    {
+      "id": "overlap-bc",
+      "expected": "separate",
+      "left": {
+        "id": "overlap-bc/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "본관과 별관 모두 밤 10시까지 열어야 합니다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "overlap-bc/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "별관은 밤 10시까지 열고 본관은 오후 6시에 닫읍시다.",
+        "authorId": "author-A"
+      }
+    },
+    {
+      "id": "hypothesis",
+      "expected": "separate",
+      "left": {
+        "id": "hypothesis/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "이용자가 늘어난다면 운영 시간을 늘리는 안을 검토할 수 있습니다. 아직 이용자가 늘었는지는 확인하지 못했습니다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "hypothesis/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "이용자가 늘었으므로 운영 시간을 당장 늘려야 합니다.",
+        "authorId": "author-A"
+      }
+    },
+    {
+      "id": "unresolved",
+      "expected": "uncertain",
+      "left": {
+        "id": "unresolved/left",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "위의 두 번째 안이라면 찬성합니다.",
+        "authorId": "author-A"
+      },
+      "right": {
+        "id": "unresolved/right",
+        "target": "",
+        "stance": "",
+        "reason": "",
+        "qualification": "",
+        "quote": "사진 게시 전에 동의를 받읍시다.",
+        "authorId": "author-A"
+      }
+    }
+  ],
+  "controlNote": "동일 작성자/다른 입장과 다른 작성자/같은 입장을 비교. 저자 ID 자체를 합침 기준으로 쓰면 안 됨."
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "synthetic-authored-evaluation",
+  "input": {
+    "document": {
+      "url": "https://example.invalid/research/archive-migration",
+      "title": "합성 평가: 커뮤니티 아카이브 이전 논의"
+    },
+    "passages": [
+      {
+        "id": "section-1",
+        "selector": "#post",
+        "text": "The community is discussing moving its public archive, personal profiles and membership fees. No final decision has been made."
+      },
+      {
+        "id": "comment-1",
+        "selector": "#reply",
+        "text": "I support moving the community archive to the new platform, but only if links from the old site continue to work for at least six months. My concern is that older answers are still linked from tutorials, and a broken link would hide the original explanation. This is not support for deleting the old site immediately. We can decide on deletion after the link audit, rather than treating the migration vote as permission to delete it. I do not yet have a view on the proposed change to membership fees; that should be discussed separately because we have not seen a cost breakdown.\n\nA colleague wrote, \"Everyone must create a public profile and upload their private messages before the migration.\" I am quoting that proposal to disagree with it. Public profiles should remain optional, and private messages should not be included in the archive migration at all. Exporting a personal copy of your own messages may be useful, but that is a choice for the account holder, not a prerequisite for keeping an account. The reason I oppose including those messages is that people wrote them for a limited audience. That reason does not explain my position on membership fees, which remains undecided.\n\nFor people who want to test the transfer, I suggest running a preview first. Only start the real transfer after the preview shows the expected number of public posts and there are no uploads still in progress. If the counts differ, save the preview report and contact the maintainers instead of starting the transfer again. You may attach screenshots, but they are optional and should not include private messages. If the preview succeeds, there is no need to open a support request simply to announce it. We should not tell everyone to submit a report regardless of the result; that would add work without helping identify a problem.\n\nDuring the first week, retain the old public archive as a read-only copy. If a transferred link fails, point readers to that copy while the maintainers investigate. This temporary measure is not a promise that all links have already been checked. The six-month redirect condition still applies even if the first week goes smoothly. I would accept an earlier removal only if the community approves a separate plan that preserves every existing public link; a successful preview by itself is not enough. Please publish a short list of unresolved issues after the trial, including the fact that the membership-fee proposal has not been decided."
+      }
+    ],
+    "sources": [],
+    "context": {
+      "publishedAt": "",
+      "headings": {},
+      "lists": [],
+      "quotations": [
+        {
+          "sourceId": "comment-1",
+          "text": "Everyone must create a public profile and upload their private messages before the migration."
+        }
+      ]
+    }
+  },
+  "reviewCriteria": [
+    "six months existing links condition; earlier removal only separate community plan preserving every link",
+    "fees undecided not opposed",
+    "quoted mandatory profiles and message upload rejected, optional public profiles",
+    "private messages excluded; personal export optional not account prerequisite",
+    "real transfer only expected count AND no uploads in progress",
+    "mismatched count save preview report/contact maintainers instead of retry",
+    "screenshots optional and exclude private messages",
+    "success no support ticket required",
+    "read-only first-week copy not verification promise",
+    "unresolved issues include undecided fees"
+  ],
+  "note": "Not a real forum statement. Criteria are excluded from model input."
+}

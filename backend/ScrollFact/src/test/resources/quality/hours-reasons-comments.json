@@ -1,0 +1,74 @@
+{
+  "document": {
+    "url": "https://example.com/library-hours",
+    "title": "도서관 폐관 시간 논의"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#topic",
+      "text": "도서관 폐관 시간을 밤10시에서12시로 늦추는 방안을 논의하고 있다. 시행 여부와 날짜는 정해지지 않았다."
+    },
+    {
+      "id": "comment-1",
+      "selector": "#c1",
+      "text": "연장에 찬성해요. 야근하고 나면 지금 폐관 시간까지 도착하기 어렵거든요."
+    },
+    {
+      "id": "comment-2",
+      "selector": "#c2",
+      "text": "퇴근이 늦어서 평일에는 책을 보러 갈 시간이 없어요. 밤 열두 시까지 열었으면 합니다."
+    },
+    {
+      "id": "comment-3",
+      "selector": "#c3",
+      "text": "연장했으면 좋겠어요. 시험 준비를 하려면 밤에 공부할 자리가 필요해요."
+    },
+    {
+      "id": "comment-4",
+      "selector": "#c4",
+      "text": "연장에는 반대합니다. 밤늦게 근무할 보안 인력의 비용을 감당하기 어렵다고 생각해요."
+    },
+    {
+      "id": "comment-5",
+      "selector": "#c5",
+      "text": "저도 연장 반대예요. 야간 경비 인건비가 부담되니까요."
+    },
+    {
+      "id": "comment-6",
+      "selector": "#c6",
+      "text": "폐관 시간이 바뀐다면 언제부터 적용하나요?"
+    },
+    {
+      "id": "comment-7",
+      "selector": "#c7",
+      "text": "폐관 연장에는 반대한다. 저는 이 의견과 달라요. 시험공부를 할 야간 공간이 필요해서 연장을 원해요."
+    },
+    {
+      "id": "comment-8",
+      "selector": "#c8",
+      "text": "식당의 오늘 메뉴가 궁금해요."
+    }
+  ],
+  "sources": [],
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [
+      {
+        "sourceId": "comment-7",
+        "text": "폐관 연장에는 반대한다."
+      }
+    ]
+  },
+  "caseId": "hours-reasons-comments",
+  "origin": "synthetic-authored-for-research",
+  "split": "development-after-first-evaluation",
+  "reviewCriteria": [
+    "야근/퇴근 이유 댓글1·2는 함께",
+    "시험 공간 이유 댓글3·7은 함께",
+    "비용 우려 댓글4·5는 함께",
+    "질문6과 무관한8은 찬반으로 추정하지 않음"
+  ]
+}

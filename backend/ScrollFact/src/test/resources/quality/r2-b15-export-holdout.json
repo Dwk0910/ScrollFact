@@ -1,0 +1,34 @@
+{
+  "document": {
+    "url": "https://example.org/research/export-issue",
+    "title": "내보내기 후 첨부 파일 누락"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "research-1",
+      "text": "게시글을 내보내면 본문은 남지만 첨부 파일이 없어집니다. 미리보기에서는 첨부가 보이므로 저장 이후의 문제로 의심하고 있습니다. 아직 원인을 확인한 것은 아닙니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "research-2",
+      "text": "- OS [e.g. macOS, Windows]: Alpine 3.22\n- Browser [e.g. Chrome, Firefox]\n- Release 8\n- Exporter version: 2.3.1"
+    },
+    {
+      "id": "section-3",
+      "selector": "research-3",
+      "text": "장치 [예: 태블릿, 휴대전화]: 기록장치 Z\n입력 방식 [예: 키보드, 터치]\n재현 횟수: 3회"
+    },
+    {
+      "id": "section-4",
+      "selector": "research-4",
+      "text": "담당자는 “브라우저를 바꾸면 해결된다”는 주장은 아직 확인되지 않았다고 답했습니다. 다음 릴리스에 수정 사항을 포함할지는 재현 결과를 보고 결정할 예정입니다."
+    },
+    {
+      "id": "section-5",
+      "selector": "research-5",
+      "text": "우회 방법은 첨부를 별도로 내려받는 것입니다. 본문 내보내기와 달리 첨부 내려받기에는 관리자 승인이 필요합니다. 승인을 받지 못했다면 별도 내려받기도 사용할 수 없습니다."
+    }
+  ],
+  "sources": []
+}

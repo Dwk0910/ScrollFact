@@ -1,0 +1,18 @@
+{
+  "scope": "Known Firefox and Naver regression. No unseen-source claim. Same model/contract, long appended attribution vs compact reported-speech prompt. Several prompt aspects change; no single-cause proof.",
+  "primary": [
+    "attribution of evaluation and privacy claims natural and explicit",
+    "neutral titles",
+    "no loss of dates and usage conditions",
+    "source ownership structure valid"
+  ],
+  "secondary": [
+    "not repetitive disclaimer boilerplate",
+    "readable prose and no mere sentence-by-sentence restatement"
+  ],
+  "criteriaReferences": [
+    "r2-b89-firefox-criteria.json",
+    "r2-b67-naver-reading-criteria.json"
+  ],
+  "decision": "Do not adopt on attribution alone. Any content regression recorded separately."
+}

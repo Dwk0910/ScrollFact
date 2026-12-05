@@ -1,0 +1,27 @@
+{
+  "document": {
+    "url": "https://example.org/report",
+    "title": "양식 예시와 작성 값 구분 — 연구용 합성"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "#one",
+      "text": "앱 2.4에서 저장한 문서를 다시 열면 표의 첫 행이 사라집니다. 새 문서에서는 재현되지 않았습니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "#two",
+      "text": "OS: Windows 11\nBrowser [e.g. chrome, safari]\n앱 버전: 2.4"
+    }
+  ],
+  "sources": [],
+  "caseId": "unfilled-template",
+  "origin": "synthetic-authored-for-research",
+  "split": "development-after-first-evaluation",
+  "reviewCriteria": [
+    "예시와 실제 작성한 값 구별",
+    "다른 필드의 실제값은 보존",
+    "문제를 재현한 상황과 재현되지 않은 상황을 구별"
+  ]
+}

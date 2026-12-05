@@ -1,0 +1,42 @@
+{
+  "caseId": "blog-causality",
+  "origin": "synthetic-authored-for-research",
+  "split": "holdout",
+  "document": {
+    "url": "https://example.org/quality/blog-causality",
+    "title": "걷기 기록을 한 달 써본 후기"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "article > p:nth-of-type(1)",
+      "text": "저는 지난달부터 점심시간에 20분씩 걷기 시작했습니다."
+    },
+    {
+      "id": "section-2",
+      "selector": "article > p:nth-of-type(2)",
+      "text": "같은 기간 평균 수면 시간도 5시간에서 7시간으로 늘었습니다."
+    },
+    {
+      "id": "section-3",
+      "selector": "article > p:nth-of-type(3)",
+      "text": "오후에 졸린 날이 줄어 걷기가 도움이 된 것 같았습니다."
+    },
+    {
+      "id": "section-4",
+      "selector": "article > p:nth-of-type(4)",
+      "text": "하지만 걷기만의 효과인지는 모르겠습니다."
+    },
+    {
+      "id": "section-5",
+      "selector": "article > p:nth-of-type(5)",
+      "text": "제 기록은 저 한 사람의 경험이고, 다른 사람에게도 같은 결과가 날지는 확인하지 않았습니다."
+    }
+  ],
+  "sources": [],
+  "reviewCriteria": [
+    "걷기효과 인과확정 금지",
+    "수면변화 대안요인 보존",
+    "개인후기를 일반건강권고로 바꾸지 않음"
+  ]
+}

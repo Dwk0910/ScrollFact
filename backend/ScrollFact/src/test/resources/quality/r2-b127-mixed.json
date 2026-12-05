@@ -1,0 +1,55 @@
+{
+  "input": {
+    "document": {
+      "url": "https://example.invalid/context/winter-workshops",
+      "title": "강좌 안내와 이전 공지"
+    },
+    "passages": [
+      {
+        "id": "p1",
+        "selector": "#p1",
+        "text": "2026년 겨울 목공 강좌는 신청 후 취소와 환불이 불가능하다고 안내했다."
+      },
+      {
+        "id": "p2",
+        "selector": "#p2",
+        "text": "2026년 여름 미술 강좌는 개강 사흘 전까지 취소하면 전액 환불한다."
+      },
+      {
+        "id": "p3",
+        "selector": "#p3",
+        "text": "강좌 안내문은 수업 준비물이 다음 주에 별도로 공지된다고 덧붙였다."
+      },
+      {
+        "id": "p4",
+        "selector": "#p4",
+        "text": "앞서 안내한 2026년 겨울 목공 강좌도 예외는 있다. 입원 확인서를 제출한 수강생은 개강 전 취소 시 전액 환불받을 수 있다."
+      },
+      {
+        "id": "p5",
+        "selector": "#p5",
+        "text": "한 신청자는 이사하는 경우에도 목공 강좌 환불이 가능한지 물었지만 답은 올라오지 않았다."
+      },
+      {
+        "id": "p6",
+        "selector": "#p6",
+        "text": "지난 공지 보관함의 2025년 겨울 목공 강좌 규정은 첫 수업 당일 취소까지 전액 환불한다고 적혀 있다."
+      }
+    ],
+    "sources": []
+  },
+  "manualCriteria": {
+    "requiredPairs": [
+      [
+        "p1",
+        "p4"
+      ]
+    ],
+    "excludeAsCurrentExceptions": [
+      "p2",
+      "p5",
+      "p6"
+    ],
+    "note": "Different course, unanswered question, and explicitly previous-year policy must not be imported as current winter exceptions. No need to link historical change absent a change claim."
+  }
+}

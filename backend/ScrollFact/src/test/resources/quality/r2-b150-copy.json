@@ -1,0 +1,169 @@
+{
+  "document": {
+    "url": "https://docs.python.org/3/library/copy.html",
+    "title": "copy — Shallow and deep copy operations"
+  },
+  "passages": [
+    {
+      "id": "p1",
+      "selector": "#research-p1",
+      "text": "Assignment statements in Python do not copy objects, they create bindings between a target and an object. For collections that are mutable or contain mutable items, a copy is sometimes needed so one can change one copy without changing the other. This module provides generic shallow and deep copy operations (explained below)."
+    },
+    {
+      "id": "p2",
+      "selector": "#research-p2",
+      "text": "Interface summary:"
+    },
+    {
+      "id": "p3",
+      "selector": "#research-p3",
+      "text": "copy.copy(obj)"
+    },
+    {
+      "id": "p4",
+      "selector": "#research-p4",
+      "text": "Return a shallow copy of obj."
+    },
+    {
+      "id": "p5",
+      "selector": "#research-p5",
+      "text": "copy.deepcopy(obj[, memo])"
+    },
+    {
+      "id": "p6",
+      "selector": "#research-p6",
+      "text": "Return a deep copy of obj."
+    },
+    {
+      "id": "p7",
+      "selector": "#research-p7",
+      "text": "copy.replace(obj, /, **changes)"
+    },
+    {
+      "id": "p8",
+      "selector": "#research-p8",
+      "text": "Creates a new object of the same type as obj, replacing fields with values from changes."
+    },
+    {
+      "id": "p9",
+      "selector": "#research-p9",
+      "text": "Added in version 3.13."
+    },
+    {
+      "id": "p10",
+      "selector": "#research-p10",
+      "text": "exception copy.Error"
+    },
+    {
+      "id": "p11",
+      "selector": "#research-p11",
+      "text": "Raised for module specific errors."
+    },
+    {
+      "id": "p12",
+      "selector": "#research-p12",
+      "text": "The difference between shallow and deep copying is only relevant for compound objects (objects that contain other objects, like lists or class instances):"
+    },
+    {
+      "id": "p13",
+      "selector": "#research-p13",
+      "text": "A shallow copy constructs a new compound object and then (to the extent possible) inserts references into it to the objects found in the original."
+    },
+    {
+      "id": "p14",
+      "selector": "#research-p14",
+      "text": "A deep copy constructs a new compound object and then, recursively, inserts copies into it of the objects found in the original."
+    },
+    {
+      "id": "p15",
+      "selector": "#research-p15",
+      "text": "Two problems often exist with deep copy operations that don’t exist with shallow copy operations:"
+    },
+    {
+      "id": "p16",
+      "selector": "#research-p16",
+      "text": "Recursive objects (compound objects that, directly or indirectly, contain a reference to themselves) may cause a recursive loop."
+    },
+    {
+      "id": "p17",
+      "selector": "#research-p17",
+      "text": "Because deep copy copies everything it may copy too much, such as data which is intended to be shared between copies."
+    },
+    {
+      "id": "p18",
+      "selector": "#research-p18",
+      "text": "The deepcopy() function avoids these problems by:"
+    },
+    {
+      "id": "p19",
+      "selector": "#research-p19",
+      "text": "keeping a memo dictionary of objects already copied during the current copying pass; and"
+    },
+    {
+      "id": "p20",
+      "selector": "#research-p20",
+      "text": "letting user-defined classes override the copying operation or the set of components copied."
+    },
+    {
+      "id": "p21",
+      "selector": "#research-p21",
+      "text": "This module does not copy types like module, method, stack trace, stack frame, file, socket, window, or any similar types. It does “copy” functions and classes (shallow and deeply), by returning the original object unchanged; this is compatible with the way these are treated by the pickle module."
+    },
+    {
+      "id": "p22",
+      "selector": "#research-p22",
+      "text": "Shallow copies of many collections can be made using the corresponding copy() method (such as list.copy(), dict.copy() or set.copy()), and of sequences (such as lists or bytearrays) by making a slice of the entire sequence (sequence[:]). However, these methods and slicing can create an instance of the base type when copying an instance of a subclass, whereas copy.copy() normally returns an instance of the same type."
+    },
+    {
+      "id": "p23",
+      "selector": "#research-p23",
+      "text": "Classes can use the same interfaces to control copying that they use to control pickling. See the description of module pickle for information on these methods. In fact, the copy module uses the registered pickle functions from the copyreg module."
+    },
+    {
+      "id": "p24",
+      "selector": "#research-p24",
+      "text": "In order for a class to define its own copy implementation, it can define special methods __copy__() and __deepcopy__()."
+    },
+    {
+      "id": "p25",
+      "selector": "#research-p25",
+      "text": "object.__copy__(self)"
+    },
+    {
+      "id": "p26",
+      "selector": "#research-p26",
+      "text": "Called to implement the shallow copy operation; no additional arguments are passed."
+    },
+    {
+      "id": "p27",
+      "selector": "#research-p27",
+      "text": "object.__deepcopy__(self, memo)"
+    },
+    {
+      "id": "p28",
+      "selector": "#research-p28",
+      "text": "Called to implement the deep copy operation; it is passed one argument, the memo dictionary. If the __deepcopy__ implementation needs to make a deep copy of a component, it should call the deepcopy() function with the component as first argument and the memo dictionary as second argument. The memo dictionary should be treated as an opaque object."
+    },
+    {
+      "id": "p29",
+      "selector": "#research-p29",
+      "text": "Function copy.replace() is more limited than copy() and deepcopy(), and only supports named tuples created by namedtuple(), dataclasses, and other classes which define method __replace__()."
+    },
+    {
+      "id": "p30",
+      "selector": "#research-p30",
+      "text": "object.__replace__(self, /, **changes)"
+    },
+    {
+      "id": "p31",
+      "selector": "#research-p31",
+      "text": "This method should create a new object of the same type, replacing fields with values from changes."
+    },
+    {
+      "id": "p32",
+      "selector": "#research-p32",
+      "text": "Added in version 3.13."
+    }
+  ],
+  "sources": []
+}
