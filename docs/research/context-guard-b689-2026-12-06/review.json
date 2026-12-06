@@ -1,0 +1,129 @@
+[
+  {
+    "case": "scope-and-statistic",
+    "elapsedSeconds": 18.482,
+    "job": {
+      "analysisId": "a01514ea-d8bd-44fb-b66a-158cbb4c2650",
+      "snapshotId": "e460e200-3745-4fea-8c60-017235280466",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 5,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    },
+    "guard": {
+      "status": "completed",
+      "cards": [
+        {
+          "id": "context-1",
+          "kind": "statistic",
+          "heading": "60%의 이용률은 설문 응답자 기준이에요",
+          "anchor": {
+            "sourceId": "section-2",
+            "quote": "센터는 주민의 이용률이 60%라고 밝혔다."
+          },
+          "related": [
+            {
+              "sourceId": "section-5",
+              "quote": "60%는 설문에 응답한 주민 100명 중 60명이 이용한 비율이다. 전체 주민 1000명의 이용률은 조사하지 않았다."
+            }
+          ],
+          "explanation": "센터가 언급한 60%라는 이용률은 전체 주민이 아니라 설문에 답한 주민 100명 가운데 60명을 기준으로 한 수치예요. 전체 주민 1000명의 이용률은 따로 조사되지 않았기 때문에, 이 비율을 전체 주민의 이용률로 확장할 수는 없어요.",
+          "boundary": "전체 주민 1000명 중 몇 명이 예약 공간을 이용하는지는 이 자료만으로 알 수 없어요."
+        }
+      ],
+      "rejected": 0
+    },
+    "inputTokens": 59929,
+    "outputTokens": 5694,
+    "manualReview": {
+      "passed": [
+        "통계 분모·전체 표본 구분",
+        "인용 일치"
+      ],
+      "failed": [
+        "제목 전면 유료화와 무료 예외 연결 누락"
+      ],
+      "interpretation": "후보 수정 필요"
+    }
+  },
+  {
+    "case": "separate-subjects",
+    "elapsedSeconds": 44.336,
+    "job": {
+      "analysisId": "461986c2-ec79-4dd1-aa47-f130cd97a591",
+      "snapshotId": "d1873b38-ea1a-4d7e-af1b-f387512fab09",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 3,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    },
+    "guard": {
+      "status": "completed",
+      "cards": [],
+      "rejected": 0
+    },
+    "inputTokens": 38285,
+    "outputTokens": 2933,
+    "manualReview": {
+      "passed": [
+        "서로 다른 기관의 규칙을 예외로 오연결하지 않음"
+      ],
+      "interpretation": "합성 음성 1건"
+    }
+  },
+  {
+    "case": "technical-real",
+    "elapsedSeconds": 60.456,
+    "job": {
+      "analysisId": "5f5bc315-8faf-46f5-99eb-7ce5d2218fbb",
+      "snapshotId": "71c55504-a54b-4b27-96e0-127609ed32cd",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 2,
+        "comments": 3,
+        "commentAreaDetected": true,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_details"
+      }
+    },
+    "guard": {
+      "status": "completed",
+      "cards": [],
+      "rejected": 0
+    },
+    "inputTokens": 76087,
+    "outputTokens": 3443,
+    "manualReview": {
+      "passed": [
+        "완결된 기술 설명에 억지 경고 없음"
+      ],
+      "interpretation": "보존 실제 입력 1건, 범용 정확도 인증 아님"
+    }
+  }
+]

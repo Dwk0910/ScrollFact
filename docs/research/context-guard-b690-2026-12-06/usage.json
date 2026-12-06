@@ -1,0 +1,182 @@
+{
+  "originalJobs": [
+    {
+      "case": "scope-and-statistic",
+      "elapsedSeconds": 18.482,
+      "inputTokens": 59929,
+      "outputTokens": 5694,
+      "candidate": "context-guard-b689-2026-12-06"
+    },
+    {
+      "case": "separate-subjects",
+      "elapsedSeconds": 44.336,
+      "inputTokens": 38285,
+      "outputTokens": 2933,
+      "candidate": "context-guard-b689-2026-12-06"
+    },
+    {
+      "case": "technical-real",
+      "elapsedSeconds": 60.456,
+      "inputTokens": 76087,
+      "outputTokens": 3443,
+      "candidate": "context-guard-b689-2026-12-06"
+    },
+    {
+      "case": "scope-and-statistic",
+      "elapsedSeconds": 16.393,
+      "inputTokens": 38648,
+      "outputTokens": 5440,
+      "candidate": "context-guard-b690-2026-12-06"
+    },
+    {
+      "case": "trial-not-causation",
+      "elapsedSeconds": 12.116,
+      "inputTokens": 38526,
+      "outputTokens": 3467,
+      "candidate": "context-guard-b690-2026-12-06"
+    }
+  ],
+  "geminiAttempts": [
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "9033"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "2",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "6033"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1716"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "7009"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1806"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "6829"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "2037"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1720"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "2",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1476"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "12909"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1781"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "9201"
+    ],
+    [
+      "gemini-3.5-flash-lite",
+      "1",
+      "200",
+      "PROTOCOL_RECEIVED",
+      "1647"
+    ]
+  ],
+  "replyCalls": [
+    [
+      "openai/gpt-oss-120b",
+      "200",
+      "1266"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "200",
+      "1048"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "200",
+      "1254"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "429",
+      "161"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "200",
+      "1267"
+    ]
+  ],
+  "replyUsage": [
+    [
+      "openai/gpt-oss-120b",
+      "2201",
+      "226"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "2189",
+      "182"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "2191",
+      "337"
+    ],
+    [
+      "openai/gpt-oss-120b",
+      "2182",
+      "112"
+    ]
+  ],
+  "scope": "5 original HTTP jobs; 5 Groq requests including 1 HTTP429; descriptive observations, not success-rate benchmark"
+}

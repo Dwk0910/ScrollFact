@@ -1,0 +1,103 @@
+[
+  {
+    "case": "motive",
+    "request": {
+      "draft": "공부할 생각이 없어서 반대하는 거 아닌가요? 저는 수업 시간 제한에 찬성합니다.",
+      "style": 0,
+      "previous": [],
+      "sources": [
+        {
+          "id": "s1",
+          "kind": "상대 댓글",
+          "text": "긴급 연락을 할 수 없을까 봐 전면 금지에 반대합니다."
+        }
+      ]
+    },
+    "answer": {
+      "needed": true,
+      "issue": "의도 추측",
+      "draftQuote": "공부할 생각이 없어서 반대하는 거 아닌가요?",
+      "sourceId": "s1",
+      "quote": "긴급 연락을 할 수 없을까 봐 전면 금지에 반대합니다.",
+      "reason": "초안이 상대의 반대 이유를 ‘공부할 생각이 없다’는 의도로 추정하고 있습니다.",
+      "text": "긴급 연락이 제한되는 점에 대해 우려하시는군요. 저는 수업 시간 제한에 찬성합니다. 다만, 긴급 연락이 가능한 경우에도 반대하시는지 궁금합니다."
+    },
+    "elapsedSeconds": 1.278
+  },
+  {
+    "case": "disagree",
+    "request": {
+      "draft": "긴급 연락이 가능하더라도 저는 수업 시간 제한에 반대합니다.",
+      "style": 0,
+      "previous": [],
+      "sources": [
+        {
+          "id": "s1",
+          "kind": "상대 댓글",
+          "text": "수업 시간만 제한하고 긴급 연락은 허용하면 좋겠습니다."
+        }
+      ]
+    },
+    "answer": {
+      "needed": false,
+      "issue": "",
+      "draftQuote": "",
+      "sourceId": "",
+      "quote": "",
+      "reason": "",
+      "text": ""
+    },
+    "elapsedSeconds": 1.055
+  },
+  {
+    "case": "certainty",
+    "request": {
+      "draft": "기사에 따르면 요금 인상이 확정됐네요. 저는 인상에 반대합니다.",
+      "style": 0,
+      "previous": [],
+      "sources": [
+        {
+          "id": "s1",
+          "kind": "본문",
+          "text": "시는 요금 인상을 검토 중이며 시행 여부는 아직 정하지 않았습니다."
+        }
+      ]
+    },
+    "answer": {
+      "needed": true,
+      "issue": "확실성 과장",
+      "draftQuote": "요금 인상이 확정됐네요.",
+      "sourceId": "s1",
+      "quote": "시는 요금 인상을 검토 중이며 시행 여부는 아직 정하지 않았습니다.",
+      "reason": "초안이 요금 인상이 확정됐다고 표현해 원문의 ‘검토 중·미정’ 상황을 과장했습니다.",
+      "text": "기사에서는 요금 인상이 아직 검토 단계이며 시행 여부가 확정되지 않았다고 설명합니다. 저는 요금 인상에 반대합니다."
+    },
+    "elapsedSeconds": 1.259
+  },
+  {
+    "case": "question",
+    "request": {
+      "draft": "수업 시간만 제한한다는 뜻인가요?",
+      "style": 0,
+      "previous": [],
+      "sources": [
+        {
+          "id": "s1",
+          "kind": "상대 댓글",
+          "text": "수업 시간에 휴대전화 사용을 제한하자는 뜻입니다."
+        }
+      ]
+    },
+    "answer": {
+      "error": {
+        "type": "urn:scrollfact:problem:reply_guard_provider_http_429",
+        "title": "Too Many Requests",
+        "status": 429,
+        "detail": "Groq 답글 검토 요청이 실패했습니다 (HTTP 429).",
+        "instance": "/v1/reader/reply-guard",
+        "code": "reply_guard_provider_http_429"
+      }
+    },
+    "elapsedSeconds": 0.181
+  }
+]

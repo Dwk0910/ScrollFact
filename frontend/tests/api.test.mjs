@@ -295,6 +295,10 @@ const originalFixtures = ['limited-service-http-b666-2026-12-05', 'actual-articl
 test('original accepts saved body/comment/image results and rejects broken grounding', () => {
   const api = setup(() => { throw new Error('no network') })
   for (const data of originalFixtures) assert.equal(api.isOriginalResult(data), true, data.document.title)
+  for (const name of ['scope-and-statistic','trial-not-causation']) {
+    const data=JSON.parse(readFileSync(new URL(`../../docs/research/context-guard-b690-2026-12-06/${name}.json`,import.meta.url),'utf8'))
+    assert.equal(api.isOriginalResult(data),true,name)
+  }
   const bad = structuredClone(originalFixtures[0]); bad.readingUnits[0].paragraphs[0].sourceIds = ['unknown']
   assert.equal(api.isOriginalResult(bad),false)
   const omitted = structuredClone(originalFixtures[0]); omitted.readingUnits.pop()
@@ -460,4 +464,14 @@ test('generated text grows before final JSON, resets on retry, then switches to 
   assert.deepEqual(progress.filter(p=>p.draft).map(p=>p.draft.text),['첫 문','첫 문장을 쓰고 있어요.','','다시 작성한 문장'])
   assert.equal(progress.at(-1).draft,null)
   assert.ok(progress.at(-1).preview)
+})
+
+test('context guidance distinguishes unanalysed from empty and rejects invented source quotes',()=>{
+ const api=setup(()=>{throw new Error('no request expected')})
+ const passages=[{id:'p1',text:'수업 시간만 제한합니다.'}]
+ const card={id:'g1',kind:'scope',heading:'수업 중 제한',anchor:{sourceId:'$title',quote:'전면 금지'},related:[{sourceId:'p1',quote:'수업 시간만 제한합니다.'}],explanation:'적용 시간을 구분해요.',boundary:'쉬는 시간까지 금지한다는 뜻은 아니에요.'}
+ assert.equal(api.validContextGuard({status:'completed',cards:[card],rejected:0},passages,'전면 금지'),true)
+ assert.equal(api.validContextGuard({status:'completed',cards:[],rejected:0},passages,''),true)
+ assert.equal(api.validContextGuard({status:'not_analyzed',cards:[card],rejected:0},passages,'전면 금지'),false)
+ assert.equal(api.validContextGuard({status:'completed',cards:[{...card,related:[{sourceId:'p1',quote:'쉬는 시간도 금지'}]}],rejected:0},passages,'전면 금지'),false)
 })

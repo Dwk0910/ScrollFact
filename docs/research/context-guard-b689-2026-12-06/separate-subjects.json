@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "original",
+  "analysisId": "461986c2-ec79-4dd1-aa47-f130cd97a591",
+  "snapshotId": "d1873b38-ea1a-4d7e-af1b-f387512fab09",
+  "document": {
+    "url": "https://example.org/separate-subjects",
+    "title": "중앙관과 분관 이용 안내"
+  },
+  "htmlBytes": 531,
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > article > p:nth-of-type(1)",
+      "text": "중앙관의 일반 도서 대출 기간은 21일이다. 중앙관 이용자는 대출증을 제시해야 한다."
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > article > p:nth-of-type(2)",
+      "text": "분관의 일반 도서 대출 기간은 14일이다. 분관은 토요일 오후 2시에 독서 모임을 연다."
+    },
+    {
+      "id": "section-3",
+      "selector": "html > body > article > p:nth-of-type(3)",
+      "text": "두 도서관 모두 반납함을 정문 오른쪽에 두고 있다. 휴관일에도 반납함에 도서를 넣을 수 있다."
+    }
+  ],
+  "comments": [],
+  "commentAreaDetected": false,
+  "images": [],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1"
+      ],
+      "title": "중앙관 도서 대출 안내",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "중앙관의 일반 도서 대출 기간은 21일이에요. 중앙관을 이용할 때는 대출증을 제시해야 해요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-2"
+      ],
+      "title": "분관 대출 및 독서 모임 안내",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-2"
+          ],
+          "text": "분관의 일반 도서 대출 기간은 14일이에요. 분관에서는 토요일 오후 2시에 독서 모임을 열어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-3",
+      "sourceIds": [
+        "section-3"
+      ],
+      "title": "도서 반납함 이용 안내",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-3"
+          ],
+          "text": "두 도서관 모두 반납함은 정문 오른쪽에 두고 있어요. 휴관일에도 반납함에 도서를 넣을 수 있어요."
+        }
+      ]
+    }
+  ],
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "중앙관의 일반 도서 대출 기간은 21일이다. 중앙관 이용자는 대출증을 제시해야 한다.",
+      "checks": [
+        {
+          "quote": "중앙관의 일반 도서 대출 기간은 21일이다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "중앙관 이용자는 대출증을 제시해야 한다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "분관의 일반 도서 대출 기간은 14일이다. 분관은 토요일 오후 2시에 독서 모임을 연다.",
+      "checks": [
+        {
+          "quote": "분관의 일반 도서 대출 기간은 14일이다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "분관은 토요일 오후 2시에 독서 모임을 연다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "kind": "body",
+      "title": "원문",
+      "summary": "두 도서관 모두 반납함을 정문 오른쪽에 두고 있다. 휴관일에도 반납함에 도서를 넣을 수 있다.",
+      "checks": [
+        {
+          "quote": "두 도서관 모두 반납함을 정문 오른쪽에 두고 있다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "휴관일에도 반납함에 도서를 넣을 수 있다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "perspectives": [],
+  "commentInterpretations": [],
+  "opinionStatus": "no_comments",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  },
+  "linkedSourceUrls": [],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 20808,
+      "outputTokens": 2626
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 17477,
+      "outputTokens": 307
+    }
+  ],
+  "inputTokens": 38285,
+  "outputTokens": 2933,
+  "contextGuard": {
+    "status": "completed",
+    "cards": [],
+    "rejected": 0
+  }
+}

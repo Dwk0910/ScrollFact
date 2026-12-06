@@ -11,6 +11,7 @@ import './design.css'
 import SettingsPanel from './SettingsPanel'
 import ReaderMarkdown from './ReaderMarkdown'
 import LoadingProgress from './LoadingProgress'
+import ContextGuard from './ContextGuard'
 import Perspectives from './Perspectives'
 import { asProfile, profileRequest, type Profile } from './profile'
 
@@ -154,11 +155,14 @@ export default function Reader() {
       </details>}
 
 
-      <details open className="analysis-section context"><summary className="section-title"><AlignLeft size={17} /><h2>현재 문단</h2><span>글 맥락 해설</span><ChevronDown className="chevron" size={16}/></summary>
+      <details open className="analysis-section context"><summary className="section-title"><AlignLeft size={17} /><h2>Context Guard</h2><span>맥락 연결</span><ChevronDown className="chevron" size={16}/></summary>
         {passage ? <div key={passage.id}>
           <nav className="paragraph-navigation" aria-label="문단 이동"><span className="selected-label">선택한 문단 · {active + 1}문단</span><button className="icon-button" disabled={active === 0} onClick={() => void jump(active - 1)} aria-label="이전 문단"><ChevronLeft size={14} /></button><span>{active + 1} / {result!.passages.length}</span><button className="icon-button" disabled={active === result!.passages.length - 1} onClick={() => void jump(active + 1)} aria-label="다음 문단"><ChevronRight size={14} /></button></nav>
+          {original && <ContextGuard report={original.contextGuard} passages={original.passages} active={active} jump={id=>void jumpSource(id)}/>}
+          {block && <details className="guard-reading"><summary>이 대목의 흐름 해설 <ChevronDown size={14}/></summary>
           {block && <section className="reading-context"><h3>기사 맥락 <small>{active + 1}문단</small></h3>{unit ? <><h4>{unit.title}</h4>{unit.paragraphs.map((p,i) => <ReaderMarkdown key={i} text={p.text}/>)}<p className="caption">연결된 원문 {unit.sourceIds.map(id => original!.passages.findIndex(p => p.id === id)+1).join('·')}문단</p></> : <ReaderMarkdown text={block.summary} checks={block.checks} />}{Array.from(new Set(block.checks.flatMap(c => c.evidence.map(e => e.url)))).map(url => <a className="context-source" key={url} href={url} target="_blank" rel="noopener noreferrer">{new URL(url).hostname} <ExternalLink size={12} /></a>)}</section>}
-          {block && <details open className="article-evidence"><summary><span>문장별 확인 포인트</span><ChevronDown size={16} aria-hidden="true" /></summary><ul className="paragraph-judgments">{block.checks.map((c, i) => <li key={i} className={`check check-${c.status}`}><span className="check-label">{labels[c.status]}</span><q className="judgment-quote">{c.quote}</q><ReaderMarkdown text={c.reason} />{c.evidence.map((e, j) => <a key={j} href={e.url} target="_blank" rel="noopener noreferrer"><span>{new URL(e.url).hostname} <ExternalLink size={11} /></span><q>{e.quote}</q></a>)}</li>)}{!block.checks.length && <li className="empty-copy">이 문단에 표시할 구절별 판단이 없어요.</li>}</ul></details>}
+          </details>}
+          {block && <details className="article-evidence"><summary><span>문장별 확인 포인트</span><ChevronDown size={16} aria-hidden="true" /></summary><ul className="paragraph-judgments">{block.checks.map((c, i) => <li key={i} className={`check check-${c.status}`}><span className="check-label">{labels[c.status]}</span><q className="judgment-quote">{c.quote}</q><ReaderMarkdown text={c.reason} />{c.evidence.map((e, j) => <a key={j} href={e.url} target="_blank" rel="noopener noreferrer"><span>{new URL(e.url).hostname} <ExternalLink size={11} /></span><q>{e.quote}</q></a>)}</li>)}{!block.checks.length && <li className="empty-copy">이 문단에 표시할 구절별 판단이 없어요.</li>}</ul></details>}
           <details className="original"><summary><ChevronDown size={14} aria-hidden="true" />원문 보기 · {active + 1}문단</summary><blockquote>{passage.text}</blockquote><button className="source-link" onClick={() => void jump(active)}>원문 위치 <ExternalLink size={12} /></button></details>
         </div> : <p className="empty-copy">분석할 본문을 찾지 못했어요. 원문 추출 범위를 확인해야 해요.</p>}
       </details>

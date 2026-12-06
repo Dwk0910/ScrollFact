@@ -8,7 +8,9 @@ public final class ReadingNarrative {
     private ReadingNarrative() {}
     public record Paragraph(List<String> sourceIds,String text) {}
     public record Draft(String endSourceId,String title,List<Paragraph> paragraphs) {}
-    public record Completion(List<Unit> readingUnits,String model,long inputTokens,long outputTokens) {}
+    public record Completion(List<Unit> readingUnits,String model,long inputTokens,long outputTokens,ContextGuard.Report contextGuard) {
+        public Completion(List<Unit> units,String model,long input,long output){this(units,model,input,output,ContextGuard.unavailable());}
+    }
     public record Result(String schemaVersion, String kind, String analysisId, String snapshotId,
                          DocumentInfo document, long htmlBytes, List<Passage> passages, List<Unit> readingUnits,
                          String model, long inputTokens, long outputTokens, Scope scope, DocumentContext context, List<String> linkedSourceUrls) {}

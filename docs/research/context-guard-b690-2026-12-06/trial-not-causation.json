@@ -1,0 +1,199 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "original",
+  "analysisId": "de59d4e6-cf40-4927-90d5-885a4bb9f654",
+  "snapshotId": "bb065509-c768-44ca-84e3-3d59caa9c3df",
+  "document": {
+    "url": "https://example.org/trial-not-causation",
+    "title": "신규 앱으로 업무 속도 두 배 향상"
+  },
+  "htmlBytes": 697,
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > article > p:nth-of-type(1)",
+      "text": "다온팀은 시범 운영에서 작업 처리 속도가 기존보다 두 배 빨라졌다고 발표했다."
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > article > p:nth-of-type(2)",
+      "text": "시범 운영에는 같은 부서의 자원자 12명이 참여했다. 기존 방식은 지난달 기록과 비교했다."
+    },
+    {
+      "id": "section-3",
+      "selector": "html > body > article > p:nth-of-type(3)",
+      "text": "운영팀은 앱이 개선 원인일 가능성이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔다."
+    },
+    {
+      "id": "section-4",
+      "selector": "html > body > article > p:nth-of-type(4)",
+      "text": "시범 기간은 2주였다. 전체 부서 도입 여부는 아직 결정하지 않았다."
+    }
+  ],
+  "comments": [],
+  "commentAreaDetected": false,
+  "images": [],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "title": "시범 운영 결과와 비교 기준",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1"
+          ],
+          "text": "다온팀은 시범 운영에서 작업 처리 속도가 기존보다 두 배 빨라졌다고 발표했어요."
+        },
+        {
+          "sourceIds": [
+            "section-2"
+          ],
+          "text": "시범 운영에는 같은 부서의 자원자 12명이 참여했으며, 기존 방식과의 비교는 지난달 기록을 기준으로 삼았어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-3"
+      ],
+      "title": "개선 원인에 대한 운영팀의 입장",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-3"
+          ],
+          "text": "운영팀은 신규 앱이 개선 원인일 **가능성**이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-3",
+      "sourceIds": [
+        "section-4"
+      ],
+      "title": "시범 기간과 향후 도입 계획",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-4"
+          ],
+          "text": "시범 기간은 2주였으며, 전체 부서에 도입할지는 아직 결정되지 않았어요."
+        }
+      ]
+    }
+  ],
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "다온팀은 시범 운영에서 작업 처리 속도가 기존보다 두 배 빨라졌다고 발표했다.",
+      "checks": [
+        {
+          "quote": "다온팀은 시범 운영에서 작업 처리 속도가 기존보다 두 배 빨라졌다고 발표했다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "시범 운영에는 같은 부서의 자원자 12명이 참여했다. 기존 방식은 지난달 기록과 비교했다.",
+      "checks": [
+        {
+          "quote": "시범 운영에는 같은 부서의 자원자 12명이 참여했다. 기존 방식은 지난달 기록과 비교했다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-3",
+      "kind": "body",
+      "title": "원문",
+      "summary": "운영팀은 앱이 개선 원인일 가능성이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔다.",
+      "checks": [
+        {
+          "quote": "운영팀은 앱이 개선 원인일 가능성이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "kind": "body",
+      "title": "원문",
+      "summary": "시범 기간은 2주였다. 전체 부서 도입 여부는 아직 결정하지 않았다.",
+      "checks": [
+        {
+          "quote": "시범 기간은 2주였다. 전체 부서 도입 여부는 아직 결정하지 않았다.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "perspectives": [],
+  "commentInterpretations": [],
+  "opinionStatus": "no_comments",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {},
+    "lists": [],
+    "quotations": [],
+    "sourceAuthors": {}
+  },
+  "linkedSourceUrls": [],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 21010,
+      "outputTokens": 3194
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 17516,
+      "outputTokens": 273
+    }
+  ],
+  "inputTokens": 38526,
+  "outputTokens": 3467,
+  "contextGuard": {
+    "status": "completed",
+    "cards": [
+      {
+        "id": "context-1",
+        "kind": "uncertainty",
+        "heading": "앱 덕분에 속도가 확실히 두 배 빨라졌다고 단정하기는 어려워요",
+        "anchor": {
+          "sourceId": "$title",
+          "quote": "신규 앱으로 업무 속도 두 배 향상"
+        },
+        "related": [
+          {
+            "sourceId": "section-3",
+            "quote": "운영팀은 앱이 개선 원인일 가능성이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔다."
+          }
+        ],
+        "explanation": "제목만 보면 신규 앱 도입으로 업무 속도가 확실히 두 배 빨라진 것처럼 보일 수 있어요. 하지만 본문에서는 운영팀이 앱이 원인일 가능성을 언급하면서도, 업무량이나 인원 구성이 달라 앱만의 효과인지는 아직 확인하지 못했다고 밝혔어요.",
+        "boundary": "이 시범 결과만으로 앞으로 다른 업무 환경에서도 무조건 속도가 두 배 빨라진다고 장담할 수는 없어요."
+      }
+    ],
+    "rejected": 0
+  }
+}

@@ -349,8 +349,26 @@ export function createReaderAnalyzer(baseUrl: string) {
 }
 
 
+export type ContextQuote = { sourceId: string; quote: string }
+export type ContextCard = { id: string; kind: 'condition'|'scope'|'attribution'|'uncertainty'|'statistic'|'contradiction'; heading: string; anchor: ContextQuote; related: ContextQuote[]; explanation: string; boundary: string }
+export type ContextReport = { status: 'completed'|'partial'|'not_analyzed'; cards: ContextCard[]; rejected: number }
+export function validContextGuard(value: unknown, passages: {id:string;text:string}[], title:string): value is ContextReport {
+  if (!isRecord(value) || !['completed','partial','not_analyzed'].includes(String(value.status)) || !Array.isArray(value.cards)
+    || value.cards.length>24 || !Number.isSafeInteger(value.rejected) || Number(value.rejected)<0) return false
+  const sources=new Map(passages.map(p=>[p.id,p.text])); sources.set('$title',title)
+  const quote=(q:unknown):q is ContextQuote=>isRecord(q)&&typeof q.sourceId==='string'&&typeof q.quote==='string'&&!!q.quote.trim()&&q.quote.length<=1200&&!!sources.get(q.sourceId)?.includes(q.quote)
+  const ids=new Set<string>()
+  return value.cards.every(c=>{
+    if(!isRecord(c)||typeof c.id!=='string'||ids.has(c.id)||!['condition','scope','attribution','uncertainty','statistic','contradiction'].includes(String(c.kind))
+      ||!(['heading','explanation','boundary'] as const).every(k=>typeof c[k]==='string'&&!!c[k].trim()&&c[k].length<=700)
+      ||!quote(c.anchor)||!Array.isArray(c.related)||!c.related.length||c.related.length>6||!c.related.every(quote))return false
+    ids.add(c.id);return true
+  }) && (value.status!=='not_analyzed'||value.cards.length===0)
+}
+
 export interface OriginalResult extends Omit<ReaderResult, 'kind' | 'schemaVersion' | 'blocks' | 'model' | 'excludedBlocks'> {
   kind: 'original'
+  contextGuard?: ContextReport
   schemaVersion: '1.0'
   comments: NonNullable<ReaderResult['comments']>
   images: ReaderImage[]
@@ -379,6 +397,7 @@ export function isOriginalResult(value: unknown): value is OriginalResult {
       && Number.isSafeInteger(s.outputTokens) && Number(s.outputTokens) >= 0)) return false
   if (!isReaderResult({ ...value, kind: 'reader', schemaVersion: '2.0', blocks: value.sourceBlocks, model: '', excludedBlocks: 0 })) return false
   const data = value as unknown as OriginalResult
+  if (data.contextGuard !== undefined && !validContextGuard(data.contextGuard,data.passages,data.document.title)) return false
   const body = new Set(data.passages.map(p => p.id)), covered = new Set<string>(), units = new Set<string>()
   for (const unit of data.readingUnits) {
     if (!isRecord(unit) || typeof unit.id !== 'string' || units.has(unit.id) || typeof unit.title !== 'string'

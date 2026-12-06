@@ -206,7 +206,7 @@ public class AnalysisService {
                             image.material().caption().isBlank()?"본문 이미지":image.material().caption(),image.available(),image.failure())).toList(),
                         result.readingUnits(),result.sourceBlocks(),result.perspectives(),result.commentInterpretations(),
                         page.comments().isEmpty()?"no_comments":"analyzed","not_requested",page.context(),page.sourceUrls(),
-                        result.stages(),result.inputTokens(),result.outputTokens()));
+                        result.stages(),result.inputTokens(),result.outputTokens(),result.contextGuard()));
                     return;
                 }
                 var completionResult = selectedReader.analyze(evaluationInput);

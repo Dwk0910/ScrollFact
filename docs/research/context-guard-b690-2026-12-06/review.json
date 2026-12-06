@@ -1,0 +1,133 @@
+[
+  {
+    "case": "scope-and-statistic",
+    "elapsedSeconds": 16.393,
+    "job": {
+      "analysisId": "2c8eb610-65a7-470b-a045-3e133d52a590",
+      "snapshotId": "a76b7d7a-a7ae-4367-bad9-6124958ea2c5",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 5,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    },
+    "guard": {
+      "status": "completed",
+      "cards": [
+        {
+          "id": "context-1",
+          "kind": "scope",
+          "heading": "전면 유료화가 아니며 무료 이용 대상이 있어요",
+          "anchor": {
+            "sourceId": "$title",
+            "quote": "예약 공간 전면 유료화, 주민 60%가 이용"
+          },
+          "related": [
+            {
+              "sourceId": "section-4",
+              "quote": "요금 부과 대상은 2층 회의실이며 1층 열람실은 무료다. 청소년 동아리는 회의실을 무료로 이용할 수 있다."
+            }
+          ],
+          "explanation": "제목의 '전면 유료화'라는 표현만 보면 모든 예약 공간에 요금이 부과되는 것처럼 보일 수 있어요. 하지만 실제 요금 부과 대상은 2층 회의실에 한하며, 1층 열람실과 청소년 동아리의 회의실 이용은 무료예요.",
+          "boundary": "모든 예약 공간에 예외 없이 요금이 부과된다고 볼 수는 없어요."
+        },
+        {
+          "id": "context-2",
+          "kind": "statistic",
+          "heading": "주민 60% 이용은 설문 응답자 기준이에요",
+          "anchor": {
+            "sourceId": "section-2",
+            "quote": "센터는 주민의 이용률이 60%라고 밝혔다."
+          },
+          "related": [
+            {
+              "sourceId": "section-5",
+              "quote": "60%는 설문에 응답한 주민 100명 중 60명이 이용한 비율이다. 전체 주민 1000명의 이용률은 조사하지 않았다."
+            }
+          ],
+          "explanation": "발표 내용만 보면 모든 주민의 60%가 이용하는 것처럼 읽힐 수 있어요. 하지만 이 수치는 설문에 응답한 주민 100명 중 60명이 이용한 비율이며, 전체 주민 1000명의 이용률은 조사되지 않았어요.",
+          "boundary": "전체 주민의 60%가 공간을 이용한다고 확정할 수는 없어요."
+        }
+      ],
+      "rejected": 0
+    },
+    "inputTokens": 38648,
+    "outputTokens": 5440,
+    "manualReview": {
+      "passed": [
+        "제목의 전면 유료화와 두 무료 예외 연결",
+        "통계 표본 100명과 전체 주민 1000명 구별",
+        "관련 원문 인용 일치"
+      ],
+      "limits": [
+        "알려진 실패를 재검증한 단회이며 범용 재현율이 아님"
+      ]
+    }
+  },
+  {
+    "case": "trial-not-causation",
+    "elapsedSeconds": 12.116,
+    "job": {
+      "analysisId": "de59d4e6-cf40-4927-90d5-885a4bb9f654",
+      "snapshotId": "bb065509-c768-44ca-84e3-3d59caa9c3df",
+      "status": "completed",
+      "progress": {
+        "stage": "validating",
+        "paragraphs": 4,
+        "comments": 0,
+        "commentAreaDetected": false,
+        "images": 0,
+        "imagesCompleted": 0,
+        "imagesFailed": 0,
+        "attempt": 0,
+        "maxAttempts": 0,
+        "retryAt": 0,
+        "operation": "reading_sources"
+      }
+    },
+    "guard": {
+      "status": "completed",
+      "cards": [
+        {
+          "id": "context-1",
+          "kind": "uncertainty",
+          "heading": "앱 덕분에 속도가 확실히 두 배 빨라졌다고 단정하기는 어려워요",
+          "anchor": {
+            "sourceId": "$title",
+            "quote": "신규 앱으로 업무 속도 두 배 향상"
+          },
+          "related": [
+            {
+              "sourceId": "section-3",
+              "quote": "운영팀은 앱이 개선 원인일 가능성이 있다고 보지만, 업무량과 인원 구성이 달라 앱만의 효과인지는 확인하지 못했다고 밝혔다."
+            }
+          ],
+          "explanation": "제목만 보면 신규 앱 도입으로 업무 속도가 확실히 두 배 빨라진 것처럼 보일 수 있어요. 하지만 본문에서는 운영팀이 앱이 원인일 가능성을 언급하면서도, 업무량이나 인원 구성이 달라 앱만의 효과인지는 아직 확인하지 못했다고 밝혔어요.",
+          "boundary": "이 시범 결과만으로 앞으로 다른 업무 환경에서도 무조건 속도가 두 배 빨라진다고 장담할 수는 없어요."
+        }
+      ],
+      "rejected": 0
+    },
+    "inputTokens": 38526,
+    "outputTokens": 3467,
+    "manualReview": {
+      "passed": [
+        "시범 관찰과 앱의 인과 효과 미확정 구별",
+        "제목에서 원인 미확인 구절로 이동 가능"
+      ],
+      "limits": [
+        "다른 환경에서 무조건이라고 확대하는 표현은 독자 안내의 가정이며 원문 인용 아님",
+        "합성 새 사례 단회"
+      ]
+    }
+  }
+]
