@@ -4,7 +4,7 @@
 
 **새 컴퓨터에서 AI와 이어서 작업할 때는 [AGENTS.md](AGENTS.md)와 [AI 인수인계](docs/ai/HANDOFF.md)를 먼저 읽게 하세요.** 이 자료는 프로젝트 대화의 주요 결정과 현재 코드를 정리한 것이며 Codex 채팅 세션 전체를 복원하는 파일은 아닙니다.
 
-**새 프론트엔드 개발:** [현재·예정 API 인수인계](frontend/docs/api-handoff/README.md)에 모드별 응답, TypeScript 타입, JSON 예시, 원문 연결·의견 게이지·로딩 처리 및 외부 검증/Context Guard 예정 계약을 정리했습니다. 구현된 API와 미구현 설계안을 구분해서 사용하세요.
+**새 프론트엔드 개발:** [현재·예정 API 인수인계](frontend/docs/api-handoff/README.md)에 모드별 응답, TypeScript 타입, JSON 예시, 원문 연결·의견 게이지·로딩 처리 및 Context Guard 현재 계약·외부 검증 예정 계약을 정리했습니다. 구현된 API와 미구현 설계안을 구분해서 사용하세요.
 
 ## 다른 컴퓨터에서 가장 간단하게 테스트
 

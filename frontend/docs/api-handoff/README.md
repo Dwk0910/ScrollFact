@@ -27,14 +27,14 @@
 | 여러 짧은 본문을 의미 단위로 묶는 해설 | `mode=narrative` 구현, 기존 화면 미연결 | `readingUnits`, 해설별 `sourceIds`, 본문 맥락 메타데이터 |
 | 댓글 읽기 후 관점 묶기 | `mode=perspectives` 구현, 기존 화면 미연결 | 관점 그룹 + 댓글별 대상·입장·이유·조건 |
 | 한 댓글의 여러 쟁점·입장 표현 | 연구 구현만 있음 | 운영 API에는 없음 |
-| Context Guard: 다른 대목의 조건·예외 연결 | 연구 구현만 있음 | 운영 API에는 없음 |
+| Context Guard: 다른 대목의 조건·예외 연결 | original 응답의 contextGuard | 원문 인용 대조·맥락 창 연결, 외부 검증 아님 |
 | 사용자 추가 실행 외부 사실 검증 | 방향 확정, 새 API 미구현 | 현재 1단계는 `not_requested` |
 | Groq 모델 연결 | ReplyGuard 운영 경로 + 별도 연구 경로 | 일반 분석 설정에서는 선택 불가; ReplyGuard는 서버 환경 키 사용 |
 | ReplyGuard 답글 검토 | 동기 POST 구현 | 제안 여부·오해 유형·원문/초안 인용·수정 답글 |
 | 모델별 상세 사용량·성능 집계 | 연구 CSV/JSON 자동 기록 | 공개 대시보드 API 없음 |
 | 점수·전체 신뢰도 등급 | 과거 호환 API만 존재 | 새 화면에 사용하지 않음 |
 
-**새 화면에서 본문 해설·구절/이미지·댓글 관점을 함께 받으려면 `mode=original`을 사용한다.** [통합 원문 분석](#2026-12-05-통합-원문-분석-original)에 연결할 필드를 정리했다. Context Guard와 외부 검증은 포함되지 않는다. 단독 `narrative` 응답에 구절 판단·관점·이미지 설명이 있다고 가정하지 않는다. 구조 검증은 의미 정확도 인증이 아니다.
+**새 화면에서 본문 해설·구절/이미지·댓글 관점을 함께 받으려면 `mode=original`을 사용한다.** [통합 원문 분석](#2026-12-05-통합-원문-분석-original)에 연결할 필드를 정리했다. Context Guard는 contextGuard 필드로 포함되며 외부 검증은 포함되지 않는다. 단독 `narrative` 응답에 구절 판단·관점·이미지 설명이 있다고 가정하지 않는다. 구조 검증은 의미 정확도 인증이 아니다.
 
 ## 2. 접속과 공통 규칙
 
@@ -156,7 +156,7 @@ block.kind는 실제 반환 경로에서 `body | opinion`. 구형 모델의 `aux
 - `scope={analyzedContent:"body_text",commentsNotAnalyzed,imagesNotAnalyzed,verificationStatus:"not_requested"}`.
 - `context`, `linkedSourceUrls` 제공. **댓글 해석·관점 게이지·이미지 해설·5분류 checks는 제공하지 않는다.** 이를 빈 결과로 해석해 “의견 없음/문제 없음”으로 표시하지 않는다.
 - 묶음 ID를 CSS selector나 원문 ID로 쓰지 않는다. 스크롤 연동은 unit.sourceIds→passages.selector를 통해 연결한다. 문장 단위 스크롤 스냅은 만들지 않는다.
-- 현재 단위는 연속 원문을 묶는 방식이다. 하나의 긴 passage를 여러 unit으로 쪼개는 기능, 비연속 unit은 없다. 비연속 맥락은 향후 Context Guard의 별도 관계다.
+- 현재 단위는 연속 원문을 묶는 방식이다. 하나의 긴 passage를 여러 unit으로 쪼개는 기능, 비연속 unit은 없다. 비연속 맥락은 contextGuard.cards의 별도 원문 관계다.
 
 ### 4.3 `perspectives` — 댓글 전용 읽기·분류
 
@@ -288,7 +288,7 @@ Gemini 한도 응답: `{model,rpm,tpm,userConfigured,updatedAt,scope:"server_mod
 2. 캡처·작업 생성·폴링·취소·만료·설정 오류를 먼저 연결한다. 운영 확장에는 original 모드와 결과 검증기가 연결되어 있다.
 3. original.readingUnits의 의미 단위 해설을 위에, 접힌 원문을 아래에 둔다. 스크롤은 원문 문단 기준이며 카드 단위와 DOM 조각을 분리한다.
 4. original.perspectives의 실제 댓글만 게이지로 묶고, commentInterpretations에서 이유·조건을 읽는다. 댓글 영역만 존재/댓글 없음/분석 실패를 별도 화면 상태로 확인한다.
-5. 현재 서버에 없는 Context Guard·외부 검증·복수 입장은 mock 어댑터와 feature flag로 준비한다. 예정 endpoint를 현재 서버에 주기적으로 호출하지 않는다.
+5. 현재 서버에 없는 외부 검증·복수 입장은 mock 어댑터와 feature flag로 준비한다. 예정 endpoint를 현재 서버에 주기적으로 호출하지 않는다.
 6. 원문 변경·중복 quote·selector 불일치·Markdown·긴 해설·이미지 실패·재시도·새 설정 적용 중 구작업 완료를 함께 검증한다.
 
 기존 확장의 original 연결과 ReplyGuard 연결은 완료했다. 새 프론트 개발자는 위 인수 기준을 그대로 적용한다. 예정 계약은 여전히 미구현이다.
@@ -348,3 +348,12 @@ Gemini 한도 응답: `{model,rpm,tpm,userConfigured,updatedAt,scope:"server_mod
 
 ### 최신 회귀 상태
 B664에서 과거 조건·행위자·기호 오류는 해당 실행에서 재발하지 않았다. 이전 B642/B645 결과는 당시 기록으로 보존한다. 새 자료 B658/B659/B661도 제한된 실사용 기준으로 검토했다. 이것은 범용 정확도나 전체 서비스 성공률 보장이 아니다. [최종 연구 기록](../../../docs/research/final-semantic-regression-b664-2026-12-05/experiment.json). 프론트는 오류가 없다고 가정하지 말고 원문 확인과 실패 처리를 유지한다.
+
+
+## 2026-12-06 Context Guard 연결
+
+`original.contextGuard`는 `{status,cards,rejected}`다. 예전 저장 결과에서 필드가 없으면 미분석으로 처리한다. `completed`와 빈 cards는 표시할 관계를 찾지 못했다는 뜻이며 정확성 인증이 아니다. `partial`이면 원문 인용 검사를 통과하지 못한 카드가 제외되었음을 표시한다. 카드 원문의 정확한 연속 인용과 ID를 서버·클라이언트에서 검사하며 의미 관계가 참임을 인증하지는 않는다.
+
+각 카드는 `anchor`, `related[]`(sourceId,quote), `kind`, `heading`, `explanation`, `boundary`를 가진다. `$title`은 document.title을 가리키며 그 밖의 ID는 본문 passages에 있어야 한다. 제목 카드는 첫 문단에서 표시한다. 관련 문단을 읽을 때도 같은 연결을 확인할 수 있다. 원문 이동은 기존 jumpSource를 사용한다. 모델의 해설 문장을 원문 인용으로 쓰지 않는다.
+
+본문 생성 호출에서 함께 생성하므로 안내용 추가 생성 호출은 없다. 별도 v2 endpoint가 생긴 것은 아니다. 기존 SSE와 최종 결과 검사는 유지한다. ReplyGuard의 문맥 수집은 가장 관련된 본문과 연결된 조건을 우선 포함하고, 선택한 문단의 뒤쪽 조건을 임의로 잘라내지 않는다.

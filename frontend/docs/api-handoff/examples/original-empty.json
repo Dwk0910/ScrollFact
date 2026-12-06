@@ -99,5 +99,10 @@
     }
   ],
   "inputTokens": 1900,
-  "outputTokens": 500
+  "outputTokens": 500,
+  "contextGuard": {
+    "status": "not_analyzed",
+    "cards": [],
+    "rejected": 0
+  }
 }

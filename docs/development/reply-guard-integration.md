@@ -141,7 +141,7 @@ Reader가 기존 `SF_WATCH_SECTIONS` 메시지를 원문 탭으로 보낸다. �
 {"draft":"작성 중인 초안","style":0,"previous":[],"sources":[{"id":"p1","kind":"본문","text":"실제 원문","summary":"분석 해설"}]}
 ```
 
-- style: 0 상대 근거, 1 범위 확인, 2 내 입장. draft 4000자, 원문 최대4개(각1800자), previous 최대3개.
+- style: 0 상대 근거, 1 범위 확인, 2 내 입장. draft 4000자, 원문 최대4개(각6000자), previous 최대3개.
 - 반환: needed(boolean), issue, draftQuote, sourceId, quote, reason, text. 수정 없음은 needed=false. 실패는 HTTP 오류이며 수정 없음으로 취급하지 않는다.
 - 실제 원문/초안 양쪽 인용을 서버·클라이언트에서 검증한다. 인용 일치만으로 의미 보존까지 검증된 것은 아니다.
 - 기존 linkedContext의 본문 최대3개+같은 스레드의 유일한 댓글1개를 사용한다. 전체 글을 모두 검토했다고 표현하면 안 된다. 대명사/장거리 맥락·댓글 대상 감지는 후속 개선 대상이다.

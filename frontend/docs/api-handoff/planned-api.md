@@ -151,7 +151,10 @@ interface PerspectiveTopics {
 
 질문·인용·설명만 하는 댓글은 본인의 찬반으로 강제 분류하지 않는다. 숨은 의도·양보 조건·공통 목표를 생성하지 않는다. 원문에 이유가 없으면 빈 reason을 유지한다. 지금 연구의 추출·그룹화 결과에는 의미 오류가 남아 있어 이 계약을 구현해도 품질 검증이 필요하다.
 
-## 5. Context Guard
+## 5. Context Guard의 향후 확장
+
+2026-12-06: 기본 안내는 현재 `original.contextGuard`로 구현했다. 아래 v2의 TextAnchor/applicability 계약은 여전히 제안이며 현재 반환 필드가 아니다. 운영 계약은 README의 Context Guard 연결을 따른다.
+
 
 원문 한 대목과 다른 곳의 조건·예외·화자·시간·범위를 연결한다. 원문 해설이나 외부 사실 검증 결과와 분리해서 노출한다.
 

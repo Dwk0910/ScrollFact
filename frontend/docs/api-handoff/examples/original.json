@@ -183,5 +183,10 @@
     }
   ],
   "inputTokens": 3100,
-  "outputTokens": 900
+  "outputTokens": 900,
+  "contextGuard": {
+    "status": "not_analyzed",
+    "cards": [],
+    "rejected": 0
+  }
 }

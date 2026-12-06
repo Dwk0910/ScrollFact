@@ -103,6 +103,11 @@ export interface CombinedOriginalResult extends ResultIdentity {
   kind: 'original'; schemaVersion: '1.0'; htmlBytes: number
   passages: Passage[]; comments: Passage[]; commentAreaDetected: boolean; images: ImageResult[]
   readingUnits: ReadingUnit[]
+  contextGuard?: { status: 'completed'|'partial'|'not_analyzed'; rejected: number; cards: {
+    id: string; kind: 'condition'|'scope'|'attribution'|'uncertainty'|'statistic'|'contradiction'; heading: string;
+    anchor: { sourceId: string; quote: string }; related: { sourceId: string; quote: string }[];
+    explanation: string; boundary: string
+  }[] }
   /** Source-level checks/image descriptions. Text summaries are source copies; check.reason is fixed stage-1 status guidance. */
   sourceBlocks: Block[]
   perspectives: Perspective[]; commentInterpretations: CommentInterpretation[]
