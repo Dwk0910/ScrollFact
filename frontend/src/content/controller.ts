@@ -502,7 +502,8 @@ export function mountContentController(host: ContentHost) {
           const rows=message.targets.filter(t=>typeof t.text==='string' && targets.has(t.id))
           const passages=new Set(info.passageIds),comments=new Set(info.commentIds)
           const data:ReaderLink={passages:rows.filter(t=>passages.has(t.id)),comments:rows.filter(t=>comments.has(t.id)),
-            blocks:info.blocks,perspectives:info.perspectives}
+            blocks:info.blocks,perspectives:info.perspectives,
+            contextLinks:Array.isArray(info.contextLinks)?info.contextLinks.filter((v:unknown):v is {from:string;to:string}=>isRecord(v)&&typeof v.from==='string'&&typeof v.to==='string'&&passages.has(v.from)&&passages.has(v.to)):[]}
           const url=location.href
           // Keep the analysis available after closing the panel. Recheck every source on use.
           host.setReplyContext((field,draft)=>location.href!==url?visibleContext(field):

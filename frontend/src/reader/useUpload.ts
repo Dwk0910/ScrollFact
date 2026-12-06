@@ -88,6 +88,7 @@ export function useUpload(followSource = true, settingsScope = '') {
             ? response.readingUnits.flatMap(unit => unit.paragraphs.filter(p => p.sourceIds.includes(id)).map(p => p.text)).join('\n\n') || summary
             : summary})),
           perspectives: reader.perspectives,
+          contextLinks: response.kind === 'original' ? (response.contextGuard?.cards || []).flatMap(c=>c.related.map(q=>({from:c.anchor.sourceId==='$title'?response.passages[0]?.id:c.anchor.sourceId,to:q.sourceId}))) : [],
           passageIds: response.passages.map(p=>p.id),
           commentIds: (reader.comments||[]).map(c=>c.id),
         } : null,

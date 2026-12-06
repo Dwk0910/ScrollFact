@@ -1,7 +1,8 @@
 export type Evidence={id:string;kind:'본문'|'상대 댓글';text:string;summary?:string;perspective?:string}
-export type ReplyContext={origin:'ScrollFact'|'화면 원문'|'체험 예시';sources:Evidence[]}
+export type ReplyContext={origin:'ScrollFact'|'화면 원문'|'체험 예시';sources:Evidence[];incomplete?:boolean}
 export type ContextReader=(field:HTMLElement,draft:string)=>ReplyContext
 export type ReaderLink={
+  contextLinks?:{from:string;to:string}[]
   passages:{id:string;selector:string;text:string}[]
   comments?:{id:string;selector:string;text:string}[]
   blocks:{id:string;summary:string}[]
@@ -39,10 +40,10 @@ export function linkedContext(data:ReaderLink,field:HTMLElement,draft:string,
   if(thread)for(const c of data.comments||[]){
     if(!threadText.includes(normalize(c.text).slice(0,32)))continue
     const live=resolve(c.selector,c.text)
-    if(!live || !thread.contains(live.element) || live.element.contains(field) || normalize(live.text)!==normalize(c.text))continue
+    if(c.text.length>6000 || !live || !thread.contains(live.element) || live.element.contains(field) || normalize(live.text)!==normalize(c.text))continue
     const group=data.perspectives.find(g=>g.entries.some(e=>e.blockId===c.id && c.text.includes(e.quote)))
     const entry=group?.entries.find(e=>e.blockId===c.id && c.text.includes(e.quote))
-    comments.push({id:c.id,kind:'상대 댓글',text:c.text.slice(0,1800),
+    comments.push({id:c.id,kind:'상대 댓글',text:c.text,
       perspective:entry?group!.label+' · '+entry.reason:undefined})
   }
   if(comments.length===1)sources.push(comments[0])
@@ -52,12 +53,19 @@ export function linkedContext(data:ReaderLink,field:HTMLElement,draft:string,
     const keys=terms(p.text+' '+(summaries.get(p.id)||''))
     return {p,score:[...keys].filter(k=>k.length>1 && words.has(k)).length}
   }).sort((a,b)=>b.score-a.score)
-  for(const {p} of ranked.slice(0,8)){
+  // Include a distant condition before unrelated lexical matches. Never crop away an exception.
+  const first=ranked[0]?.p
+  const connected=first?(data.contextLinks||[]).flatMap(e=>e.from===first.id?[e.to]:e.to===first.id?[e.from]:[]):[]
+  const ordered=[...(first?[first]:[]),...connected.flatMap(id=>data.passages.filter(p=>p.id===id)),...ranked.slice(1,8).map(r=>r.p)]
+  const used=new Set<string>()
+  for(const p of ordered){
+    if(used.has(p.id)||p.text.length>6000)continue
+    used.add(p.id)
     const live=resolve(p.selector,p.text)
     if(!live || live.element.contains(field) || normalize(live.text)!==normalize(p.text))continue
-    sources.push({id:p.id,kind:'본문',text:p.text.slice(0,1600),summary:summaries.get(p.id)?.slice(0,350)})
+    sources.push({id:p.id,kind:'본문',text:p.text,summary:summaries.get(p.id)?.slice(0,350)})
     if(sources.filter(s=>s.kind==='본문').length===3)break
   }
   if(!sources.length)return visible
-  return {origin:'ScrollFact',sources}
+  return {origin:'ScrollFact',sources,incomplete:connected.some(id=>!sources.some(s=>s.id===id))}
 }

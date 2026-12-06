@@ -336,3 +336,19 @@ test('title로 설명된 댓글 편집기를 인식하고 일반 편집기는 �
   assert.equal(commentField(readOnly),false)
  }finally{[globalThis.HTMLElement,globalThis.HTMLTextAreaElement,globalThis.HTMLInputElement]=previous}
 })
+
+test('단어가 덜 겹치는 먼 예외도 연결하며 긴 문단의 뒤쪽 조건을 자르지 않는다',()=>{
+ const field={closest:()=>null},element={contains:()=>false}
+ const data={passages:[
+  {id:'p1',selector:'p1',text:'휴대전화 사용 제한을 시행합니다.'},
+  {id:'p2',selector:'p2',text:'휴대전화 사용 제한 관련 안내입니다.'},
+  {id:'p3',selector:'p3',text:'휴대전화 사용 제한 관련 일정입니다.'},
+  {id:'p9',selector:'p9',text:'적용 안내. '.repeat(300)+'긴급 연락은 허용합니다.'}],blocks:[],perspectives:[],contextLinks:[{from:'p1',to:'p9'}]}
+ const result=linkedContext(data,field,'휴대전화 사용 제한을 시행합니다.',(selector,text)=>({element,text}))
+ assert.equal(result.sources[1].id,'p9')
+ assert.ok(result.sources[1].text.endsWith('긴급 연락은 허용합니다.'))
+ assert.equal(result.sources.length,3)
+ const changed=linkedContext(data,field,'휴대전화 사용 제한을 시행합니다.',(selector,text)=>selector==='p9'?null:{element,text})
+ assert.ok(!changed.sources.some(s=>s.id==='p9'))
+ assert.equal(changed.incomplete,true)
+})

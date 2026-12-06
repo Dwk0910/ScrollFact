@@ -10,6 +10,8 @@ test('분석 전에는 보내지 않고, Groq 장애와 수정 불필요를 구�
   try{
     assert.equal(await reviewRemote('확정됐습니다.',{...context,origin:'화면 원문'},new AbortController().signal),null)
     assert.equal(sent.length,0)
+    await assert.rejects(reviewRemote('확정됐습니다.',{...context,incomplete:true},new AbortController().signal),/연결된 조건/)
+    assert.equal(sent.length,0)
     assert.equal(await reviewRemote('확정됐습니다.',context,new AbortController().signal),'clear')
     response={ok:false,detail:'Groq HTTP 429'}
     await assert.rejects(reviewRemote('확정됐습니다.',context,new AbortController().signal),/429/)

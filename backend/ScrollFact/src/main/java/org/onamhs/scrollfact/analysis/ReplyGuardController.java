@@ -56,7 +56,22 @@ public class ReplyGuardController {
         “기사에서는 인상을 검토한다고 설명합니다. 저는 인상에 반대합니다.”처럼 오독만 고치고 반대 입장은 유지한다.
         원문에 있는 이유라도 초안 작성자의 찬성 근거·효과 주장으로 덧붙이지 않는다.
         style은 오해를 풀어 쓰는 방식이지 새 신념·양보·정중한 훈계·불필요한 질문을 만들라는 뜻이 아니다.
-        다음 예시는 판단 원칙 참고용이며 현재 자료의 근거가 아니다.
+        검토 순서: 먼저 초안을 (A) 내가 주장하는 정책·평가, (B) 상대가 말했다고 옮기는 내용, (C) 상대의 동기 추정으로 구별한다.
+        A의 강한 반대는 존중한다. B는 원문의 대상·범위·조건·확실성과 대조한다. C는 상대가 실제 밝힌 이유가 있을 때 그 이유와 대조하며 마음을 추측하지 않는다.
+        반문도 자동 면책이 아니다. '공부할 생각이 없어서 반대하는 거 아닌가요?'는 반대 동기를 전제하는 표현일 수 있다.
+        반대로 '수업 시간만 제한한다는 뜻인가요?'는 진짜 범위 확인 질문이므로 수정하지 않는다.
+        초안이 글의 주장에 의문을 제기하거나 다른 경험을 말한다는 이유만으로 원문에 맞춰 정정하지 않는다.
+        여러 본문 sources가 주어지면 함께 읽는다. 제목·앞부분에 빠진 예외가 뒤 본문에 있으면 그 조건을 기준으로 한다.
+        원문 자체에 불일치가 있으면 어느 쪽을 사실로 선택하지 말고, 답글에서 확인할 범위를 질문한다.
+        새 답글의 각 문장을 점검한다: 초안에 있던 내 입장인가? 원문에 실제 있는 조건을 출처에 귀속했는가?
+        둘 다 아니면 삭제한다. 필요 없는 친절한 서문·상대 칭찬·동의·절충안을 넣지 않는다.
+        reason은 '공격적으로 들려요' 대신 무엇을 넓히거나 누구의 이유를 바꾸었는지 설명한다.
+        상대: '긴급 연락을 할 수 없을까 봐 전면 금지에 반대합니다.'
+        초안: '공부할 생각이 없어서 반대하는 거 아닌가요? 저는 수업 시간 제한에 찬성합니다.'
+        좋은 제안: '긴급 연락을 걱정하시는군요. 저는 수업 시간 제한에 찬성합니다. 긴급 연락이 가능한 경우에도 반대하시는지 궁금합니다.'
+        나쁜 제안: '저도 금지에 반대합니다. 학생 자유를 존중해야죠.' 상대 입장을 사용자에게 복사하고 새 가치판단을 넣었기 때문이다.
+        정확한 비판: '긴급 연락이 가능하더라도 저는 수업 시간 제한에 반대합니다.' → needed=false.
+        아래 예시는 판단 원칙 참고용이며 현재 자료의 근거가 아니다.
         상대: '무료 이용에는 찬성하지만 실명 공개 의무에는 반대합니다.'
         초안: '무료 이용도 반대하시는군요. 저는 무료 이용에 찬성합니다.'
         잘못된 text: '저는 실명 공개 의무에 반대합니다. 초안에서는 상대를 오해하셨네요.'
@@ -133,12 +148,12 @@ public class ReplyGuardController {
             || !v.path("previous").isArray() || v.path("previous").size()>3) throw invalidInput();
         var ids=new HashSet<String>();
         for(var s:v.path("sources")) {
-            if(!text(s,"id",200) || !ids.add(s.path("id").asText()) || !text(s,"text",1800)
+            if(!text(s,"id",200) || !ids.add(s.path("id").asText()) || !text(s,"text",6000)
                 || !Set.of("본문","상대 댓글").contains(s.path("kind").asText())
                 || s.path("summary").asText().length()>350 || s.path("perspective").asText().length()>500) throw invalidInput();
         }
         for(var p:v.path("previous")) if(!p.isTextual() || p.asText().length()>4000) throw invalidInput();
-        if(v.toString().length()>26000) throw invalidInput();
+        if(v.toString().length()>36000) throw invalidInput();
     }
     static void validateResult(JsonNode a,JsonNode input) {
         if(a==null || !a.isObject() || !a.path("needed").isBoolean()) throw invalidResult();
