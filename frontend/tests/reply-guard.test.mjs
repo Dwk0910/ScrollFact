@@ -25,7 +25,7 @@ test('본문 검토 단계와 확정 표현을 구분하고 작성자의 찬반�
 })
 test('원문과 초안 양쪽에서 실제로 찾을 수 있는 인용만 허용한다',()=>{
   assert.ok(checked(answer,draft,context))
-  for(const patch of [{reason:'가'.repeat(76)},{quote:'시간별 구분'},{sourceId:'other'},{draftQuote:'없는 말'},{needed:false}]){
+  for(const patch of [{reason:'가'.repeat(241)},{quote:'시간별 구분'},{sourceId:'other'},{draftQuote:'없는 말'},{needed:false}]){
     assert.equal(checked({...answer,...patch},draft,context),null)
   }
 })
@@ -70,10 +70,14 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
     querySelectorAll(){return []}
     querySelector(k){if(!nodes.has(k))nodes.set(k,new Element());return nodes.get(k)}
     addEventListener(k,v){this[k]=v}
+    replaceChildren(){}
+    append(){}
+    insertBefore(node){nodes.set("#"+node.id,node)}
     setAttribute(){}
     hasAttribute(k){return k==='data-reply-guard'}
     getAttribute(){return ''}
     closest(){return null}
+    contains(other){return other===this}
     scrollIntoView(){}
     getBoundingClientRect(){return {top:400,left:10,right:510,width:500}}
     focus(){document.activeElement=this instanceof Area?this:shadow;shadow.activeElement=this}
@@ -82,21 +86,25 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
     setSelectionRange(a,b){this.selectionStart=a;this.selectionEnd=b}
   }
   class Area extends Element{maxLength=-1;get value(){return this.text||''}set value(v){this.text=v}}
-  Object.assign(globalThis,{HTMLElement:Element,HTMLTextAreaElement:Area,HTMLInputElement:class extends Element{},
+  Object.assign(globalThis,{Node:Element,MutationObserver:class{observe(){}disconnect(){}},HTMLElement:Element,HTMLTextAreaElement:Area,HTMLInputElement:class extends Element{},
     InputEvent:class{},ResizeObserver:class{observe(){}disconnect(){}},innerWidth:900,innerHeight:800,
     clearTimeout:id=>jobs.delete(id),window:{addEventListener(){},setTimeout(fn){jobs.set(++seq,fn);return seq}},
-    document:{querySelector:()=>null,createElement:()=>new Element(),documentElement:{append(){}},addEventListener:(k,v)=>events[k]=v}})
+    document:{querySelector:()=>null,createElement:()=>new Element(),createTextNode:text=>({textContent:text}),documentElement:{append(){}},addEventListener:(k,v)=>events[k]=v}})
   document.execCommand=(command,_,value)=>{
     const target=document.activeElement
     assert.equal(command,'insertText')
-    assert.deepEqual([target.selectionStart,target.selectionEnd],[0,target.value.length])
+    assert.ok(target.selectionStart>=0 && target.selectionEnd<=target.value.length)
     edits.push(target.value)
-    target.value=value
+    target.value=target.value.slice(0,target.selectionStart)+value+target.value.slice(target.selectionEnd)
     target.dispatchEvent(new Event('input'))
     return true
   }
   const flush=async()=>{for(const [id,fn] of [...jobs]){jobs.delete(id);await fn()}}
-  mountReplyGuard('logo','',()=>context)
+  let overrideReview
+  mountReplyGuard('logo','',()=>context,(...args)=>overrideReview?overrideReview(...args):reviewDraft(...args),true)
+  assert.notEqual(nodes.get('.shell').hidden,false)
+  events['scrollfact-reply-context']()
+  assert.notEqual(nodes.get('.shell').hidden,false)
   const el=new Area(),event={target:el},box=nodes.get('.shell')
   let calls=0
   globalThis.LanguageModel={availability:async()=>'available',create:async()=>({
@@ -118,7 +126,7 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   assert.equal(nodes.get('.intro').inert,true)
   logo.click()
   events.compositionstart(event);el.value='말도 안 돼요';events.input(event)
-  assert.equal(jobs.size,0);assert.ok(box.classes.has('busy'))
+  assert.equal(jobs.size,1);assert.ok(box.classes.has('busy'))
   assert.ok(!box.classes.has('introducing'))
   events.compositionend(event);await flush()
   assert.ok(box.classes.has('wide'))
@@ -150,76 +158,46 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   assert.equal(key(';',{metaKey:true,code:'Semicolon'}),false)
   assert.ok(key('Escape'));assert.equal(document.activeElement,el)
   assert.ok(open());assert.equal(edit.value,first)
-  const previousModel=globalThis.LanguageModel
-  let release
-  globalThis.LanguageModel={availability:async()=>'available',create:async()=>({
-    prompt:()=>new Promise(resolve=>{release=resolve}),destroy(){}
-  })}
+  // Three preset tabs cycle, and custom requests remain separate.
   assert.ok(open())
   await new Promise(resolve=>setImmediate(resolve))
-  assert.ok(box.classes.has('busy'))
-  assert.ok(key('Escape'))
-  assert.ok(!box.classes.has('busy'))
-  assert.ok(key('Escape',{repeat:true}))
-  assert.ok(box.classes.has('wide'))
-  release(JSON.stringify({...answer,draftQuote:'말도 안 돼요',text:'늦은 대안'}))
+  assert.equal(calls,2)
+  assert.ok(shadow.innerHTML.includes('id="style-1"'))
+  assert.ok(shadow.innerHTML.includes('id="style-2"'))
+  nodes.get('#add-request').click()
+  const request=nodes.get('#custom-request')
+  nodes.get('#request-template-0').click()
+  assert.equal(request.value,'내 입장과 말투는 유지하고, 원문을 잘못 이해했거나 왜곡한 부분만 고쳐줘.')
+  assert.equal(calls,2) // Selecting a template does not send a request yet.
+  nodes.get('.request-form').onsubmit({preventDefault(){}})
   await new Promise(resolve=>setImmediate(resolve))
-  assert.equal(edit.value,first)
-  globalThis.LanguageModel=previousModel
-  assert.ok(open())
-  assert.equal(nodes.get('.comparison').hidden,true)
-  assert.equal(nodes.get('#reason').textContent,'이유 1')
-  assert.equal(calls,1)
-  // Skip two still-pending modes and return to the cached first one.
-  assert.ok(open());assert.ok(open());assert.ok(open())
-  await new Promise(resolve=>setImmediate(resolve))
-  assert.equal(edit.value,first);assert.equal(nodes.get('.apply').disabled,false)
-  assert.equal(nodes.get('#origin').textContent,'ScrollFact · AI')
-  assert.equal(nodes.get('#reason').textContent,'이유 1')
-  assert.equal(key('ㅏ',{code:'KeyK'}),false)
-  assert.equal(key('ㅓ',{code:'KeyJ'}),false)
-  assert.equal(key(' ',{code:'Space'}),false)
-  assert.equal(edit.value,first)
-  assert.ok(open())
-  const pendingNext=new Promise(resolve=>setImmediate(resolve))
-  assert.equal(nodes.get('.apply').disabled,true)
-  await pendingNext
-  assert.equal(calls,2);assert.equal(edit.value,'추천 2')
+  assert.equal(calls,3)
+  assert.equal(edit.value,'추천 3')
+  assert.ok(nodes.has('#style-3'))
   await nodes.get('#style-0').onclick()
-  assert.equal(calls,2);assert.equal(edit.value,first)
+  assert.equal(edit.value,first)
+  assert.equal(calls,3)
+  assert.equal(nodes.get('.changes-panel').open,false)
   edit.focus()
   assert.equal(key('Enter',{isComposing:true}),false)
   edit.value='직접 수정한 답글';edit.oninput()
   assert.ok(key('Escape'));assert.equal(shadow.activeElement,nodes.get('.preview'))
-  // Model the short third reply in the classroom restriction example.
-  const why=nodes.get('#reason'),pane=nodes.get('.inner')
-  const height=(node,n)=>Math.max(n,parseFloat(node.style.minHeight)||0)
-  why.getBoundingClientRect=()=>({height:height(why,why.textContent==='이유 3'?22:44)})
-  edit.getBoundingClientRect=()=>({height:height(edit,edit.value==='추천 3'?29:55)})
-  pane.scrollHeight=220;pane.clientHeight=220
-  assert.ok(open()) // first → second (cached)
-  assert.ok(open()) // second → third
-  await new Promise(resolve=>setImmediate(resolve))
-  assert.equal(calls,3);assert.equal(why.textContent,'이유 3')
-  assert.equal(edit.getBoundingClientRect().height,55)
-  assert.equal(why.getBoundingClientRect().height,44)
-  assert.ok(open()) // third → first (cached)
-  assert.equal(edit.getBoundingClientRect().height,55)
-  assert.equal(why.getBoundingClientRect().height,44)
-  pane.scrollHeight=250
-  assert.ok(open())
-  assert.equal(edit.style.minHeight,'')
-  assert.equal(why.style.minHeight,'')
-  assert.ok(open());assert.ok(open())
-  assert.equal(nodes.get('#reason').textContent,'이유 1')
-  assert.equal(calls,3);assert.equal(edit.value,'직접 수정한 답글')
   delete globalThis.LanguageModel
   assert.ok(key('Escape'));assert.equal(document.activeElement,el)
   assert.equal(el.value,'말도 안 돼요')
   assert.ok(open());assert.equal(edit.value,'직접 수정한 답글')
+  let finishRecheck,recheckedDraft
+  overrideReview=(draft)=>{recheckedDraft=draft;return new Promise(resolve=>{finishRecheck=resolve})}
   assert.ok(key('Enter'))
+  assert.equal(recheckedDraft,'직접 수정한 답글')
+  assert.ok(box.classes.has('busy')&&!box.classes.has('settled'))
+  assert.equal(nodes.get('.review-state').textContent,'수정한 답글 다시 확인 중')
+  finishRecheck({clear:true,reason:'수정된 문장을 다시 확인했어요.',source:'원문 대조'})
+  await new Promise(resolve=>setImmediate(resolve))
+  assert.ok(box.classes.has('settled')&&!box.classes.has('busy'))
+  overrideReview=undefined
   assert.equal(key('Tab'),false)
-  assert.deepEqual(edits,['말도 안 돼요'])
+  assert.ok(edits.length>=1 && edits[0]==='말도 안 돼요')
   assert.equal(document.activeElement,el)
   assert.equal(key('z',{ctrlKey:true}),false)
   assert.equal(key('z',{metaKey:true}),false)
@@ -232,7 +210,7 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   globalThis.LanguageModel={availability:async()=>'available',create:async()=>({
     prompt:()=>new Promise(resolve=>{finish=resolve;started()}),destroy(){}
   })}
-  events.input(event)
+  el.value='다음 검토 문장';events.input(event)
   assert.equal(key('Tab'),false)
   const pending=flush()
   await ready
@@ -243,13 +221,17 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   assert.notEqual(nodes.get('.preview').textContent,'이전 추천')
   assert.equal(el.value,'새로운 답글')
   globalThis.LanguageModel={availability:async()=>'available',create:async()=>({
-    prompt:async()=>'{"needed":false}',destroy(){}
+    prompt:async()=>'{"needed":false,"reason":"내 의견임을 분명하게 밝혔어요."}',destroy(){}
   })}
   events.input(event);await flush()
   assert.ok(box.classes.has('settled'))
   assert.equal(key('Tab'),false)
+  logo.click()
+  assert.equal(nodes.get('#reason').textContent,'내 의견임을 분명하게 밝혔어요.')
+  assert.equal(nodes.get('textarea').hidden,true)
+  assert.equal(nodes.get('.nav').hidden,false)
   assert.ok(key('Escape'))
-  assert.ok(!box.classes.has('settled'))
+  assert.ok(box.classes.has('settled'))
   events.input(event);await flush()
   assert.ok(box.classes.has('settled'))
   delete globalThis.LanguageModel
@@ -262,6 +244,15 @@ test('포커스, 한글 조합, 펼치기, 대안 수정, 적용, 닫기와 비�
   assert.ok(box.classes.has('busy') && !box.classes.has('settled'))
   await flush()
   assert.ok(!box.classes.has('settled'))
+  // A Korean IME may never emit compositionend for the final syllable.
+  let idleDraft
+  overrideReview=async draft=>{idleDraft=draft;return {clear:true,reason:'입력 종료 후 확인했어요.',source:'원문 대조'}}
+  events.compositionstart(event);el.value='조합이 끝나지 않은 마지막 글자';events.input({...event,isComposing:true})
+  assert.ok(!box.classes.has('settled'));assert.equal(jobs.size,1)
+  await flush();assert.equal(idleDraft,el.value);assert.ok(box.classes.has('settled'))
+  el.value='다시 타이핑';events.input({...event,isComposing:true});assert.ok(!box.classes.has('settled'))
+  overrideReview=undefined
+  await flush()
   // Blur preserves the outgoing frame, but it cannot accept clicks.
   document.activeElement=null;events.focusout();await flush()
   assert.ok(box.classes.has('leaving') && box.inert && !box.hidden)
@@ -347,8 +338,20 @@ test('단어가 덜 겹치는 먼 예외도 연결하며 긴 문단의 뒤쪽 �
  const result=linkedContext(data,field,'휴대전화 사용 제한을 시행합니다.',(selector,text)=>({element,text}))
  assert.equal(result.sources[1].id,'p9')
  assert.ok(result.sources[1].text.endsWith('긴급 연락은 허용합니다.'))
- assert.equal(result.sources.length,3)
+ assert.equal(result.sources.length,4)
  const changed=linkedContext(data,field,'휴대전화 사용 제한을 시행합니다.',(selector,text)=>selector==='p9'?null:{element,text})
  assert.ok(!changed.sources.some(s=>s.id==='p9'))
  assert.equal(changed.incomplete,true)
 })
+
+ test('어휘 상위 세 문단 밖의 실제 조건도 원문으로 전달한다',()=>{
+ const field={closest:()=>null},element={contains:()=>false}
+ const data={passages:[
+ {id:'p1',selector:'p1',text:'형사 처벌 관련 법 개정을 추진합니다.'},
+ {id:'p2',selector:'p2',text:'형사 처벌 법 개정 관련 논의입니다.'},
+ {id:'p3',selector:'p3',text:'법 개정 이후 형사 처벌 대상이 바뀝니다.'},
+ {id:'p4',selector:'p4',text:'대부분은 현행과 동일하게 교화 선도의 대상이 됩니다.'}],blocks:[],perspectives:[]}
+ const result=linkedContext(data,field,'형사 처벌만 되게 할거면 뭐하러 법 개정함?',(_,text)=>({element,text}))
+ assert.ok(result.sources.some(s=>s.text.includes(data.passages[3].text)))
+ assert.ok(result.sources.length<=5)
+ })

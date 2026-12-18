@@ -1,0 +1,55 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "scope",
+    "heading" : "TLS 인증서 상태 확인 조건",
+    "anchor" : {
+      "sourceId" : "section-31",
+      "quote" : "Within the Tailscale admin console, you can check the TLS certificate status for any machine in your network, provided the machine is:"
+    },
+    "related" : [ {
+      "sourceId" : "section-32",
+      "quote" : "online for your tailnet"
+    }, {
+      "sourceId" : "section-33",
+      "quote" : "running Tailscale v1.56 or later"
+    } ],
+    "explanation" : "Tailscale 관리 콘솔에서 네트워크 내 머신의 TLS 인증서 상태를 확인하려면 해당 머신이 반드시 온라인 상태여야 하며 Tailscale v1.56 이상 버전을 실행 중이어야 합니다.",
+    "boundary" : "이 조건은 관리 콘솔을 통한 인증서 상태 확인 기능에만 적용되며, 머신의 기본 네트워크 작동이나 일반적인 연결 상태에는 영향을 주지 않습니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "scope",
+    "heading" : "인증서 갱신 책임의 예외와 자동 갱신",
+    "anchor" : {
+      "sourceId" : "section-21",
+      "quote" : "When a certificate is delivered as files on disk which you then move to an install location, such as when using tailscale cert, the tailscaled daemon doesn't know where to place a renewed certificate nor how to install it. So for any certificates that you create using tailscale cert, you are responsible for renewing the certificate."
+    },
+    "related" : [ {
+      "sourceId" : "section-22",
+      "quote" : "If a certificate is handled without the user initiating any file-based certificate installation, such as when using the Caddy integration of Tailscale, then the certificate will automatically be renewed without the user doing anything."
+    } ],
+    "explanation" : "tailscale cert 등을 통해 디스크 파일로 전달되는 인증서는 사용자가 직접 갱신을 관리해야 하지만, Caddy 통합과 같이 파일 기반 설치를 거치지 않는 방식으로 처리되는 인증서는 자동으로 갱신됩니다.",
+    "boundary" : "이 규정은 파일 기반 수동 설치 인증서와 Caddy 등 파일 기반 설치가 없는 자동 통합 인증서 간의 갱신 방식 차이에만 적용됩니다."
+  }, {
+    "id" : "context-3",
+    "kind" : "scope",
+    "heading" : "HTTPS 비활성화 시 인증서 상태 유지",
+    "anchor" : {
+      "sourceId" : "section-25",
+      "quote" : "You can disable HTTPS for your tailnet, but this will break all links and connections that relied on HTTPS."
+    },
+    "related" : [ {
+      "sourceId" : "section-29",
+      "quote" : "If HTTPS is disabled, the certificates for your machines are not revoked. This is so that you can re-enable the feature again for your tailnet if needed. You also cannot invalidate a certificate for a single machine."
+    } ],
+    "explanation" : "테일넷의 HTTPS를 비활성화하면 관련 링크와 연결이 중단되지만, 머신들의 인증서 자체는 철회되지 않으며 개별 머신 단위로 인증서를 무효화할 수도 없습니다.",
+    "boundary" : "이 규정은 테일넷 단위의 HTTPS 비활성화 및 기존 인증서 유지·철회 정책에만 적용됩니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

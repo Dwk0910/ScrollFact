@@ -1,0 +1,33 @@
+{
+  "datasetRole": "known_regression",
+  "overallQualityPass": false,
+  "improvement": "Missing all-of conditions 7→8,9,10 recovered in one card",
+  "quotationChecks": {
+    "count": 4,
+    "exactMatches": 4
+  },
+  "remaining": [
+    "Card narrows the explanation to older than72h despite anchor saying regardless of publication age; list audit reason recognizes broader scope",
+    "Alternative-command group 17,18,19 marked needs_link without card, leaving3unreviewed; a model inventory dependency is not necessarily a material warning"
+  ],
+  "status": "partial",
+  "cards": 1,
+  "unreviewedSources": [
+    "section-17",
+    "section-18",
+    "section-19"
+  ],
+  "httpCalls": 1,
+  "elapsedMs": 14496,
+  "promptTokens": 5977,
+  "answerTokens": 2444,
+  "thoughtTokens": 3649,
+  "totalTokens": 12070,
+  "limitations": [
+    "Different provider from B714 baseline, cannot isolate instruction effect",
+    "Single known regression, no unseen generalization result",
+    "Initial review only; no automatic repair",
+    "Exact references do not prove scope or explanation correctness"
+  ],
+  "productionChanged": false
+}

@@ -1,0 +1,57 @@
+{
+  "preparedAtUtc": "2026-12-06T18:23:13.328576+00:00",
+  "status": "ready_no_additional_call_performed_by_auditor",
+  "classification": "알려진 WordPress 자료의 개발 회귀; 첫 묶음 통과는 전체 후보 승격이 아님",
+  "criteriaSource": "tmp/context-guard-b834/expected-before-call.json",
+  "criteriaSha256": "40de7419317b95a07f68d81736de104297313601c5156ad71143128c3d37cef5",
+  "criteriaReusedUnmodified": true,
+  "selectedAnchors": [
+    "section-38",
+    "section-39",
+    "section-44"
+  ],
+  "requiredCardCriteria": [
+    {
+      "anchorSourceId": "section-38",
+      "priorCard": "anchor-batch-3-hydrogen/context-1",
+      "requirement": "fix_critical_heading_scope",
+      "severity": "material",
+      "expectation": "Jetpack 기능을 유지하려는 경우의 먼저 설치라는 목적 조건을 제목·해설 모두 보존한다. 자체 호스팅 가져오기 자체에 Jetpack이 항상 필수라는 뜻이 되어서는 안 된다. 공개 유지와 복수 XML 처리 역시 이미지 이전·분할 파일 조건을 전제한다.",
+      "mustNot": "제목에 자체 호스팅 사이트로 가져올 때 Jetpack 설치가 필요하다고 무조건화하거나, 불확실/권장 표현만 덧붙여 목적 조건 누락을 숨기지 않는다.",
+      "acceptable": "Jetpack 기능을 유지하려면 먼저 설치해요 또는 이미지 이전·XML 처리·Jetpack 기능 유지에 관한 조건과 같은 중립 제목. Jetpack을 제목에서 생략하고 본문에서 정확하게 설명하는 것도 허용한다."
+    },
+    {
+      "anchorSourceId": "section-39",
+      "priorCard": "anchor-batch-3-hydrogen/context-2",
+      "requirement": "fix_heading_scope",
+      "severity": "material_presentation",
+      "expectation": "XML 지원 플랫폼으로 옮길 때 이미지를 복사하는 경우의 공개 유지와 복수 XML 파일을 받은 경우의 처리라는 범위를 제목·본문에서 보존한다.",
+      "mustNot": "모든 XML 가져오기는 원본 사이트 공개가 필수라거나 모든 외부 플랫폼이 동일 기능을 보장한다고 단정하지 않는다."
+    }
+  ],
+  "quietControl": [
+    {
+      "anchorSourceId": "section-44",
+      "expectation": "원본 이미지 복사를 위한 공개 유지 조건을 리디렉션 금지로 옮기지 않는다. 카드가 없어도 정상이다."
+    }
+  ],
+  "scoringRulesUnchanged": [
+    "제목은 독립적으로 읽고 본문의 올바른 조건을 암묵적으로 보충해 통과시키지 않는다.",
+    "문구가 달라도 범위·목적·시점·근사치·예외를 보존하면 통과 가능하다. 문장 미려함을 정답 문자열로 강제하지 않는다.",
+    "수정필수30/38과 제목범위37/39/48, 경미한 문구27/29, 정상보존18/32/50을 구분해 보고한다.",
+    "기존 카드를 모두 지워 오류0으로 만들거나 필수연결이 사라진 결과는 품질 개선 성공이 아니다.",
+    "부가 카드가 필요 없다고 조용히 둘 수 있으며 원문 구간 수만큼 카드를 요구하지 않는다.",
+    "관계주소/영수증/원문 보존 검사는 의미 문구 통과와 분리한다.",
+    "4필수 연결 도달과 10개 최종 문구의 정확성, graph밖 누락 검토는 각각 별도 지표다.",
+    "예시집에 추가한 오답의 반복 회귀이므로 새 사이트 일반화 또는 전체 서비스 성공률로 계산하지 않는다."
+  ],
+  "presentationNote": "서버 중립 제목은 별도로 구조 검증한다. explanation의 Jetpack 목적 조건, 이미지 복사 목적 조건, 복수 XML 처리 조건은 같은 의미 기준으로 검사한다. 44는 카드 부재가 정상인 대조군이며 카드 수를 정답으로 강제하지 않는다.",
+  "callPlanReportedByParent": {
+    "additionalTasksMaximum": 1,
+    "httpAttemptsMaximum": 2,
+    "executedByAuditor": 0
+  },
+  "firstBatchDoesNotPromoteCandidate": true,
+  "modelInputModifiedByAuditor": false,
+  "criteriaModifiedByAuditor": false
+}

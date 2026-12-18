@@ -1,0 +1,66 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "scope",
+    "heading" : "상점 게임 및 소프트웨어 환불 범위",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다. "
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다. "
+    } ],
+    "explanation" : "Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있다는 광범위한 설명은, Steam 상점의 게임 및 소프트웨어에 적용되는 구매 2주 및 플레이 시간 2시간 이내라는 구체적인 기준에 의해 범위가 한정됩니다.",
+    "boundary" : "이 설명은 상점 게임 및 소프트웨어 환불에 적용되는 구체적인 시간 및 플레이 시간 제한을 나타냅니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "환불 기능 악용 시 차단 조건",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다. "
+    },
+    "related" : [ {
+      "sourceId" : "section-19",
+      "quote" : "환불 기능을 악용하는 것으로 판단되면 해당 기능을 사용할 수 없도록 차단할 수 있습니다. "
+    } ],
+    "explanation" : "어떤 이유든 환불을 요청할 수 있다는 일반적인 보장은 환불 제도를 악용하는 경우 기능 사용이 차단될 수 있는 제한 조건의 적용을 받습니다.",
+    "boundary" : "이 조건은 환불 요청 자격이 무제한이 아니며 악용 시 제재될 수 있음을 설명합니다."
+  }, {
+    "id" : "context-3",
+    "kind" : "scope",
+    "heading" : "출시일 이전 구매 게임의 환불 제한",
+    "anchor" : {
+      "sourceId" : "section-8",
+      "quote" : "Steam에서 출시일 이전에 구매한 게임을 환불할 경우, 플레이 시간 2시간 제한이 적용됩니다(베타 테스트 제외). "
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다. "
+    } ],
+    "explanation" : "출시일 이전에 구매한 게임 환불 시 적용되는 플레이 시간 2시간 제한은 일반적인 상점 게임 환불에 적용되는 플레이 시간 기준과 동일하게 적용됩니다.",
+    "boundary" : "이 설명은 사전 구매 게임 환불 시에도 표준 플레이 시간 제한이 유지됨을 나타냅니다."
+  }, {
+    "id" : "context-4",
+    "kind" : "condition",
+    "heading" : "정기 구독 취소 시 이용 권한 유지",
+    "anchor" : {
+      "sourceId" : "section-11",
+      "quote" : "한번 취소된 구독권은 자동 갱신되지 않지만, 구독한 콘텐츠와 혜택에 대한 권한은 대금 청구 주기가 끝날 때까지 유지됩니다."
+    },
+    "related" : [ {
+      "sourceId" : "section-10",
+      "quote" : "현재 대금 청구 주기 동안 구독 콘텐츠 및 서비스를 사용하지 않은 경우, 대금이 처음 결제되었거나 자동 갱신된 후 48시간 이내에 환불을 요청할 수 있습니다. "
+    } ],
+    "explanation" : "구독권을 취소한 경우 자동 갱신은 중단되지만 구독 콘텐츠와 혜택에 대한 권한은 현재 대금 청구 주기가 끝날 때까지 유지되며, 이는 환불 가능 조건과 함께 적용됩니다.",
+    "boundary" : "이 설명은 구독 취소 후 청구 주기 종료 시까지의 권한 유지와 환불 규정의 관계를 설명합니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21" ],
+    "unreviewedSourceIds" : [ "section-2" ]
+  }
+}

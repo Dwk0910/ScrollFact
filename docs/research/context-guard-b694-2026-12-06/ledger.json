@@ -1,0 +1,36 @@
+[ {
+  "label" : "microsoft-no-candidate",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796528468218,
+  "contract" : "production-context-review",
+  "caseSha256" : "a6ea7782968e2f8d031eb40acf14aedb4001cc73da19e285448e2924e4d55ac1",
+  "promptSha256" : "49568c47756927738079761a2964d9a511150868067d1e7fec0d163cc6114ac7",
+  "sourceCount" : 75,
+  "sourceCharacters" : 8184,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "outputIncludingThoughts" : 11984,
+    "promptTokenCount" : 3602
+  },
+  "status" : "review_partial",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 25024,
+    "inputTokens" : 3602,
+    "outputTokens" : 5361,
+    "thinkingTokens" : 6623
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796528493790,
+  "requestId" : "349869aa-f5c6-4611-ad33-e19535d2b19e",
+  "elapsedMs" : 25572
+} ]

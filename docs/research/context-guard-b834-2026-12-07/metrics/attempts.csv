@@ -1,0 +1,4 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+"anchor-batch-3-fidelity","gemini-4-hydrogen","gemini-4-hydrogen","1","0","89310","","","","CLIENT_TIMEOUT"
+"anchor-batch-3-fidelity-lite","gemini-3.5-flash-lite","gemini-3.5-flash-lite","1","200","5155","40102","1663","","PROTOCOL_RECEIVED"
+"anchor-batch-3-fidelity-stream","gemini-4-hydrogen","gemini-4-hydrogen","1","503","14860","","","","provider_failed"

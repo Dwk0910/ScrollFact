@@ -1,0 +1,40 @@
+{
+  "qualityPass": false,
+  "scope": "repair-only known regression; no unseen evaluation in this experiment",
+  "implementation": [
+    "union list-incomplete IDs with standard repair targets",
+    "shared production repair request builder accepts validated target set",
+    "full original and exact quote references retained",
+    "all list receipts required; outside-target list reviews immutable",
+    "validate quotes before merging; retain original decisions",
+    "partial or absent joint card stays unreviewed; correction to alternatives allowed with reason"
+  ],
+  "tests": {
+    "tests": 609,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 13,
+    "passed": 596
+  },
+  "live": {
+    "httpCalls": 1,
+    "elapsedMs": 14959,
+    "inputTokens": 18235,
+    "answerTokens": 1916,
+    "thoughtTokens": 4528,
+    "totalTokens": 24679,
+    "cardsBefore": 0,
+    "cardsAfter": 2,
+    "unreviewedBefore": 8,
+    "unreviewedAfter": 0,
+    "quotesExact": 8
+  },
+  "limitations": [
+    "context2 explanation says compatibility check rather than must not be incompatible",
+    "context2 additional distribution explanation does not explicitly restate both MPL and LGPL/GPL",
+    "context1 generic source distribution wording lacks modified/outside-organization scope in heading/explanation",
+    "original non-list omissions persist; completion reflects model receipts not semantic proof",
+    "starting regression has no old cards; preservation demonstrated by tests only, not this live call"
+  ],
+  "deployment": "not promoted; B718 remains"
+}

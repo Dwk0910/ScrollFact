@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "b835-final-execution-summary-v1",
+  "updatedAtUtc": "2026-12-06T18:05:09.639515+00:00",
+  "ledgerSha256": "c3a1535645b9fd96492dc9760086c87f3afe9f8a949b08ac61c9b2fa8aed5a69",
+  "rawLedgerCopiedExactly": true,
+  "semanticEvaluation": {
+    "audit": "final-independent-audit.json",
+    "requiredPassed": 2,
+    "requiredTotal": 2,
+    "seriousMeaningErrorsObserved": 0,
+    "nonblockingFindings": [
+      "같은 snapshot 수명 조건의 두 카드 반복",
+      "context-2 boundary의 포괄적 원문 정보 부재 주장",
+      "context-1 boundary의 불필요한 예외·타 기능 안내"
+    ],
+    "negativeCriteria": {
+      "directlyExercisedNoViolation": 7,
+      "absenceOnlyNoViolation": 2,
+      "notExercised": 4,
+      "total": 13
+    },
+    "singlePreviouslyUnusedDocument": true,
+    "generalizationProven": false,
+    "deployed": false
+  },
+  "calls": {
+    "taskCount": 3,
+    "httpAttempts": 4,
+    "http2xx": 3,
+    "http503": 1,
+    "allThreeTasksCompleted": true,
+    "generalProviderSuccessRateClaim": false
+  },
+  "reportedTokenTotals": {
+    "input": 81149,
+    "answerOutput": 1931,
+    "separatelyReportedThinking": 6161,
+    "knownTotal": 89241,
+    "perStage": {
+      "krita-inventory": 27215,
+      "krita-graph-stream": 28530,
+      "krita-anchor-stream": 33496
+    },
+    "unknownUsage": [
+      {
+        "label": "krita-graph-stream",
+        "attempt": 1,
+        "http": 503,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "label": "krita-inventory",
+        "attempt": 1,
+        "http": 200,
+        "thinkingTokens": null,
+        "note": "출력505는 수집 원장의 outputIncludingThoughts 값이다. 별도 추론 미보고를0으로 확정하지 않는다."
+      }
+    ]
+  },
+  "latency": {
+    "sumTaskElapsedMs": 79164,
+    "isServiceEndToEnd": false,
+    "perTask": [
+      {
+        "label": "krita-inventory",
+        "taskElapsedMs": 3574,
+        "firstAnswerTextMs": null,
+        "firstNetworkByteMs": null,
+        "validatedUiCardFirstDisplayMs": null
+      },
+      {
+        "label": "krita-graph-stream",
+        "taskElapsedMs": 27063,
+        "firstAnswerTextMs": 26030,
+        "firstNetworkByteMs": null,
+        "validatedUiCardFirstDisplayMs": null
+      },
+      {
+        "label": "krita-anchor-stream",
+        "taskElapsedMs": 48527,
+        "firstAnswerTextMs": 43492,
+        "firstNetworkByteMs": null,
+        "validatedUiCardFirstDisplayMs": null
+      }
+    ],
+    "notes": [
+      "작업 시간 합은 호출 사이 준비·대기와 전체 사용자 흐름을 포함하지 않는다.",
+      "첫 조각은 모델 answer-text callback이며 첫 네트워크 바이트나 검증된 카드의 사용자 표시 시간이 아니다.",
+      "스트리밍은 측정 경로에서 확인했지만 이번 결과만으로 대기 체감이 충분히 개선됐다고 주장하지 않는다."
+    ]
+  },
+  "metricsSemantics": "metrics의 semanticQuality=not_scored는 자동 집계기가 수동 의미 감사를 점수로 합산하지 않음을 뜻한다. 동결2관계의 수동 평가는 final-independent-audit.json을 따른다."
+}

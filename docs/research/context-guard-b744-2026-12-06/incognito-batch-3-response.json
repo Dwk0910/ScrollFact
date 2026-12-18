@@ -1,0 +1,96 @@
+{
+  "inspections" : [ {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-18:condition-1",
+      "claimAction" : "close",
+      "claimQuote" : "To end your Incognito session, you must close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "close",
+      "relation" : "시크릿 세션을 종료하려면 모든 시크릿 창을 닫아야 하므로, 창을 닫는 방법과 세션 종료 조건이 직접적으로 연동됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "Incognito session",
+      "time" : "When ending session"
+    } ],
+    "reason" : "시크릿 세션을 종료하는 조건으로 모든 시크릿 창을 닫아야 함을 설명합니다.",
+    "sourceId" : "section-18",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-19:condition-1",
+      "claimAction" : "find",
+      "claimQuote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-19",
+      "qualifierAction" : "find",
+      "relation" : "여러 시크릿 창이 열려 있는지를 확인하는 조건이 창 닫기 과정에 직접적으로 적용됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "number next to the Incognito icon",
+      "time" : "When closing Incognito mode"
+    } ],
+    "reason" : "열린 시크릿 창의 개수를 확인하여 여러 창이 열려 있는지 판별하는 조건을 다룹니다.",
+    "sourceId" : "section-19",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 시크릿 창을 여는 일반적인 안내 단계이며, 다른 조건에 의해 의미가 제한되거나 변경되지 않습니다.",
+    "sourceId" : "section-20",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "창 닫기를 수행하는 안내 단계이며, 자체적인 네비게이션 및 절차 설명으로 다른 조건과 직접 연결되지 않습니다.",
+    "sourceId" : "section-21",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-22:condition-1",
+      "claimAction" : "select Close",
+      "claimQuote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-22",
+      "qualifierAction" : "select Close",
+      "relation" : "Windows, Chromebook, 또는 Googlebook 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Windows, Chromebook, or Googlebook",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "특정 운영체제에서 창을 닫는 구체적인 방법을 설명합니다.",
+    "sourceId" : "section-22",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-23:condition-1",
+      "claimAction" : "select Close",
+      "claimQuote" : "Mac: At the top left, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-23",
+      "qualifierAction" : "select Close",
+      "relation" : "Mac 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Mac",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 운영체제에서 창을 닫는 구체적인 방법을 설명합니다.",
+    "sourceId" : "section-23",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크를 안내하는 항목으로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-24",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크를 안내하는 항목으로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-25",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "피드백 수집용 UI 문구로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-26",
+    "status" : "no_link"
+  } ]
+}

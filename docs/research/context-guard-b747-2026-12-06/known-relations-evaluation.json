@@ -1,0 +1,62 @@
+[
+  {
+    "a": "section-6",
+    "b": "section-18",
+    "automaticPairId": "p84",
+    "candidatePresent": true,
+    "decision": {
+      "id": "p84",
+      "reason": "A와 B는 서로 다른 주제를 다룹니다.",
+      "verdict": "no_dependency"
+    },
+    "matchesManualExpected": false
+  },
+  {
+    "a": "section-15",
+    "b": "section-16",
+    "automaticPairId": "p196",
+    "candidatePresent": true,
+    "decision": {
+      "id": "p196",
+      "reason": "서로 다른 운영 체제의 단축키를 다룸",
+      "verdict": "different_method"
+    },
+    "matchesManualExpected": true
+  },
+  {
+    "a": "section-2",
+    "b": "section-7",
+    "automaticPairId": "p30",
+    "candidatePresent": true,
+    "decision": {
+      "id": "p30",
+      "reason": "B는 A에 대한 구체적 사례임",
+      "verdict": "no_dependency"
+    },
+    "matchesManualExpected": false
+  },
+  {
+    "a": "section-6",
+    "b": "section-23",
+    "automaticPairId": "p87",
+    "candidatePresent": true,
+    "decision": {
+      "id": "p87",
+      "reason": "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+      "verdict": "different_method"
+    },
+    "matchesManualExpected": true
+  },
+  {
+    "a": "section-1",
+    "b": "section-8",
+    "automaticPairId": "p19",
+    "candidatePresent": true,
+    "decision": {
+      "id": "p19",
+      "reason": "A에 대한 세부 설명일 뿐 조건이 아님",
+      "verdict": "no_dependency"
+    },
+    "matchesManualExpected": false
+  }
+]

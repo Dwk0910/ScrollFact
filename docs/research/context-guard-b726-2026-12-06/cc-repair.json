@@ -1,0 +1,737 @@
+{
+  "sources": [],
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > main > div > div:nth-of-type(1) > div:nth-of-type(1) > article::sf-paragraph(1)",
+      "text": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > main > div > div:nth-of-type(1) > div:nth-of-type(2)",
+      "text": "See the legal code"
+    },
+    {
+      "id": "section-3",
+      "selector": "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(1)",
+      "text": "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+    },
+    {
+      "id": "section-4",
+      "selector": "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(2)",
+      "text": "Adapt — remix, transform, and build upon the material for any purpose, even commercially."
+    },
+    {
+      "id": "section-5",
+      "selector": "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(3)",
+      "text": "The licensor cannot revoke these freedoms as long as you follow the license terms."
+    },
+    {
+      "id": "section-6",
+      "selector": "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(1)",
+      "text": "Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use."
+    },
+    {
+      "id": "section-7",
+      "selector": "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(2)",
+      "text": "No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits."
+    },
+    {
+      "id": "section-8",
+      "selector": "html > body > main > div > div:nth-of-type(2) > p:nth-of-type(1)",
+      "text": "You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation."
+    },
+    {
+      "id": "section-9",
+      "selector": "html > body > main > div > div:nth-of-type(2) > p:nth-of-type(2)",
+      "text": "No warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material."
+    },
+    {
+      "id": "section-10",
+      "selector": "html > body > main > div > div:nth-of-type(3) > p:nth-of-type(1)",
+      "text": "This deed highlights only some of the key features and terms of the actual license. It is not a license and has no legal value. You should carefully review all of the terms and conditions of the actual license before using the licensed material."
+    },
+    {
+      "id": "section-11",
+      "selector": "html > body > main > div > div:nth-of-type(3) > p:nth-of-type(2)",
+      "text": "Creative Commons is not a law firm and does not provide legal services. Distributing, displaying, or linking to this deed or the license that it summarizes does not create a lawyer-client or any other relationship."
+    },
+    {
+      "id": "section-12",
+      "selector": "html > body > main > div > div:nth-of-type(4) > p",
+      "text": "Creative Commons is the nonprofit behind the open licenses and other legal tools that allow creators to share their work. Our legal tools are free to use."
+    },
+    {
+      "id": "section-13",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(1)",
+      "text": "Learn more about our work"
+    },
+    {
+      "id": "section-14",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(2)",
+      "text": "Learn more about CC Licensing"
+    },
+    {
+      "id": "section-15",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(3)",
+      "text": "Support our work"
+    },
+    {
+      "id": "section-16",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(4)",
+      "text": "Use the license for your own material."
+    },
+    {
+      "id": "section-17",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(5)",
+      "text": "Licenses List"
+    },
+    {
+      "id": "section-18",
+      "selector": "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(6)",
+      "text": "Public Domain List"
+    },
+    {
+      "id": "section-19",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(1) > article::sf-paragraph(0)",
+      "text": "return to reference appropriate credit — If supplied, you must provide the name of the creator and attribution parties, a copyright notice, a license notice, a disclaimer notice, and a link to the material. CC licenses prior to Version 4.0 also require you to provide the title of the material if supplied, and may have other slight differences."
+    },
+    {
+      "id": "section-20",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(1) > article > ul > li",
+      "text": "More info"
+    },
+    {
+      "id": "section-21",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article::sf-paragraph(0)",
+      "text": "return to reference indicate if changes were made — In 4.0, you must indicate if you modified the material and retain an indication of previous modifications. In 3.0 and earlier license versions, the indication of changes is only required if you create a derivative."
+    },
+    {
+      "id": "section-22",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article > ul > li:nth-of-type(1)",
+      "text": "Marking guide"
+    },
+    {
+      "id": "section-23",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article > ul > li:nth-of-type(2)",
+      "text": "More info"
+    },
+    {
+      "id": "section-24",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(3) > article::sf-paragraph(0)",
+      "text": "return to reference technological measures — The license prohibits application of effective technological measures, defined with reference to Article 11 of the WIPO Copyright Treaty."
+    },
+    {
+      "id": "section-25",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(3) > article > ul > li",
+      "text": "More info"
+    },
+    {
+      "id": "section-26",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(4) > article::sf-paragraph(0)",
+      "text": "return to reference exception or limitation — The rights of users under exceptions and limitations, such as fair use and fair dealing, are not affected by the CC licenses."
+    },
+    {
+      "id": "section-27",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(4) > article > ul > li",
+      "text": "More info"
+    },
+    {
+      "id": "section-28",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(5) > article::sf-paragraph(0)",
+      "text": "return to reference publicity, privacy, or moral rights — You may need to get additional permissions before using the material as you intend."
+    },
+    {
+      "id": "section-29",
+      "selector": "html > body > main > div > footer > article > ul > li:nth-of-type(5) > article > ul > li",
+      "text": "More info"
+    }
+  ],
+  "context": {
+    "publishedAt": "",
+    "headings": {
+      "section-1": [
+        "Canonical URL"
+      ],
+      "section-3": [
+        "You are free to:"
+      ],
+      "section-4": [
+        "You are free to:"
+      ],
+      "section-5": [
+        "You are free to:"
+      ],
+      "section-6": [
+        "Under the following terms:"
+      ],
+      "section-7": [
+        "Under the following terms:"
+      ],
+      "section-8": [
+        "Notices:"
+      ],
+      "section-9": [
+        "Notices:"
+      ],
+      "section-10": [
+        "Notice"
+      ],
+      "section-11": [
+        "Notice"
+      ],
+      "section-12": [
+        "Notice"
+      ],
+      "section-13": [
+        "Notice"
+      ],
+      "section-14": [
+        "Notice"
+      ],
+      "section-15": [
+        "Notice"
+      ],
+      "section-16": [
+        "Notice"
+      ],
+      "section-17": [
+        "Notice"
+      ],
+      "section-18": [
+        "Notice"
+      ],
+      "section-19": [
+        "Notice"
+      ],
+      "section-20": [
+        "Notice"
+      ],
+      "section-21": [
+        "Notice"
+      ],
+      "section-22": [
+        "Notice"
+      ],
+      "section-23": [
+        "Notice"
+      ],
+      "section-24": [
+        "Notice"
+      ],
+      "section-25": [
+        "Notice"
+      ],
+      "section-26": [
+        "Notice"
+      ],
+      "section-27": [
+        "Notice"
+      ],
+      "section-28": [
+        "Notice"
+      ],
+      "section-29": [
+        "Notice"
+      ]
+    },
+    "lists": [
+      {
+        "id": "list-1",
+        "kind": "ol",
+        "sourceIds": [
+          "section-3",
+          "section-4",
+          "section-5"
+        ],
+        "precedingSourceId": ""
+      },
+      {
+        "id": "list-2",
+        "kind": "ol",
+        "sourceIds": [
+          "section-6",
+          "section-7"
+        ],
+        "precedingSourceId": ""
+      },
+      {
+        "id": "list-3",
+        "kind": "ul",
+        "sourceIds": [
+          "section-13",
+          "section-14",
+          "section-15",
+          "section-16",
+          "section-17",
+          "section-18"
+        ],
+        "precedingSourceId": "section-12"
+      },
+      {
+        "id": "list-4",
+        "kind": "ul",
+        "sourceIds": [
+          "section-19",
+          "section-21",
+          "section-24",
+          "section-26",
+          "section-28"
+        ],
+        "precedingSourceId": ""
+      },
+      {
+        "id": "list-5",
+        "kind": "ul",
+        "sourceIds": [
+          "section-20"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4"
+      },
+      {
+        "id": "list-6",
+        "kind": "ul",
+        "sourceIds": [
+          "section-22",
+          "section-23"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4"
+      },
+      {
+        "id": "list-7",
+        "kind": "ul",
+        "sourceIds": [
+          "section-25"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4"
+      },
+      {
+        "id": "list-8",
+        "kind": "ul",
+        "sourceIds": [
+          "section-27"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4"
+      },
+      {
+        "id": "list-9",
+        "kind": "ul",
+        "sourceIds": [
+          "section-29"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4"
+      }
+    ],
+    "quotations": [],
+    "sourceAuthors": {},
+    "references": [
+      {
+        "sourceId": "section-6",
+        "targetSourceIds": [
+          "section-19",
+          "section-20"
+        ],
+        "label": "appropriate credit"
+      },
+      {
+        "sourceId": "section-6",
+        "targetSourceIds": [
+          "section-21",
+          "section-22",
+          "section-23"
+        ],
+        "label": "indicate if changes were made"
+      },
+      {
+        "sourceId": "section-7",
+        "targetSourceIds": [
+          "section-24",
+          "section-25"
+        ],
+        "label": "technological measures"
+      },
+      {
+        "sourceId": "section-8",
+        "targetSourceIds": [
+          "section-26",
+          "section-27"
+        ],
+        "label": "exception or limitation"
+      },
+      {
+        "sourceId": "section-9",
+        "targetSourceIds": [
+          "section-28",
+          "section-29"
+        ],
+        "label": "publicity, privacy, or moral rights"
+      }
+    ]
+  },
+  "document": {
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "title": "Attribution 4.0 International — Creative Commons"
+  },
+  "comments": [],
+  "previousReview": {
+    "decisions": [
+      {
+        "card": {
+          "kind": "attribution",
+          "heading": "적절한 크레딧(Appropriate Credit) 제공 요건",
+          "anchor": {
+            "sourceId": "section-6",
+            "quote": "Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use."
+          },
+          "related": [
+            {
+              "sourceId": "section-19",
+              "quote": "return to reference appropriate credit — If supplied, you must provide the name of the creator and attribution parties, a copyright notice, a license notice, a disclaimer notice, and a link to the material. "
+            }
+          ],
+          "explanation": "라이선스에 따라 자료를 이용할 때는 적절한 크레딧을 제공해야 하며, 제공된 경우 창작자 및 기여자의 이름, 저작권 고지, 라이선스 고지, 면책 조항, 자료 링크 등을 포함해야 합니다.",
+          "boundary": "이 설명은 크레딧 제공 의무의 구체적 구성 요소를 규정하며, 다른 라이선스 조건이나 권리 제한에 대해서는 별도의 조항이 적용됩니다."
+        },
+        "relation": "section-19는 section-6에서 요구하는 적절한 크레딧의 구체적인 구성 요소와 버전에 따른 차이를 설명합니다.",
+        "scope": "크레딧 제공이 요구되는 모든 자료 이용 상황",
+        "target": "자료 이용자",
+        "time": "CC 4.0 및 이전 버전 (버전별 차이 존재)",
+        "verdict": "supported"
+      },
+      {
+        "card": {
+          "kind": "condition",
+          "heading": "변경 사항 표시 의무 조건",
+          "anchor": {
+            "sourceId": "section-6",
+            "quote": "Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use."
+          },
+          "related": [
+            {
+              "sourceId": "section-21",
+              "quote": "return to reference indicate if changes were made — In 4.0, you must indicate if you modified the material and retain an indication of previous modifications. "
+            }
+          ],
+          "explanation": "자료를 이용할 때 변경 사항이 있는지 표시해야 하며, 버전 4.0에서는 수정 여부 표시 및 이전 수정 이력 유지 의무가 적용됩니다.",
+          "boundary": "이 규정은 변경 사항 표시 의무에 한정되며, 크레딧 제공이나 기술적 조치와 같은 다른 조건에는 직접 영향을 미치지 않습니다."
+        },
+        "relation": "section-21은 section-6의 변경 사항 표시 의무에 대한 버전별 구체적 기준을 명시합니다.",
+        "scope": "자료를 수정하거나 개작하는 이용 상황",
+        "target": "자료 이용자",
+        "time": "CC 4.0 및 이전 버전",
+        "verdict": "supported"
+      },
+      {
+        "card": {
+          "kind": "condition",
+          "heading": "기술적 조치 적용 제한",
+          "anchor": {
+            "sourceId": "section-7",
+            "quote": "No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits."
+          },
+          "related": [
+            {
+              "sourceId": "section-24",
+              "quote": "return to reference technological measures — The license prohibits application of effective technological measures, defined with reference to Article 11 of the WIPO Copyright Treaty."
+            }
+          ],
+          "explanation": "라이선스가 허용하는 행위를 법적으로 제한하는 추가적인 법적 조건이나 기술적 조치를 적용할 수 없으며, 기술적 조치는 WIPO 저작권 조약 제11조를 기준으로 금지됩니다.",
+          "boundary": "이 제한은 라이선스가 허용하는 범위 내의 이용을 막는 기술적 조치에 적용되며, 라이선스 자체의 다른 비금전적 조건과는 별개입니다."
+        },
+        "relation": "section-24는 section-7의 기술적 조치 금지 규정의 정의와 범위를 명확히 합니다.",
+        "scope": "라이선스 허용 행위에 대한 추가 제한 조치",
+        "target": "자료 이용자 및 Licensor",
+        "time": "상시 적용",
+        "verdict": "supported"
+      },
+      {
+        "card": {
+          "kind": "scope",
+          "heading": "예외 및 제한에 따른 라이선스 준수 면제",
+          "anchor": {
+            "sourceId": "section-8",
+            "quote": "You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation."
+          },
+          "related": [
+            {
+              "sourceId": "section-26",
+              "quote": "return to reference exception or limitation — The rights of users under exceptions and limitations, such as fair use and fair dealing, are not affected by the CC licenses."
+            }
+          ],
+          "explanation": "퍼블릭 도메인 요소나 공정 이용(fair use), 공정 거래(fair dealing) 등의 예외 및 제한에 해당하는 이용의 경우 라이선스를 준수할 필요가 없으며, 이러한 권리는 CC 라이선스의 영향을 받지 않습니다.",
+          "boundary": "이 면제 규정은 법적 예외 및 제한이 적용되는 범위로 한정되며, 일반적인 라이선스 허용 범위 내의 통상적 이용에는 여전히 라이선스 조건이 적용됩니다."
+        },
+        "relation": "section-26은 section-8의 예외 및 제한 규정이 공정 이용 등을 포함하며 라이선스에 의해 침해되지 않음을 설명합니다.",
+        "scope": "퍼블릭 도메인 및 법정 예외·제한(공정 이용 등)에 해당하는 이용",
+        "target": "자료 이용자",
+        "time": "상시 적용",
+        "verdict": "supported"
+      },
+      {
+        "card": {
+          "kind": "uncertainty",
+          "heading": "퍼블리시티권, 프라이버시권 및 인격권에 따른 추가 허가 필요성",
+          "anchor": {
+            "sourceId": "section-9",
+            "quote": "The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material."
+          },
+          "related": [
+            {
+              "sourceId": "section-28",
+              "quote": "return to reference publicity, privacy, or moral rights — You may need to get additional permissions before using the material as you intend."
+            }
+          ],
+          "explanation": "라이선스만으로는 의도한 이용에 필요한 모든 허가가 부여되지 않을 수 있으며, 퍼블리시티권, 프라이버시권 또는 인격권과 같은 다른 권리로 인해 추가 허가가 필요할 수 있습니다.",
+          "boundary": "이 안내는 라이선스 외의 타인의 권리에 의한 제한 가능성에 한하며, 라이선스 자체의 사용 허가 범위나 면책 조항의 법적 효력을 변경하지는 않습니다."
+        },
+        "relation": "section-28은 section-9의 예시를 구체화하여, 이용 목적에 따라 별도의 추가 허가를 취득해야 할 수 있음을 설명합니다.",
+        "scope": "초상권, 프라이버시, 인격권 등 부가적 권리가 관련된 이용 상황",
+        "target": "자료 이용자",
+        "time": "상시 적용",
+        "verdict": "supported"
+      }
+    ],
+    "inspections": [
+      {
+        "finding": "no_claim",
+        "reason": "문서 제목으로 법적 주장이나 조건이 없습니다.",
+        "relatedSourceIds": [],
+        "sourceId": "$title",
+        "status": "reviewed"
+      },
+      {
+        "finding": "no_claim",
+        "reason": "URL 정보로 주장이나 조건이 없습니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-1",
+        "status": "reviewed"
+      },
+      {
+        "finding": "no_claim",
+        "reason": "법적 코드로 링크 안내 문구입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-2",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "자료 공유 및 상업적 이용 등 허용된 자유를 자체적으로 설명합니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-3",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "자료 각색 및 상업적 이용 등 허용된 자유를 자체적으로 설명합니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-4",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "라이선스 조건 준수 시 자유를 철회할 수 없다는 자체 조건입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-5",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "적절한 크레딧 제공 및 변경 여부 표시 의무가 명시되어 있어 상세 요건과 연계됩니다.",
+        "relatedSourceIds": [
+          "section-19",
+          "section-21",
+          "section-22"
+        ],
+        "sourceId": "section-6",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "기술적 조치 제한 규정이 있어 세부 설명과 연계됩니다.",
+        "relatedSourceIds": [
+          "section-24"
+        ],
+        "sourceId": "section-7",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "퍼블릭 도메인 및 예외/제한에 대한 라이선스 준수 면제 조건입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-8",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "퍼블리시티권, 프라이버시권, 인격권 등 추가 제한에 대한 안내로 세부 설명과 연계됩니다.",
+        "relatedSourceIds": [
+          "section-28"
+        ],
+        "sourceId": "section-9",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "이 요약문이 실제 라이선스가 아니며 법적 효력이 없음을 설명합니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-10",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "Creative Commons가 로펌이 아니며 법률 서비스를 제공하지 않음을 설명합니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-11",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "비영리 단체 소개 및 법률 도구 무료 이용 안내입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-12",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-13",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-14",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-15",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-16",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-17",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "독립적인 링크 항목입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-18",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "적절한 크레딧(appropriate credit)에 대한 구체적 요건을 설명합니다.",
+        "relatedSourceIds": [
+          "section-6"
+        ],
+        "sourceId": "section-19",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "추가 정보 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-20",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "변경 여부 표시(indicate if changes were made)에 대한 버전별 구체적 요건을 설명합니다.",
+        "relatedSourceIds": [
+          "section-6"
+        ],
+        "sourceId": "section-21",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "마킹 가이드 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-22",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "추가 정보 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-23",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "기술적 조치(technological measures)에 대한 구체적 정의를 설명합니다.",
+        "relatedSourceIds": [
+          "section-7"
+        ],
+        "sourceId": "section-24",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "추가 정보 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-25",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "예외 또는 제한(exception or limitation)에 대한 구체적 권리 내용을 설명합니다.",
+        "relatedSourceIds": [
+          "section-8"
+        ],
+        "sourceId": "section-26",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "추가 정보 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-27",
+        "status": "reviewed"
+      },
+      {
+        "finding": "needs_link",
+        "reason": "퍼블리시티, 프라이버시, 인격권(publicity, privacy, or moral rights)에 대한 추가 허가 필요성을 설명합니다.",
+        "relatedSourceIds": [
+          "section-9"
+        ],
+        "sourceId": "section-28",
+        "status": "reviewed"
+      },
+      {
+        "finding": "self_contained",
+        "reason": "추가 정보 링크입니다.",
+        "relatedSourceIds": [],
+        "sourceId": "section-29",
+        "status": "reviewed"
+      }
+    ],
+    "listReviews": [
+      {
+        "listId": "list-3",
+        "reason": "선행 문항 및 목록의 항목들은 각각 크레딧, 라이선스, 후원, 도구 이용 등 독립적인 주제와 링크를 안내하므로 독립적 관계입니다.",
+        "relationship": "independent"
+      }
+    ]
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-1",
+        "startPart" : 0
+      },
+      "boundary" : "이 설명은 상점 게임 및 소프트웨어 환불에 적용되는 구체적인 시간 및 플레이 시간 제한을 나타냅니다.",
+      "explanation" : "Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있다는 광범위한 설명은, Steam 상점의 게임 및 소프트웨어에 적용되는 구매 2주 및 플레이 시간 2시간 이내라는 구체적인 기준에 의해 범위가 한정됩니다.",
+      "heading" : "상점 게임 및 소프트웨어 환불 범위",
+      "kind" : "scope",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-5",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "1절에서 거의 모든 구매에 대해 환불을 요청할 수 있다고 한 진술은 5절에서 Steam 상점의 게임 및 소프트웨어에 대해 구매 2주 안 및 플레이 시간 2시간 이내라는 구체적인 환불 범위와 조건에 의해 구체화됩니다.",
+    "scope" : "Steam 상점에서 판매되는 게임 및 소프트웨어",
+    "target" : "Steam을 통한 구매에 대한 환불 요청",
+    "time" : "구매 후 2주 이내",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-1",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 환불 요청 자격이 무제한이 아니며 악용 시 제재될 수 있음을 설명합니다.",
+      "explanation" : "어떤 이유든 환불을 요청할 수 있다는 일반적인 보장은 환불 제도를 악용하는 경우 기능 사용이 차단될 수 있는 제한 조건의 적용을 받습니다.",
+      "heading" : "환불 기능 악용 시 차단 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 2,
+        "sourceId" : "section-19",
+        "startPart" : 2
+      } ]
+    },
+    "relation" : "1절의 거의 모든 구매에 대한 환불 요청 가능성은 19절에서 환불 기능을 악용하는 경우 기능을 차단할 수 있다는 제한 조건에 의해 한정됩니다.",
+    "scope" : "환불 기능을 악용하지 않는 경우",
+    "target" : "Steam 환불 기능 이용자",
+    "time" : "환불 요청 시점",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-8",
+        "startPart" : 0
+      },
+      "boundary" : "이 설명은 사전 구매 게임 환불 시에도 표준 플레이 시간 제한이 유지됨을 나타냅니다.",
+      "explanation" : "출시일 이전에 구매한 게임 환불 시 적용되는 플레이 시간 2시간 제한은 일반적인 상점 게임 환불에 적용되는 플레이 시간 기준과 동일하게 적용됩니다.",
+      "heading" : "출시일 이전 구매 게임의 환불 제한",
+      "kind" : "scope",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-5",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "8절의 출시일 이전 구매 게임 환불 시 플레이 시간 2시간 제한은 5절의 표준 환불 기준인 플레이 시간 2시간 제한과 연결됩니다.",
+    "scope" : "사전 구매 및 앞서 해보기 게임",
+    "target" : "출시일 이전에 구매한 게임",
+    "time" : "출시일 기준 14일 이내 및 플레이 시간 2시간 미만",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-11",
+        "startPart" : 1
+      },
+      "boundary" : "이 설명은 구독 취소 후 청구 주기 종료 시까지의 권한 유지와 환불 규정의 관계를 설명합니다.",
+      "explanation" : "구독권을 취소한 경우 자동 갱신은 중단되지만 구독 콘텐츠와 혜택에 대한 권한은 현재 대금 청구 주기가 끝날 때까지 유지되며, 이는 환불 가능 조건과 함께 적용됩니다.",
+      "heading" : "정기 구독 취소 시 이용 권한 유지",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 1,
+        "sourceId" : "section-10",
+        "startPart" : 1
+      } ]
+    },
+    "relation" : "11절의 구독권 취소 후 대금 청구 주기 끝까지 권한이 유지된다는 규정은 10절의 48시간 내 환불 및 대금 청구 주기 조건과 연관됩니다.",
+    "scope" : "구독권 취소 후 이용 권한",
+    "target" : "정기 구독권 취소 사용자",
+    "time" : "대금 청구 주기 종료 시까지",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "needs_link",
+    "reason" : "어떤 이유든 Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있다는 광범위한 진술은 후속 섹션의 구체적인 상품별 환불 조건 및 제한에 의해 제한됩니다.",
+    "relatedSourceIds" : [ "section-5", "section-19" ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "명시된 환불 기간 내에 환불을 요청할 수 있다는 규정은 게임의 2시간 미만 조건 및 기타 상품별 기간 규정에 의존합니다.",
+    "relatedSourceIds" : [ "section-5" ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "게임 내 아이템 환불 조건(48시간 이내 및 사용 여부)과 타사 개발자 활성화 여부에 따른 규칙이 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "출시일 이전 구매 게임 환불 시 적용되는 플레이 시간 제한은 상점 환불 기준과 연결됩니다.",
+    "relatedSourceIds" : [ "section-5" ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "구독권 취소 및 대금 청구 주기 끝까지의 권한 유지는 10절의 구독 환불 및 청구 주기 규칙과 관련됩니다.",
+    "relatedSourceIds" : [ "section-10" ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "환불 기능 악용 시 차단 규정은 1절의 광범위한 환불 요청 가능성에 대한 제한 조건을 형성합니다.",
+    "relatedSourceIds" : [ "section-1" ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 상점에서 판매되는 게임 및 소프트웨어 환불에 대한 2주 이내 및 2시간 미만 플레이 조건이 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "DLC 환불 조건과 일부 타사 DLC 환불 불가 예외가 해당 단락 내에 명시되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 지갑 자금 환불 조건(미사용 시 14일 이내)이 해당 문장에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "정기 구독 환불 조건(48시간 이내 및 미사용 조건)이 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "하드웨어 및 액세서리 환불은 하드웨어 환불 정책 지침에 따른다는 설명이 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "꾸러미 환불 조건과 환불 불가능한 아이템 포함 시 예외가 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 밖에서 진행된 구매 환불 불가 규정이 해당 문장에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "VAC 차단 시 환불 권한 상실 규정이 해당 문장에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "동영상 콘텐츠 환불 불가 및 꾸러미 포함 예외가 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "선물 환불 조건(수락 전/후 및 기본 기간)이 해당 단락에 완결되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  } ]
+}

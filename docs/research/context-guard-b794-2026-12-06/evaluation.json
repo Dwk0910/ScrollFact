@@ -1,0 +1,18 @@
+{
+  "classification": "first_model_evaluation_unseen_url",
+  "requiredRelationsFound": 0,
+  "requiredRelationsTotal": 3,
+  "cards": 0,
+  "modelStatus": "completed",
+  "unreviewed": 0,
+  "qualityPass": false,
+  "httpCalls": 1,
+  "elapsedMs": 14986,
+  "usage": {
+    "promptTokenCount": 30690,
+    "outputIncludingThoughts": 5793
+  },
+  "candidateAuditCalled": false,
+  "candidateAuditReason": "No generated cards; output fidelity audit cannot detect omitted source relations.",
+  "productionChanged": false
+}

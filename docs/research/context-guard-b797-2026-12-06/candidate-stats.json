@@ -1,0 +1,22 @@
+{
+  "pairs": 322,
+  "batches": 9,
+  "firstBatchSize": 40,
+  "expectedRanks": [
+    {
+      "rank": 32,
+      "a": "section-5",
+      "b": "section-6"
+    },
+    {
+      "rank": 76,
+      "a": "section-21",
+      "b": "section-16"
+    },
+    {
+      "rank": 201,
+      "a": "section-21",
+      "b": "section-2"
+    }
+  ]
+}

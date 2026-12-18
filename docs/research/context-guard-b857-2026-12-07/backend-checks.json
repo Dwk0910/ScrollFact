@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "tests": 1041,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17
+  },
+  "bootJar": true,
+  "runtimeJarSha256": "f84556456e5169a23243839f35fbb67c9e819ec4a9a7d50010c89e687a5f9350",
+  "sourceBuildJarSha256": "3017fa9ab7d66c40839277b322b0b3a4d37948c777bb0e69639788a2de9d9398",
+  "retainedRuntimeLessons": 101,
+  "sourceCandidateLessons": 103,
+  "runtimePackagingChangesFromBuild": [
+    "BOOT-INF/classes/prompts/failure-lessons.en.json",
+    "BOOT-INF/classes/prompts/failure-lessons.ko.json"
+  ],
+  "externalAiCalls": 0,
+  "notes": "Keep the running B843 lesson set intact; do not promote the 103-example research candidate with transport changes."
+}

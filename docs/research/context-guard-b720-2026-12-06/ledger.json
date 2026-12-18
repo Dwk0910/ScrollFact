@@ -1,0 +1,48 @@
+[ {
+  "label" : "steam-card-audit",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796534881031,
+  "contract" : "context-card-audit",
+  "caseSha256" : "f2d5f2e7ff9423534ac644ac6a096b777ad9955b2ea432023a081c3362a3be62",
+  "promptSha256" : "2c1d98ecd724eb65136fdea9908bf3e70ed662e29f30cdb3767d32e42a9f3e00",
+  "sourceCount" : 21,
+  "sourceCharacters" : 2916,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "6f9dbdc8c401684ee40bb86315c87a8722a8b05086e013fa6c878521cf52c2c3",
+  "usage" : {
+    "promptTokenCount" : 3315,
+    "candidatesTokenCount" : 926,
+    "totalTokenCount" : 9410,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 3315
+    } ],
+    "thoughtsTokenCount" : 5169,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "audited_not_quality_proof",
+  "acceptedCards" : 3,
+  "flaggedCards" : 2,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 15253,
+    "inputTokens" : 3315,
+    "outputTokens" : 926,
+    "thinkingTokens" : 5169
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796534896689,
+  "requestId" : "2f33f665-7eb0-4204-b899-f66ff5b020cf",
+  "elapsedMs" : 15658
+} ]

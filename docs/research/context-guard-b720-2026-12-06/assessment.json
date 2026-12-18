@@ -1,0 +1,21 @@
+{
+  "datasetRole": "known_regression_plus_authored_positive_control",
+  "httpCalls": 1,
+  "elapsedMs": 15658,
+  "inputTokens": 3315,
+  "answerTokens": 926,
+  "thoughtTokens": 5169,
+  "totalTokens": 9410,
+  "identifiedKnownIssues": [
+    "context-3 repetition with omitted exceptions",
+    "context-4 different_action and unsupported joint application"
+  ],
+  "missedKnownIssue": "context-2 omitted price-drop repurchase exception",
+  "positiveControlRetained": "context-5",
+  "existingContext1": "accepted; not an independently established universal quality label",
+  "allReject": false,
+  "overallQualityPass": false,
+  "coverageClaim": false,
+  "deployment": false,
+  "next": "Freeze candidate; test rejection of redundant cards and retention of valid conditions on other sources before adding latency to production"
+}

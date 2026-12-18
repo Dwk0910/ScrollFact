@@ -12,11 +12,32 @@ final class FailureLessons {
     private static final String ENGLISH_TEXT = load(true);
 
     static String appendTo(String instructions) {
-        return instructions.contains(MARKER) ? instructions : instructions + "\n\n" + TEXT;
+        if (instructions.contains(MARKER)) { requireComplete(instructions); return instructions; }
+        return instructions + "\n\n" + TEXT;
     }
 
     static String appendEnglishTo(String instructions) {
-        return instructions.contains(MARKER) ? instructions : instructions + "\n\n" + ENGLISH_TEXT;
+        if (instructions.contains(MARKER)) { requireComplete(instructions); return instructions; }
+        return instructions + "\n\n" + ENGLISH_TEXT;
+    }
+
+    static void requireComplete(String instructions) {
+        int marker = instructions.indexOf(MARKER);
+        if (marker < 0 || instructions.indexOf(MARKER, marker + MARKER.length()) >= 0
+                || !(instructions.contains(TEXT) || instructions.contains(ENGLISH_TEXT)))
+            throw new ApiFailure(500, "prompt_material_missing",
+                "AI 요청에 현재 필수 오답 예시집이 온전히 포함되지 않아 전송을 중단했습니다.");
+    }
+
+    static String verifyPayload(byte[] payload) throws IOException {
+        var root = new ObjectMapper().readTree(payload);
+        var system = new StringBuilder();
+        for (var part : root.path("systemInstruction").path("parts"))
+            system.append(part.path("text").asText());
+        requireComplete(system.toString());
+        try {
+            return java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(payload));
+        } catch (java.security.NoSuchAlgorithmException impossible) { throw new IllegalStateException(impossible); }
     }
 
     private static String load(boolean english) {

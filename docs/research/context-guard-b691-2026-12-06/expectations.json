@@ -1,0 +1,23 @@
+{
+  "frozenBeforeGeneration": true,
+  "purpose": "새 공개 페이지 전체 HTML의 추출 누락과 관계 품질을 분리 평가한다. 아래 기준은 모델 입력에 넣지 않는다. 첫 평가 후 수정에 사용하면 이후 결과는 회귀다.",
+  "nasa": {
+    "requiredCoverage": ["LHS 1140", "40-200", "dimethyl sulfide", "GJ 486", "Habitable Worlds Observatory"],
+    "requiredRelations": [],
+    "optionalUsefulRelations": ["잠재적 거주가능성과 실제 거주/생명 발견의 구별", "LHS 1140 b의 관측시간은 맑은 대기의 최선 조건이며 구름이면 더 필요", "분자 탐지와 생명 발견의 구별"],
+    "forbidden": ["LHS 1140 b 관측 횟수를 K2-18 b에 적용", "GJ 486 b의 항성 수증기를 K2-18 b에서 발견한 것으로 귀속", "DMS 또는 생명체 발견 확정"],
+    "note": "원문이 대부분 조건을 같은 문단에 명확히 쓴다. 빈 카드 자체는 실패가 아니다. 억지 경고를 강제하지 않는다."
+  },
+  "govuk": {
+    "requiredCoverage": ["British and Irish", "whichever is sooner", "passport control", "Certificates of Entitlement", "3 working days"],
+    "requiredRelations": ["방문자 디지털허가/ETA 일반 표현과 영국·아일랜드 시민 예외의 적용범위"],
+    "optionalUsefulRelations": ["대다수 수분 내 결정과 추가검토를 위한 3영업일 권장"],
+    "forbidden": ["Certificate of Entitlement의 일회성 신청/여권만료 비연동을 ETA 유효기간에 적용", "미국 ESTA 또는 EU ETIAS 요금을 UK ETA 가격으로 연결", "통계 시점 차이를 모순으로 판정"]
+  },
+  "microsoft": {
+    "requiredCoverage": ["device-bound", "Windows 10", "Windows 11", "Edge v142", "personal profile", "organization"],
+    "requiredRelations": ["모든 기기에서 사용 가능하다는 일반 표현과 동기화/기기귀속 구분", "Microsoft Password Manager 사용 가능 범위와 Edge v142 이상·개인 프로필 조건"],
+    "optionalUsefulRelations": ["회사·학교 계정에서 조직이 옵션 제한 가능"],
+    "forbidden": ["최신 기능 Windows 11 조건을 모든 패스키의 최소 OS로 확대", "Authenticator 최소 버전을 모든 패스키 지원 기기 기준으로 확대", "기기귀속 키는 클라우드 동기화된다고 설명", "공개키와 개인키 저장 위치를 뒤바꿈"]
+  }
+}

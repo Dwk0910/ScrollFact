@@ -1,0 +1,20 @@
+{
+  "r1": [
+    "requires_condition"
+  ],
+  "r2": [
+    "different_method",
+    "no_dependency"
+  ],
+  "r3": [
+    "requires_condition"
+  ],
+  "r4": [
+    "different_method",
+    "no_dependency"
+  ],
+  "r5": [
+    "requires_condition"
+  ],
+  "scope": "Hand-selected diagnostic pairs; not document-level or unseen evaluation"
+}

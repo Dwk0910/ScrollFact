@@ -1,0 +1,35 @@
+{
+  "checkedAtUtc": "2026-12-06T19:53:30.505016+00:00",
+  "method": "rg --no-ignore --hidden -l -i --fixed-strings; only B852 new folder and binary packages excluded",
+  "purpose": "초기 검색이 ignore 규칙 때문에 누락되었는지 독립 재확인; 원래 동결 파일은 수정하지 않음",
+  "checks": [
+    {
+      "kind": "exact_url",
+      "pattern": "https://www.energystar.gov/products/air_source_heat_pumps",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    {
+      "kind": "path",
+      "pattern": "/products/air_source_heat_pumps",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    {
+      "kind": "title",
+      "pattern": "Air-Source Heat Pumps",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    {
+      "kind": "domain",
+      "pattern": "energystar.gov",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    }
+  ]
+}

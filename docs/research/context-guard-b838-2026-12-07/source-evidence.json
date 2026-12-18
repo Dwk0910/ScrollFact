@@ -1,0 +1,734 @@
+{
+  "document": {
+    "url": "https://wordpress.com/support/export/",
+    "title": "Export your website’s content"
+  },
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(1)",
+      "text": "Export your site’s content to transfer it to another WordPress site or platform. In this guide, you will learn how to export your site’s posts, pages, and comments."
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > p",
+      "text": "In this guide"
+    },
+    {
+      "id": "section-3",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(1)",
+      "text": "Video tutorial"
+    },
+    {
+      "id": "section-4",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(2)",
+      "text": "Prepare for export"
+    },
+    {
+      "id": "section-5",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(3)::sf-paragraph(0)",
+      "text": "Export your content"
+    },
+    {
+      "id": "section-6",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(3) > ol > li:nth-of-type(1)",
+      "text": "About your export file"
+    },
+    {
+      "id": "section-7",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(3) > ol > li:nth-of-type(2)",
+      "text": "About your site’s media"
+    },
+    {
+      "id": "section-8",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(4)::sf-paragraph(0)",
+      "text": "After the export"
+    },
+    {
+      "id": "section-9",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(4) > ol > li",
+      "text": "Additional steps"
+    },
+    {
+      "id": "section-10",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(5)",
+      "text": "Export as a backup tool"
+    },
+    {
+      "id": "section-11",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(6)",
+      "text": "Export your content with external AI agents"
+    },
+    {
+      "id": "section-12",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1) > ol > li:nth-of-type(7)",
+      "text": "Troubleshoot export errors"
+    },
+    {
+      "id": "section-13",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > p",
+      "text": "Have a question?"
+    },
+    {
+      "id": "section-14",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)::sf-paragraph(1)",
+      "text": "Ask our Support Assistant"
+    },
+    {
+      "id": "section-15",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+      "text": "Back to top"
+    },
+    {
+      "id": "section-16",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(2)",
+      "text": "In this video, you’ll learn how to export your website’s content on WordPress.com. It covers preparing for export, creating an XML file of your posts, pages, and comments, and understanding how your media is handled. You’ll also learn how to troubleshoot export errors."
+    },
+    {
+      "id": "section-17",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(3)",
+      "text": "Before creating your export file, complete these steps to make the process faster and more reliable:"
+    },
+    {
+      "id": "section-18",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(1) > li:nth-of-type(1)",
+      "text": "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete."
+    },
+    {
+      "id": "section-19",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(1) > li:nth-of-type(2)::sf-paragraph(0)",
+      "text": "Clean up your site to create a smaller, faster export file that contains only the content you want by:"
+    },
+    {
+      "id": "section-20",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(1) > li:nth-of-type(2) > ol > li:nth-of-type(1)",
+      "text": "Deleting unwanted draft pages and posts."
+    },
+    {
+      "id": "section-21",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(1) > li:nth-of-type(2) > ol > li:nth-of-type(2)",
+      "text": "Removing spam and pending comments."
+    },
+    {
+      "id": "section-22",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(1) > li:nth-of-type(2) > ol > li:nth-of-type(3)",
+      "text": "Deactivating unused plugins."
+    },
+    {
+      "id": "section-23",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(4)",
+      "text": "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins. To export your entire site, including design elements, use a migration plugin."
+    },
+    {
+      "id": "section-24",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(5)",
+      "text": "To create an export file of your WordPress.com site’s content, follow these steps:"
+    },
+    {
+      "id": "section-25",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(2) > li:nth-of-type(1)",
+      "text": "Visit your site’s dashboard."
+    },
+    {
+      "id": "section-26",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(2) > li:nth-of-type(2)",
+      "text": "Navigate to Tools → Export."
+    },
+    {
+      "id": "section-27",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(3) > li:nth-of-type(1)",
+      "text": "Choose “All content” to export everything, or select specific types of content."
+    },
+    {
+      "id": "section-28",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(3) > li:nth-of-type(2)",
+      "text": "Click the “Download Export File” button."
+    },
+    {
+      "id": "section-29",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(4) > li:nth-of-type(1)",
+      "text": "Wait while your export file is created. This usually takes 1-2 minutes for most sites. The file will download to your computer automatically when ready."
+    },
+    {
+      "id": "section-30",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(4) > li:nth-of-type(2)",
+      "text": "You’ll get a file that contains all the content you selected. This includes your posts, pages, comments, and links to your images."
+    },
+    {
+      "id": "section-31",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(6)",
+      "text": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually."
+    },
+    {
+      "id": "section-32",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(7)",
+      "text": "Your content is saved as an XML file (or a WXR file), which is a standard file format that can be read by WordPress and many other website platforms. This file contains your posts, pages, comments, categories, and tags, plus links to your media files (not the actual files)."
+    },
+    {
+      "id": "section-33",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(8)",
+      "text": "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match."
+    },
+    {
+      "id": "section-34",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(9)",
+      "text": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import."
+    },
+    {
+      "id": "section-35",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(10)",
+      "text": "You can also download all of your site’s media by exporting your media library."
+    },
+    {
+      "id": "section-36",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(11)",
+      "text": "After exporting your site’s content, you can:"
+    },
+    {
+      "id": "section-37",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(1)",
+      "text": "Import to another WordPress.com site"
+    },
+    {
+      "id": "section-38",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(2)",
+      "text": "Import to a self-hosted WordPress site"
+    },
+    {
+      "id": "section-39",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(1) > li:nth-of-type(3)",
+      "text": "Import to other platforms that accept XML files"
+    },
+    {
+      "id": "section-40",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(12)",
+      "text": "If you’re moving to a self-hosted WordPress site, install the free Jetpack plugin first to maintain Jetpack functionality on the new site."
+    },
+    {
+      "id": "section-41",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(13)",
+      "text": "If you’re moving away from WordPress.com to another host and no longer plan to use your WordPress.com website, you may wish to:"
+    },
+    {
+      "id": "section-42",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(2) > li:nth-of-type(1)",
+      "text": "Transfer your domain to another registrar."
+    },
+    {
+      "id": "section-43",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(2) > li:nth-of-type(2)",
+      "text": "Cancel your WordPress.com subscriptions."
+    },
+    {
+      "id": "section-44",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(2) > li:nth-of-type(3)",
+      "text": "Divert your WordPress.com site address (such as yourgroovysite.wordpress.com) to your new site’s domain."
+    },
+    {
+      "id": "section-45",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(2) > li:nth-of-type(4)",
+      "text": "Migrate your subscribers by installing the free Jetpack plugin and using the Subscriber Migration Tool."
+    },
+    {
+      "id": "section-46",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(14)",
+      "text": "WordPress.com already creates automatic backups of your site and stores them safely. If something goes wrong with our servers, we can restore your site from these backups."
+    },
+    {
+      "id": "section-47",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(15)",
+      "text": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+    },
+    {
+      "id": "section-48",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(16)",
+      "text": "If you want to manually back up your content using the export method, import the XML file into another WordPress site after exporting. This creates a content backup you can access independently."
+    },
+    {
+      "id": "section-49",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > div:nth-of-type(11) > div > div > div:nth-of-type(2) > blockquote > p",
+      "text": "You can use external AI agents like ChatGPT, Claude, Cursor, OpenClaw, and more to read and edit your website securely. Connect an external AI agent to WordPress.com."
+    },
+    {
+      "id": "section-50",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(17)",
+      "text": "AI agents can start an export of your site’s content and tell you whether it has finished. Here are some things you can ask an agent to do:"
+    },
+    {
+      "id": "section-51",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(3) > li:nth-of-type(1)",
+      "text": "“Export the content of yourgroovysite.wordpress.com.”"
+    },
+    {
+      "id": "section-52",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(3) > li:nth-of-type(2)",
+      "text": "“Is the export of yourgroovysite.wordpress.com finished?”"
+    },
+    {
+      "id": "section-53",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ul:nth-of-type(3) > li:nth-of-type(3)",
+      "text": "“Did my last export of yourgroovysite.wordpress.com fail?”"
+    },
+    {
+      "id": "section-54",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(18)",
+      "text": "If your agent can’t start an export, turn on the “Export site content” toggle in your MCP tool settings."
+    },
+    {
+      "id": "section-55",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > p:nth-of-type(19)",
+      "text": "If your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:"
+    },
+    {
+      "id": "section-56",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(5) > li:nth-of-type(1)",
+      "text": "Deactivate any plugins on your site (which are not included in the export file anyway.)"
+    },
+    {
+      "id": "section-57",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(5) > li:nth-of-type(2)",
+      "text": "Delete any spam or pending comments."
+    },
+    {
+      "id": "section-58",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(5) > li:nth-of-type(3)",
+      "text": "Delete any pages or posts you don’t want to export."
+    },
+    {
+      "id": "section-59",
+      "selector": "html > body > main > div:nth-of-type(1) > div:nth-of-type(5) > ol:nth-of-type(5) > li:nth-of-type(4)",
+      "text": "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once."
+    }
+  ],
+  "context": {
+    "publishedAt": "2009-01-13T14:36:06+00:00",
+    "headings": {
+      "section-16": [
+        "Video tutorial"
+      ],
+      "section-17": [
+        "Prepare for export"
+      ],
+      "section-18": [
+        "Prepare for export"
+      ],
+      "section-19": [
+        "Prepare for export"
+      ],
+      "section-20": [
+        "Prepare for export"
+      ],
+      "section-21": [
+        "Prepare for export"
+      ],
+      "section-22": [
+        "Prepare for export"
+      ],
+      "section-23": [
+        "Prepare for export"
+      ],
+      "section-24": [
+        "Export your content"
+      ],
+      "section-25": [
+        "Export your content"
+      ],
+      "section-26": [
+        "Export your content"
+      ],
+      "section-27": [
+        "Export your content"
+      ],
+      "section-28": [
+        "Export your content"
+      ],
+      "section-29": [
+        "Export your content"
+      ],
+      "section-30": [
+        "Export your content"
+      ],
+      "section-31": [
+        "Export your content"
+      ],
+      "section-32": [
+        "Export your content",
+        "About your export file"
+      ],
+      "section-33": [
+        "Export your content",
+        "About your export file"
+      ],
+      "section-34": [
+        "Export your content",
+        "About your site’s media"
+      ],
+      "section-35": [
+        "Export your content",
+        "About your site’s media"
+      ],
+      "section-36": [
+        "After the export"
+      ],
+      "section-37": [
+        "After the export"
+      ],
+      "section-38": [
+        "After the export"
+      ],
+      "section-39": [
+        "After the export"
+      ],
+      "section-40": [
+        "After the export"
+      ],
+      "section-41": [
+        "After the export",
+        "Additional steps"
+      ],
+      "section-42": [
+        "After the export",
+        "Additional steps"
+      ],
+      "section-43": [
+        "After the export",
+        "Additional steps"
+      ],
+      "section-44": [
+        "After the export",
+        "Additional steps"
+      ],
+      "section-45": [
+        "After the export",
+        "Additional steps"
+      ],
+      "section-46": [
+        "Export as a backup tool"
+      ],
+      "section-47": [
+        "Export as a backup tool"
+      ],
+      "section-48": [
+        "Export as a backup tool"
+      ],
+      "section-49": [
+        "Export your content with external AI agents"
+      ],
+      "section-50": [
+        "Export your content with external AI agents"
+      ],
+      "section-51": [
+        "Export your content with external AI agents"
+      ],
+      "section-52": [
+        "Export your content with external AI agents"
+      ],
+      "section-53": [
+        "Export your content with external AI agents"
+      ],
+      "section-54": [
+        "Export your content with external AI agents"
+      ],
+      "section-55": [
+        "Troubleshoot export errors"
+      ],
+      "section-56": [
+        "Troubleshoot export errors"
+      ],
+      "section-57": [
+        "Troubleshoot export errors"
+      ],
+      "section-58": [
+        "Troubleshoot export errors"
+      ],
+      "section-59": [
+        "Troubleshoot export errors"
+      ]
+    },
+    "lists": [
+      {
+        "id": "list-1",
+        "kind": "ol",
+        "sourceIds": [
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-8",
+          "section-10",
+          "section-11",
+          "section-12"
+        ],
+        "precedingSourceId": "",
+        "items": [
+          [
+            "section-3"
+          ],
+          [
+            "section-4"
+          ],
+          [
+            "section-5"
+          ],
+          [
+            "section-8"
+          ],
+          [
+            "section-10"
+          ],
+          [
+            "section-11"
+          ],
+          [
+            "section-12"
+          ]
+        ]
+      },
+      {
+        "id": "list-2",
+        "kind": "ol",
+        "sourceIds": [
+          "section-6",
+          "section-7"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-1",
+        "items": [
+          [
+            "section-6"
+          ],
+          [
+            "section-7"
+          ]
+        ]
+      },
+      {
+        "id": "list-3",
+        "kind": "ol",
+        "sourceIds": [
+          "section-9"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-1",
+        "items": [
+          [
+            "section-9"
+          ]
+        ]
+      },
+      {
+        "id": "list-4",
+        "kind": "ol",
+        "sourceIds": [
+          "section-18",
+          "section-19"
+        ],
+        "precedingSourceId": "section-17",
+        "items": [
+          [
+            "section-18"
+          ],
+          [
+            "section-19"
+          ]
+        ]
+      },
+      {
+        "id": "list-5",
+        "kind": "ol",
+        "sourceIds": [
+          "section-20",
+          "section-21",
+          "section-22"
+        ],
+        "precedingSourceId": "",
+        "parentListId": "list-4",
+        "items": [
+          [
+            "section-20"
+          ],
+          [
+            "section-21"
+          ],
+          [
+            "section-22"
+          ]
+        ]
+      },
+      {
+        "id": "list-6",
+        "kind": "ol",
+        "sourceIds": [
+          "section-25",
+          "section-26"
+        ],
+        "precedingSourceId": "section-24",
+        "items": [
+          [
+            "section-25"
+          ],
+          [
+            "section-26"
+          ]
+        ]
+      },
+      {
+        "id": "list-7",
+        "kind": "ol",
+        "sourceIds": [
+          "section-27",
+          "section-28"
+        ],
+        "precedingSourceId": "",
+        "items": [
+          [
+            "section-27"
+          ],
+          [
+            "section-28"
+          ]
+        ]
+      },
+      {
+        "id": "list-8",
+        "kind": "ol",
+        "sourceIds": [
+          "section-29",
+          "section-30"
+        ],
+        "precedingSourceId": "",
+        "items": [
+          [
+            "section-29"
+          ],
+          [
+            "section-30"
+          ]
+        ]
+      },
+      {
+        "id": "list-9",
+        "kind": "ul",
+        "sourceIds": [
+          "section-37",
+          "section-38",
+          "section-39"
+        ],
+        "precedingSourceId": "section-36",
+        "items": [
+          [
+            "section-37"
+          ],
+          [
+            "section-38"
+          ],
+          [
+            "section-39"
+          ]
+        ]
+      },
+      {
+        "id": "list-10",
+        "kind": "ul",
+        "sourceIds": [
+          "section-42",
+          "section-43",
+          "section-44",
+          "section-45"
+        ],
+        "precedingSourceId": "section-41",
+        "items": [
+          [
+            "section-42"
+          ],
+          [
+            "section-43"
+          ],
+          [
+            "section-44"
+          ],
+          [
+            "section-45"
+          ]
+        ]
+      },
+      {
+        "id": "list-11",
+        "kind": "ul",
+        "sourceIds": [
+          "section-51",
+          "section-52",
+          "section-53"
+        ],
+        "precedingSourceId": "section-50",
+        "items": [
+          [
+            "section-51"
+          ],
+          [
+            "section-52"
+          ],
+          [
+            "section-53"
+          ]
+        ]
+      },
+      {
+        "id": "list-12",
+        "kind": "ol",
+        "sourceIds": [
+          "section-56",
+          "section-57",
+          "section-58",
+          "section-59"
+        ],
+        "precedingSourceId": "section-55",
+        "items": [
+          [
+            "section-56"
+          ],
+          [
+            "section-57"
+          ],
+          [
+            "section-58"
+          ],
+          [
+            "section-59"
+          ]
+        ]
+      }
+    ],
+    "quotations": [
+      {
+        "sourceId": "section-49",
+        "text": "You can use external AI agents like ChatGPT, Claude, Cursor, OpenClaw, and more to read and edit your website securely. Connect an external AI agent to WordPress.com."
+      }
+    ],
+    "sourceAuthors": {},
+    "markup": [
+      {
+        "sourceId": "section-31",
+        "tag": "code",
+        "text": ".zip",
+        "start": 124,
+        "end": 128
+      },
+      {
+        "sourceId": "section-31",
+        "tag": "code",
+        "text": ".xml",
+        "start": 218,
+        "end": 222
+      },
+      {
+        "sourceId": "section-44",
+        "tag": "code",
+        "text": "yourgroovysite.wordpress.com",
+        "start": 48,
+        "end": 76
+      }
+    ]
+  },
+  "sourceCaseSha256": "e24b4440d83c469a55cb3196d1b3c3ce3a844dd16bc34273f57d2eff0a280686",
+  "notModelInput": "독립 감사용 전체 원문 보존본. 기존 모델 입력을 수정한 것이 아님."
+}

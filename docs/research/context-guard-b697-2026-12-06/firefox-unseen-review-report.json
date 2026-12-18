@@ -1,0 +1,38 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "표준 추적 방지 모드에서의 기본 활성화 조건",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "Total Cookie Protection is Firefox’s strongest privacy protection, built right into the Firefox browser. It keeps every site’s cookies separate, so third-party tracking can’t easily follow your online activity from page to page, and it runs by default — no extensions or add-ons required."
+    },
+    "related" : [ {
+      "sourceId" : "section-14",
+      "quote" : "Total Cookie Protection is enabled by default in Firefox’s Standard Enhanced Tracking Protection mode, so most Firefox users already benefit from it."
+    } ],
+    "explanation" : "섹션 1에서는 추가 확장 프로그램 없이 기본적으로 실행된다고 설명하고 있으나, 섹션 14에 따르면 이는 Firefox의 표준 추적 방지(Standard ETP) 모드에서 기본 활성화되는 조건에 기반합니다.",
+    "boundary" : "Firefox의 표준 추적 방지(Standard ETP) 모드가 활성화된 기본 환경에 적용됩니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "필수 임베디드 콘텐츠에 대한 Storage Access API 예외 조건",
+    "anchor" : {
+      "sourceId" : "section-12",
+      "quote" : "First-party cookies still work for sign-ins, saved settings, carts, purchases and other core features. Sites can continue to use cookies for basic security functions and accurate analytics, and most behave exactly as you expect."
+    },
+    "related" : [ {
+      "sourceId" : "section-13",
+      "quote" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+    } ],
+    "explanation" : "섹션 12는 첫 주체 쿠키와 핵심 기능이 정상 작동함을 설명하지만, 섹션 13은 결제 창이나 로그인 위젯 같은 필수 임베디드 콘텐츠에 대해 Storage Access API를 통해 예외적으로 임시 접근이 허용되는 세부 조건을 보완합니다.",
+    "boundary" : "로그인, 장바구니 등 일반적 첫 주체 쿠키 기능 및 Storage Access API를 사용하는 제한된 예외 상황에 적용됩니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

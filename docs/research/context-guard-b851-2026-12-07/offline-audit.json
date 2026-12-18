@@ -1,0 +1,32 @@
+{
+  "newAiCalls": 0,
+  "kind": "recorded_answer_replayed_with_new_signal_tracking",
+  "candidatesPreserved": 4,
+  "inspectionsPreserved": 27,
+  "literalSignals": [
+    {
+      "id": "section-11:literal-markers-v1:281-294",
+      "sourceId": "section-11",
+      "quote": "plus or minus",
+      "start": 281,
+      "end": 294,
+      "ruleVersion": "literal-markers-v1",
+      "provenance": "source_literal_signal",
+      "semanticValidated": false,
+      "status": "unreviewed",
+      "representedCandidateIds": []
+    }
+  ],
+  "unreviewedSourceIds": [
+    "section-11"
+  ],
+  "newCandidateCreated": false,
+  "newLinkOrCardCreated": false,
+  "semanticSuccessProven": false,
+  "oldModelMissStillExists": true,
+  "files": {
+    "recorded-answer.json": "a6aaacee79da76ce14f943a795d43e7d6bbc5dfe37f206bef8b63da08c73944c",
+    "case-original.json": "101206f410766583e0b079ac761e50cc26dac6d4837f69f278ceefe46d09b220",
+    "offline-replayed-inventory.json": "05be6d9db68ad42b10eb85f741b92c5b0f91a773277465f5ff48b7b5491a9ed5"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "preparedAtUtc": "2026-12-06T18:39:52.096659+00:00",
+  "inputRequestCapturedUnmodified": true,
+  "requestSha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902",
+  "changes": [
+    "model: Lite to Hydrogen",
+    "thinking: provider default to MEDIUM",
+    "transport: ordinary to streaming",
+    "attempt/budget:45/90 to60/120 seconds"
+  ],
+  "notSingleVariableModelComparison": true,
+  "purpose": "동일 원문·지침에서 더 강한 무료 모델이 인용 주소 및 정의형 조건을 보존하는지 진단",
+  "criteriaFile": "expectations-mapped.json",
+  "criteriaIncludedInRequest": false
+}

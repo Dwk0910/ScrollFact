@@ -1,0 +1,102 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-14",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-16",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-14:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-17",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-13",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-17",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-22",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-30:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-29",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-36:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  } ]
+}

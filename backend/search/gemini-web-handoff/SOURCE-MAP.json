@@ -1,0 +1,166 @@
+{
+  "src/primary-source-request.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/primary-source-request.mjs",
+    "sha256": "12a34dd1a8d9d627526e4d533ee8ce37b731483cc7bb73bc5bda93f54d69c1cb"
+  },
+  "src/primary-domain-evidence.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/primary-domain-evidence.mjs",
+    "sha256": "87d60b5e99946c5e97b20d83a2f7d82939873829507a3621090ebbe9372ccac2"
+  },
+  "src/grounded-answer.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/grounded-answer.mjs",
+    "sha256": "e04a2de0a8cc83362ed5b286c8c731ca885bde4d6b88d124eaea30e4e3a18f59"
+  },
+  "src/source-identity.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/source-identity.mjs",
+    "sha256": "d044392d3889a5b3289372a22d1b11cc14e7590599ec8e35d35cfcac4b50bafd"
+  },
+  "src/web-sources.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-sources.mjs",
+    "sha256": "91ee775827911a90716a3e2b87965ce25d0bdf7a2b939c4b1522b53593410d4a"
+  },
+  "src/web-output.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-output.mjs",
+    "sha256": "988869b85c2543f6bdd62b10e3b0921b56c269978363f34c9c249588eef316d0"
+  },
+  "src/web-mcp.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-mcp.mjs",
+    "sha256": "f43e6ed986a83202545e45483e904b554ff0acf86ec2d67dc60cfa5488e4f6ea"
+  },
+  "src/web-evidence-state.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-evidence-state.mjs",
+    "sha256": "b17e32df0f60cd8a834b6dff3541bd75b84b745a4eb0060e0eafe6c30307b32d"
+  },
+  "src/repair-context.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/repair-context.mjs",
+    "sha256": "04498ec4db77db2fcd2505b88d4033ec1aec0923671cda684e48b2cd284d0680"
+  },
+  "src/web-tools.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-tools.mjs",
+    "sha256": "5ce11d142da706b761e27d1bfadadd6ea758515f89bc06ccf6d6f7a49faa277e"
+  },
+  "src/web-progress.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-progress.mjs",
+    "sha256": "f28675e4048a9a7b43d67b87bafff2e5efe1c624c2f1d9a2c70a7b1ae8895479"
+  },
+  "src/artifact-evidence.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/artifact-evidence.mjs",
+    "sha256": "60132dc74782d42d9b5832fcff7d0de479728e910487f00aaa66d46174804bcd"
+  },
+  "src/presentation-request.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/presentation-request.mjs",
+    "sha256": "2b8cb9bf85084297b0c2ca1088c7371ebbc253cbbb57d1e2473a6dee4199206b"
+  },
+  "src/native-workflow.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/native-workflow.mjs",
+    "sha256": "99f2dd0aef6006154018d30ae169610bbdb0e0c7557bc1eea216bdefb4325f18"
+  },
+  "src/headless-browser.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/headless-browser.mjs",
+    "sha256": "d0aa7bb8e9a4f0890e64a7d1b837eb3e2deaf39c21ff1f3f1e25eaf8e7e667b2"
+  },
+  "src/search-read.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/search-read.mjs",
+    "sha256": "92d978b6fb1cd8d9ef9856e0ea6c63ccca1a6b00f4959f8231839edc076fdcd0"
+  },
+  "src/tool-context.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/tool-context.mjs",
+    "sha256": "6f8fbb80d678f0639172e0f7f344ea23b1d7c4481f4e0dddd40c39bf9cad15af"
+  },
+  "src/web-payload.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/web-payload.mjs",
+    "sha256": "279b789bf701fa902ce53e7fa77bcdeb6f6e3079a40c433fc82db940c2b9a852"
+  },
+  "src/research-caller/factual-web-tools.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/factual-web-tools.mjs",
+    "sha256": "c25711b2b61823554946179a254eb134935a1af00dab0878bc00f4e934105e3a"
+  },
+  "src/research-caller/explicit-artifact-title.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/explicit-artifact-title.mjs",
+    "sha256": "3ec01892d5f42b8a10900ce11c62ea450724f66c7d32791fb2cba2ffce07aa87"
+  },
+  "src/research-caller/primary-source-hints.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/primary-source-hints.mjs",
+    "sha256": "ea9d11c86cac2de4657759f424cb2caeff304fa659fe4514f0da32e8604c5ff3"
+  },
+  "src/research-caller/retrieved-evidence-answer.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/retrieved-evidence-answer.mjs",
+    "sha256": "51a7509b51ad09941e0a03baffbfc7c02645c2806bcf96cb2b5750131fa666f7"
+  },
+  "src/research-caller/svg-layout-contained.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/svg-layout-contained.mjs",
+    "sha256": "5adf908f6f489bef6e912ebe417e5281c5aab15b5643947bc213b2f4a429dc25"
+  },
+  "src/research-caller/svg-repair-contained.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/svg-repair-contained.mjs",
+    "sha256": "7bb3e4de94c544c8c4424ceaa1194fdf9117dc3735cd05d6b3ed30d4d3fe5ae9"
+  },
+  "src/research-caller/precise-grounded-answer.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/src/research-caller/precise-grounded-answer.mjs",
+    "sha256": "0613cb0fbf182c63c25aa3dbb3007b8e41a3e1b90de612fd2620bdf5523ed8da"
+  },
+  "tests/page-fragment.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/page-fragment.test.mjs",
+    "sha256": "1ed41e4acf8d3ee1d592a65ec8298c7e894a53efe9b17436128dd285aee4321c"
+  },
+  "tests/headless-browser.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/headless-browser.test.mjs",
+    "sha256": "d1c9c640b8f2dfbeee0b8998bba71f375bc7a2bc01ff27a02e5b475836dbb1c8"
+  },
+  "tests/web-progress-claims.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-progress-claims.test.mjs",
+    "sha256": "b91175b838e9f8540dcfae5d03bf88aa5b805a92e79dddde4760426f852178f6"
+  },
+  "tests/direct-docs.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/direct-docs.test.mjs",
+    "sha256": "aedcf7164e8116ee7d8d72d7fcbff71591316e6939229d2add5f8e582dc7ab64"
+  },
+  "tests/source-identity.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/source-identity.test.mjs",
+    "sha256": "b0a845c417c834c5519a1e6990575806548bfec04edffbd0db3d1c1d07a17ce7"
+  },
+  "tests/web-output.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-output.test.mjs",
+    "sha256": "4c66ead0d8ba1c8fb989137943c22dea868604624092883fd54b1f5e11cfdfe4"
+  },
+  "tests/web-tools.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-tools.test.mjs",
+    "sha256": "2080f5143fa046d2007a0ac8a82f21daf5f4f76722f10d90e858bfefca341461"
+  },
+  "tests/web-pagination.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-pagination.test.mjs",
+    "sha256": "620dc87dd567500254a825ec60ceae84fdad395931190bfa291b3d8cc1e0f65e"
+  },
+  "tests/web-payload.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-payload.test.mjs",
+    "sha256": "d4083ed471210e28dd42df82182797f00e410fc5ce8dd8971554f601bd7c357b"
+  },
+  "tests/primary-source-request.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/primary-source-request.test.mjs",
+    "sha256": "724363846e7cc56a0582897f38b4e7a124b57acfdcb06a274508247d8ab7af16"
+  },
+  "tests/web-evidence-state.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-evidence-state.test.mjs",
+    "sha256": "358d65d322709b9009c638c93e162808f053961f2cc6c1f1d4afd6a799ea8c8a"
+  },
+  "tests/primary-domain-evidence.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/primary-domain-evidence.test.mjs",
+    "sha256": "4547474a4f901bdbd19bae09579ac1e425801026daf7183f887f615680200c14"
+  },
+  "tests/web-sources.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-sources.test.mjs",
+    "sha256": "c0dc6db682203dc066ef67711c57d11b5d10e525d999ee432f849785f8aefc5d"
+  },
+  "tests/web-evidence-scoped.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-evidence-scoped.test.mjs",
+    "sha256": "e907211017324f161be122cdfcb1e429aad6e13828ec002373d17c28af94e0d6"
+  },
+  "tests/web-progress.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/web-progress.test.mjs",
+    "sha256": "2673361b8f3c3a525ef2f5e76b9423f535b94aa5e126840036d68b9b505e6d08"
+  },
+  "tests/search-read.test.mjs": {
+    "original": "artifacts/codex-gemini-cli-release-0.3.41/tests/search-read.test.mjs",
+    "sha256": "5507f27e5de504d46b730043c854549b302115aa28c1574b03537f23f86654f4"
+  }
+}

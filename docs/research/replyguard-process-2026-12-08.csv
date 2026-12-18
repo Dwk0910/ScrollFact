@@ -1,0 +1,12 @@
+case,provider,model,http,elapsed_ms,input_tokens,output_tokens,quality_result
+reply-scope,NVIDIA,nvidia/nemotron-3.5-super-vl-120b-a12b,200,2425,4628,145,known_example
+reply-bus-auto,NVIDIA,nvidia/nemotron-3.5-super-vl-120b-a12b,200,700,4595,67,known_example
+reply-bus-request,NVIDIA,nvidia/nemotron-3.5-super-vl-120b-a12b,200,1107,4611,112,known_example
+reply-outside-claim,NVIDIA,nvidia/nemotron-3.5-super-vl-120b-a12b,200,1878,4627,228,source_absence_misclassified
+context_baseline,Groq,openai/gpt-oss-20b,200,3542,4633,2022,partial_zero_cards
+context_clarified,Groq,openai/gpt-oss-20b,200,4351,4783,2229,partial_zero_cards
+context_larger_model,Groq,openai/gpt-oss-120b,200,6706,4751,2547,partial_zero_cards
+pipeline_opinions,Groq,openai/gpt-oss-20b,200,,5007,1546,analyzed
+pipeline_context,Groq,openai/gpt-oss-20b,200,,4757,977,partial
+pipeline_overview,Groq,openai/gpt-oss-20b,200,,1830,157,received
+context_provider_compare,NVIDIA,nvidia/nemotron-3.5-super-vl-120b-a12b,timeout,40000,,,no_response_usage_unknown

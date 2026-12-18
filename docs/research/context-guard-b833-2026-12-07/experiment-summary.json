@@ -1,0 +1,53 @@
+[
+  {
+    "experiment": "B829",
+    "model": "gemini-3.5-flash-lite",
+    "taskCount": 1,
+    "httpCalls": 1,
+    "taskElapsedMillis": [
+      27428
+    ],
+    "reportedTokens": 53310,
+    "semanticEvidence": "../context-guard-b829-2026-12-07/README.md",
+    "note": "Tasks have different scopes. HTTP/structure success is not semantic quality or whole-service success."
+  },
+  {
+    "experiment": "B830",
+    "model": "gemini-3.5-flash-lite",
+    "taskCount": 1,
+    "httpCalls": 2,
+    "taskElapsedMillis": [
+      29936
+    ],
+    "reportedTokens": 75203,
+    "semanticEvidence": "../context-guard-b830-2026-12-07/README.md",
+    "note": "Tasks have different scopes. HTTP/structure success is not semantic quality or whole-service success."
+  },
+  {
+    "experiment": "B831",
+    "model": "gemini-4-hydrogen",
+    "taskCount": 4,
+    "httpCalls": 4,
+    "taskElapsedMillis": [
+      56254,
+      25783,
+      24973,
+      35654
+    ],
+    "reportedTokens": 175534,
+    "semanticEvidence": "../context-guard-b831-2026-12-07/README.md",
+    "note": "Tasks have different scopes. HTTP/structure success is not semantic quality or whole-service success."
+  },
+  {
+    "experiment": "B833",
+    "model": "gemini-3.5-flash-lite",
+    "taskCount": 1,
+    "httpCalls": 1,
+    "taskElapsedMillis": [
+      13488
+    ],
+    "reportedTokens": 43596,
+    "semanticEvidence": "../context-guard-b833-2026-12-07/README.md",
+    "note": "Tasks have different scopes. HTTP/structure success is not semantic quality or whole-service success."
+  }
+]

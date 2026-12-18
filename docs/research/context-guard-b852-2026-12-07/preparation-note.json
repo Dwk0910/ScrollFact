@@ -1,0 +1,6 @@
+{
+  "initialPreparationFailedBeforeAnyGraphApiCall": true,
+  "reason": "Research case contained validated inventory metadata; contract expects raw inspections only, as production ContextGuardConditionReview.data constructs.",
+  "correction": "Use identical collected inspections in expected envelope; no text/candidate/manual condition change.",
+  "changesToApplicationCode": false
+}

@@ -1,0 +1,2 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+"npm-list-audit","groq","qwen/qwen3.8-27b","context-list-references","high","failed","HTTP_429","not_scored","1","429","384","HTTP_429","rate_limit_exceeded","","","8000","8000","1ms","","","",""

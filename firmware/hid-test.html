@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScrollFact Pico 입력 확인</title>
+<style>
+body{font:18px system-ui;background:#101726;color:#f3f7ff;text-align:center;margin:14vh auto}
+button,span{border:0;border-radius:14px;padding:16px 22px;font:inherit}
+button{cursor:pointer;background:#b4f6dc;color:#122636}
+div{margin:58px 0}span{background:#23314a;margin:4px}
+.active{background:#48ddab;color:#102536}
+</style>
+<h1>ScrollFact Pico</h1>
+<button id="connect">Pico 연결</button>
+<div><span>GP20</span><span>GP21</span><span>GP22</span></div>
+<p id="state" role="status">Pico를 연결하고 버튼을 눌러 보세요.</p>
+<script>
+const connect = document.querySelector('#connect');
+const state = document.querySelector('#state');
+const pins = document.querySelectorAll('span');
+let device, timeout;
+function show(mask, message) {
+  pins.forEach((pin,i) => pin.classList.toggle('active', !!(mask & (1 << i))));
+  if (state.textContent !== message) state.textContent = message;
+}
+if (!navigator.hid) {
+  connect.disabled = true;
+  show(0, 'Chrome 또는 Edge에서 localhost로 열어 주세요.');
+} else {
+  navigator.hid.addEventListener('disconnect', event => {
+    if (event.device !== device) return;
+    clearTimeout(timeout);
+    device = null;
+    connect.disabled = false;
+    show(0, '연결이 끊겼습니다.');
+  });
+  connect.onclick = async () => {
+    connect.disabled = true;
+    try {
+      [device] = await navigator.hid.requestDevice({filters:[{usagePage:0xff00, usage:1}]});
+      if (!device) { connect.disabled = false; return; }
+      await device.open();
+      show(0, '첫 입력 보고서를 기다립니다.');
+      device.oninputreport = event => {
+        if (event.device !== device || event.reportId || event.data.byteLength !== 1) return;
+        const mask = event.data.getUint8(0);
+        if (mask > 7) return;
+        show(mask, '수신 중 · 0b' + mask.toString(2).padStart(3,'0'));
+        clearTimeout(timeout);
+        timeout = setTimeout(() => show(0, '입력 수신이 멈췄습니다.'), 1500);
+      };
+    } catch (error) {
+      connect.disabled = false;
+      show(0, error.message);
+    }
+  };
+}
+</script>
+</html>

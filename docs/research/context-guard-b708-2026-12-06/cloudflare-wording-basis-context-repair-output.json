@@ -1,0 +1,146 @@
+{
+  "inspections" : [ {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "오리진 캐시 헤더 존중 규칙과 Edge Cache TTL 규칙 간의 관계를 설명합니다."
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82" ],
+    "reason" : "캐시 제어 헤더가 없는 상태 코드별 기본 Edge Cache TTL 규칙과 세부 테이블 항목 간의 관계를 규정합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-11" ],
+    "reason" : "클라이언트 측 Range 헤더 요청과 응답 동작을 설명하며 complete response 및 origin requirements 참조를 요구합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-10" ],
+    "reason" : "Range 요청 요구사항을 안내하여 section-10의 범위를 보완합니다."
+  } ],
+  "decisions" : [ {
+    "target" : "Cloudflare 오리진 캐시 헤더 존중 및 Edge Cache TTL 규칙",
+    "time" : "캐시 헤더 처리 및 기본 TTL 적용 시점",
+    "scope" : "오리진 웹 서버의 캐시 헤더 및 Edge Cache TTL 캐시 규칙이 적용되는 리소스",
+    "relation" : "앵커는 Cloudflare가 오리진 웹 서버의 캐시 헤더를 존중한다고 규정하면서도 Edge Cache TTL 캐시 규칙에 의해 오버라이드될 수 있음을 명시하며, 관련 문장은 캐시 제어 헤더가 없는 경우 상태 코드별로 적용되는 기본 Edge Cache TTL 규칙을 규정하여 헤더 우선순위와 기본 TTL 동작 간의 관계를 완성합니다.",
+    "wordingBasis" : {
+      "heading" : "section-1과 section-73의 오리진 캐시 헤더 및 Edge Cache TTL 관련 문구",
+      "explanation" : "section-1의 'Cloudflare respects the origin web server’s cache headers... unless an Edge Cache TTL cache rule overrides'와 section-73의 'By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL' 문구가 근거가 됩니다.",
+      "boundary" : "이 설명은 오리진 캐시 헤더와 Edge Cache TTL 규칙 간의 관계 및 기본 TTL 적용에 한하며, 개별 캐시 규칙 설정이나 요금제별 제한에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "card" : {
+      "kind" : "condition",
+      "heading" : "오리진 캐시 헤더 존중 및 Edge Cache TTL 규칙",
+      "anchor" : {
+        "sourceId" : "section-1",
+        "quote" : "Cloudflare respects the origin web server’s cache headers in the following order unless an Edge Cache TTL cache rule overrides the headers. Refer to the Edge TTL section for details on default TTL behavior."
+      },
+      "related" : [ {
+        "sourceId" : "section-73",
+        "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+      } ],
+      "explanation" : "Cloudflare가 오리진 웹 서버의 캐시 헤더를 존중하는 기본 원칙과, Edge Cache TTL 캐시 규칙이나 기본 TTL 설정이 이를 오버라이드하거나 보완하는 관계를 설명합니다. 헤더가 없는 경우 상태 코드별 기본 TTL이 적용됩니다.",
+      "boundary" : "이 설명은 오리진 캐시 헤더와 Edge Cache TTL 규칙 간의 관계 및 기본 TTL 적용에 한하며, 개별 캐시 규칙 설정이나 요금제별 제한에는 적용되지 않습니다."
+    }
+  }, {
+    "target" : "HTTP Range 헤더를 이용한 클라이언트 범위 요청 및 응답 동작",
+    "time" : "클라이언트가 파일의 일부를 요청하고 응답을 처리하는 시점",
+    "scope" : "HTTP Range 헤더를 사용하여 파일의 일부를 요청하는 클라이언트 요청 및 캐시된 파일 응답",
+    "relation" : "앵커는 클라이언트가 Range 헤더를 사용하여 파일의 일부를 요청할 수 있으며 응답 동작이 요청 메서드, 구문 등에 의존함을 설명하고, 관련 문장은 완전한 응답 및 오리진 요구사항을 위해 Range request behavior 참조를 규정하여 범위 요청의 세부 요건을 완성합니다.",
+    "wordingBasis" : {
+      "heading" : "section-10과 section-11의 클라이언트 범위 요청 및 요구사항 관련 문구",
+      "explanation" : "section-10의 'Clients can use the HTTP Range header to request part of a file.'과 section-11의 'For complete response and origin requirements, refer to Range request behavior.' 문구가 근거가 됩니다.",
+      "boundary" : "이 설명은 HTTP Range 헤더를 이용한 범위 요청과 관련 요구사항에 한하며, 일반적인 캐시 저장 조건이나 요금제별 업로드 제한에는 영향을 미치지 않습니다."
+    },
+    "verdict" : "supported",
+    "card" : {
+      "kind" : "condition",
+      "heading" : "클라이언트 범위 요청 및 요구사항",
+      "anchor" : {
+        "sourceId" : "section-10",
+        "quote" : "Clients can use the HTTP Range header to request part of a file. Cloudflare can serve these requests from complete or partial cached files. Response behavior depends on the request method, range syntax, conditional headers, content encoding, and cache eligibility."
+      },
+      "related" : [ {
+        "sourceId" : "section-11",
+        "quote" : "For complete response and origin requirements, refer to Range request behavior."
+      } ],
+      "explanation" : "클라이언트가 Range 헤더로 파일의 일부를 요청할 때의 응답 동작 원리와, 완전한 응답 및 오리진 요구사항을 위해 Range request behavior를 참조해야 하는 조건을 설명합니다.",
+      "boundary" : "이 설명은 HTTP Range 헤더를 이용한 범위 요청과 관련 요구사항에 한하며, 일반적인 캐시 저장 조건이나 요금제별 업로드 제한에는 영향을 미치지 않습니다."
+    }
+  }, {
+    "target" : "Range request 요구사항 및 클라이언트 범위 요청",
+    "time" : "Range request 처리 시점",
+    "scope" : "완전한 응답 및 오리진 요구사항이 적용되는 Range request",
+    "relation" : "앵커는 완전한 응답 및 오리진 요구사항에 대해 Range request behavior를 참조하도록 안내하며, 관련 문장은 클라이언트가 Range 헤더를 사용하여 파일의 일부를 요청하는 기본 메커니즘을 제공하여 두 규정이 상호 보완되도록 합니다.",
+    "wordingBasis" : {
+      "heading" : "section-11과 section-10의 Range request 요구사항 및 범위 요청 관련 문구",
+      "explanation" : "section-11의 'For complete response and origin requirements, refer to Range request behavior.'와 section-10의 'Clients can use the HTTP Range header to request part of a file.' 문구가 근거가 됩니다.",
+      "boundary" : "이 설명은 Range request 요구사항과 범위 요청 동작에 한하며, 일반적인 캐시 규칙이나 다른 헤더 조건에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "card" : {
+      "kind" : "condition",
+      "heading" : "Range request 요구사항 및 범위 요청 동작",
+      "anchor" : {
+        "sourceId" : "section-11",
+        "quote" : "For complete response and origin requirements, refer to Range request behavior."
+      },
+      "related" : [ {
+        "sourceId" : "section-10",
+        "quote" : "Clients can use the HTTP Range header to request part of a file. Cloudflare can serve these requests from complete or partial cached files. Response behavior depends on the request method, range syntax, conditional headers, content encoding, and cache eligibility."
+      } ],
+      "explanation" : "완전한 응답 및 오리진 요구사항을 충족하기 위해 Range request behavior를 참조해야 하는 조건과, 이를 뒷받침하는 클라이언트 범위 요청의 기본 동작 방식을 설명합니다.",
+      "boundary" : "이 설명은 Range request 요구사항과 범위 요청 동작에 한하며, 일반적인 캐시 규칙이나 다른 헤더 조건에는 적용되지 않습니다."
+    }
+  }, {
+    "target" : "Cloudflare Edge Cache TTL 및 HTTP 상태 코드",
+    "time" : "캐시 제어 헤더가 없는 응답 처리 시점",
+    "scope" : "Cache-Control 또는 Expires 헤더가 없는 특정 HTTP 상태 코드(200, 206, 301, 302, 303, 404, 410 등)",
+    "relation" : "앵커는 캐시 제어 헤더가 없을 때 상태 코드별 기본 Edge Cache TTL을 적용한다는 규칙을 제시하며, 관련 문장들은 각 상태 코드별 구체적인 TTL 값과 기본적으로 캐시되지 않는 상태 코드 범위를 규정합니다.",
+    "wordingBasis" : {
+      "heading" : "section-73, section-76, section-77, section-78, section-79, section-80, section-81, section-82의 기본 Edge Cache TTL 관련 문구",
+      "explanation" : "section-73의 'By default, Cloudflare caches certain HTTP response codes...'와 section-76~82의 상태 코드별 TTL 및 미캐시 대상 규정 문구가 근거가 됩니다.",
+      "boundary" : "이 설명은 캐시 제어 헤더가 없는 상태 코드별 기본 Edge Cache TTL에만 해당하며, 명시적인 Cache-Control 또는 Expires 헤더가 있는 응답이나 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "card" : {
+      "kind" : "scope",
+      "heading" : "상태 코드별 기본 Edge Cache TTL",
+      "anchor" : {
+        "sourceId" : "section-73",
+        "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+      },
+      "related" : [ {
+        "sourceId" : "section-76",
+        "quote" : "200, 206, 301"
+      }, {
+        "sourceId" : "section-77",
+        "quote" : "120m"
+      }, {
+        "sourceId" : "section-78",
+        "quote" : "302, 303"
+      }, {
+        "sourceId" : "section-79",
+        "quote" : "20m"
+      }, {
+        "sourceId" : "section-80",
+        "quote" : "404, 410"
+      }, {
+        "sourceId" : "section-81",
+        "quote" : "3m"
+      }, {
+        "sourceId" : "section-82",
+        "quote" : "All other status codes are not cached by default."
+      } ],
+      "explanation" : "캐시 제어 헤더가 없는 경우 HTTP 상태 코드에 따라 적용되는 기본 Edge Cache TTL 규칙을 규정합니다. 200, 206, 301은 120분, 302, 303은 20분, 404, 410은 3분이며, 그 외의 상태 코드는 기본적으로 캐시되지 않습니다.",
+      "boundary" : "이 설명은 캐시 제어 헤더가 없는 상태 코드별 기본 Edge Cache TTL에만 해당하며, 명시적인 Cache-Control 또는 Expires 헤더가 있는 응답이나 캐시 규칙에는 적용되지 않습니다."
+    }
+  } ]
+}

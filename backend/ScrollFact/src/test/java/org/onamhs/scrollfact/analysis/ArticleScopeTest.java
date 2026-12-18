@@ -5,6 +5,31 @@ import org.jsoup.Jsoup;
 import org.junit.jupiter.api.Test;
 
 class ArticleScopeTest {
+    @Test void underscoreBodyMarkersExcludePageChromeAndRecommendationImagesOnAnyHost() {
+        for(String marker:java.util.List.of("_article_body","_article_content","__post_body","entry-content")) {
+            String html="<main><nav><p>서비스 메뉴</p></nav><section class='"+marker+"'><p>본문 첫 문단</p><figure><img src='/actual.jpg'><figcaption>본문 사진 설명</figcaption></figure><p>마지막 발언도 보존합니다.</p></section><aside><p>추천 뉴스</p><img src='/recommend.jpg'></aside></main>";
+            for(String host:java.util.List.of("https://one.example/news","https://two.example/post")) {
+                for(String source:java.util.List.of(html,"<!--scrollfact-dom-v1-->"+Jsoup.parse(html).outputSettings(new org.jsoup.nodes.Document.OutputSettings().syntax(org.jsoup.nodes.Document.OutputSettings.Syntax.xml)).outerHtml())) {
+                    var result=parser.parseOriginal(source,host);
+                    assertThat(result.passages()).extracting(p->p.text()).containsExactly("본문 첫 문단","본문 사진 설명","마지막 발언도 보존합니다.");
+                    assertThat(result.images()).extracting(i->i.url()).containsExactly(java.net.URI.create(host).resolve("/actual.jpg").toString());
+                }
+            }
+        }
+    }
+
+    @Test void discoversAllImagesWithoutRejectingOrTruncatingLongIllustratedGuides() {
+        var html=new StringBuilder("<main><p>Before illustrations</p>");
+        for(int i=0;i<25;i++)html.append("<figure><img src='/image-").append(i).append(".png' alt='Figure ").append(i).append("'><figcaption>Condition ").append(i).append("</figcaption></figure>");
+        html.append("<p>Final exception must remain.</p></main>");
+        for(var page:java.util.List.of(parser.parseOriginal(html.toString(),url),parser.parse(html.toString(),url))) {
+            assertThat(page.images()).hasSize(25);
+            assertThat(page.images().get(24).caption()).isEqualTo("Condition 24");
+            assertThat(page.passages()).extracting(p->p.text()).contains("Condition 24","Final exception must remain.");
+            var dom=Jsoup.parse(html.toString(),url);
+            page.images().forEach(img->assertThat(dom.select(img.selector()).attr("abs:src")).isEqualTo(img.url()));
+        }
+    }
     private final HtmlParser parser = new HtmlParser();
     private final String url = "https://www.newspim.com/news/view/20261102000423";
 
@@ -49,6 +74,26 @@ class ArticleScopeTest {
         assertThatThrownBy(() -> parser.parse("<article>" + "<p>실제 본문</p>".repeat(201) + "</article>", url))
             .isInstanceOf(ApiFailure.class);
         assertThat(parser.parse("<article>" + "<p>실제 본문</p>".repeat(200) + "</article>", url).passages()).hasSize(200);
+    }
+
+    @Test void originalReadingPreservesLongListsAndTablesAsIndividuallyLinkedSources() {
+        var html=new StringBuilder("<article><p>본문 시작</p><ol>");
+        var expected=new java.util.ArrayList<String>();expected.add("본문 시작");
+        for(int i=1;i<=210;i++) {String text="목록 조건 "+i;html.append("<li>").append(text).append("</li>");expected.add(text);}
+        html.append("</ol><table>");
+        for(int i=1;i<=60;i++) {String text="표 제한 "+i;html.append("<tr><td>").append(text).append("</td></tr>");expected.add(text);}
+        html.append("</table><p>본문 끝</p></article>");expected.add("본문 끝");
+        var page=parser.parseOriginal(html.toString(),url);var dom=Jsoup.parse(html.toString());
+        assertThat(page.passages()).extracting(p->p.text()).containsExactlyElementsOf(expected);
+        assertThat(page.passages()).extracting(p->p.id()).doesNotHaveDuplicates();
+        for(var passage:page.passages())assertThat(dom.select(passage.selector()).text()).isEqualTo(passage.text());
+        assertThat(page.context().lists()).hasSize(1);
+        assertThat(page.context().lists().get(0).sourceIds()).hasSize(210);
+    }
+    @Test void originalReadingLimitsStillRejectWholeInputRatherThanDroppingSources() {
+        assertThat(parser.parseOriginal("<article>"+"<p>원문</p>".repeat(1000)+"</article>",url).passages()).hasSize(1000);
+        assertThatThrownBy(()->parser.parseOriginal("<article>"+"<p>원문</p>".repeat(1001)+"</article>",url)).isInstanceOf(ApiFailure.class);
+        assertThatThrownBy(()->parser.parseOriginal("<article><p>"+"가".repeat(200001)+"</p></article>",url)).isInstanceOf(ApiFailure.class);
     }
 
     @Test void mainFallbackAndPlainDocumentRemainSupported() {

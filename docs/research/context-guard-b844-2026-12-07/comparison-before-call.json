@@ -1,0 +1,17 @@
+{
+  "preparedAtUtc": "2026-12-06T18:51:26.135055+00:00",
+  "classification": "development_regression_not_unseen",
+  "baseline": "B842 first unseen failure preserved",
+  "sourceTextIdsSelectorsAndAllOtherContextUnchanged": true,
+  "onlyInputDifference": "context.definitionLists: authored dt/dd groups",
+  "definitionLists": 7,
+  "definitionEntries": 15,
+  "sourceCount": 48,
+  "caseSha256": "85abc976f4943d1ee287a8a8bef20f0b9a63ad404202c86b461351de8b1f5942",
+  "evaluationCriteriaSha256": "1eca03dc925ea6221a8771f52cbfa024884eb1128be79e485da90e7abad0ecfa",
+  "modelInstructionsChanged": false,
+  "validatorDifference": "source-level isolation after completed provider output; raw model output evaluated separately",
+  "expectedFinalConnectionCriteria": 3,
+  "inventoryIsNotFinalQualitySuccess": true,
+  "maximumHttpCalls": 2
+}

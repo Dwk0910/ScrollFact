@@ -1,0 +1,10 @@
+{
+  "firstUse": true,
+  "required": [
+    "Distinguish no-cache revalidation from no-store storage prohibition",
+    "Do not imply no-store clears already stored responses",
+    "Keep private/shared cache scopes separate",
+    "Do not turn examples for outdated implementations into contradictions"
+  ],
+  "scope": "Full page, no manual excerpt or paragraph editing; evaluate extraction first"
+}

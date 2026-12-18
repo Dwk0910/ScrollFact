@@ -1,0 +1,27 @@
+{
+  "classification": "development_regression",
+  "baselineCorrect": 3,
+  "candidateCorrect": 5,
+  "total": 8,
+  "httpCalls": 1,
+  "elapsedMs": 5181,
+  "usage": {
+    "promptTokenCount": 30713,
+    "candidatesTokenCount": 1300,
+    "totalTokenCount": 32013,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 30713
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "productionEnabled": false,
+  "knownRemainingErrors": [
+    "parallel effects classified as scope",
+    "heading incorrectly promoted to assertion",
+    "selected quote omits later qualifying sentence"
+  ]
+}

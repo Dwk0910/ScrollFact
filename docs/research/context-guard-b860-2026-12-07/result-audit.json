@@ -1,0 +1,52 @@
+{
+  "evaluationKind": "development_regression",
+  "frozenCriteriaChanged": false,
+  "baselineRequiredRelations": 0,
+  "revisedRequiredRelations": 2,
+  "requiredRelationTotal": 2,
+  "structurallyValidCandidateResolutions": 5,
+  "unreviewedCandidateResolutions": 3,
+  "rawProposedLinks": 11,
+  "finalCardsAssessed": false,
+  "qualityPass": false,
+  "remainingProblems": [
+    "Bare clean-build questions are still selected as claims.",
+    "Reported entire-directory deletion and its uncertainty are attached to Manifest-only regeneration, confusing scope.",
+    "Pin conditions are attached to amending compatibility bounds, not the optional frozen update target.",
+    "Definition candidate overlaps itself and two pin target addresses are invalid."
+  ],
+  "changes": [
+    "Conversation-only same-source connections permit disjoint part ranges; every occurrence of qualification blocks overlapping ranges.",
+    "Full 103 failure examples retained; task-specific direction and output instructions follow the examples.",
+    "Conditional JSON schema separates proposed targets, negative comparison receipts, and uncertainty."
+  ],
+  "usage": [
+    {
+      "label": "julia-conversation-graph-revised-lite",
+      "httpCalls": 1,
+      "elapsedMs": 3743,
+      "reportedTokens": 35518,
+      "firstProviderContentMs": 1584
+    },
+    {
+      "label": "julia-conversation-graph-schema-lite",
+      "httpCalls": 1,
+      "elapsedMs": 3027,
+      "reportedTokens": 35188,
+      "firstProviderContentMs": 1701
+    }
+  ],
+  "backendChecks": {
+    "tests": 1049,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 1032,
+    "bootJar": "passed"
+  },
+  "runtimePromoted": false,
+  "limits": [
+    "Single paired development evaluation, not repeatability or held-out proof.",
+    "New conversation final-card path remains unimplemented; no silent fallback to body-only writer."
+  ]
+}

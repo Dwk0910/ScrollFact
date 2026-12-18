@@ -1,0 +1,560 @@
+{
+  "comments" : [ ],
+  "sources" : [ ],
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(1)",
+    "text" : "If you lose your password, there are multiple recovery options that let you back into your Proton Account."
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(2)",
+    "text" : "Depending on which one you use, you may need to recover your account data afterward. Learn more about account and data recovery"
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(1)",
+    "text" : "Before you get started"
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(2)::sf-paragraph(0)",
+    "text" : "Reset your password"
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(2) > ul > li:nth-of-type(1)",
+    "text" : "Reset your password with email verification"
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(2) > ul > li:nth-of-type(2)",
+    "text" : "Reset your password with SMS verification"
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(2) > ul > li:nth-of-type(3)",
+    "text" : "Reset your password with your recovery phrase"
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(2) > ul > li:nth-of-type(4)",
+    "text" : "Reset your password with emergency access"
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(3)",
+    "text" : "What to do after resetting your password"
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(4)",
+    "text" : "Password reset and data recovery explained"
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(5)",
+    "text" : "Password reset and two-password mode"
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(6)",
+    "text" : "Lost two-factor authentication (2FA) device"
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(1) > li:nth-of-type(7)",
+    "text" : "If you received a password reset email you didn’t request"
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(2) > li:nth-of-type(1)",
+    "text" : "If you lost your password but you’re still signed in to Proton, you can request a password reset from your account settings. How to request a signed-in password reset"
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(2) > li:nth-of-type(2)",
+    "text" : "If you know your password and just want to change it, you can also do this in your account settings. How to change your password"
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(5)",
+    "text" : "If you’re locked out of your Proton Account, you’ll need to have one of the following recovery options enabled:"
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(3) > li:nth-of-type(1)",
+    "text" : "Email or SMS recovery"
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(3) > li:nth-of-type(2)",
+    "text" : "Recovery phrase"
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(3) > li:nth-of-type(3)",
+    "text" : "Emergency contacts"
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(1) > li",
+    "text" : "Go to the Proton sign-in page. Select Trouble signing in? then select Forgot password from the menu."
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(1) > figcaption",
+    "text" : "In some Proton apps, this option sits in the Help menu."
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(8)",
+    "text" : "2. Enter your email or username. Select Next."
+  }, {
+    "id" : "section-23",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(2) > figcaption",
+    "text" : "You can also start a password reset at account.proton.me/reset-password."
+  }, {
+    "id" : "section-24",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(2) > li",
+    "text" : "We’ll send a verification code to the recovery email address on your account. Enter the code and select Verify."
+  }, {
+    "id" : "section-25",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(3) > figcaption",
+    "text" : "If you can’t access your recovery email, click Try another way to see if another recovery option is available."
+  }, {
+    "id" : "section-26",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(3) > li",
+    "text" : "Read the confirmation message carefully. If you’re sure you want to continue, select Continue."
+  }, {
+    "id" : "section-27",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(4) > figcaption",
+    "text" : "Email verification gets you back into your account, but you may lose access to your pre-existing data (emails, contacts, files, calendars, passwords). Learn more"
+  }, {
+    "id" : "section-28",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(4) > li",
+    "text" : "Create a new strong password, and enter it in the New password and Confirm password fields. Select Continue."
+  }, {
+    "id" : "section-29",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(12)",
+    "text" : "That’s it. You can now sign in to Proton with your new password."
+  }, {
+    "id" : "section-30",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(13)",
+    "text" : "Once you sign in, your data (like emails, files, and calendars) may be locked. Learn how to recover your account data after a password reset"
+  }, {
+    "id" : "section-31",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(5) > li",
+    "text" : "Go to the Proton sign-in page. Select Trouble signing in? then select Forgot password from the menu."
+  }, {
+    "id" : "section-32",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(6) > figcaption",
+    "text" : "In some Proton apps, this option sits in the Help menu."
+  }, {
+    "id" : "section-33",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(16)",
+    "text" : "2. Enter your email or username. Select Next."
+  }, {
+    "id" : "section-34",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(7) > figcaption",
+    "text" : "You can also start a password reset at account.proton.me/reset-password."
+  }, {
+    "id" : "section-35",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(6) > li",
+    "text" : "Click Send code."
+  }, {
+    "id" : "section-36",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(4) > li:nth-of-type(1)",
+    "text" : "If you have email recovery enabled, you may be prompted to try that first. If you don’t want to use email recovery, clicking Try another way will bring you to the SMS recovery page."
+  }, {
+    "id" : "section-37",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(4) > li:nth-of-type(2)",
+    "text" : "If you can’t access your recovery phone, click Try another way to see if another recovery option is available."
+  }, {
+    "id" : "section-38",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(7) > li",
+    "text" : "We’ll send a verification text to the recovery phone number on your account. Enter the code and select Verify."
+  }, {
+    "id" : "section-39",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(8) > li",
+    "text" : "Read the confirmation message carefully. If you’re sure you want to continue, select Continue."
+  }, {
+    "id" : "section-40",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(10) > figcaption",
+    "text" : "SMS verification gets you back into your account, but you may lose access to your pre-existing data (emails, contacts, files, calendars, passwords). Learn more"
+  }, {
+    "id" : "section-41",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(9) > li",
+    "text" : "Create a new strong password, and enter it in the New password and Confirm password fields. Select Continue."
+  }, {
+    "id" : "section-42",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(19)",
+    "text" : "That’s it. You can now sign in to Proton with your new password."
+  }, {
+    "id" : "section-43",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(20)",
+    "text" : "Once you sign in, your data (like emails, files, and calendars) may be locked. Learn how to recover your account data after a password reset"
+  }, {
+    "id" : "section-44",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(10) > li",
+    "text" : "Go to the Proton sign-in page. Select Trouble signing in? then select Forgot password from the menu."
+  }, {
+    "id" : "section-45",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(12) > figcaption",
+    "text" : "In some Proton apps, this option sits in the Help menu."
+  }, {
+    "id" : "section-46",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(23)",
+    "text" : "2. Enter your email or username. Select Next."
+  }, {
+    "id" : "section-47",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(24)",
+    "text" : "3. Enter your 12-word recovery phrase. Select Reset password."
+  }, {
+    "id" : "section-48",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(5) > li:nth-of-type(1)",
+    "text" : "If you have email or SMS recovery enabled, you may be prompted to try those methods first. Clicking Try another way will bring you to the recovery phrase page."
+  }, {
+    "id" : "section-49",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(5) > li:nth-of-type(2)",
+    "text" : "If you don’t have your phrase, click Try another way to see if another recovery option is available."
+  }, {
+    "id" : "section-50",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(25)",
+    "text" : "4. Select Continue."
+  }, {
+    "id" : "section-51",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(26)",
+    "text" : "5. Create your new password. Select Continue."
+  }, {
+    "id" : "section-52",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(27)",
+    "text" : "That’s it. You can now sign in to Proton with your new password. Your account data is automatically restored."
+  }, {
+    "id" : "section-53",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(11) > li",
+    "text" : "Go to the Proton sign-in page. Select Trouble signing in? then select Forgot password from the menu."
+  }, {
+    "id" : "section-54",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > figure:nth-of-type(17) > figcaption",
+    "text" : "In some Proton apps, this option sits in the Help menu."
+  }, {
+    "id" : "section-55",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(30)",
+    "text" : "2. Enter your email or username. Select Next."
+  }, {
+    "id" : "section-56",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(12) > li",
+    "text" : "If you’ve enabled emergency access for your account, click Yes."
+  }, {
+    "id" : "section-57",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(6) > li",
+    "text" : "If you have other recovery options enabled, you may be prompted to try them first. If you don’t want to use those methods, click Try another way until you reach the emergency contacts page."
+  }, {
+    "id" : "section-58",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ol:nth-of-type(13) > li",
+    "text" : "Follow the steps to get one of your contacts to change your password for you."
+  }, {
+    "id" : "section-59",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(7) > li:nth-of-type(1)",
+    "text" : "Ask them to sign in to their Proton Account in the browser, and go to Settings → All settings → Recovery → Emergency access→ People who trust me."
+  }, {
+    "id" : "section-60",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(7) > li:nth-of-type(2)",
+    "text" : "From there, they can request emergency access to your account by clicking Request access."
+  }, {
+    "id" : "section-61",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(7) > li:nth-of-type(3)",
+    "text" : "Depending on your settings, they may receive access immediately, or after a designated waiting period."
+  }, {
+    "id" : "section-62",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(7) > li:nth-of-type(4)",
+    "text" : "Once access to your account has been granted, they can access your Recovery settings and change your Proton Account password for you."
+  }, {
+    "id" : "section-63",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(32)",
+    "text" : "Once you’re back into your account, we recommend changing your password again, so that only you know it."
+  }, {
+    "id" : "section-64",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(34)",
+    "text" : "Once you’re signed back in, it’s a good idea to make sure you’re still covered in case you get locked out again."
+  }, {
+    "id" : "section-65",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(8) > li:nth-of-type(1)",
+    "text" : "Check that your recovery options are still active. Some options (like recovery phrase) can only be used once — so you’ll need to download a new one."
+  }, {
+    "id" : "section-66",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(8) > li:nth-of-type(2)",
+    "text" : "Consider enabling additional recovery options. Ideally you should have multiple ways to recover your account and your data."
+  }, {
+    "id" : "section-67",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(35)",
+    "text" : "To check the status of your recovery options and get an overview of your account security, check out our account safety review page."
+  }, {
+    "id" : "section-68",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(37)",
+    "text" : "Proton uses zero-access encryption. Nobody can access your data (like emails, calendars, saved passwords, and files) without your password — not even us."
+  }, {
+    "id" : "section-69",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(38)",
+    "text" : "So if you get locked out of your account and need to reset your password, you also need some form of backup encryption key to unlock the data that was on your account before the reset."
+  }, {
+    "id" : "section-70",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(39)",
+    "text" : "A recovery phrase doubles as an encryption key, so it unlocks your account and decrypts your data at the same time."
+  }, {
+    "id" : "section-71",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(40)",
+    "text" : "But if you recover your account by email or SMS verification, your data remains encrypted. Fortunately, there are a few different ways to unlock your data after using these recovery options."
+  }, {
+    "id" : "section-72",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(9) > li",
+    "text" : "Learn how to decrypt your data after a password reset"
+  }, {
+    "id" : "section-73",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(42)",
+    "text" : "All recovery options work for two-password mode — even if you lose both passwords."
+  }, {
+    "id" : "section-74",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(43)",
+    "text" : "A password reset automatically reverts your account to one-password mode. Once you’re back into your account, you can re-enable two-password mode in Settings."
+  }, {
+    "id" : "section-75",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(45)",
+    "text" : "Learn how to reset your 2FA details if you lose your authentication device"
+  }, {
+    "id" : "section-76",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(47)",
+    "text" : "In general, you can safely ignore the message. It doesn’t mean your account has been compromised, and it doesn’t indicate a data leak."
+  }, {
+    "id" : "section-77",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(48)",
+    "text" : "Another Proton user may have requested a password reset for the wrong email address. If it was a spammer trying to reset your password, they can’t change your password without signing in to your recovery email account."
+  }, {
+    "id" : "section-78",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > p:nth-of-type(49)",
+    "text" : "If you keep getting password reset messages, here’s what you can do to secure your account:"
+  }, {
+    "id" : "section-79",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(10) > li:nth-of-type(1)",
+    "text" : "Especially if it has the same username as your Proton Mail address (for example, eric.norbert@gmail.com and eric.norbert@proton.me)."
+  }, {
+    "id" : "section-80",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(10) > li:nth-of-type(2)",
+    "text" : "If your recovery email address is a Gmail or Proton Mail address, you can use plus addressing or hide-my-email aliases to create a variant that’s harder to guess."
+  }, {
+    "id" : "section-81",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div > article > div > ul:nth-of-type(11) > li",
+    "text" : "Two-factor authentication adds another layer of verification that makes it harder for someone else to reset your password. Use an authenticator app to generate codes for extra account security."
+  }, {
+    "id" : "section-82",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > div > div > div:nth-of-type(2)::sf-paragraph(0)",
+    "text" : "Get help"
+  }, {
+    "id" : "section-83",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "General contactcontact@proton.me"
+  }, {
+    "id" : "section-84",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "Media contactmedia@proton.me"
+  }, {
+    "id" : "section-85",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div:nth-of-type(2)",
+    "text" : "Legal contactlegal@proton.me"
+  }, {
+    "id" : "section-86",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > div > div > div:nth-of-type(3) > div:nth-of-type(4) > div:nth-of-type(2)",
+    "text" : "Partnerships contactpartners@proton.me"
+  } ],
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-14" : [ "Before you get started" ],
+      "section-15" : [ "Before you get started" ],
+      "section-16" : [ "Reset your password" ],
+      "section-17" : [ "Reset your password" ],
+      "section-18" : [ "Reset your password" ],
+      "section-19" : [ "Reset your password" ],
+      "section-20" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-21" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-22" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-23" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-24" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-25" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-26" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-27" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-28" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-29" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-30" : [ "Reset your password", "Reset your password with email verification" ],
+      "section-31" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-32" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-33" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-34" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-35" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-36" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-37" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-38" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-39" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-40" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-41" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-42" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-43" : [ "Reset your password", "Reset your password with SMS verification" ],
+      "section-44" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-45" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-46" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-47" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-48" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-49" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-50" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-51" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-52" : [ "Reset your password", "Reset your password with your recovery phrase" ],
+      "section-53" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-54" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-55" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-56" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-57" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-58" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-59" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-60" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-61" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-62" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-63" : [ "Reset your password", "Reset your password with emergency access" ],
+      "section-64" : [ "What to do after resetting your password" ],
+      "section-65" : [ "What to do after resetting your password" ],
+      "section-66" : [ "What to do after resetting your password" ],
+      "section-67" : [ "What to do after resetting your password" ],
+      "section-68" : [ "Password reset and data recovery explained" ],
+      "section-69" : [ "Password reset and data recovery explained" ],
+      "section-70" : [ "Password reset and data recovery explained" ],
+      "section-71" : [ "Password reset and data recovery explained" ],
+      "section-72" : [ "Password reset and data recovery explained" ],
+      "section-73" : [ "Password reset for two-password mode" ],
+      "section-74" : [ "Password reset for two-password mode" ],
+      "section-75" : [ "Lost two-factor authentication (2FA) device" ],
+      "section-76" : [ "If you received a password reset message you didn’t request" ],
+      "section-77" : [ "If you received a password reset message you didn’t request" ],
+      "section-78" : [ "If you received a password reset message you didn’t request" ],
+      "section-79" : [ "If you received a password reset message you didn’t request", "1. Change your recovery email address" ],
+      "section-80" : [ "If you received a password reset message you didn’t request", "1. Change your recovery email address" ],
+      "section-81" : [ "If you received a password reset message you didn’t request", "2. Enable two-factor authentication (2FA)" ],
+      "section-82" : [ "Didn’t find what you were looking for?" ],
+      "section-83" : [ "Didn’t find what you were looking for?" ],
+      "section-84" : [ "Didn’t find what you were looking for?" ],
+      "section-85" : [ "Didn’t find what you were looking for?" ],
+      "section-86" : [ "Didn’t find what you were looking for?" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ul",
+      "sourceIds" : [ "section-3", "section-4", "section-9", "section-10", "section-11", "section-12", "section-13" ],
+      "precedingSourceId" : "section-2"
+    }, {
+      "id" : "list-2",
+      "kind" : "ul",
+      "sourceIds" : [ "section-5", "section-6", "section-7", "section-8" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-1"
+    }, {
+      "id" : "list-3",
+      "kind" : "ul",
+      "sourceIds" : [ "section-14", "section-15" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-4",
+      "kind" : "ul",
+      "sourceIds" : [ "section-17", "section-18", "section-19" ],
+      "precedingSourceId" : "section-16"
+    }, {
+      "id" : "list-5",
+      "kind" : "ol",
+      "sourceIds" : [ "section-20" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-6",
+      "kind" : "ol",
+      "sourceIds" : [ "section-24" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-7",
+      "kind" : "ol",
+      "sourceIds" : [ "section-26" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-8",
+      "kind" : "ol",
+      "sourceIds" : [ "section-28" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-9",
+      "kind" : "ol",
+      "sourceIds" : [ "section-31" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-10",
+      "kind" : "ol",
+      "sourceIds" : [ "section-35" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-11",
+      "kind" : "ul",
+      "sourceIds" : [ "section-36", "section-37" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-12",
+      "kind" : "ol",
+      "sourceIds" : [ "section-38" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-13",
+      "kind" : "ol",
+      "sourceIds" : [ "section-39" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-14",
+      "kind" : "ol",
+      "sourceIds" : [ "section-41" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-15",
+      "kind" : "ol",
+      "sourceIds" : [ "section-44" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-16",
+      "kind" : "ul",
+      "sourceIds" : [ "section-48", "section-49" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-17",
+      "kind" : "ol",
+      "sourceIds" : [ "section-53" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-18",
+      "kind" : "ol",
+      "sourceIds" : [ "section-56" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-19",
+      "kind" : "ul",
+      "sourceIds" : [ "section-57" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-20",
+      "kind" : "ol",
+      "sourceIds" : [ "section-58" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-21",
+      "kind" : "ul",
+      "sourceIds" : [ "section-59", "section-60", "section-61", "section-62" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-22",
+      "kind" : "ul",
+      "sourceIds" : [ "section-65", "section-66" ],
+      "precedingSourceId" : "section-64"
+    }, {
+      "id" : "list-23",
+      "kind" : "ul",
+      "sourceIds" : [ "section-72" ],
+      "precedingSourceId" : "section-71"
+    }, {
+      "id" : "list-24",
+      "kind" : "ul",
+      "sourceIds" : [ "section-79", "section-80" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-25",
+      "kind" : "ul",
+      "sourceIds" : [ "section-81" ],
+      "precedingSourceId" : ""
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { }
+  },
+  "document" : {
+    "url" : "https://proton.me/support/reset-password",
+    "title" : "Reset your Proton Account password"
+  }
+}

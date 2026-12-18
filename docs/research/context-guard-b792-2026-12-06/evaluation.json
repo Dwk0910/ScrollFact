@@ -1,0 +1,30 @@
+{
+  "classification": "regression_single_trial_not_causal_proof",
+  "normalizedSentInputEqual": true,
+  "normalizedSentGenerationConfigEqual": true,
+  "changed": "system prompt ordering only",
+  "httpCalls": 1,
+  "elapsedMs": 22486,
+  "usage": {
+    "promptTokenCount": 28708,
+    "candidatesTokenCount": 2285,
+    "totalTokenCount": 38759,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28708
+      }
+    ],
+    "thoughtsTokenCount": 7766,
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "verifiedPromptSha256": "c0b8d80b7f3ef37557f273a0733d9ccea923f3f568994a1a497c662a1ad026e9",
+  "structuralFailure": "candidate_coverage",
+  "rawProblemVerdicts": {
+    "field-3": "absent",
+    "field-6": "absent"
+  },
+  "candidateField6Modified": true,
+  "productionEnabled": false
+}

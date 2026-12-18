@@ -1,0 +1,75 @@
+[ {
+  "label" : "steam-groq-matched",
+  "provider" : "groq",
+  "model" : "openai/gpt-oss-120b",
+  "contract" : "context-review-replay",
+  "reasoningEffort" : "high",
+  "semanticQuality" : "not_scored",
+  "caseSha256" : "4bddee545e59059dfc6a046bd7a55f5da5f0970a7c27f0c75f54340b8bdf52df",
+  "capturedRequestSha256" : "f830a47d5354b836fd31e4b9ffadd6670a6b88d0ed0311fe5227ed2221bd8fb5",
+  "requestSha256" : "8942dee952672e6ee45413b4adad1955a3fb017b66e4cf0467983a47802e523b",
+  "startedAt" : 1796532706074,
+  "status" : "failed",
+  "reasoningFormat" : "provider_default",
+  "attempts" : [ {
+    "number" : 1,
+    "provider" : "groq",
+    "model" : "openai/gpt-oss-120b",
+    "http" : 400,
+    "rateHeaders" : {
+      "x-ratelimit-limit-requests" : "1000",
+      "x-ratelimit-limit-tokens" : "8000",
+      "x-ratelimit-remaining-requests" : "999",
+      "x-ratelimit-remaining-tokens" : "2648",
+      "x-ratelimit-reset-requests" : "1m26.4s",
+      "x-ratelimit-reset-tokens" : "40.14s"
+    },
+    "providerErrorCode" : "json_validate_failed",
+    "classification" : "HTTP_400",
+    "elapsedMs" : 34403
+  } ],
+  "errorType" : "Failure",
+  "reason" : "HTTP_400",
+  "httpCalls" : 1,
+  "finishedAt" : 1796532740484,
+  "elapsedMs" : 34410
+}, {
+  "label" : "steam-qwen-matched",
+  "provider" : "groq",
+  "model" : "qwen/qwen3.8-27b",
+  "contract" : "context-review-replay",
+  "reasoningEffort" : "high",
+  "semanticQuality" : "not_scored",
+  "caseSha256" : "4bddee545e59059dfc6a046bd7a55f5da5f0970a7c27f0c75f54340b8bdf52df",
+  "capturedRequestSha256" : "f830a47d5354b836fd31e4b9ffadd6670a6b88d0ed0311fe5227ed2221bd8fb5",
+  "requestSha256" : "e3e5b360d43b503e7fb91ae1437047b2e5cf0ee65cdd0e64ae475235ed81384d",
+  "startedAt" : 1796532831568,
+  "status" : "structurally_validated",
+  "reasoningFormat" : "hidden",
+  "attempts" : [ {
+    "number" : 1,
+    "provider" : "groq",
+    "model" : "qwen/qwen3.8-27b",
+    "http" : 200,
+    "rateHeaders" : {
+      "x-ratelimit-limit-requests" : "1000",
+      "x-ratelimit-limit-tokens" : "8000",
+      "x-ratelimit-remaining-requests" : "999",
+      "x-ratelimit-remaining-tokens" : "3927",
+      "x-ratelimit-reset-requests" : "1m26.4s",
+      "x-ratelimit-reset-tokens" : "30.547s"
+    },
+    "providerUsage" : {
+      "total_tokens" : 6634,
+      "completion_tokens" : 2662,
+      "prompt_tokens" : 3972,
+      "reasoning_tokens" : 1024
+    },
+    "classification" : "HTTP_200",
+    "elapsedMs" : 5999
+  } ],
+  "resolvedModel" : "qwen/qwen3.8-27b",
+  "httpCalls" : 1,
+  "finishedAt" : 1796532837588,
+  "elapsedMs" : 6020
+} ]

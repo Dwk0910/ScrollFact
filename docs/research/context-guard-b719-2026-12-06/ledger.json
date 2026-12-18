@@ -1,0 +1,56 @@
+[ {
+  "label" : "steam-gemini-reference-repair",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796534521761,
+  "contract" : "context-repair-references",
+  "caseSha256" : "cd3be7ca08e812c4116a69590f40e532e3ede72a314f1a4a76713c987c16ecea",
+  "promptSha256" : "836a06e41ad6d23677467549c9c9ceb869806b815f6df5d2e7bdc26463b7da53",
+  "sourceCount" : 21,
+  "sourceCharacters" : 2916,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "cd9df0f0bf9c88f6ccba43ea8ac00e6419b925cdc196cdcbc633a0e3f0737b09",
+  "usage" : {
+    "promptTokenCount" : 9056,
+    "candidatesTokenCount" : 2601,
+    "totalTokenCount" : 19772,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 9056
+    } ],
+    "thoughtsTokenCount" : 8115,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "partial",
+  "unreviewedSources" : 1,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 503,
+    "classification" : "HTTP_503",
+    "elapsedMs" : 6140,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  }, {
+    "number" : 2,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 25081,
+    "inputTokens" : 9056,
+    "outputTokens" : 2601,
+    "thinkingTokens" : 8115
+  } ],
+  "httpCalls" : 2,
+  "finishedAt" : 1796534554385,
+  "requestId" : "305e5e97-1b27-46fc-8bdb-ad81774d4c2b",
+  "elapsedMs" : 32624
+} ]

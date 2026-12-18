@@ -1,0 +1,58 @@
+[
+  {
+    "label": "nasa-mixed-anchor",
+    "model": "gemini-3.5-flash-lite",
+    "status": "review_completed_not_quality_pass",
+    "httpCalls": 1,
+    "elapsedMs": 15617,
+    "usage": {
+      "promptTokenCount": 6362,
+      "outputIncludingThoughts": 6193
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 15073,
+        "inputTokens": 6362,
+        "outputTokens": 1744,
+        "thinkingTokens": 4449
+      }
+    ]
+  },
+  {
+    "label": "forum-source-aware",
+    "model": "gemini-3.5-flash-lite",
+    "status": "review_completed_not_quality_pass",
+    "httpCalls": 2,
+    "elapsedMs": 6875,
+    "usage": {
+      "promptTokenCount": 2894,
+      "outputIncludingThoughts": 1422
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 1073,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 4825,
+        "inputTokens": 2894,
+        "outputTokens": 199,
+        "thinkingTokens": 1223
+      }
+    ]
+  }
+]

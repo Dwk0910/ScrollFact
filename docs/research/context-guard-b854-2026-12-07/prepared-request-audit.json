@@ -1,0 +1,18 @@
+{
+  "evaluationId": "B854",
+  "phase": "prepared_before_call",
+  "requestSha256": "3bdd6e0641414b5723e6f2838dca72874d4696c2f0b0ef5dc28dd562dd9eaae8",
+  "baselineRequestSha256": "51736c67696c37c4acff85ebac2a82c37fd8ee24cc8ee2f3bcb40d509f9761d1",
+  "allOriginalSourcesDocumentContextInspectionIdsUnchanged": true,
+  "sourceCountIncludingTitle": 41,
+  "sourceStatementsExactLossless": true,
+  "statementCount": 74,
+  "baseSystemPrefixUnchanged": true,
+  "failureLessonsCount": 103,
+  "failureLessonsAllContentPresent": true,
+  "generationConfigUnchangedExceptStatementReviewsSchema": true,
+  "thinkingConfig": null,
+  "maxOutputTokens": 16000,
+  "semanticValidated": false,
+  "difference": "generic statement review instructions, lossless reading span addresses, receipt schema only"
+}

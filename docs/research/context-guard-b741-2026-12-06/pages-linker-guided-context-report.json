@@ -1,0 +1,256 @@
+{
+  "unreviewedSourceIds" : [ ],
+  "rejectedTargets" : [ ],
+  "status" : "candidate_links_reviewed_not_quality_proof",
+  "selfContainedCandidateIds" : [ "section-18:condition-1" ],
+  "heldLinks" : [ ],
+  "proposedLinks" : [ {
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "사용자가 GitHub의 저장소에서 직접 자신, 조직 또는 프로젝트에 대한 웹사이트를 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "GitHub Pages는 특정 공개 범위 및 요금제를 충족하는 저장소에서만 사용할 수 있다.",
+      "relation" : "수식/제한",
+      "scope" : "저장소 공개 범위 및 요금제",
+      "target" : "저장소에서 웹사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-2",
+    "claimSourceId" : "section-1",
+    "candidateId" : "section-2:condition-1",
+    "qualifierQuote" : "GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server."
+  }, {
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "사용자 또는 조직 계정과 관련된 사이트의 소스 파일을 저장해야 한다.",
+      "claimQuote" : "Sites associated with a user or organization account, and sites for a specific project.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-4",
+      "qualifierAction" : "소스 파일은 <owner>.github.io 이름을 가진 저장소에 저장되어야 한다.",
+      "relation" : "저장소 명명 조건",
+      "scope" : "사용자 및 조직 사이트 소스 파일",
+      "target" : "사용자 또는 조직 계정 관련 사이트",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-9",
+    "claimSourceId" : "section-4",
+    "candidateId" : "section-9:condition-1",
+    "qualifierQuote" : "Must be stored in a repository named <owner>.github.io, where <owner> is the personal or organization account name"
+  }, {
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "특정 프로젝트를 위한 사이트의 소스 파일을 관리한다.",
+      "claimQuote" : "Sites associated with a user or organization account, and sites for a specific project.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-4",
+      "qualifierAction" : "프로젝트 코드가 포함된 저장소 내의 폴더에 저장되어야 한다.",
+      "relation" : "저장 위치 조건",
+      "scope" : "프로젝트 사이트 소스 파일",
+      "target" : "특정 프로젝트를 위한 사이트",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-10",
+    "claimSourceId" : "section-4",
+    "candidateId" : "section-10:condition-1",
+    "qualifierQuote" : "Stored in a folder within the repository that contains the project's code"
+  }, {
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "사용자는 GitHub Pages 사이트를 생성하고 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "계정당 최대 하나의 페이지 사이트만 허용된다.",
+      "relation" : "수량 제한",
+      "scope" : "계정당 사이트 생성",
+      "target" : "GitHub Pages 사이트 생성",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-12",
+    "claimSourceId" : "section-1",
+    "candidateId" : "section-12:condition-1",
+    "qualifierQuote" : "Maximum of one pages site per account"
+  }, {
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "GitHub의 저장소에서 직접 웹사이트를 호스팅한다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "저장소당 최대 하나의 페이지 사이트만 허용된다.",
+      "relation" : "수량 제한",
+      "scope" : "저장소당 사이트 생성",
+      "target" : "저장소 기반 사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-13",
+    "claimSourceId" : "section-1",
+    "candidateId" : "section-13:condition-1",
+    "qualifierQuote" : "Maximum of one pages site per repository"
+  }, {
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "웹사이트를 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "GitHub의 github.io 도메인 또는 사용자 고유의 커스텀 도메인 중 선택하여 호스팅할 수 있다.",
+      "relation" : "도메인 선택 대안",
+      "scope" : "사이트 호스팅 도메인",
+      "target" : "웹사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    },
+    "qualifierSourceId" : "section-17",
+    "claimSourceId" : "section-1",
+    "candidateId" : "section-17:condition-1",
+    "qualifierQuote" : "You can host your site on GitHub's github.io domain or your own custom domain."
+  } ],
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server.",
+    "kind" : "condition",
+    "reason" : "기능을 사용할 수 있는 저장소 공개 범위 및 요금제 조건 명시"
+  }, {
+    "id" : "section-9:condition-1",
+    "sourceId" : "section-9",
+    "quote" : "Must be stored in a repository named <owner>.github.io, where <owner> is the personal or organization account name",
+    "kind" : "condition",
+    "reason" : "사용자 및 조직 사이트의 소스 파일 저장소 이름 조건"
+  }, {
+    "id" : "section-10:condition-1",
+    "sourceId" : "section-10",
+    "quote" : "Stored in a folder within the repository that contains the project's code",
+    "kind" : "condition",
+    "reason" : "프로젝트 사이트 소스 파일의 저장 위치 조건"
+  }, {
+    "id" : "section-12:condition-1",
+    "sourceId" : "section-12",
+    "quote" : "Maximum of one pages site per account",
+    "kind" : "limit",
+    "reason" : "계정당 생성 가능한 페이지 사이트 수 제한"
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "Maximum of one pages site per repository",
+    "kind" : "limit",
+    "reason" : "저장소당 생성 가능한 페이지 사이트 수 제한"
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "You can host your site on GitHub's github.io domain or your own custom domain.",
+    "kind" : "condition",
+    "reason" : "사이트 호스팅 도메인 선택 대안 제시"
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "When a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not.",
+    "kind" : "condition",
+    "reason" : "로그인 여부와 상관없이 방문 시 IP 주소가 기록 및 저장되는 조건"
+  } ],
+  "unlinkedCandidateIds" : [ ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "reason" : "이 조건은 'section-1'의 사이트 호스팅 기능 사용 주장을 수식합니다. 사용 가능한 저장소 공개 범위와 요금제 조건을 제공하여 일반적인 호스팅 기능의 범위를 좁혀줍니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "사용자가 GitHub의 저장소에서 직접 자신, 조직 또는 프로젝트에 대한 웹사이트를 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "GitHub Pages는 특정 공개 범위 및 요금제를 충족하는 저장소에서만 사용할 수 있다.",
+      "relation" : "수식/제한",
+      "scope" : "저장소 공개 범위 및 요금제",
+      "target" : "저장소에서 웹사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-9:condition-1",
+    "reason" : "이 조건은 'section-4' 및 'section-6'의 사용자 및 조직 사이트 유형 정의와 소스 파일 위치를 구체적으로 지정하므로 연결됩니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "사용자 또는 조직 계정과 관련된 사이트의 소스 파일을 저장해야 한다.",
+      "claimQuote" : "Sites associated with a user or organization account, and sites for a specific project.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-4",
+      "qualifierAction" : "소스 파일은 <owner>.github.io 이름을 가진 저장소에 저장되어야 한다.",
+      "relation" : "저장소 명명 조건",
+      "scope" : "사용자 및 조직 사이트 소스 파일",
+      "target" : "사용자 또는 조직 계정 관련 사이트",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-10:condition-1",
+    "reason" : "이 조건은 프로젝트 사이트의 소스 파일 저장 위치를 규정하며 'section-4' 및 'section-7'의 프로젝트 사이트 개념을 보완합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "특정 프로젝트를 위한 사이트의 소스 파일을 관리한다.",
+      "claimQuote" : "Sites associated with a user or organization account, and sites for a specific project.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-4",
+      "qualifierAction" : "프로젝트 코드가 포함된 저장소 내의 폴더에 저장되어야 한다.",
+      "relation" : "저장 위치 조건",
+      "scope" : "프로젝트 사이트 소스 파일",
+      "target" : "특정 프로젝트를 위한 사이트",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-12:condition-1",
+    "reason" : "이 조건은 계정당 사이트 생성 개수를 제한하며, 문서 내 다른 곳에서 계정별 생성 한도를 다루는 일반적 주장을 구체적으로 제한하므로 연결됩니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "사용자는 GitHub Pages 사이트를 생성하고 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "계정당 최대 하나의 페이지 사이트만 허용된다.",
+      "relation" : "수량 제한",
+      "scope" : "계정당 사이트 생성",
+      "target" : "GitHub Pages 사이트 생성",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "reason" : "이 조건은 저장소당 사이트 생성 개수를 제한하며, 저장소 기반 사이트 호스팅 주장을 구체적으로 제한합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "GitHub의 저장소에서 직접 웹사이트를 호스팅한다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "저장소당 최대 하나의 페이지 사이트만 허용된다.",
+      "relation" : "수량 제한",
+      "scope" : "저장소당 사이트 생성",
+      "target" : "저장소 기반 사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "reason" : "이 조건은 사이트를 호스팅할 수 있는 도메인 대안을 제시하며, 'section-1'의 사이트 호스팅 기능을 확장하여 설명합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "웹사이트를 호스팅할 수 있다.",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "GitHub의 github.io 도메인 또는 사용자 고유의 커스텀 도메인 중 선택하여 호스팅할 수 있다.",
+      "relation" : "도메인 선택 대안",
+      "scope" : "사이트 호스팅 도메인",
+      "target" : "웹사이트 호스팅",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "reason" : "방문 시 IP 주소 기록 및 저장 조건은 'section-18' 본문에 완벽하게 포함되어 있으며 별도의 선행 주장이나 다른 섹션의 동작을 변경하지 않으므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  } ]
+}

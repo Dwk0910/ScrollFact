@@ -1,0 +1,8 @@
+{
+  "selectedBatch": 3,
+  "extraExamples": 4,
+  "extraExamplesVerbatimInActualSystemInstruction": true,
+  "requestSha256": "e805c4708461582a5ac7a76de7b058f95916cf134c5a5fc13e8913f15d7a7341",
+  "transportComparison": "Same prepared request/case/model/thinking/budgets; streamResponse true changes transport only. Actual wire request hashes must be compared after execution.",
+  "qualityScope": "Development regression, not an unseen-document test."
+}

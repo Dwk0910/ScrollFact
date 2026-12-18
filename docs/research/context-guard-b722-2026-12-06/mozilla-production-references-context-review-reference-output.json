@@ -1,0 +1,436 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 개별 주장이 없습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "FAQ의 목적과 범위를 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "FAQ가 라이선스 본문을 대체할 수 없음을 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "오류 제보 및 연락처 안내로 주장이 없습니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "이전 버전 FAQ의 취급에 대해 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 최종 업데이트 일자 정보입니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MPL의 성격과 파일 레벨 카피레프트 특징을 설명합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다른 오픈소스 라이선스와의 차이점을 설명합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MPL 유지보수 주체와 체계를 설명합니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "라이선스 적용 방법을 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "SPDX 식별자를 이용한 헤더 추가 방법을 설명합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "코드 예시 문구입니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "추가 저작권 고지 표기에 대해 자체 설명합니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "조직 내부 사용 시 의무가 없음을 설명합니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "조직 내부 수정 및 배포 권리를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-16" ],
+    "reason" : "배포자 준수 시 수령인 의무를 설명하며 일부 배포 시의 예외 규정과 연결됩니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-15" ],
+    "reason" : "라이브러리나 일부 부품 배포 시 추가 단계가 필요함을 규정하여 일반적인 수령 의무를 한정합니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모질라 파이어폭스의 요건 충족 여부를 설명합니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자체 약관 추가 및 보증 제공 시의 요구사항을 설명합니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "소스 출처 안내 및 실행 파일 배포 조건을 설명합니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요구사항 목록 안내의 도입부입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "수령인에게 소스 코드 제공 사실 통지 의무를 설명합니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "섹션 2의 허락 부여 의무를 설명합니다."
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "고지 사항 변경 및 제거 금지 제한을 설명합니다."
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MPL 라이선스 소스 코드 제공 및 획득 방법 안내 의무를 설명합니다."
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "수정본과 비MPL 신규 파일 간의 배포 차이를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "카피레프트 범위 요약의 도입부입니다."
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MPL 카피레프트 범위를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "LGPL 카피레프트 범위를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "GPL 카피레프트 범위를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "라이선스 원문 독창 권장을 설명합니다."
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "BSD 라이선스 등과의 혼용 가능 여부를 설명합니다."
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "대형 저작물 결합 요건의 도입부입니다."
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "보조 라이선스 호환 불가 조건에 대해 설명합니다."
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "보조 라이선스 결합 요건을 설명합니다."
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "추가 배포 의무를 설명합니다."
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다운스트림 재사용 목적을 설명합니다."
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "실용적 문서 안내로 주장이 없습니다."
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "라이선스 확산 위험 감소에 대해 자체 설명합니다."
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "압축된 자바스크립트의 소스 코드 해당 여부를 설명합니다."
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "압축된 자바스크립트 배포 시 준수사항을 설명합니다."
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "압축 자바스크립트를 실행 파일로 취급하는 이점을 설명합니다."
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "배포의 정의를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비소프트웨어 저작물에 대한 사용 가능성을 설명합니다."
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "실행 시 표시되는 고지 변경 허용 여부를 설명합니다."
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다운로드 행위가 소유자 자격을 부여하지 않음을 설명합니다."
+  }, {
+    "sourceId" : "section-46",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자체 라이선스 생성에 대한 권고 및 위험성을 설명합니다."
+  }, {
+    "sourceId" : "section-47",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MPL 2.0을 그대로 사용해야 하는 이유를 설명합니다."
+  }, {
+    "sourceId" : "section-48",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "위키피디아 링크 안내입니다."
+  }, {
+    "sourceId" : "section-49",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-50" ],
+    "reason" : "라이선스 고지 부착 위치의 기본 요건을 규정하며 파일 단위 배포의 안전성을 다루는 50절과 연결됩니다."
+  }, {
+    "sourceId" : "section-50",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-49" ],
+    "reason" : "파일 내에 고지를 넣는 것이 가장 확실한 방법임을 설명하여 49절의 대체 위치 허용 규정을 보완합니다."
+  }, {
+    "sourceId" : "section-51",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "보일러플레이트 헤더 제공 안내입니다."
+  }, {
+    "sourceId" : "section-52",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용(Used)의 정의를 자체 설명합니다."
+  }, {
+    "sourceId" : "section-53",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기여자의 정의와 단순 컴파일의 제외를 설명합니다."
+  }, {
+    "sourceId" : "section-54",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-55" ],
+    "reason" : "코드가 기본적으로 보조 라이선스와 호환되지 않는 것으로 간주되지 않는다고 규정하며 업그레이드 코드 예외인 55절과 연결됩니다."
+  }, {
+    "sourceId" : "section-55",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-54" ],
+    "reason" : "MPL 1.1에서 업그레이드된 경우 호환되지 않는다는 유일한 예외를 제시하여 54절의 기본 규칙을 한정합니다."
+  }, {
+    "sourceId" : "section-56",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "현대 소프트웨어 배포 방식과 합리적 메커니즘을 설명합니다."
+  }, {
+    "sourceId" : "section-57",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기계 판독 가능한 메타데이터 헤더 사용 가능성을 설명합니다."
+  }, {
+    "sourceId" : "section-58",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "추천 헤더 및 기술 커뮤니티의 대안 메커니즘을 설명합니다."
+  }, {
+    "sourceId" : "section-59",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "SPDX ID 등 기계 판독 메커니즘이 요건을 충족할 수 있음을 설명합니다."
+  }, {
+    "sourceId" : "section-60",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기술 커뮤니티 정책에 따른 메타데이터 사용 권장을 설명합니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "보조 라이선스와의 호환성 예외 규정",
+      "anchor" : {
+        "sourceId" : "section-54",
+        "endPart" : 1,
+        "startPart" : 1
+      },
+      "related" : [ {
+        "sourceId" : "section-55",
+        "endPart" : 0,
+        "startPart" : 0
+      } ],
+      "explanation" : "일반적으로 코드가 보조 라이선스와 호환되지 않는(Incompatible with Secondary Licenses) 것으로 간주되지 않지만, 과거 MPL 1.1이었던 코드가 MPL 2로 업그레이드된 경우에는 예외적으로 보조 라이선스와 호환되지 않을 수 있습니다.",
+      "boundary" : "이 설명은 기본 코드 상태에 대한 예외 사항이며 다른 라이선스 규칙이나 호환성 여부에는 적용되지 않아요."
+    },
+    "verdict" : "supported",
+    "target" : "MPL 2로 라이선스된 코드의 보조 라이선스 호환성",
+    "time" : "현재 라이선스 버전 및 업그레이드 시점",
+    "scope" : "일반적인 MPL 2 코드와 과거 MPL 1.1에서 업그레이드된 코드",
+    "relation" : "(a) 54절은 코드가 보조 라이선스와 호환되지 않는 것으로 간주되지 않는다고 규정합니다. (b) 55절은 과거 MPL 1.1에서 업그레이드된 경우라는 유일한 예외를 제시하여 위 규정을 한정합니다. (c) 두 본문은 일반적인 기본 규칙과 특정 업그레이드 코드에 대한 예외 적용을 함께 나타냅니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "라이선스 고지사항 부착 위치와 권장 사항",
+      "anchor" : {
+        "sourceId" : "section-49",
+        "endPart" : 2,
+        "startPart" : 2
+      },
+      "related" : [ {
+        "sourceId" : "section-50",
+        "endPart" : 1,
+        "startPart" : 0
+      } ],
+      "explanation" : "라이선스 고지를 각 파일에 넣는 것이 불가능하거나 비현실적인 경우 다른 곳에 둘 수 있지만, 파일이 단독으로 배포될 수 있으므로 각 파일 내에 고지를 포함하는 것이 수신자에게 알리는 가장 확실한 방법입니다.",
+      "boundary" : "이 설명은 라이선스 고지 위치를 정하는 요건과 안전한 방법 범위에 한정되며 다른 배포 조건에는 영향을 주지 않아요."
+    },
+    "verdict" : "supported",
+    "target" : "소스 코드 파일의 라이선스 고지 위치",
+    "time" : "파일 배포 및 작성 시점",
+    "scope" : "개별 파일 배포 상황과 고지 부착이 불가능한 예외 상황",
+    "relation" : "(a) 49절은 고지를 파일에 넣기 불가능할 때 다른 곳에 둘 수 있다고 허용합니다. (b) 50절은 파일이 단독 배포될 수 있으므로 파일 내에 넣는 것이 가장 확실한 방법임을 들어 고지 위치의 안전성을 보완합니다. (c) 두 본문은 허용된 대체 위치와 최선의 실무 기준을 함께 설명합니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "프로그램 수령 시 준수 의무와 부분 배포 예외",
+      "anchor" : {
+        "sourceId" : "section-15",
+        "endPart" : 0,
+        "startPart" : 0
+      },
+      "related" : [ {
+        "sourceId" : "section-16",
+        "endPart" : 0,
+        "startPart" : 0
+      } ],
+      "explanation" : "배포자가 MPL을 준수했다면 수령인은 일반적으로 추가 조치가 필요 없지만, 라이브러리나 프로그램의 일부만 배포하는 경우에는 수령인의 권리를 알리기 위해 추가 조치를 취해야 할 수 있습니다.",
+      "boundary" : "이 조건은 라이브러리나 일부 부품 배포 시 수령인 권리 고지 의무에 한정되며 전체 프로그램 배포에는 다르게 적용될 수 있어요."
+    },
+    "verdict" : "supported",
+    "target" : "MPL 소프트웨어를 수령하거나 재배포하는 사용자",
+    "time" : "프로그램 배포 및 수령 시점",
+    "scope" : "전체 프로그램 배포와 라이브러리 및 일부 부품 배포의 차이",
+    "relation" : "(a) 15절은 배포자가 준수했을 때 수령인은 일반적으로 아무 조치도 필요 없다고 말합니다. (b) 16절은 라이브러리나 일부 부품만 배포할 때 추가 조치가 필요할 수 있음을 규정하여 그 범위를 한정합니다. (c) 두 본문은 일반적인 수령인 면제와 부분 배포 시의 추가 의무를 연결합니다."
+  } ]
+}

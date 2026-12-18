@@ -1,0 +1,19 @@
+ @Test void productionRequestRequiresEvidenceReviewBeforeFinalCard()throws Exception {
+  var caller=new GeminiCaller(new GeminiCallPolicy(1,1,10000,30000,1000,0,1000000,1));
+  var reviewer=new ContextGuardReviewer("test","gemini-test",URI.create("http://localhost/unused"),json,caller,(s,n)->{});
+  var request=json.readTree(reviewer.request(input,ContextGuard.unavailable()));
+  var properties=request.at("/generationConfig/responseJsonSchema/properties/decisions/items/properties");
+  var names=new ArrayList<String>();properties.fieldNames().forEachRemaining(names::add);
+  assertTrue(names.indexOf("relation")<names.indexOf("wordingBasis"));
+  assertTrue(names.indexOf("wordingBasis")<names.indexOf("card"));
+  assertEquals(List.of("heading","explanation","boundary"),json.convertValue(properties.at("/wordingBasis/required"),List.class));
+ }
+ @Test void missingOrBlankWordingReviewIsNotAcceptedAsCompletedInspection()throws Exception {
+  var review=json.readTree("{\"decisions\":[{\"verdict\":\"supported\"}]}");
+  assertThrows(ApiFailure.class,()->ContextGuard.requireWordingBasis(review));
+  var basis=((com.fasterxml.jackson.databind.node.ObjectNode)review.path("decisions").get(0)).putObject("wordingBasis");
+  basis.put("heading","p1의 조건").put("explanation","p1의 대상").put("boundary"," ");
+  assertThrows(ApiFailure.class,()->ContextGuard.requireWordingBasis(review));
+  basis.put("boundary","p1은 지원 자격만 명시하며 다른 기능의 무영향은 명시하지 않음");
+  assertDoesNotThrow(()->ContextGuard.requireWordingBasis(review)); // structural validation, not semantic certification
+ }

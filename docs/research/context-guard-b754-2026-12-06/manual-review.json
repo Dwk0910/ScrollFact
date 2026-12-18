@@ -1,0 +1,17 @@
+{
+  "scope": "Same Read the Docs 10-pair regression; not unseen",
+  "first": {
+    "unresolved": 10,
+    "cause": "Model returned character end positions in endPart instead of part indices; strict range validation quarantined all."
+  },
+  "second": {
+    "unresolved": 0,
+    "restored": 10,
+    "rejectedEvidence": 0,
+    "positive": [
+      "p7"
+    ]
+  },
+  "semanticLimits": "p7 remains relevant clarification but phrasing as exception is stronger than source; valid restoration does not prove relationship accuracy.",
+  "deployed": "Shared quote-address projection only; no PairProbe/PairCoverage research classifier deployment"
+}

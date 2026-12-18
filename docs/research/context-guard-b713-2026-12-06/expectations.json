@@ -1,0 +1,14 @@
+{
+  "datasetRole": "known_regression",
+  "maximumHttpCalls": 1,
+  "checks": [
+    "needs_link claims must be implemented or explicitly withdrawn based on applicability",
+    "DLC conditions must not be transferred to in-game purchases",
+    "14 day clock and 2 hour cumulative play threshold must remain distinct",
+    "No self source counterpart",
+    "Do not conflate refund request eligibility with guaranteed approval",
+    "No unsupported no-effect guarantees"
+  ],
+  "successDefinition": "Valid report plus human source comparison; HTTP success alone insufficient",
+  "initialResult": "B711 Qwen: zero cards, six unreviewed"
+}

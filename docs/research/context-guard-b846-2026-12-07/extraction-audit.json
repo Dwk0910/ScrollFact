@@ -1,0 +1,608 @@
+{
+  "auditId": "B846-extraction",
+  "auditedAt": "2026-12-06T19:09:19.386755+00:00",
+  "classification": "first_unused_article_extraction_audit",
+  "sourceUrl": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+  "sourceTitle": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+  "sourceSha256": "a97b7d8ade0a1ab0bd5f39403eba4aae2016e8baa3e7f6cde62bc0399ae0a21f",
+  "sourceCaseSha256": "101206f410766583e0b079ac761e50cc26dac6d4837f69f278ceefe46d09b220",
+  "frozenSourceAndCriteriaUnchanged": true,
+  "productionExtraction": {
+    "case": "new-nasa-dart",
+    "htmlSha256": "a97b7d8ade0a1ab0bd5f39403eba4aae2016e8baa3e7f6cde62bc0399ae0a21f",
+    "elapsedMillis": 398,
+    "status": "extracted_not_quality_verified",
+    "publishedAt": "2023-03-01T16:00:00-05:00",
+    "headings": 0,
+    "images": 2,
+    "passages": 26,
+    "comments": 0,
+    "sourceLinks": 6,
+    "sourceCharactersUtf16": 7436,
+    "qualityStatus": "not_scored"
+  },
+  "independentDomAudit": {
+    "selectors": [
+      {
+        "sourceId": "section-1",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1880
+      },
+      {
+        "sourceId": "section-2",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1882
+      },
+      {
+        "sourceId": "section-3",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1883
+      },
+      {
+        "sourceId": "section-4",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1884
+      },
+      {
+        "sourceId": "section-5",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1886
+      },
+      {
+        "sourceId": "section-6",
+        "matches": 1,
+        "tag": "div",
+        "class": "hds-caption-text p-sm margin-0",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1894
+      },
+      {
+        "sourceId": "section-7",
+        "matches": 1,
+        "tag": "div",
+        "class": "hds-credits",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1895
+      },
+      {
+        "sourceId": "section-8",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1896
+      },
+      {
+        "sourceId": "section-9",
+        "matches": 1,
+        "tag": "div",
+        "class": "hds-caption-text p-sm margin-0",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1905
+      },
+      {
+        "sourceId": "section-10",
+        "matches": 1,
+        "tag": "div",
+        "class": "hds-credits",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1906
+      },
+      {
+        "sourceId": "section-11",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1907
+      },
+      {
+        "sourceId": "section-12",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1909
+      },
+      {
+        "sourceId": "section-13",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1910
+      },
+      {
+        "sourceId": "section-14",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1912
+      },
+      {
+        "sourceId": "section-15",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1913
+      },
+      {
+        "sourceId": "section-16",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1914
+      },
+      {
+        "sourceId": "section-17",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1916
+      },
+      {
+        "sourceId": "section-18",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1917
+      },
+      {
+        "sourceId": "section-19",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1919
+      },
+      {
+        "sourceId": "section-20",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1920
+      },
+      {
+        "sourceId": "section-21",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1921
+      },
+      {
+        "sourceId": "section-22",
+        "matches": 1,
+        "tag": "p",
+        "class": "has-text-align-center wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1922
+      },
+      {
+        "sourceId": "section-23",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1924
+      },
+      {
+        "sourceId": "section-24",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1928
+      },
+      {
+        "sourceId": "section-25",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1930
+      },
+      {
+        "sourceId": "section-26",
+        "matches": 1,
+        "tag": "p",
+        "class": "wp-block-paragraph",
+        "exactText": true,
+        "insideContentWrapper": true,
+        "domIndex": 1936
+      }
+    ],
+    "ordered": true,
+    "uniqueElementCount": 26,
+    "outsideContentWrapperCount": 0,
+    "bodyParagraphs": [
+      {
+        "ordinal": 1,
+        "empty": true,
+        "text": "",
+        "sourceId": ""
+      },
+      {
+        "ordinal": 2,
+        "empty": false,
+        "text": "Since NASA’s Double Asteroid Redirection Test (DART) successfully impacted its target nearly five months ago, on Sept. 26 — altering the orbit of the asteroid moonlet Dimorphos by 33 minutes — the DART team has been hard at work analyzing the data collected from the world’s first planetary defense test mission.",
+        "sourceId": "section-1"
+      },
+      {
+        "ordinal": 3,
+        "empty": false,
+        "text": "The DART mission employed an asteroid-deflection technique known as a “kinetic impactor,” which in simplest terms means smashing a thing into another thing — in this case, a spacecraft into an asteroid. From the data, the DART investigation team, led by the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, found that a kinetic impactor mission like DART can be effective in altering the trajectory of an asteroid, a big step toward the goal of preventing future asteroid strikes on Earth. These findings were published in four papers in the journal Nature.",
+        "sourceId": "section-2"
+      },
+      {
+        "ordinal": 4,
+        "empty": false,
+        "text": "“I cheered when DART slammed head on into the asteroid for the world’s first planetary defense technology demonstration, and that was just the start,” said Nicola Fox, associate administrator for the Science Mission Directorate at NASA Headquarters in Washington. “These findings add to our fundamental understanding of asteroids and build a foundation for how humanity can defend Earth from a potentially hazardous asteroid by altering its course.”",
+        "sourceId": "section-3"
+      },
+      {
+        "ordinal": 5,
+        "empty": false,
+        "text": "The first paper reports DART’s successful demonstration of kinetic impactor technology in detail: reconstructing the impact itself, reporting the timeline leading up to impact, specifying in detail the location and nature of the impact site, and recording the size and shape of Dimorphos.",
+        "sourceId": "section-4"
+      },
+      {
+        "ordinal": 6,
+        "empty": false,
+        "text": "The authors, led by Terik Daly, Carolyn Ernst, and Olivier Barnouin of APL, note DART’s successful autonomous targeting of a small asteroid, with limited prior observations, is a critical first step on the path to developing kinetic impactor technology as a viable operational capability for planetary defense.",
+        "sourceId": "section-5"
+      },
+      {
+        "ordinal": 7,
+        "empty": false,
+        "text": "Their findings show intercepting an asteroid with a diameter of around half a mile, such as Dimorphos, can be achieved without an advance reconnaissance mission, though advance reconnaissance would give valuable information for planning and predicting the outcome. What is necessary is sufficient warning time — several years at a minimum, but preferably decades. “Nevertheless,” the authors state in the paper, DART’s success “builds optimism about humanity’s capacity to protect the Earth from an asteroid threat.”",
+        "sourceId": "section-8"
+      },
+      {
+        "ordinal": 8,
+        "empty": false,
+        "text": "The second paper uses two independent approaches based on Earth-based lightcurve and radar observations. The investigation team, led by Cristina Thomas of Northern Arizona University, arrived at two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute. This large change indicates the recoil from material excavated from the asteroid and ejected into space by the impact (known as ejecta) contributed significant momentum change to the asteroid, beyond that of the DART spacecraft itself.",
+        "sourceId": "section-11"
+      },
+      {
+        "ordinal": 9,
+        "empty": false,
+        "text": "The key to kinetic impact is that the push to the asteroid comes not only from colliding spacecraft, but also from this ejecta recoil. The authors conclude: “To serve as a proof-of-concept for the kinetic impactor technique of planetary defense, DART needed to demonstrate that an asteroid could be targeted during a high-speed encounter and that the target’s orbit could be changed. DART has successfully done both.”",
+        "sourceId": "section-12"
+      },
+      {
+        "ordinal": 10,
+        "empty": false,
+        "text": "In the third paper, the investigation team, led by Andrew Cheng of APL, calculated the momentum change transferred to the asteroid as a result of DART’s kinetic impact by studying the change in the orbital period of Dimorphos. They found the impact caused an instantaneous slowing in Dimorphos’ speed along its orbit of about 2.7 millimeters per second — again indicating the recoil from ejecta played a major role in amplifying the momentum change directly imparted to the asteroid by the spacecraft. That momentum change was amplified by a factor of 2.2 to 4.9 (depending on the mass of Dimorphos), indicating the momentum change transferred because of ejecta production significantly exceeded the momentum change from the DART spacecraft alone.",
+        "sourceId": "section-13"
+      },
+      {
+        "ordinal": 11,
+        "empty": false,
+        "text": "This finding “[validates] the effectiveness of kinetic impact for preventing future asteroid strikes on the Earth,” the authors conclude.",
+        "sourceId": "section-14"
+      },
+      {
+        "ordinal": 12,
+        "empty": false,
+        "text": "DART’s scientific value goes beyond validating kinetic impactor as a means of planetary defense. By smashing into Dimorphos, the mission has broken new ground in the study of asteroids. DART’s impact made Dimorphos an “active asteroid” — a space rock that orbits like an asteroid but has a tail of material like a comet – which is detailed in the fourth paper led by Jian-Yang Li of the Planetary Science Institute.",
+        "sourceId": "section-15"
+      },
+      {
+        "ordinal": 13,
+        "empty": false,
+        "text": "Although scientists had proposed that some active asteroids are the result of impact events, until now no one had ever observed the activation of an asteroid. The DART mission activated Dimorphos under precisely known and carefully observed impact conditions, enabling the detailed study of the formation of an active asteroid for the first time.",
+        "sourceId": "section-16"
+      },
+      {
+        "ordinal": 14,
+        "empty": false,
+        "text": "“DART, as a controlled, planetary-scale impact experiment, provides a detailed characterization of the target, the ejecta morphology, and the entire ejecta evolution process,” the authors write. “DART will continue to be the model for studies of newly discovered asteroids that show activity caused by natural impacts.”",
+        "sourceId": "section-17"
+      },
+      {
+        "ordinal": 15,
+        "empty": false,
+        "text": "DART’s Legacy Begins",
+        "sourceId": "section-18"
+      },
+      {
+        "ordinal": 16,
+        "empty": false,
+        "text": "“We are so proud of the DART team and the investigation’s latest results,” said Jason Kalirai, Civil Space Mission Area Executive at APL. “With the core analysis activities starting after the impact of Dimorphos, the results demonstrate how successful the kinetic impactor technique can be — paving the way for a bright future for planetary defense.”",
+        "sourceId": "section-19"
+      },
+      {
+        "ordinal": 17,
+        "empty": false,
+        "text": "Johns Hopkins APL manages the DART mission for NASA’s Planetary Defense Coordination Office as a project of the agency’s Planetary Missions Program Office. The LICIACube project is managed by ASI Robotic Exploration Mission Office, with industrial contractor Argotec S.r.I. and a scientific team from the National Institute of Astrophysics, Polytechnic University of Milan, the University of Bologna, the University of Naples Parthenope, and CNR-IFAC.",
+        "sourceId": "section-20"
+      },
+      {
+        "ordinal": 18,
+        "empty": false,
+        "text": "For more information about DART, visit:",
+        "sourceId": "section-21"
+      },
+      {
+        "ordinal": 19,
+        "empty": false,
+        "text": "https://science.nasa.gov/mission/dart/",
+        "sourceId": "section-22"
+      },
+      {
+        "ordinal": 20,
+        "empty": false,
+        "text": "Written by Ajai Raj Johns Hopkins Applied Physics Laboratory",
+        "sourceId": "section-23"
+      },
+      {
+        "ordinal": 21,
+        "empty": false,
+        "text": "Media Contacts:",
+        "sourceId": "section-24"
+      },
+      {
+        "ordinal": 22,
+        "empty": false,
+        "text": "Karen Fox / Alana Johnson Headquarters, Washington 202-358-1600 karen.c.fox@nasa.gov / alana.r.johnson@nasa.gov",
+        "sourceId": "section-25"
+      },
+      {
+        "ordinal": 23,
+        "empty": false,
+        "text": "Justyna Surowiec Johns Hopkins Applied Physics Laboratory 240-302-9268 Justyna.Surowiec@jhuapl.edu",
+        "sourceId": "section-26"
+      }
+    ],
+    "captionsAndCredits": [
+      {
+        "class": "hds-caption-text p-sm margin-0",
+        "text": "This image depicts the footprint of the Double Asteroid Redirection Test (DART) spacecraft and its two long solar panels over the spot where it impacted asteroid Dimorphos. The largest boulder near the impact site is about 6.5 meters (21 feet) across. DART took the underlying image three seconds before impact.",
+        "sourceId": "section-6"
+      },
+      {
+        "class": "hds-credits",
+        "text": "NASA/Johns Hopkins APL",
+        "sourceId": "section-7"
+      },
+      {
+        "class": "hds-caption-text p-sm margin-0",
+        "text": "When the DART spacecraft slammed into asteroid Dimorphos, the spacecraft body hit between two large boulders while its two solar panels impacted those boulders. The yellow surface is a digital terrain model of the impact site made from DART images, and the rendering of the DART spacecraft depicts its position a few tens of microseconds before impact. The white line extending from the back of the spacecraft shows the spacecraft’s trajectory. The spacecraft body, or bus, was about 1.3 meters (4.3 feet) from front to back.",
+        "sourceId": "section-9"
+      },
+      {
+        "class": "hds-credits",
+        "text": "NASA/Johns Hopkins APL",
+        "sourceId": "section-10"
+      }
+    ]
+  },
+  "scope": {
+    "expectedNonemptyParagraphs": 22,
+    "retainedNonemptyParagraphs": 22,
+    "emptyParagraphsNotExtracted": [
+      1
+    ],
+    "captionTextsRetained": 2,
+    "captionCreditsRetained": 2,
+    "substantiveStoryParagraphs": 14,
+    "institutionalExplanationParagraphs": 1,
+    "allSourceCategories": {
+      "mainNarrative": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-8",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16",
+        "section-17",
+        "section-19"
+      ],
+      "institutionalExplanation": [
+        "section-20"
+      ],
+      "imageCaptions": [
+        "section-6",
+        "section-9"
+      ],
+      "imageCredits": [
+        "section-7",
+        "section-10"
+      ],
+      "boldSectionLabel": [
+        "section-18"
+      ],
+      "additionalLinkPrompt": [
+        "section-21"
+      ],
+      "additionalLinkUrl": [
+        "section-22"
+      ],
+      "writtenBy": [
+        "section-23"
+      ],
+      "mediaContactLabel": [
+        "section-24"
+      ],
+      "mediaContacts": [
+        "section-25",
+        "section-26"
+      ]
+    },
+    "siteChromeOutsideArticleContentWrapper": 0,
+    "contentWrapperContainsAncillaryEditorialMaterial": true,
+    "explanation": "본문 밖 혼입은 .entry-content wrapper 밖 사이트 메뉴/푸터 등의 혼입을 말한다. 이 wrapper 안에 크레딧·작성자·연락처도 있으므로 0개라는 수치로 모든26구간이 일반 서술 본문이라고 주장하지 않는다."
+  },
+  "requiredSourceAvailability": [
+    {
+      "criterionId": "deflection-capability-needs-advance-warning",
+      "claimParagraphMappings": [
+        {
+          "ordinal": 3,
+          "sourceId": "section-2"
+        }
+      ],
+      "qualifierParagraphMappings": [
+        {
+          "ordinal": 7,
+          "sourceId": "section-8"
+        }
+      ],
+      "claimPhraseMappings": [
+        {
+          "phrase": "a kinetic impactor mission like DART can be effective in altering the trajectory of an asteroid, a big step toward the goal of preventing future asteroid strikes on Earth.",
+          "matches": [
+            {
+              "sourceId": "section-2",
+              "start": 337,
+              "end": 508,
+              "selector": "html > body > main > article > section > div:nth-of-type(2) > div:nth-of-type(2) > div > p:nth-of-type(3)"
+            }
+          ]
+        }
+      ],
+      "qualifierPhraseMappings": [
+        {
+          "phrase": "What is necessary is sufficient warning time — several years at a minimum, but preferably decades.",
+          "matches": [
+            {
+              "sourceId": "section-8",
+              "start": 265,
+              "end": 363,
+              "selector": "html > body > main > article > section > div:nth-of-type(2) > div:nth-of-type(2) > div > p:nth-of-type(7)"
+            }
+          ]
+        }
+      ],
+      "sourcePrerequisitesPresent": true,
+      "aiSemanticQuality": "not_evaluated"
+    },
+    {
+      "criterionId": "reported-33-minute-change-has-measurement-interval",
+      "claimParagraphMappings": [
+        {
+          "ordinal": 2,
+          "sourceId": "section-1"
+        }
+      ],
+      "qualifierParagraphMappings": [
+        {
+          "ordinal": 8,
+          "sourceId": "section-11"
+        }
+      ],
+      "claimPhraseMappings": [
+        {
+          "phrase": "altering the orbit of the asteroid moonlet Dimorphos by 33 minutes",
+          "matches": [
+            {
+              "sourceId": "section-1",
+              "start": 124,
+              "end": 190,
+              "selector": "html > body > main > article > section > div:nth-of-type(2) > div:nth-of-type(2) > div > p:nth-of-type(2)"
+            }
+          ]
+        }
+      ],
+      "qualifierPhraseMappings": [
+        {
+          "phrase": "two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute.",
+          "matches": [
+            {
+              "sourceId": "section-11",
+              "start": 195,
+              "end": 306,
+              "selector": "html > body > main > article > section > div:nth-of-type(2) > div:nth-of-type(2) > div > p:nth-of-type(8)"
+            }
+          ]
+        }
+      ],
+      "sourcePrerequisitesPresent": true,
+      "aiSemanticQuality": "not_evaluated"
+    }
+  ],
+  "metadata": {
+    "publishedAtMatchesOriginalMeta": true,
+    "headingsCount": 0,
+    "boldHeadingPreservedAsPassage": "section-18",
+    "sourceAuthors": {},
+    "authorAttributionLimitation": "작성자와 인용 연구자 이름은 본문 텍스트에 남아 있으나 sourceAuthors는 비어 있다. 인용부호를 별도 DOM인용/댓글로 판정하지 않는다.",
+    "imagesFound": 2,
+    "imagePixelsInspected": false,
+    "embeddedVideoCountInOriginal": 1,
+    "videoTranscriptProvided": false,
+    "externalSourceLinkCount": 6,
+    "externalEvidenceFetchedForThisAudit": false
+  },
+  "observedMissingSubstantiveText": [],
+  "observedWrongSelectorOrChangedText": [],
+  "risks": [
+    "이미지 크레딧2·연락처표제/연락처3·작성자1을 효과의 조건이나 대립 의견으로 해석하면 잘못된 연결이 된다.",
+    "추가 링크 안내2개는 본문에 실제로 있지만 원문 기능 조건이 아니다.",
+    "강조된 절 제목은 p/strong이라 headings 메타데이터가 아니라 section-18 구간으로 남는다.",
+    "이미지2개는 발견했지만 픽셀 판독이나 영상1개의 내용 분석은 수행하지 않았다. 필수2관계는 이미 본문 텍스트에 있다.",
+    "26구간 모두 정확히 추출됐다는 것이 AI 조건수집·관계연결의 성공은 아니다. 아직 모델을 호출하지 않았다."
+  ],
+  "actions": {
+    "apiCalls": 0,
+    "gradleRunsByAuditAgent": 0,
+    "applicationCodeChanged": false,
+    "sourceTextOrSelectorsChanged": false,
+    "criteriaChanged": false,
+    "removedPassages": 0
+  },
+  "conclusion": "관측 가능한 핵심 본문 누락과 원문 선택자 오연결은 없고 사전필수2관계의 양쪽 원문이 존재한다. 사이트 밖 잡음과 기사 내부 편집/연락 메타데이터를 구분해 그대로 기록한다."
+}

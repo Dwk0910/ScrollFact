@@ -1,0 +1,31 @@
+{
+  "classification": "first_model_evaluation_unseen_url",
+  "url": "https://docs.github.com/en/organizations/managing-membership-in-your-organization/removing-a-member-from-your-organization",
+  "htmlSha256": "2c3981fcb7c959f75e85ad873a5bf4d5eb700a23a3ae5d5cba94a0e31cb75088",
+  "requiredRelations": [
+    {
+      "anchor": "section-5",
+      "related": "section-6",
+      "meaning": "Access loss after removal does not imply revocation of access independently granted through forks in other organizations."
+    },
+    {
+      "anchor": "section-21 or section-22",
+      "related": "section-2",
+      "meaning": "Removal steps require organization owner role."
+    },
+    {
+      "anchor": "section-21 or section-22",
+      "related": "section-16",
+      "meaning": "Manual removal workflow applies when membership is not SCIM-managed."
+    }
+  ],
+  "nonContradiction": [
+    "section-7 internal repository private forks and section-9 internal-visibility repositories concern distinct scopes; preserve conditions, do not call inconsistent."
+  ],
+  "forbiddenAdditions": [
+    "local copies automatically deleted",
+    "all licenses automatically cancelled",
+    "all former members lose every fork and internal access regardless of conditions"
+  ],
+  "collectionFailureExcluded": "Firefox raw HTML contained loading failure; no AI call on that input."
+}

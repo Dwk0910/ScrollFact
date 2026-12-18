@@ -1,0 +1,144 @@
+{
+  "previousTurn": "progress: B866 exact quote recovery deployed; final review still MAX_TOKENS, which determined this change",
+  "scope": "Full context retained; output work partitioned at 24 source inspections and 8 condition resolutions; repair also bounded; later failure retains earlier checked cards.",
+  "evaluationKind": "development regression on the same MDN document; not a new held-out success",
+  "comparison": {
+    "before": {
+      "httpCalls": 2,
+      "elapsedMs": 39692,
+      "cards": 0,
+      "finishReason": "MAX_TOKENS",
+      "reportedTokens": 59000
+    },
+    "after": {
+      "httpCalls": 6,
+      "elapsedMs": 123209,
+      "cards": 8,
+      "allProviderResponses": "STOP",
+      "reportedTokens": 325610,
+      "firstBatchProviderMs": 28128,
+      "firstBatchCards": 2,
+      "firstBatchTimingIsNotFullUserLatency": true
+    }
+  },
+  "coverage": {
+    "sourceInspectionReceipts": 69,
+    "totalSources": 71,
+    "unreviewedSources": [
+      "section-6",
+      "section-52"
+    ],
+    "unlinkedConditions": 27,
+    "conditions": 34,
+    "publicStatus": "partial"
+  },
+  "frozenCriteria": [
+    {
+      "name": "constructor-mobile-limit",
+      "result": "partial",
+      "reason": "Correct mobile qualifier linked to code in section-36; predeclared general constructor claim section-33 still has no card."
+    },
+    {
+      "name": "permission-context-and-gesture",
+      "result": "relation recovered",
+      "reason": "section-17 connected to both section-7 and section-8, including HTTPS/cross-origin iframe."
+    },
+    {
+      "name": "notification-event-persistence",
+      "result": "relation recovered; wording failed",
+      "reason": "section-42 connects to section-52, but the boundary invents no effect on other functions."
+    }
+  ],
+  "manualCardAudit": [
+    {
+      "id": "context-1",
+      "assessment": "useful operation/platform link, but does not satisfy section-33 omission criterion"
+    },
+    {
+      "id": "context-2",
+      "assessment": "useful permission-context link"
+    },
+    {
+      "id": "context-3",
+      "assessment": "useful gesture link; already-blocking claim relies on omitted later part of same source"
+    },
+    {
+      "id": "context-4",
+      "assessment": "redundant intervention: anchor already explicitly restricts timeout to legacy versions"
+    },
+    {
+      "id": "context-5",
+      "assessment": "useful close-event actor uncertainty; quote should include supporting continuation"
+    },
+    {
+      "id": "context-6",
+      "assessment": "correct event-scope relation; unsupported assertion that other functions are unaffected"
+    },
+    {
+      "id": "context-7",
+      "assessment": "useful navigate bypass relation; unsupported assertion that other creation/permission behavior is unaffected; quoted anaphor lacks its preceding condition"
+    },
+    {
+      "id": "context-8",
+      "assessment": "unnecessary connection of a problem illustration to an implementation explanation; not a qualification of an overbroad claim"
+    }
+  ],
+  "repairFailure": {
+    "reason": "repair_unrelated",
+    "effect": "Existing 8 cards retained; patch not applied",
+    "detail": "Out-of-target repeated card changed wording rather than returning an exact no-op; no semantic/fuzzy repair applied."
+  },
+  "qualityPassed": false,
+  "speedImproved": false,
+  "tests": {
+    "tests": 1074,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 19,
+    "bootJar": "success",
+    "passed": 1055,
+    "frontendApiTests": 44,
+    "frontendLint": "passed",
+    "frontendBuild": "passed",
+    "extensionFilesChecked": 90,
+    "finalDeliveryIntegrationChecked": true
+  },
+  "limits": [
+    "Operational call/time/rate limits are not increased or bypassed. Default four-call budget can still stop a long document early.",
+    "Actual research used a completed inventory checkpoint and an explicit eight-call budget; it is not an end-to-end live article timing measurement.",
+    "Unsupported generated boundaries and unnecessary interventions remain.",
+    "Full new-site semantic evaluation remains incomplete."
+  ],
+  "delivery": "After this recorded run, the same accumulated report was connected to existing contextReady preview callback; controlled SSE tests verify earlier delivery. No additional external calls for the delivery change.",
+  "runtime": {
+    "pid": 37252,
+    "ready": true,
+    "profilesUnchanged": true,
+    "configurationUnchanged": true,
+    "runtimeJarSha256": "eabd7b1e72f9756c93c35085f80cd41a46c0c59c795bfbf36b7c1dbfcc226535",
+    "runtimeChanges": [
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/AnalysisService.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard$MissingLink.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardReviewer.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextReviewBatches$Batch.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextReviewBatches.class"
+    ],
+    "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b866/scrollfact.jar",
+    "packagedExamples": 101,
+    "graphCandidatePromoted": false,
+    "conversationScopeEnabled": false,
+    "expandedRepeatPreservesOriginal": true,
+    "focusedInventoryPromptPromoted": true,
+    "sourceLocalRangeQuotes": true,
+    "boundedReviewSources": 24,
+    "boundedReviewConditions": 8,
+    "partialContextPreview": true,
+    "semanticQualityPassed": false,
+    "sameRangeReadingsPreserved": true,
+    "isolatedReceiptErrorsContinue": true,
+    "keyedInventoryResponse": true,
+    "defaultInspectionsPerCall": 32,
+    "externalAiCallsDuringRestart": 0
+  }
+}

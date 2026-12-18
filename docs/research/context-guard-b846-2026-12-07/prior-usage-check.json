@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-06T19:01:59.984697+00:00",
+  "searched": [
+    "docs/research",
+    "tmp"
+  ],
+  "excluded": [
+    "tmp/context-guard-b846"
+  ],
+  "checks": {
+    "exact_url": {
+      "query": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    "article_slug": {
+      "query": "nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    "article_title": {
+      "query": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    },
+    "topic": {
+      "query": "Dimorphos",
+      "exitCode": 1,
+      "matchingFiles": [],
+      "stderr": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "unseen": true,
+  "promptFrozenBeforeReading": true,
+  "expectedConditions": [
+    {
+      "sources": [
+        "section-5",
+        "section-8"
+      ],
+      "meaning": "장치 내 개인정보 보호는 사이트·네트워크 측 관찰이나 수집을 막는다는 뜻이 아님",
+      "targets": [
+        "section-1",
+        "section-2"
+      ]
+    },
+    {
+      "sources": [
+        "section-3",
+        "section-18"
+      ],
+      "meaning": "세션 종료에는 모든 시크릿 창을 닫아야 함",
+      "targets": [
+        "section-6"
+      ]
+    },
+    {
+      "sources": [
+        "section-7"
+      ],
+      "meaning": "저장 북마크·읽기목록·다운로드 파일은 종료 후에도 남음",
+      "targets": [
+        "section-2"
+      ]
+    },
+    {
+      "sources": [
+        "section-15",
+        "section-16",
+        "section-22",
+        "section-23"
+      ],
+      "meaning": "운영체제별 단축키와 닫기 위치는 서로의 예외로 오연결하지 말 것"
+    },
+    {
+      "sources": [
+        "section-17"
+      ],
+      "meaning": "타사 쿠키 기본차단과 사이트 한정 임시허용 조건 보존"
+    }
+  ],
+  "noise": [
+    "section-26",
+    "section-27"
+  ],
+  "scope": "원문 내부 해석이며 외부 사실검증 아님"
+}

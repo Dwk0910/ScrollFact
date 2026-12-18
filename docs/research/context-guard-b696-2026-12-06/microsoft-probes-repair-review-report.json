@@ -1,0 +1,38 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "Microsoft 비밀번호 관리자 요구 사항",
+    "anchor" : {
+      "sourceId" : "section-11",
+      "quote" : "Across all your devices. If you save a passkey to a synced credential manager (such as Microsoft Password Manager), your passkeys sync through your cloud account allowing you to sign in using a different device."
+    },
+    "related" : [ {
+      "sourceId" : "section-68",
+      "quote" : "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile."
+    } ],
+    "explanation" : "Microsoft Password Manager를 통한 기기 간 패스키 동기화는 현재 순차적으로 출시 중이며, Edge v142 이상 버전과 개인 프로필을 사용할 때만 이용할 수 있습니다.",
+    "boundary" : "Microsoft Password Manager를 사용하여 클라우드를 통해 패스키를 동기화하는 경우에만 적용됩니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "직장 또는 학교 계정의 패스키 생성 제한",
+    "anchor" : {
+      "sourceId" : "section-12",
+      "quote" : "To get started, add a passkey to your Microsoft personal or work/school account, or accept the \"Create a passkey?\" pop-up you may see whenever you sign in to any other website that offers it."
+    },
+    "related" : [ {
+      "sourceId" : "section-46",
+      "quote" : "You can only create a passkey for your work/school account if supported by your organization. Contact your organization's IT Admin for more details."
+    } ],
+    "explanation" : "Microsoft 개인 또는 직장/학교 계정에 패스키를 추가할 수 있으나, 직장이나 학교 계정의 경우 조직에서 지원하는 경우에만 생성할 수 있으며 관리자 확인이 필요합니다.",
+    "boundary" : "Microsoft 직장 또는 학교 계정을 사용하여 패스키를 생성하는 경우에만 적용됩니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60", "section-61", "section-62", "section-63", "section-64", "section-65", "section-66", "section-67", "section-68", "section-69", "section-70", "section-71", "section-72", "section-73", "section-74", "section-75" ],
+    "unreviewedSourceIds" : [ "section-7", "section-16" ]
+  }
+}

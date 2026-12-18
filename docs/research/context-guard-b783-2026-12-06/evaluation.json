@@ -1,0 +1,44 @@
+{
+  "evaluation": "training-used regression; not unseen; no isolated causal attribution",
+  "promptExamples": 100,
+  "missingExampleFields": [],
+  "serializedRequestSha256": "5af1d20600830f4b86334e7004eef6e72d87db0ff75511f826eb1dd1ff1e4223",
+  "protocolStatus": "completed",
+  "qualityPass": false,
+  "assessedRelations": [
+    {
+      "claim": "section-4",
+      "condition": "section-2",
+      "observed": "present, correct permission prerequisite"
+    },
+    {
+      "claim": "section-8",
+      "condition": "section-2",
+      "observed": "present, correct permission prerequisite"
+    },
+    {
+      "claim": "section-1",
+      "condition": "section-20",
+      "observed": "MISSING, both wrongly called self_contained"
+    }
+  ],
+  "tradeoff": "Earlier B780 found reaction exception and missed permission; B783 found permission and missed reaction exception. Not an overall quality pass.",
+  "httpCalls": 1,
+  "elapsedMs": 16096,
+  "usage": {
+    "promptTokenCount": 30057,
+    "outputIncludingThoughts": 6398
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 15520,
+      "inputTokens": 30057,
+      "outputTokens": 2413,
+      "thinkingTokens": 3985
+    }
+  ]
+}

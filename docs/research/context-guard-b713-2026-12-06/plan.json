@@ -1,0 +1,18 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 1,
+  "allowedModels": [
+    "qwen/qwen3.8-27b"
+  ],
+  "tasks": [
+    {
+      "label": "steam-qwen-repair",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "context-repair-replay",
+      "case": "steam.json",
+      "request": "repair-request.json",
+      "reasoningEffort": "high",
+      "reasoningFormat": "hidden"
+    }
+  ]
+}

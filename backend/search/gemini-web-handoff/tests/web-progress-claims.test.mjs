@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {prepareWebEvidence} from '../src/web-progress.mjs';
+const u='https://nodejs.org/download/release/v23.9.0/docs/api/url.html';
+const b={messages:[{role:'user',content:'Node.js API 공식 문서 설명'},{role:'assistant',tool_calls:[{id:'s',function:{name:'web_search',arguments:'{"query":"Node API"}'}}]},{role:'tool',tool_call_id:'s',content:JSON.stringify({sources:[{url:u},{url:'https://example.org/other'}]})},{role:'assistant',tool_calls:[{id:'r',function:{name:'read_page',arguments:JSON.stringify({url:u})}}]},{role:'tool',tool_call_id:'r',content:JSON.stringify({url:u,text:'getAll returns all values; set replaces other values.'})}],tools:[{function:{name:'read_page',parameters:{properties:{url:{type:'string'}}}}}]};
+test('version in a retrieved citation URL is not a prose version claim',()=>{assert.equal(prepareWebEvidence(b,{choices:[{message:{content:'getAll returns all values. [source]('+u+')'}}]}),null);});
+test('actual unsupported prose version claim is still checked',()=>{assert.ok(prepareWebEvidence(b,{choices:[{message:{content:'Version 99.9.9 is current. [source]('+u+')'}}]}));});

@@ -1,0 +1,29 @@
+/* Short visual feedback; no delayed requests, scroll easing or token-by-token remounts. */
+:root { --sf-motion-fast: 140ms; --sf-motion-enter: 220ms; --sf-motion-ease: cubic-bezier(.22,1,.36,1); }
+@keyframes sf-content-in { from { opacity: .25; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+@keyframes sf-context-in { from { opacity: .5; } to { opacity: 1; } }
+@keyframes sf-activity { 0%,70%,100% { opacity: .35; transform: scale(.8); } 35% { opacity: 1; transform: scale(1); } }
+.reader-shell :is(button,summary) { -webkit-tap-highlight-color: transparent; }
+.reader-shell button { transition: background-color var(--sf-motion-fast), color var(--sf-motion-fast), border-color var(--sf-motion-fast), box-shadow var(--sf-motion-fast); }
+.reader-shell :is(.primary,.icon-button,.guard-navigation button,.stance-legend button) { transition: background-color var(--sf-motion-fast), color var(--sf-motion-fast), box-shadow var(--sf-motion-fast), transform var(--sf-motion-fast) var(--sf-motion-ease); }
+.reader-shell :is(.primary,.icon-button,.guard-navigation button,.stance-legend button):active:not(:disabled) { transform: scale(.97); }
+.welcome .primary svg { transition: transform 180ms var(--sf-motion-ease); }
+.welcome .primary:hover:not(:disabled) svg { transform: translateX(3px); }
+:is(.welcome-copy,.continuous-results,.research-result,.settings-body) { animation: sf-content-in var(--sf-motion-enter) var(--sf-motion-ease); }
+.document-heading { animation: sf-overview-in 300ms var(--sf-motion-ease); }
+@keyframes sf-overview-in { from { opacity: .55; transform: translateY(-7px); } }
+.guard-position > i { transition: transform 300ms var(--sf-motion-ease); }
+.research-popup:popover-open { animation: sf-content-in 180ms var(--sf-motion-ease); }
+.reader-shell details[open] > :not(summary) { animation: sf-context-in 160ms ease-out; }
+.reader-shell :is(.judgment-underline,.research-label) { transition: text-decoration-color 180ms ease-out, color 180ms ease-out; }
+.stance-gauge button { transition: flex-grow 220ms var(--sf-motion-ease), background-color 160ms, opacity 160ms; }
+.analysis-live-status { animation: sf-context-in 180ms ease-out; justify-content: flex-start; }
+.analysis-live-status > [role=status] { flex: 1; min-width: 0; }
+.analysis-live-status > .stop-analysis { flex: 0 0 auto; }
+.analysis-activity { display: inline-flex; align-items: center; gap: 3px; flex: 0 0 auto; color: var(--color-accent,#3568e8); }
+.analysis-activity i { display: block; width: 4px; height: 4px; border-radius: 50%; background: currentColor; animation: sf-activity 1.2s ease-in-out infinite; }
+.analysis-activity i:nth-child(2) { animation-delay: 120ms; }
+.analysis-activity i:nth-child(3) { animation-delay: 240ms; }
+@media(prefers-reduced-motion:reduce) {
+  .reader-shell *, .reader-shell *::before, .reader-shell *::after, .research-popup, .research-popup * { animation: none !important; transition: none !important; }
+}

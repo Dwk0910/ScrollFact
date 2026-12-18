@@ -1,0 +1,23 @@
+[
+  {
+    "id":"CG-BENEFIT-POSITIVE",
+    "source":{"$title":"시설 전환에 8조 청구서","p1":"연구소는 모든 공장이 올해 안에 전환할 경우 최대 8조 원이 들 것으로 추산했다.","p2":"국내 공장만의 비용은 아직 집계되지 않았다."},
+    "bad":"Anchor p1, then explain that p1 is an estimate. Or describe 8 trillion as a confirmed domestic loss.",
+    "why":"p1 already states the condition and upper bound. The title is where those qualifications are absent. Domestic-only costs are a different scope.",
+    "good":{"cards":[{"kind":"statistic","heading":"전환을 서두르는 경우의 최대 추산치예요","explanation":"제목의 8조 원은 모든 공장이 올해 안에 전환할 때의 최대 비용 추산치예요. 이미 발생한 피해액이나 국내 공장만의 비용을 뜻하지 않아요.","anchor":{"sourceId":"$title","quote":"시설 전환에 8조 청구서"},"related":[{"sourceId":"p1","quote":"연구소는 모든 공장이 올해 안에 전환할 경우 최대 8조 원이 들 것으로 추산했다."},{"sourceId":"p2","quote":"국내 공장만의 비용은 아직 집계되지 않았다."}]}],"reviewedSourceIds":["$title","p1","p2"]}
+  },
+  {
+    "id":"CG-BENEFIT-NO-LINK",
+    "source":{"p1":"올해 버스 이용권은 5천 원이다.","p2":"박물관 입장료도 5천 원이다.","p3":"나는 버스를 타고 공원을 산책하는 것이 더 좋다."},
+    "bad":"Explain that the bus pass does not include museum admission, or correct the personal preference.",
+    "why":"Neither passage suggests a joint ticket. Equal amounts and different preferences create no missing context. The invented misconception adds unnecessary information.",
+    "good":{"cards":[],"reviewedSourceIds":["p1","p2","p3"]}
+  },
+  {
+    "id":"CG-BENEFIT-SAME-CONDITION",
+    "source":{"p1":"연락처에 내 번호를 저장한 사람에게는 번호가 계속 보입니다.","p2":"연락처에 내 번호를 저장하지 않은 사람에게는 번호가 숨겨집니다."},
+    "bad":"Claim p2 says the number can be hidden even from people who saved it; link p1 to p2 as a new restriction.",
+    "why":"These are compatible sides of the same explicitly stated condition. 'Not saved' must never become 'saved'. No added setting or exception is stated. Do not create a card.",
+    "good":{"cards":[],"reviewedSourceIds":["p1","p2"]}
+  }
+]

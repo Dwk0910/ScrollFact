@@ -1,0 +1,463 @@
+{
+  "evaluationId": "B852",
+  "scope": "최종 저장 요청의 JSON 데이터와 교육 사례 필드 대조. 원시 추론/서명은 읽거나 출력하지 않음.",
+  "catalogPath": "backend/ScrollFact/src/main/resources/prompts/failure-lessons.ko.json",
+  "catalogSha256": "96768b6efb142a02be6609f124cbb1d858db9463a19ace7ade005bfa8b928b35",
+  "requests": [
+    {
+      "label": "energystar-inventory-context-inventory",
+      "path": "tmp/context-guard-b852/energystar-inventory-context-inventory-request.json",
+      "sha256": "51736c67696c37c4acff85ebac2a82c37fd8ee24cc8ee2f3bcb40d509f9761d1",
+      "fullFortyPassagesAndTitleExact": true,
+      "headingPathsExact": true,
+      "documentExact": true,
+      "contextExact": true,
+      "failureLessonCount": 103,
+      "failureLessonContentMatchesCatalog": true,
+      "failureLessonIds": [
+        "B468-N01",
+        "B468-N02",
+        "B468-N03",
+        "B468-N04",
+        "B468-N05",
+        "B468-N06",
+        "B468-O01",
+        "B468-O02",
+        "B468-O03",
+        "B468-C01",
+        "B468-C02",
+        "B468-C03",
+        "B484-N07",
+        "B484-N08",
+        "B484-N09",
+        "B484-N10",
+        "B484-O04",
+        "B484-O05",
+        "B484-C04",
+        "B484-C05",
+        "B621-CE01",
+        "B621-CE02",
+        "B621-CE03",
+        "B473-1",
+        "B473-2",
+        "B473-3",
+        "B473-4",
+        "B490-N11",
+        "B592-CR01",
+        "B592-CR02",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48",
+        "F49",
+        "F50",
+        "F51",
+        "F52",
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "B470-E01-1",
+        "B470-E01-2",
+        "B470-E01-3",
+        "B470-E02-1",
+        "B470-E02-2",
+        "B470-E02-3",
+        "B642-WHETHER",
+        "B642-ACTOR",
+        "B645-OPERATOR",
+        "B676-C01",
+        "B772-OPPOSING",
+        "B772-REQUEST",
+        "B772-PURPOSE",
+        "B772-TWO-REQUIREMENTS",
+        "B772-RULE-CAUSE",
+        "B773-BELIEF",
+        "B773-UNANSWERED",
+        "B773-DESCRIPTION",
+        "B774-CONDITIONAL-RESULT",
+        "B774-EXPLICIT-REASON",
+        "B775-MULTI-OMISSION",
+        "B695-PURPOSE-LIMIT",
+        "B697-WRONG-EXCEPTION",
+        "B707-NO-GUARANTEE",
+        "B709-TIME-ORIGIN",
+        "B710-EQUALITY",
+        "B710-REQUEST",
+        "B713-CROSS-PRODUCT",
+        "B716-TIME-SCOPE",
+        "B748-ACTION",
+        "B750-SAME-WORD",
+        "B757-ANIMAL",
+        "B761-OPPOSITE-INTERVENTION",
+        "B767-REPAIR",
+        "B769-ANCHOR",
+        "B775-COVERAGE",
+        "B777-LOCAL-NOT-GLOBAL",
+        "B779-SELF-LINK",
+        "B780-WRONG-REFERENCE",
+        "B777-MAY-MUST",
+        "B780-PERMISSION",
+        "B777-REPEATED-INSPECTION",
+        "B723-PREDICATE-NOT-CHECK",
+        "B817-RESTORE-ACTOR",
+        "B847-GRAPH-BEYOND-NEAREST",
+        "B847-INVENTORY-EXPLICIT-UNCERTAINTY"
+      ],
+      "systemInstructionSha256": "4f428064918d18413ac506c27f29319d856ff7399ff6ef97b3b21e66f99e5fa9",
+      "systemCharacters": 60341,
+      "criteriaIdsAbsentFromRequest": true,
+      "thinkingConfig": null,
+      "maxOutputTokens": 16000,
+      "inspectionIdsExactAll41": true
+    },
+    {
+      "label": "energystar-graph-stream",
+      "path": "tmp/context-guard-b852/energystar-graph-stream-request.json",
+      "sha256": "70b4eda1b9d517331439dc523cf08ac06f4fb00197051ec291d0bc1fe4b6c65a",
+      "fullFortyPassagesAndTitleExact": true,
+      "headingPathsExact": true,
+      "documentExact": true,
+      "contextExact": true,
+      "failureLessonCount": 103,
+      "failureLessonContentMatchesCatalog": true,
+      "failureLessonIds": [
+        "B468-N01",
+        "B468-N02",
+        "B468-N03",
+        "B468-N04",
+        "B468-N05",
+        "B468-N06",
+        "B468-O01",
+        "B468-O02",
+        "B468-O03",
+        "B468-C01",
+        "B468-C02",
+        "B468-C03",
+        "B484-N07",
+        "B484-N08",
+        "B484-N09",
+        "B484-N10",
+        "B484-O04",
+        "B484-O05",
+        "B484-C04",
+        "B484-C05",
+        "B621-CE01",
+        "B621-CE02",
+        "B621-CE03",
+        "B473-1",
+        "B473-2",
+        "B473-3",
+        "B473-4",
+        "B490-N11",
+        "B592-CR01",
+        "B592-CR02",
+        "F31",
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36",
+        "F37",
+        "F38",
+        "F39",
+        "F40",
+        "F41",
+        "F42",
+        "F43",
+        "F44",
+        "F45",
+        "F46",
+        "F47",
+        "F48",
+        "F49",
+        "F50",
+        "F51",
+        "F52",
+        "F53",
+        "F54",
+        "F55",
+        "F56",
+        "F57",
+        "B470-E01-1",
+        "B470-E01-2",
+        "B470-E01-3",
+        "B470-E02-1",
+        "B470-E02-2",
+        "B470-E02-3",
+        "B642-WHETHER",
+        "B642-ACTOR",
+        "B645-OPERATOR",
+        "B676-C01",
+        "B772-OPPOSING",
+        "B772-REQUEST",
+        "B772-PURPOSE",
+        "B772-TWO-REQUIREMENTS",
+        "B772-RULE-CAUSE",
+        "B773-BELIEF",
+        "B773-UNANSWERED",
+        "B773-DESCRIPTION",
+        "B774-CONDITIONAL-RESULT",
+        "B774-EXPLICIT-REASON",
+        "B775-MULTI-OMISSION",
+        "B695-PURPOSE-LIMIT",
+        "B697-WRONG-EXCEPTION",
+        "B707-NO-GUARANTEE",
+        "B709-TIME-ORIGIN",
+        "B710-EQUALITY",
+        "B710-REQUEST",
+        "B713-CROSS-PRODUCT",
+        "B716-TIME-SCOPE",
+        "B748-ACTION",
+        "B750-SAME-WORD",
+        "B757-ANIMAL",
+        "B761-OPPOSITE-INTERVENTION",
+        "B767-REPAIR",
+        "B769-ANCHOR",
+        "B775-COVERAGE",
+        "B777-LOCAL-NOT-GLOBAL",
+        "B779-SELF-LINK",
+        "B780-WRONG-REFERENCE",
+        "B777-MAY-MUST",
+        "B780-PERMISSION",
+        "B777-REPEATED-INSPECTION",
+        "B723-PREDICATE-NOT-CHECK",
+        "B817-RESTORE-ACTOR",
+        "B847-GRAPH-BEYOND-NEAREST",
+        "B847-INVENTORY-EXPLICIT-UNCERTAINTY"
+      ],
+      "systemInstructionSha256": "ba99f320298117643fe05a93e70ab9fbf07c088d9d683efaea632e50efce61b8",
+      "systemCharacters": 60843,
+      "criteriaIdsAbsentFromRequest": true,
+      "thinkingConfig": {
+        "thinkingLevel": "HIGH"
+      },
+      "maxOutputTokens": 16000,
+      "allElevenCandidatesExact": true,
+      "candidateReasonOmittedByExistingContract": true,
+      "selectedAllElevenCandidates": true,
+      "quotePartsReconstruction": [
+        {
+          "sourceId": "$title",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-1",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-2",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-3",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-4",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-5",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-6",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-7",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-8",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-9",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-10",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-11",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-12",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-13",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-14",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-15",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-16",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-17",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-18",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-19",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-20",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-21",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-22",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-23",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-24",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-25",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-26",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-27",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-28",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-29",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-30",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-31",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-32",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-33",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-34",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-35",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-36",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-37",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-38",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-39",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        },
+        {
+          "sourceId": "section-40",
+          "exactReconstruction": true,
+          "join": "concatenation"
+        }
+      ]
+    }
+  ]
+}

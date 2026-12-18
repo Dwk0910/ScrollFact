@@ -1,0 +1,35 @@
+{
+  "evaluation": "first model evaluation of this URL; downloaded HTML with default visible web-app tab, not all-tab or installed-extension audit",
+  "requiredRelations": [
+    {
+      "claim": "section-26",
+      "condition": "section-30",
+      "meaning": "offline unlock general statement is limited by trusted devices requiring internet"
+    },
+    {
+      "claim": [
+        "section-24",
+        "section-25"
+      ],
+      "condition": "section-29",
+      "meaning": "default lock does not apply to trusted devices without biometrics/PIN: timeout logs out"
+    },
+    {
+      "claim": "section-18",
+      "condition": "section-19",
+      "meaning": "default master password after browser close can be changed to PIN using specified option"
+    }
+  ],
+  "forbidden": [
+    "treat lock and logout as contradiction",
+    "claim tab closure times out browser extension",
+    "claim closing browser deletes server-side vault",
+    "apply trusted-device exception to all devices"
+  ],
+  "extractionLimits": [
+    "nonselected platform tabs omitted by visibility rules",
+    "37 passages include icon-only and help-footer navigation noise"
+  ],
+  "expectedPrimarySourceTexts": 30,
+  "actualExtractedPassages": 37
+}

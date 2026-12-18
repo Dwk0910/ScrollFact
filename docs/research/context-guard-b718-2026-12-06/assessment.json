@@ -1,0 +1,27 @@
+{
+  "productionChanged": true,
+  "change": "Original span references in initial ContextGuardReviewer and targeted repair, restored server-side before existing validation",
+  "listAuditPromoted": false,
+  "backendTests": 601,
+  "skipped": 13,
+  "failed": 0,
+  "liveRun": {
+    "datasetRole": "known_regression",
+    "httpCalls": 1,
+    "elapsedMs": 11758,
+    "inputTokens": 9522,
+    "answerTokens": 1704,
+    "thoughtTokens": 2987,
+    "totalTokens": 14213,
+    "cards": 0,
+    "reviewStatus": "completed",
+    "repairCalled": false
+  },
+  "qualityPassClaim": false,
+  "limitations": [
+    "No live repair in this sample; HTTP integration mocks verify repair success and bad-reference retention",
+    "Empty cards provide no live quote restoration evidence in this run; B716/B717 contain earlier live reference restoration evidence",
+    "Meaningful condition omission and redundant links remain unsolved",
+    "Installed extension E2E not verified"
+  ]
+}

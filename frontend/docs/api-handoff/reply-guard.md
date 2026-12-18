@@ -4,19 +4,19 @@
 
 ## 연결과 수명
 
-Groq 전용이다. 서버 시작 시 `GROQ_API_KEY`가 필요하며 모델 설정은 `scrollfact.reply-guard.model`(현재 기본 `openai/gpt-oss-120b`)이다. 키를 채팅/URL/프론트 저장소에 넣지 않는다. 현재 `/configuration`에서 저장하는 Gemini/OpenAI 키와 별개이며, **프로필 설정 UI만으로 Groq 키를 저장하는 API는 없다.** 이 기본 모델명이 모든 계정에서 사용 가능하다고 보장하지 않는다.
+ReplyGuard는 본문 분석과 별도로 제공자를 선택한다. `SCROLLFACT_REPLY_GUARD_PROVIDER=groq|nvidia`(기본 groq), `SCROLLFACT_REPLY_GUARD_MODEL`로 모델을 지정한다. Groq는 `GROQ_API_KEY`, NVIDIA는 `NVIDIA_API_KEY`를 사용한다. 현재 로컬 운영 ReplyGuard는 NVIDIA `nvidia/nemotron-3.5-super-vl-120b-a12b`이며 thinking을 끈다. 본문 분석은 기존 프로필의 Groq 설정을 유지한다. 임의 제공자로 자동 전환하지 않는다.
 
-동시 검토는 서버당 최대2개. 외부 호출 timeout12초, connect timeout3초. 서버 내부 자동 재시도 없음. 12초는 네트워크/직렬화 시간을 포함한 화면 완료시간 SLA가 아니다. 키 없음은503, 용량 초과는429다. 별도 ReplyGuard 설정 상태 조회 endpoint는 없다. 주 분석의 `/status.configured=true`가 ReplyGuard 사용 가능을 뜻하지 않는다.
+동시 검토는 서버당 최대2개. connect timeout3초, 개별 요청12초. 429/502/503/504는 Retry-After를 반영해 최대3회·전체38초 내에서 재시도한다. 12초는 사용자 화면의 완료시간 보장이 아니다. 키 없음은503, 용량 초과는429다. 주 분석 `/status.configured=true`는 ReplyGuard 설정 확인이 아니다.
 
-기존 저장 키 파일을 읽어 실행할 때는 저장소 루트에서 다음을 사용한다. 이미 실행 중인 서버와 중복 실행하지 않는다.
+현재 macOS에서 저장한 NVIDIA 키체인을 읽어 시작하려면:
 
 ```sh
-python3 scripts/run-backend-with-groq.py
-# 빌드된 JAR 실행 시에도 같은 키 로딩 절차 사용
-python3 scripts/run-backend-with-groq.py --jar /absolute/path/to/backend.jar
+python3 scripts/run-backend-with-groq.py --reply-provider nvidia
+# 빌드된 JAR도 같은 DB 작업 디렉터리와 키 로딩 사용
+python3 scripts/run-backend-with-groq.py --reply-provider nvidia --jar /absolute/path/to/backend.jar
 ```
 
-Windows는 `python`을 사용한다. `--java`로 Java 실행 파일 경로를 지정할 수 있다. 이 실행기는 기존 무시된 `.env.groq` 또는 `GROQ_API_KEY`를 읽으며 새 키 저장 기능은 아니다. JAR 실행도 기존 `backend/ScrollFact` 작업 디렉터리를 사용해 DB 위치를 유지한다. `java -jar`만 실행하면 `.env.groq`가 자동으로 읽히지 않는다.
+메인 Groq 키는 무시된 `.env.groq` 또는 `GROQ_API_KEY`에서 읽는다. NVIDIA 키는 `NVIDIA_API_KEY`를 우선 사용하고, macOS에서는 저장된 OS Keychain을 읽는다. Windows는 `python`과 `NVIDIA_API_KEY`를 사용한다. 키를 채팅/URL/명령행 인자/프론트 저장소에 넣지 않는다. 단순 `java -jar`나 `bootRun`은 키체인과 `.env.groq`를 자동 로드하지 않는다. 기존 서버와 중복 실행하지 않는다.
 
 ## 요청
 
@@ -53,7 +53,7 @@ Windows는 `python`을 사용한다. `--java`로 Java 실행 파일 경로를 �
 
 ## 응답
 
-제안 없음: `{"needed":false}`. 모델 지침상 다른 문자열은 비워 두게 하지만 현재 서버는 false일 때 나머지 필드를 엄격하게 검사하지 않는다. 프론트는 **needed=false이면 다른 필드를 전부 무시**한다. 제안이 없다는 것은 초안이 사실로 검증됐다는 뜻이 아니다.
+제안 없음: `{"needed":false,"reason":"수정이 필요 없는 구체적 이유","provider":"NVIDIA"}`. 프론트는 reason을 체크 설명에 표시한다. 실제 AI 결과의 provider는 `Groq` 또는 `NVIDIA`이며 서버 배제 규칙 결과는 provider 대신 basis를 사용한다. 제안이 없다는 것은 초안이 사실로 검증됐다는 뜻이 아니다.
 
 제안 있음(합성 예시):
 
@@ -71,7 +71,7 @@ Windows는 `python`을 사용한다. `--java`로 Java 실행 파일 경로를 �
 
 `draftQuote`와`quote`는 각각 초안과 해당 원문의 연속 인용, 최대140. reason최대75, text최대4000이며 text는 제안하는 **답글 전문**이다. issue는 범위 확대/조건 누락/의도 추측/발언 오해/사실과 의견 혼동/확실성 과장/서로 다른 쟁점 중 하나다. 이 분류는 오류 가능성 안내이며 상대의 악의/거짓을 확정하는 판정이 아니다.
 
-서버는 출처 존재·정확 인용·형식을 검사하지만 수정 답글의 의미 보존까지 보장하지 않는다. 원문과 초안은 현재 구현에서 DB 저장/본문 로그 기록 대상이 아니지만, **검토 요청 내용은 Groq에 전송된다.** 서버 로그에는 모델/시간/토큰 등 메타데이터가 기록된다.
+서버는 출처 존재·정확 인용·형식을 검사하지만 수정 답글의 의미 보존까지 보장하지 않는다. 원문과 초안은 현재 구현에서 DB 저장/본문 로그 기록 대상이 아니지만, **검토 요청 내용은 설정된 Groq 또는 NVIDIA에 전송된다.** 서버 로그에는 모델/시간/토큰 등 메타데이터가 기록된다.
 
 ## 프론트 동작
 
@@ -84,7 +84,7 @@ Windows는 `python`을 사용한다. `--java`로 Java 실행 파일 경로를 �
 | HTTP/code | 처리 |
 |---|---|
 | 400 reply_guard_invalid_input | 입력 길이/출처/스타일 확인 |
-| 503 reply_guard_not_configured | Groq 서버 설정 필요, 본문 설정과 구별 |
+| 503 reply_guard_not_configured | ReplyGuard 제공자·키 설정 필요, 본문 설정과 구별 |
 | 429 reply_guard_busy | Retry-After 이후 사용자가 다시 시도 |
 | 429 reply_guard_provider_http_429 | 제공자 사용량 제한, 초안 유지 |
 | 502 reply_guard_provider_http_{status} | 제공자 거절; 원래 오류 코드 보존 |
@@ -124,4 +124,10 @@ ReplyGuard는 전달받은 원문과 초안의 차이를 다룹니다. 기사 �
 - `입력 중`, `원문과 대조 중`, `수정 제안 없음`, `검토 실패`를 구분한다. 체크 표시는 검토 후 수정 제안이 없다는 뜻이며 사실 인증이 아니다. 실패는 아이콘을 눌러 재시도하고 자동 반복 호출하지 않는다.
 - 제안하려면 초안의 문제 구절과 실제 원문 인용, 그 사이의 범위·조건·발언자·확실성 차이가 있어야 한다. 반말, 비판, 찬반 차이 자체는 교정 사유가 아니다. 새로운 동의·양보·효과·의도를 덧붙이지 않는다.
 - “나는 실명 공개 의무에도 찬성이야”처럼 한 문장으로 직접 자기 찬반만 밝힌 경우는 좁은 서버 배제 규칙으로 `needed:false, basis:"explicit_personal_position"`을 반환하며 외부 AI를 호출하지 않는다. 인용·원문 귀속·인과 설명·복수 문장이 섞이면 이 규칙으로 건너뛰지 않는다. basis는 추가 선택 필드다.
-- 실제 수정이 필요할 때 제안 전문(text)과 설명(reason)은 존댓말로 작성한다. quote/draftQuote는 원문 그대로 유지한다. 존댓말 변환을 핑계로 수정 불필요한 의견에 개입하지 않는다.
+- 설명(reason)은 존댓말이며 제안 전문(text)은 사용자의 반말·존댓말·비판 강도를 유지한다. quote/draftQuote는 원문 그대로 유지한다. 존댓말 변환을 핑계로 수정 불필요한 의견에 개입하지 않는다.
+
+### 2026-12-07 복구 동작
+
+429/502/503/504는 서버에서 Retry-After에 맞춰 최대3회, 전체38초 안에서 재시도한다. 확장 프록시42초/위젯45초 기한을 사용한다. 성공 결과만 동일 입력·근거·style·previous 기준2분간 메모리에 보관한다. reason은240자, quote/draftQuote는400자까지 허용하며 원문의 정확 인용은 계속 검증한다. needed=false의 optional basis는 제안하지 않은 사유일 수 있으며 전체 사실 확인을 뜻하지 않는다. counterfactual_reading_withheld는 반어를 문자 그대로의 주장으로 정정하려는 잘못된 제안을 보류했다는 의미다.
+
+댓글창 발견은 활성화가 아니다. 실제 포커스 때 원형 배지를 보이고, 포커스가 페이지로 나가면 숨긴다. 긴 상태 문구로 원형 배지를 확장하지 않는다.

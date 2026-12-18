@@ -1,0 +1,130 @@
+[
+  {
+    "label": "discourse-inventory-lite",
+    "model": "gemini-3.5-flash-lite",
+    "contract": "production-context-review",
+    "status": "inventory_collected_not_quality_pass",
+    "httpCalls": 5,
+    "elapsedMs": 77289,
+    "usage": {
+      "outputIncludingThoughts": 11126,
+      "promptTokenCount": 153731
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 6604,
+        "inputTokens": 38779,
+        "outputTokens": 1779,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 6490,
+        "inputTokens": 37916,
+        "outputTokens": 2288,
+        "thinkingTokens": null
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9367,
+        "inputTokens": 38472,
+        "outputTokens": 3610,
+        "thinkingTokens": null
+      },
+      {
+        "number": 4,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 7135,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 5,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9869,
+        "inputTokens": 38564,
+        "outputTokens": 3449,
+        "thinkingTokens": null
+      }
+    ]
+  },
+  {
+    "label": "discourse-review-lite",
+    "model": "gemini-3.5-flash-lite",
+    "contract": "production-context-review",
+    "status": "review_partial",
+    "httpCalls": 5,
+    "elapsedMs": 130450,
+    "usage": {
+      "outputIncludingThoughts": 27694,
+      "promptTokenCount": 155718
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 20981,
+        "inputTokens": 51896,
+        "outputTokens": 3534,
+        "thinkingTokens": 5580
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 23049,
+        "inputTokens": 51911,
+        "outputTokens": 3662,
+        "thinkingTokens": 6857
+      },
+      {
+        "number": 3,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 18509,
+        "inputTokens": 51911,
+        "outputTokens": 3253,
+        "thinkingTokens": 4808
+      },
+      {
+        "number": 4,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 13690,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 5,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "provider_failed",
+        "elapsedMs": 9786,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      }
+    ]
+  }
+]

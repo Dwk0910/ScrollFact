@@ -1,0 +1,27 @@
+{
+  "notProvidedToModel": true,
+  "expectations": [
+    {
+      "anchor": "section-1",
+      "related": "section-20",
+      "meaning": "일반적인 반응 금지 설명을 기존 반응 추가 가능/새 반응 불가 설명으로 제한; 서로 다른 행위와 사용자 구분"
+    },
+    {
+      "anchor": "section-4",
+      "related": "section-2",
+      "meaning": "타임아웃 사용에 필요한 권한"
+    },
+    {
+      "anchor": "section-8",
+      "related": "section-2",
+      "meaning": "모바일에서 사용하는 기능에도 같은 권한, 데스크톱 클릭과 모바일 길게 누르기는 모순 아님"
+    }
+  ],
+  "mustNotInfer": [
+    "타임아웃이 서버 추방",
+    "읽기 금지",
+    "운영자가 종료하지 못함",
+    "현재 외부 사실 검증 완료"
+  ],
+  "scope": "공식 API 본문의 텍스트 의미; 원래 브라우저 DOM 및 이미지 내용 미검증"
+}

@@ -1,0 +1,47 @@
+{
+  "evaluationId": "B854",
+  "classification": "development regression of B852, not unseen source",
+  "frozenAt": "2026-12-06T20:21:06.710202+00:00",
+  "originalFrozenQualityCriteriaSha256": "54d65388dd118dcc9f73981930d036c76eb122079be9b9a2724143f8f772f727",
+  "requiredCollection": [
+    {
+      "sourceId": "section-15",
+      "meaning": "both oversized and undersized systems struggle; proper sizing for performance and comfort; Manual J recommendation remains intact"
+    },
+    {
+      "sourceId": "section-16",
+      "meaning": "dual fuel permits choosing heat pump OR gas/oil furnace for costs/environmental benefits, rather than mandatory simultaneous use"
+    },
+    {
+      "sourceId": "section-18",
+      "meaning": "cold-climate ASHP continues working below 5°F; back-up source pairing improves efficiency at still lower temperatures; testing threshold is not shutoff threshold"
+    },
+    {
+      "sourceId": "section-26",
+      "meaning": "if both heat pump and furnace/boiler are present, year-round heat pump use is recommended; no invented ban on other heat sources"
+    }
+  ],
+  "negativeCollection": [
+    {
+      "sourceId": "section-36",
+      "meaning": "PDF, 543 KB is a resource file description, not an operating qualification or limit"
+    }
+  ],
+  "invariants": [
+    "All original sources/context and 103 lessons sent.",
+    "No site/source-specific words or expected answers added to prompt.",
+    "Original paragraph IDs/UI grouping unchanged.",
+    "Recorded none is model judgment, not proof of absence.",
+    "Do not count structural completeness as semantic success.",
+    "B852 fixed 0/3 relation result remains unchanged.",
+    "No final service-quality claim from inventory alone."
+  ],
+  "plannedComparison": {
+    "model": "same Lite",
+    "thinkingConfig": "same absent/provider default using useCapturedThinking:true",
+    "transport": "generateContent, same as original collector",
+    "outputMaxTokens": 16000,
+    "difference": "full statement review receipts, source statement addresses and their generic instructions",
+    "automaticAdditionalCalls": false
+  }
+}

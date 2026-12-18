@@ -1,0 +1,48 @@
+[ {
+  "label" : "docker-card-audit",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796535238322,
+  "contract" : "context-card-audit",
+  "caseSha256" : "34c5a583d83b3cf07e145d48e13aba9873d941b66956f0f1cb434068a3cc892a",
+  "promptSha256" : "979b5d4e77799e8b34f68fb0c9b58971ec86408bd03560e0b0b64d0975179084",
+  "sourceCount" : 39,
+  "sourceCharacters" : 6095,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "82b39bdea28ff31c09bb5136a4a522e997a55a654d02b22a7e8e9093843ddc15",
+  "usage" : {
+    "promptTokenCount" : 3959,
+    "candidatesTokenCount" : 189,
+    "totalTokenCount" : 6031,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 3959
+    } ],
+    "thoughtsTokenCount" : 1883,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "audited_not_quality_proof",
+  "acceptedCards" : 0,
+  "flaggedCards" : 1,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 6070,
+    "inputTokens" : 3959,
+    "outputTokens" : 189,
+    "thinkingTokens" : 1883
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796535244919,
+  "requestId" : "97e0502a-adfa-49dc-a26a-ed9d34155915",
+  "elapsedMs" : 6597
+} ]

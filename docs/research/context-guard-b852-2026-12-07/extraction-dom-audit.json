@@ -1,0 +1,1347 @@
+{
+  "evaluationId": "B852",
+  "auditMethod": "저장 HTML을 Python 표준 HTMLParser로 독립 읽고 전체 production selector의 직접 자식/nth-of-type 경로와 원문 텍스트를 대조. ScrollFact 파서 호출 없음. 기존 독립 Jsoup 읽기의 27p와도 전수 일치.",
+  "paragraphMap": [
+    {
+      "independentId": "main-p01",
+      "sourceId": "section-2",
+      "textEqual": true,
+      "text": "Keeping your home at a comfortable temperature can be expensive. A typical household’s energy bill is around $1,900 annually, and almost half of that goes to heating and cooling! To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. (For homes without ductwork, see www.energystar.gov/minisplit.)",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > p:nth-child(3)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(1)"
+    },
+    {
+      "independentId": "main-p02",
+      "sourceId": "section-3",
+      "textEqual": true,
+      "text": "ASHPs that earn the ENERGY STAR label are independently certified to save energy and money. Electric ASHPs use the difference between outdoor air temperatures and indoor air temperatures to cool and heat your home, delivering up to three times more heat energy to a home than the electrical energy it consumes. ASHPs are also a smart investment year-round, as heat pumps serve double duty by also providing cooling in the summer months.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > p:nth-child(4)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(2)"
+    },
+    {
+      "independentId": "main-p03",
+      "sourceId": "section-4",
+      "textEqual": true,
+      "text": "ENERGY STAR products are certified to save energy.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(1) > div.c-button-box__content > p.c-button-box__text",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p"
+    },
+    {
+      "independentId": "main-p04",
+      "sourceId": "section-6",
+      "textEqual": true,
+      "text": "Our partners sponsor rebates on certified products.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-search-box--cloudgray-black-black.c-search-box.c-rebate-finder > p",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p"
+    },
+    {
+      "independentId": "main-p05",
+      "sourceId": "section-7",
+      "textEqual": true,
+      "text": "See the year's best for energy efficiency and innovation.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(3) > div.c-button-box__content > p.c-button-box__text",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p"
+    },
+    {
+      "independentId": "main-p06",
+      "sourceId": "section-9",
+      "textEqual": true,
+      "text": "Start saving with heating & cooling.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(4) > div.c-button-box__content > p.c-button-box__text",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > p"
+    },
+    {
+      "independentId": "main-p07",
+      "sourceId": "section-11",
+      "textEqual": true,
+      "text": "An ENERGY STAR certified ASHP provides highly efficient heating and cooling by extracting heat from outside into your home in winter and pulling the heat out of your home in the summer. For some, it may be helpful to think of a ducted ASHP as a central air conditioner that also works in reverse to provide whole-house space heating in winter. The illustration demonstrates how ASHP works in both cold and warm seasons, doing double duty to keep your home comfortable no matter the temperature outside.",
+      "independentSelector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)"
+    },
+    {
+      "independentId": "main-p08",
+      "sourceId": "section-12",
+      "textEqual": true,
+      "text": "Ducted vs. Mini Split Systems",
+      "independentSelector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(3)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(2)"
+    },
+    {
+      "independentId": "main-p09",
+      "sourceId": "section-13",
+      "textEqual": true,
+      "text": "Ducted ASHP systems can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. A central ASHP can use pre-existing ductwork in your home to deliver heating and cooling, making installation even easier. In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+      "independentSelector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(3)"
+    },
+    {
+      "independentId": "main-p10",
+      "sourceId": "section-14",
+      "textEqual": true,
+      "text": "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house. Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit. To learn more about Mini Split Heat Pumps, visit www.energystar.gov/minisplit.",
+      "independentSelector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(5)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(4)"
+    },
+    {
+      "independentId": "main-p11",
+      "sourceId": "section-15",
+      "textEqual": true,
+      "text": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(1)"
+    },
+    {
+      "independentId": "main-p12",
+      "sourceId": "section-16",
+      "textEqual": true,
+      "text": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(2)"
+    },
+    {
+      "independentId": "main-p13",
+      "sourceId": "section-17",
+      "textEqual": true,
+      "text": "Many new ENERGY STAR certified ASHPs excel at providing space heating even in the coldest of climates, as they use advanced compressors and refrigerants that allow for improved low temperature performance. If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home. When you ask your contractor for an ENERGY STAR certified cold climate ASHP, you can be confident that your new AHSP system will deliver the heating performance and efficiency benefits you expect on even the coldest winter days. A good contractor will work with you to determine the size and potential integration with a back-up heating system that will work best for your home.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(7)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(3)"
+    },
+    {
+      "independentId": "main-p14",
+      "sourceId": "section-18",
+      "textEqual": true,
+      "text": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(8)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(4)"
+    },
+    {
+      "independentId": "main-p15",
+      "sourceId": "section-19",
+      "textEqual": true,
+      "text": "Many utilities offer incentives for installing ENERGY STAR certified ASHPs. Check with your local utility for more details or go to: www.energystar.gov/rebatefinder.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(10)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(5)"
+    },
+    {
+      "independentId": "main-p16",
+      "sourceId": "section-20",
+      "textEqual": true,
+      "text": "If you've decided that you need to purchase a new air-source heat pump, learn how to hire a contractor. Remember, even though these products can be more expensive to purchase up front, the cost difference will be paid back over time through lower energy bills. Consider regular maintenance of your heating and cooling system to prevent future problems and unwanted costs. ASHPs are one of six high-impact improvements to your home that work together to deliver significant energy and cost savings. Learn more about additional improvements with the ENERGY STAR Home Upgrade.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(12)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(6)"
+    },
+    {
+      "independentId": "main-p17",
+      "sourceId": "section-21",
+      "textEqual": true,
+      "text": "Be sure to look for the ENERGY STAR when shopping for an air-source heat pump. Use the ENERGY STAR Product Finder to help you identify high efficiency equipment that meets the latest ENERGY STAR certification criteria and then work with a professional installer to find the model that is right for you. ENERGY STAR offers tips on how to hire a contractor.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(14)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(7)"
+    },
+    {
+      "independentId": "main-p18",
+      "sourceId": "section-22",
+      "textEqual": true,
+      "text": "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(15)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(8)"
+    },
+    {
+      "independentId": "main-p19",
+      "sourceId": "section-23",
+      "textEqual": true,
+      "text": "Current Requirements effective date: January 1, 2023",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(16)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(9)"
+    },
+    {
+      "independentId": "main-p20",
+      "sourceId": "section-24",
+      "textEqual": true,
+      "text": "Air-Source Heat Pumps and Central Air Conditioners Key Product Criteria: ENERGY STAR",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(17)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(10)"
+    },
+    {
+      "independentId": "main-p21",
+      "sourceId": "section-25",
+      "textEqual": true,
+      "text": "Learn How a Product Earns the Label",
+      "independentSelector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(18)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(11)"
+    },
+    {
+      "independentId": "main-p22",
+      "sourceId": "section-26",
+      "textEqual": true,
+      "text": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "independentSelector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(1)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(1)"
+    },
+    {
+      "independentId": "main-p23",
+      "sourceId": "section-27",
+      "textEqual": true,
+      "text": "Stick with a steady temperature – Unlike a furnace or boiler, heat pumps do not save energy by turning it down when you’re away or asleep. For best use, pick a comfortable temperature and leave it there.",
+      "independentSelector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(2)"
+    },
+    {
+      "independentId": "main-p24",
+      "sourceId": "section-28",
+      "textEqual": true,
+      "text": "Avoid Auto mode – Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+      "independentSelector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(3)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(3)"
+    },
+    {
+      "independentId": "main-p25",
+      "sourceId": "section-29",
+      "textEqual": true,
+      "text": "Optimize fan speed – Utilize the “auto fan” setting or adjust the fan to the lowest speed that will spread the heated or cooled air far enough to meet your needs.",
+      "independentSelector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(4)"
+    },
+    {
+      "independentId": "main-p26",
+      "sourceId": "section-30",
+      "textEqual": true,
+      "text": "Clean your dust filters – Just like traditional HVAC systems, heat pumps work best with clean filters. Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+      "independentSelector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(5)",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(5)"
+    },
+    {
+      "independentId": "main-p27",
+      "sourceId": "section-31",
+      "textEqual": true,
+      "text": "Your go-to resource for the latest advice from ENERGY STAR experts on saving energy at home and work.",
+      "independentSelector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-call-to-action--white-bg-blue-button.c-call-to-action > div.c-call-to-action__txt > p",
+      "productionSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > p"
+    }
+  ],
+  "passageDomAudit": [
+    {
+      "sourceId": "section-1",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(1)::sf-paragraph(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 218,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": false,
+      "virtualParagraph": true,
+      "text": "For Partners",
+      "matchedIndependentPIds": [],
+      "textAfterIndependentHeadingExclusion": "For Partners",
+      "exactAfterHeadingExclusion": true,
+      "limitation": "정적 DOM의 하위 링크 텍스트 일치다. 실제 브라우저 가상 문단 range/스크롤 동작을 시험한 것은 아니다."
+    },
+    {
+      "sourceId": "section-2",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 222,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Keeping your home at a comfortable temperature can be expensive. A typical household’s energy bill is around $1,900 annually, and almost half of that goes to heating and cooling! To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. (For homes without ductwork, see www.energystar.gov/minisplit.)",
+      "matchedIndependentPIds": [
+        "main-p01"
+      ]
+    },
+    {
+      "sourceId": "section-3",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(2)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > p:nth-of-type(2)",
+      "selectorMatches": 1,
+      "domOrder": 224,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "ASHPs that earn the ENERGY STAR label are independently certified to save energy and money. Electric ASHPs use the difference between outdoor air temperatures and indoor air temperatures to cool and heat your home, delivering up to three times more heat energy to a home than the electrical energy it consumes. ASHPs are also a smart investment year-round, as heat pumps serve double duty by also providing cooling in the summer months.",
+      "matchedIndependentPIds": [
+        "main-p02"
+      ]
+    },
+    {
+      "sourceId": "section-4",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p",
+      "selectorMatches": 1,
+      "domOrder": 231,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "ENERGY STAR products are certified to save energy.",
+      "matchedIndependentPIds": [
+        "main-p03"
+      ]
+    },
+    {
+      "sourceId": "section-5",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 232,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Explore models",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-6",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p",
+      "selectorMatches": 1,
+      "domOrder": 237,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Our partners sponsor rebates on certified products.",
+      "matchedIndependentPIds": [
+        "main-p04"
+      ]
+    },
+    {
+      "sourceId": "section-7",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > p",
+      "selectorMatches": 1,
+      "domOrder": 258,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "See the year's best for energy efficiency and innovation.",
+      "matchedIndependentPIds": [
+        "main-p05"
+      ]
+    },
+    {
+      "sourceId": "section-8",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 259,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "See the year's best",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-9",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > p",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > p",
+      "selectorMatches": 1,
+      "domOrder": 266,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Start saving with heating & cooling.",
+      "matchedIndependentPIds": [
+        "main-p06"
+      ]
+    },
+    {
+      "sourceId": "section-10",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 267,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Upgrade Now",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-11",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 282,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "An ENERGY STAR certified ASHP provides highly efficient heating and cooling by extracting heat from outside into your home in winter and pulling the heat out of your home in the summer. For some, it may be helpful to think of a ducted ASHP as a central air conditioner that also works in reverse to provide whole-house space heating in winter. The illustration demonstrates how ASHP works in both cold and warm seasons, doing double duty to keep your home comfortable no matter the temperature outside.",
+      "matchedIndependentPIds": [
+        "main-p07"
+      ]
+    },
+    {
+      "sourceId": "section-12",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(2)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(2)",
+      "selectorMatches": 1,
+      "domOrder": 284,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Ducted vs. Mini Split Systems",
+      "matchedIndependentPIds": [
+        "main-p08"
+      ]
+    },
+    {
+      "sourceId": "section-13",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 286,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Ducted ASHP systems can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. A central ASHP can use pre-existing ductwork in your home to deliver heating and cooling, making installation even easier. In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+      "matchedIndependentPIds": [
+        "main-p09"
+      ]
+    },
+    {
+      "sourceId": "section-14",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(4)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div > div > div > p:nth-of-type(4)",
+      "selectorMatches": 1,
+      "domOrder": 287,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house. Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit. To learn more about Mini Split Heat Pumps, visit www.energystar.gov/minisplit.",
+      "matchedIndependentPIds": [
+        "main-p10"
+      ]
+    },
+    {
+      "sourceId": "section-15",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 298,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "matchedIndependentPIds": [
+        "main-p11"
+      ]
+    },
+    {
+      "sourceId": "section-16",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(2)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(2)",
+      "selectorMatches": 1,
+      "domOrder": 300,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "matchedIndependentPIds": [
+        "main-p12"
+      ]
+    },
+    {
+      "sourceId": "section-17",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 305,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Many new ENERGY STAR certified ASHPs excel at providing space heating even in the coldest of climates, as they use advanced compressors and refrigerants that allow for improved low temperature performance. If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home. When you ask your contractor for an ENERGY STAR certified cold climate ASHP, you can be confident that your new AHSP system will deliver the heating performance and efficiency benefits you expect on even the coldest winter days. A good contractor will work with you to determine the size and potential integration with a back-up heating system that will work best for your home.",
+      "matchedIndependentPIds": [
+        "main-p13"
+      ]
+    },
+    {
+      "sourceId": "section-18",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(4)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(4)",
+      "selectorMatches": 1,
+      "domOrder": 306,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "matchedIndependentPIds": [
+        "main-p14"
+      ]
+    },
+    {
+      "sourceId": "section-19",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(5)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(5)",
+      "selectorMatches": 1,
+      "domOrder": 308,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Many utilities offer incentives for installing ENERGY STAR certified ASHPs. Check with your local utility for more details or go to: www.energystar.gov/rebatefinder.",
+      "matchedIndependentPIds": [
+        "main-p15"
+      ]
+    },
+    {
+      "sourceId": "section-20",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(6)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(6)",
+      "selectorMatches": 1,
+      "domOrder": 311,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "If you've decided that you need to purchase a new air-source heat pump, learn how to hire a contractor. Remember, even though these products can be more expensive to purchase up front, the cost difference will be paid back over time through lower energy bills. Consider regular maintenance of your heating and cooling system to prevent future problems and unwanted costs. ASHPs are one of six high-impact improvements to your home that work together to deliver significant energy and cost savings. Learn more about additional improvements with the ENERGY STAR Home Upgrade.",
+      "matchedIndependentPIds": [
+        "main-p16"
+      ]
+    },
+    {
+      "sourceId": "section-21",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(7)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(7)",
+      "selectorMatches": 1,
+      "domOrder": 316,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Be sure to look for the ENERGY STAR when shopping for an air-source heat pump. Use the ENERGY STAR Product Finder to help you identify high efficiency equipment that meets the latest ENERGY STAR certification criteria and then work with a professional installer to find the model that is right for you. ENERGY STAR offers tips on how to hire a contractor.",
+      "matchedIndependentPIds": [
+        "main-p17"
+      ]
+    },
+    {
+      "sourceId": "section-22",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(8)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(8)",
+      "selectorMatches": 1,
+      "domOrder": 319,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+      "matchedIndependentPIds": [
+        "main-p18"
+      ]
+    },
+    {
+      "sourceId": "section-23",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(9)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(9)",
+      "selectorMatches": 1,
+      "domOrder": 320,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Current Requirements effective date: January 1, 2023",
+      "matchedIndependentPIds": [
+        "main-p19"
+      ]
+    },
+    {
+      "sourceId": "section-24",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(10)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(10)",
+      "selectorMatches": 1,
+      "domOrder": 321,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Air-Source Heat Pumps and Central Air Conditioners Key Product Criteria: ENERGY STAR",
+      "matchedIndependentPIds": [
+        "main-p20"
+      ]
+    },
+    {
+      "sourceId": "section-25",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(11)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > div > div > p:nth-of-type(11)",
+      "selectorMatches": 1,
+      "domOrder": 323,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Learn How a Product Earns the Label",
+      "matchedIndependentPIds": [
+        "main-p21"
+      ]
+    },
+    {
+      "sourceId": "section-26",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 333,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "matchedIndependentPIds": [
+        "main-p22"
+      ]
+    },
+    {
+      "sourceId": "section-27",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(2)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(2)",
+      "selectorMatches": 1,
+      "domOrder": 335,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Stick with a steady temperature – Unlike a furnace or boiler, heat pumps do not save energy by turning it down when you’re away or asleep. For best use, pick a comfortable temperature and leave it there.",
+      "matchedIndependentPIds": [
+        "main-p23"
+      ]
+    },
+    {
+      "sourceId": "section-28",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 337,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Avoid Auto mode – Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+      "matchedIndependentPIds": [
+        "main-p24"
+      ]
+    },
+    {
+      "sourceId": "section-29",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(4)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(4)",
+      "selectorMatches": 1,
+      "domOrder": 339,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Optimize fan speed – Utilize the “auto fan” setting or adjust the fan to the lowest speed that will spread the heated or cooled air far enough to meet your needs.",
+      "matchedIndependentPIds": [
+        "main-p25"
+      ]
+    },
+    {
+      "sourceId": "section-30",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(5)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div:nth-of-type(3) > div > div > div > div > p:nth-of-type(5)",
+      "selectorMatches": 1,
+      "domOrder": 341,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Clean your dust filters – Just like traditional HVAC systems, heat pumps work best with clean filters. Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+      "matchedIndependentPIds": [
+        "main-p26"
+      ]
+    },
+    {
+      "sourceId": "section-31",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > p",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2) > p",
+      "selectorMatches": 1,
+      "domOrder": 347,
+      "domTag": "p",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Your go-to resource for the latest advice from ENERGY STAR experts on saving energy at home and work.",
+      "matchedIndependentPIds": [
+        "main-p27"
+      ]
+    },
+    {
+      "sourceId": "section-32",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 348,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Learn More",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-33",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > div",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > div",
+      "selectorMatches": 1,
+      "domOrder": 351,
+      "domTag": "div",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Additional Resources",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-34",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(1)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(1)",
+      "selectorMatches": 1,
+      "domOrder": 353,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Understanding How Heat Pumps Work",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-35",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(2)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(2)",
+      "selectorMatches": 1,
+      "domOrder": 355,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Ask the Expert: How Does a Heat Pump Work?",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-36",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(3)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(3)",
+      "selectorMatches": 1,
+      "domOrder": 357,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-37",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(4)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(4)",
+      "selectorMatches": 1,
+      "domOrder": 359,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Air Source Heat Pumps Tax Credit",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-38",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(5)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(5)",
+      "selectorMatches": 1,
+      "domOrder": 361,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Savings Calculator",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-39",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(6)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(6)",
+      "selectorMatches": 1,
+      "domOrder": 363,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Designing Spaces: Introducing the ENERGY STAR Home Upgrade - YouTube",
+      "matchedIndependentPIds": []
+    },
+    {
+      "sourceId": "section-40",
+      "selector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(7)",
+      "baseSelector": "html > body > div:nth-of-type(2) > div > main > div > div > div:nth-of-type(2) > div > div:nth-of-type(5) > ul > li:nth-of-type(7)",
+      "selectorMatches": 1,
+      "domOrder": 365,
+      "domTag": "li",
+      "withinMain": true,
+      "wholeElementTextEqual": true,
+      "virtualParagraph": false,
+      "text": "Ask the Expert: Get Federal Tax Savings and Other Rebates for Energy Efficiency…",
+      "matchedIndependentPIds": []
+    }
+  ],
+  "readingNodesAudit": [
+    {
+      "ordinal": 1,
+      "tag": "h1",
+      "text": "Air-Source Heat Pumps",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-page-title > h1.c-page-title__title",
+      "sourceIds": [],
+      "representation": "document_title"
+    },
+    {
+      "ordinal": 2,
+      "tag": "h2",
+      "text": "Why ENERGY STAR?",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > h2",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 3,
+      "tag": "p",
+      "text": "Keeping your home at a comfortable temperature can be expensive. A typical household’s energy bill is around $1,900 annually, and almost half of that goes to heating and cooling! To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. (For homes without ductwork, see www.energystar.gov/minisplit.)",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > p:nth-child(3)",
+      "sourceIds": [
+        "section-2"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 4,
+      "tag": "p",
+      "text": "ASHPs that earn the ENERGY STAR label are independently certified to save energy and money. Electric ASHPs use the difference between outdoor air temperatures and indoor air temperatures to cool and heat your home, delivering up to three times more heat energy to a home than the electrical energy it consumes. ASHPs are also a smart investment year-round, as heat pumps serve double duty by also providing cooling in the summer months.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > p:nth-child(4)",
+      "sourceIds": [
+        "section-3"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 5,
+      "tag": "h2",
+      "text": "Product Finder",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(1) > div.c-button-box__content > h2",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 6,
+      "tag": "p",
+      "text": "ENERGY STAR products are certified to save energy.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(1) > div.c-button-box__content > p.c-button-box__text",
+      "sourceIds": [
+        "section-4"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 7,
+      "tag": "h3",
+      "text": "Rebate Finder",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-search-box--cloudgray-black-black.c-search-box.c-rebate-finder > h3",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 8,
+      "tag": "p",
+      "text": "Our partners sponsor rebates on certified products.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-search-box--cloudgray-black-black.c-search-box.c-rebate-finder > p",
+      "sourceIds": [
+        "section-6"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 9,
+      "tag": "h2",
+      "text": "Most Efficient 2025",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(3) > div.c-button-box__content > h2",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 10,
+      "tag": "p",
+      "text": "See the year's best for energy efficiency and innovation.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(3) > div.c-button-box__content > p.c-button-box__text",
+      "sourceIds": [
+        "section-7"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 11,
+      "tag": "h2",
+      "text": "ENERGY STAR Home Upgrade",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(4) > div.c-button-box__content > h2",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 12,
+      "tag": "p",
+      "text": "Start saving with heating & cooling.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-box-collection--4-columns.c-box-collection > div.c-button-box:nth-child(4) > div.c-button-box__content > p.c-button-box__text",
+      "sourceIds": [
+        "section-9"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 13,
+      "tag": "h2",
+      "text": "HOW HEAT PUMPS WORK",
+      "selector": "#hhpw > div.c-accordion-item__panel > h2.c-accordion-item__heading",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 14,
+      "tag": "p",
+      "text": "An ENERGY STAR certified ASHP provides highly efficient heating and cooling by extracting heat from outside into your home in winter and pulling the heat out of your home in the summer. For some, it may be helpful to think of a ducted ASHP as a central air conditioner that also works in reverse to provide whole-house space heating in winter. The illustration demonstrates how ASHP works in both cold and warm seasons, doing double duty to keep your home comfortable no matter the temperature outside.",
+      "selector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "sourceIds": [
+        "section-11"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 15,
+      "tag": "p",
+      "text": "Ducted vs. Mini Split Systems",
+      "selector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(3)",
+      "sourceIds": [
+        "section-12"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 16,
+      "tag": "p",
+      "text": "Ducted ASHP systems can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. A central ASHP can use pre-existing ductwork in your home to deliver heating and cooling, making installation even easier. In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+      "selector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "sourceIds": [
+        "section-13"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 17,
+      "tag": "p",
+      "text": "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house. Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit. To learn more about Mini Split Heat Pumps, visit www.energystar.gov/minisplit.",
+      "selector": "#accordion-section--NqYXQjGsLM0 > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(5)",
+      "sourceIds": [
+        "section-14"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 18,
+      "tag": "h2",
+      "text": "BUYING GUIDANCE",
+      "selector": "#bg > div.c-accordion-item__panel > h2.c-accordion-item__heading",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 19,
+      "tag": "h4",
+      "text": "Proper Sizing",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(1)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 20,
+      "tag": "p",
+      "text": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "sourceIds": [
+        "section-15"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 21,
+      "tag": "h4",
+      "text": "Dual Fuel",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(3)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 22,
+      "tag": "p",
+      "text": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "sourceIds": [
+        "section-16"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 23,
+      "tag": "h4",
+      "text": "Cold Climate Considerations",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(5)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 24,
+      "tag": "p",
+      "text": "Many new ENERGY STAR certified ASHPs excel at providing space heating even in the coldest of climates, as they use advanced compressors and refrigerants that allow for improved low temperature performance. If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home. When you ask your contractor for an ENERGY STAR certified cold climate ASHP, you can be confident that your new AHSP system will deliver the heating performance and efficiency benefits you expect on even the coldest winter days. A good contractor will work with you to determine the size and potential integration with a back-up heating system that will work best for your home.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(7)",
+      "sourceIds": [
+        "section-17"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 25,
+      "tag": "p",
+      "text": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(8)",
+      "sourceIds": [
+        "section-18"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 26,
+      "tag": "h4",
+      "text": "Take Advantage of Incentives",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(9)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 27,
+      "tag": "p",
+      "text": "Many utilities offer incentives for installing ENERGY STAR certified ASHPs. Check with your local utility for more details or go to: www.energystar.gov/rebatefinder.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(10)",
+      "sourceIds": [
+        "section-19"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 28,
+      "tag": "h4",
+      "text": "What else should I look for when buying an air-source heat pump?",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(11)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 29,
+      "tag": "p",
+      "text": "If you've decided that you need to purchase a new air-source heat pump, learn how to hire a contractor. Remember, even though these products can be more expensive to purchase up front, the cost difference will be paid back over time through lower energy bills. Consider regular maintenance of your heating and cooling system to prevent future problems and unwanted costs. ASHPs are one of six high-impact improvements to your home that work together to deliver significant energy and cost savings. Learn more about additional improvements with the ENERGY STAR Home Upgrade.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(12)",
+      "sourceIds": [
+        "section-20"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 30,
+      "tag": "h4",
+      "text": "How to Find Certified Equipment",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > h4:nth-child(13)",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 31,
+      "tag": "p",
+      "text": "Be sure to look for the ENERGY STAR when shopping for an air-source heat pump. Use the ENERGY STAR Product Finder to help you identify high efficiency equipment that meets the latest ENERGY STAR certification criteria and then work with a professional installer to find the model that is right for you. ENERGY STAR offers tips on how to hire a contractor.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(14)",
+      "sourceIds": [
+        "section-21"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 32,
+      "tag": "p",
+      "text": "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(15)",
+      "sourceIds": [
+        "section-22"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 33,
+      "tag": "p",
+      "text": "Current Requirements effective date: January 1, 2023",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(16)",
+      "sourceIds": [
+        "section-23"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 34,
+      "tag": "p",
+      "text": "Air-Source Heat Pumps and Central Air Conditioners Key Product Criteria: ENERGY STAR",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(17)",
+      "sourceIds": [
+        "section-24"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 35,
+      "tag": "p",
+      "text": "Learn How a Product Earns the Label",
+      "selector": "#accordion-section--vWZJpO8Mmvw > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(18)",
+      "sourceIds": [
+        "section-25"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 36,
+      "tag": "h2",
+      "text": "SAVING TIPS",
+      "selector": "#st > div.c-accordion-item__panel > h2.c-accordion-item__heading",
+      "sourceIds": [],
+      "representation": "heading_context"
+    },
+    {
+      "ordinal": 37,
+      "tag": "p",
+      "text": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "selector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(1)",
+      "sourceIds": [
+        "section-26"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 38,
+      "tag": "p",
+      "text": "Stick with a steady temperature – Unlike a furnace or boiler, heat pumps do not save energy by turning it down when you’re away or asleep. For best use, pick a comfortable temperature and leave it there.",
+      "selector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(2)",
+      "sourceIds": [
+        "section-27"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 39,
+      "tag": "p",
+      "text": "Avoid Auto mode – Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+      "selector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(3)",
+      "sourceIds": [
+        "section-28"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 40,
+      "tag": "p",
+      "text": "Optimize fan speed – Utilize the “auto fan” setting or adjust the fan to the lowest speed that will spread the heated or cooled air far enough to meet your needs.",
+      "selector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(4)",
+      "sourceIds": [
+        "section-29"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 41,
+      "tag": "p",
+      "text": "Clean your dust filters – Just like traditional HVAC systems, heat pumps work best with clean filters. Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+      "selector": "#accordion-section--ZGBjotlTRwY > div.c-accordion-item__drawer-inner > div.c-wysiwyg.u-clearfix > p:nth-child(5)",
+      "sourceIds": [
+        "section-30"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 42,
+      "tag": "p",
+      "text": "Your go-to resource for the latest advice from ENERGY STAR experts on saving energy at home and work.",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-call-to-action--white-bg-blue-button.c-call-to-action > div.c-call-to-action__txt > p",
+      "sourceIds": [
+        "section-31"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 43,
+      "tag": "li",
+      "text": "Understanding How Heat Pumps Work",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(1)",
+      "sourceIds": [
+        "section-34"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 44,
+      "tag": "li",
+      "text": "Ask the Expert: How Does a Heat Pump Work?",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(2)",
+      "sourceIds": [
+        "section-35"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 45,
+      "tag": "li",
+      "text": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(3)",
+      "sourceIds": [
+        "section-36"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 46,
+      "tag": "li",
+      "text": "Air Source Heat Pumps Tax Credit",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(4)",
+      "sourceIds": [
+        "section-37"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 47,
+      "tag": "li",
+      "text": "Savings Calculator",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(5)",
+      "sourceIds": [
+        "section-38"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 48,
+      "tag": "li",
+      "text": "Designing Spaces: Introducing the ENERGY STAR Home Upgrade - YouTube",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(6)",
+      "sourceIds": [
+        "section-39"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 49,
+      "tag": "li",
+      "text": "Ask the Expert: Get Federal Tax Savings and Other Rebates for Energy Efficiency…",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-field.c-field--list.c-field--box.c-field--columns > ul.c-field__content > li:nth-child(7)",
+      "sourceIds": [
+        "section-40"
+      ],
+      "representation": "passage"
+    },
+    {
+      "ordinal": 50,
+      "tag": "h2",
+      "text": "RELATED PRODUCTS",
+      "selector": "#multi-image-slider-title-745497",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 51,
+      "tag": "h3",
+      "text": "BOILERS",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(1) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 52,
+      "tag": "h3",
+      "text": "DUCTLESS HEATING & COOLING",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(2) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 53,
+      "tag": "h3",
+      "text": "FURNACES",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(3) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 54,
+      "tag": "h3",
+      "text": "GEOTHERMAL HEAT PUMPS",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(4) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 55,
+      "tag": "h3",
+      "text": "LIGHT COMMERCIAL HEATING & COOLING",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(5) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 56,
+      "tag": "h3",
+      "text": "ROOM AIR CONDITIONER",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(6) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 57,
+      "tag": "h3",
+      "text": "SMART THERMOSTATS",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(7) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    },
+    {
+      "ordinal": 58,
+      "tag": "h3",
+      "text": "VENTILATION FANS",
+      "selector": "#main > div.l-content.l-constrain > div.l-constrain > div.l-sidebar > div.l-sidebar__main > div.c-thirds-layout > div.c-thirds-layout__2-3 > div.c-multi-image-slider--header-ocean-blue.c-multi-image-slider > div.c-multi-image-slider__slider.splide > div.c-multi-image-slider__track.splide__track > div.c-multi-image-slider__list.splide__list > div.c-image-slide.splide__slide:nth-child(8) > h3.c-image-slide__title",
+      "sourceIds": [],
+      "representation": "related_products_navigation_omitted"
+    }
+  ],
+  "readingNodeSummary": {
+    "document_title": 1,
+    "heading_context": 14,
+    "passage": 34,
+    "related_products_navigation_omitted": 9
+  },
+  "outsideMainCount": 0,
+  "allDirectSelectorsUnique": true,
+  "documentOrderPreserved": true,
+  "wholeElementExactCount": 39,
+  "virtualParagraphCount": 1,
+  "sourceCharactersUtf16Verified": 7565
+}

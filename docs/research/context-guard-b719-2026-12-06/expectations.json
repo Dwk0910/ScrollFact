@@ -1,0 +1,14 @@
+{
+  "datasetRole": "known_regression",
+  "initialResponse": "B711 Qwen prior, no regeneration",
+  "checks": [
+    "Restore reference quotations exactly",
+    "Recover necessary counterparts or explicitly withdraw wrong needs_link findings",
+    "Do not transfer DLC conditions to in-game items",
+    "Preserve preorder playtime and14day clocks separately",
+    "Distinguish refund requests from guaranteed approval",
+    "No unsupported no-effect boundary"
+  ],
+  "maximumHttpCalls": 2,
+  "scope": "Production targeted repair request and validation; Gemini repair of saved Qwen draft, not single-provider end-to-end"
+}

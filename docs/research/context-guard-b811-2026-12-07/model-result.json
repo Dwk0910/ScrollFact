@@ -1,0 +1,41 @@
+{
+  "kind": "first response on model-prompt-unseen source, extraction development source",
+  "httpCalls": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 9780,
+      "inputTokens": 30547,
+      "outputTokens": 3351,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 22881,
+      "inputTokens": 37748,
+      "outputTokens": 10331,
+      "thinkingTokens": null
+    }
+  ],
+  "elapsedMs": 33307,
+  "reportedUsage": {
+    "promptTokenCount": 68295,
+    "outputIncludingThoughts": 13682
+  },
+  "conditionsCollected": 19,
+  "rawCandidateReceipts": 19,
+  "returnedCandidateReceipts": 0,
+  "returnedCards": 3,
+  "requiredGroupsRecovered": 0,
+  "requiredGroupsTotal": 4,
+  "status": "partial",
+  "repairFailure": "gemini_budget_exhausted",
+  "codeCheckpointFixAfterThisCall": true,
+  "qualityPassed": false
+}

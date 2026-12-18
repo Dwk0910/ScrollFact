@@ -8,7 +8,7 @@ export interface Passage { id: string; selector: string; text: string }
 export interface DocumentContext {
   publishedAt: string
   headings: Record<string, string[]>
-  lists: { id: string; kind: string; sourceIds: string[]; precedingSourceId: string; parentListId?: string }[]
+  lists: { id: string; kind: string; sourceIds: string[]; precedingSourceId: string; parentListId?: string; items?: string[][] }[]
   quotations: { sourceId: string; text: string }[]
   sourceAuthors: Record<string, string>
   /** Explicit HTML nesting only; absent when not available. Not an inferred reply stance. */
@@ -19,11 +19,15 @@ export interface DocumentContext {
   }[][] }[]
   /** Unambiguous literal HTML marks. Offsets are UTF-16 [start,end) in the associated passage text. */
   markup?: { sourceId: string; tag: 'del' | 'ins' | 's' | 'code'; text: string; start: number; end: number }[]
+  /** Explicit in-document reference targets; not an AI-inferred logical relation. */
+  references?: { sourceId: string; targetSourceIds: string[]; label: string }[]
+  /** Authored HTML dl/dt/dd groups. Each side may contain several original source units. */
+  definitionLists?: { id: string; entries: { termSourceIds: string[]; descriptionSourceIds: string[] }[] }[]
 }
 export interface WorkProgress {
   /** Current original-mode operation, retained during provider activity; absent on older servers. */
-  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
-  stage: 'extracting' | 'sources' | 'images' | 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | 'rate_wait' | 'requesting' | 'retry_wait' | 'validating' | 'repairing' | (string & {})
+  operation?: 'reading_body' | 'reading_context' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
+  stage: 'extracting' | 'sources' | 'images' | 'reading_body' | 'reading_context' | 'reading_sources' | 'reading_opinions' | 'reading_details' | 'rate_wait' | 'requesting' | 'retry_wait' | 'validating' | 'repairing' | (string & {})
   paragraphs: number; comments: number; commentAreaDetected: boolean
   images: number; imagesCompleted: number; imagesFailed: number
   attempt: number; maxAttempts: number; retryAt: number
@@ -54,6 +58,7 @@ export interface Check {
 }
 export interface Block { id: string; kind: 'body' | 'opinion'; title: string; summary: string; checks: Check[] }
 export interface Perspective {
+  stance?: 'support'|'oppose'|'skeptical'|'other'|'off_topic'; target?: string; overview?: string
   label: string; entries: { blockId: string; quote: string; reason: string }[]
 }
 export interface ImageResult {
@@ -98,28 +103,63 @@ export interface LegacyResult extends ResultIdentity {
     sources: { title: string; publisher: string; url: string }[]
   }[]
 }
+export interface ConditionInspection {
+  sourceId: string; status: 'found' | 'none' | 'uncertain'; reason: string; items: {
+    quote: string; kind: 'condition' | 'exception' | 'limit' | 'uncertainty' | 'attribution' | 'definition'; reason: string
+  }[]
+}
+/** Collection receipts, not proof that every condition or applicable claim was found. */
+export interface ConditionInventory {
+  status: 'inventory_not_linked_not_quality_proof' | 'inventory_partial' | 'inventory_unavailable' | (string & {})
+  /** Kept candidates may precede the latest review. An uncertain latestInspection remains pending. */
+  inspections: (ConditionInspection & { latestInspection?: ConditionInspection })[]
+  candidates: { id: string; sourceId: string; quote: string; kind: string; reason: string }[]
+  unreviewedSourceIds: string[]; unlinkedCandidateIds: string[]
+  failureCode?: string
+  collectionIssues?: { sourceId: string; location: string; reason: string; matchingOtherSourceIds?: string[] }[]
+  /** Exact literal markers, not AI judgments, warnings or verified qualifications. UTF-16 offsets. */
+  sourceSignals?: { id: string; sourceId: string; quote: string; start: number; end: number;
+    ruleVersion: string; provenance: 'source_literal_signal'; semanticValidated: false;
+    status: 'unreviewed' | 'represented_by_candidate' | 'reviewed_no_qualification'; representedCandidateIds: string[];
+    review?: { signalId: string; sourceId: string; quote: string; disposition: 'no_qualification' | 'uncertain';
+      reason: string; provenance: 'model_signal_review'; semanticValidated: false } }[]
+  /** Raw model receipts are retained for diagnosis and can be malformed. Prefer the checked sourceSignals.review. */
+  signalReviews?: unknown
+  signalReviewIssues?: { signalId: string; sourceId: string; location: string; reason: string }[]
+  /** Missing collection of a literal marker. Do not render it as a fact-check grade or card. */
+  unreviewedSignalIds?: string[]
+  unreviewedSignalSourceIds?: string[]
+  /** Internal checkpoint identity; never display as a confidence score. */
+  inputFingerprint?: string
+  /** Further server review records are additive; do not render these as validated cards. */
+  [key: string]: unknown
+}
 /** Combined source-only path. No external verification; extension normal analysis uses this mode. */
 export interface CombinedOriginalResult extends ResultIdentity {
   kind: 'original'; schemaVersion: '1.0'; htmlBytes: number
   passages: Passage[]; comments: Passage[]; commentAreaDetected: boolean; images: ImageResult[]
   readingUnits: ReadingUnit[]
-  contextGuard?: { status: 'completed'|'partial'|'not_analyzed'; rejected: number; cards: {
+  contextGuard?: { status: 'completed'|'partial'|'not_analyzed'; rejected: number; coverage?: { method: 'model_review'; reviewedSourceIds: string[]; unreviewedSourceIds: string[] } | null; cards: {
     id: string; kind: 'condition'|'scope'|'attribution'|'uncertainty'|'statistic'|'contradiction'; heading: string;
     anchor: { sourceId: string; quote: string }; related: { sourceId: string; quote: string }[];
     explanation: string; boundary: string
-  }[] }
+  }[]; conditionInventory?: ConditionInventory | null }
   /** Source-level checks/image descriptions. Text summaries are source copies; check.reason is fixed stage-1 status guidance. */
   sourceBlocks: Block[]
   perspectives: Perspective[]; commentInterpretations: CommentInterpretation[]
-  opinionStatus: 'no_comments' | 'analyzed'; verificationStatus: 'not_requested'
+  opinionStatus: 'no_comments' | 'analyzed' | 'not_analyzed' | 'partial'; verificationStatus: 'not_requested'
   context: DocumentContext; linkedSourceUrls: string[]
-  stages: { stage: 'body' | 'sources' | 'opinions'; model: string; inputTokens: number; outputTokens: number }[]
+  /** Separate 2–3 sentence overview, maximum 350 characters; absent on older saved results. */
+  overview?: string
+  readingMode?: 'selective' | 'narrative'
+  issues?: {stage: 'context' | 'opinions' | 'overview'; code: string; message: string; providerHttpStatus: number | null}[]
+  stages: { stage: 'body' | 'sources' | 'opinions' | 'overview' | 'context'; model: string; inputTokens: number; outputTokens: number }[]
   inputTokens: number; outputTokens: number
 }
 export type OriginalContentResult = ReaderResult | NarrativeResult | PerspectivesResult | CombinedOriginalResult
 export type Result = OriginalContentResult | DiagnosticResult | LegacyResult
-export type Provider = 'gemini' | 'openai'
-export interface ReaderStatus { provider: 'Google Gemini' | 'OpenAI'; configured: boolean; model: string; authentication: 'server_api_key' }
+export type Provider = 'groq' | 'gemini' | 'openai'
+export interface ReaderStatus { provider: 'Groq' | 'Google Gemini' | 'OpenAI'; configured: boolean; model: string; authentication: 'server_api_key' }
 export interface ProfileStatus {
   id: string; hasKey: boolean; follow: boolean; mode: 'reader' | 'diagnostic'; error: string
   provider?: Provider; model?: string
@@ -147,4 +187,23 @@ export type ReplyGuardResult =
   | { needed: true; issue: ReplyGuardIssue; draftQuote: string; sourceId: string; quote: string; reason: string; text: string }
 
 /** A validated body preview is partial, not a completed original result or external verification. */
-export interface AnalysisStreamFrame { job: JobView; preview: { readingUnits: ReadingUnit[] } | null; draft?: { revision: number; text: string } | null }
+export interface AnalysisPreview {
+  readingUnits: ReadingUnit[]
+  /** Legacy previews omit all four added fields. New previews supply them together. */
+  revision?: number
+  document?: DocumentInfo
+  passages?: Passage[]
+  contextGuard?: NonNullable<CombinedOriginalResult['contextGuard']> | null
+}
+/** Provisional user-facing context guidance only; never internal reasoning or a validated card. */
+export interface ContextDraft {
+  revision: number
+  stage: 'context-inventory' | 'context-graph' | 'context-review' | 'context-anchor' | 'context-repair'
+  text: string
+}
+export interface AnalysisStreamFrame {
+  job: JobView
+  preview: AnalysisPreview | null
+  draft?: { revision: number; text: string } | null
+  contextDraft?: ContextDraft | null
+}

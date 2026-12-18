@@ -1,0 +1,340 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-3",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 라이선스에 따른 공유 자유가 유지되는 요건을 설명하며, 조건을 위반할 경우의 라이선스 효력 범위 외의 사항은 다루지 않습니다.",
+      "explanation" : "이용자는 자료를 공유 및 재배포할 수 있으나, 이러한 자유는 라이선스 조건을 준수하는 동안에만 유지되며 라이선스에 의해 보장됩니다.",
+      "heading" : "라이선스 자유의 유지 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-5",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-3 grants sharing freedom, and section-5 qualifies it by requiring compliance with license terms for those freedoms to be irrevocable.",
+    "scope" : "conditioned on following license terms",
+    "target" : "user and licensor",
+    "time" : "license duration",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-6",
+        "startPart" : 0
+      },
+      "boundary" : "이 설명은 크레디트 표시 시 포함해야 할 세부 항목을 규정하며, 표시 의무 자체의 면제 사유를 확장하지 않습니다.",
+      "explanation" : "적절한 크레디트 표시 의무에 대해, 제공된 경우 창작자 및 귀속 당사자의 이름, 저작권 및 라이선스 고지 등을 포함해야 함을 구체화합니다.",
+      "heading" : "적절한 크레디트 표시 요건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-19",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-6 states you must give appropriate credit, and section-19 specifies the exact attribution details required when supplied.",
+    "scope" : "when creator and attribution parties are supplied",
+    "target" : "user",
+    "time" : "Version 4.0 and prior versions",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-6",
+        "startPart" : 0
+      },
+      "boundary" : "이 규정은 라이선스 버전에 따른 변경 사항 표시 의무의 차이를 설명합니다.",
+      "explanation" : "변경 사항 표시 요건과 관련하여, 버전 4.0에서는 수정 여부 표시 및 이전 수정 이력 유지가 요구되며, 이전 버전에서는 파생물을 만들 때만 요구됩니다.",
+      "heading" : "변경 사항 표시 규정",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-21",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-6 requires indicating if changes were made, and section-21 clarifies how modification indication rules differ between version 4.0 and earlier versions.",
+    "scope" : "when modifying material",
+    "target" : "user",
+    "time" : "Version 4.0 vs 3.0 and earlier",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-8",
+        "startPart" : 0
+      },
+      "boundary" : "이 규정은 법적 예외 및 제한에 해당하는 이용에 한하며, 일반적인 상업적 이용 전체에 대한 면제를 의미하지는 않습니다.",
+      "explanation" : "공공 도메인 요소나 공정 이용(fair use) 같은 예외 및 제한 규정에 따른 사용자 권리는 CC 라이선스의 영향을 받지 않아 준수 의무가 면제됩니다.",
+      "heading" : "예외 및 제한 규정의 적용",
+      "kind" : "scope",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-26",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-8 states you do not have to comply for public domain or permitted exceptions, and section-26 clarifies that user rights under exceptions like fair use are unaffected.",
+    "scope" : "public domain elements and fair use / fair dealing exceptions",
+    "target" : "user",
+    "time" : "general use",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 2,
+        "sourceId" : "section-9",
+        "startPart" : 2
+      },
+      "boundary" : "이 제한은 별도의 인격권 및 프라이버시 관련 권리에 국한되며, CC 라이선스 자체의 허용 범위를 변경하지는 않습니다.",
+      "explanation" : "퍼블리시티권, 프라이버시권, 인격권 등으로 인해 의도한 이용이 제한될 수 있으며, 이를 위해 추가 허가를 받아야 할 수 있습니다.",
+      "heading" : "퍼블리시티, 프라이버시 및 인격권 제한",
+      "kind" : "scope",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-28",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-9 notes that publicity, privacy, or moral rights may limit use, and section-28 clarifies that additional permissions may need to be obtained.",
+    "scope" : "uses affected by publicity, privacy, or moral rights",
+    "target" : "user",
+    "time" : "general use",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "no_claim",
+    "reason" : "문서 제목입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "$title",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "캐니컬 URL 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "법적 코드 보기 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "공유 자유를 허용하지만 라이선스 조건 및 제한의 적용을 받습니다.",
+    "relatedSourceIds" : [ "section-5", "section-6", "section-7", "section-8", "section-9" ],
+    "sourceId" : "section-3",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "각색 자유를 허용하지만 라이선스 조건 및 제한의 적용을 받습니다.",
+    "relatedSourceIds" : [ "section-5", "section-6", "section-7", "section-8", "section-9" ],
+    "sourceId" : "section-4",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "이용 조건 준수를 전제로 라이선스 자유를 철회할 수 없음을 규정합니다.",
+    "relatedSourceIds" : [ "section-3", "section-4" ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "저작자표시 및 변경 사항 표시 등의 조건을 규정합니다.",
+    "relatedSourceIds" : [ "section-3", "section-4", "section-19", "section-21" ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "추가적인 법적 조건이나 기술적 조치를 적용할 수 없음을 규정합니다.",
+    "relatedSourceIds" : [ "section-3", "section-4", "section-24" ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "공중 도메인 요소나 예외 규정에 해당하는 경우 준수 의무가 면제됩니다.",
+    "relatedSourceIds" : [ "section-3", "section-4", "section-26" ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "보증 부인 및 기타 권리에 의한 제한 가능성을 설명하는 독립적인 면책 조항입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "본문 내용이 법적 효력이 없는 요약본임을 안내합니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Creative Commons가 로펌이 아님을 안내합니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Creative Commons 단체 및 도구 소개입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "작업 관련 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "라이선스 관련 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "지원 관련 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "라이선스 사용 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "라이선스 목록 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "퍼블릭 도메인 목록 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-18",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "적절한 크레디트 표시에 대한 세부 요건을 규정합니다.",
+    "relatedSourceIds" : [ "section-6" ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "추가 정보 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "변경 사항 표시 요건에 대한 버젼별 차이를 규정합니다.",
+    "relatedSourceIds" : [ "section-6" ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "마킹 가이드 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "추가 정보 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-23",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "기술적 조치 금지에 대한 세부 정의를 제공합니다.",
+    "relatedSourceIds" : [ "section-7" ],
+    "sourceId" : "section-24",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "추가 정보 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-25",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "예외 또는 제한 규정에 대한 세부 설명을 제공합니다.",
+    "relatedSourceIds" : [ "section-8" ],
+    "sourceId" : "section-26",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "추가 정보 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-27",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "퍼블리시티, 프라이버시, 인격권 등에 대한 추가 허가 필요성을 설명합니다.",
+    "relatedSourceIds" : [ "section-9" ],
+    "sourceId" : "section-28",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "추가 정보 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-29",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-1",
+    "reason" : "section-3과 section-4는 라이선스에 따라 허용되는 대체적인 이용 행위(복사/배포 또는 리믹스/변형)를 나타냅니다.",
+    "relationship" : "alternatives"
+  }, {
+    "appliesToSourceIds" : [ "section-3", "section-4" ],
+    "listId" : "list-2",
+    "reason" : "section-6과 section-7에 명시된 조건들은 자료를 이용하기 위해 함께 준수해야 하는 필수 약관입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-3",
+    "reason" : "section-12의 부가 설명 및 관련 리소스 링크들의 모음입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-4",
+    "reason" : "각 항목별 참고 사항 및 세부 규칙을 안내하는 독립적인 항목들입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-5",
+    "reason" : "추가 정보 링크입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-6",
+    "reason" : "표기 가이드 및 추가 정보 링크입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-7",
+    "reason" : "추가 정보 링크입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-8",
+    "reason" : "추가 정보 링크입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-9",
+    "reason" : "추가 정보 링크입니다.",
+    "relationship" : "independent"
+  } ]
+}

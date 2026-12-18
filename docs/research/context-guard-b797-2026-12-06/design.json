@@ -1,0 +1,8 @@
+{
+  "priority": "TF-IDF cosine over source and heading words; stable ordering; no pair deletion",
+  "batchSize": 40,
+  "maximumPairBatchesThisExperiment": 1,
+  "remainingPairs": "unresolved, never completed",
+  "humanSelectedPairs": false,
+  "caseClassification": "development_regression"
+}

@@ -1,0 +1,18 @@
+/* Preserve bookmarks.css dimensions, colours, vertical stacking and overlap.
+   Only the upper two tabs merge; the settings tab remains the original tab. */
+.analysis-bookmarks {position:relative;display:flex;flex-direction:column;align-items:flex-end;width:46px;height:89px;transition:height 320ms cubic-bezier(.22,1,.36,1)}
+:host(.has-response) .analysis-bookmarks {height:162px}
+.sf-launcher {--launcher-fill:#f3f5f8;position:absolute;right:0;top:0;z-index:3;display:flex;align-items:center;justify-content:center;width:42px;height:89px;box-sizing:border-box;padding:13px 6px;writing-mode:vertical-rl;border:1.5px solid transparent;border-right:0;border-radius:8px 0 0 8px;background:linear-gradient(var(--launcher-fill),var(--launcher-fill)) padding-box,linear-gradient(155deg,#7dd3fc,#a5a0f7,#e5a5d2,#f2d3a3,#9cdbce) border-box;box-shadow:-2px 2px 8px rgba(15,23,42,.08);cursor:pointer;transform-origin:right center;transition:opacity 160ms ease,transform 280ms cubic-bezier(.22,1,.36,1),width 160ms ease,visibility 0s 280ms}
+.sf-launcher-symbol {display:block;flex-shrink:0;overflow:hidden;pointer-events:none}
+.sf-launcher:hover {--launcher-fill:#eaf0f8;transform:scaleX(.9)}
+.sf-launcher.is-active {width:46px}
+.layout:not(.reader-closed) .sf-launcher {width:34px}
+:host(.night) .sf-launcher {--launcher-fill:#1e293b}
+:host(.night) .sf-launcher:hover {--launcher-fill:#253449}
+.analysis-bookmarks .bookmark-tab {position:absolute;right:0;margin-top:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 160ms ease,transform 320ms cubic-bezier(.22,1,.36,1),width 160ms ease,visibility 0s 280ms}
+.analysis-bookmarks .tab-analysis {top:0;transform:translateY(36px) scale(.8)}
+.analysis-bookmarks .tab-perspectives {top:73px;transform:translateY(-36px) scale(.8)}
+:host(.has-response) .sf-launcher {opacity:0;visibility:hidden;pointer-events:none;transform:scale(.8)}
+:host(.has-response) .analysis-bookmarks .bookmark-tab {opacity:1;visibility:visible;pointer-events:auto;transform:none;transition-delay:0s}
+:host(.has-response) .analysis-bookmarks .bookmark-tab:hover {transform:scaleX(.9)}
+@media(prefers-reduced-motion:reduce){.analysis-bookmarks,.sf-launcher,.analysis-bookmarks .bookmark-tab{transition:none!important}}

@@ -1,0 +1,182 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-18:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-2",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-31:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-31:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-32",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-33:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-33:condition-2",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-33",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-33",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-40:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-45",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-45",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-46",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-46",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-54:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-55:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-59",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-59",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-59:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ]
+  } ]
+}

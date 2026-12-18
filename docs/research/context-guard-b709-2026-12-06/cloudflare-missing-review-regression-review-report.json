@@ -1,0 +1,47 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "클라우드플레어가 리소스를 캐시하지 않는 조건",
+    "anchor" : {
+      "sourceId" : "section-2",
+      "quote" : "Cloudflare does not cache the resource when:"
+    },
+    "related" : [ {
+      "sourceId" : "section-3",
+      "quote" : "The Cache-Control header is set to private, no-store, no-cache, or max-age=0."
+    }, {
+      "sourceId" : "section-4",
+      "quote" : "The Set-Cookie header exists."
+    }, {
+      "sourceId" : "section-5",
+      "quote" : "The HTTP request method is anything other than a GET."
+    } ],
+    "explanation" : "클라우드플레어가 리소스를 캐시하지 않는 상황은 특정 헤더 설정이나 요청 메서드 조건에 따라 결정됩니다. Cache-Control이 private, no-store, no-cache, max-age=0으로 설정된 경우, Set-Cookie 헤더가 존재하는 경우, 그리고 HTTP 요청 메서드가 GET이 아닌 경우에 캐시되지 않습니다.",
+    "boundary" : "이 조건들은 클라우드플레어가 캐시를 수행하지 않는 예외 상황을 설명하며, 캐시가 허용되는 조건이나 커스텀 캐시 규칙에는 적용되지 않습니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "scope",
+    "heading" : "요금제별 캐시 가능 파일 크기 제한",
+    "anchor" : {
+      "sourceId" : "section-105",
+      "quote" : "Cloudflare cacheable file limits:"
+    },
+    "related" : [ {
+      "sourceId" : "section-106",
+      "quote" : "Free, Pro and Business customers have a limit of 512 MB."
+    }, {
+      "sourceId" : "section-107",
+      "quote" : "For Enterprise customers the default maximum cacheable file size is 5 GB. Contact your account team or Cloudflare Support to request a limit increase."
+    } ],
+    "explanation" : "클라우드플레어의 캐시 가능 파일 크기 제한은 요금제에 따라 다르게 적용됩니다. 무료(Free), 프로(Pro), 비즈니스(Business) 요금제 이용 고객에게는 512MB 제한이 적용되는 반면, 엔터프라이즈(Enterprise) 고객의 기본 최대 캐시 가능 파일 크기는 5GB입니다.",
+    "boundary" : "이 설명은 요금제별 캐시 가능 파일 크기 한도에만 적용되며, 업로드 크기 제한이나 기타 캐싱 규칙에는 직접 적용되지 않습니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60", "section-61", "section-62", "section-63", "section-64", "section-65", "section-66", "section-67", "section-68", "section-69", "section-70", "section-71", "section-72", "section-74", "section-75", "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82", "section-83", "section-84", "section-85", "section-86", "section-87", "section-88", "section-89", "section-90", "section-91", "section-92", "section-93", "section-94", "section-95", "section-96", "section-97", "section-98", "section-99", "section-100", "section-101", "section-102", "section-103", "section-104", "section-105", "section-106", "section-107", "section-108" ],
+    "unreviewedSourceIds" : [ "section-6", "section-73" ]
+  }
+}

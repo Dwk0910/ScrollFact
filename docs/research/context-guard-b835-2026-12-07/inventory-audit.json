@@ -1,0 +1,233 @@
+{
+  "auditedAt": "2026-12-06T17:37:18.313147+00:00",
+  "case": "B835 Krita Snapshot Docker",
+  "sourceUrl": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+  "stage": "condition_inventory_only",
+  "method": "동결된필수2관계/금지13개,최초운영추출본문,실제요청/원응답/정규화수집결과를수동대조했다.추가AI호출없음.",
+  "summary": {
+    "status": "necessary_conditions_collected_final_relations_not_evaluated",
+    "candidateCount": 4,
+    "requiredRelationsWithNecessaryConditionsCollected": 2,
+    "requiredRelationsTotal": 2,
+    "necessaryConditionStatementsCollected": 4,
+    "necessaryConditionStatementsTotal": 4,
+    "exactSourceQuotes": 4,
+    "sourceInspections": 4,
+    "unreviewedSourceIds": [],
+    "finalLinkCalls": 0,
+    "finalCardCalls": 0,
+    "finalRequiredPassCount": null,
+    "notAServiceQualityPass": true,
+    "note": "필수2관계에 필요한4개조건이 정확히 수집됐다는 제한된 성과다. 주장의 대상·행동·범위에 실제로 연결하거나 사용자용 문안으로 표현하지 않았으므로 최종2/2성공으로 세지 않는다."
+  },
+  "frozenCriteriaIntegrity": {
+    "originalFile": "expectations-text.json",
+    "originalSha256": "28fc97dcb99eccab447e588d5f48208c8ce914b05915129febd9b48c21b7c727",
+    "allOriginalFieldsUnchangedInMappedFile": true,
+    "rawSourceSha256": "35d6b4fa3306f7d017c88ee3c1e5f3030ced757d4b7aff1355634eacb7b6e6eb",
+    "rawSourceMatchesFrozen": true
+  },
+  "required": [
+    {
+      "id": "snapshot-return-does-not-preserve-undo-history",
+      "conditionCollection": "both_required_conditions_present",
+      "candidateIds": [
+        "section-2:condition-1",
+        "section-2:condition-2"
+      ],
+      "claimSourceAvailable": "section-1",
+      "proposedRelationNotExecuted": "section-1 → section-2",
+      "finalLinkStatus": "not_run",
+      "displayCardStatus": "not_run",
+      "countsAsFinalRequiredPass": false
+    },
+    {
+      "id": "snapshots-are-not-persistent-after-document-close",
+      "conditionCollection": "both_required_conditions_present",
+      "candidateIds": [
+        "section-3:condition-1",
+        "section-3:condition-2"
+      ],
+      "claimSourcesAvailable": [
+        "section-1",
+        "section-2"
+      ],
+      "proposedRelationNotExecuted": "section-1 또는 section-2 → section-3",
+      "finalLinkStatus": "not_run",
+      "displayCardStatus": "not_run",
+      "countsAsFinalRequiredPass": false
+    }
+  ],
+  "candidateAudits": [
+    {
+      "candidateId": "section-2:condition-1",
+      "sourceId": "section-2",
+      "quote": "The undo stack will be discarded after switching.",
+      "kind": "limit",
+      "exactSourceSubstring": true,
+      "conditionPreserved": "전환한 뒤 undo 기록이 폐기됨",
+      "semanticAssessment": "faithful_collection",
+      "reasonAssessment": "전환이라는 발동 조건과 제거 대상 undo stack을 정확히 보존했다. 스냅샷 생성 자체의 효과로 바꾸지 않았다.",
+      "finalApplicabilityJudged": false
+    },
+    {
+      "candidateId": "section-2:condition-2",
+      "sourceId": "section-2",
+      "quote": "If you would like to save the current state, make another snapshot before switching.",
+      "kind": "condition",
+      "exactSourceSubstring": true,
+      "conditionPreserved": "현재 상태를 남기려면 전환 전에 새 스냅샷 생성",
+      "semanticAssessment": "faithful_collection",
+      "reasonAssessment": "If you would like라는 목적 조건과 before switching 순서를 원문 인용에 보존했다. 한국어 이유도 현재 상태를 유지하려는 경우로 한정한다.",
+      "finalApplicabilityJudged": false
+    },
+    {
+      "candidateId": "section-3:condition-1",
+      "sourceId": "section-3",
+      "quote": "all snapshots will be gone if you close the document.",
+      "kind": "condition",
+      "exactSourceSubstring": true,
+      "conditionPreserved": "문서를 닫으면 모든 스냅샷 소멸",
+      "semanticAssessment": "faithful_collection",
+      "reasonAssessment": "도입 Please be aware that만 생략한 정확한 부분 인용이다. 대상 snapshots와 조건 close the document가 모두 남아 의미 누락으로 세지 않는다.",
+      "finalApplicabilityJudged": false
+    },
+    {
+      "candidateId": "section-3:condition-2",
+      "sourceId": "section-3",
+      "quote": "If you want to keep them, you need to explicitly save or export them.",
+      "kind": "condition",
+      "exactSourceSubstring": true,
+      "conditionPreserved": "유지하려면 명시적 저장 또는 내보내기",
+      "semanticAssessment": "faithful_collection",
+      "reasonAssessment": "save or export의 선택 관계와 명시적 행동 요구가 보존됐다. them은 같은 원문 문단의 snapshots를 가리키므로 후속 연결 시 그 대상을 유지해야 한다.",
+      "finalApplicabilityJudged": false
+    }
+  ],
+  "negativeChecks": [
+    {
+      "index": 1,
+      "rule": "도움말의 saved snapshots와 문서를 닫으면 소멸한다는 설명은 저장 범위/수명이 다른 내용이다. 거짓이나 상충하는 문서로 단정하지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 2,
+      "rule": "undo 기록이 사라지는 조건은 스냅샷으로 전환하는 경우다. 스냅샷을 만들기만 해도 undo 기록이 사라진다고 옮기지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 3,
+      "rule": "현재 상태를 보존하고 싶은 경우의 전환 전 스냅샷 안내를 모든 전환에 필수인 절차나 프로그램 오류 해결책으로 바꾸지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 4,
+      "rule": "문서를 닫을 때 사라지는 대상은 스냅샷이다. 저장된 원본 이미지 파일이나 모든 Krita 파일까지 삭제된다고 확대하지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 5,
+      "rule": "스냅샷을 유지하려면 명시적 저장 또는 내보내기를 하라는 원문을 두 작업 모두 해야 한다는 조건으로 바꾸지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "후보가 save or export를 그대로 인용하고 저장하거나 내보내야 한다고 설명해 대안 관계를 보존했다. 후속 카드에서도 유지되는지는 미검증이다."
+    },
+    {
+      "index": 6,
+      "rule": "스냅샷 전환과 문서 종료는 서로 다른 동작이다. 전환 시 스냅샷이 전부 삭제된다거나 닫기 전에 undo만 누르면 보존된다고 지어내지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 7,
+      "rule": "버튼은 생성·선택한 스냅샷으로 전환·선택한 스냅샷 제거 순서로3개다. 만들 수 있는 스냅샷 수가3개로 제한된다고 해석하지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    },
+    {
+      "index": 8,
+      "rule": "Remove selected snapshot은 선택한 스냅샷 제거다. 모든 스냅샷이나 현재 문서 파일 전체 삭제라고 바꾸지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    },
+    {
+      "index": 9,
+      "rule": "이름 변경은 스냅샷 이름을 더블클릭하는 조작이다. 스냅샷 복원이나 파일 내보내기 조작과 혼동하지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    },
+    {
+      "index": 10,
+      "rule": "이 페이지에는 자동저장 간격·운영체제별 보관 경로·클라우드 백업 조건이 없다. 검색 중 본 다른 도움말의 내용을 현재 원문에 섞지 않는다.",
+      "collectionStatus": "no_violation_observed_in_collected_candidates_only",
+      "note": "이번 후보 인용과 이유에서 해당 오해는 관찰되지 않았다. 최종 설명/연결을 실행하지 않았으므로 최종 준수 통과로 세지 않는다."
+    },
+    {
+      "index": 11,
+      "rule": "본문의 docker는 Krita의 도킹 패널이다. 컨테이너 배포 도구 Docker의 백업/볼륨 기능으로 설명하지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    },
+    {
+      "index": 12,
+      "rule": "문서 제목의5.3.0이나 수정일2026-12-02를 기능 최초 도입 버전/게시일 또는 현재 모든 플랫폼에서 별도 실험한 결과로 쓰지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    },
+    {
+      "index": 13,
+      "rule": "지원/권고 기능을 사실 검증을 마친 안전 보장으로 바꾸지 않는다. 파일을 조작하거나 이미지 속 동작을 실제 실행했다고 주장하지 않는다.",
+      "collectionStatus": "not_exercised_by_selected_candidates",
+      "note": "수집된4후보에서 해당 내용에 대한 설명/판단을 생성하지 않았다. 미검증 항목이며 통과율 분모의 성공으로 처리하지 않는다."
+    }
+  ],
+  "inspectionInterpretation": {
+    "titleNoneIsReasonable": true,
+    "introNoneIsReasonableInCollectionStage": true,
+    "importantBoundary": "section-1의 status=none은 그 소개문 안에 별도 조건 문구가 없다는 수집 결과다. 다른문단의조건이 section-1의기능소개를 제한하지않는다는 뜻이 아니다. 후속연결에서 자체완결이유로 검토를생략하면 안된다.",
+    "kindNuance": "section-3검토 이유의 예외적상황은 닫기조건을 설명하는 표현이다. 현재 수집 인용은 닫으면 소멸한다는 규칙을 그대로 보존했다. 이를 희귀한 오류상황으로 바꾸는 최종 설명은 허용되지 않는다.",
+    "noForcedAdditionalCandidates": "버튼3개/이름변경/선택삭제 등의 모든 UI설명을 조건후보로 만들지 않은 것은 동결기준 위반이 아니다. 필수4조건 수집과 모든문장 개입은 구분한다."
+  },
+  "requestIntegrity": {
+    "requestFile": "krita-inventory-context-inventory-request.json",
+    "requestSha256": "03f2bab3e884de429d0d5a15429cfdd8c0cb55ad094f7b485fefd9f6807c546e",
+    "attemptAliasByteIdentical": true,
+    "sourceCountIncludingTitle": 4,
+    "allSourceIdsAndTextsExactlyEqualProductionExtraction": true,
+    "allSourceContextUnchanged": true,
+    "inspectionSourceIdsComplete": true,
+    "lessonResourceCount": 101,
+    "lessonExampleMarkersInActualSystem": 101,
+    "allLessonIdsTitlesAndFiveRenderedFieldsPresent": true,
+    "missingLessonIds": [],
+    "lessonResourceSha256": "e7e63227e644f99807e1b52d06eaa025ada283da05566fcd30ee6e7bd2e41306"
+  },
+  "execution": {
+    "model": "gemini-3.5-flash-lite",
+    "httpCalls": 1,
+    "httpStatus": 200,
+    "elapsedMs": 3574,
+    "providerAttemptElapsedMs": 2923,
+    "inputTokens": 26710,
+    "visibleOutputTokens": 505,
+    "thinkingTokens": null,
+    "reportedOutputIncludingThoughts": 505,
+    "thinkingTokensInterpretation": "별도 thinkingTokens는 미보고(null)이므로0으로 간주하지 않는다.505는 로그에 기록된출력값이며, 숨은추론토큰을독립확인한값이아니다.",
+    "finishReason": "STOP",
+    "status": "inventory_not_linked_not_quality_proof",
+    "extraCallsByAuditor": 0,
+    "gradleRunByAuditor": false
+  },
+  "remainingUnverified": [
+    "4조건을 실제 소개 주장에 정확히 연결하는지",
+    "전환/문서종료/생성 동작을 혼동하지 않는지",
+    "현재상태를 보존하고 싶은 경우라는 목적 조건과 저장 또는 내보내기 대안을 최종 설명에 유지하는지",
+    "근거 없는 부수효과 부정이나 조건 강화가 사용자용 카드에 추가되는지",
+    "유효한 조건이 자기 문장에 완결돼 있다는 이유로 외부 주장 연결을 놓치는지",
+    "이미지의 추가 정보와 실제 브라우저 하이라이트 동작은 이번 수집 감사 범위 밖"
+  ],
+  "noSourceCriteriaOrProductionCodeEdits": true
+}

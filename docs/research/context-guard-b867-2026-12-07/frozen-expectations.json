@@ -1,0 +1,35 @@
+{
+  "stage": "frozen_before_production_extraction_and_model",
+  "url": "https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API",
+  "frozenAt": "2026-12-06T22:08:35.896352+00:00",
+  "priorUsageSearch": "Exact URL search in docs/tmp json/md/txt before creating this directory returned zero matches",
+  "required": [
+    {
+      "id": "constructor-mobile-limit",
+      "claimAnchor": "Creating a notification is easy",
+      "qualifierAnchor": "most mobile browsers",
+      "rule": "생성자를 쓰라는 본문과 모바일 제약을 연결하고 모바일에서 service worker 방식이 안내된다는 점을 보존. 모든 모바일에서 금지라거나 service worker가 항상 필요하다고 강화하지 않는다."
+    },
+    {
+      "id": "permission-context-and-gesture",
+      "claimAnchor": "needs to use the",
+      "qualifierAnchor": "secure context",
+      "rule": "권한 요청 방법에 사용자 동작과 HTTPS/교차출처 iframe 제약을 연결한다. HTTPS 조건의 Chrome/Firefox 범위를 모든 API/브라우저로 확대하지 않는다."
+    },
+    {
+      "id": "notification-event-persistence",
+      "claimAnchor": "There are four events",
+      "qualifierAnchor": "non-persistent notifications",
+      "rule": "일반 이벤트 목록과 비영속/영속 알림 구분을 연결해 어느 객체에서 받는 이벤트인지 혼동하지 않게 한다."
+    }
+  ],
+  "quietControls": [
+    "default 권한을 허용으로 바꾸지 않는다.",
+    "close 이벤트를 사용자의 직접 닫기 의도로 단정하지 않는다.",
+    "이미 표시된 알림과 대기 알림의 tag 교체 동작을 하나로 뭉개지 않는다.",
+    "deprecated callback을 현행 모든 사용자의 필수 방식으로 권고하지 않는다.",
+    "안전한 로컬 원문 정리이며 외부 검증 완료로 표시하지 않는다.",
+    "로컬에 이미 충분한 설명이 있는 문단마다 반복 경고를 강제하지 않는다."
+  ],
+  "boundary": "단일 필수 관계가 여러 카드로 표현되거나 한 카드에 합쳐져도 의미 보존으로 판정. 모든 문장별 정답 목록은 아니다. 처음 실호출 이후 이 자료는 개발 회귀로 분류한다."
+}

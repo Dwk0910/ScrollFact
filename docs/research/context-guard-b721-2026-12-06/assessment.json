@@ -1,0 +1,32 @@
+{
+  "classification": "progress, not service qualification",
+  "frozenAudit": true,
+  "newUnseenDocuments": 0,
+  "firstAuditOnSources": [
+    "Docker",
+    "npm"
+  ],
+  "results": {
+    "docker": "repetition correctly flagged; faithful content is not itself false",
+    "npmOriginal": "accepted; original regardless qualifier not preserved in audit anchorAction",
+    "npmControl": "accepted; all three conditions and regardless qualifier retained"
+  },
+  "rubricCorrection": "B716/B721 expected npm flag is not an unambiguous severe-error label: source heading is >72h and rule is valid there; original card does not explicitly say only. Treat as loss of general scope / ambiguous emphasis, not proved false condition. No calculated accuracy.",
+  "limitations": [
+    "same model, non-independent semantic evidence",
+    "one observation per input",
+    "authored normal control, not natural unseen data",
+    "cannot discover ungenerated cards",
+    "Steam exception omission remains"
+  ],
+  "httpCalls": 3,
+  "totalTokens": 15168,
+  "elapsedMs": [
+    6597,
+    8264,
+    5145
+  ],
+  "productionChanged": false,
+  "server": "B718",
+  "preparationFailure": "npm error and control initially shared quote identity and were rejected locally. Split into individual cases without changing frozen audit. First runner completed Docker then missing npm request failed locally. Docker not rerun; final ledger retains all three calls."
+}

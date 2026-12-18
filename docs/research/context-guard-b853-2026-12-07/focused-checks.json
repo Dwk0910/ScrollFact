@@ -1,0 +1,80 @@
+{
+  "phase": "focused-before-live",
+  "suites": [
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionInventoryTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionLinkerTest",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardInventoryCollectorTest",
+      "tests": "7",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardSignalPropagationTest",
+      "tests": "9",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardSignalReviewTest",
+      "tests": "16",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardSourceSignalsTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardStatementInventoryTest",
+      "tests": "14",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextInventoryCheckpointTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextInventoryIsolationTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchCapturedThinkingTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "total": 95,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "externalAiCalls": 0
+}

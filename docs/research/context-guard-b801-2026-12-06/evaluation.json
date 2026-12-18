@@ -1,0 +1,28 @@
+{
+  "classification": "first_unseen_source_production_baseline",
+  "url": "https://proton.me/support/delete-account",
+  "requiredLinksFound": 0,
+  "requiredLinksTotal": 2,
+  "falseLinksObserved": 0,
+  "cards": 0,
+  "returnedStatus": "completed",
+  "unreviewedSourceIds": [],
+  "httpCalls": 1,
+  "elapsedMs": 12843,
+  "reportedTokens": 34336,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 12300,
+      "inputTokens": 29381,
+      "outputTokens": 773,
+      "thinkingTokens": 4182
+    }
+  ],
+  "productionEnabledChange": false,
+  "extractionNoise": 5,
+  "meaningQuality": "failed_missing_applicability_links"
+}

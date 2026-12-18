@@ -1,0 +1,341 @@
+{
+  "comments" : [ ],
+  "document" : {
+    "url" : "https://tailscale.com/kb/1153/enabling-https",
+    "title" : "Enabling HTTPS"
+  },
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-6" : [ "Configure HTTPS" ],
+      "section-7" : [ "Configure HTTPS" ],
+      "section-8" : [ "Configure HTTPS" ],
+      "section-9" : [ "Configure HTTPS" ],
+      "section-10" : [ "Configure HTTPS" ],
+      "section-11" : [ "Configure HTTPS" ],
+      "section-12" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-13" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-14" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-15" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-16" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-17" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-18" : [ "Configure HTTPS", "Machine names in the public ledger" ],
+      "section-19" : [ "Configure HTTPS", "Provision TLS certificates for your devices" ],
+      "section-20" : [ "Configure HTTPS", "Provision TLS certificates for your devices" ],
+      "section-21" : [ "Configure HTTPS", "Provision TLS certificates for your devices" ],
+      "section-22" : [ "Configure HTTPS", "Provision TLS certificates for your devices" ],
+      "section-23" : [ "Configure HTTPS", "Using other TLS certificates" ],
+      "section-24" : [ "Configure HTTPS", "Using other TLS certificates" ],
+      "section-25" : [ "Disable HTTPS" ],
+      "section-26" : [ "Disable HTTPS" ],
+      "section-27" : [ "Disable HTTPS" ],
+      "section-28" : [ "Disable HTTPS" ],
+      "section-29" : [ "Disable HTTPS" ],
+      "section-30" : [ "Disable HTTPS" ],
+      "section-31" : [ "Check certificate status" ],
+      "section-32" : [ "Check certificate status" ],
+      "section-33" : [ "Check certificate status" ],
+      "section-34" : [ "Check certificate status" ],
+      "section-35" : [ "Check certificate status" ],
+      "section-36" : [ "Check certificate status" ],
+      "section-37" : [ "Check certificate status" ],
+      "section-38" : [ "Check certificate status" ],
+      "section-39" : [ "Check certificate status" ],
+      "section-40" : [ "Check certificate status" ],
+      "section-41" : [ "Check certificate status" ],
+      "section-42" : [ "Check certificate status" ],
+      "section-43" : [ "Check certificate status" ],
+      "section-44" : [ "Check certificate status" ],
+      "section-45" : [ "Check certificate status" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ol",
+      "sourceIds" : [ "section-7", "section-8", "section-9", "section-10", "section-11" ],
+      "precedingSourceId" : "section-6"
+    }, {
+      "id" : "list-2",
+      "kind" : "ol",
+      "sourceIds" : [ "section-27", "section-28" ],
+      "precedingSourceId" : "section-26"
+    }, {
+      "id" : "list-3",
+      "kind" : "ul",
+      "sourceIds" : [ "section-32", "section-33" ],
+      "precedingSourceId" : "section-31"
+    }, {
+      "id" : "list-4",
+      "kind" : "ol",
+      "sourceIds" : [ "section-35", "section-36", "section-37", "section-38" ],
+      "precedingSourceId" : "section-34"
+    }, {
+      "id" : "list-5",
+      "kind" : "ul",
+      "sourceIds" : [ "section-41", "section-42", "section-43", "section-44", "section-45" ],
+      "precedingSourceId" : "section-40"
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "markup" : [ {
+      "sourceId" : "section-11",
+      "tag" : "code",
+      "text" : "tailscale cert",
+      "start" : 66,
+      "end" : 80
+    }, {
+      "sourceId" : "section-12",
+      "tag" : "code",
+      "text" : "tail*NNNN*.ts.net",
+      "start" : 448,
+      "end" : 465
+    }, {
+      "sourceId" : "section-12",
+      "tag" : "code",
+      "text" : "tailnet-*NNNN*.ts.net",
+      "start" : 469,
+      "end" : 490
+    }, {
+      "sourceId" : "section-12",
+      "tag" : "code",
+      "text" : "yak-bebop.ts.net",
+      "start" : 588,
+      "end" : 604
+    }, {
+      "sourceId" : "section-15",
+      "tag" : "code",
+      "text" : "tailscale cert",
+      "start" : 193,
+      "end" : 207
+    }, {
+      "sourceId" : "section-18",
+      "tag" : "code",
+      "text" : "https://machine-name.tailNNNN.ts.net",
+      "start" : 176,
+      "end" : 212
+    }, {
+      "sourceId" : "section-18",
+      "tag" : "code",
+      "text" : "http://machine-name",
+      "start" : 239,
+      "end" : 258
+    }, {
+      "sourceId" : "section-19",
+      "tag" : "code",
+      "text" : "tailscale cert",
+      "start" : 6,
+      "end" : 20
+    }, {
+      "sourceId" : "section-19",
+      "tag" : "code",
+      "text" : "sudo",
+      "start" : 27,
+      "end" : 31
+    }, {
+      "sourceId" : "section-19",
+      "tag" : "code",
+      "text" : "*.ts.net",
+      "start" : 169,
+      "end" : 177
+    }, {
+      "sourceId" : "section-19",
+      "tag" : "code",
+      "text" : "tailscale.com/client/local.Client.GetCertificate",
+      "start" : 269,
+      "end" : 317
+    }, {
+      "sourceId" : "section-19",
+      "tag" : "code",
+      "text" : "tls.Config.GetCertificate",
+      "start" : 340,
+      "end" : 365
+    }, {
+      "sourceId" : "section-21",
+      "tag" : "code",
+      "text" : "tailscaled",
+      "start" : 226,
+      "end" : 236
+    } ]
+  },
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(1)::sf-paragraph(0)",
+    "text" : "Last validated: Dec 10, 2025"
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(1)::sf-paragraph(1)",
+    "text" : "View as Markdown"
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(1)",
+    "text" : "Connections between Tailscale nodes are secured with end-to-end encryption. Browsers, web APIs, and products like Visual Studio Code are not aware of that, however, and can warn users or disable features based on the fact that HTTP URLs to your tailnet services look unencrypted since they're not using TLS certificates, which is what those tools are expecting."
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(2)",
+    "text" : "To protect a website with an HTTPS URL, you need a TLS certificate from a public Certificate Authority (CA)."
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(3)",
+    "text" : "This feature uses the active tailnet name for your tailnet."
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(4)",
+    "text" : "To be able to provision TLS certificates for devices in your tailnet, you need to:"
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(1)",
+    "text" : "Open the DNS page of the admin console."
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(2)",
+    "text" : "Enable MagicDNS if not already enabled for your tailnet."
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(3)",
+    "text" : "Under HTTPS Certificates, select Enable HTTPS."
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(4)",
+    "text" : "Acknowledge that your machine names and your tailnet DNS name will be published on a public ledger."
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(5)",
+    "text" : "For each machine you are provisioning with a TLS certificate, run tailscale cert on the machine to obtain a certificate."
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(5)",
+    "text" : "All TLS certificates on the web are recorded in the Certificate Transparency (CT) append-only public ledger, which anyone can access to verify the validity of public certificates. Notably, this includes the fully qualified domain name of your devices. To avoid publicizing your organization name, such as your corporate domain, email address, or GitHub username, Tailscale provides you with a tailnet name. Each tailnet has a tailnet DNS name like tail*NNNN*.ts.net or tailnet-*NNNN*.ts.net, but you can also generate and select a randomized tailnet DNS name generated by Tailscale, like yak-bebop.ts.net."
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(6)",
+    "text" : "TLS certificates are issued based in your tailnet name. Right now, we don't permit changing your tailnet name (other than between your default tailnet DNS name and your randomly generated tailnet name)."
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > div:nth-of-type(1) > p",
+    "text" : "Although the certificate domain obscures the owner of the tailnet, the machine names are still published in the public ledger. Do not enable the HTTPS feature if any of your machine names contain sensitive information. You can edit your machine name before obtaining a certificate."
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(7)",
+    "text" : "The public ledger only provides information about the names of the TLS certificates; access to your devices is still restricted by Tailscale as normal. Additionally, only devices where you run tailscale cert will have their certificate in the public ledger."
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(8)",
+    "text" : "To summarize, the domain name that gets published on the public ledger is composed as follows:"
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(9)",
+    "text" : "MagicDNS automatically registers DNS names for devices in your network, using their machine name. If the machine name changes, the MagicDNS entry will change. You can edit your machine name to set it to a specific name."
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > div:nth-of-type(2) > p",
+    "text" : "You cannot obtain an HTTPS URL to go to a bare hostname, such as https://machine-name. If you obtain a TLS certificate for a node using MagicDNS, it will be accessible at both https://machine-name.tailNNNN.ts.net, using HTTPS, and also at http://machine-name, without HTTPS but using MagicDNS as a DNS nameserver."
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(10)",
+    "text" : "Using tailscale cert (with sudo as needed), Tailscale will automatically request a certificate for this machine on this domain, using Let's Encrypt. Tailscale creates a *.ts.net DNS TXT record for your nodes to complete their DNS-01 challenges. If you're using Go, the tailscale.com/client/local.Client.GetCertificate method implements the tls.Config.GetCertificate callback to do it all automatically. Your certificate's private key and your Let's Encrypt (ACME) account's private key are generated and stored locally on your machine and Tailscale never sees them."
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > div:nth-of-type(3) > p",
+    "text" : "It is possible to frequently request a new certificate and exceed Let's Encrypt's rate limits. As a result, you may find yourself waiting 34 hours until you can try again. For more information, refer to Let's Encrypt's rate limits documentation."
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(11)",
+    "text" : "The certificates provided by Let's Encrypt have a 90 day expiry and require periodic renewal. When a certificate is delivered as files on disk which you then move to an install location, such as when using tailscale cert, the tailscaled daemon doesn't know where to place a renewed certificate nor how to install it. So for any certificates that you create using tailscale cert, you are responsible for renewing the certificate."
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(12)",
+    "text" : "If a certificate is handled without the user initiating any file-based certificate installation, such as when using the Caddy integration of Tailscale, then the certificate will automatically be renewed without the user doing anything."
+  }, {
+    "id" : "section-23",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(13)",
+    "text" : "In addition to Let's Encrypt, Caddy provides a way to use certificates for your tailnet machines. For details, refer to Caddy certificates on Tailscale."
+  }, {
+    "id" : "section-24",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(14)",
+    "text" : "If you are manually installing a certificate from another certificate provider, consult their documentation for how to configure the machine and how to renew the certificate."
+  }, {
+    "id" : "section-25",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(15)",
+    "text" : "You can disable HTTPS for your tailnet, but this will break all links and connections that relied on HTTPS."
+  }, {
+    "id" : "section-26",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(16)",
+    "text" : "To disable HTTPS for your tailnet:"
+  }, {
+    "id" : "section-27",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(1)",
+    "text" : "Open the DNS page of the admin console."
+  }, {
+    "id" : "section-28",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(2)",
+    "text" : "Under HTTPS Certificates, select Disable HTTPS."
+  }, {
+    "id" : "section-29",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(17)",
+    "text" : "If HTTPS is disabled, the certificates for your machines are not revoked. This is so that you can re-enable the feature again for your tailnet if needed. You also cannot invalidate a certificate for a single machine."
+  }, {
+    "id" : "section-30",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(18)",
+    "text" : "If you want to re-enable HTTPS, it will be enabled with the active tailnet DNS name for your tailnet."
+  }, {
+    "id" : "section-31",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(19)",
+    "text" : "Within the Tailscale admin console, you can check the TLS certificate status for any machine in your network, provided the machine is:"
+  }, {
+    "id" : "section-32",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(1)",
+    "text" : "online for your tailnet"
+  }, {
+    "id" : "section-33",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(1) > li:nth-of-type(2)",
+    "text" : "running Tailscale v1.56 or later"
+  }, {
+    "id" : "section-34",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(20)",
+    "text" : "To check the certificate status:"
+  }, {
+    "id" : "section-35",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(3) > li:nth-of-type(1)",
+    "text" : "Open the Machines page of the admin console."
+  }, {
+    "id" : "section-36",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(3) > li:nth-of-type(2)",
+    "text" : "Find the machine whose certificate status you want to check. You can use the search bar or filters to find a machine."
+  }, {
+    "id" : "section-37",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(3) > li:nth-of-type(3)",
+    "text" : "Select the machine."
+  }, {
+    "id" : "section-38",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ol:nth-of-type(3) > li:nth-of-type(4)",
+    "text" : "Check the certificate status in the TLS certificate section of the machine page."
+  }, {
+    "id" : "section-39",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > div:nth-of-type(4) > p",
+    "text" : "If a machine is offline, Tailscale will not be able to report its certificate status."
+  }, {
+    "id" : "section-40",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > p:nth-of-type(21)",
+    "text" : "The following statuses can be reported for a machine's certificate:"
+  }, {
+    "id" : "section-41",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(1)",
+    "text" : "Valid"
+  }, {
+    "id" : "section-42",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(2)",
+    "text" : "Invalid"
+  }, {
+    "id" : "section-43",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(3)",
+    "text" : "Certificate expired"
+  }, {
+    "id" : "section-44",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(4)",
+    "text" : "No certificate found"
+  }, {
+    "id" : "section-45",
+    "selector" : "html > body > main > div > div > article > div:nth-of-type(2) > ul:nth-of-type(2) > li:nth-of-type(5)",
+    "text" : "Upgrade client to check status"
+  } ],
+  "sources" : [ ]
+}

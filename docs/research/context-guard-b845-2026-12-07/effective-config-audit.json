@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "1.0",
+  "auditedAtUtc": "2026-12-06T19:31:36.081621+00:00",
+  "auditType": "saved_final_request_generation_config_vs_unmodified_ledger",
+  "fieldPath": "generationConfig.thinkingConfig.thinkingLevel",
+  "auditActions": {
+    "providerApiCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "rawLedgerEdits": 0
+  },
+  "evidenceLimits": [
+    "실행기가 보관한 최종 request 필드값을 확인했다. 네트워크 패킷이나 제공자 내부의 적용 상태를 별도로 관측한 것은 아니다.",
+    "thinkingConfig 미지정은 wire_unspecified로 기록한다. 제공자 내부의 기본값이나 추론 유무를 추정하지 않는다.",
+    "원시 ledger와 metrics는 보존하며 정정은 별도 감사 문서에 기록한다.",
+    "원시 thoughts·signatures·비밀키·프롬프트 본문을 출력하거나 첨부하지 않는다."
+  ],
+  "batch": "B845",
+  "savedRequestArtifactCount": 9,
+  "executedTaskCount": 3,
+  "recordedHttpCalls": 4,
+  "effectiveThinkingTaskCounts": {
+    "MEDIUM": 1,
+    "HIGH": 2
+  },
+  "mismatchedTaskCount": 2,
+  "rawLedgerEvidence": {
+    "path": "tmp/context-guard-b845/ledger.json",
+    "sha256": "463174d0211a83c21e9c2d91cdba691e8b8ce72f0038d84a268fd9a5e9059cc0"
+  },
+  "executions": [
+    {
+      "label": "blender-graph-stream",
+      "model": "gemini-4-hydrogen",
+      "contract": "context-connection-graph",
+      "httpCalls": 2,
+      "ledgerRowIndex": 0,
+      "recordedThinkingLevel": "MEDIUM",
+      "effectiveRequestThinkingLevel": "MEDIUM",
+      "comparison": "matches_explicit_value",
+      "requestEvidence": {
+        "path": "tmp/context-guard-b845/blender-graph-stream-request.json",
+        "sha256": "833d929b6eaa5325429d08c12cfc871e45035e39a272b963acdd918df09d24d5",
+        "thinkingConfigPresent": true,
+        "thinkingLevel": "MEDIUM",
+        "maxOutputTokens": 16000,
+        "responseMimeType": "application/json",
+        "associatedExecutionLabels": [
+          "blender-graph-stream"
+        ],
+        "artifactClassification": "executed_request_or_identical_copy"
+      },
+      "executionAssociation": "ledger_request_sha256",
+      "ledgerRequestSha256": "833d929b6eaa5325429d08c12cfc871e45035e39a272b963acdd918df09d24d5",
+      "ledgerRequestSha256Matches": true
+    },
+    {
+      "label": "blender-graph-lite-stream",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "context-connection-graph",
+      "httpCalls": 1,
+      "ledgerRowIndex": 1,
+      "recordedThinkingLevel": "provider_default",
+      "effectiveRequestThinkingLevel": "HIGH",
+      "comparison": "recorded_provider_default_but_wire_high",
+      "requestEvidence": {
+        "path": "tmp/context-guard-b845/blender-graph-lite-stream-request.json",
+        "sha256": "5a8dd15772a761bddb7035223a3bd94e074154590b2058a24f8e3168db0ed610",
+        "thinkingConfigPresent": true,
+        "thinkingLevel": "HIGH",
+        "maxOutputTokens": 16000,
+        "responseMimeType": "application/json",
+        "associatedExecutionLabels": [
+          "blender-graph-lite-stream"
+        ],
+        "artifactClassification": "executed_request_or_identical_copy"
+      },
+      "executionAssociation": "ledger_request_sha256",
+      "ledgerRequestSha256": "5a8dd15772a761bddb7035223a3bd94e074154590b2058a24f8e3168db0ed610",
+      "ledgerRequestSha256Matches": true
+    },
+    {
+      "label": "blender-graph-lite-batch1",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "context-connection-graph",
+      "httpCalls": 1,
+      "ledgerRowIndex": 2,
+      "recordedThinkingLevel": "provider_default",
+      "effectiveRequestThinkingLevel": "HIGH",
+      "comparison": "recorded_provider_default_but_wire_high",
+      "requestEvidence": {
+        "path": "tmp/context-guard-b845/blender-graph-lite-batch1-request.json",
+        "sha256": "2841ba791fc279a092ab8ed705e3fb4a6fb3338782bc4ee386016b57d82e0b5c",
+        "thinkingConfigPresent": true,
+        "thinkingLevel": "HIGH",
+        "maxOutputTokens": 16000,
+        "responseMimeType": "application/json",
+        "associatedExecutionLabels": [
+          "blender-graph-lite-batch1"
+        ],
+        "artifactClassification": "executed_request_or_identical_copy"
+      },
+      "executionAssociation": "ledger_request_sha256",
+      "ledgerRequestSha256": "2841ba791fc279a092ab8ed705e3fb4a6fb3338782bc4ee386016b57d82e0b5c",
+      "ledgerRequestSha256Matches": true
+    }
+  ],
+  "savedRequestArtifacts": [
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-batch1-request.json",
+      "sha256": "2841ba791fc279a092ab8ed705e3fb4a6fb3338782bc4ee386016b57d82e0b5c",
+      "thinkingConfigPresent": true,
+      "thinkingLevel": "HIGH",
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [
+        "blender-graph-lite-batch1"
+      ],
+      "artifactClassification": "executed_request_or_identical_copy"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-request.json",
+      "sha256": "5a8dd15772a761bddb7035223a3bd94e074154590b2058a24f8e3168db0ed610",
+      "thinkingConfigPresent": true,
+      "thinkingLevel": "HIGH",
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [
+        "blender-graph-lite-stream"
+      ],
+      "artifactClassification": "executed_request_or_identical_copy"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-stream-request.json",
+      "sha256": "833d929b6eaa5325429d08c12cfc871e45035e39a272b963acdd918df09d24d5",
+      "thinkingConfigPresent": true,
+      "thinkingLevel": "MEDIUM",
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [
+        "blender-graph-stream"
+      ],
+      "artifactClassification": "executed_request_or_identical_copy"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-batch-1-request.json",
+      "sha256": "0cfd04cd5036527508f32826999daf2d9359237ebcd2a3d4bcea54cddea94b9e",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-batch-2-request.json",
+      "sha256": "4e814b01139aab06f4e2623df14dc9f0fa79c1376a7c73abf883753a3e6ff70d",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-batch-3-request.json",
+      "sha256": "21d235327bfbeb768a84f0b5e6ac178cf3f48dc2a1adef9a1b9ade110ecc49c7",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-batch-4-request.json",
+      "sha256": "406d3fcbaf97b4fb1f7c922d576afd88375877de98a08b446b5ecc2db8c6a02b",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-batch-5-request.json",
+      "sha256": "1e9d79e27fba412b61a2b46af81ee89e769b5b5050e5ae660e3efec004fd2503",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-request.json",
+      "sha256": "0b11784c3ff462f30b783cf9fce02dfbed38be6df00c08b939d48d1bd683016f",
+      "thinkingConfigPresent": false,
+      "thinkingLevel": null,
+      "maxOutputTokens": 16000,
+      "responseMimeType": "application/json",
+      "associatedExecutionLabels": [],
+      "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+    }
+  ],
+  "conclusion": "실행 3건 중 2건은 원장 provider_default와 달리 저장 최종 요청에 HIGH가 명시되어 있다.",
+  "rawArtifactsPreserved": [
+    {
+      "path": "tmp/context-guard-b845/ledger.json",
+      "sha256": "463174d0211a83c21e9c2d91cdba691e8b8ce72f0038d84a268fd9a5e9059cc0"
+    },
+    {
+      "path": "tmp/context-guard-b845/metrics/research-metrics.json",
+      "sha256": "9cc8a369194e9001c1d3eda459d782c87e15bd89a9859d8b22079babf1865351"
+    },
+    {
+      "path": "docs/research/context-guard-b845-2026-12-07/ledger.json",
+      "sha256": "463174d0211a83c21e9c2d91cdba691e8b8ce72f0038d84a268fd9a5e9059cc0"
+    },
+    {
+      "path": "docs/research/context-guard-b845-2026-12-07/metrics/research-metrics.json",
+      "sha256": "9cc8a369194e9001c1d3eda459d782c87e15bd89a9859d8b22079babf1865351"
+    }
+  ],
+  "interpretation": "Hydrogen 전체는 명시적 MEDIUM, Lite 전체와 첫 4후보는 명시적 HIGH다. Lite 두 실행의 생성 설정 동일성은 유지되지만 Hydrogen과 Lite를 동일 추론 설정의 비교로 해석할 수 없다.",
+  "causalClaim": "설정 기록 오류만으로 지연·비용·의미 오류의 원인을 확정하지 않는다. 새 통제 비교를 실행하지 않았다."
+}

@@ -1,0 +1,14 @@
+{
+  "reviews" : [ {
+    "anchorAction" : "Volumes are not pruned by default during system prune, and --volumes flag is required to remove unused anonymous volumes.",
+    "cardId" : "context-1",
+    "evidenceSourceIds" : [ "section-32", "section-35" ],
+    "fidelity" : "faithful",
+    "reason" : "앵커(section-32)에서는 system prune 시 볼륨이 기본적으로 정리되지 않으며 --volumes 플래그를 통해 익명 볼륨을 함께 삭제할 수 있음을 설명하고 있고, 관련 구문(section-35)은 --volumes 플래그가 포함된 명령어 실행 시의 경고 출력을 보여주며 이 규칙을 예시로 확인시켜 줍니다. 카드의 설명, 경계 조건, 제목 모두 원문 내용과 정확히 일치하며 충실합니다.",
+    "relatedAction" : "Displays the warning output of docker system prune with --volumes flag including anonymous volumes.",
+    "relationship" : "repetition"
+  } ],
+  "flaggedCardIds" : [ "context-1" ],
+  "acceptedCardIds" : [ ],
+  "status" : "audited_not_quality_proof"
+}

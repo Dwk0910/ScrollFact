@@ -1,0 +1,48 @@
+{
+  "inspections" : [ {
+    "links" : [ ],
+    "reason" : "이 제목 구문에는 문서 전체의 주제를 나타내는 단순한 명시적 표현 외에 외부에서 범위를 제한하거나 변경하는 조건이 존재하지 않습니다.",
+    "sourceId" : "$title",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드에서 웹을 더 비공개로 탐색할 수 있다는 일반적인 설명이며, 이를 제한하거나 변경하는 다른 섹션의 조건이 없습니다.",
+    "sourceId" : "section-1",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "기기에 저장되는 정보가 제한된다는 설명이며, 자체 조건 후보 외에 이 주장을 변경하는 다른 섹션의 조건이 없습니다.",
+    "sourceId" : "section-2",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 세션 시작과 종료 조건을 설명하며, 자체 조건 외에 이 주장을 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-3",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드 브라우징 시 발생하는 사항에 대한 도입부이며, 자체적인 실질적 행동 주장이 아닌 목록 소개 문구로 별도의 외부 조건이 요구되지 않습니다.",
+    "sourceId" : "section-4",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "자동 로그인되지 않는다는 설명과 웹사이트의 데이터 수집에 대한 내용으로, 다른 섹션의 조건이 이 주장을 변경하지 않습니다.",
+    "sourceId" : "section-5",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 종료 후 사이트 데이터나 기록이 유지되지 않는다는 설명이며, 이를 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-6",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "북마크와 다운로드 파일은 유지된다는 설명이며, 이를 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-7",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드의 한계에 대한 설명으로, 활동이 완전히 보이지 않게 하지는 않는다는 내용이며 외부 조건에 의해 의미가 변경되지 않습니다.",
+    "sourceId" : "section-8",
+    "status" : "no_link"
+  } ]
+}

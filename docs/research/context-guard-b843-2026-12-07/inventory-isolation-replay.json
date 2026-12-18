@@ -1,0 +1,1324 @@
+{
+  "kind" : "offline_inventory_isolation_replay",
+  "newAiCalls" : 0,
+  "localHttpRequests" : 1,
+  "newQualityMeasurement" : false,
+  "originalStrictValidationFails" : true,
+  "sourcePayloadUnchanged" : true,
+  "wholeRequestDataEqual" : true,
+  "caseSha256" : "4c56d89f6aa49b970554e4b9e242d86beee9c15a13a2820bf1d11e442f6c7865",
+  "providerAnswerSha256" : "ecb1bd0223065ae31b02028f7c33e0eb5de76f3e5f569d7ca3fb05d7046159d9",
+  "inventory" : {
+    "candidates" : [ {
+      "id" : "section-5:condition-1",
+      "sourceId" : "section-5",
+      "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+      "kind" : "limit",
+      "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+    }, {
+      "id" : "section-9:condition-1",
+      "sourceId" : "section-9",
+      "quote" : "Actual packing will happen on the next save of the blend-file.",
+      "kind" : "condition",
+      "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+    }, {
+      "id" : "section-13:condition-1",
+      "sourceId" : "section-13",
+      "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+      "kind" : "condition",
+      "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+    }, {
+      "id" : "section-13:condition-2",
+      "sourceId" : "section-13",
+      "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+      "kind" : "condition",
+      "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+    }, {
+      "id" : "section-14:condition-1",
+      "sourceId" : "section-14",
+      "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+      "kind" : "exception",
+      "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+    }, {
+      "id" : "section-21:condition-1",
+      "sourceId" : "section-21",
+      "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "kind" : "exception",
+      "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+    }, {
+      "id" : "section-23:condition-1",
+      "sourceId" : "section-23",
+      "quote" : "if the final file exists already, it will overwrite it.",
+      "kind" : "exception",
+      "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+    }, {
+      "id" : "section-25:condition-1",
+      "sourceId" : "section-25",
+      "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "kind" : "exception",
+      "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+    }, {
+      "id" : "section-27:condition-1",
+      "sourceId" : "section-27",
+      "quote" : "if the final file exists already, it will overwrite it.",
+      "kind" : "exception",
+      "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+    }, {
+      "id" : "section-36:condition-1",
+      "sourceId" : "section-36",
+      "quote" : "If the original file path still exists, mark it as unpacked.",
+      "kind" : "condition",
+      "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+    }, {
+      "id" : "section-36:condition-2",
+      "sourceId" : "section-36",
+      "quote" : "Note that it won’t be automatically reloaded from the drive.",
+      "kind" : "limit",
+      "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+    }, {
+      "id" : "section-40:condition-1",
+      "sourceId" : "section-40",
+      "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+      "kind" : "condition",
+      "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+    }, {
+      "id" : "section-44:condition-1",
+      "sourceId" : "section-44",
+      "quote" : "Actual packing will happen on the next save of the blend-file.",
+      "kind" : "condition",
+      "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+    } ],
+    "status" : "inventory_partial",
+    "unlinkedCandidateIds" : [ "section-5:condition-1", "section-9:condition-1", "section-13:condition-1", "section-13:condition-2", "section-14:condition-1", "section-21:condition-1", "section-23:condition-1", "section-25:condition-1", "section-27:condition-1", "section-36:condition-1", "section-36:condition-2", "section-40:condition-1", "section-44:condition-1" ],
+    "unreviewedSourceIds" : [ "section-37", "section-38" ],
+    "inspections" : [ {
+      "sourceId" : "$title",
+      "status" : "none",
+      "reason" : "제목 문자열이며 자격 요건이나 제안, 예외 조항이 포함되어 있지 않습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-1",
+      "status" : "none",
+      "reason" : "블렌더의 파일 내장 기능과 공유 장점을 설명하는 일반 서술문으로 자격 조건이나 제한이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-2",
+      "status" : "none",
+      "reason" : "선물 상자 아이콘 표시 여부를 확인하는 방법 설명으로 조건문이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-3",
+      "status" : "none",
+      "reason" : "경고 제목 레이블 자체에는 구체적인 자격 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-4",
+      "status" : "none",
+      "reason" : "일부 외부 파일을 포장할 수 없다는 경고 도입부로 상세 조건은 다음 문장에 기술되어 있습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-5",
+      "status" : "found",
+      "reason" : "시퀀스 편집기의 동영상이나 무비 클립 같은 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한을 규정합니다.",
+      "items" : [ {
+        "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+        "kind" : "limit",
+        "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+      } ]
+    }, {
+      "sourceId" : "section-6",
+      "status" : "none",
+      "reason" : "참조 표제어로 조건이나 제한이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-7",
+      "status" : "none",
+      "reason" : "패널 경로 안내로 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-8",
+      "status" : "none",
+      "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-9",
+      "status" : "found",
+      "reason" : "실제 패킹이 블렌드 파일의 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+      "items" : [ {
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+      } ]
+    }, {
+      "sourceId" : "section-10",
+      "status" : "none",
+      "reason" : "참조 표제어로 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-11",
+      "status" : "none",
+      "reason" : "패널 경로 안내로 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-12",
+      "status" : "none",
+      "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-13",
+      "status" : "found",
+      "reason" : "자동 패킹 기능이 작동하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 전제 조건과 대상 범위를 규정합니다.",
+      "items" : [ {
+        "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+        "kind" : "condition",
+        "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+      }, {
+        "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+        "kind" : "condition",
+        "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+      } ]
+    }, {
+      "sourceId" : "section-14",
+      "status" : "found",
+      "reason" : "옵션을 비활성화할 때의 예외적 효과와 이후 새로운 외부 파일에 대한 미적용 조건을 설명합니다.",
+      "items" : [ {
+        "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+        "kind" : "exception",
+        "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+      } ]
+    }, {
+      "sourceId" : "section-15",
+      "status" : "none",
+      "reason" : "단일 파일을 아이콘 클릭으로 패킹할 수 있다는 단순 조작 설명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-16",
+      "status" : "none",
+      "reason" : "참조 표제어입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-17",
+      "status" : "none",
+      "reason" : "패널 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-18",
+      "status" : "none",
+      "reason" : "메뉴 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-19",
+      "status" : "none",
+      "reason" : "언패킹 개요 설명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-20",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-21",
+      "status" : "found",
+      "reason" : "최종 파일이 이미 존재하는 경우 새로 생성하는 대신 기존 파일을 사용하는 예외 조건을 규정합니다.",
+      "items" : [ {
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+      } ]
+    }, {
+      "sourceId" : "section-22",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-23",
+      "status" : "found",
+      "reason" : "기존 파일이 존재할 경우 덮어쓴다는 예외적 동작 방식을 규정합니다.",
+      "items" : [ {
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+      } ]
+    }, {
+      "sourceId" : "section-24",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-25",
+      "status" : "found",
+      "reason" : "원래 위치에 언패킹할 때 최종 파일이 존재하면 새로 만들지 않고 해당 파일을 사용한다는 예외를 규정합니다.",
+      "items" : [ {
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+      } ]
+    }, {
+      "sourceId" : "section-26",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-27",
+      "status" : "found",
+      "reason" : "원래 위치에 파일이 존재할 때 덮어쓴다는 예외적 동작을 설명합니다.",
+      "items" : [ {
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+      } ]
+    }, {
+      "sourceId" : "section-28",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-29",
+      "status" : "none",
+      "reason" : "자동 패킹 옵션만 비활성화한다는 설명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-30",
+      "status" : "none",
+      "reason" : "단일 파일 언패킹 방법 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-31",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-32",
+      "status" : "none",
+      "reason" : "실제 파일 쓰기나 드라이브 로딩 없이 마크만 변경한다는 정의입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-33",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-34",
+      "status" : "none",
+      "reason" : "로컬 경로에 파일 언패킹을 수행한다는 설명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-35",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-36",
+      "status" : "found",
+      "reason" : "원래 파일 경로가 여전히 존재할 때의 조건 및 자동 로드되지 않는 제한 사항을 규정합니다.",
+      "items" : [ {
+        "quote" : "If the original file path still exists, mark it as unpacked.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+      }, {
+        "quote" : "Note that it won’t be automatically reloaded from the drive.",
+        "kind" : "limit",
+        "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+      } ]
+    }, {
+      "sourceId" : "section-37",
+      "status" : "uncertain",
+      "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-38",
+      "status" : "uncertain",
+      "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-39",
+      "status" : "none",
+      "reason" : "옵션 라벨명입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-40",
+      "status" : "found",
+      "reason" : "원래 파일 경로가 존재하지 않는다는 조건 하에 언패킹 및 드라이브 저장을 수행합니다.",
+      "items" : [ {
+        "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+      } ]
+    }, {
+      "sourceId" : "section-41",
+      "status" : "none",
+      "reason" : "참조 표제어입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-42",
+      "status" : "none",
+      "reason" : "패널 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-43",
+      "status" : "none",
+      "reason" : "메뉴 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-44",
+      "status" : "found",
+      "reason" : "링크된 라이브러리 파일 패킹 시 실제 패킹은 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+      "items" : [ {
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+      } ]
+    }, {
+      "sourceId" : "section-45",
+      "status" : "none",
+      "reason" : "참조 표제어입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-46",
+      "status" : "none",
+      "reason" : "패널 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-47",
+      "status" : "none",
+      "reason" : "메뉴 경로 안내입니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-48",
+      "status" : "none",
+      "reason" : "링크된 라이브러리 언패킹 설명입니다.",
+      "items" : [ ]
+    } ],
+    "failureCode" : "CONTEXT_CONDITION_INVENTORY",
+    "collectionIssues" : [ {
+      "sourceId" : "section-37",
+      "location" : "/inspections/37/items/0/quote",
+      "reason" : "quote",
+      "matchingOtherSourceIds" : [ "section-38" ]
+    } ],
+    "inputFingerprint" : "c0b6e4452f3ab59f6fe241f09fd37b81fa57c7db1caf85f980d68d7512c1a2cc"
+  },
+  "events" : [ {
+    "stage" : "context-inventory-finish",
+    "value" : {
+      "finishReason" : "STOP",
+      "inputTokens" : 0,
+      "outputTokens" : 0
+    }
+  }, {
+    "stage" : "context-inventory-batch-output",
+    "value" : {
+      "candidates" : [ {
+        "id" : "section-5:condition-1",
+        "sourceId" : "section-5",
+        "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+        "kind" : "limit",
+        "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+      }, {
+        "id" : "section-9:condition-1",
+        "sourceId" : "section-9",
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+      }, {
+        "id" : "section-13:condition-1",
+        "sourceId" : "section-13",
+        "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+        "kind" : "condition",
+        "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+      }, {
+        "id" : "section-13:condition-2",
+        "sourceId" : "section-13",
+        "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+        "kind" : "condition",
+        "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+      }, {
+        "id" : "section-14:condition-1",
+        "sourceId" : "section-14",
+        "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+        "kind" : "exception",
+        "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+      }, {
+        "id" : "section-21:condition-1",
+        "sourceId" : "section-21",
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+      }, {
+        "id" : "section-23:condition-1",
+        "sourceId" : "section-23",
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+      }, {
+        "id" : "section-25:condition-1",
+        "sourceId" : "section-25",
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+      }, {
+        "id" : "section-27:condition-1",
+        "sourceId" : "section-27",
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+      }, {
+        "id" : "section-36:condition-1",
+        "sourceId" : "section-36",
+        "quote" : "If the original file path still exists, mark it as unpacked.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+      }, {
+        "id" : "section-36:condition-2",
+        "sourceId" : "section-36",
+        "quote" : "Note that it won’t be automatically reloaded from the drive.",
+        "kind" : "limit",
+        "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+      }, {
+        "id" : "section-40:condition-1",
+        "sourceId" : "section-40",
+        "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+      }, {
+        "id" : "section-44:condition-1",
+        "sourceId" : "section-44",
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+      } ],
+      "status" : "inventory_partial",
+      "unlinkedCandidateIds" : [ "section-5:condition-1", "section-9:condition-1", "section-13:condition-1", "section-13:condition-2", "section-14:condition-1", "section-21:condition-1", "section-23:condition-1", "section-25:condition-1", "section-27:condition-1", "section-36:condition-1", "section-36:condition-2", "section-40:condition-1", "section-44:condition-1" ],
+      "unreviewedSourceIds" : [ "section-37", "section-38" ],
+      "inspections" : [ {
+        "sourceId" : "$title",
+        "status" : "none",
+        "reason" : "제목 문자열이며 자격 요건이나 제안, 예외 조항이 포함되어 있지 않습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-1",
+        "status" : "none",
+        "reason" : "블렌더의 파일 내장 기능과 공유 장점을 설명하는 일반 서술문으로 자격 조건이나 제한이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-2",
+        "status" : "none",
+        "reason" : "선물 상자 아이콘 표시 여부를 확인하는 방법 설명으로 조건문이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-3",
+        "status" : "none",
+        "reason" : "경고 제목 레이블 자체에는 구체적인 자격 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-4",
+        "status" : "none",
+        "reason" : "일부 외부 파일을 포장할 수 없다는 경고 도입부로 상세 조건은 다음 문장에 기술되어 있습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-5",
+        "status" : "found",
+        "reason" : "시퀀스 편집기의 동영상이나 무비 클립 같은 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한을 규정합니다.",
+        "items" : [ {
+          "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+          "kind" : "limit",
+          "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-6",
+        "status" : "none",
+        "reason" : "참조 표제어로 조건이나 제한이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-7",
+        "status" : "none",
+        "reason" : "패널 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-8",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-9",
+        "status" : "found",
+        "reason" : "실제 패킹이 블렌드 파일의 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "Actual packing will happen on the next save of the blend-file.",
+          "kind" : "condition",
+          "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+        } ]
+      }, {
+        "sourceId" : "section-10",
+        "status" : "none",
+        "reason" : "참조 표제어로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-11",
+        "status" : "none",
+        "reason" : "패널 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-12",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-13",
+        "status" : "found",
+        "reason" : "자동 패킹 기능이 작동하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 전제 조건과 대상 범위를 규정합니다.",
+        "items" : [ {
+          "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+          "kind" : "condition",
+          "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+        }, {
+          "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+          "kind" : "condition",
+          "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-14",
+        "status" : "found",
+        "reason" : "옵션을 비활성화할 때의 예외적 효과와 이후 새로운 외부 파일에 대한 미적용 조건을 설명합니다.",
+        "items" : [ {
+          "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+          "kind" : "exception",
+          "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+        } ]
+      }, {
+        "sourceId" : "section-15",
+        "status" : "none",
+        "reason" : "단일 파일을 아이콘 클릭으로 패킹할 수 있다는 단순 조작 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-16",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-17",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-18",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-19",
+        "status" : "none",
+        "reason" : "언패킹 개요 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-20",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-21",
+        "status" : "found",
+        "reason" : "최종 파일이 이미 존재하는 경우 새로 생성하는 대신 기존 파일을 사용하는 예외 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "kind" : "exception",
+          "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+        } ]
+      }, {
+        "sourceId" : "section-22",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-23",
+        "status" : "found",
+        "reason" : "기존 파일이 존재할 경우 덮어쓴다는 예외적 동작 방식을 규정합니다.",
+        "items" : [ {
+          "quote" : "if the final file exists already, it will overwrite it.",
+          "kind" : "exception",
+          "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+        } ]
+      }, {
+        "sourceId" : "section-24",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-25",
+        "status" : "found",
+        "reason" : "원래 위치에 언패킹할 때 최종 파일이 존재하면 새로 만들지 않고 해당 파일을 사용한다는 예외를 규정합니다.",
+        "items" : [ {
+          "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "kind" : "exception",
+          "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+        } ]
+      }, {
+        "sourceId" : "section-26",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-27",
+        "status" : "found",
+        "reason" : "원래 위치에 파일이 존재할 때 덮어쓴다는 예외적 동작을 설명합니다.",
+        "items" : [ {
+          "quote" : "if the final file exists already, it will overwrite it.",
+          "kind" : "exception",
+          "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-28",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-29",
+        "status" : "none",
+        "reason" : "자동 패킹 옵션만 비활성화한다는 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-30",
+        "status" : "none",
+        "reason" : "단일 파일 언패킹 방법 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-31",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-32",
+        "status" : "none",
+        "reason" : "실제 파일 쓰기나 드라이브 로딩 없이 마크만 변경한다는 정의입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-33",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-34",
+        "status" : "none",
+        "reason" : "로컬 경로에 파일 언패킹을 수행한다는 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-35",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-36",
+        "status" : "found",
+        "reason" : "원래 파일 경로가 여전히 존재할 때의 조건 및 자동 로드되지 않는 제한 사항을 규정합니다.",
+        "items" : [ {
+          "quote" : "If the original file path still exists, mark it as unpacked.",
+          "kind" : "condition",
+          "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+        }, {
+          "quote" : "Note that it won’t be automatically reloaded from the drive.",
+          "kind" : "limit",
+          "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+        } ]
+      }, {
+        "sourceId" : "section-37",
+        "status" : "uncertain",
+        "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-38",
+        "status" : "uncertain",
+        "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-39",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-40",
+        "status" : "found",
+        "reason" : "원래 파일 경로가 존재하지 않는다는 조건 하에 언패킹 및 드라이브 저장을 수행합니다.",
+        "items" : [ {
+          "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+          "kind" : "condition",
+          "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+        } ]
+      }, {
+        "sourceId" : "section-41",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-42",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-43",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-44",
+        "status" : "found",
+        "reason" : "링크된 라이브러리 파일 패킹 시 실제 패킹은 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "Actual packing will happen on the next save of the blend-file.",
+          "kind" : "condition",
+          "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+        } ]
+      }, {
+        "sourceId" : "section-45",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-46",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-47",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-48",
+        "status" : "none",
+        "reason" : "링크된 라이브러리 언패킹 설명입니다.",
+        "items" : [ ]
+      } ],
+      "failureCode" : "CONTEXT_CONDITION_INVENTORY",
+      "collectionIssues" : [ {
+        "sourceId" : "section-37",
+        "location" : "/inspections/37/items/0/quote",
+        "reason" : "quote",
+        "matchingOtherSourceIds" : [ "section-38" ]
+      } ],
+      "possibleMisattributedSourceIds" : [ "section-38" ]
+    }
+  }, {
+    "stage" : "context-inventory-failure",
+    "value" : {
+      "type" : "ReaderValidationFailure",
+      "code" : "CONTEXT_CONDITION_INVENTORY",
+      "sourceId" : "section-37",
+      "location" : "/inspections/37/items/0/quote",
+      "reason" : "quote",
+      "issues" : [ {
+        "sourceId" : "section-37",
+        "location" : "/inspections/37/items/0/quote",
+        "reason" : "quote",
+        "matchingOtherSourceIds" : [ "section-38" ]
+      } ]
+    }
+  }, {
+    "stage" : "context-inventory-output",
+    "value" : {
+      "candidates" : [ {
+        "id" : "section-5:condition-1",
+        "sourceId" : "section-5",
+        "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+        "kind" : "limit",
+        "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+      }, {
+        "id" : "section-9:condition-1",
+        "sourceId" : "section-9",
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+      }, {
+        "id" : "section-13:condition-1",
+        "sourceId" : "section-13",
+        "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+        "kind" : "condition",
+        "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+      }, {
+        "id" : "section-13:condition-2",
+        "sourceId" : "section-13",
+        "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+        "kind" : "condition",
+        "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+      }, {
+        "id" : "section-14:condition-1",
+        "sourceId" : "section-14",
+        "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+        "kind" : "exception",
+        "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+      }, {
+        "id" : "section-21:condition-1",
+        "sourceId" : "section-21",
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+      }, {
+        "id" : "section-23:condition-1",
+        "sourceId" : "section-23",
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+      }, {
+        "id" : "section-25:condition-1",
+        "sourceId" : "section-25",
+        "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+      }, {
+        "id" : "section-27:condition-1",
+        "sourceId" : "section-27",
+        "quote" : "if the final file exists already, it will overwrite it.",
+        "kind" : "exception",
+        "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+      }, {
+        "id" : "section-36:condition-1",
+        "sourceId" : "section-36",
+        "quote" : "If the original file path still exists, mark it as unpacked.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+      }, {
+        "id" : "section-36:condition-2",
+        "sourceId" : "section-36",
+        "quote" : "Note that it won’t be automatically reloaded from the drive.",
+        "kind" : "limit",
+        "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+      }, {
+        "id" : "section-40:condition-1",
+        "sourceId" : "section-40",
+        "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+        "kind" : "condition",
+        "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+      }, {
+        "id" : "section-44:condition-1",
+        "sourceId" : "section-44",
+        "quote" : "Actual packing will happen on the next save of the blend-file.",
+        "kind" : "condition",
+        "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+      } ],
+      "status" : "inventory_partial",
+      "unlinkedCandidateIds" : [ "section-5:condition-1", "section-9:condition-1", "section-13:condition-1", "section-13:condition-2", "section-14:condition-1", "section-21:condition-1", "section-23:condition-1", "section-25:condition-1", "section-27:condition-1", "section-36:condition-1", "section-36:condition-2", "section-40:condition-1", "section-44:condition-1" ],
+      "unreviewedSourceIds" : [ "section-37", "section-38" ],
+      "inspections" : [ {
+        "sourceId" : "$title",
+        "status" : "none",
+        "reason" : "제목 문자열이며 자격 요건이나 제안, 예외 조항이 포함되어 있지 않습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-1",
+        "status" : "none",
+        "reason" : "블렌더의 파일 내장 기능과 공유 장점을 설명하는 일반 서술문으로 자격 조건이나 제한이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-2",
+        "status" : "none",
+        "reason" : "선물 상자 아이콘 표시 여부를 확인하는 방법 설명으로 조건문이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-3",
+        "status" : "none",
+        "reason" : "경고 제목 레이블 자체에는 구체적인 자격 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-4",
+        "status" : "none",
+        "reason" : "일부 외부 파일을 포장할 수 없다는 경고 도입부로 상세 조건은 다음 문장에 기술되어 있습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-5",
+        "status" : "found",
+        "reason" : "시퀀스 편집기의 동영상이나 무비 클립 같은 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한을 규정합니다.",
+        "items" : [ {
+          "quote" : "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+          "kind" : "limit",
+          "reason" : "시퀀스 편집기의 동영상이나 무비 클립 등 무거운 외부 파일은 블렌드 파일에 포장할 수 없다는 제한 사항을 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-6",
+        "status" : "none",
+        "reason" : "참조 표제어로 조건이나 제한이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-7",
+        "status" : "none",
+        "reason" : "패널 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-8",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-9",
+        "status" : "found",
+        "reason" : "실제 패킹이 블렌드 파일의 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "Actual packing will happen on the next save of the blend-file.",
+          "kind" : "condition",
+          "reason" : "실제 패킹 처리가 블렌드 파일의 다음 저장 시점에 이루어진다는 실행 조건을 나타냅니다."
+        } ]
+      }, {
+        "sourceId" : "section-10",
+        "status" : "none",
+        "reason" : "참조 표제어로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-11",
+        "status" : "none",
+        "reason" : "패널 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-12",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내로 조건이 없습니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-13",
+        "status" : "found",
+        "reason" : "자동 패킹 기능이 작동하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 전제 조건과 대상 범위를 규정합니다.",
+        "items" : [ {
+          "quote" : "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+          "kind" : "condition",
+          "reason" : "옵션이 활성화될 때 기존 또는 나중에 추가된 적격 외부 파일이 대상이 되는 조건을 나타냅니다."
+        }, {
+          "quote" : "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+          "kind" : "condition",
+          "reason" : "기능이 효과를 발휘하기 위해 블렌드 파일을 드라이브에 저장해야 한다는 필수 전제 조건을 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-14",
+        "status" : "found",
+        "reason" : "옵션을 비활성화할 때의 예외적 효과와 이후 새로운 외부 파일에 대한 미적용 조건을 설명합니다.",
+        "items" : [ {
+          "quote" : "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+          "kind" : "exception",
+          "reason" : "옵션을 해제해도 기존 파일이 언패킹되지는 않는 예외와, 이후 외부 파일이 자동 패킹 대상에서 제외되는 조건을 설명합니다."
+        } ]
+      }, {
+        "sourceId" : "section-15",
+        "status" : "none",
+        "reason" : "단일 파일을 아이콘 클릭으로 패킹할 수 있다는 단순 조작 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-16",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-17",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-18",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-19",
+        "status" : "none",
+        "reason" : "언패킹 개요 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-20",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-21",
+        "status" : "found",
+        "reason" : "최종 파일이 이미 존재하는 경우 새로 생성하는 대신 기존 파일을 사용하는 예외 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "kind" : "exception",
+          "reason" : "최종 파일이 이미 존재할 경우 새로 언패킹하지 않고 기존 파일을 사용한다는 예외 규칙을 제시합니다."
+        } ]
+      }, {
+        "sourceId" : "section-22",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-23",
+        "status" : "found",
+        "reason" : "기존 파일이 존재할 경우 덮어쓴다는 예외적 동작 방식을 규정합니다.",
+        "items" : [ {
+          "quote" : "if the final file exists already, it will overwrite it.",
+          "kind" : "exception",
+          "reason" : "최종 파일이 이미 존재할 때 기존 파일을 덮어쓴다는 동작 예외를 설명합니다."
+        } ]
+      }, {
+        "sourceId" : "section-24",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-25",
+        "status" : "found",
+        "reason" : "원래 위치에 언패킹할 때 최종 파일이 존재하면 새로 만들지 않고 해당 파일을 사용한다는 예외를 규정합니다.",
+        "items" : [ {
+          "quote" : "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "kind" : "exception",
+          "reason" : "원래 위치에 언패킹할 때 파일이 이미 존재하면 언패킹을 건너뛰고 기존 파일을 사용한다는 예외입니다."
+        } ]
+      }, {
+        "sourceId" : "section-26",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-27",
+        "status" : "found",
+        "reason" : "원래 위치에 파일이 존재할 때 덮어쓴다는 예외적 동작을 설명합니다.",
+        "items" : [ {
+          "quote" : "if the final file exists already, it will overwrite it.",
+          "kind" : "exception",
+          "reason" : "원래 위치에 파일이 존재할 경우 덮어쓰는 동작 예외를 규정합니다."
+        } ]
+      }, {
+        "sourceId" : "section-28",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-29",
+        "status" : "none",
+        "reason" : "자동 패킹 옵션만 비활성화한다는 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-30",
+        "status" : "none",
+        "reason" : "단일 파일 언패킹 방법 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-31",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-32",
+        "status" : "none",
+        "reason" : "실제 파일 쓰기나 드라이브 로딩 없이 마크만 변경한다는 정의입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-33",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-34",
+        "status" : "none",
+        "reason" : "로컬 경로에 파일 언패킹을 수행한다는 설명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-35",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-36",
+        "status" : "found",
+        "reason" : "원래 파일 경로가 여전히 존재할 때의 조건 및 자동 로드되지 않는 제한 사항을 규정합니다.",
+        "items" : [ {
+          "quote" : "If the original file path still exists, mark it as unpacked.",
+          "kind" : "condition",
+          "reason" : "원래 파일 경로가 여전히 존재한다는 전제 조건을 제시합니다."
+        }, {
+          "quote" : "Note that it won’t be automatically reloaded from the drive.",
+          "kind" : "limit",
+          "reason" : "드라이브에서 자동으로 다시 로드되지 않는다는 제약 사항을 명시합니다."
+        } ]
+      }, {
+        "sourceId" : "section-37",
+        "status" : "uncertain",
+        "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-38",
+        "status" : "uncertain",
+        "reason" : "수집 응답의 원문 연결이 일치하지 않아 이 구간을 다시 확인해야 합니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-39",
+        "status" : "none",
+        "reason" : "옵션 라벨명입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-40",
+        "status" : "found",
+        "reason" : "원래 파일 경로가 존재하지 않는다는 조건 하에 언패킹 및 드라이브 저장을 수행합니다.",
+        "items" : [ {
+          "quote" : "If the original file path does not exist, mark it as unpacked and write it to drive.",
+          "kind" : "condition",
+          "reason" : "원래 파일 경로가 존재하지 않는다는 조건에서만 언패킹 및 드라이브 쓰기가 실행됩니다."
+        } ]
+      }, {
+        "sourceId" : "section-41",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-42",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-43",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-44",
+        "status" : "found",
+        "reason" : "링크된 라이브러리 파일 패킹 시 실제 패킹은 다음 저장 시점에 일어난다는 실행 시점 조건을 규정합니다.",
+        "items" : [ {
+          "quote" : "Actual packing will happen on the next save of the blend-file.",
+          "kind" : "condition",
+          "reason" : "링크된 라이브러리의 실제 패킹이 블렌드 파일의 다음 저장 시점에 이루어진다는 조건입니다."
+        } ]
+      }, {
+        "sourceId" : "section-45",
+        "status" : "none",
+        "reason" : "참조 표제어입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-46",
+        "status" : "none",
+        "reason" : "패널 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-47",
+        "status" : "none",
+        "reason" : "메뉴 경로 안내입니다.",
+        "items" : [ ]
+      }, {
+        "sourceId" : "section-48",
+        "status" : "none",
+        "reason" : "링크된 라이브러리 언패킹 설명입니다.",
+        "items" : [ ]
+      } ],
+      "failureCode" : "CONTEXT_CONDITION_INVENTORY",
+      "collectionIssues" : [ {
+        "sourceId" : "section-37",
+        "location" : "/inspections/37/items/0/quote",
+        "reason" : "quote",
+        "matchingOtherSourceIds" : [ "section-38" ]
+      } ],
+      "inputFingerprint" : "c0b6e4452f3ab59f6fe241f09fd37b81fa57c7db1caf85f980d68d7512c1a2cc"
+    }
+  } ],
+  "recordedContext" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-6" : [ "Pack Data", "Pack Resources" ],
+      "section-7" : [ "Pack Data", "Pack Resources" ],
+      "section-8" : [ "Pack Data", "Pack Resources" ],
+      "section-9" : [ "Pack Data", "Pack Resources" ],
+      "section-10" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-11" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-12" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-13" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-14" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-15" : [ "Pack Data", "Selective Packing" ],
+      "section-16" : [ "Unpack Data", "Unpack Resources" ],
+      "section-17" : [ "Unpack Data", "Unpack Resources" ],
+      "section-18" : [ "Unpack Data", "Unpack Resources" ],
+      "section-19" : [ "Unpack Data", "Unpack Resources" ],
+      "section-20" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-21" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-22" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-23" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-24" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-25" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-26" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-27" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-28" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-29" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-30" : [ "Unpack Data", "Selective Unpacking" ],
+      "section-31" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-32" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-33" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-34" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-35" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-36" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-37" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-38" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-39" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-40" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-41" : [ "Pack Linked Libraries" ],
+      "section-42" : [ "Pack Linked Libraries" ],
+      "section-43" : [ "Pack Linked Libraries" ],
+      "section-44" : [ "Pack Linked Libraries" ],
+      "section-45" : [ "Unpack Linked Libraries" ],
+      "section-46" : [ "Unpack Linked Libraries" ],
+      "section-47" : [ "Unpack Linked Libraries" ],
+      "section-48" : [ "Unpack Linked Libraries" ]
+    },
+    "lists" : [ ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "markup" : [ {
+      "sourceId" : "section-21",
+      "tag" : "code",
+      "text" : "//",
+      "start" : 40,
+      "end" : 42
+    } ]
+  },
+  "currentContext" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-6" : [ "Pack Data", "Pack Resources" ],
+      "section-7" : [ "Pack Data", "Pack Resources" ],
+      "section-8" : [ "Pack Data", "Pack Resources" ],
+      "section-9" : [ "Pack Data", "Pack Resources" ],
+      "section-10" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-11" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-12" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-13" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-14" : [ "Pack Data", "Automatically Pack Resources" ],
+      "section-15" : [ "Pack Data", "Selective Packing" ],
+      "section-16" : [ "Unpack Data", "Unpack Resources" ],
+      "section-17" : [ "Unpack Data", "Unpack Resources" ],
+      "section-18" : [ "Unpack Data", "Unpack Resources" ],
+      "section-19" : [ "Unpack Data", "Unpack Resources" ],
+      "section-20" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-21" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-22" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-23" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-24" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-25" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-26" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-27" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-28" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-29" : [ "Unpack Data", "Unpack Resources", "Options" ],
+      "section-30" : [ "Unpack Data", "Selective Unpacking" ],
+      "section-31" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-32" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-33" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-34" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-35" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-36" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-37" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-38" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-39" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-40" : [ "Unpack Data", "Selective Unpacking", "Options" ],
+      "section-41" : [ "Pack Linked Libraries" ],
+      "section-42" : [ "Pack Linked Libraries" ],
+      "section-43" : [ "Pack Linked Libraries" ],
+      "section-44" : [ "Pack Linked Libraries" ],
+      "section-45" : [ "Unpack Linked Libraries" ],
+      "section-46" : [ "Unpack Linked Libraries" ],
+      "section-47" : [ "Unpack Linked Libraries" ],
+      "section-48" : [ "Unpack Linked Libraries" ]
+    },
+    "lists" : [ ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "markup" : [ {
+      "sourceId" : "section-21",
+      "tag" : "code",
+      "text" : "//",
+      "start" : 40,
+      "end" : 42
+    } ]
+  }
+}

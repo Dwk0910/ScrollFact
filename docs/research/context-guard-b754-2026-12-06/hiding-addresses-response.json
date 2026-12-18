@@ -1,0 +1,253 @@
+{
+  "decisions" : [ {
+    "aMeaning" : "문서 제목으로 버전을 숨기면서 온라인 상태로 유지하는 방법을 안내함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기는 방법과 설정 절차를 설명함",
+    "bObservations" : [ {
+      "effect" : "문서 삭제가 항상 가능하지 않음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전을 숨겨서 메뉴에서 숨기는 방법을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전 숨기기 설정 절차를 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "id" : "p1",
+    "reason" : "B는 제목이 다루는 주제에 대한 세부 절차와 배경을 제공할 뿐 의미나 범위를 한정하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "문서 제목으로 버전을 숨기면서 온라인 상태로 유지하는 방법을 안내함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 문서에 여전히 접근할 수 있는 범위와 경로를 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자는 버전 탭에서 모든 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "p2",
+    "reason" : "B는 숨김 처리의 결과나 접근성을 설명할 뿐 제목 자체의 의미를 한정하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "프로젝트 버전을 관리할 때 메뉴가 복잡해질 수 있는 문제를 언급함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 비활성화하는 방법을 안내함",
+    "bObservations" : [ {
+      "effect" : "문서 삭제가 항상 가능하지 않음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전을 숨겨서 메뉴에서 숨기는 방법을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전 숨기기 설정 절차를 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "id" : "p3",
+    "reason" : "B는 A에서 제기된 문제에 대한 해결 방법을 제공하며 A의 조건을 변경하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "프로젝트 버전을 관리할 때 메뉴가 복잡해질 수 있는 문제를 언급함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 접근성과 관련된 추가 정보를 제공함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자는 버전 탭에서 모든 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "p4",
+    "reason" : "B는 버전 가시성에 대한 세부 사항을 제공하며 A의 의미나 전제를 변경하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "메뉴가 압도적으로 복잡해지는 상황에 대한 제목을 나타냄",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 비활성화하는 방법을 안내함",
+    "bObservations" : [ {
+      "effect" : "문서 삭제가 항상 가능하지 않음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전을 숨겨서 메뉴에서 숨기는 방법을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전 숨기기 설정 절차를 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "id" : "p5",
+    "reason" : "B는 제목이 가리키는 주제에 대한 본문 설명 및 해결책임",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "메뉴가 압도적으로 복잡해지는 상황에 대한 제목을 나타냄",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 접근성과 관련된 추가 정보를 제공함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자는 버전 탭에서 모든 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "p6",
+    "reason" : "B는 메뉴 관련 추가 동작이나 결과 정보를 설명하며 제목을 직접 한정하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전을 비활성화하거나 숨겨서 메뉴에서 보이지 않게 하고 문서를 온라인에 유지하는 방법을 설명함",
+    "aReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "bEffect" : "숨김 처리된 버전이라도 링크나 버전 탭을 통해 여전히 접근할 수 있음을 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명하여 숨김의 한계를 정의",
+      "statementId" : "section-4:s1",
+      "verdict" : "requires_condition"
+    }, {
+      "effect" : "버전 탭에서 숨겨진 버전을 볼 수 있음을 설명하여 예외 사항을 보완",
+      "statementId" : "section-4:s2",
+      "verdict" : "requires_condition"
+    } ],
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "p7",
+    "reason" : "B는 A의 숨김 처리가 실제로 적용될 때의 범위와 예외(여전히 접근 가능한 상태)를 규정하므로 조건이 됨",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "숨겨진 버전의 문서도 링크나 버전 탭을 통해 여전히 접근하고 볼 수 있음을 설명함",
+    "aReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기는 설정 방법을 단계별로 안내함",
+    "bObservations" : [ {
+      "effect" : "문서 삭제가 항상 가능하지 않음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전을 숨겨서 메뉴에서 숨기는 방법을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전 숨기기 설정 절차를 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "id" : "p8",
+    "reason" : "B는 단순히 기능을 수행하는 절차를 안내할 뿐 A의 가시성 상태를 변경하거나 한정하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인을 안내함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 비활성화하는 방법을 안내함",
+    "bObservations" : [ {
+      "effect" : "문서 삭제가 항상 가능하지 않음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전을 숨겨서 메뉴에서 숨기는 방법을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "버전 숨기기 설정 절차를 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "id" : "p9",
+    "reason" : "B는 관련 절차를 설명할 뿐 A의 참조 안내에 영향을 주지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인을 안내함",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 접근성과 관련된 추가 정보를 제공함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자는 버전 탭에서 모든 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "p10",
+    "reason" : "B는 버전 접근성에 대한 세부 사항이며 A의 참조 안내를 제한하거나 수정하지 않음",
+    "verdict" : "no_dependency"
+  } ]
+}

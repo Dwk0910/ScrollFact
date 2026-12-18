@@ -1,0 +1,6 @@
+{
+  "hypothesis": "123-source full review may exceed 30-second client deadline; do not equate timeout with semantic failure. One longer attempt, same source/prompt/schema/model, no concurrent retry.",
+  "maximumCalls": 1,
+  "maximumWaitMs": 90000,
+  "previousTimeoutUsage": "unknown, not zero"
+}

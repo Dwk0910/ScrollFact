@@ -1,0 +1,52 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서의 제목으로 별도의 주장이나 조건이 없는 네비게이션 및 안내용 텍스트입니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증의 정의와 법적 효력을 자체적으로 완결성 있게 설명합니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증 발급 방법 1(IC 주민등록증 태그)을 자체적으로 안내합니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "IC 주민등록증 발급의 세부 절차와 비용 정보를 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증 발급 방법 2(주민센터 방문 QR 코드 촬영)를 자체적으로 안내합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "현장 QR 촬영 발급의 세부 절차, 비용 및 재방문 조건을 자체적으로 설명합니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "온라인, 금융, 비금융, 병원 등 모바일 주민등록증 사용처를 자체적으로 안내합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전 국민이 전국 어디서나 발급 가능한 국민 신분증이라는 종합적인 취지를 설명합니다."
+  } ],
+  "decisions" : [ ]
+}

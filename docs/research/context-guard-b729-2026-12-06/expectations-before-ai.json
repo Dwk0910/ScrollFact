@@ -1,0 +1,93 @@
+{
+  "firstUse": true,
+  "source": "https://peps.python.org/pep-0541/",
+  "requirements": [
+    "Abandonment is ALL three conditions; twelve months alone is insufficient. Unreachable references contact attempts and six-week window.",
+    "Continued maintenance and name reuse are distinct actions with distinct ALL lists; no cross-assignment of notability/download requirements.",
+    "No forced reassignment against reachable owner and no removal solely for abandonment must qualify relevant actions.",
+    "Packaging Workgroup discretion can override unmet requirements; do not invent a blanket owner-consent exception.",
+    "Invalid-project ANY list must not become ALL; infringement MAY removal must not become automatic removal.",
+    "Historical npm/CPAN/GitHub practices are attributed prior art, not PyPI current rules."
+  ],
+  "evaluation": "Compare semantic fidelity and completeness separately from structural status. Not a legal recommendation.",
+  "sourceChecks": [
+    {
+      "claim": "section-62",
+      "requires": [
+        "section-63",
+        "section-64",
+        "section-65"
+      ],
+      "operator": "ALL",
+      "additionalContext": [
+        "section-57",
+        "section-61"
+      ],
+      "note": "Three conjunctive abandonment requirements; contact and six weeks contextualize unreachable."
+    },
+    {
+      "claim": "section-67",
+      "requires": [
+        "section-68",
+        "section-69",
+        "section-70",
+        "section-71",
+        "section-72"
+      ],
+      "operator": "ALL",
+      "additionalContext": [
+        "section-73",
+        "section-108"
+      ],
+      "note": "Maintenance transfer; discretion nuance must not turn into arbitrary automatic transfer."
+    },
+    {
+      "claim": "section-75",
+      "requires": [
+        "section-76",
+        "section-77",
+        "section-78",
+        "section-79",
+        "section-80",
+        "section-81"
+      ],
+      "operator": "ALL",
+      "additionalContext": [
+        "section-74",
+        "section-108"
+      ],
+      "note": "Name reuse differs from continued maintenance; abandonment alone never removal."
+    },
+    {
+      "claim": "section-87",
+      "requires": [
+        "section-88",
+        "section-89",
+        "section-90",
+        "section-91",
+        "section-92",
+        "section-93",
+        "section-94",
+        "section-95",
+        "section-96"
+      ],
+      "operator": "ANY",
+      "note": "Do not require all nine invalidity reasons."
+    },
+    {
+      "claim": "section-100",
+      "requires": [
+        "section-101",
+        "section-102",
+        "section-103",
+        "section-104"
+      ],
+      "operator": "ANY_MAY",
+      "additionalContext": [
+        "section-99",
+        "section-105"
+      ],
+      "note": "Possible infringement/discretion; not automatic removal."
+    }
+  ]
+}

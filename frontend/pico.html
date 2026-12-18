@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다이얼 연결 · ScrollFact</title></head>
+<body><main>
+<header>ScrollFact</header>
+<h1>다이얼 연결</h1>
+<p>USB로 연결한 Pico를 선택하세요. 연결 후 이 탭을 열어 두고 기사 탭에서 ScrollFact 패널을 펼쳐 주세요.</p>
+<section><strong id="status" role="status">연결 대기 중</strong><output id="reading"></output>
+<button id="connect">Pico 연결</button></section>
+<label><input type="checkbox" id="reverse"> 회전과 앞뒤 버튼 방향 반전</label>
+<dl><dt>문맥 분석</dt><dd>원문을 한 문단씩 이동</dd>
+<dt>의견 분석</dt><dd>선택한 관점의 의견을 하나씩 펼쳐 보기</dd>
+<dt>버튼</dt><dd>1 이전 · 2 모터 정지(미보정 시 진동 전환) · 3 다음</dd><dt>모터 보정</dt><dd>축을 비우고 1과 3을 1.5초간 함께 누른 뒤 놓으세요. 잠시 후 자동으로 왕복합니다.</dd></dl>
+</main><script type="module" src="/src/pico/main.ts"></script></body></html>

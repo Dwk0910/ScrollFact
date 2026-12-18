@@ -1,0 +1,791 @@
+{
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 브라우징 시 저장되는 정보가 제한되는 조건입니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "Your Incognito session ends when you close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션이 종료되는 조건을 설명합니다."
+  }, {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:",
+    "kind" : "condition",
+    "reason" : "구글 계정이나 다른 웹사이트에 자동 로그인되지 않는 조건입니다."
+  }, {
+    "id" : "section-6:condition-1",
+    "sourceId" : "section-6",
+    "quote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:",
+    "kind" : "condition",
+    "reason" : "시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건입니다."
+  }, {
+    "id" : "section-7:condition-1",
+    "sourceId" : "section-7",
+    "quote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 종료 시 북마크와 다운로드 파일은 유지되는 조건입니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드가 프라이버시를 유지해주지만 활동이 완전히 보이지 않게 하지는 않는다는 한계와 조건입니다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "Mac: Press ⌘ + Shift + n.",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "In Incognito mode, third-party cookies are blocked by default.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본적으로 차단되는 조건입니다."
+  }, {
+    "id" : "section-17:condition-2",
+    "sourceId" : "section-17",
+    "quote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+    "kind" : "exception",
+    "reason" : "예외적으로 특정 사이트에서 타사 쿠키를 허용할 수 있는 예외 조항입니다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "To end your Incognito session, you must close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 하는 필수 조건입니다."
+  }, {
+    "id" : "section-19:condition-1",
+    "sourceId" : "section-19",
+    "quote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+    "kind" : "condition",
+    "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건입니다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 창을 닫는 방법과 조건입니다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Mac: At the top left, select Close .",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 창을 닫는 방법과 조건입니다."
+  } ],
+  "unlinkedCandidateIds" : [ "section-2:condition-1", "section-3:condition-1", "section-5:condition-1", "section-6:condition-1", "section-7:condition-1", "section-8:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-17:condition-2", "section-18:condition-1", "section-19:condition-1", "section-22:condition-1", "section-23:condition-1" ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "starts",
+      "claimQuote" : "When you open an Incognito window, Chrome starts a separate browsing session. Your Incognito session ends when you close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-3",
+      "qualifierAction" : "ends when you close all",
+      "relation" : "세션 종료 조건이 모든 시크릿 창을 닫는 것임을 명시하는 조건과 직접 연동됩니다.",
+      "scope" : "browsing session",
+      "target" : "Incognito window",
+      "time" : "When you open an Incognito window"
+    } ]
+  }, {
+    "candidateId" : "section-5:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t automatically sign you into",
+      "relation" : "section-5는 시크릿 모드에서 자동 로그인이 되지 않는 구체적인 제한 내용을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "claimAction" : "sign you into",
+      "claimQuote" : "Chrome doesn’t automatically sign you into your Google Account or other websites: This won’t change how data is collected by the websites you visit and the services they use, including Google. Sites may still be able to gather information about you even when you’re not signed in.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-5",
+      "qualifierAction" : "doesn’t automatically sign you into",
+      "relation" : "자동 로그인되지 않는 조건이 웹사이트의 데이터 수집 방식에는 영향을 주지 않는다는 세부 조건을 설명합니다.",
+      "scope" : "Google Account or other websites",
+      "target" : "user",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn't retain site data",
+      "relation" : "section-6은 시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건을 구체화합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "claimAction" : "retain",
+      "claimQuote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited: During your Incognito session, Chrome temporarily keeps some information, like cookies and site data, to help websites work and support navigation. This information is removed when the Incognito session ends.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-6",
+      "qualifierAction" : "doesn't retain site data",
+      "relation" : "세션 종료 후 데이터가 제거되기 전 세션 중에는 임시로 정보를 유지한다는 조건이 결합됩니다.",
+      "scope" : "site data or a record of the sites you visited",
+      "target" : "Chrome",
+      "time" : "After your Incognito session ends"
+    } ]
+  }, {
+    "candidateId" : "section-7:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "retains bookmarks that you save and files that you download",
+      "relation" : "section-7은 시크릿 모드에서도 북마크와 다운로드 파일은 예외적으로 유지된다는 조건을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you exit Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "claimAction" : "retains",
+      "claimQuote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito: Bookmarks you add and reading list items you save will be available in your regular browsing sessions. Files that you download will remain on your device until you delete them.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-7",
+      "qualifierAction" : "retains bookmarks that you save and files that you download",
+      "relation" : "시크릿 모드 종료 시에도 북마크와 다운로드 파일은 유지된다는 예외적 보존 조건을 설명합니다.",
+      "scope" : "bookmarks and downloaded files",
+      "target" : "Chrome",
+      "time" : "when you exit Incognito"
+    } ]
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t make you invisible",
+      "relation" : "section-8은 시크릿 모드가 기기 내 저장을 제한하더라도 활동이 완전히 보이지 않게 하지는 않는다는 한계를 설명합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "claimAction" : "keep",
+      "claimQuote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible. Websites you visit, including Google sites, and organizations that manage your network, like your school, employer, or internet service provider, may be able to observe your activity in Incognito. Websites you visit that use Google services also share information about your activity on their sites with Google, including for advertising purposes, as described in the Privacy Policy.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-8",
+      "qualifierAction" : "doesn’t make you invisible",
+      "relation" : "시크릿 모드가 프라이버시를 도우면서도 네트워크 관리자나 웹사이트에 의해 관찰될 수 있다는 한계 조건을 명시합니다.",
+      "scope" : "browsing",
+      "target" : "device",
+      "time" : "While Incognito"
+    } ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "Press",
+      "claimQuote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-15",
+      "qualifierAction" : "Press Ctrl + Shift + n",
+      "relation" : "특정 운영체제 환경에서 시크릿 창을 열기 위한 단축키 사용 조건을 명시합니다.",
+      "scope" : "Windows, Linux, Chrome OS, or Googlebook",
+      "target" : "keyboard shortcut",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "Press",
+      "claimQuote" : "Mac: Press ⌘ + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-16",
+      "qualifierAction" : "Press ⌘ + Shift + n",
+      "relation" : "Mac 운영체제 환경에서 시크릿 창을 열기 위한 단축키 사용 조건을 명시합니다.",
+      "scope" : "Mac",
+      "target" : "keyboard shortcut",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "are blocked",
+      "claimQuote" : "In Incognito mode, third-party cookies are blocked by default. If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site. Learn how to temporarily allow third-party cookies for a specific site.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "temporarily allowing them",
+      "relation" : "타사 쿠키가 기본 차단되지만 사이트가 작동하지 않을 때 예외적으로 허용할 수 있는 조건이 연결됩니다.",
+      "scope" : "In Incognito mode",
+      "target" : "third-party cookies",
+      "time" : "by default"
+    } ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "continue",
+      "claimQuote" : "If you’re browsing in an Incognito window and you open another one, your Incognito session continues in the new window. To end your Incognito session, you must close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "must close all Incognito windows",
+      "relation" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 한다는 필수 조건과 연결됩니다.",
+      "scope" : "Incognito window",
+      "target" : "Incognito session",
+      "time" : "When browsing in an Incognito window"
+    } ]
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "find",
+      "claimQuote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open. To close an Incognito window:",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-19",
+      "qualifierAction" : "have multiple Incognito windows open",
+      "relation" : "아이콘 옆 숫자를 통해 여러 시크릿 창이 열려 있는지 판별하는 조건이 연결됩니다.",
+      "scope" : "at the top right, next to the Incognito icon",
+      "target" : "number",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "select",
+      "claimQuote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-22",
+      "qualifierAction" : "select Close",
+      "relation" : "특정 운영체제에서 창을 닫는 구체적인 방법과 조건을 설명합니다.",
+      "scope" : "Windows, Chromebook, or Googlebook",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "select",
+      "claimQuote" : "Mac: At the top left, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-23",
+      "qualifierAction" : "select Close",
+      "relation" : "Mac 환경에서 창을 닫는 구체적인 방법과 조건을 설명합니다.",
+      "scope" : "Mac",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  } ],
+  "unreviewedSourceIds" : [ "section-2", "section-3", "section-5", "section-6", "section-7", "section-8", "section-15", "section-16", "section-17", "section-18", "section-19", "section-22", "section-23" ],
+  "rejectedTargets" : [ {
+    "candidateId" : "section-3:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-5:condition-1",
+    "targetIndex" : 1,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "targetIndex" : 1,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-7:condition-1",
+    "targetIndex" : 1,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "targetIndex" : 1,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  } ],
+  "status" : "partial",
+  "selfContainedCandidateIds" : [ ],
+  "heldLinks" : [ ],
+  "proposedLinks" : [ {
+    "claimSourceId" : "section-2",
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t automatically sign you into",
+      "relation" : "section-5는 시크릿 모드에서 자동 로그인이 되지 않는 구체적인 제한 내용을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    },
+    "qualifierSourceId" : "section-5",
+    "candidateId" : "section-5:condition-1",
+    "qualifierQuote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:"
+  }, {
+    "claimSourceId" : "section-2",
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn't retain site data",
+      "relation" : "section-6은 시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건을 구체화합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    },
+    "qualifierSourceId" : "section-6",
+    "candidateId" : "section-6:condition-1",
+    "qualifierQuote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:"
+  }, {
+    "claimSourceId" : "section-2",
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "retains bookmarks that you save and files that you download",
+      "relation" : "section-7은 시크릿 모드에서도 북마크와 다운로드 파일은 예외적으로 유지된다는 조건을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you exit Incognito"
+    },
+    "qualifierSourceId" : "section-7",
+    "candidateId" : "section-7:condition-1",
+    "qualifierQuote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:"
+  }, {
+    "claimSourceId" : "section-2",
+    "assessment" : {
+      "applicability" : "narrows_general",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t make you invisible",
+      "relation" : "section-8은 시크릿 모드가 기기 내 저장을 제한하더라도 활동이 완전히 보이지 않게 하지는 않는다는 한계를 설명합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    },
+    "qualifierSourceId" : "section-8",
+    "candidateId" : "section-8:condition-1",
+    "qualifierQuote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible."
+  } ],
+  "unreviewedClaimSourceIds" : [ ],
+  "claimInspections" : [ {
+    "links" : [ ],
+    "reason" : "제목은 문서 전체의 주제를 나타내는 표현으로 별도의 조건이나 제약 사항이 없어 링크가 필요하지 않습니다.",
+    "sourceId" : "$title",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드에서 웹을 더 비공개로 탐색할 수 있다는 개요적 설명으로 추가 조건이 필요하지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-5:condition-1",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t automatically sign you into",
+      "relation" : "section-5는 시크릿 모드에서 자동 로그인이 되지 않는 구체적인 제한 내용을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-6:condition-1",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn't retain site data",
+      "relation" : "section-6은 시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건을 구체화합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-7:condition-1",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "retains bookmarks that you save and files that you download",
+      "relation" : "section-7은 시크릿 모드에서도 북마크와 다운로드 파일은 예외적으로 유지된다는 조건을 보완합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you exit Incognito"
+    }, {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-8:condition-1",
+      "claimAction" : "limits",
+      "claimQuote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-2",
+      "qualifierAction" : "doesn’t make you invisible",
+      "relation" : "section-8은 시크릿 모드가 기기 내 저장을 제한하더라도 활동이 완전히 보이지 않게 하지는 않는다는 한계를 설명합니다.",
+      "scope" : "device",
+      "target" : "information",
+      "time" : "When you’re browsing in Incognito"
+    } ],
+    "reason" : "시크릿 모드에서 저장되는 정보가 제한된다는 선언은 후속 섹션들의 구체적인 자동 로그인 방지, 데이터 미유지, 북마크 유지, 가시성 한계 등의 조건에 의해 구체화됩니다.",
+    "sourceId" : "section-2",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-3:condition-1",
+      "claimAction" : "starts",
+      "claimQuote" : "When you open an Incognito window, Chrome starts a separate browsing session. Your Incognito session ends when you close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-3",
+      "qualifierAction" : "ends when you close all",
+      "relation" : "세션 종료 조건이 모든 시크릿 창을 닫는 것임을 명시하는 조건과 직접 연동됩니다.",
+      "scope" : "browsing session",
+      "target" : "Incognito window",
+      "time" : "When you open an Incognito window"
+    } ],
+    "reason" : "시크릿 창을 열 때 세션이 시작되고 모든 창을 닫을 때 종료된다는 규칙은 세션 종료 조건과 직접 연결됩니다.",
+    "sourceId" : "section-3",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드 탐색 시 하위 항목들을 안내하는 도입부 역할로 자체적인 동작 청크가 없어 링크가 필요하지 않습니다.",
+    "sourceId" : "section-4",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-5:condition-1",
+      "claimAction" : "sign you into",
+      "claimQuote" : "Chrome doesn’t automatically sign you into your Google Account or other websites: This won’t change how data is collected by the websites you visit and the services they use, including Google. Sites may still be able to gather information about you even when you’re not signed in.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-5",
+      "qualifierAction" : "doesn’t automatically sign you into",
+      "relation" : "자동 로그인되지 않는 조건이 웹사이트의 데이터 수집 방식에는 영향을 주지 않는다는 세부 조건을 설명합니다.",
+      "scope" : "Google Account or other websites",
+      "target" : "user",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "구글 계정이나 웹사이트에 자동 로그인되지 않는 조건과 그에 따른 데이터 수집 특성을 설명합니다.",
+    "sourceId" : "section-5",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-6:condition-1",
+      "claimAction" : "retain",
+      "claimQuote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited: During your Incognito session, Chrome temporarily keeps some information, like cookies and site data, to help websites work and support navigation. This information is removed when the Incognito session ends.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-6",
+      "qualifierAction" : "doesn't retain site data",
+      "relation" : "세션 종료 후 데이터가 제거되기 전 세션 중에는 임시로 정보를 유지한다는 조건이 결합됩니다.",
+      "scope" : "site data or a record of the sites you visited",
+      "target" : "Chrome",
+      "time" : "After your Incognito session ends"
+    } ],
+    "reason" : "시크릿 세션 종료 후 사이트 데이터나 방문 기록을 유지하지 않는다는 조건과 세션 중 임시 유지되는 특성을 설명합니다.",
+    "sourceId" : "section-6",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-7:condition-1",
+      "claimAction" : "retains",
+      "claimQuote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito: Bookmarks you add and reading list items you save will be available in your regular browsing sessions. Files that you download will remain on your device until you delete them.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-7",
+      "qualifierAction" : "retains bookmarks that you save and files that you download",
+      "relation" : "시크릿 모드 종료 시에도 북마크와 다운로드 파일은 유지된다는 예외적 보존 조건을 설명합니다.",
+      "scope" : "bookmarks and downloaded files",
+      "target" : "Chrome",
+      "time" : "when you exit Incognito"
+    } ],
+    "reason" : "일반적인 데이터 삭제 규칙과 달리 북마크와 다운로드 파일은 유지된다는 예외 조건을 설명합니다.",
+    "sourceId" : "section-7",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-8:condition-1",
+      "claimAction" : "keep",
+      "claimQuote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible. Websites you visit, including Google sites, and organizations that manage your network, like your school, employer, or internet service provider, may be able to observe your activity in Incognito. Websites you visit that use Google services also share information about your activity on their sites with Google, including for advertising purposes, as described in the Privacy Policy.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-8",
+      "qualifierAction" : "doesn’t make you invisible",
+      "relation" : "시크릿 모드가 프라이버시를 도우면서도 네트워크 관리자나 웹사이트에 의해 관찰될 수 있다는 한계 조건을 명시합니다.",
+      "scope" : "browsing",
+      "target" : "device",
+      "time" : "While Incognito"
+    } ],
+    "reason" : "시크릿 모드가 완전한 익명성을 보장하지 않으며 관찰될 수 있다는 한계 조건을 설명합니다.",
+    "sourceId" : "section-8",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 세션을 시작하기 위한 절차를 안내하는 네비게이션 단계이므로 링크가 필요하지 않습니다.",
+    "sourceId" : "section-9",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 크롬을 여는 일반적인 작업 단계로 별도의 조건이 없습니다.",
+    "sourceId" : "section-10",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "메뉴에서 새 시크릿 창을 선택하는 동작 단계입니다.",
+    "sourceId" : "section-11",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 창이 열린다는 결과 설명입니다.",
+    "sourceId" : "section-12",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "주소창 오른쪽에 시크릿 아이콘이 표시된다는 확인 사항입니다.",
+    "sourceId" : "section-13",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "단축키를 사용해 시크릿 창을 연다는 안내 문구입니다.",
+    "sourceId" : "section-14",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-15:condition-1",
+      "claimAction" : "Press",
+      "claimQuote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-15",
+      "qualifierAction" : "Press Ctrl + Shift + n",
+      "relation" : "특정 운영체제 환경에서 시크릿 창을 열기 위한 단축키 사용 조건을 명시합니다.",
+      "scope" : "Windows, Linux, Chrome OS, or Googlebook",
+      "target" : "keyboard shortcut",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "특정 운영체제별 단축키를 사용하여 시크릿 창을 여는 조건과 동작을 나타냅니다.",
+    "sourceId" : "section-15",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-16:condition-1",
+      "claimAction" : "Press",
+      "claimQuote" : "Mac: Press ⌘ + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-16",
+      "qualifierAction" : "Press ⌘ + Shift + n",
+      "relation" : "Mac 운영체제 환경에서 시크릿 창을 열기 위한 단축키 사용 조건을 명시합니다.",
+      "scope" : "Mac",
+      "target" : "keyboard shortcut",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 환경에서 단축키를 사용하여 시크릿 창을 여는 조건과 동작을 나타냅니다.",
+    "sourceId" : "section-16",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-17:condition-2",
+      "claimAction" : "are blocked",
+      "claimQuote" : "In Incognito mode, third-party cookies are blocked by default. If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site. Learn how to temporarily allow third-party cookies for a specific site.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "temporarily allowing them",
+      "relation" : "타사 쿠키가 기본 차단되지만 사이트가 작동하지 않을 때 예외적으로 허용할 수 있는 조건이 연결됩니다.",
+      "scope" : "In Incognito mode",
+      "target" : "third-party cookies",
+      "time" : "by default"
+    } ],
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본 차단되는 조건과 예외적으로 허용할 수 있는 조항이 연결됩니다.",
+    "sourceId" : "section-17",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-18:condition-1",
+      "claimAction" : "continue",
+      "claimQuote" : "If you’re browsing in an Incognito window and you open another one, your Incognito session continues in the new window. To end your Incognito session, you must close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "must close all Incognito windows",
+      "relation" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 한다는 필수 조건과 연결됩니다.",
+      "scope" : "Incognito window",
+      "target" : "Incognito session",
+      "time" : "When browsing in an Incognito window"
+    } ],
+    "reason" : "여러 시크릿 창이 열려 있을 때 세션이 유지되며 종료하려면 모든 창을 닫아야 한다는 조건과 연결됩니다.",
+    "sourceId" : "section-18",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-19:condition-1",
+      "claimAction" : "find",
+      "claimQuote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open. To close an Incognito window:",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-19",
+      "qualifierAction" : "have multiple Incognito windows open",
+      "relation" : "아이콘 옆 숫자를 통해 여러 시크릿 창이 열려 있는지 판별하는 조건이 연결됩니다.",
+      "scope" : "at the top right, next to the Incognito icon",
+      "target" : "number",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "열려 있는 시크릿 창의 개수를 확인하는 판별 조건과 연결됩니다.",
+    "sourceId" : "section-19",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 시크릿 창을 여는 작업 단계입니다.",
+    "sourceId" : "section-20",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "창을 닫는 동작을 안내하는 헤딩 성격의 문구입니다.",
+    "sourceId" : "section-21",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-22:condition-1",
+      "claimAction" : "select",
+      "claimQuote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-22",
+      "qualifierAction" : "select Close",
+      "relation" : "특정 운영체제에서 창을 닫는 구체적인 방법과 조건을 설명합니다.",
+      "scope" : "Windows, Chromebook, or Googlebook",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "특정 운영체제 환경에서 창을 닫는 방법과 조건이 연결됩니다.",
+    "sourceId" : "section-22",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-23:condition-1",
+      "claimAction" : "select",
+      "claimQuote" : "Mac: At the top left, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-23",
+      "qualifierAction" : "select Close",
+      "relation" : "Mac 환경에서 창을 닫는 구체적인 방법과 조건을 설명합니다.",
+      "scope" : "Mac",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 환경에서 창을 닫는 방법과 조건이 연결됩니다.",
+    "sourceId" : "section-23",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내로 별도의 조건이나 제약 사항이 없습니다.",
+    "sourceId" : "section-24",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내로 별도의 조건이나 제약 사항이 없습니다.",
+    "sourceId" : "section-25",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "피드백 수집용 설문 문구로 내용적 조건이 없습니다.",
+    "sourceId" : "section-26",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "커뮤니티 지원 안내 문구로 내용적 조건이 없습니다.",
+    "sourceId" : "section-27",
+    "status" : "no_link"
+  } ]
+}

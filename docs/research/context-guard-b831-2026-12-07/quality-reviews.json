@@ -1,0 +1,62 @@
+[
+  {
+    "label": "anchor-batch-1-hydrogen",
+    "criterion": "all-content-scope",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "pass",
+    "requestSha256": "0798b3f13aa968bdd69ad882e46d426f7e3d7ec6976c6eff89c69f077ffcc532",
+    "responseSha256": "ee41270c9021216dd1f2a6f781d1ec85484b746467e2e8d5f7783e32545a3dc7",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section27 links to23/34/47, final explanation retains excluded design/media scope; mild title wording tracked separately."
+  },
+  {
+    "label": "anchor-batch-1-hydrogen",
+    "criterion": "large-export-delivery",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "pass",
+    "requestSha256": "0798b3f13aa968bdd69ad882e46d426f7e3d7ec6976c6eff89c69f077ffcc532",
+    "responseSha256": "ee41270c9021216dd1f2a6f781d1ec85484b746467e2e8d5f7783e32545a3dc7",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section29 links to31, approximately1000 retained; possible exclusive-delivery wording tracked separately."
+  },
+  {
+    "label": "anchor-batch-2-hydrogen",
+    "criterion": "image-transfer-access",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "pass",
+    "requestSha256": "3670b08fe6b830606f457a3a33e822f0f4b260c056ebee1f885f86a389afc23f",
+    "responseSha256": "1884f2c4785bc36e86573d87266db637e8d70daa479e5fd1c077990be73134d1",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section37 links image-transfer accessibility and separate XML import conditions; final actual card present."
+  },
+  {
+    "label": "anchor-batch-4-hydrogen",
+    "criterion": "agent-export-setting",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "pass",
+    "requestSha256": "436eee53910f1bcd477fcfdb4ef0140860a8713448e41ec4efb36577e0dd7018",
+    "responseSha256": "f988436e346e224be3d290111849c754fd4f14de82afde72c3bbf20d986a0aeb",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section50 links54 and preserves cannot-start failure condition."
+  },
+  {
+    "label": "anchor-batch-3-hydrogen",
+    "criterion": "heading-preserves-jetpack-purpose",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "fail",
+    "requestSha256": "0348ca4ea20f6d88ca77eddbf35ddae3e35f03e256f121bb5749c4f52589db67",
+    "responseSha256": "ab10cd73bfe622fdc13b579568033783c53dc693bd7a93d02d2331f3854cbe74",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section38 body preserves Jetpack-feature purpose, but heading makes installation unconditionally required."
+  },
+  {
+    "label": "anchor-batch-2-hydrogen",
+    "criterion": "open-list-not-made-exhaustive",
+    "rubric": "B831 frozen required connections plus separate full-card fidelity audit; development regression",
+    "verdict": "fail",
+    "requestSha256": "3670b08fe6b830606f457a3a33e822f0f4b260c056ebee1f885f86a389afc23f",
+    "responseSha256": "1884f2c4785bc36e86573d87266db637e8d70daa479e5fd1c077990be73134d1",
+    "reviewer": "assistant manual audit independently checked by final_card_audit",
+    "evidence": "section30 adds 만 to enumerated contents, excluding categories/tags in source32."
+  }
+]

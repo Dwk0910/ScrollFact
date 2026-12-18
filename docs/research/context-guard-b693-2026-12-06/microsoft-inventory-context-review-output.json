@@ -1,0 +1,480 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 단독 주장이 아님"
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "적용 대상 안내 섹션 제목"
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "대시보드 안내 제목"
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 이점에 대한 자립적 설명"
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키 사용 방식 자립적 설명"
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 편의성 자립적 설명"
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 고유성 및 피싱 저항성 설명"
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기 간 사용 가능성 자립적 설명"
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹사이트/앱 지원 시 로그인 방법 안내"
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "컴퓨터 로그인 방법 안내"
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "휴대폰 로그인 방법 안내"
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "동기화된 자격 증명 관리자 안내"
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키 추가 방법 안내"
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "팁 헤딩"
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "동영상 시청 팁 안내"
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "권장 시기 강조"
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "계정에 패스키 추가 권장"
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "팁 헤딩"
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자격 증명 관리자 저장 권장"
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기별 패스키 생성 안내"
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "여러 기기에서의 패스키 사용 설명"
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "크로스 기기 인증 설명"
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "팁 헤딩"
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자격 증명 관리자 저장 권장"
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "로컬 저장 및 다른 기기 생성 안내"
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-46", "section-64" ],
+    "reason" : "직장/학교 계정 사용 시 조직 제한 가능성 안내"
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키가 비밀번호를 대체함을 설명"
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기가 매직 키 역할 수행 설명"
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "중요 헤딩"
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "생체 데이터 기기 유지 설명"
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키 구성 요소 설명"
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비대칭 키 쌍 생성 설명"
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비밀키 저장 위치 설명"
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개키 등록 설명"
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "로그인 인증 메커니즘 설명"
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다중 인증 형태 설명"
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "원인 안내 도입구"
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 11 최신 기능 요건"
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 정보 제목"
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업데이트 필요성 안내"
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "업데이트 확인 제목"
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "조직 관리 기기 옵션 제한 안내"
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "직장/학교 확인 제목"
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "피싱 저항성 설명"
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "도메인별 바인딩 예시 설명"
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 헤딩"
+  }, {
+    "sourceId" : "section-46",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-25", "section-64" ],
+    "reason" : "조직 지원 시에만 직장/학교 계정 패스키 생성 가능"
+  }, {
+    "sourceId" : "section-47",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 기기 제목"
+  }, {
+    "sourceId" : "section-48",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 10 이상 지원"
+  }, {
+    "sourceId" : "section-49",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "macOS Ventura 이상 지원"
+  }, {
+    "sourceId" : "section-50",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "ChromeOS 109 이상 지원"
+  }, {
+    "sourceId" : "section-51",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-52" ],
+    "reason" : "iOS 16 이상 및 Authenticator 요구 사항"
+  }, {
+    "sourceId" : "section-52",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-51" ],
+    "reason" : "Android 9 이상 및 Authenticator 요구 사항"
+  }, {
+    "sourceId" : "section-53",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "FIDO2 보안 키 지원"
+  }, {
+    "sourceId" : "section-54",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 브라우저 제목"
+  }, {
+    "sourceId" : "section-55",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-68" ],
+    "reason" : "Edge 109 이상 및 Password Manager 요구 버전"
+  }, {
+    "sourceId" : "section-56",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Safari 16 이상 지원"
+  }, {
+    "sourceId" : "section-57",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Chrome 109 이상 지원"
+  }, {
+    "sourceId" : "section-58",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기 바인딩 정의"
+  }, {
+    "sourceId" : "section-59",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 헤딩"
+  }, {
+    "sourceId" : "section-60",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기 분실 시 영향 설명"
+  }, {
+    "sourceId" : "section-61",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "동기화된 패스키 정의"
+  }, {
+    "sourceId" : "section-62",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 헤딩"
+  }, {
+    "sourceId" : "section-63",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "여러 기기 로그인 설명"
+  }, {
+    "sourceId" : "section-64",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-25", "section-46" ],
+    "reason" : "직장/학교 계정 조직 제한 안내"
+  }, {
+    "sourceId" : "section-65",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Microsoft Password Manager 정의"
+  }, {
+    "sourceId" : "section-66",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Password Manager 기능 설명"
+  }, {
+    "sourceId" : "section-67",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 헤딩"
+  }, {
+    "sourceId" : "section-68",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-55" ],
+    "reason" : "Edge v142 이상 및 개인 프로필 요구 조건"
+  }, {
+    "sourceId" : "section-69",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "로그인 화면 프롬프트 안내"
+  }, {
+    "sourceId" : "section-70",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "피드백 제출 안내"
+  }, {
+    "sourceId" : "section-71",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "피드백 제목"
+  }, {
+    "sourceId" : "section-72",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키 생성 저장 제목"
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키 관리 제목"
+  }, {
+    "sourceId" : "section-74",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문제 해결 제목"
+  }, {
+    "sourceId" : "section-75",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "IT 관리자 정보 제목"
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "Microsoft Authenticator의 패스키 요구 버전은 일반 OS 요구 사항과 달라요",
+      "anchor" : {
+        "sourceId" : "section-51",
+        "quote" : "iOS 16 and newer. Passkeys in Microsoft Authenticator require iOS 17 and newer."
+      },
+      "related" : [ {
+        "sourceId" : "section-52",
+        "quote" : "Android 9 and newer. Passkeys in Microsoft Authenticator require Android 14 and newer."
+      } ],
+      "explanation" : "기기 전체의 기본 시스템 요구 사항은 iOS 16과 Android 9 이상이지만, Microsoft Authenticator 앱 안에서 패스키를 이용하려면 각각 iOS 17과 Android 14 이상이 필요해요.",
+      "boundary" : "기기 OS 버전이 기본 요구 사항을 만족하더라도 특정 앱 기능에는 더 높은 버전이 필요할 수 있어요."
+    },
+    "verdict" : "supported",
+    "target" : "Microsoft Authenticator 앱을 사용하는 사용자",
+    "time" : "현재 버전",
+    "scope" : "Microsoft Authenticator 앱 내 패스키 사용 시",
+    "relation" : "일반 패스키 지원 운영체제 버전과 특정 인증 앱 내 패스키 기능에 필요한 운영체제 버전을 비교하여 예외적 추가 요건을 명확히 보여줍니다."
+  } ]
+}

@@ -1,0 +1,16 @@
+{
+  "newAiCalls": 0,
+  "originalLiveFailureUnchanged": true,
+  "liteExactCandidatesAndInspectionsUnchanged": true,
+  "liteStatementReceipts": 74,
+  "hydrogenPreservedCandidates": 27,
+  "hydrogenUnreviewedSources": 20,
+  "hydrogenMissingSourceRowsNotFabricated": true,
+  "hydrogenReviewedStatements": 49,
+  "hydrogenUnreviewedStatements": 25,
+  "semanticQualityReclassifiedAsPass": false,
+  "rawResponseHashes": {
+    "lite": "bbd1ff41d9658df9b2fb0c4ef6b850f464bf2cf99c9b3c929d2c36adf1504e61",
+    "hydrogen": "30a4dc685295ef93dd8aad14f1c4fec6048cbd6fc418dcde79706eee5c2ec2db"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "known regression",
+  "expectedDOM": [
+    "section-11 -> section-38",
+    "section-19 -> section-39",
+    "section-26 -> section-40"
+  ],
+  "quality": "Distinguish unknown username recovery from known-username account matching, without claiming contradiction or breach. Links are navigation metadata, not truth."
+}

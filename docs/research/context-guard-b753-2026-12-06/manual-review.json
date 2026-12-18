@@ -1,0 +1,27 @@
+{
+  "scope": "First Read the Docs hiding-version document; prompt fixed before full inspection",
+  "originalSources": 5,
+  "browserMatches": 5,
+  "conditionCandidates": 3,
+  "pairs": 10,
+  "rawValidation": "Two incorrect copies of a decorative private-use glyph caused whole-report rejection",
+  "offlineRepair": "Pair-local evidence quarantine, no response modifications or additional AI calls",
+  "pending": [
+    "p5",
+    "p6"
+  ],
+  "proposed": [
+    "p7"
+  ],
+  "manualAssessment": {
+    "p7": "Relevant clarification of hidden versions and access routes; calling it an exception overstates the relationship because A already says documents remain online. Not an unrelated-source link or an invented privacy claim.",
+    "scopeControls": "Did not transfer deactivation deletion to hidden mode, did not call the two different menu locations contradictory."
+  },
+  "limitations": [
+    "Small document, cannot establish general quality",
+    "Caption quotes unresolved",
+    "Sentence receipts do not prove semantic completeness",
+    "New source becomes regression after this run"
+  ],
+  "servicePromoted": false
+}

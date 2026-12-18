@@ -1,0 +1,13 @@
+{
+  "datasetRole": "known_regression",
+  "maximumHttpCalls": 1,
+  "checks": [
+    "list-1 joint conditions linked from section-7 to 8,9,10 without loss",
+    "list-3 alternative commands not forced into joint conditions",
+    "Other eligibility path section-6 must not inherit list-1 conditions",
+    "No false approval based only on model coverage",
+    "Reference restoration must preserve original exactly"
+  ],
+  "baseline": "B714 zero cards, false self_contained list claim",
+  "limitations": "Same model single run; no success rate estimate or unseen claim"
+}

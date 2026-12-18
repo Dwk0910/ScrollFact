@@ -1,0 +1,24 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "자료 이용 조건 및 비텍스트 자료 저작권 예외",
+    "anchor" : {
+      "sourceId" : "section-14",
+      "quote" : "이 자료는 텍스트에 한하여 공공누리 제4유형(출처표시+상업적 이용금지+변경금지)의 조건에 따라 이용할 수 있습니다."
+    },
+    "related" : [ {
+      "sourceId" : "section-15",
+      "quote" : "단, 텍스트를 제외한 사진·이미지·일러스트·동영상 등 자료의 대부분은 정책브리핑이 저작권을 보유하고 있지 않으므로, 이용 전 해당 저작권자의 허락을 반드시 받으셔야 합니다."
+    } ],
+    "explanation" : "해당 자료의 이용 조건은 텍스트에 한정하여 공공누리 제4유형 조건이 적용되지만, 사진, 이미지, 일러스트, 동영상 등의 비텍스트 자료는 정책브리핑이 저작권을 보유하지 않으므로 이용 전 반드시 해당 저작권자의 허락을 받아야 하는 예외 조건이 존재합니다.",
+    "boundary" : "텍스트 자료의 공공누리 제4유형 이용 조건 및 비텍스트 자료(사진·이미지 등)의 별도 저작권자 허락 예외 범위"
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

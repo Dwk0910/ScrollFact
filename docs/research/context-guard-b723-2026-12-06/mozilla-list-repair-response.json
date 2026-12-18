@@ -1,0 +1,125 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-20",
+        "startPart" : 0
+      },
+      "boundary" : "이 설명은 소스 코드 배포 시 준수해야 할 필수적인 조건들의 범위를 안내합니다.",
+      "explanation" : "소스 코드 배포 시 일반적인 요구사항에 따라 수신자에게 MPL 조건 고지, 제2장에 따른 권한 부여, 그리고 소스 코드 내 고지 변경·제거 제한 준수 의무가 함께 적용됩니다.",
+      "heading" : "MPL 코드 배포 시 준수해야 할 필수 요건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-21",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-22",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-23",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "(a) 섹션 20은 배포 시 준수해야 할 일반적인 요구사항이 있음을 안내합니다. (b) 섹션 21, 22, 23은 수신자에 대한 MPL 조건 고지, 제2장 권한 부여, 고지 변경·제거 제한 준수라는 구체적이고 필수적인 요건들로 그 일반적 주장을 구체화하고 한정합니다. (c) 두 본문이 함께 지지하는 더 구체적인 읽기는 배포 시 해당 세 가지 의무를 모두 충족해야 한다는 점입니다.",
+    "scope" : "수정된 MPL 소스코드를 외부에 배포하는 모든 경우",
+    "target" : "MPL 소스 코드를 배포하는 배포자",
+    "time" : "MPL 코드 배포 시점",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-32",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 Larger Work 생성 시 (L)GPL 코드와 결합할 수 있는 자격과 절차에 관한 설명입니다.",
+      "explanation" : "MPL 코드와 (L)GPL 코드를 동일한 실행 파일에서 결합하여 Larger Work를 생성하려면 2차 라이선스 비호환성 여부 확인, 기존 GPL 워크와의 결합 필요성 충족, 그리고 (L)GPL 조건에 따른 추가 배포라는 세 가지 요건을 모두 충족해야 합니다.",
+      "heading" : "(L)GPL 코드 결합을 위한 Larger Work 필수 요건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 1,
+        "sourceId" : "section-33",
+        "startPart" : 0
+      }, {
+        "endPart" : 2,
+        "sourceId" : "section-34",
+        "startPart" : 0
+      }, {
+        "endPart" : 3,
+        "sourceId" : "section-35",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "(a) 섹션 32는 Larger Work를 통해 MPL 코드와 (L)GPL 코드를 결합할 수 있다고 주장합니다. (b) 섹션 33, 34, 35는 2차 라이선스 비호환성 회피, 실제 결합 필요성, (L)GPL 조건 하의 추가 배포라는 세 가지 엄격한 요건을 제시하여 그 결합 가능성의 범위를 제한하고 자격을 한정합니다. (c) 두 본문이 함께 지지하는 더 좁은 읽기는 세 가지 요건을 모두 충족할 때만 (L)GPL과의 결합이 허용된다는 것입니다.",
+    "scope" : "MPL 코드와 (L)GPL 코드를 함께 결합하여 Larger Work를 만드는 경우",
+    "target" : "MPL 코드와 (L)GPL 코드를 결합하려는 개발자",
+    "time" : "Larger Work 생성 및 배포 시점",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "needs_link",
+    "reason" : "배포 시 요구사항 목록의 도입부이며, 세부 요건들이 연결되어야 합니다.",
+    "relatedSourceIds" : [ "section-21", "section-22", "section-23" ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "섹션 20의 일반적 요구사항에 종속되는 구체적 소스 코드 고지 의무입니다.",
+    "relatedSourceIds" : [ "section-20" ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "섹션 20의 요구사항에 종속되는 섹션 2 허가 부여 의무입니다.",
+    "relatedSourceIds" : [ "section-20" ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "섹션 20의 요구사항에 종속되는 고지 변경/제거 제한 준수 의무입니다.",
+    "relatedSourceIds" : [ "section-20" ],
+    "sourceId" : "section-23",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "(L)GPL 결합을 위한 Larger Work 생성의 세 가지 필수 요건 도입부입니다.",
+    "relatedSourceIds" : [ "section-33", "section-34", "section-35" ],
+    "sourceId" : "section-32",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Larger Work 요건 중 첫 번째인 2차 라이선스 비호환성 조건입니다.",
+    "relatedSourceIds" : [ "section-32" ],
+    "sourceId" : "section-33",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Larger Work 요건 중 두 번째인 결합 필요성 조건입니다.",
+    "relatedSourceIds" : [ "section-32" ],
+    "sourceId" : "section-34",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Larger Work 요건 중 세 번째인 추가 배포(additional distribute) 조건입니다.",
+    "relatedSourceIds" : [ "section-32" ],
+    "sourceId" : "section-35",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "listId" : "list-1",
+    "reason" : "섹션 20의 안내에 이어지는 수정된 코드 배포 시 준수해야 할 필수 요건들의 목록입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "listId" : "list-2",
+    "reason" : "MPL, LGPL, GPL 각각의 카피레프트 범위를 독립적으로 요약하여 비교하는 목록입니다.",
+    "relationship" : "independent"
+  }, {
+    "listId" : "list-3",
+    "reason" : "Larger Work 생성 시 (L)GPL과 결합하기 위해 충족해야 하는 세 가지 필수 요건들의 목록입니다.",
+    "relationship" : "joint_conditions"
+  } ]
+}

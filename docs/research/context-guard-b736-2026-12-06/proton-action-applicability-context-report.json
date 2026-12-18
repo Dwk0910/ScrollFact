@@ -1,0 +1,438 @@
+{
+  "unreviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13" ],
+  "inspections" : [ {
+    "impacts" : [ ],
+    "reason" : "이 섹션은 비밀번호 재설정 전 일반적인 사항이나 안내를 다루고 있으며 다른 주장을 구체적으로 한정하거나 수정하지 않습니다.",
+    "sourceId" : "section-14",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 설정에서 기존 비밀번호를 변경하는 방법을 다루며 다른 조항에 대한 조건이나 예외를 형성하지 않습니다.",
+    "sourceId" : "section-15",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "잠긴 계정에 필요한 복구 옵션을 나열할 뿐 다른 주장에 직접적인 영향을 주지 않습니다.",
+    "sourceId" : "section-16",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 SMS 복구를 명시하며 독립적인 안내입니다.",
+    "sourceId" : "section-17",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 문구 옵션을 설명하며 단독으로 기능합니다.",
+    "sourceId" : "section-18",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 연락처 옵션을 설명합니다.",
+    "sourceId" : "section-19",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 인증을 통한 비밀번호 재설정의 시작 단계 절차를 설명합니다.",
+    "sourceId" : "section-20",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "일부 앱에서의 위치를 설명합니다.",
+    "sourceId" : "section-21",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자 이름 입력 단계를 설명합니다.",
+    "sourceId" : "section-22",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "직접 링크를 통한 시작 방법을 안내합니다.",
+    "sourceId" : "section-23",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 이메일로 인증 코드를 전송하는 단계입니다.",
+    "sourceId" : "section-24",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 이메일에 접근할 수 없는 경우의 대안을 설명합니다.",
+    "sourceId" : "section-25",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "확인 메시지 안내를 제공합니다.",
+    "sourceId" : "section-26",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "Proton 계정 복구 및 데이터 접근 유지",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "이메일 인증을 통한 계정 복구 시 사전 데이터 접근 상실 가능성 발생",
+      "relation" : "이메일 인증 복구는 계정에 다시 접근할 수 있게 해주지만, 사전 데이터에 대한 접근은 잃을 수 있음을 명시하여 복구의 결과를 구체화함",
+      "scope" : "이메일 인증을 사용하여 비밀번호를 재설정하고 계정을 복구하는 사용자",
+      "target" : "이메일 인증을 통한 비밀번호 재설정 및 계정 복구",
+      "time" : "계정 복구 및 비밀번호 재설정 시점"
+    } ],
+    "reason" : "이메일 인증 복구가 데이터를 잃을 수 있음을 한정하여 설명합니다.",
+    "sourceId" : "section-27",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 및 입력 절차를 설명합니다.",
+    "sourceId" : "section-28",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호로 로그인 가능함을 안내합니다.",
+    "sourceId" : "section-29",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로그인 후 데이터가 잠길 수 있음을 안내합니다.",
+    "sourceId" : "section-30",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "SMS 인증 시작 단계를 안내합니다.",
+    "sourceId" : "section-31",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "앱 내 메뉴 위치를 안내합니다.",
+    "sourceId" : "section-32",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자 이름 입력 단계를 설명합니다.",
+    "sourceId" : "section-33",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "직접 URL 안내를 제공합니다.",
+    "sourceId" : "section-34",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 전송 버튼 클릭 단계를 설명합니다.",
+    "sourceId" : "section-35",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 복구 우선 프롬프트 및 대안 방법을 설명합니다.",
+    "sourceId" : "section-36",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 전화번호 미접근 시 대안을 설명합니다.",
+    "sourceId" : "section-37",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "인증 텍스트 전송 및 확인 단계를 설명합니다.",
+    "sourceId" : "section-38",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "확인 메시지 안내를 제공합니다.",
+    "sourceId" : "section-39",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "Proton 계정 복구 및 데이터 접근 유지",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "SMS 인증을 통한 계정 복구 시 사전 데이터 접근 상실 가능성 발생",
+      "relation" : "SMS 인증 복구는 계정에 다시 접근할 수 있게 해주지만, 사전 데이터에 대한 접근은 잃을 수 있음을 명시하여 복구의 결과를 구체화함",
+      "scope" : "SMS 인증을 사용하여 비밀번호를 재설정하고 계정을 복구하는 사용자",
+      "target" : "SMS 인증을 통한 비밀번호 재설정 및 계정 복구",
+      "time" : "계정 복구 및 비밀번호 재설정 시점"
+    } ],
+    "reason" : "SMS 인증 복구 시 사전 데이터 접근 상실 가능성을 명시합니다.",
+    "sourceId" : "section-40",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 단계를 설명합니다.",
+    "sourceId" : "section-41",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로그인 가능 상태를 안내합니다.",
+    "sourceId" : "section-42",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 잠김 및 복구 안내 링크를 제공합니다.",
+    "sourceId" : "section-43",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 구문을 이용한 비밀번호 재설정 시작 단계를 설명합니다.",
+    "sourceId" : "section-44",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "앱 내 메뉴 위치를 안내합니다.",
+    "sourceId" : "section-45",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자 이름 입력 단계를 설명합니다.",
+    "sourceId" : "section-46",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 구문 입력 단계를 설명합니다.",
+    "sourceId" : "section-47",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "다른 방법 시도 관련 안내를 제공합니다.",
+    "sourceId" : "section-48",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 구문이 없는 경우의 대안을 설명합니다.",
+    "sourceId" : "section-49",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계속 버튼 선택 단계를 설명합니다.",
+    "sourceId" : "section-50",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 단계를 설명합니다.",
+    "sourceId" : "section-51",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "비밀번호 재설정 시 데이터 잠금 발생",
+      "claimSourceId" : "section-30",
+      "qualifierAction" : "복구 구문을 이용한 비밀번호 재설정 시 계정 데이터 자동 복원",
+      "relation" : "일반적인 재설정 시 데이터가 잠기는 것과 달리, 복구 구문 사용 시 데이터가 자동으로 복원된다는 예외 및 조건을 명시함",
+      "scope" : "12단어 복구 구문을 사용하여 비밀번호를 재설정하는 사용자",
+      "target" : "비밀번호 재설정 후 계정 데이터 상태",
+      "time" : "복구 구문 이용 재설정 직후"
+    } ],
+    "reason" : "복구 구문을 사용할 경우 데이터가 자동으로 복원된다는 점이 일반적인 재설정 후 데이터 잠금 규정을 한정합니다.",
+    "sourceId" : "section-52",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 액세스를 통한 재설정 시작 단계를 설명합니다.",
+    "sourceId" : "section-53",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "앱 내 메뉴 위치를 안내합니다.",
+    "sourceId" : "section-54",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "사용자 이름 입력 단계를 설명합니다.",
+    "sourceId" : "section-55",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 액세스 활성화 여부 선택 단계를 설명합니다.",
+    "sourceId" : "section-56",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "다른 복구 옵션 우회 및 비상 연락처 페이지 도달 방법을 설명합니다.",
+    "sourceId" : "section-57",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "연락처를 통한 비밀번호 변경 단계를 안내합니다.",
+    "sourceId" : "section-58",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 연락처가 수행해야 할 세부 경로를 설명합니다.",
+    "sourceId" : "section-59",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 액세스 요청 방법을 설명합니다.",
+    "sourceId" : "section-60",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "대기 기간에 따른 접근 시점을 설명합니다.",
+    "sourceId" : "section-61",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비상 연락처가 비밀번호를 변경해 줄 수 있음을 설명합니다.",
+    "sourceId" : "section-62",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "재설정 후 비밀번호를 다시 변경할 것을 권장합니다.",
+    "sourceId" : "section-63",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "재설정 후 계정 보안 유지 권장 사항을 다룹니다.",
+    "sourceId" : "section-64",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 옵션 상태 확인 및 새 복구 구문 다운로드 필요성을 설명합니다.",
+    "sourceId" : "section-65",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "추가 복구 옵션 활성화를 권장합니다.",
+    "sourceId" : "section-66",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 안전 검토 페이지 안내를 제공합니다.",
+    "sourceId" : "section-67",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "제로 액세스 암호화 개념을 설명합니다.",
+    "sourceId" : "section-68",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "백업 암호화 키의 필요성을 설명합니다.",
+    "sourceId" : "section-69",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 구문의 이중 역할을 설명합니다.",
+    "sourceId" : "section-70",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일이나 SMS로 복구 시 데이터가 암호화된 상태로 남음을 설명합니다.",
+    "sourceId" : "section-71",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 복호화 학습 링크를 제공합니다.",
+    "sourceId" : "section-72",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "2중 비밀번호 모드에서의 복구 옵션 동작을 설명합니다.",
+    "sourceId" : "section-73",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비밀번호 재설정 시 1중 비밀번호 모드로 전환됨을 설명합니다.",
+    "sourceId" : "section-74",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "2FA 기기 분실 시 대응 안내를 제공합니다.",
+    "sourceId" : "section-75",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "요청하지 않은 비밀번호 재설정 메시지에 대한 일반적 대응을 다룹니다.",
+    "sourceId" : "section-76",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "메시지 발송 원인을 설명합니다.",
+    "sourceId" : "section-77",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 보호 조치 안내를 시작합니다.",
+    "sourceId" : "section-78",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 이메일 주소 변경 방법을 설명합니다.",
+    "sourceId" : "section-79",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "플러스 주소 지정이나 별칭 사용법을 설명합니다.",
+    "sourceId" : "section-80",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "2단계 인증 활성화를 통한 보안 강화를 설명합니다.",
+    "sourceId" : "section-81",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "고객 지원 섹션입니다.",
+    "sourceId" : "section-82",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "일반 연락처 정보입니다.",
+    "sourceId" : "section-83",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "미디어 연락처 정보입니다.",
+    "sourceId" : "section-84",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "법률 연락처 정보입니다.",
+    "sourceId" : "section-85",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "파트너십 연락처 정보입니다.",
+    "sourceId" : "section-86",
+    "status" : "none"
+  } ],
+  "heldLinks" : [ ],
+  "proposedLinks" : [ {
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "Proton 계정 복구 및 데이터 접근 유지",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "이메일 인증을 통한 계정 복구 시 사전 데이터 접근 상실 가능성 발생",
+      "relation" : "이메일 인증 복구는 계정에 다시 접근할 수 있게 해주지만, 사전 데이터에 대한 접근은 잃을 수 있음을 명시하여 복구의 결과를 구체화함",
+      "scope" : "이메일 인증을 사용하여 비밀번호를 재설정하고 계정을 복구하는 사용자",
+      "target" : "이메일 인증을 통한 비밀번호 재설정 및 계정 복구",
+      "time" : "계정 복구 및 비밀번호 재설정 시점"
+    },
+    "qualifierSourceId" : "section-27",
+    "claimSourceId" : "section-1"
+  }, {
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "Proton 계정 복구 및 데이터 접근 유지",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "SMS 인증을 통한 계정 복구 시 사전 데이터 접근 상실 가능성 발생",
+      "relation" : "SMS 인증 복구는 계정에 다시 접근할 수 있게 해주지만, 사전 데이터에 대한 접근은 잃을 수 있음을 명시하여 복구의 결과를 구체화함",
+      "scope" : "SMS 인증을 사용하여 비밀번호를 재설정하고 계정을 복구하는 사용자",
+      "target" : "SMS 인증을 통한 비밀번호 재설정 및 계정 복구",
+      "time" : "계정 복구 및 비밀번호 재설정 시점"
+    },
+    "qualifierSourceId" : "section-40",
+    "claimSourceId" : "section-1"
+  }, {
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "비밀번호 재설정 시 데이터 잠금 발생",
+      "claimSourceId" : "section-30",
+      "qualifierAction" : "복구 구문을 이용한 비밀번호 재설정 시 계정 데이터 자동 복원",
+      "relation" : "일반적인 재설정 시 데이터가 잠기는 것과 달리, 복구 구문 사용 시 데이터가 자동으로 복원된다는 예외 및 조건을 명시함",
+      "scope" : "12단어 복구 구문을 사용하여 비밀번호를 재설정하는 사용자",
+      "target" : "비밀번호 재설정 후 계정 데이터 상태",
+      "time" : "복구 구문 이용 재설정 직후"
+    },
+    "qualifierSourceId" : "section-52",
+    "claimSourceId" : "section-30"
+  } ],
+  "status" : "partial"
+}

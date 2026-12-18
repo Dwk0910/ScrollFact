@@ -16,6 +16,24 @@ import org.junit.jupiter.params.provider.ValueSource;
 import static org.assertj.core.api.Assertions.*;
 
 class GeminiCallerTest {
+    @Test void groqRejectedReservationDoesNotChargeTheRetryTwice() throws Exception {
+        var count=new AtomicInteger();
+        try(var server=new Server(e->{
+            e.getResponseHeaders().add("x-ratelimit-limit-tokens","2000");
+            e.getResponseHeaders().add("x-ratelimit-remaining-tokens","1900");
+            e.getResponseHeaders().add("Retry-After","0.1");
+            reply(e,count.incrementAndGet()==1?429:200,count.get()==1
+                ?"{\"error\":{\"message\":\"tokens per minute (TPM)\"}}"
+                :"{\"choices\":[{\"finish_reason\":\"stop\",\"message\":{\"content\":\"OK\"}}],\"usage\":{\"prompt_tokens\":100,\"completion_tokens\":2}}");
+        })) {
+            var caller=new GeminiCaller(new GeminiCallPolicy(2,4,2000,5000,30,0,2000,1),true);
+            byte[] payload=new ObjectMapper().writeValueAsBytes(Map.of("contents",List.of(Map.of("role","user","parts",List.of(Map.of("text","x".repeat(2500)))))));
+            var budget=caller.budget();
+            assertThat(caller.call("test","unused",server.uri(),payload,budget,p->{}).path("candidates").size()).isEqualTo(1);
+            assertThat(server.calls.get()).isEqualTo(2);
+            assertThat(budget.rateWaitMs).isLessThan(1000);
+        }
+    }
     private static final byte[] INPUT = "{}".getBytes(StandardCharsets.UTF_8);
     private static final String OK = "{\"candidates\":[{\"finishReason\":\"STOP\",\"content\":{\"parts\":[{\"text\":\"OK\"}]}}],\"usageMetadata\":{\"promptTokenCount\":5}}";
     private GeminiCallPolicy policy(long timeout, long budget) { return new GeminiCallPolicy(2,4,timeout,budget,1000,0,10_000_000,1); }
@@ -35,6 +53,31 @@ class GeminiCallerTest {
         e.getRequestBody().readAllBytes(); byte[] bytes=body.getBytes(StandardCharsets.UTF_8);
         e.sendResponseHeaders(status,bytes.length); e.getResponseBody().write(bytes);e.close();
     }
+    @Test void missingLessonsStopBeforeAnyHttpAttempt() throws Exception {
+        try(var server=new Server(e->reply(e,200,OK))) {
+            var caller=new GeminiCaller(policy(1000,3000));
+            var budget=caller.budget();
+            assertThatThrownBy(()->caller.callWithLessons("test","unused",server.uri(),INPUT,budget,p->{}))
+                .isInstanceOfSatisfying(ApiFailure.class,e->assertThat(e.code).isEqualTo("prompt_material_missing"));
+            assertThat(server.calls.get()).isZero();
+            assertThat(budget.calls).isZero();
+            assertThat(budget.attempts()).isEmpty();
+        }
+    }
+    @Test void verifiedAnalysisPayloadReachesHttpUnchangedIncludingRetries() throws Exception {
+        var mapper=new ObjectMapper();
+        var input=new AnalysisModels.EvaluationInput(new AnalysisModels.DocumentInfo("https://example.org","Example"),
+            List.of(new AnalysisModels.Passage("p1","p","Some devices require a network.")),List.of());
+        var reviewer=new ContextGuardReviewer("unused","gemini-test",URI.create("https://example.invalid"),mapper,null,(s,n)->{}).withCrossSourceReview();
+        byte[] payload=reviewer.request(input,ContextGuard.unavailable());
+        var received=new java.util.concurrent.CopyOnWriteArrayList<byte[]>();
+        try(var server=new Server(e->{received.add(e.getRequestBody().readAllBytes());reply(e,received.size()==1?503:200,OK);})) {
+            var caller=new GeminiCaller(policy(2000,7000));
+            caller.callWithLessons("test","unused",server.uri(),payload,caller.budget(),p->{});
+            assertThat(received).hasSize(2);
+            for(var body:received)assertThat(body).containsExactly(payload);
+        }
+    }
     @ParameterizedTest @ValueSource(ints={502,503,504})
     void retriesTransientHttpAndThenSucceeds(int status) throws Exception {
         var count = new AtomicInteger();
@@ -50,12 +93,23 @@ class GeminiCallerTest {
             assertThatThrownBy(()->b.attempts().clear()).isInstanceOf(UnsupportedOperationException.class);
         }
     }
-    @ParameterizedTest @ValueSource(ints={400,401,402,403,404,408,429,500})
+    @ParameterizedTest @ValueSource(ints={400,401,402,403,404,408,413,429,500})
     void doesNotRepeatPermanentHttp(int status) throws Exception {
         try(var s=new Server(e->reply(e,status,"{\"error\":{\"status\":\"INVALID_ARGUMENT\"}}"))) {
             var caller=new GeminiCaller(policy(2000,5000));
             assertThatThrownBy(()->caller.call("test","fake",s.uri(),INPUT,caller.budget(),p->{})).isInstanceOf(ApiFailure.class).hasMessageContaining("HTTP " + status);
             assertThat(s.calls.get()).isEqualTo(1);
+        }
+    }
+    @Test void thirdResearchCallIsNotReportedAsThreeRetries() throws Exception {
+        var count=new AtomicInteger();
+        try(var server=new Server(e->reply(e,count.incrementAndGet()<3?200:413,OK))) {
+            var caller=new GeminiCaller(policy(2000,5000));var budget=caller.budget();
+            caller.call("test","fake",server.uri(),INPUT,budget,p->{});
+            caller.call("test","fake",server.uri(),INPUT,budget,p->{});
+            assertThatThrownBy(()->caller.call("test","fake",server.uri(),INPUT,budget,p->{}))
+                .isInstanceOf(ApiFailure.class).hasMessageContaining("HTTP 413").hasMessageNotContaining("3회");
+            assertThat(server.calls.get()).isEqualTo(3);
         }
     }
     @Test void usageSurvivesLaterApplicationValidationFailureAndRepairCalls() throws Exception {
@@ -148,5 +202,13 @@ class GeminiCallerTest {
             thread.start();assertThat(waiting.await(1,TimeUnit.SECONDS)).isTrue();thread.interrupt();thread.join(1000);
             assertThat(error.get()).isInstanceOf(InterruptedException.class);assertThat(s.calls.get()).isEqualTo(1);
         }
+    }
+
+    @Test void groqDailyTokensAreDistinguishedFromMinuteLimits() throws Exception {
+        var error=new ObjectMapper().readTree("{\"error\":{\"message\":\"Rate limit reached on tokens per day (TPD). Please try again in 21m59.76s.\"}}");
+        assertThat(GeminiCaller.classification(429,error)).isEqualTo("DAILY_QUOTA");
+        var failure=ProviderFailure.response("Groq","test",429,new ObjectMapper().writeValueAsBytes(error),1,"test-id");
+        assertThat(failure.getMessage()).contains("일일 사용량","21m59.76s","DAILY_QUOTA");
+        assertThat(GeminiCaller.classification(429,new ObjectMapper().readTree("{\"error\":{\"message\":\"tokens per minute (TPM)\"}}"))).isEqualTo("RATE_LIMIT");
     }
 }

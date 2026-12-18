@@ -1,0 +1,162 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 본문 주장을 포함하지 않습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Total Cookie Protection의 기본 작동 및 기본 적용 여부를 설명합니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹상의 쿠키 문제점과 도입 배경을 설명하는 일반 배경입니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-13" ],
+    "reason" : "웹사이트와 임베디드 콘텐츠의 독립된 쿠키 저장소 격리 원칙은 필수 임베디드 콘텐츠에 대한 예외 규정에 의해 한정됩니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "쿠키 저장 과정에서의 독립된 프라이빗 쿠키 저장소 격리를 설명합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹 애플리케이션 쿠키 바인딩 효과를 설명합니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Enhanced Tracking Protection과 Total Cookie Protection의 상호 보완 관계를 설명합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "추적 방지가 없을 때 제3자 쿠키의 위험성을 설명합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "크로스 사이트 추적 차단 효과를 설명합니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기존 추적 방지 도구의 한계를 설명합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모든 사이트에 쿠키 저장소를 부여하는 Total Cookie Protection의 광범위한 접근 방식을 설명합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다른 브라우저의 표준 실험과 파이어폭스의 기본 적용 상태를 비교합니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "퍼스트 파티 쿠키의 정상 작동 및 웹사이트 기능 유지에 대해 설명합니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-3" ],
+    "reason" : "필수 임베디드 콘텐츠에 대한 Storage Access API 예외 규정은 임베디드 콘텐츠 쿠키 격리 규칙에 대한 예외를 규정합니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 활성화 상태와 사용자 혜택을 설명합니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 메뉴에서의 쿠키 관리 및 컨테이너 기능을 설명합니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "목록 도입부 문구입니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "프라이버시 보호 이점에 대한 목록 항목입니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "프라이버시 보호 이점에 대한 목록 항목입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "프라이버시 보호 이점에 대한 목록 항목입니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요약 및 결론부 문구입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "다운로드 링크 안내 문구입니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "고객 지원 및 뉴스 안내 문구입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "임베디드 콘텐츠에 대한 제한적 예외 허용",
+      "anchor" : {
+        "sourceId" : "section-3",
+        "quote" : "Each website (and any embedded third-party content it loads) gets its own jar and can’t reach into anyone else’s."
+      },
+      "related" : [ {
+        "sourceId" : "section-13",
+        "quote" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+      } ],
+      "explanation" : "모든 웹사이트와 임베디드 제3자 콘텐츠가 고유한 쿠키 저장소를 받아 서로 접근할 수 없다는 원칙에 대해, 결제 프레임이나 로그인 위젯 같은 필수적인 임베디드 콘텐츠의 드문 경우에는 Storage Access API를 통해 제한적이고 임시적인 접근 예외가 허용됩니다.",
+      "boundary" : "결제 프레임이나 로그인 위젯 등 필수적인 임베디드 콘텐츠에 국한되며, 광범위한 크로스 사이트 추적을 재허용하지 않는 임시적이고 제한된 범위의 예외입니다."
+    },
+    "verdict" : "supported",
+    "target" : "임베디드 제3자 콘텐츠 및 웹사이트 쿠키 저장소",
+    "time" : "Total Cookie Protection 활성 상태의 브라우징 시점",
+    "scope" : "일반적인 모든 임베디드 제3자 콘텐츠 쿠키 격리 원칙, 단 결제 프레임 및 로그인 위젯 등 필수 임베디드 콘텐츠의 예외 상황",
+    "relation" : "(a) 앵커는 모든 임베디드 제3자 콘텐츠가 독자적인 쿠키 저장소를 가져 상호 접근이 불가능하다고 주장합니다; (b) 관련 문구는 필수 임베디드 콘텐츠에 대해 Storage Access API를 통한 제한적·임시적 예외를 허용함으로써 이 규칙을 한정합니다; (c) 둘 다 공통으로 모든 콘텐츠가 기본적으로 격리되나 필수적인 일부 임베디드 콘텐츠에는 엄격히 제한된 임시 예외가 적용되는 독창적 읽기를 지지합니다."
+  } ]
+}

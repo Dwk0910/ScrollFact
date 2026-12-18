@@ -1,0 +1,50 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "MPL 코드 배포 시 준수해야 할 필수 요건",
+    "anchor" : {
+      "sourceId" : "section-20",
+      "quote" : "To see the complete set of requirements, read the license. However, generally:"
+    },
+    "related" : [ {
+      "sourceId" : "section-21",
+      "quote" : "You must inform the recipients that the source code is made available to them under the terms of the MPL (Section 3.1), including any Modifications (as defined in Section 1.10) that you have created."
+    }, {
+      "sourceId" : "section-22",
+      "quote" : "You must make the grants described in Section 2 of the license."
+    }, {
+      "sourceId" : "section-23",
+      "quote" : "You must respect the restrictions on removing or altering notices in the source code (Section 3.4)."
+    } ],
+    "explanation" : "소스 코드 배포 시 일반적인 요구사항에 따라 수신자에게 MPL 조건 고지, 제2장에 따른 권한 부여, 그리고 소스 코드 내 고지 변경·제거 제한 준수 의무가 함께 적용됩니다.",
+    "boundary" : "이 설명은 소스 코드 배포 시 준수해야 할 필수적인 조건들의 범위를 안내합니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "(L)GPL 코드 결합을 위한 Larger Work 필수 요건",
+    "anchor" : {
+      "sourceId" : "section-32",
+      "quote" : "Yes, by creating a \"Larger Work\" under the terms of Section 3.3. In particular, three requirements must be met:"
+    },
+    "related" : [ {
+      "sourceId" : "section-33",
+      "quote" : "The software must not be “Incompatible With Secondary Licenses.” Software can become “Incompatible With Secondary Licenses” in one of two ways: the original author marks it as such by adding the file header in Exhibit B, or the original author published the software under MPL 1.1 and did not dual- or tri-license the code with the (L)GPL."
+    }, {
+      "sourceId" : "section-34",
+      "quote" : "The Larger Work must be \"a combination of Covered Software with a work governed by one or more Secondary Licenses.\" So you can't just say \"I really prefer (L)GPL\" - you must have a need to combine with another, existing GPL work. (This is different from a traditional dual-license, which does not require you to combine, and instead allows you to simply say \"I've decided to be GPL-only.\")"
+    }, {
+      "sourceId" : "section-35",
+      "quote" : "You must \"additionally distribute\" under (L)GPL. In other words, you must make the MPL-licensed source code available to your recipients under both MPL and (L)GPL. Someone downstream from your recipients can then take under (L)GPL-only or MPL-only. This is different from a traditional dual-license, which never requires publication under both licenses, and so always gives you the option of releasing incompatibly-licensed code."
+    } ],
+    "explanation" : "MPL 코드와 (L)GPL 코드를 동일한 실행 파일에서 결합하여 Larger Work를 생성하려면 2차 라이선스 비호환성 여부 확인, 기존 GPL 워크와의 결합 필요성 충족, 그리고 (L)GPL 조건에 따른 추가 배포라는 세 가지 요건을 모두 충족해야 합니다.",
+    "boundary" : "이 조건은 Larger Work 생성 시 (L)GPL 코드와 결합할 수 있는 자격과 절차에 관한 설명입니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

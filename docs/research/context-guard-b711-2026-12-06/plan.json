@@ -1,0 +1,17 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 1,
+  "allowedModels": [
+    "openai/gpt-oss-120b"
+  ],
+  "tasks": [
+    {
+      "label": "steam-groq-matched",
+      "model": "openai/gpt-oss-120b",
+      "contract": "context-review-replay",
+      "case": "steam.json",
+      "request": "gemini-request.json",
+      "reasoningEffort": "high"
+    }
+  ]
+}

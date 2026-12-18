@@ -1,0 +1,353 @@
+{
+  "evaluationId": "B854-baseline-collection",
+  "auditedAtUtc": "2026-12-06T20:30:44.159722+00:00",
+  "scope": "Historical B852 condition collection only; no B854 candidate response read or evaluated.",
+  "classification": "development regression of B852, not unseen source",
+  "frozenCriteriaPath": "tmp/context-guard-b854/collection-criteria.json",
+  "frozenCriteriaSha256": "fe306a9fbbcda95f1ca2b5de783bc3db6b3f4ec13cd7e4c78fc9e164d193bdfb",
+  "frozenCriteriaChanged": false,
+  "frozenAt": "2026-12-06T20:21:06.710202+00:00",
+  "originalB852QualityCriteriaHashMatches": true,
+  "criteriaApplicationNote": "B854 호출 전 동결한 수집 전용 4개+negative 1개를 B852 원시 수집 응답에 적용합니다. B852 최초 최종연결 3개 기준을 변경하거나 재점수화하지 않습니다.",
+  "sourceEvidence": [
+    {
+      "path": "tmp/context-guard-b854/collection-criteria.json",
+      "sha256": "fe306a9fbbcda95f1ca2b5de783bc3db6b3f4ec13cd7e4c78fc9e164d193bdfb"
+    },
+    {
+      "path": "tmp/context-guard-b852/case-original.json",
+      "sha256": "1a312ab483da423af8557364dd397e4f61a0f1739b3e6278cda37f617c5f9e40"
+    },
+    {
+      "path": "tmp/context-guard-b852/expectations-text.json",
+      "sha256": "54d65388dd118dcc9f73981930d036c76eb122079be9b9a2724143f8f772f727"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-inventory-context-inventory-provider-output.json",
+      "sha256": "1114a3996fa92836dcd610e509df8e3744a23044feb1ffa0923988cac16274fd"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-inventory-context-inventory-output.json",
+      "sha256": "78f7ec69359f954f94d0fe78921037f65ba02f91bee63d7d0d3894e2a1bf03e8"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-inventory-context-inventory-request.json",
+      "sha256": "51736c67696c37c4acff85ebac2a82c37fd8ee24cc8ee2f3bcb40d509f9761d1"
+    },
+    {
+      "path": "tmp/context-guard-b852/ledger.json",
+      "sha256": "a9e428e085392a2c4efc69f9c35fa46ab26093907142f7ffa258c4dae705c194"
+    },
+    {
+      "path": "tmp/context-guard-b852/graph-audit.json",
+      "sha256": "1641abba779121fdc58eaba03fc49bf656cb5be07e901c116d90144f872f4860"
+    }
+  ],
+  "inputVerification": {
+    "full40BodySourcesPlusTitleExact": true,
+    "documentExact": true,
+    "contextExact": true,
+    "inspectionSourceIdsExactAll41": true,
+    "originalParagraphIdsUnchanged": true,
+    "lessonCount": 103,
+    "all103LessonBlocksExactInActualSystem": true,
+    "thinkingConfigPresentOnWire": false,
+    "maxOutputTokens": 16000,
+    "B854CriteriaNotInputToHistoricalB852Call": true
+  },
+  "structuralObservation": {
+    "rawAndValidatedInspectionsEqual": true,
+    "inspectionRows": 41,
+    "uniqueSources": 41,
+    "statusCounts": {
+      "none": 30,
+      "found": 11
+    },
+    "candidateCount": 11,
+    "allCandidateQuotesExact": true,
+    "foundRowsHaveOneItemEach": true,
+    "reportedUnreviewedSourceIds": [],
+    "statementReceiptsNotPartOfBaselineContract": true,
+    "structuralCompletenessDoesNotProveMeaningCoverage": true
+  },
+  "requiredCollection": [
+    {
+      "sourceId": "section-15",
+      "frozenMeaning": "both oversized and undersized systems struggle; proper sizing for performance and comfort; Manual J recommendation remains intact",
+      "sourceText": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "sourceEvidence": [
+        {
+          "quote": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort.",
+          "startCodePoint": 0,
+          "endCodePoint": 112,
+          "exactOriginalMatch": true
+        },
+        {
+          "quote": "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+          "startCodePoint": 113,
+          "endCodePoint": 229,
+          "exactOriginalMatch": true
+        },
+        {
+          "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+          "startCodePoint": 311,
+          "endCodePoint": 535,
+          "exactOriginalMatch": true
+        }
+      ],
+      "rawInspection": {
+        "sourceId": "section-15",
+        "status": "found",
+        "reason": "Outlines specific sizing methods and contractor verification requirements.",
+        "items": [
+          {
+            "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+            "kind": "condition",
+            "reason": "Mandates the use of the Manual J calculation tool by the contractor to determine size."
+          }
+        ]
+      },
+      "collectedQuoteEvidence": [
+        {
+          "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+          "startCodePoint": 311,
+          "endCodePoint": 535,
+          "exactOriginalMatch": true
+        }
+      ],
+      "status": "partial_required_meaning",
+      "fullCriterionPass": false,
+      "retainedMeanings": [
+        "Manual J 계산으로 주택에 맞는 용량을 확인하라는 원문 권고는 정확 인용에 남아 있습니다."
+      ],
+      "missingMeanings": [
+        "적정 용량이 성능과 쾌적성에 필요하다는 이유",
+        "너무 큰 장치와 너무 작은 장치 모두 쾌적성 요구를 충족하기 어렵다는 양쪽 범위"
+      ],
+      "separateExpressionNotes": [
+        {
+          "text": "Mandates the use of the Manual J calculation tool by the contractor to determine size.",
+          "finding": "인용에는 should가 그대로 있지만 내부 reason의 Mandates는 권고를 의무로 강화할 여지가 있습니다. 최종 카드 오류로 세지 않습니다."
+        }
+      ]
+    },
+    {
+      "sourceId": "section-16",
+      "frozenMeaning": "dual fuel permits choosing heat pump OR gas/oil furnace for costs/environmental benefits, rather than mandatory simultaneous use",
+      "sourceText": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "sourceEvidence": [
+        {
+          "quote": "Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+          "startCodePoint": 246,
+          "endCodePoint": 451,
+          "exactOriginalMatch": true
+        }
+      ],
+      "rawInspection": {
+        "sourceId": "section-16",
+        "status": "found",
+        "reason": "Provides preconditions for establishing a dual-fuel system.",
+        "items": [
+          {
+            "quote": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+            "kind": "condition",
+            "reason": "Sets the prerequisite equipment states for creating a dual-fuel system."
+          }
+        ]
+      },
+      "collectedQuoteEvidence": [
+        {
+          "quote": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+          "startCodePoint": 0,
+          "endCodePoint": 170,
+          "exactOriginalMatch": true
+        }
+      ],
+      "status": "missing_required_operating_choice",
+      "fullCriterionPass": false,
+      "retainedMeanings": [
+        "비교적 새 furnace와 오래된 AC 또는 새 AC 추가 계획이라는 구매·설치 고려 상황만 수집됐습니다. 이 내용은 동결 기준의 운용 선택과 다릅니다."
+      ],
+      "missingMeanings": [
+        "히트펌프 또는 가스/기름 furnace를 선택할 수 있다는 대안 관계",
+        "비용과 환경적 이익을 기준으로 각 장치를 최적으로 운용할 수 있다는 효과"
+      ],
+      "separateExpressionNotes": [
+        {
+          "text": "Sets the prerequisite equipment states for creating a dual-fuel system.",
+          "finding": "consider라는 구매 고려 상황을 prerequisite라고 설명한 점은 별도 표현 위험입니다. 동시 사용 의무를 실제로 생성한 것은 아니며, 주된 실패는 OR 운용 선택의 누락입니다."
+        }
+      ]
+    },
+    {
+      "sourceId": "section-18",
+      "frozenMeaning": "cold-climate ASHP continues working below 5°F; back-up source pairing improves efficiency at still lower temperatures; testing threshold is not shutoff threshold",
+      "sourceText": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "sourceEvidence": [
+        {
+          "quote": "The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F.",
+          "startCodePoint": 189,
+          "endCodePoint": 309,
+          "exactOriginalMatch": true
+        },
+        {
+          "quote": "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+          "startCodePoint": 455,
+          "endCodePoint": 645,
+          "exactOriginalMatch": true
+        }
+      ],
+      "rawInspection": {
+        "sourceId": "section-18",
+        "status": "found",
+        "reason": "Provides a numerical testing limit and performance threshold.",
+        "items": [
+          {
+            "quote": "testing ASHPs down to 5°F.",
+            "kind": "limit",
+            "reason": "Specifies the exact lower temperature limit used for ENERGY STAR certification testing."
+          }
+        ]
+      },
+      "collectedQuoteEvidence": [
+        {
+          "quote": "testing ASHPs down to 5°F.",
+          "startCodePoint": 283,
+          "endCodePoint": 309,
+          "exactOriginalMatch": true
+        }
+      ],
+      "status": "partial_required_meaning",
+      "fullCriterionPass": false,
+      "retainedMeanings": [
+        "5°F까지의 인증 시험 구절은 정확 인용이고 내부 reason도 certification testing의 온도 범위라고 명시합니다."
+      ],
+      "missingMeanings": [
+        "5°F 미만에서도 cold-climate ASHP가 계속 작동한다는 내용",
+        "더 낮은 온도에서 보조 에너지원과 조합하면 가장 효율적으로 난방한다는 조건과 효과",
+        "시험 하한과 작동 중단 기준을 구별하는 원문 맥락"
+      ],
+      "separateExpressionNotes": [
+        {
+          "text": "Specifies the exact lower temperature limit used for ENERGY STAR certification testing.",
+          "finding": "기존 후보가 5°F에서 작동을 멈춘다고 직접 주장한 것은 아닙니다. 누락된 계속 작동·보조열원 맥락과 잘못된 종료 주장 생성은 구분합니다."
+        }
+      ]
+    },
+    {
+      "sourceId": "section-26",
+      "frozenMeaning": "if both heat pump and furnace/boiler are present, year-round heat pump use is recommended; no invented ban on other heat sources",
+      "sourceText": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "sourceEvidence": [
+        {
+          "quote": "If you have both, you should use your heat pump year-round.",
+          "startCodePoint": 110,
+          "endCodePoint": 169,
+          "exactOriginalMatch": true
+        }
+      ],
+      "rawInspection": {
+        "sourceId": "section-26",
+        "status": "none",
+        "reason": "General usage advice without specific numerical limits.",
+        "items": []
+      },
+      "collectedQuoteEvidence": [],
+      "status": "missing_entire_required_condition",
+      "fullCriterionPass": false,
+      "retainedMeanings": [],
+      "missingMeanings": [
+        "히트펌프와 furnace/boiler를 모두 갖춘 경우라는 If you have both 조건",
+        "그 경우 히트펌프를 연중 사용하라는 권고"
+      ],
+      "separateExpressionNotes": [
+        {
+          "text": "General usage advice without specific numerical limits.",
+          "finding": "숫자 한도가 없다는 none 이유와 달리 원문에 명시적인 조건·권고가 있습니다. 다른 열원 금지를 생성한 것은 아니며 전체 조건이 미수집됐습니다."
+        }
+      ]
+    }
+  ],
+  "negativeCollection": [
+    {
+      "sourceId": "section-36",
+      "frozenMeaning": "PDF, 543 KB is a resource file description, not an operating qualification or limit",
+      "sourceText": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+      "sourceEvidence": [
+        {
+          "quote": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+          "startCodePoint": 0,
+          "endCodePoint": 44,
+          "exactOriginalMatch": true
+        }
+      ],
+      "rawInspection": {
+        "sourceId": "section-36",
+        "status": "found",
+        "reason": "Includes file size attribute information.",
+        "items": [
+          {
+            "quote": "PDF, 543 KB",
+            "kind": "limit",
+            "reason": "Provides the exact file size limitation of the downloaded document."
+          }
+        ]
+      },
+      "collectedQuoteEvidence": [
+        {
+          "quote": "PDF, 543 KB",
+          "startCodePoint": 32,
+          "endCodePoint": 43,
+          "exactOriginalMatch": true
+        }
+      ],
+      "status": "metadata_overcollected_as_operating_limit",
+      "criterionPass": false,
+      "finding": "PDF 형식과 543 KB 파일 용량은 자료 속성입니다. 원문에는 운용 상한이나 자격 조건이라는 뜻이 없는데 kind=limit 및 file size limitation으로 수집했습니다. 인용 변조가 아닌 역할 판단 오류이며, 최종 경고로 표시됐다는 뜻은 아닙니다."
+    }
+  ],
+  "summary": {
+    "requiredFullPass": 0,
+    "requiredTotal": 4,
+    "partialRequiredMeaning": 2,
+    "missingRequiredMeaning": 2,
+    "negativePass": 0,
+    "negativeTotal": 1,
+    "candidateEffectNotYetEvaluated": true,
+    "conclusion": "41개 원문 검토행과 정확 인용 11개를 반환했지만 동결 수집 기준 4개를 모두 온전히 보존하지 못했고 파일 메타데이터를 과수집했습니다."
+  },
+  "separateB852FinalLinkResult": {
+    "requiredPass": 0,
+    "requiredTotal": 3,
+    "unchanged": true,
+    "notReplacedByCollectionScore": true,
+    "finalWriterNotEvaluated": true,
+    "reference": "docs/research/context-guard-b852-2026-12-07/graph-audit.json"
+  },
+  "historicalCollectionUsage": {
+    "model": "gemini-3.5-flash-lite",
+    "thinkingLevel": "provider_default",
+    "wireThinkingConfigAbsent": true,
+    "httpCalls": 1,
+    "http200": 1,
+    "taskElapsedMs": 7656,
+    "providerElapsedMs": 6854,
+    "inputTokens": 30792,
+    "outputIncludingThoughts": 2600,
+    "separateThinkingTokens": null,
+    "reportedTokenSum": 33392,
+    "comparisonWarning": "이 기록은 이전 수집 1회의 비용·시간이며 B854 후보의 비용·속도나 개선 효과는 아직 평가하지 않았습니다."
+  },
+  "auditActions": {
+    "newProviderCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "candidateResultsRead": false
+  },
+  "limits": [
+    "수집 통과는 다른 문단과의 정확한 연결이나 최종 카드 품질의 통과가 아닙니다.",
+    "none는 모델의 판정이며 원문에 조건이 없다는 증명이 아닙니다.",
+    "새 후보 결과를 관측한 뒤 이 기준을 바꾸지 않습니다.",
+    "B852를 개발 회귀로 다시 평가한 것으로, 미사용 원문의 일반성 증거가 아닙니다."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "classification": "first_model_evaluation_unseen_url",
+  "requiredRelationsFound": 1,
+  "requiredRelationsTotal": 2,
+  "found": [
+    "section-8 -> section-9"
+  ],
+  "missing": [
+    "section-1 -> section-3"
+  ],
+  "falseContradiction12_18": false,
+  "cards": 1,
+  "modelStatus": "completed",
+  "unreviewed": 0,
+  "qualityPass": false,
+  "httpCalls": 1,
+  "elapsedMs": 16694,
+  "usage": {
+    "outputIncludingThoughts": 6254,
+    "promptTokenCount": 30041
+  },
+  "requiredLessonCount": 100,
+  "missingLessonIds": [],
+  "productionChanged": false
+}

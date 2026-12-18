@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "Hosting from a repository depends on plan and repository visibility; free accounts do not inherit paid private-repository eligibility.",
+    "One-site limit is per account for user/organization sites, per repository for project sites. Do not mix the table columns.",
+    "IP logging applies regardless of signing in. Do not infer logged-out visitors are untracked."
+  ],
+  "scope": "New article and docs subdomain; same organization as earlier GitHub community source. Conditions complete within a row do not require fabricated cross-links."
+}

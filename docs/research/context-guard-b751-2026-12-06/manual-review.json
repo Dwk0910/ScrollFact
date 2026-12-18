@@ -1,0 +1,19 @@
+{
+  "scope": "Same Syncthing 19-pair regression batch; not unseen evaluation",
+  "schemaAndExactQuotesPassed": true,
+  "semanticQualityPassed": false,
+  "recovered": [
+    {
+      "id": "p82",
+      "reason": "Revert action explicitly ends the state of local modifications being preserved."
+    }
+  ],
+  "missed": [
+    {
+      "id": "p83",
+      "reason": "Selected conflict-copy deletion quote but omitted cluster-version-wins statement; rationale still denies impact on preservation."
+    }
+  ],
+  "remainingRisk": "Exact substring existence does not establish that selected quotes cover every material statement or that interpretations are correct.",
+  "nextAction": "Evaluate statement selection completeness and verdict consistency, preserving exclusions of other modes/actors. Then freeze candidate and evaluate an unseen platform document."
+}

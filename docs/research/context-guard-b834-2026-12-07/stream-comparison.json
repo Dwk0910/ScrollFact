@@ -1,0 +1,23 @@
+{
+  "sameActualRequestBytes": true,
+  "actualRequestSha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+  "baseline": {
+    "label": "anchor-batch-3-fidelity",
+    "transport": "generateContent",
+    "elapsedMs": 90032,
+    "result": "CLIENT_TIMEOUT",
+    "firstContentMs": null,
+    "firstContentMeasured": false
+  },
+  "stream": {
+    "label": "anchor-batch-3-fidelity-stream",
+    "transport": "streamGenerateContent_sse",
+    "elapsedMs": 15565,
+    "http": 503,
+    "firstContentMs": null,
+    "firstContentMeasured": true,
+    "receivedAnswerSnapshots": 0
+  },
+  "conclusion": "The original timeout was not a streaming request. The matched streaming attempt returned 503 without answer text; latency improvement cannot be measured from this pair. One attempt each is not a performance estimate.",
+  "serviceDeployment": false
+}

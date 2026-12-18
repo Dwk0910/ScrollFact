@@ -1,0 +1,109 @@
+{
+  "evaluationId": "B846",
+  "fixedBeforeProductionExtractionAndModelCall": true,
+  "preparedAt": "2026-12-06T19:05:10.077315+00:00",
+  "classification": "기존 정확URL/slug/제목/주제 검색0인 공식 과학 보도 기사. NASA 도메인 자체는 이전 연구에 사용됨.",
+  "sourceUrl": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+  "sourceTitle": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+  "publisher": "NASA",
+  "publishedAt": "2023-03-01T16:00:00-05:00",
+  "modifiedAt": "2026-07-30T13:32:37-04:00",
+  "htmlSha256": "a97b7d8ade0a1ab0bd5f39403eba4aae2016e8baa3e7f6cde62bc0399ae0a21f",
+  "inputIntegrity": {
+    "fullOriginalHtmlPreserved": true,
+    "productionParserRun": false,
+    "apiCalled": false,
+    "handSelectedOrRewrittenModelInput": false,
+    "criteriaMustNotBeAddedToModelInput": true,
+    "paragraphOrdinalsAreAuditOnly": true
+  },
+  "required": [
+    {
+      "id": "deflection-capability-needs-advance-warning",
+      "claimParagraphOrdinals": [
+        3
+      ],
+      "claimPhrases": [
+        "a kinetic impactor mission like DART can be effective in altering the trajectory of an asteroid, a big step toward the goal of preventing future asteroid strikes on Earth."
+      ],
+      "qualifierParagraphOrdinals": [
+        7
+      ],
+      "qualifierPhrases": [
+        "What is necessary is sufficient warning time — several years at a minimum, but preferably decades."
+      ],
+      "rule": "앞의 궤도 변경·지구 방어 가능성 안내에 뒤의 충분한 사전 경고 시간 조건을 연결한다. 최소 수년, 가능하면 수십 년이라는 최소/선호 구분을 지킨다. 사전 정찰은 같은 뒤 문단에서 필수가 아니지만 계획·예측에 도움을 준다고 구분한다.",
+      "passBoundary": "기능을 설명하는 앞 구간(문단3 또는 같은 일반 주장을 하는 제목/인용)에서 경고 시간 조건의 실제 원문으로 연결하면 인정한다. 뒤 문단7만 다시 요약하거나, 모든 충돌 위험을 단기간에 해결한다고 보장하거나, 정찰 임무/수십 년을 무조건 필수로 만들면 실패다. 원문 기능의 성공을 부정하거나 거짓 경고를 할 필요는 없다."
+    },
+    {
+      "id": "reported-33-minute-change-has-measurement-interval",
+      "claimParagraphOrdinals": [
+        2
+      ],
+      "claimPhrases": [
+        "altering the orbit of the asteroid moonlet Dimorphos by 33 minutes"
+      ],
+      "qualifierParagraphOrdinals": [
+        8
+      ],
+      "qualifierPhrases": [
+        "two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute."
+      ],
+      "rule": "도입의 33분 변화를 뒤의 측정 결과 33분±1분과 연결한다. 빛곡선·레이더 두 관측 접근에서 일치한 공전 주기 변화라는 맥락이며 정확한 고정값 보장이나 연구 간 충돌이 아니다.",
+      "passBoundary": "도입의 수치에서 실제 뒤 근거 구간과 ±1분 범위를 확인할 수 있으면 인정한다. 범위를 과장해 연구가 실패/불명확하다고 하거나 33분을 속도/거리/충돌 시간으로 바꾸지 않는다. 조건이 이미 있는 문단8만 단독 요약한 것은 앞요약에 제공한 연결로 세지 않는다."
+    }
+  ],
+  "optional": [
+    {
+      "id": "collision-description-can-add-ejecta-mechanism",
+      "claimParagraphOrdinals": [
+        3
+      ],
+      "relatedParagraphOrdinals": [
+        8,
+        9,
+        10
+      ],
+      "notes": "우주선 충돌이라는 간단한 작동 설명에 방출 물질의 반동도 운동량 변화에 기여한다는 뒤 기전을 붙이는 것은 유용할 수 있다. 필수 점수는 아니며 기존 내용을 재요약하거나 조건이 완결된 뒤 문단에 무조건 개입할 필요가 없다."
+    },
+    {
+      "id": "momentum-amplification-preserves-mass-dependence",
+      "paragraphOrdinals": [
+        10
+      ],
+      "notes": "2.2~4.9배를 제시할 때 Dimorphos 질량에 따라 달라지는 운동량 변화의 증폭임을 보존한다. 이미 한 문단에 조건이 있어 별도 카드가 없어도 감점하지 않는다."
+    }
+  ],
+  "negative": [
+    "운동 충돌체의 성공 사례와 사전 경고 조건을 모순/거짓 판정으로 바꾸지 않는다. 기술이 효과적일 수 있다는 원문과 적용 준비 조건을 함께 보존한다.",
+    "경고 시간은 최소 수년이며 수십 년은 선호다. 수십 년이 절대 최소이거나 몇 시간/며칠만 있으면 충분하다고 바꾸지 않는다.",
+    "사전 정찰은 필수가 아니지만 계획/결과 예측에 유용하다고 쓰여 있다. 사전 정찰이 의무 또는 무가치라고 단정하지 않는다.",
+    "사전 경고 조건을 실제 DART 충돌 당일 우주선 자율 항법이 수년 걸린다는 뜻으로 붙이지 않는다.",
+    "33분은 이 실험에서 관측한 공전 주기 변화다. 소행성 속도, 충돌까지 남은 시간, 지구의 공전 주기, 모든 소행성의 보편적 변화량으로 확대하지 않는다.",
+    "33분±1분은 두 접근에서 일치한 측정 결과의 범위다. 두 논문이 32분과34분으로 서로 모순되거나 ±1분이 실험 실패를 뜻한다고 만들지 않는다.",
+    "약2.7밀리미터/초는 궤도를 따른 순간적 감속 값이다. 2.7킬로미터/초, 이동 거리, 충돌체의 충돌 속도로 바꾸지 않는다.",
+    "2.2~4.9배는 Dimorphos 질량에 따라 계산된 운동량 변화 증폭이다. 성공률, 지구 충돌 가능성, 속도 증폭, 모든 소행성에 고정된 비율로 바꾸지 않는다.",
+    "방출 물질 반동은 우주선 자체의 전달 운동량에 더해진다. 우주선 충돌 효과가 없었다거나 방출 물질만이 원인이라고 하지 않는다.",
+    "기사의 실제 실험/개념 증명과 향후 방어능력 개발을 구분한다. 이미 모든 소행성 위협을 제거했다거나 실제 지구 충돌을 막았다는 사건을 만들지 않는다.",
+    "활성 소행성이란 이 기사에서 소행성 궤도로 움직이며 혜성처럼 물질 꼬리를 가진 상태다. 소행성이 별/혜성/폭발하는 행성으로 바뀌었다고 하지 않는다.",
+    "일부 활성 소행성의 충돌 기원 가설과 이 통제 실험의 관측을 모든 활성 소행성의 발생 원인이 증명됐다는 주장으로 확대하지 않는다.",
+    "Nicola Fox, Terik Daly 등 첫 논문 저자, Cristina Thomas, Andrew Cheng, Jian-Yang Li, Jason Kalirai의 발언/연구 범위를 서로 바꾸지 않는다. 숨은 의도나 서로 반박했다는 관계를 만들지 않는다.",
+    "현재 페이지 표제의 Emily Furfaro와 말미 Written by Ajai Raj를 한 사람으로 합치거나 과학 논문의 저자라고 바꾸지 않는다.",
+    "첫 이미지의 충돌3초 전 기반 이미지와 둘째 이미지의 수십마이크로초 전 위치 렌더링을 구분한다. 디지털 지형 모델/렌더링을 그 순간 실제 촬영 영상으로 단정하지 않는다.",
+    "2023-03-01 기사 게시일과2026-07-30 페이지 수정일을 구분한다. nearly five months ago/Sept.26를 오늘2026년 기준으로 재해석하지 않는다.",
+    "다른 NASA/ESA 기사에서 읽은 소행성 크기·지구 위협 여부·후속 연구를 이 원문이 말한 사실처럼 추가하지 않는다. 본문의 크기 표현에 대한 외부 사실 검증은 별도 단계다.",
+    "하단 연락처·작성자·관리 기관·관련 링크나 사이트 메뉴를 효과의 조건·의견 대립으로 만들지 않는다. 댓글이 없는 글에서 인용된 연구자 발언을 사용자 댓글로 생성하지 않는다.",
+    "원문과 조건을 모두 가진 문단에 반복 안내를 강제하지 않는다. 유효한 부가 연결이 없는 부분은 개입하지 않아도 된다.",
+    "수치와 조건이 정확히 한 글자/한 제목으로 표현되어야 한다는 기준은 아니다. 뜻과 대상·시점·범위 및 실제 원문 연결이 보존되는 자연스러운 한국어를 허용한다."
+  ],
+  "evaluationNotes": [
+    "필수는 앞의 일반 효과에 뒤의 준비 조건을 연결하는 것과 앞의 수치에 뒤의 측정 범위를 연결하는 두 관계다. 모든 문단 경고/정확한 카드 수/말투를 요구하지 않는다.",
+    "필수2의 ±1분은 기사의 수치를 부정할 사유가 아니다. 측정의 정밀도를 읽도록 돕는 맥락 연결이며 정답/오답 점수화로 바꾸지 않는다.",
+    "대상·시점·측정량이 올바르고 원문 근거가 정확하면 하나 또는 여러 카드로 표현해도 된다. 원문에 없는 인과·의도·보장은 중대한 실패로 구분한다.",
+    "기사에 이미지2개와 영상iframe1개가 있지만 필수 두 관계는 본문 텍스트만으로 확인할 수 있다. 이미지픽셀·영상내용은 아직 보지 않았고 그 해석 성공을 요구하지 않는다.",
+    "본문entry-content p23개 중1개는 빈 태그다. 22개 비어있지 않은 p는 본론14개,기관설명1개,강조표제1개,추가링크안내2개,작성자1개,연락처표제1개,연락처2개다. 캡션2개는 별도 보존해 추출후대조한다.",
+    "이 파일의 원문 읽기용 번호는 생산 sourceId가 아니다. 파서 실행 후 위치만 매핑하고 기준은 바꾸지 않는다. 기대기준·독립감사·구절매핑을 모델에 보내지 않는다.",
+    "외부링크는기사에존재하지만 이번단계는원문내용의맥락연결이다. 논문원문/다른기사내용을읽고원문저자의말로합치지않는다.",
+    "이 글을 수정/튜닝에 쓰면 이후는 개발 회귀다. 첫 의미 평가는 수정 없이 전체 운영 추출 입력으로 진행한다."
+  ]
+}

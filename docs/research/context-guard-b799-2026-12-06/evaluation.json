@@ -1,0 +1,31 @@
+{
+  "classification": "failure_selected_development_diagnostic_not_heldout",
+  "changed": "40 comparisons to contiguous eight, original context and actual system/config unchanged",
+  "requiredLessons": "complete",
+  "httpCalls": 2,
+  "elapsedMs": 8279,
+  "usage": {
+    "promptTokenCount": 30287,
+    "candidatesTokenCount": 1626,
+    "totalTokenCount": 31913,
+    "cachedContentTokenCount": 28166,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 30287
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28166
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "unreported503Usage": true,
+  "thinkingTokensReported": false,
+  "correctVerdicts": 3,
+  "totalVerdicts": 8,
+  "productionEnabled": false
+}

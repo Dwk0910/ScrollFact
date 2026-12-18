@@ -1,0 +1,24 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "scope",
+    "heading" : "시스템 프룬 시 볼륨 정리 범위",
+    "anchor" : {
+      "sourceId" : "section-32",
+      "quote" : "Volumes aren't pruned by default. Add --volumes to also remove unused anonymous volumes. "
+    },
+    "related" : [ {
+      "sourceId" : "section-35",
+      "quote" : "$ docker system prune --volumes\n\nWARNING! This will remove:\n        - all stopped containers\n        - all networks not used by at least one container\n        - all anonymous volumes not used by at least one container\n        - all dangling images\n        - unused build cache\n\nAre you sure you want to continue? [y/N] y"
+    } ],
+    "explanation" : "도커 시스템 prune 명령어는 기본적으로 볼륨을 정리하지 않으며, --volumes 플래그를 추가해야만 사용하지 않는 익명 볼륨이 함께 삭제됩니다. 경고문에서도 이 내용이 반영되어 삭제 대상 목록에 익명 볼륨 포함 여부가 달라집니다.",
+    "boundary" : "이 설명은 system prune 명령어 실행 시 볼륨 데이터가 기본적으로 보호되며 명시적 플래그가 필요함을 나타냅니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-34", "section-36", "section-37", "section-38", "section-39" ],
+    "unreviewedSourceIds" : [ "section-32", "section-33", "section-35" ]
+  }
+}

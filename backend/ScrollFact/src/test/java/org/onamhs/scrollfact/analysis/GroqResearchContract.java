@@ -25,7 +25,7 @@ final class GroqResearchContract {
         if(!user.path("role").asText().equals("user")) throw invalid("ROLE");
         var config=gemini.path("generationConfig");
         fields(config,Set.of("responseMimeType","responseJsonSchema","maxOutputTokens","candidateCount","temperature","thinkingConfig"));
-        if(!config.path("responseMimeType").asText().equals("application/json") || config.path("candidateCount").asInt()!=1)
+        if(!config.path("responseMimeType").asText().equals("application/json") || (config.has("candidateCount")&&config.path("candidateCount").asInt()!=1))
             throw invalid("GENERATION");
         if(!config.path("maxOutputTokens").isIntegralNumber() || config.path("maxOutputTokens").asInt()<1) throw invalid("TOKEN_LIMIT");
         // Do not claim Gemini HIGH and another model's high have equivalent compute budgets.
@@ -50,7 +50,20 @@ final class GroqResearchContract {
         return result;
     }
 
-    static JsonNode output(JsonNode response,ObjectMapper mapper)throws java.io.IOException {
+    /** Validate the actual provider-shaped request, after conversion and all options. */
+    static String verifyRequiredLessons(JsonNode request, ObjectMapper mapper)throws java.io.IOException {
+        var messages=request.path("messages");
+        if(!messages.isArray() || messages.size()!=2 || !messages.get(0).path("role").asText().equals("system")
+                || !messages.get(1).path("role").asText().equals("user")
+                || !messages.get(0).path("content").isTextual())throw invalid("LESSON_MESSAGE_SHAPE");
+        FailureLessons.requireComplete(messages.get(0).path("content").asText());
+        try {
+            return java.util.HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256")
+                .digest(mapper.writeValueAsBytes(request)));
+        }catch(java.security.NoSuchAlgorithmException impossible){throw new IllegalStateException(impossible);}
+    }
+
+    static String finalContent(JsonNode response) {
         var choices=response.path("choices");
         if(!choices.isArray()||choices.size()!=1)throw invalid("CHOICES");
         var choice=choices.get(0);var message=choice.path("message");
@@ -58,10 +71,13 @@ final class GroqResearchContract {
         if(!message.path("refusal").isMissingNode()&&!message.path("refusal").isNull())throw invalid("REFUSAL");
         if(message.has("tool_calls"))throw invalid("TOOL_CALLS");
         if(!message.path("content").isTextual()||message.path("content").asText().isBlank())throw invalid("CONTENT");
+        return message.path("content").asText();
+    }
+    static JsonNode output(JsonNode response,ObjectMapper mapper)throws java.io.IOException {
         // Only final content is parsed. Provider reasoning fields are never read or returned.
         return mapper.copy().enable(com.fasterxml.jackson.core.JsonParser.Feature.STRICT_DUPLICATE_DETECTION)
             .enable(com.fasterxml.jackson.databind.DeserializationFeature.FAIL_ON_TRAILING_TOKENS)
-            .readTree(message.path("content").asText());
+            .readTree(finalContent(response));
     }
 
     static ObjectNode usage(JsonNode response,ObjectMapper mapper) {

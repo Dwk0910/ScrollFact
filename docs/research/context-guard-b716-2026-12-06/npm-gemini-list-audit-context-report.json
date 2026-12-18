@@ -1,0 +1,30 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "배포 취소 필수 조건",
+    "anchor" : {
+      "sourceId" : "section-7",
+      "quote" : "Regardless of how long ago a package was published, you can unpublish a package that meets all of the following conditions:"
+    },
+    "related" : [ {
+      "sourceId" : "section-8",
+      "quote" : "no other packages in the npm Public Registry depend on it"
+    }, {
+      "sourceId" : "section-9",
+      "quote" : "it had less than 300 downloads over the last week"
+    }, {
+      "sourceId" : "section-10",
+      "quote" : "it has a single owner/maintainer"
+    } ],
+    "explanation" : "게시된 지 오랜 시간이 지난 패키지를 배포 취소하려면 다른 패키지의 의존성이 없고, 지난주 다운로드 수가 300회 미만이며, 단독 소유자/유지보수자여야 한다는 세 가지 조건을 모두 충족해야 합니다.",
+    "boundary" : "이 조건은 게시된 지 72시간이 지난 패키지를 배포 취소할 수 있는 엄격한 요건을 설명합니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26" ],
+    "unreviewedSourceIds" : [ "section-17", "section-18", "section-19" ]
+  }
+}

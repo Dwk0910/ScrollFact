@@ -1,0 +1,214 @@
+[ {
+  "label" : "mozilla-production-references",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796535472032,
+  "contract" : "production-context-review",
+  "caseSha256" : "4e93828e13bac601209f67d1d1e3eb194846ca3359678f5ff9fe6bd19f30bd2c",
+  "promptSha256" : "7a6268d8af4cfcc1ff3ea844879fcbcd8bbb2c4ef9e7e6539666513cdf016563",
+  "sourceCount" : 60,
+  "sourceCharacters" : 15358,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 3,
+  "requestImplementation" : "ContextGuardReviewer",
+  "productionPromptSha256" : "641e0a8c4f9fe33cca21e9488e46ac67ec09133d12f3910573345d2401a4b4c7",
+  "productionGenerationConfig" : {
+    "responseMimeType" : "application/json",
+    "responseJsonSchema" : {
+      "additionalProperties" : false,
+      "properties" : {
+        "inspections" : {
+          "type" : "array",
+          "items" : {
+            "additionalProperties" : false,
+            "properties" : {
+              "sourceId" : {
+                "type" : "string"
+              },
+              "status" : {
+                "type" : "string",
+                "enum" : [ "reviewed", "uncertain" ]
+              },
+              "finding" : {
+                "type" : "string",
+                "enum" : [ "no_claim", "self_contained", "needs_link", "uncertain" ]
+              },
+              "relatedSourceIds" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "string"
+                }
+              },
+              "reason" : {
+                "type" : "string"
+              }
+            },
+            "type" : "object",
+            "required" : [ "sourceId", "status", "finding", "relatedSourceIds", "reason" ]
+          }
+        },
+        "decisions" : {
+          "type" : "array",
+          "items" : {
+            "additionalProperties" : false,
+            "properties" : {
+              "card" : {
+                "additionalProperties" : false,
+                "properties" : {
+                  "kind" : {
+                    "type" : "string",
+                    "enum" : [ "attribution", "condition", "contradiction", "scope", "statistic", "uncertainty" ]
+                  },
+                  "heading" : {
+                    "type" : "string"
+                  },
+                  "anchor" : {
+                    "additionalProperties" : false,
+                    "properties" : {
+                      "sourceId" : {
+                        "type" : "string",
+                        "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60" ]
+                      },
+                      "endPart" : {
+                        "type" : "integer",
+                        "minimum" : 0
+                      },
+                      "startPart" : {
+                        "type" : "integer",
+                        "minimum" : 0
+                      }
+                    },
+                    "type" : "object",
+                    "required" : [ "sourceId", "startPart", "endPart" ]
+                  },
+                  "related" : {
+                    "type" : "array",
+                    "items" : {
+                      "additionalProperties" : false,
+                      "properties" : {
+                        "sourceId" : {
+                          "type" : "string",
+                          "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60" ]
+                        },
+                        "endPart" : {
+                          "type" : "integer",
+                          "minimum" : 0
+                        },
+                        "startPart" : {
+                          "type" : "integer",
+                          "minimum" : 0
+                        }
+                      },
+                      "type" : "object",
+                      "required" : [ "sourceId", "startPart", "endPart" ]
+                    }
+                  },
+                  "explanation" : {
+                    "type" : "string"
+                  },
+                  "boundary" : {
+                    "type" : "string"
+                  }
+                },
+                "type" : "object",
+                "required" : [ "kind", "heading", "anchor", "related", "explanation", "boundary" ]
+              },
+              "verdict" : {
+                "type" : "string",
+                "enum" : [ "supported", "unrelated", "uncertain" ]
+              },
+              "target" : {
+                "type" : "string"
+              },
+              "time" : {
+                "type" : "string"
+              },
+              "scope" : {
+                "type" : "string"
+              },
+              "relation" : {
+                "type" : "string"
+              }
+            },
+            "type" : "object",
+            "required" : [ "card", "verdict", "target", "time", "scope", "relation" ]
+          }
+        }
+      },
+      "type" : "object",
+      "required" : [ "inspections", "decisions" ]
+    },
+    "maxOutputTokens" : 16000,
+    "thinkingConfig" : {
+      "thinkingLevel" : "HIGH"
+    }
+  },
+  "usage" : {
+    "promptTokenCount" : 14902,
+    "outputIncludingThoughts" : 10161
+  },
+  "status" : "review_completed_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 22196,
+    "inputTokens" : 14902,
+    "outputTokens" : 3520,
+    "thinkingTokens" : 6641
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796535494770,
+  "requestId" : "1d29c6b9-5f5d-4dcd-83d4-b947ba2c07dd",
+  "elapsedMs" : 22738
+}, {
+  "label" : "mozilla-list-references",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796535555113,
+  "contract" : "context-list-references",
+  "caseSha256" : "4e93828e13bac601209f67d1d1e3eb194846ca3359678f5ff9fe6bd19f30bd2c",
+  "promptSha256" : "7a6268d8af4cfcc1ff3ea844879fcbcd8bbb2c4ef9e7e6539666513cdf016563",
+  "sourceCount" : 60,
+  "sourceCharacters" : 15358,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "9b3dcc2c6827170416bef4f2416a3651b511d34ac24c2da167c5d25be304e7c0",
+  "usage" : {
+    "promptTokenCount" : 15218,
+    "candidatesTokenCount" : 4128,
+    "totalTokenCount" : 24503,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 15218
+    } ],
+    "thoughtsTokenCount" : 5157,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "partial",
+  "unreviewedSources" : 8,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 20799,
+    "inputTokens" : 15218,
+    "outputTokens" : 4128,
+    "thinkingTokens" : 5157
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796535576405,
+  "requestId" : "9594f643-4fb4-453e-9d67-078ff4b95416",
+  "elapsedMs" : 21292
+} ]

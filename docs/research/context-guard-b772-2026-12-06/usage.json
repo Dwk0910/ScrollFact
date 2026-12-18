@@ -1,0 +1,68 @@
+[
+  {
+    "label": "forum-perspectives",
+    "model": "gemini-3.5-flash-lite",
+    "status": "perspectives_validated",
+    "sourceCount": 15,
+    "httpCalls": 2,
+    "elapsedMs": 8356,
+    "usage": {
+      "outputIncludingThoughts": 1817,
+      "promptTokenCount": 43325
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 5797,
+        "inputTokens": 21159,
+        "outputTokens": 1390,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 1955,
+        "inputTokens": 22166,
+        "outputTokens": 427,
+        "thinkingTokens": null
+      }
+    ]
+  },
+  {
+    "label": "cluster-position-boundaries",
+    "model": "gemini-3.5-flash-lite",
+    "status": "cluster_replay_structurally_validated",
+    "sourceCount": 15,
+    "httpCalls": 1,
+    "elapsedMs": 3253,
+    "usage": {
+      "promptTokenCount": 5529,
+      "candidatesTokenCount": 705,
+      "totalTokenCount": 6234,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5529
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 2544,
+        "inputTokens": 5529,
+        "outputTokens": 705,
+        "thinkingTokens": null
+      }
+    ]
+  }
+]

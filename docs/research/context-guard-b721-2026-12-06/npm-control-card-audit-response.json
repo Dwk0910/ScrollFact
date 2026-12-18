@@ -1,0 +1,11 @@
+{
+  "reviews" : [ {
+    "anchorAction" : "게시 시기와 무관하게 패키지 배포를 취소할 수 있는 조건 제시",
+    "cardId" : "context-control",
+    "evidenceSourceIds" : [ "section-7", "section-8", "section-9", "section-10" ],
+    "fidelity" : "faithful",
+    "reason" : "섹션 7의 앵커와 섹션 8, 9, 10의 관련 텍스트는 게시 시기 관계없이 배포를 취소할 수 있는 조건들을 정확하게 규정하고 있으며, 카드 설명과 경계 조건이 원문 내용과 정확히 일치하여 충실합니다.",
+    "relatedAction" : "배포 취소를 위해 충족해야 하는 세 가지 구체적인 조건(다른 패키지의 의존성 없음, 지난주 다운로드 300회 미만, 단일 소유자/유지보수자)을 명시",
+    "relationship" : "changes_interpretation"
+  } ]
+}

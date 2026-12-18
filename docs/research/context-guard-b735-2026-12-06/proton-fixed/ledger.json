@@ -1,0 +1,49 @@
+[ {
+  "label" : "proton-first-reverse-audit",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796540084866,
+  "contract" : "context-qualification-audit",
+  "caseSha256" : "2ffc7d2068b90fd3908eb0beba3fb57f1555ce237051f2bc864e33592592eb0a",
+  "promptSha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceCount" : 86,
+  "sourceCharacters" : 7818,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "67ca98b9fcd02570080e05129d2087b2e0df9dfb52a465bf9e72f6876158d43f",
+  "usage" : {
+    "promptTokenCount" : 4885,
+    "candidatesTokenCount" : 4370,
+    "totalTokenCount" : 10834,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 4885
+    } ],
+    "thoughtsTokenCount" : 1579,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "inspected_not_quality_proof",
+  "unreviewedSources" : 0,
+  "proposedLinks" : 1,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 13006,
+    "inputTokens" : 4885,
+    "outputTokens" : 4370,
+    "thinkingTokens" : 1579
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796540098430,
+  "requestId" : "86d96d13-cfac-4576-9888-67758d09b6c5",
+  "elapsedMs" : 13564
+} ]

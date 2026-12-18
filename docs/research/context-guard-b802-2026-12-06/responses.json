@@ -1,0 +1,330 @@
+{
+  "inventory": {
+    "inspections": [
+      {
+        "items": [],
+        "reason": "제목 표기로 자격, 조건, 제한 등의 한정 사항이 없어요.",
+        "sourceId": "$title",
+        "status": "none"
+      },
+      {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "When you delete your Proton Account, there is no way to recover it. Your account and all its data will be permanently deleted from our systems.",
+            "reason": "계정 삭제 시 복구가 불가능하며 모든 데이터가 영구적으로 삭제된다는 제한을 규정해요."
+          }
+        ],
+        "reason": "계정 삭제 시 복구 불능 및 영구 삭제라는 제한 사항이 명시되어 있어요.",
+        "sourceId": "section-1",
+        "status": "found"
+      },
+      {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "Your account will be deleted from Proton Mail, Proton Calendar, Proton VPN, Proton Pass, Proton Drive, and any other Proton services you use.",
+            "reason": "사용 중인 모든 프로톤 서비스에서 계정이 삭제된다는 적용 범위를 나타내요."
+          }
+        ],
+        "reason": "계정 삭제가 영향을 미치는 서비스 범위를 한정하고 있어요.",
+        "sourceId": "section-2",
+        "status": "found"
+      },
+      {
+        "items": [
+          {
+            "kind": "condition",
+            "quote": "If you delete your account, your username can’t be used by someone else, or for any new accounts you create in the future.",
+            "reason": "계정을 삭제하면 사용자 이름을 타인이 쓰거나 미래의 새 계정에 사용할 수 없다는 조건을 설명해요."
+          }
+        ],
+        "reason": "계정 삭제 시 사용자 이름 재사용 불가에 대한 조건을 명시해요.",
+        "sourceId": "section-3",
+        "status": "found"
+      },
+      {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "This also means deleting your account won’t allow you to change your email domain (for example, from @protonmail.com to @proton.me).",
+            "reason": "계정 삭제로 이메일 도메인을 변경할 수 없다는 제한 사항이에요."
+          },
+          {
+            "kind": "condition",
+            "quote": "You can do this by upgrading to a paid Proton Mail plan.",
+            "reason": "이메일 도메인을 변경하려면 유료 프로톤 메일 플랜으로 업그레이드해야 한다는 조건을 나타내요."
+          }
+        ],
+        "reason": "이메일 도메인 변경 불가 제한과 유료 플랜 업그레이드 조건이 명시되어 있어요.",
+        "sourceId": "section-4",
+        "status": "found"
+      },
+      {
+        "items": [],
+        "reason": "다른 계정과의 통합 가이드 안내일 뿐 조건이나 제한 사항이 없어요.",
+        "sourceId": "section-5",
+        "status": "none"
+      },
+      {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "Note that this can only be done through the web app or the desktop app.",
+            "reason": "계정 삭제는 웹 앱이나 데스크톱 앱을 통해서만 가능하다는 수단 제한을 규정해요."
+          }
+        ],
+        "reason": "계정 삭제가 가능한 방법 및 매체에 대한 제한이 명시되어 있어요.",
+        "sourceId": "section-6",
+        "status": "found"
+      },
+      {
+        "items": [],
+        "reason": "계정 삭제를 위한 단순한 로그인 및 메뉴 이동 절차 안내로 자격이나 조건이 없어요.",
+        "sourceId": "section-7",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "계정 삭제 버튼을 찾는 UI 조작 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-8",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "탈퇴 사유 입력 단계의 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-9",
+        "status": "none"
+      },
+      {
+        "items": [
+          {
+            "kind": "condition",
+            "quote": "If you’re sure you want to continue, check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+            "reason": "계속 진행하려면 영구 삭제 동의 항목을 체크해야 한다는 조건을 명시해요."
+          }
+        ],
+        "reason": "계정 삭제 확인을 위한 조건부 체크 사항을 규정해요.",
+        "sourceId": "section-10",
+        "status": "found"
+      },
+      {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "You’ll lose access to all Proton apps, including Proton VPN(new window), Proton Drive, and Proton Calendar.",
+            "reason": "모든 프로톤 앱에 대한 접근 권한을 잃는다는 제한 사항을 설명해요."
+          }
+        ],
+        "reason": "삭제 시 상실되는 앱 접근 권한의 범위를 제한으로 규정해요.",
+        "sourceId": "section-11",
+        "status": "found"
+      },
+      {
+        "items": [
+          {
+            "kind": "condition",
+            "quote": "You may be asked to authenticate. Enter your Proton account password to continue. (If you have two-factor authentication enabled, you’ll also need to enter a 2FA code).",
+            "reason": "비밀번호 입력이 요구될 수 있으며, 2단계 인증이 활성화된 경우 2FA 코드를 입력해야 한다는 조건을 제시해요."
+          }
+        ],
+        "reason": "인증 요구 및 2단계 인증 코드 입력 조건이 명시되어 있어요.",
+        "sourceId": "section-12",
+        "status": "found"
+      },
+      {
+        "items": [],
+        "reason": "도움말 안내 레이블로 조건이나 제한이 없어요.",
+        "sourceId": "section-13",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "일반 연락처 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-14",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "미디어 연락처 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-15",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "법률 연락처 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-16",
+        "status": "none"
+      },
+      {
+        "items": [],
+        "reason": "파트너십 연락처 안내로 조건이나 제한이 없어요.",
+        "sourceId": "section-17",
+        "status": "none"
+      }
+    ]
+  },
+  "links": {
+    "resolutions": [
+      {
+        "candidateId": "section-1:condition-1",
+        "consideredClaims": [],
+        "reason": "계정 삭제 시 복구 불가 및 영구 데이터 삭제 제한 조건은 실제 삭제 실행 단계의 결과와 한계를 명시하기 위해 연결됩니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "계정 영구 삭제를 실행한다",
+            "claimQuote": "check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+            "claimRole": "action_step",
+            "claimSourceId": "section-10",
+            "qualifierAction": "계정을 삭제하면 복구할 수 없으며 계정 및 모든 데이터가 영구적으로 삭제된다",
+            "relation": "계정 삭제 시 복구 불가 제한",
+            "scope": "프로톤 계정 및 모든 데이터",
+            "target": "프로톤 계정 삭제 조치",
+            "time": "계정 삭제 시점"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-2:condition-1",
+        "consideredClaims": [],
+        "reason": "계정 삭제가 미치는 서비스 범위 조건은 프로톤 앱 접근 상실 및 영향 범위를 설명하는 구절과 연결됩니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "프로톤 앱에 대한 접근 권한을 잃는다",
+            "claimQuote": "You’ll lose access to all Proton apps, including Proton VPN(new window), Proton Drive, and Proton Calendar.",
+            "claimRole": "assertion",
+            "claimSourceId": "section-11",
+            "qualifierAction": "프로톤 메일, 캘린더, VPN, 패스, 드라이브 등 사용 중인 모든 프로톤 서비스에서 계정이 삭제된다",
+            "relation": "삭제되는 서비스 범위 한정",
+            "scope": "모든 프로톤 서비스",
+            "target": "프로톤 앱 접근 상실 안내",
+            "time": "별도 시점 조건 없음"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-3:condition-1",
+        "consideredClaims": [],
+        "reason": "계정 삭제 시 사용자 이름 재사용 불가 조건은 계정 삭제 실행 단계의 후속 제한으로 연결됩니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "계정 영구 삭제를 실행한다",
+            "claimQuote": "check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+            "claimRole": "action_step",
+            "claimSourceId": "section-10",
+            "qualifierAction": "삭제된 계정의 사용자 이름은 타인이 쓰거나 향후 새 계정에 사용할 수 없다",
+            "relation": "계정 삭제 시 사용자 이름 재사용 제한",
+            "scope": "사용자 이름",
+            "target": "프로톤 계정 삭제 조치",
+            "time": "계정 삭제 후"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-4:condition-1",
+        "consideredClaims": [],
+        "reason": "계정 삭제로 이메일 도메인을 변경할 수 없다는 제한은 계정 삭제 실행 단계의 결과적 영향을 명시합니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "계정 영구 삭제를 실행한다",
+            "claimQuote": "check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+            "claimRole": "action_step",
+            "claimSourceId": "section-10",
+            "qualifierAction": "계정을 삭제해도 이메일 도메인은 변경되지 않는다",
+            "relation": "계정 삭제를 통한 도메인 변경 불가 제한",
+            "scope": "이메일 도메인",
+            "target": "프로톤 계정 삭제 조치",
+            "time": "별도 시점 조건 없음"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-4:condition-2",
+        "consideredClaims": [
+          {
+            "claimQuote": "This also means deleting your account won’t allow you to change your email domain (for example, from @protonmail.com to @proton.me).",
+            "claimSourceId": "section-4",
+            "reason": "동일한 section-4 내에서 이메일 도메인 변경 방법(유료 플랜 업그레이드)을 직접 설명하므로 다른 주장과 별도로 연결할 필요가 없다."
+          }
+        ],
+        "reason": "이메일 도메인 변경 방법 조건은 동일한 절인 section-4 내의 도메인 변경 관련 설명에서 자체적으로 완결되므로 별도의 분리된 다른 주장에 연결할 필요가 없다.",
+        "status": "no_applicable_claim",
+        "targets": []
+      },
+      {
+        "candidateId": "section-6:condition-1",
+        "consideredClaims": [],
+        "reason": "계정 삭제가 웹 앱이나 데스크톱 앱에서만 가능하다는 수단 제한은 계정 삭제 접속 및 설정 시작 단계에 적용됩니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "계정 설정에 접속하여 삭제 절차를 진행한다",
+            "claimQuote": "Sign in to your account at account.proton.me. Go to Settings → All settings.",
+            "claimRole": "action_step",
+            "claimSourceId": "section-7",
+            "qualifierAction": "계정 삭제는 웹 앱 또는 데스크톱 앱을 통해서만 수행할 수 있다",
+            "relation": "계정 삭제 가능 플랫폼 제한",
+            "scope": "웹 앱 또는 데스크톱 앱",
+            "target": "계정 삭제 접속 및 설정 단계",
+            "time": "별도 시점 조건 없음"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-10:condition-1",
+        "consideredClaims": [
+          {
+            "claimQuote": "Select Account and password from the sidebar. Scroll to Delete account, then click the Delete your account button.",
+            "claimSourceId": "section-8",
+            "reason": "section-8은 삭제 버튼 클릭 단계를 안내하며, 체크박스 동의 조건은 section-10 자체의 경고 및 확인 단계에서 완결된다."
+          }
+        ],
+        "reason": "영구 삭제 동의 체크박스 확인 조건은 해당 삭제 확인 단계(section-10) 내에서 자체적으로 완결되므로 다른 주장에 별도로 연결할 필요가 없다.",
+        "status": "no_applicable_claim",
+        "targets": []
+      },
+      {
+        "candidateId": "section-11:condition-1",
+        "consideredClaims": [],
+        "reason": "모든 프로톤 앱 접근 권한 상실 제한은 계정 삭제 실행 단계의 결과로 연결됩니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "계정 영구 삭제를 실행한다",
+            "claimQuote": "check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+            "claimRole": "action_step",
+            "claimSourceId": "section-10",
+            "qualifierAction": "프로톤 VPN, 드라이브, 캘린더 등 모든 프로톤 앱에 대한 접근 권한을 잃게 된다",
+            "relation": "계정 삭제 시 앱 접근 상실 제한",
+            "scope": "모든 프로톤 앱",
+            "target": "프로톤 계정 삭제 조치",
+            "time": "계정 삭제 후"
+          }
+        ]
+      },
+      {
+        "candidateId": "section-12:condition-1",
+        "consideredClaims": [
+          {
+            "claimQuote": "Sign in to your account at account.proton.me. Go to Settings → All settings.",
+            "claimSourceId": "section-7",
+            "reason": "section-7의 최초 로그인 단계와 section-12의 삭제 인증 단계는 분리되어 있으며, 인증 조건은 section-12 자체에서 완결된다."
+          }
+        ],
+        "reason": "비밀번호 및 2단계 인증 코드 입력 조건은 마지막 인증 단계(section-12) 내에서 자체적으로 완결되므로 다른 주장에 별도로 연결할 필요가 없다.",
+        "status": "no_applicable_claim",
+        "targets": []
+      }
+    ]
+  }
+}

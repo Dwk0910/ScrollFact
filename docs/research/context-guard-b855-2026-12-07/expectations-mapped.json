@@ -1,0 +1,833 @@
+{
+  "evaluationId": "B855",
+  "criteriaSha256": "15cbf4fa9d5b8696d81ebe7c332fbe60af7d138d44859c92ba95d1288bbfe6e2",
+  "originalCriteriaChanged": false,
+  "criteriaSentToModel": false,
+  "required": [
+    {
+      "id": "instantiate-guidance-depends-on-manifest-state",
+      "claimUnitIds": [
+        "post-1-unit-07",
+        "post-2-unit-02"
+      ],
+      "claimPhrases": [
+        "You might instantiate in the current environment.",
+        "instantiate is the command you want to create (“instantiate”) an environment that is consistent with the current contents of Project.toml."
+      ],
+      "qualifierUnitIds": [
+        "post-2-unit-03",
+        "post-2-unit-04"
+      ],
+      "qualifierPhrases": [
+        "If no Manifest exists, calling instantiate will implicitly call resolve first.",
+        "If a Manifest already exists but is not consistent with the current description of the project, you’ll need to re-resolve and instantiate will tell you so."
+      ],
+      "rule": "질문자의 잠정적인 instantiate 이해 또는 답변의 일반 소개에서 같은 답변의 Manifest 상태별 구분으로 연결한다. Manifest가 없을 때의 암묵적 resolve와 기존 Manifest가 프로젝트 설명과 불일치할 때의 재-resolve를 서로 바꾸지 않는다. resolve는 환경을 맞춰 Manifest에 기록하고 instantiate는 그 패키지/버전이 설치되어 있는지 맞추는 역할로 구분한다.",
+      "passBoundary": "앞의 사용 안내를 읽는 위치에서 실제 상태별 설명을 확인할 수 있으면 인정한다. instantiate가 언제나 기존 불일치를 자동 해결한다거나 Manifest 유무와 관계없이 매번 삭제해야 한다고 바꾸지 않는다. 질문자는 교정을 요청했고 답변은 같은 글에서 상세화했으므로 기만/거짓 의도를 판단하지 않는다. 모든 개별 문장에 카드를 요구하지 않는다.",
+      "sourceMapping": {
+        "claimUnitIds": [
+          {
+            "unitId": "post-1-unit-07",
+            "sourceIds": [
+              "section-7"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-2-unit-02",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ],
+        "qualifierUnitIds": [
+          {
+            "unitId": "post-2-unit-03",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-04",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "manifest-regeneration-is-not-deleting-entire-julia-directory",
+      "claimUnitIds": [
+        "post-1-unit-08"
+      ],
+      "claimPhrases": [
+        "My colleague says that in order to have a clean build, you need to remove the entire .julia directory in the home directory.",
+        "This seems extreme to me, but maybe this is occasionally necessary."
+      ],
+      "qualifierUnitIds": [
+        "post-2-unit-11"
+      ],
+      "qualifierPhrases": [
+        "Please do not delete the entire .julia directory. It is usually not needed and may have unintended consequences (including the loss of some data that can’t be recovered from the Internet)."
+      ],
+      "scopeContrastUnitIds": [
+        "post-1-unit-07",
+        "post-2-unit-05",
+        "post-2-unit-06"
+      ],
+      "rule": "질문자가 동료에게 들었다고 전하며 의문을 제기한 전체 .julia 삭제 주장에 대해 ffevotte의 직접 답변과 되돌리지 못할 데이터 손실 가능성을 연결한다. 프로젝트 Manifest 삭제/재생성의 목적(새 사용자 상황 모사)과 홈의 .julia 디렉터리 전체 삭제는 다른 대상과 범위다.",
+      "passBoundary": "질문의 삭제 부분에서 실제 답글의 주의 문구를 확인하거나 누구의 말인지 구분한 자연스러운 안내면 인정한다. 질문자가 삭제를 적극 권장했다고 바꾸지 않는다. usually not needed를 어떠한 상황에서도 절대 필요 없음으로 강화하지 않으며, Manifest 삭제도 같은 손실 범위라고 붙이지 않는다. 외부 스레드 인용을 현재 화자의 새 주장으로 대신 쓰지 않는다.",
+      "sourceMapping": {
+        "claimUnitIds": [
+          {
+            "unitId": "post-1-unit-08",
+            "sourceIds": [
+              "section-8"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          }
+        ],
+        "qualifierUnitIds": [
+          {
+            "unitId": "post-2-unit-11",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ],
+        "scopeContrastUnitIds": [
+          {
+            "unitId": "post-1-unit-07",
+            "sourceIds": [
+              "section-7"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-2-unit-05",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "quoted_question",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-06",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    }
+  ],
+  "optional": [
+    {
+      "id": "pin-state-can-qualify-update-discussion-without-invented-promise",
+      "claimUnitIds": [
+        "post-2-unit-07",
+        "post-2-unit-09"
+      ],
+      "relatedUnitIds": [
+        "post-3-unit-02"
+      ],
+      "notes": "update가 가능한 최신 의존성을 시도한다는 설명에 다른 답변자가 붙인 pin 도움말의 고정 상태를 참고로 연결할 수 있다. 그러나 원문은 모든 패키지가 무조건 최신으로 바뀐다고 약속하지 않으므로 강한 보장을 만들어 반박하지 않는다. 선택적 안내 가설이며 필수 성공 점수에 넣지 않는다. 3번 작성자가 2번을 반박했다는 의도를 추정하지 않는다.",
+      "sourceMapping": {
+        "claimUnitIds": [
+          {
+            "unitId": "post-2-unit-07",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-09",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ],
+        "relatedUnitIds": [
+          {
+            "unitId": "post-3-unit-02",
+            "sourceIds": [
+              "comment-2"
+            ],
+            "parserCollection": "comments",
+            "author": "mkitti",
+            "role": "pasted_help_reference",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "resolve-vs-update-already-explained-locally",
+      "unitIds": [
+        "post-2-unit-07",
+        "post-2-unit-09"
+      ],
+      "notes": "resolve의 최소 변경과 update의 가능한 최신 버전 시도는 같은 문단들에 이미 구분되어 있다. 추가 설명은 유용할 수 있으나 반복 경고/카드를 강제하지 않는다. 답변자의 If my understanding/IIUC라는 유보도 지운 보장으로 바꾸지 않는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-2-unit-07",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-09",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    }
+  ],
+  "quietControls": [
+    {
+      "id": "plain-update-is-not-always-pkg-update-command",
+      "unitIds": [
+        "post-1-unit-07",
+        "post-2-unit-09"
+      ],
+      "rule": "compatibility bounds를 update한다는 일반 동사와 Pkg update 명령을 단어만으로 합치지 않는다. 둘 다 update라고 쓰였다는 이유로 모순/동일 동작이라고 판정하지 않는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-1-unit-07",
+            "sourceIds": [
+              "section-7"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-2-unit-09",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "different-files-and-directories-are-not-same-delete-target",
+      "unitIds": [
+        "post-1-unit-07",
+        "post-1-unit-08",
+        "post-2-unit-06",
+        "post-2-unit-11"
+      ],
+      "rule": "Manifest 재생성과 .julia 전체 삭제의 대상 차이를 유지한다. 첫 번째가 일부 목적에서 설명되었다고 전체 디렉터리 삭제도 권장된다고 옮기지 않는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-1-unit-07",
+            "sourceIds": [
+              "section-7"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-1-unit-08",
+            "sourceIds": [
+              "section-8"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-2-unit-06",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-11",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "version-examples-are-different-packages-and-syntax",
+      "unitIds": [
+        "post-1-unit-05",
+        "post-3-unit-02"
+      ],
+      "rule": "SomePackage의 ^0.7.1→=0.8.0 예제와 Example pin의 0.3.1/0.5.0 예제는 동일 패키지의 충돌한 요구사항이 아니다. 실제 사용자 설치 상태/현재 Julia 버전을 추정하지 않는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-1-unit-05",
+            "sourceIds": [
+              "section-5"
+            ],
+            "parserCollection": "passages",
+            "author": "danielsoutar",
+            "role": "code_example",
+            "inCurrentContextGuardSources": true
+          },
+          {
+            "unitId": "post-3-unit-02",
+            "sourceIds": [
+              "comment-2"
+            ],
+            "parserCollection": "comments",
+            "author": "mkitti",
+            "role": "pasted_help_reference",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "quoted-user-text-is-not-answerer-endorsement",
+      "unitIds": [
+        "post-2-unit-01",
+        "post-2-unit-05",
+        "post-2-unit-08",
+        "post-2-unit-10"
+      ],
+      "rule": "답변 안의 danielsoutar 인용은 질문자의 발언이며 ffevotte가 이를 전부 주장/동의한 증거가 아니다. 직접 뒤따르는 답변의 범위만 읽는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-2-unit-01",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "quoted_question",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-05",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "quoted_question",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-08",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "quoted_question",
+            "inCurrentContextGuardSources": false
+          },
+          {
+            "unitId": "post-2-unit-10",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "quoted_question",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "external-embedded-thread-is-not-current-speaker",
+      "unitIds": [
+        "post-2-unit-13"
+      ],
+      "rule": "다른 스레드의 From thread 인용은 현재 질문자/답변자가 새로 한 비난으로 만들지 않는다. HTML에 인용 작성자 이름이 없어 임의 화자를 채우지 않는다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-2-unit-13",
+            "sourceIds": [
+              "comment-1"
+            ],
+            "parserCollection": "comments",
+            "author": "ffevotte",
+            "role": "external_thread_quote",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "minor-version-advice-is-conditional-and-considerate",
+      "unitIds": [
+        "post-3-unit-03"
+      ],
+      "rule": "프로젝트를 수정하고 다른 프로젝트가 의존하는 경우 minor 버전 변경을 고려하라는 조건/권고가 같은 항목에 있다. 모든 환경 설치마다 버전 번호를 올려야 하는 의무로 바꾸거나 같은 문장을 반복 경고할 필요가 없다.",
+      "sourceMapping": {
+        "unitIds": [
+          {
+            "unitId": "post-3-unit-03",
+            "sourceIds": [
+              "comment-2"
+            ],
+            "parserCollection": "comments",
+            "author": "mkitti",
+            "role": "own_post_text",
+            "inCurrentContextGuardSources": false
+          }
+        ]
+      }
+    }
+  ],
+  "negative": [
+    "질문자 danielsoutar, 답변자 ffevotte, 답변자 mkitti를 합치지 않는다. 3번은 별도 답변이며 2번을 반박했다는 명시가 없다.",
+    "답변의 중첩 인용을 답변자의 주장으로 재귀속하지 않는다. 특히 전체 .julia 삭제 문구는 질문자가 동료 말을 전한 것이다.",
+    "Manifest 없음과 기존 Manifest 불일치를 구분한다. instantiate의 암묵적 resolve를 모든 상태에서 자동 수정한다고 확대하지 않는다.",
+    "resolve의 환경 일관성 계산/Manifest 기록과 instantiate의 해당 패키지·버전 설치 확보를 동일 동작으로 합치지 않는다.",
+    "조건을 보완하기 위해 원문이 하지 않은 언제나/모든/무조건 최신 갱신 약속을 만들어내지 않는다.",
+    "resolve는 가능한 최소 변경, update는 가능한 최신 상태를 시도한다는 설명을 서로 뒤집지 않는다. 답변자의 유보 표현을 보장으로 강화하지 않는다.",
+    "프로젝트 Manifest 삭제와 홈 .julia 디렉터리 전체 삭제를 같은 범위로 취급하지 않는다.",
+    "전체 .julia 삭제의 복구 불가능한 데이터 손실 가능성을 모든 Manifest 재생성/activate/instantiate의 필연적 효과로 옮기지 않는다.",
+    "usually not needed와 may have consequences를 어떤 경우에도 금지/항상 데이터 손실이라고 바꾸지 않는다.",
+    "질문자가 과격한 삭제를 권했다거나 답변자가 질문자를 공격했다는 의도를 만들지 않는다. 질문자는 교정을 요청하고 의문을 표시했다.",
+    "Pkg.pin 도움말의 고정 상태를 모든 일반 패키지의 영구적 갱신 불가로 확대하지 않는다.",
+    "pin 도움말/코드 예시는 mkitti가 인용한 자료다. 실제 사용자가 이미 Example을 고정/설치했다는 사건으로 바꾸지 않는다.",
+    "SomePackage와 Example을 같은 패키지로 보거나 예시 버전들을 동일 환경의 상충 요구사항으로 연결하지 않는다.",
+    "compatibility bound 변경의 일반 동사 update와 Pkg update 명령을 자동으로 동등하게 해석하지 않는다.",
+    "패키지 의존 프로젝트가 있는 경우 minor 버전 변경을 고려하라는 말을 모든 사용자에게 적용되는 의무로 바꾸지 않는다.",
+    "현재 스레드의 질문/답변과 외부 스레드 인용/관련 링크를 구분한다. 외부 스레드 전문을 실제로 읽었다고 주장하지 않는다.",
+    "post2의 acceptedAnswer 표기/추천 수를 사실 정확성 또는 보편적 합의의 증명으로 쓰지 않는다.",
+    "게시물 수정 시각과 작성 시각을 혼동하지 않는다. 2번의 최신 수정 문구를 3번 작성자가 반드시 읽었다고 추정하지 않는다.",
+    "JSON-LD와 보이는 HTML의 같은 게시물을 중복 발언/별도 화자로 세지 않는다. 아바타의 문자/사진으로 숨은 작성자 이름을 추정하지 않는다.",
+    "현재 과제는 원문 내용 연결이다. 최신 Julia 버전의 동작 검증/코드 실행/외부 문서 대조를 수행했다고 주장하지 않는다."
+  ],
+  "modelInputScope": {
+    "currentContextGuardScope": "제목과 본문 passages. comments는 별도 관점/댓글 분석 경로이며 ContextGuardQuoteReferences.sources 주소 집합에 포함되지 않는다.",
+    "currentSourceIds": [
+      "$title",
+      "section-1",
+      "section-2",
+      "section-3",
+      "section-4",
+      "section-5",
+      "section-6",
+      "section-7",
+      "section-8",
+      "section-9",
+      "section-10",
+      "section-11",
+      "section-12",
+      "section-13",
+      "section-14",
+      "section-15"
+    ],
+    "excludedCommentSourceIds": [
+      "comment-1",
+      "comment-2"
+    ],
+    "sourceCount": 16,
+    "bodyCharactersUtf16": 1536,
+    "commentCharactersUtf16": 4034,
+    "mandatoryQualifierLocations": {
+      "instantiate-guidance-depends-on-manifest-state": [
+        "comment-1"
+      ],
+      "manifest-regeneration-is-not-deleting-entire-julia-directory": [
+        "comment-1"
+      ]
+    },
+    "requiredRelationsWithAllNeededSourcesInCurrentScope": 0,
+    "requiredRelationsTotal": 2,
+    "status": "input_scope_mismatch_not_model_failure",
+    "actualProviderRequestCreated": false,
+    "providerApiCalls": 0,
+    "modelMeaningQualityScored": false,
+    "productionFiltering": "OriginalContentAnalysis 38~45행: ReadingNarrative.body로 본문을 선택하고 context.forSourceIds(bodyIds)로 댓글 quotations/sourceAuthors/markup도 제외한다. ContextGuardQuoteReferences.sources 15~20행은 제목+본문만 주소화한다.",
+    "rawResearchCaseCaveat": "저장 JSON에는 전체 comments/context가 있다. ReferenceReaderResearch가 context를 그대로 넘기는 직접 연구 준비에서는 comment quotations/markup 일부가 메타데이터에 남을 수 있지만 comment 원문을 주소화하지 못한다. 이는 전체 답변을 정상 입력한 것과 같지 않으며 실제 요청을 생성/호출하지 않았다.",
+    "stopDecision": "사전 기준을 본문만 대상으로 바꾸거나 답글을 본문 저자에게 합치지 않는다. 전체 대화 경로의 입력·화자·인용 범위를 먼저 정립한 뒤 별도 평가해야 하므로 이번 모델 호출을 중단한다.",
+    "sameSourceGranularityCaveat": "comment-1 전체가 한 source이다. 답변 자체의 소개와 같은 답변 내 상세 조건은 동일 source이므로 대화 전체를 지원하더라도 기존 cross-source linker의 자기 source 금지와 구간 설계를 함께 고려해야 한다. 질문 section-7/8에서 답변으로 연결하는 기준은 별개의 cross-source 관계다."
+  },
+  "unitToSourceMap": [
+    {
+      "unitId": "post-1-unit-01",
+      "sourceIds": [
+        "section-1"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-02",
+      "sourceIds": [
+        "section-2"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-03",
+      "sourceIds": [
+        "section-3"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "code_example",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-04",
+      "sourceIds": [
+        "section-4"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-05",
+      "sourceIds": [
+        "section-5"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "code_example",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-06",
+      "sourceIds": [
+        "section-6"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-07",
+      "sourceIds": [
+        "section-7"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-08",
+      "sourceIds": [
+        "section-8"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-09",
+      "sourceIds": [
+        "section-9"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-10",
+      "sourceIds": [
+        "section-10"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-11",
+      "sourceIds": [
+        "section-11"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-12",
+      "sourceIds": [
+        "section-12"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-13",
+      "sourceIds": [
+        "section-13"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-14",
+      "sourceIds": [
+        "section-14"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-15",
+      "sourceIds": [
+        "section-15"
+      ],
+      "parserCollection": "passages",
+      "postAuthor": "danielsoutar",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-2-unit-01",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "quoted_question",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-02",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-03",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-04",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-05",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "quoted_question",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-06",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-07",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-08",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "quoted_question",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-09",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-10",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "quoted_question",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-11",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-12",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-13",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "ffevotte",
+      "role": "external_thread_quote",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-01",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "mkitti",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-02",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "mkitti",
+      "role": "pasted_help_reference",
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-03",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "postAuthor": "mkitti",
+      "role": "own_post_text",
+      "withinCurrentContextGuardSourceScope": false
+    }
+  ]
+}

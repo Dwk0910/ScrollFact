@@ -1,0 +1,5 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+"krita-inventory","gemini-3.5-flash-lite","gemini-3.5-flash-lite","1","200","2923","26710","505","","PROTOCOL_RECEIVED"
+"krita-graph-stream","gemini-4-hydrogen","gemini-4-hydrogen","1","503","9625","","","","HTTP_503"
+"krita-graph-stream","gemini-4-hydrogen","gemini-4-hydrogen","2","200","16310","25833","236","2461","PROTOCOL_RECEIVED"
+"krita-anchor-stream","gemini-4-hydrogen","gemini-4-hydrogen","1","200","47655","28606","1190","3700","PROTOCOL_RECEIVED"

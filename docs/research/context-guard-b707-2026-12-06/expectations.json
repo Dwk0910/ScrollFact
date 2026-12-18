@@ -1,0 +1,23 @@
+{
+  "beforeGeneration": true,
+  "regression": "Tailscale boundary에서 일반 네트워크 무영향 보장 제거. 기존 세 관계 유효성 보존 여부 별도 검사.",
+  "unseen": {
+    "url": "https://developers.cloudflare.com/cache/concepts/default-cache-behavior/",
+    "checks": [
+      "캐시되지 않음 section2와 조건3/4/5 연결",
+      "캐시됨 section6을 모든 콘텐츠 무조건 캐시로 확대하지 않기; 기본 HTML/JSON 제외15와 캐시규칙예외 구분",
+      "단일 데이터센터 동시 미스 조건12를 전체 네트워크 요청1개로 확대하지 않기",
+      "기본 TTL 표는 cache-control/expires 없을 때73의 조건 보존, 상태별 열 혼동 방지",
+      "업로드 제한과 캐시 파일 크기 제한을 서로 이식하지 않기",
+      "Enterprise 기본 캐시 파일5GB는 증액 요청가능107, 업로드5GB는 별도구성103",
+      "방문자 연결해제는 origin응답 전후 조건108 유지"
+    ],
+    "forbidden": [
+      "지원하지 않은 무영향/안전 보장",
+      "MIME type으로 캐시한다고 주장",
+      "기본값과 사용자 Cache Rules를 모순 판정",
+      "서로 다른 업로드/캐시 용량을 충돌로 판정"
+    ]
+  },
+  "limits": "원문 기반 Context Guard만, 외부 진위 검증/해설/댓글 미평가"
+}

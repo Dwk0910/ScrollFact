@@ -1,0 +1,343 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Title element with no assertions."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Validation date metadata."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Navigation element."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained background explanation about encryption between nodes."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained requirement for a TLS certificate."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained statement about using the active tailnet name."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Introductory instruction for provisioning TLS certificates."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step/acknowledgement."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained explanation of Certificate Transparency public ledgers and tailnet names."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained restriction on changing tailnet names."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained warning regarding machine names in the public ledger."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained scope clarification about public ledger and device access."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Introductory phrase for domain name composition."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained explanation of MagicDNS automatic registration."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained limitation regarding bare hostnames."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained explanation of automatic certificate request mechanisms."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained warning about rate limits."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-22" ],
+    "reason" : "States user responsibility for renewing certificates created via tailscale cert, which is qualified by automatic renewal alternatives in section-22."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-21" ],
+    "reason" : "Provides automatic renewal exception for fileless integration, qualifying the manual renewal requirement in section-21."
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained reference to Caddy certificates."
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained instructions for manual installation."
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-29" ],
+    "reason" : "States that disabling HTTPS breaks links and connections, qualified by certificate retention rules in section-29."
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Introductory instruction for disabling HTTPS."
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-25" ],
+    "reason" : "Specifies that certificates are not revoked when HTTPS is disabled, qualifying the disablement action in section-25."
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained rule on re-enabling HTTPS."
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-32", "section-33" ],
+    "reason" : "States general ability to check certificate status, qualified by conditions in sections 32 and 33."
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-31" ],
+    "reason" : "Specifies online requirement for checking certificate status under section-31."
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-31" ],
+    "reason" : "Specifies Tailscale version requirement for checking certificate status under section-31."
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Introductory instruction."
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Procedural step."
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Self-contained condition regarding offline machines."
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Introductory sentence for statuses."
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Status list item."
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Status list item."
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Status list item."
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Status list item."
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Status list item."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "TLS 인증서 상태 확인 조건",
+      "anchor" : {
+        "sourceId" : "section-31",
+        "quote" : "Within the Tailscale admin console, you can check the TLS certificate status for any machine in your network, provided the machine is:"
+      },
+      "related" : [ {
+        "sourceId" : "section-32",
+        "quote" : "online for your tailnet"
+      }, {
+        "sourceId" : "section-33",
+        "quote" : "running Tailscale v1.56 or later"
+      } ],
+      "explanation" : "Tailscale 관리 콘솔에서 네트워크 내 머신의 TLS 인증서 상태를 확인하려면 해당 머신이 반드시 온라인 상태여야 하며 Tailscale v1.56 이상 버전을 실행 중이어야 합니다.",
+      "boundary" : "이 조건은 관리 콘솔을 통한 인증서 상태 확인 기능에만 적용되며, 머신의 기본 네트워크 작동이나 일반적인 연결 상태에는 영향을 주지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Tailscale 관리 콘솔을 사용하는 관리자",
+    "time" : "Tailscale v1.56 이상 버전이 사용되는 현재 상태",
+    "scope" : "네트워크 내의 온라인 상태이며 Tailscale v1.56 이상을 실행 중인 머신",
+    "relation" : "(a) 앵커는 관리 콘솔에서 네트워크 내 모든 머신의 TLS 인증서 상태를 확인할 수 있다고 주장합니다. (b) 관련 조항들은 이 확인이 가능하기 위한 필수 조건(온라인 상태 및 v1.56 이상 실행)을 명시합니다. (c) 두 조항을 함께 고려한 더 좁은 읽기는 v1.56 이상을 실행 중이고 온라인 상태인 머신에 한해 상태 확인이 가능하다는 점입니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "인증서 갱신 책임의 예외와 자동 갱신",
+      "anchor" : {
+        "sourceId" : "section-21",
+        "quote" : "When a certificate is delivered as files on disk which you then move to an install location, such as when using tailscale cert, the tailscaled daemon doesn't know where to place a renewed certificate nor how to install it. So for any certificates that you create using tailscale cert, you are responsible for renewing the certificate."
+      },
+      "related" : [ {
+        "sourceId" : "section-22",
+        "quote" : "If a certificate is handled without the user initiating any file-based certificate installation, such as when using the Caddy integration of Tailscale, then the certificate will automatically be renewed without the user doing anything."
+      } ],
+      "explanation" : "tailscale cert 등을 통해 디스크 파일로 전달되는 인증서는 사용자가 직접 갱신을 관리해야 하지만, Caddy 통합과 같이 파일 기반 설치를 거치지 않는 방식으로 처리되는 인증서는 자동으로 갱신됩니다.",
+      "boundary" : "이 규정은 파일 기반 수동 설치 인증서와 Caddy 등 파일 기반 설치가 없는 자동 통합 인증서 간의 갱신 방식 차이에만 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "TLS 인증서를 관리하는 Tailscale 사용자",
+    "time" : "인증서가 발급되어 사용 중인 기간",
+    "scope" : "tailscale cert 등으로 디스크 파일 형태로 설치된 인증서와 Caddy 등 파일 기반 설치가 없는 인증서",
+    "relation" : "(a) 앵커는 tailscale cert로 생성한 인증서의 경우 사용자가 직접 갱신해야 한다고 주장합니다. (b) 관련 조항은 Caddy 통합과 같이 파일 기반 설치를 거치지 않는 경우 인증서가 자동으로 갱신된다는 예외/대체 방식을 제시합니다. (c) 두 조항을 함께 읽으면 파일 기반 인증서는 수동 갱신이 필요하지만 파일 기반 설치가 없는 통합 방식은 자동 갱신된다는 더 좁은 범위가 도출됩니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "HTTPS 비활성화 시 인증서 상태 유지",
+      "anchor" : {
+        "sourceId" : "section-25",
+        "quote" : "You can disable HTTPS for your tailnet, but this will break all links and connections that relied on HTTPS."
+      },
+      "related" : [ {
+        "sourceId" : "section-29",
+        "quote" : "If HTTPS is disabled, the certificates for your machines are not revoked. This is so that you can re-enable the feature again for your tailnet if needed. You also cannot invalidate a certificate for a single machine."
+      } ],
+      "explanation" : "테일넷의 HTTPS를 비활성화하면 관련 링크와 연결이 중단되지만, 머신들의 인증서 자체는 철회되지 않으며 개별 머신 단위로 인증서를 무효화할 수도 없습니다.",
+      "boundary" : "이 규정은 테일넷 단위의 HTTPS 비활성화 및 기존 인증서 유지·철회 정책에만 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "테일넷 관리자 및 사용자",
+    "time" : "HTTPS를 비활성화하는 시점 및 이후 상태",
+    "scope" : "테일넷 전체의 HTTPS 기능 비활성화 및 기존 발급된 인증서",
+    "relation" : "(a) 앵커는 테일넷에서 HTTPS를 비활성화하면 HTTPS에 의존하던 모든 링크와 연결이 중단된다고 설명합니다. (b) 관련된 조항은 비활성화 시 인증서가 자동 철회되지 않으며 개별 머신 단위로 무효화할 수 없다는 추가적인 세부 상태를 규정합니다. (c) 두 조항을 함께 고려하면 비활성화 시 연결은 끊어지되 기존 인증서는 유지되며 개별 무효화는 불가능하다는 제한된 범위가 성립합니다."
+  } ]
+}

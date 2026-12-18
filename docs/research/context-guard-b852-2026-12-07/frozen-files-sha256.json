@@ -1,0 +1,63 @@
+{
+  "evaluationId": "B852",
+  "frozenAtUtc": "2026-12-06T19:52:56.598957+00:00",
+  "productionParserRun": false,
+  "apiCalls": 0,
+  "files": [
+    {
+      "path": "tmp/context-guard-b852/source.html",
+      "bytes": 58060,
+      "sha256": "b3f7d01dea148901349875c27ee1678c406b74a61e8d5d0c478acf9495ae1d94"
+    },
+    {
+      "path": "tmp/context-guard-b852/new-energystar-ashp.html",
+      "bytes": 58060,
+      "sha256": "b3f7d01dea148901349875c27ee1678c406b74a61e8d5d0c478acf9495ae1d94"
+    },
+    {
+      "path": "tmp/context-guard-b852/download.json",
+      "bytes": 641,
+      "sha256": "435b5ac17c4775d1df14dc2d621b7c67f871b643add1ca65d4c71e7d6daf11ce"
+    },
+    {
+      "path": "tmp/context-guard-b852/prior-usage-check.json",
+      "bytes": 841,
+      "sha256": "c53e8b3caa0bccc8cf4eb53511a2f764ad7f91cb04088d3213fa5073c6e9bd47"
+    },
+    {
+      "path": "tmp/context-guard-b852/source-metadata.json",
+      "bytes": 4288,
+      "sha256": "b969145f93c2f668ee6620b33f7a273bbd73b66cd1d937d597bfea218dd3727c"
+    },
+    {
+      "path": "tmp/context-guard-b852/source-dom-inspection.json",
+      "bytes": 75955,
+      "sha256": "4d70355c6958df28b165db0c48823abd08f719f572ae823cada4e8ac61f880c1"
+    },
+    {
+      "path": "tmp/context-guard-b852/expectations-text.json",
+      "bytes": 12890,
+      "sha256": "54d65388dd118dcc9f73981930d036c76eb122079be9b9a2724143f8f772f727"
+    },
+    {
+      "path": "tmp/context-guard-b852/selection-log.json",
+      "bytes": 1116,
+      "sha256": "889aa3fbfd37003cc06c9e6e278440f1d11c39c9551c43e1e713617b664aed93"
+    },
+    {
+      "path": "tmp/context-guard-b852/corpus-manifest.json",
+      "bytes": 132,
+      "sha256": "17f73746f5e2ace743f85772a8d6bd16a55d409f55a57c931b590826a6859a72"
+    },
+    {
+      "path": "tmp/context-guard-b852/original-paragraphs.md",
+      "bytes": 13048,
+      "sha256": "f662122eb5b6f4e5ffa409c81487ef330178083b20e7b1f0ce5cf687d4f86ed6"
+    },
+    {
+      "path": "tmp/context-guard-b852/README.md",
+      "bytes": 1946,
+      "sha256": "bb0dad4c258a6b07e8021c39ce620acd516de3fbc595fd819badc2f61953a5a0"
+    }
+  ]
+}

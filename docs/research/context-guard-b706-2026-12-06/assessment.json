@@ -1,0 +1,26 @@
+{
+  "qualityStatus": "not_passed",
+  "unseenAtFirstGeneration": true,
+  "httpCalls": 1,
+  "elapsedMs": 24614,
+  "inputTokens": 5001,
+  "outputIncludingThoughtTokens": 10699,
+  "correctConnections": [
+    "31→32/33 상태 확인 조건",
+    "21→22 설치 방식별 갱신",
+    "25→29 비활성화와 인증서 철회 구분"
+  ],
+  "unsupportedStatement": "context-1 boundary: 기본 네트워크 작동이나 일반적인 연결 상태에는 영향을 주지 않습니다. 원문은 상태 조회 조건만 명시하며 일반 동작 무영향을 입증하지 않음.",
+  "missingFromCards": [
+    "12/14/15 이름 공개와 기기 접근 권한 구분",
+    "19/21 자동 발급과 갱신 책임 구분"
+  ],
+  "omissionQualification": "두 항목이 카드에 없는 것은 관측 사실이다. 별도 동작의 자체 설명을 억지 경고로 묶지 않아야 하므로 둘 모두를 확정적인 필수 카드 누락으로 세지는 않는다. 전체 완전성 입증은 아님.",
+  "browser": {
+    "matched": 45,
+    "failed": 0,
+    "installedExtension": false
+  },
+  "contextOnly": true,
+  "externalVerification": false
+}

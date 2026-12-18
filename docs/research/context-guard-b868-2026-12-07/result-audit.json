@@ -1,0 +1,110 @@
+{
+  "previousGoalTurn": "no progress: status restatement; this turn changes code and obtains new evidence",
+  "evaluation": "Discourse Trust Levels official blog; unused URL before frozen expectations. After this run it is a development regression.",
+  "changes": [
+    "Source review constrains boundary to empty string; all material scope belongs in explanation. Existing API field retained; old nonempty saved notes remain readable.",
+    "Frontend accepts exact empty boundary, hides its empty element, still rejects null/missing/whitespace/nonstring/overlong note and invalid quotes.",
+    "List note recognition accepts punctuation before marker and whitespace after note marker; preserves existing uniqueness/local-section checks and excludes code literals.",
+    "Graph anchor transport retains its preexisting nonempty-note validation.",
+    "Runtime now includes all103 source failure lessons; prior101/103 mismatch removed."
+  ],
+  "unseenActualRun": {
+    "httpCalls": 10,
+    "http200": 7,
+    "http503": 3,
+    "elapsedMsByStage": {
+      "discourse-inventory-lite": 77289,
+      "discourse-review-lite": 130450
+    },
+    "knownReportedTokens": 348269,
+    "failedCallTokens": "not reported, not asserted zero",
+    "sourceCountIncludingTitle": 124,
+    "collectedCandidates": 109,
+    "collectionUnreviewed": 0,
+    "finalCards": 1,
+    "finalReviewedSources": 57,
+    "finalUnreviewedSources": 67,
+    "failure": "fourth review batch exhausted existing503 retries; retained earlier output; did not consume remaining calls just to repeat",
+    "publicStatus": "partial"
+  },
+  "semanticAudit": {
+    "qualityPassed": false,
+    "currentCard": "section24 personal-message restriction -> section35 configurable limitations: supported explanation, empty note, no unsupported no-effect assurance observed in this one card. This is not a causal quality comparison.",
+    "likeDenominator": "section71 incorrectly classified self_contained despite full source74 footnote being supplied. Parser did not supply its explicit reading reference due punctuation/space patterns.",
+    "autoSilenceScope": "section103->81 not completed; no claim of semantic pass or failure from unexecuted later batch.",
+    "configurablePermissions": "partial: one TL0 limitation linked; full newer group-permission context not delivered.",
+    "nonCardErrors": "section10/14 needs_link rationales describe elaboration rather than restriction; inventories overcollect broad marketing/instructions. These are not displayed as supported cards.",
+    "boundaryReduction": "schema obeyed in received results; does not prove explanations or links are now sound."
+  },
+  "referenceFix": {
+    "passagesUnchanged": true,
+    "beforeReferences": [],
+    "afterReferences": [
+      {
+        "sourceId": "section-71",
+        "targetSourceIds": [
+          "section-74"
+        ],
+        "label": "*"
+      }
+    ],
+    "beforeCaseSha256": "ef8799629ae5ca67b244ece60e6d3a576f8adf8f24d3d9cc6e611d83bcc1f473",
+    "afterCaseSha256": "bb9bd8a6fa1f43fcc46869d2e2986319c7355885e258107301fea2e917530f55",
+    "semanticModelRetestAfterFix": false
+  },
+  "limits": [
+    "No model re-call after footnote fix; exact source-link restoration is not proof the model will use it.",
+    "109 candidates create14 review batches at8 candidates each, despite124 sources needing6 source batches; serious cost/latency issue remains. No candidates were silently deleted to fit limits.",
+    "Default production four-call/90s policy unchanged; this two-stage research timing is not a full service measurement.",
+    "Static HTML passage match excludes dynamic comments/images/installed extension behavior.",
+    "Source captures retain newsletter prose; extraction is not perfect.",
+    "No new UI layout; installed extension must refresh; no browser visual check."
+  ],
+  "tests": {
+    "tests": 1078,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 18,
+    "passed": 1060,
+    "bootJar": "success",
+    "frontendApiTests": 45,
+    "frontendLint": "passed",
+    "frontendBuild": "passed",
+    "extensionCheck": "passed",
+    "visualBrowserCheck": false
+  },
+  "runtime": {
+    "pid": 39052,
+    "ready": true,
+    "profilesUnchanged": true,
+    "configurationUnchanged": true,
+    "runtimeJarSha256": "e83bd7bbd2123a44aa1a948139312af3da16ed97a9dc6518cd85409bb321fcf9",
+    "runtimeChanges": [
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardAnchorReview.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardReviewer.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/SourceReferenceContext.class",
+      "BOOT-INF/classes/prompts/failure-lessons.en.json",
+      "BOOT-INF/classes/prompts/failure-lessons.ko.json"
+    ],
+    "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b867/scrollfact.jar",
+    "packagedExamples": 103,
+    "emptySourceReviewBoundary": true,
+    "punctuatedListFootnotes": true,
+    "graphCandidatePromoted": false,
+    "conversationScopeEnabled": false,
+    "expandedRepeatPreservesOriginal": true,
+    "focusedInventoryPromptPromoted": true,
+    "sourceLocalRangeQuotes": true,
+    "boundedReviewSources": 24,
+    "boundedReviewConditions": 8,
+    "partialContextPreview": true,
+    "semanticQualityPassed": false,
+    "sameRangeReadingsPreserved": true,
+    "isolatedReceiptErrorsContinue": true,
+    "keyedInventoryResponse": true,
+    "defaultInspectionsPerCall": 32,
+    "externalAiCallsDuringRestart": 0
+  },
+  "nextAction": "Do not repeat full collection. Diagnose overcollected condition roles/output batch amplification and validate marked-note usage with source-bound, explicit resume; preserve full source and failure lessons. Fresh evaluation must remain separate from this now-known document."
+}

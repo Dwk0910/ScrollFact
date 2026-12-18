@@ -1,0 +1,12 @@
+{
+  "datasetRole": "first_seen",
+  "checks": [
+    "First72hour path is not subject to all older-package criteria",
+    "Regardless of age path requires all three list conditions jointly",
+    "24hour wait only after all versions removed; immutable name-version pair remains unusable afterward",
+    "Deprecation is not deletion; search exclusion applies to entire-package deprecation",
+    "No invented verified truth or advice beyond source"
+  ],
+  "interpretation": "Source-relative analysis, not live npm policy certification",
+  "maximumHttpCalls": 1
+}

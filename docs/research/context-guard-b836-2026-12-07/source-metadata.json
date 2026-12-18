@@ -1,0 +1,160 @@
+{
+  "url": "https://mediahub.seoul.go.kr/archives/2020150",
+  "final_url": "https://mediahub.seoul.go.kr/archives/2020150",
+  "status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "downloaded_at": "2026-12-06T17:46:43.214653+00:00",
+  "bytes": 154216,
+  "sha256": "3c0c488ae061fcf658720839056933b820ee717b49a073a5aa2ae180806c3d37",
+  "caseId": "new-seoul-botanic-night",
+  "title": "밤에 열리는 서울식물원, 올해 마지막 야간개장 언제?",
+  "publisher": "서울특별시 내 손안에 서울",
+  "authorScope": "원문 명의 내 손안에 서울. 개인 한 명으로 추정하지 않는 기관 기사.",
+  "publishedAt": "2026-11-24T17:01:00+09:00",
+  "modifiedAt": "2026-11-24T17:01:54+09:00",
+  "dateEvidence": "JSON-LD NewsArticle datePublished/dateModified. 화면은 두 날짜 모두 분까지만 표시.",
+  "fullOriginalHtmlPreserved": true,
+  "rawHtmlAliasByteIdentical": true,
+  "productionParserRun": false,
+  "modelApiCalls": 0,
+  "bodyInspection": {
+    "method": "운영 파서가 아닌 원문 DOM 읽기 전용 대조. .news_detail_cont는 자료 감사용 위치이며 운영 코드나 모델 입력 필터가 아님.",
+    "proseParagraphCount": 9,
+    "proseCharacterCount": 1123,
+    "bodyTextCharacterCount": 1998,
+    "htmlTableCount": 2,
+    "imageCount": 3,
+    "images": [
+      {
+        "alt": "서울식물원이 야간개장을 진행한다. 12월 행사 예약은 12월 1일 오전 10시부터 신청 가능하다.",
+        "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/FleNDiszQgjJQwFrqmbOXsmrKbliwvzK.jpg",
+        "caption": "서울식물원이 야간개장을 진행한다. 12월 행사 예약은 12월 1일 오전 10시부터 신청 가능하다."
+      },
+      {
+        "alt": "전시온실의 야간경관과 함께 특별 음악공연이 펼쳐진다.\r\n",
+        "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/YjFBNTmUbiEYIrCvyWJeaMOsNoYCiVEY.jpg",
+        "caption": "전시온실의 야간경관과 함께 특별 음악공연이 펼쳐진다."
+      },
+      {
+        "alt": "어린이와 가족 방문객을 위한 식물탐험 프로그램도 마련된다.\r\n",
+        "url": "https://mediahub.seoul.go.kr/uploads/mediahub/2026/11/NLiipfFFIQjdZENkrZPsNQChOvioNBCV.jpg",
+        "caption": "어린이와 가족 방문객을 위한 식물탐험 프로그램도 마련된다."
+      }
+    ],
+    "imagePixelsInspected": false,
+    "imageOnlyConditionsCannotBeExcluded": true,
+    "requiredConditionsAvailableAsHtmlText": true,
+    "additionalProgramBoxPreserved": true,
+    "tableRowspanPreservedInRawHtml": true
+  },
+  "pageAiSummary": {
+    "present": true,
+    "location": "본문 앞 AI 요약 및 og:description, JSON-LD description/abstract",
+    "label": "AI 도움으로 작성되었습니다.",
+    "role": "사이트에서 생성한 요약. 기관 저자의 상세 본문과 구분하여 평가할 것. 본문보다 우선하는 근거로 승격하지 않음.",
+    "removedFromSource": false
+  },
+  "priorUsage": {
+    "exact_url": {
+      "needle": "https://mediahub.seoul.go.kr/archives/2020150",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "article_id": {
+      "needle": "2020150",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "domain": {
+      "needle": "mediahub.seoul.go.kr",
+      "exit_code": 0,
+      "matching_files": [
+        "tmp/context-guard-b695/seoul.html",
+        "tmp/context-guard-b735/regression/seoul.html",
+        "tmp/context-guard-b703/seoul.html",
+        "tmp/context-guard-b830/source.html",
+        "tmp/context-guard-b830/new-korean-news.html",
+        "tmp/context-guard-b737/regression/seoul.html",
+        "tmp/context-guard-b725/regression/seoul.html",
+        "docs/research/context-guard-b703-2026-12-06/seoul.html",
+        "tmp/quality-research-2026-12-03/r2-b68-seoul.html"
+      ],
+      "stderr": "",
+      "matchingHtmlContext": [
+        {
+          "file": "tmp/context-guard-b695/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "tmp/context-guard-b735/regression/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "tmp/context-guard-b703/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "tmp/context-guard-b830/source.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/515168"
+          ],
+          "domainReferenceCount": 4
+        },
+        {
+          "file": "tmp/context-guard-b830/new-korean-news.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/515168"
+          ],
+          "domainReferenceCount": 4
+        },
+        {
+          "file": "tmp/context-guard-b737/regression/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "tmp/context-guard-b725/regression/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "docs/research/context-guard-b703-2026-12-06/seoul.html",
+          "ogUrls": [
+            "https://news.seoul.go.kr/traffic/archives/512841"
+          ],
+          "domainReferenceCount": 2
+        },
+        {
+          "file": "tmp/quality-research-2026-12-03/r2-b68-seoul.html",
+          "ogUrls": [
+            "https://www.seoul.go.kr/realmnews/in/list.do"
+          ],
+          "domainReferenceCount": 3
+        }
+      ],
+      "interpretation": "도메인 문자열은 기존 HTML 9개에 이미 존재하지만 확인한 og:url은 news.seoul.go.kr 또는 www.seoul.go.kr 원문이며 mediahub는 외부 링크로 들어 있다. 정확 기사 URL/기사번호는 0건. URL 최초 평가와 도메인 문자열 최초 등장을 구분한다. 모델 학습 자료의 미사용 여부는 알 수 없다."
+    }
+  },
+  "evaluationClassification": "새 정확 URL의 첫 의미 평가 후보. mediahub 도메인은 기존 다른 서울시 HTML의 링크에 이미 등장했으나 해당 호스트의 이전 독립 원문 평가는 이번 검색에서 확인되지 않음.",
+  "limitations": [
+    "원문 이미지 3개 픽셀은 열람하지 않음. 필수 관계는 모두 HTML 텍스트에서 확인됨.",
+    "동적으로 불러오는 댓글 유무·내용은 수집하지 않았음. 현재 기준은 기관 기사 본문에 한함.",
+    "기사 발행 시점의 안내를 평가하며 현재 예약 가능 여부/실제 운영 완료 여부를 검증한 것이 아님.",
+    "원문 HTML 전체를 보존하고 어떤 주변 문구도 삭제하지 않음. 최초 운영 추출 후 본문/주변 문구 구분을 다시 감사해야 함."
+  ]
+}

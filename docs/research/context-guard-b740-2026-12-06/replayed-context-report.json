@@ -1,0 +1,206 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "reason" : "GitHub Free는 공개 저장소에서만, Pro/Team/Enterprise는 공개 및 비공개 저장소에서 GitHub Pages를 사용할 수 있음을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "host a website",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "is available",
+      "relation" : "governs",
+      "scope" : "Who can use this feature?",
+      "target" : "section-1",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-9:condition-1",
+    "reason" : "사용자 및 조직 사이트의 소스 파일은 <owner>.github.io 이름의 저장소에 저장해야 하는 조건을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "store source files",
+      "claimQuote" : "Must be stored in a repository named <owner>.github.io, where <owner> is the personal or organization account name",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-9",
+      "qualifierAction" : "must be stored",
+      "relation" : "governs",
+      "scope" : "Types of GitHub Pages sites",
+      "target" : "section-9",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-10:condition-1",
+    "reason" : "프로젝트 사이트 소스 파일은 프로젝트 코드가 포함된 저장소 내의 폴더에 저장되어야 하는 조건을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "store project source files",
+      "claimQuote" : "Stored in a folder within the repository that contains the project's code",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-10",
+      "qualifierAction" : "stored",
+      "relation" : "governs",
+      "scope" : "Types of GitHub Pages sites",
+      "target" : "section-10",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-12:condition-1",
+    "reason" : "계정당 최대 1개의 페이지 사이트만 생성할 수 있는 제한을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "create pages site",
+      "claimQuote" : "Maximum of one pages site per account",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-12",
+      "qualifierAction" : "limit",
+      "relation" : "governs",
+      "scope" : "Types of GitHub Pages sites",
+      "target" : "section-12",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "reason" : "저장소당 최대 1개의 페이지 사이트만 생성할 수 있는 제한을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "create pages site",
+      "claimQuote" : "Maximum of one pages site per repository",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-13",
+      "qualifierAction" : "limit",
+      "relation" : "governs",
+      "scope" : "Types of GitHub Pages sites",
+      "target" : "section-13",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "reason" : "GitHub의 github.io 도메인이나 자체 사용자 지정 도메인 중 선택하여 사이트를 호스팅할 수 있음을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "host your site",
+      "claimQuote" : "You can host your site on GitHub's github.io domain or your own custom domain.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "host",
+      "relation" : "alternatives",
+      "scope" : "Hosting on your own custom domain",
+      "target" : "section-17",
+      "time" : "always"
+    } ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "reason" : "GitHub Pages 사이트 방문 시 로그인 여부와 무관하게 보안 목적으로 IP 주소가 기록 및 저장되는 조건을 명시합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "log and store IP address",
+      "claimQuote" : "When a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "logged and stored",
+      "relation" : "governs",
+      "scope" : "Data collection",
+      "target" : "section-18",
+      "time" : "when visited"
+    } ]
+  } ],
+  "unlinkedCandidateIds" : [ "section-9:condition-1", "section-10:condition-1", "section-12:condition-1", "section-13:condition-1", "section-17:condition-1", "section-18:condition-1" ],
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server.",
+    "kind" : "condition",
+    "reason" : "기능을 사용할 수 있는 저장소 공개 범위 및 요금제 조건 명시"
+  }, {
+    "id" : "section-9:condition-1",
+    "sourceId" : "section-9",
+    "quote" : "Must be stored in a repository named <owner>.github.io, where <owner> is the personal or organization account name",
+    "kind" : "condition",
+    "reason" : "사용자 및 조직 사이트의 소스 파일 저장소 이름 조건"
+  }, {
+    "id" : "section-10:condition-1",
+    "sourceId" : "section-10",
+    "quote" : "Stored in a folder within the repository that contains the project's code",
+    "kind" : "condition",
+    "reason" : "프로젝트 사이트 소스 파일의 저장 위치 조건"
+  }, {
+    "id" : "section-12:condition-1",
+    "sourceId" : "section-12",
+    "quote" : "Maximum of one pages site per account",
+    "kind" : "limit",
+    "reason" : "계정당 생성 가능한 페이지 사이트 수 제한"
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "Maximum of one pages site per repository",
+    "kind" : "limit",
+    "reason" : "저장소당 생성 가능한 페이지 사이트 수 제한"
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "You can host your site on GitHub's github.io domain or your own custom domain.",
+    "kind" : "condition",
+    "reason" : "사이트 호스팅 도메인 선택 대안 제시"
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "When a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not.",
+    "kind" : "condition",
+    "reason" : "로그인 여부와 상관없이 방문 시 IP 주소가 기록 및 저장되는 조건"
+  } ],
+  "proposedLinks" : [ {
+    "qualifierSourceId" : "section-2",
+    "assessment" : {
+      "applicability" : "same_action",
+      "claimAction" : "host a website",
+      "claimQuote" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-1",
+      "qualifierAction" : "is available",
+      "relation" : "governs",
+      "scope" : "Who can use this feature?",
+      "target" : "section-1",
+      "time" : "always"
+    },
+    "claimSourceId" : "section-1",
+    "candidateId" : "section-2:condition-1",
+    "qualifierQuote" : "GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server."
+  } ],
+  "heldLinks" : [ ],
+  "selfContainedCandidateIds" : [ ],
+  "status" : "partial",
+  "rejectedTargets" : [ {
+    "candidateId" : "section-9:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-10:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-12:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  } ],
+  "unreviewedSourceIds" : [ "section-9", "section-10", "section-12", "section-13", "section-17", "section-18" ]
+}

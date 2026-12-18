@@ -1,0 +1,267 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 2,
+        "sourceId" : "section-32",
+        "startPart" : 1
+      },
+      "boundary" : "이 설명은 system prune 명령어 실행 시 볼륨 데이터가 기본적으로 보호되며 명시적 플래그가 필요함을 나타냅니다.",
+      "explanation" : "도커 시스템 prune 명령어는 기본적으로 볼륨을 정리하지 않으며, --volumes 플래그를 추가해야만 사용하지 않는 익명 볼륨이 함께 삭제됩니다. 경고문에서도 이 내용이 반영되어 삭제 대상 목록에 익명 볼륨 포함 여부가 달라집니다.",
+      "heading" : "시스템 프룬 시 볼륨 정리 범위",
+      "kind" : "scope",
+      "related" : [ {
+        "endPart" : 2,
+        "sourceId" : "section-35",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-32에서는 시스템 프룬 시 볼륨이 기본적으로 제외되고 --volumes 플래그를 추가해야 익명 볼륨이 제거된다고 설명하며, section-35의 경고문은 --volumes 플래그를 사용했을 때 익명 볼륨이 포함된다는 구체적인 목록을 보여줍니다.",
+    "scope" : "기본 docker system prune 실행 시 볼륨은 정리 대상에서 제외되며, --volumes 플래그를 추가해야 익명 볼륨이 함께 정리됩니다.",
+    "target" : "docker system prune 명령어 실행 시 볼륨 정리 범위",
+    "time" : "기본 명령어 실행 시점",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "no_claim",
+    "reason" : "문서 제목으로 개별 주장이 아님",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "$title",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "도커 객체 정리의 보수적 접근 방식과 전체적인 개요 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "도커 이미지 프룬 기본 동작 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "이미지 프룬 명령어 실행 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-3",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "-a 플래그 사용법 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-4",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "-a 플래그 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--filter 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "필터 사용 예시",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "컨테이너 정지 및 정리 배경 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "컨테이너 프룬 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "컨테이너 필터 범위 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "컨테이너 필터 예시",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "볼륨 정리 배경 및 자동 삭제되지 않는 이유 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "볼륨 프룬 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-18",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "익명 볼륨과 명명된 볼륨의 처리 차이 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "볼륨 필터 예시",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "네트워크 정리 배경 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "네트워크 프룬 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-23",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-24",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "네트워크 필터 범위 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-25",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "네트워크 필터 예시",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-26",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-27",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "빌드 캐시 정리 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-28",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "빌드 캐시 프룬 경고문",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-29",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-30",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-31",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "시스템 프룬 시 볼륨이 기본적으로 제외된다는 설명이 경고문 및 추가 플래그 동작을 한정함",
+    "relatedSourceIds" : [ "section-33", "section-35" ],
+    "sourceId" : "section-32",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "시스템 프룬 기본 경고문이 기본적으로 포함되는 항목을 명시함",
+    "relatedSourceIds" : [ "section-32" ],
+    "sourceId" : "section-33",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--volumes 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-34",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "--volumes 플래그 적용 시 포함되는 볼륨 범위를 명시하는 경고문",
+    "relatedSourceIds" : [ "section-32", "section-34" ],
+    "sourceId" : "section-35",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "--force 플래그 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-36",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "시스템 프룬 기본 범위 및 필터 설명",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-37",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "시스템 프룬 필터 예시",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-38",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "참조 안내",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-39",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ ]
+}

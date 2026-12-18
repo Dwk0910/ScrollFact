@@ -1,0 +1,30 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 4,
+  "maximumCallsPerTask": 2,
+  "attemptMs": 30000,
+  "budgetMs": 90000,
+  "database": "/Users/dongwan/Documents/Coding/personal/ScrollFact/backend/ScrollFact/scrollfact.db",
+  "tasks": [
+    {
+      "label": "docker-card-audit",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "contract": "context-card-audit",
+      "case": "docker.json",
+      "request": "request-docker.json",
+      "prompt": "unused.txt",
+      "thinkingLevel": "HIGH"
+    },
+    {
+      "label": "npm-card-audit",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "contract": "context-card-audit",
+      "case": "npm.json",
+      "request": "request-npm.json",
+      "prompt": "unused.txt",
+      "thinkingLevel": "HIGH"
+    }
+  ]
+}

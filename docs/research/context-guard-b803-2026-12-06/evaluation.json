@@ -1,0 +1,30 @@
+{
+  "classification": "development_ablation",
+  "actualRequestOnlyDifference": "candidate.reason removed",
+  "candidateCount": 9,
+  "requiredLinksFound": 0,
+  "requiredLinksTotal": 2,
+  "proposedLinks": 1,
+  "baselineProposedLinks": 6,
+  "coreMissingLinkComparedButRejected": {
+    "condition": "section-12",
+    "target": "section-10"
+  },
+  "httpCalls": 1,
+  "elapsedMs": 21086,
+  "usage": {
+    "promptTokenCount": 27998,
+    "candidatesTokenCount": 1233,
+    "totalTokenCount": 35639,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 27998
+      }
+    ],
+    "thoughtsTokenCount": 6408,
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "productionEnabled": false
+}

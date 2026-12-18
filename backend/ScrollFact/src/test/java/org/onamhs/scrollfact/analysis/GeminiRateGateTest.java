@@ -32,4 +32,26 @@ class GeminiRateGateTest {
         gate.defer(4000,120000,"RATE_LIMIT"); gate.setLimits(100,1000);
         org.assertj.core.api.Assertions.assertThat(gate.waitMs(5000,20)).isEqualTo(119000);
     }
+
+    @Test void groqRefillsContinuouslyAndAccountsForCompletionTokens() {
+        var gate=new GeminiRateGate(new GeminiCallPolicy(2,12,30000,120000,30,0,8000,1),true);
+        var p=gate.reserve(0,4000);
+        assertThat(gate.reserve(0,1000)).isNull();
+        gate.release(p,6000L);
+        assertThat(gate.waitMs(0,4000)).isEqualTo(15000);
+        assertThat(gate.waitMs(10000,4000)).isEqualTo(5000);
+        assertThat(gate.reserve(15000,4000)).isNotNull();
+    }
+    @Test void groqUsesActualProviderLimitAndDoesNotResetConsumedCapacity() {
+        var gate=new GeminiRateGate(new GeminiCallPolicy(2,12,30000,120000,30,0,8000,1),true);
+        var p=gate.reserve(0,2000);gate.release(p,3000L);
+        gate.observe(0,8000,1500);
+        assertThat(gate.waitMs(0,3500)).isEqualTo(15000);
+        gate.observe(0,8000,7900);
+        assertThat(gate.waitMs(0,3500)).isEqualTo(15000);
+        gate.observe(0,-1,-1);
+        assertThat(gate.limits().tpm()).isEqualTo(8000);
+        gate.defer(0,20000,"RATE_LIMIT",true);
+        assertThat(gate.waitMs(15000,3500)).isEqualTo(5000);
+    }
 }

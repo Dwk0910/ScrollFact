@@ -1,0 +1,523 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 별도의 주장이 없습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "적용 대상 안내 제목입니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "플랫폼 및 대시보드 정보입니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 미래 지향적 특성과 장점에 대한 일반적인 소개입니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비밀번호 입력 대체 수단으로서 생체 인식을 사용하는 방식에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 직관성과 사용 편의성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹사이트별 고유성 및 피싱 저항성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-11", "section-55", "section-68" ],
+    "reason" : "모든 기기에서 패스키를 사용할 수 있다는 설명은 동기화 자격 증명 관리자 및 브라우저 버전 조건에 의해 제한됩니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원되는 웹사이트 및 앱에서의 로그인 경로 안내입니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "컴퓨터에서 Windows Hello를 이용한 로그인 방식 안내입니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "휴대전화에서 생체 인식이나 PIN을 이용한 로그인 방식 안내입니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-68" ],
+    "reason" : "자격 증명 관리자를 통한 기기 간 동기화 설명은 특정 브라우저 및 프로필 요구 사항에 연결됩니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-46" ],
+    "reason" : "계정에 패스키 추가 안내는 직장/학교 계정의 조직 지원 여부 조건과 연결됩니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "동영상 시청 안내 팁 제목입니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "동영상을 통해 패스키의 이점을 확인할 수 있다는 안내입니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "권장 시점 안내 제목입니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-46" ],
+    "reason" : "패스키 추가 권장은 직장/학교 계정의 조직 지원 여부 조건과 연결됩니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "팁 제목입니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자격 증명 관리자에 패스키를 저장할 것을 권장하는 안내입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "디지털 스페어 키 용도로 다른 기기에 패스키를 생성하는 안내입니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "여러 기기에서 패스키를 사용할 수 있다는 설명입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "크로스 기기 인증 및 근접성 확인 기술에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "팁 제목입니다."
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "자격 증명 관리자 저장 권장 사항입니다."
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "로컬 저장 및 스페어 키 생성 안내입니다."
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "직장 또는 학교 계정 사용 시 조직의 옵션 제한 가능성 설명입니다."
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비밀번호를 대체하는 진화된 형태로서의 패스키 설명입니다."
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기기가 매직 키 역할을 하여 쉽게 로그인할 수 있다는 설명입니다."
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "중요 안내 제목입니다."
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "생체 데이터가 기기에만 유지되고 공유되지 않는다는 설명입니다."
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 두 부분 구성 설명입니다."
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "개인 키와 공개 키 한 쌍 생성 설명입니다."
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "개인 키의 기기 저장 설명입니다."
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 키의 웹사이트 등록 설명입니다."
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "로그인 시 개인 키와 서명을 통한 검증 과정 설명입니다."
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다중 인증 형태로서의 패스키 작동 원리 설명입니다."
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "가능한 이유 안내 제목입니다."
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "최신 패스키 기능 사용을 위한 Windows 11 요구 사항 안내입니다."
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 정보 제목입니다."
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 업데이트 확인 방법 안내입니다."
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "업데이트 확인 제목입니다."
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "조직 관리 기기에서의 패스키 옵션 제한 안내입니다."
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "직장/학교 확인 제목입니다."
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "패스키의 도메인 연관성과 피싱 저항성 설명입니다."
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "netflix.com 예시를 통한 피싱 방지 작동 설명입니다."
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 제목입니다."
+  }, {
+    "sourceId" : "section-46",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "조직 지원 시에만 직장/학교 계정 패스키 생성 가능 안내입니다."
+  }, {
+    "sourceId" : "section-47",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 기기 제목입니다."
+  }, {
+    "sourceId" : "section-48",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Windows 10 이상 지원 안내입니다."
+  }, {
+    "sourceId" : "section-49",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "macOS Ventura 이상 지원 안내입니다."
+  }, {
+    "sourceId" : "section-50",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "ChromeOS 109 이상 지원 안내입니다."
+  }, {
+    "sourceId" : "section-51",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "iOS 16 이상 및 Microsoft Authenticator 요구 사항 안내입니다."
+  }, {
+    "sourceId" : "section-52",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Android 9 이상 및 Microsoft Authenticator 요구 사항 안내입니다."
+  }, {
+    "sourceId" : "section-53",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "FIDO2 하드웨어 보안 키 지원 안내입니다."
+  }, {
+    "sourceId" : "section-54",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 브라우저 제목입니다."
+  }, {
+    "sourceId" : "section-55",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-68" ],
+    "reason" : "Edge 브라우저 버전 요구 사항은 Password Manager 출시 및 프로필 조건에 연결됩니다."
+  }, {
+    "sourceId" : "section-56",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Safari 16 이상 지원 안내입니다."
+  }, {
+    "sourceId" : "section-57",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Chrome 109 이상 지원 안내입니다."
+  }, {
+    "sourceId" : "section-58",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "디바이스 바운드 패스키 정의입니다."
+  }, {
+    "sourceId" : "section-59",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 제목입니다."
+  }, {
+    "sourceId" : "section-60",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "디바이스 바운드 패스키의 로그인 제한 설명입니다."
+  }, {
+    "sourceId" : "section-61",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "동기화된 패스키 정의입니다."
+  }, {
+    "sourceId" : "section-62",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 제목입니다."
+  }, {
+    "sourceId" : "section-63",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "여러 기기 로그인 가능 설명입니다."
+  }, {
+    "sourceId" : "section-64",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "직장/학교 계정 시 조직의 옵션 제한 설명입니다."
+  }, {
+    "sourceId" : "section-65",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Microsoft Password Manager 정의입니다."
+  }, {
+    "sourceId" : "section-66",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Password Manager 기능 설명입니다."
+  }, {
+    "sourceId" : "section-67",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "참고 제목입니다."
+  }, {
+    "sourceId" : "section-68",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Microsoft Password Manager의 출시 상태 및 버전/프로필 요구 사항에 대한 자체 완결된 설명입니다."
+  }, {
+    "sourceId" : "section-69",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Microsoft 계정 로그인 시 패스키 생성 안내 화면 설명입니다."
+  }, {
+    "sourceId" : "section-70",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "피드백 제출 방법 안내입니다."
+  }, {
+    "sourceId" : "section-71",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "피드백 제목입니다."
+  }, {
+    "sourceId" : "section-72",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "생성 저장 제목입니다."
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "관리 제목입니다."
+  }, {
+    "sourceId" : "section-74",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문제 해결 제목입니다."
+  }, {
+    "sourceId" : "section-75",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "IT 관리자 정보 제목입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "모든 기기에서 패스키 사용 조건",
+      "anchor" : {
+        "sourceId" : "section-7",
+        "quote" : "Best of all, you can use your passkey across all your devices, so you never have to worry about forgetting your password again!"
+      },
+      "related" : [ {
+        "sourceId" : "section-55",
+        "quote" : "Microsoft Edge 109 or newer. Microsoft Password Manager is only available in Edge v142 and newer."
+      }, {
+        "sourceId" : "section-68",
+        "quote" : "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile."
+      } ],
+      "explanation" : "모든 기기에서 패스키를 사용할 수 있다는 설명은, 클라우드 동기화와 비밀번호 관리자 및 특정 브라우저 버전(Microsoft Edge v142 이상 등)과 지원되는 운영체제 버전을 충족해야 한다는 조건의 적용을 받습니다.",
+      "boundary" : "패스키를 여러 기기에서 동기화하여 사용할 때에만 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "패스키를 여러 기기에서 사용하는 사용자",
+    "time" : "패스키를 기기 간 동기화하여 사용할 때",
+    "scope" : "지원되는 운영체제 및 Edge v142 이상 등의 브라우저/관리자 버전 환경",
+    "relation" : "모든 기기에서 패스키를 사용할 수 있다는 일반적인 설명이, 이를 뒷받침하는 기기, 브라우저, 비밀번호 관리자 버전 요구 사항에 의해 구체화됩니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "Microsoft 비밀번호 관리자 요구 사항",
+      "anchor" : {
+        "sourceId" : "section-11",
+        "quote" : "Across all your devices. If you save a passkey to a synced credential manager (such as Microsoft Password Manager), your passkeys sync through your cloud account allowing you to sign in using a different device."
+      },
+      "related" : [ {
+        "sourceId" : "section-68",
+        "quote" : "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile."
+      } ],
+      "explanation" : "자격 증명 관리자를 통해 클라우드 계정으로 패스키를 동기화하여 다른 기기에서 로그인할 수 있다는 설명은, Microsoft Password Manager가 현재 순차 출시 중이며 개인 프로필을 사용하는 Edge v142 이상 버전에서만 사용할 수 있다는 조건의 적용을 받습니다.",
+      "boundary" : "Microsoft Password Manager를 사용하여 클라우드를 통해 패스키를 동기화하는 경우에만 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "Microsoft Password Manager를 사용하는 사용자",
+    "time" : "패스키 동기화 및 이용 시점",
+    "scope" : "Edge v142 이상 버전 및 개인 프로필 사용 환경",
+    "relation" : "클라우드 계정을 통한 기기 간 패스키 동기화 설명이, 특정 브라우저 버전 및 프로필 유형 제한 조건에 의해 구체화됩니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "직장 또는 학교 계정의 패스키 생성 조건",
+      "anchor" : {
+        "sourceId" : "section-16",
+        "quote" : "Add a passkey to your Microsoft personal or work/school account today, and if a website offers you to store a passkey on your phone or computer next time you sign in, accept it!"
+      },
+      "related" : [ {
+        "sourceId" : "section-46",
+        "quote" : "You can only create a passkey for your work/school account if supported by your organization. Contact your organization's IT Admin for more details."
+      } ],
+      "explanation" : "Microsoft 직장 또는 학교 계정에 패스키를 추가하라는 권장 사항은, 해당 계정이 조직에서 지원하는 경우에만 생성할 수 있다는 조건에 의해 제한됩니다.",
+      "boundary" : "Microsoft 직장 또는 학교 계정에 패스키를 생성하는 경우에만 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "직장 또는 학교 계정 사용자",
+    "time" : "패스키 생성 및 저장 시점",
+    "scope" : "조직에서 패스키를 지원하는 직장 또는 학교 계정",
+    "relation" : "직장/학교 계정에 패스키를 추가하라는 안내가, 조직의 지원 여부 및 관리자 확인 조건에 의해 제한됩니다."
+  } ]
+}

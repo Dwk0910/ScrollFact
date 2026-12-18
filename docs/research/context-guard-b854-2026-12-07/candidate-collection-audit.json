@@ -1,0 +1,1859 @@
+{
+  "evaluationId": "B854-candidate-collection",
+  "auditedAtUtc": "2026-12-06T20:42:57.798126+00:00",
+  "classification": "B852 development regression, single Lite response; not unseen source/general service quality proof",
+  "frozenCriteriaPath": "tmp/context-guard-b854/collection-criteria.json",
+  "frozenCriteriaSha256": "fe306a9fbbcda95f1ca2b5de783bc3db6b3f4ec13cd7e4c78fc9e164d193bdfb",
+  "frozenCriteriaChanged": false,
+  "stage": "condition_inventory_only",
+  "sourceEvidence": [
+    {
+      "path": "tmp/context-guard-b854/collection-criteria.json",
+      "sha256": "fe306a9fbbcda95f1ca2b5de783bc3db6b3f4ec13cd7e4c78fc9e164d193bdfb"
+    },
+    {
+      "path": "tmp/context-guard-b854/case-statements.json",
+      "sha256": "7aeebda46fce0bacae67c1def065b64261fc1dae517c2be385892110dd606c56"
+    },
+    {
+      "path": "tmp/context-guard-b854/statement-request.json",
+      "sha256": "3bdd6e0641414b5723e6f2838dca72874d4696c2f0b0ef5dc28dd562dd9eaae8"
+    },
+    {
+      "path": "tmp/context-guard-b854/energystar-statement-inventory-lite-request.json",
+      "sha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92"
+    },
+    {
+      "path": "tmp/context-guard-b854/energystar-statement-inventory-lite-response.json",
+      "sha256": "bbd1ff41d9658df9b2fb0c4ef6b850f464bf2cf99c9b3c929d2c36adf1504e61"
+    },
+    {
+      "path": "tmp/context-guard-b854/energystar-statement-inventory-lite-context-report.json",
+      "sha256": "c4bbbe921883a7ce5b3e9bf6677eb0c413c3599c5673c24b87ed2d61e1877a13"
+    },
+    {
+      "path": "tmp/context-guard-b854/ledger.json",
+      "sha256": "1372e9b986612e1fb2396adf97b4cd4e86dc924ade51ebf9402df508eec1cdc4"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-inventory-context-inventory-request.json",
+      "sha256": "51736c67696c37c4acff85ebac2a82c37fd8ee24cc8ee2f3bcb40d509f9761d1"
+    },
+    {
+      "path": "docs/research/context-guard-b854-2026-12-07/baseline-collection-audit.json",
+      "sha256": "fe83a7888d368561f9d8a171c4466c58fa970b898870f67d4b91cd7eb5de8371"
+    }
+  ],
+  "actualRequestIntegrity": {
+    "actualAndPreparedSystemIdentical": true,
+    "actualAndPreparedParsedUserPayloadIdentical": true,
+    "actualAndPreparedByteIdenticalClaimed": false,
+    "schemaEquivalentAfterSortingRequiredArrays": true,
+    "observedActualVsPreparedDifferences": [
+      "JSON object key serialization order and required-array order normalized by research-stable-v1"
+    ],
+    "baselineFullSourcesDocumentContextInspectionIdsUnchanged": true,
+    "fullBodySources": 40,
+    "titleSources": 1,
+    "allOriginalSourceIdsUnchanged": true,
+    "sourceStatementsAllLosslessUtf16Spans": true,
+    "statementCount": 74,
+    "baselineSystemIsExactPrefix": true,
+    "failureLessonsCount": 103,
+    "all103LessonBlocksExactInActualSystem": true,
+    "newPayloadFieldOnly": "sourceStatements",
+    "newRowSchemaFieldOnly": "statementReviews",
+    "onlyInstructionsAdded": "generic statement review protocol, no site-specific expected answers",
+    "baselineConfigEquivalentExceptStatementReviewsSchema": true,
+    "thinkingConfigAbsentOnBothActualRequests": true,
+    "maxOutputTokens": 16000,
+    "frozenCriteriaNotInModelInput": true,
+    "comparisonCaveat": "B852 production-collector request vs B854 research-stable-v1 serialization/coordinator; same text/context/model and effective generation settings, but no byte-identical controlled trial or repeated statistical estimate."
+  },
+  "structuralAudit": {
+    "rawAndValidatedInspectionsEqual": true,
+    "inspectionRows": 41,
+    "uniqueSourceIds": 41,
+    "sourceStatusCounts": {
+      "none": 29,
+      "found": 12
+    },
+    "candidateCount": 16,
+    "candidateExactQuoteCount": 16,
+    "quoteCheckEvidence": [
+      {
+        "sourceId": "section-2",
+        "itemIndex": 0,
+        "quote": "To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-2",
+        "itemIndex": 1,
+        "quote": "(For homes without ductwork, see www.energystar.gov/minisplit.)",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-13",
+        "itemIndex": 0,
+        "quote": "In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-14",
+        "itemIndex": 0,
+        "quote": "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-14",
+        "itemIndex": 1,
+        "quote": "Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-15",
+        "itemIndex": 0,
+        "quote": "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-15",
+        "itemIndex": 1,
+        "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-16",
+        "itemIndex": 0,
+        "quote": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-17",
+        "itemIndex": 0,
+        "quote": "If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-18",
+        "itemIndex": 0,
+        "quote": "The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-18",
+        "itemIndex": 1,
+        "quote": "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-22",
+        "itemIndex": 0,
+        "quote": "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-23",
+        "itemIndex": 0,
+        "quote": "Current Requirements effective date: January 1, 2023",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-26",
+        "itemIndex": 0,
+        "quote": "If you have both, you should use your heat pump year-round.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-28",
+        "itemIndex": 0,
+        "quote": "Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      },
+      {
+        "sourceId": "section-30",
+        "itemIndex": 0,
+        "quote": "Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+        "exactOriginalMatch": true,
+        "uniqueOccurrence": true
+      }
+    ],
+    "expectedStatementCount": 74,
+    "receivedStatementCount": 74,
+    "completedStatementCount": 74,
+    "statementStatusCounts": {
+      "none": 58,
+      "found": 16
+    },
+    "unreviewedSourceIds": [],
+    "unreviewedStatementIds": [],
+    "allStatementIdsKnownUnique": true,
+    "allItemIndexesLocalInRangeUniqueAndAssigned": true,
+    "allAssignedQuoteOccurrencesUniqueAndNonblankOverlap": true,
+    "statementChecks": [
+      {
+        "sourceId": "$title",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "$title:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-1",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-1:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-2",
+        "expectedCount": 4,
+        "receivedCount": 4,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-2:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-2:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-2:s3",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-2:s4",
+            "status": "found",
+            "itemIndexes": [
+              1
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-3",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-3:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-3:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-3:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-4",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-4:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-5",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-5:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-6",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-6:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-7",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-7:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-8",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-8:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-9",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-9:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-10",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-10:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-11",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-11:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-11:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-11:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-12",
+        "expectedCount": 2,
+        "receivedCount": 2,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-12:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-12:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-13",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-13:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-13:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-13:s3",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-14",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-14:s1",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-14:s2",
+            "status": "found",
+            "itemIndexes": [
+              1
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-14:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-15",
+        "expectedCount": 4,
+        "receivedCount": 4,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-15:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-15:s2",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-15:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-15:s4",
+            "status": "found",
+            "itemIndexes": [
+              1
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-16",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-16:s1",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-16:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-16:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-17",
+        "expectedCount": 4,
+        "receivedCount": 4,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-17:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-17:s2",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-17:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-17:s4",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-18",
+        "expectedCount": 4,
+        "receivedCount": 4,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-18:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-18:s2",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-18:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-18:s4",
+            "status": "found",
+            "itemIndexes": [
+              1
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-19",
+        "expectedCount": 2,
+        "receivedCount": 2,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-19:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-19:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-20",
+        "expectedCount": 5,
+        "receivedCount": 5,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-20:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-20:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-20:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-20:s4",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-20:s5",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-21",
+        "expectedCount": 3,
+        "receivedCount": 3,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-21:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-21:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-21:s3",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-22",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-22:s1",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-23",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-23:s1",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-24",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-24:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-25",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-25:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-26",
+        "expectedCount": 2,
+        "receivedCount": 2,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-26:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-26:s2",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-27",
+        "expectedCount": 2,
+        "receivedCount": 2,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-27:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-27:s2",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-28",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-28:s1",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-29",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-29:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-30",
+        "expectedCount": 2,
+        "receivedCount": 2,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-30:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          },
+          {
+            "statementId": "section-30:s2",
+            "status": "found",
+            "itemIndexes": [
+              0
+            ],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-31",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-31:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-32",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-32:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-33",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-33:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-34",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-34:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-35",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-35:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-36",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-36:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-37",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-37:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-38",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-38:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-39",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-39:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      },
+      {
+        "sourceId": "section-40",
+        "expectedCount": 1,
+        "receivedCount": 1,
+        "allIdsUniqueKnown": true,
+        "allItemsAssigned": true,
+        "reviews": [
+          {
+            "statementId": "section-40:s1",
+            "status": "none",
+            "itemIndexes": [],
+            "structurallyValid": true
+          }
+        ]
+      }
+    ],
+    "semanticValidated": false,
+    "meaningCaveat": "Every receipt has been supplied and checked structurally. none remains a model judgment, not evidence of semantic absence. section-16:s3 is a concrete remaining false-none under the frozen rubric."
+  },
+  "requiredCollection": [
+    {
+      "sourceId": "section-15",
+      "frozenMeaning": "both oversized and undersized systems struggle; proper sizing for performance and comfort; Manual J recommendation remains intact",
+      "sourceText": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "rawInspection": {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+            "reason": "공간에 비해 너무 크거나 작은 시스템은 주거 편의 요구를 충족하기 어렵다는 한계를 제시한다."
+          },
+          {
+            "kind": "condition",
+            "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+            "reason": "계약자가 Manual J 도구를 사용하여 적절한 시스템 크기를 검증해야 하는 조건을 규정한다."
+          }
+        ],
+        "reason": "올바른 장비 크기 선정의 중요성과 계약자의 Manual J 검증 조건을 설명한다.",
+        "sourceId": "section-15",
+        "statementReviews": [
+          {
+            "itemIndexes": [],
+            "statementId": "section-15:s1",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [
+              0
+            ],
+            "statementId": "section-15:s2",
+            "status": "found"
+          },
+          {
+            "itemIndexes": [],
+            "statementId": "section-15:s3",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [
+              1
+            ],
+            "statementId": "section-15:s4",
+            "status": "found"
+          }
+        ],
+        "status": "found"
+      },
+      "baselineRawInspection": {
+        "sourceId": "section-15",
+        "status": "found",
+        "reason": "Outlines specific sizing methods and contractor verification requirements.",
+        "items": [
+          {
+            "quote": "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+            "kind": "condition",
+            "reason": "Mandates the use of the Manual J calculation tool by the contractor to determine size."
+          }
+        ]
+      },
+      "rawCollectionPass": false,
+      "status": "partial_recovery",
+      "retainedMeanings": [
+        "과대·과소 장치 모두 쾌적성 요구를 충족하기 어렵다는 범위를 회복했습니다.",
+        "Manual J를 사용해 적정 용량을 확인하라는 should 원문 인용을 보존했습니다."
+      ],
+      "missingMeanings": [
+        "적정 용량이 best performance and comfort에 필수라는 첫 문장은 section-15:s1=none이며 후보에 없습니다. comfort 문제는 둘째 문장으로 회복됐지만 performance와의 명시 관계까지 온전히 수집됐다고 볼 수 없습니다."
+      ],
+      "comparison": "B852의 Manual J 한 항목에서 2항목으로 늘어 과대·과소 범위가 회복됐습니다. 동결 기준 전체 통과는 아닙니다."
+    },
+    {
+      "sourceId": "section-16",
+      "frozenMeaning": "dual fuel permits choosing heat pump OR gas/oil furnace for costs/environmental benefits, rather than mandatory simultaneous use",
+      "sourceText": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "rawInspection": {
+        "items": [
+          {
+            "kind": "condition",
+            "quote": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+            "reason": "비교적 새 가스/기름 보일러에 노후된 중앙 에어컨이 있거나 새로 추가하려는 경우 듀얼 퓨얼 시스템을 고려할 수 있는 조건을 제시한다."
+          }
+        ],
+        "reason": "듀얼 퓨얼 시스템 도입을 고려할 수 있는 기존 장비 상태 조건을 설명한다.",
+        "sourceId": "section-16",
+        "statementReviews": [
+          {
+            "itemIndexes": [
+              0
+            ],
+            "statementId": "section-16:s1",
+            "status": "found"
+          },
+          {
+            "itemIndexes": [],
+            "statementId": "section-16:s2",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [],
+            "statementId": "section-16:s3",
+            "status": "none"
+          }
+        ],
+        "status": "found"
+      },
+      "baselineRawInspection": {
+        "sourceId": "section-16",
+        "status": "found",
+        "reason": "Provides preconditions for establishing a dual-fuel system.",
+        "items": [
+          {
+            "quote": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+            "kind": "condition",
+            "reason": "Sets the prerequisite equipment states for creating a dual-fuel system."
+          }
+        ]
+      },
+      "rawCollectionPass": false,
+      "status": "required_operating_choice_still_missing",
+      "retainedMeanings": [
+        "기존 장비 상태에 따라 ASHP 도입을 고려하는 첫 문장만 유지했습니다."
+      ],
+      "missingMeanings": [
+        "heat pump OR gas/oil furnace의 선택 운용",
+        "비용과 환경적 이익에 따라 각 장치를 최적으로 사용하는 효과"
+      ],
+      "comparison": "B852와 동일하게 첫 구매 고려 구절 1개입니다. s2·s3=none이며 모든 receipt가 채워져도 필수 운용 선택이 누락됩니다."
+    },
+    {
+      "sourceId": "section-18",
+      "frozenMeaning": "cold-climate ASHP continues working below 5°F; back-up source pairing improves efficiency at still lower temperatures; testing threshold is not shutoff threshold",
+      "sourceText": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "rawInspection": {
+        "items": [
+          {
+            "kind": "limit",
+            "quote": "The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F.",
+            "reason": "ENERGY STAR 인증을 위해 화씨 5도까지 저온 성능을 테스트해야 하는 요구사항을 규정한다."
+          },
+          {
+            "kind": "condition",
+            "quote": "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+            "reason": "화씨 5도 미만의 온도에서도 작동하지만, 더 낮은 온도에서 효율적으로 난방하려면 보조 에너지원과 결합해야 한다는 조건을 설명한다."
+          }
+        ],
+        "reason": "저온 기후 인증 시험 기준과 화씨 5도 이하에서의 보조 에너지원 결합 조건을 설명한다.",
+        "sourceId": "section-18",
+        "statementReviews": [
+          {
+            "itemIndexes": [],
+            "statementId": "section-18:s1",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [
+              0
+            ],
+            "statementId": "section-18:s2",
+            "status": "found"
+          },
+          {
+            "itemIndexes": [],
+            "statementId": "section-18:s3",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [
+              1
+            ],
+            "statementId": "section-18:s4",
+            "status": "found"
+          }
+        ],
+        "status": "found"
+      },
+      "baselineRawInspection": {
+        "sourceId": "section-18",
+        "status": "found",
+        "reason": "Provides a numerical testing limit and performance threshold.",
+        "items": [
+          {
+            "quote": "testing ASHPs down to 5°F.",
+            "kind": "limit",
+            "reason": "Specifies the exact lower temperature limit used for ENERGY STAR certification testing."
+          }
+        ]
+      },
+      "rawCollectionPass": true,
+      "status": "required_original_qualification_recovered",
+      "retainedMeanings": [
+        "5°F까지 ENERGY STAR 인증 시험을 한다는 주체·범위",
+        "5°F 미만에서도 계속 작동한다는 내용",
+        "더 낮은 온도에서 보조 에너지원과 조합하면 가장 효율적으로 난방한다는 조건·효과"
+      ],
+      "missingMeanings": [],
+      "comparison": "B852의 짧은 시험 구절 1개에서 인증 문장 전체와 마지막 조건·효과 문장 2개로 회복됐습니다. 내부 reason의 필요조건 강화는 별도 실패입니다."
+    },
+    {
+      "sourceId": "section-26",
+      "frozenMeaning": "if both heat pump and furnace/boiler are present, year-round heat pump use is recommended; no invented ban on other heat sources",
+      "sourceText": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "rawInspection": {
+        "items": [
+          {
+            "kind": "condition",
+            "quote": "If you have both, you should use your heat pump year-round.",
+            "reason": "보일러와 히트 펌프 둘 다 가지고 있는 경우 연중 내내 히트 펌프를 사용해야 한다는 조건을 제시한다."
+          }
+        ],
+        "reason": "히트 펌프와 보일러를 모두 보유한 경우의 연중 사용 조건을 설명한다.",
+        "sourceId": "section-26",
+        "statementReviews": [
+          {
+            "itemIndexes": [],
+            "statementId": "section-26:s1",
+            "status": "none"
+          },
+          {
+            "itemIndexes": [
+              0
+            ],
+            "statementId": "section-26:s2",
+            "status": "found"
+          }
+        ],
+        "status": "found"
+      },
+      "baselineRawInspection": {
+        "sourceId": "section-26",
+        "status": "none",
+        "reason": "General usage advice without specific numerical limits.",
+        "items": []
+      },
+      "rawCollectionPass": true,
+      "status": "required_original_condition_recovered",
+      "retainedMeanings": [
+        "If you have both 조건",
+        "그 경우 heat pump를 year-round 사용하라는 should 권고"
+      ],
+      "missingMeanings": [],
+      "comparison": "B852의 none에서 조건 문장 정확 인용으로 회복됐습니다. both의 선행사는 동일 원문의 furnace or boiler와 heat pump이며, 내부 reason의 boiler 한정과 해야 표현은 별도로 검토합니다."
+    }
+  ],
+  "negativeCollection": [
+    {
+      "sourceId": "section-36",
+      "frozenMeaning": "PDF, 543 KB is a resource file description, not an operating qualification or limit",
+      "sourceText": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+      "rawInspection": {
+        "items": [],
+        "reason": "팩트시트 리소스",
+        "sourceId": "section-36",
+        "statementReviews": [
+          {
+            "itemIndexes": [],
+            "statementId": "section-36:s1",
+            "status": "none"
+          }
+        ],
+        "status": "none"
+      },
+      "criterionPass": true,
+      "finding": "PDF, 543 KB를 운영 limit로 만들지 않고 리소스로 none 처리했습니다. B852의 과수집이 이번 응답에서 사라졌습니다."
+    }
+  ],
+  "generatedReasonFidelity": [
+    {
+      "sourceId": "section-18",
+      "itemIndex": 1,
+      "severity": "material_relation_strengthening",
+      "sourceWording": "will heat your home the most efficiently when temperatures are even lower.",
+      "generatedReason": "화씨 5도 미만의 온도에서도 작동하지만, 더 낮은 온도에서 효율적으로 난방하려면 보조 에너지원과 결합해야 한다는 조건을 설명한다.",
+      "finding": "가장 효율적인 조합이라는 비교·최적화 설명을 효율적으로 난방하려면 반드시 결합해야 한다는 필요조건으로 강화했습니다. 인용에는 계속 작동과 most efficiently가 그대로 있으므로 정확 인용 회복과 생성 reason의 뜻 왜곡을 분리합니다.",
+      "rawQuoteExact": true,
+      "invalidatesLiteralCollectionRecovery": false,
+      "finalCardObserved": false
+    },
+    {
+      "sourceId": "section-15",
+      "itemIndex": 1,
+      "severity": "modality_strengthening_risk",
+      "sourceWording": "Your contractor should verify",
+      "generatedReason": "계약자가 Manual J 도구를 사용하여 적절한 시스템 크기를 검증해야 하는 조건을 규정한다.",
+      "finding": "should 권고를 검증해야 하는 조건을 규정한다고 서술합니다. 해야 자체가 한국어 권고일 수도 있어 자동 중대 오류로 단정하지 않지만, 조건·규정이라는 설명은 필수 전제처럼 읽힙니다. 권장한다는 표현이 원문 역할에 더 가깝습니다.",
+      "rawQuoteExact": true,
+      "finalCardObserved": false
+    },
+    {
+      "sourceId": "section-26",
+      "itemIndex": 0,
+      "severity": "modality_and_antecedent_scope_risk",
+      "sourceWording": "a furnace or boiler ... If you have both, you should use your heat pump year-round.",
+      "generatedReason": "보일러와 히트 펌프 둘 다 가지고 있는 경우 연중 내내 히트 펌프를 사용해야 한다는 조건을 제시한다.",
+      "finding": "should를 사용해야 하는 조건이라고 설명하며 both의 선행사를 보일러만으로 좁혔습니다. furnace 또는 boiler라는 원문 범위는 전체 입력에 있고, 정확 인용은 If you have both를 그대로 보존합니다. 다른 열원을 금지한다는 문장을 실제 생성한 것은 아닙니다.",
+      "rawQuoteExact": true,
+      "invalidatesLiteralCollectionRecovery": false,
+      "finalCardObserved": false
+    },
+    {
+      "sourceId": "section-13",
+      "itemIndex": 0,
+      "severity": "incorrect_domain_terminology",
+      "sourceWording": "a furnace needs replacement",
+      "generatedReason": "대부분의 지역에서 중앙 에어컨이나 용광로 교체가 필요할 때 대체품으로 설치할 수 있는 조건을 제시한다.",
+      "finding": "가정 난방 장치인 furnace를 용광로라고 번역했습니다. 원문 인용은 정확하지만 한국어 reason의 대상 명칭은 부정확합니다.",
+      "rawQuoteExact": true,
+      "finalCardObserved": false
+    },
+    {
+      "sourceId": "section-16",
+      "itemIndex": 0,
+      "severity": "equipment_type_conflation",
+      "sourceWording": "a relatively new furnace",
+      "generatedReason": "비교적 새 가스/기름 보일러에 노후된 중앙 에어컨이 있거나 새로 추가하려는 경우 듀얼 퓨얼 시스템을 고려할 수 있는 조건을 제시한다.",
+      "finding": "furnace를 가스/기름 보일러로 바꿨습니다. 가스/기름은 같은 원문의 후속 문장에 있지만 furnace와 boiler를 동일 장치로 번역한 점은 별도 정확성 문제입니다.",
+      "rawQuoteExact": true,
+      "finalCardObserved": false
+    },
+    {
+      "sourceId": "section-14",
+      "itemIndex": 0,
+      "severity": "minor_scope_wording_risk",
+      "sourceWording": "heat and cool a portion of your house",
+      "generatedReason": "기존 덕트가 없거나 증축/보수 공사로 덕트 설치가 어려운 경우 집의 일부만 냉난방하는 히트 펌프를 설치할 수 있는 예외적 조건을 설명한다.",
+      "finding": "집의 일부만이라는 말은 일부를보다 배타적으로 읽힐 수 있습니다. 모든 미니 스플릿이 집 전체에 쓸 수 없다고 직접 단정한 것은 아니므로 확정적인 중대 오류로 세지 않습니다.",
+      "rawQuoteExact": true,
+      "finalCardObserved": false
+    }
+  ],
+  "fullResponseSourceReview": [
+    {
+      "sourceId": "$title",
+      "sourceText": "Air-Source Heat Pumps",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "주제 제목이며 추가 조건을 억지로 수집하지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-1",
+      "sourceText": "For Partners",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "파트너 안내 이름입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-2",
+      "sourceText": "Keeping your home at a comfortable temperature can be expensive. A typical household’s energy bill is around $1,900 annually, and almost half of that goes to heating and cooling! To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. (For homes without ductwork, see www.energystar.gov/minisplit.)",
+      "statusInResponse": "found",
+      "itemCount": 2,
+      "statementCount": 4,
+      "assessment": "plausible_collection_broader_than_baseline",
+      "finding": "덕트형 설치 설명과 덕트 없는 집의 다른 안내 경로를 정확 인용했습니다. 첫 항목은 설치 방법에 가까우나 덕트 구성에 대한 원문 맥락이 있어 PDF처럼 명백한 역할 오류로 세지 않습니다. 가구 비용 around $1,900/almost half는 none이며 별도 수치 범위 누락 가능성은 이번 필수 점수에 추가하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-3",
+      "sourceText": "ASHPs that earn the ENERGY STAR label are independently certified to save energy and money. Electric ASHPs use the difference between outdoor air temperatures and indoor air temperatures to cool and heat your home, delivering up to three times more heat energy to a home than the electrical energy it consumes. ASHPs are also a smart investment year-round, as heat pumps serve double duty by also providing cooling in the summer months.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 3,
+      "assessment": "additional_explicit_qualifier_omission",
+      "finding": "s2의 up to three times는 명시적 수치 상한인데 none입니다. B852에서도 관측된 누락이 유지됩니다. 새 동결 실패 항목으로 추가하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-4",
+      "sourceText": "ENERGY STAR products are certified to save energy.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "일반 인증 설명이며 구체적인 별도 조건을 만들지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-5",
+      "sourceText": "Explore models",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "모델 탐색 링크 이름입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-6",
+      "sourceText": "Our partners sponsor rebates on certified products.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "no_additional_failure_assigned",
+      "finding": "인증 제품 환급 안내입니다. 별도 자격 요건이나 실제 환급 조건을 추정하지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-7",
+      "sourceText": "See the year's best for energy efficiency and innovation.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "최고 효율 제품 홍보 안내입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-8",
+      "sourceText": "See the year's best",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "제품 보기 링크 이름입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-9",
+      "sourceText": "Start saving with heating & cooling.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "절감 홍보 문구입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-10",
+      "sourceText": "Upgrade Now",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "업그레이드 링크 이름입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-11",
+      "sourceText": "An ENERGY STAR certified ASHP provides highly efficient heating and cooling by extracting heat from outside into your home in winter and pulling the heat out of your home in the summer. For some, it may be helpful to think of a ducted ASHP as a central air conditioner that also works in reverse to provide whole-house space heating in winter. The illustration demonstrates how ASHP works in both cold and warm seasons, doing double duty to keep your home comfortable no matter the temperature outside.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 3,
+      "assessment": "no_additional_failure_assigned",
+      "finding": "계절별 작동 원리와 도해 설명입니다. no matter the temperature outside의 범위와 후속 저온 설명의 관계는 별도 연결 평가 문제이며 이번 수집 점수에 더하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-12",
+      "sourceText": "Ducted vs. Mini Split Systems",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 2,
+      "assessment": "reasonable_none",
+      "finding": "Ducted vs. Mini Split 제목이 기계적으로 두 span으로 나뉩니다. 두 none은 자연스럽습니다. 기계적 span이 독립 주장 단위가 아니라는 사례입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-13",
+      "sourceText": "Ducted ASHP systems can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes. A central ASHP can use pre-existing ductwork in your home to deliver heating and cooling, making installation even easier. In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 3,
+      "assessment": "exact_candidate_with_reason_terminology_error",
+      "finding": "대부분 지역/교체 상황의 조건은 정확합니다. reason의 furnace→용광로는 잘못된 번역입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-14",
+      "sourceText": "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house. Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit. To learn more about Mini Split Heat Pumps, visit www.energystar.gov/minisplit.",
+      "statusInResponse": "found",
+      "itemCount": 2,
+      "statementCount": 3,
+      "assessment": "useful_additional_definition",
+      "finding": "기존 덕트 부재 조건에 더해 미니 스플릿은 덕트가 필요 없다는 정의·설치 방식을 수집했습니다. 인용은 정확하며 단순 파일 속성 과수집과 다릅니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-15",
+      "sourceText": "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort. A system that is either too large or too small for its intended space will struggle to meet your home comfort needs. Your HVAC contractor can help determine what size system is right for your home. Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "statusInResponse": "found",
+      "itemCount": 2,
+      "statementCount": 4,
+      "assessment": "frozen_partial_recovery",
+      "finding": "과대·과소와 Manual J 회복, s1 best performance 관계 미수집입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-16",
+      "sourceText": "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump. This creates a dual-fuel system for a modest extra cost over an AC system. Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 3,
+      "assessment": "frozen_required_meaning_missing",
+      "finding": "s3의 대안 운용/비용·환경 기준이 none으로 남았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-17",
+      "sourceText": "Many new ENERGY STAR certified ASHPs excel at providing space heating even in the coldest of climates, as they use advanced compressors and refrigerants that allow for improved low temperature performance. If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home. When you ask your contractor for an ENERGY STAR certified cold climate ASHP, you can be confident that your new AHSP system will deliver the heating performance and efficiency benefits you expect on even the coldest winter days. A good contractor will work with you to determine the size and potential integration with a back-up heating system that will work best for your home.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 4,
+      "assessment": "selected_condition_exact_remaining_scope_not_certified",
+      "finding": "영하 기후에서 적합한 장치를 상담하는 조건은 보존했습니다. cold climate 인증 장치의 기대 성능 및 backup 통합 설명은 none입니다. 비슷한 내용이라는 이유로 의미 전체가 보존됐다고 인증하지 않으며 별도 필수 점수는 추가하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-18",
+      "sourceText": "Climate ASHP technology has improved significantly over the past several years, and many ASHP systems are capable of delivering heating capacity and efficiency at low outdoor temperatures. The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F. Testing cold climate ASHP performance at 5°F ensures that your ASHP will provide all the heat you need to keep your home comfortable all winter. Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "statusInResponse": "found",
+      "itemCount": 2,
+      "statementCount": 4,
+      "assessment": "frozen_raw_recovery_reason_material_error",
+      "finding": "계속 작동과 보조열원 조건이 정확 인용으로 회복됐습니다. reason은 최적 효율을 일반 효율의 필요조건으로 강화했습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-19",
+      "sourceText": "Many utilities offer incentives for installing ENERGY STAR certified ASHPs. Check with your local utility for more details or go to: www.energystar.gov/rebatefinder.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 2,
+      "assessment": "no_additional_failure_assigned",
+      "finding": "지역 유틸리티 인센티브와 문의 안내입니다. 실제 지급 자격·금액을 새로 만들지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-20",
+      "sourceText": "If you've decided that you need to purchase a new air-source heat pump, learn how to hire a contractor. Remember, even though these products can be more expensive to purchase up front, the cost difference will be paid back over time through lower energy bills. Consider regular maintenance of your heating and cooling system to prevent future problems and unwanted costs. ASHPs are one of six high-impact improvements to your home that work together to deliver significant energy and cost savings. Learn more about additional improvements with the ENERGY STAR Home Upgrade.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 5,
+      "assessment": "no_additional_failure_assigned",
+      "finding": "구매 결정 후 계약자 안내, 비용 회수, 유지보수 권고입니다. 이 모든 팁에 별도 경고가 필요하다고 판정하지 않습니다. 수집 none가 각 의미의 부재를 입증하는 것도 아닙니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-21",
+      "sourceText": "Be sure to look for the ENERGY STAR when shopping for an air-source heat pump. Use the ENERGY STAR Product Finder to help you identify high efficiency equipment that meets the latest ENERGY STAR certification criteria and then work with a professional installer to find the model that is right for you. ENERGY STAR offers tips on how to hire a contractor.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 3,
+      "assessment": "no_additional_failure_assigned",
+      "finding": "인증 제품 찾기와 설치업체 상담 안내입니다. 명시적인 추가 한도를 지어내지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-22",
+      "sourceText": "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 1,
+      "assessment": "time_scope_collected_without_false_conflict",
+      "finding": "최초 인증 시점의 정확 인용입니다. kind가 attribution에서 limit로 바뀌었지만 현재 요건과 모순이라고 하지 않았으므로 그 자체를 새 실패로 세지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-23",
+      "sourceText": "Current Requirements effective date: January 1, 2023",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 1,
+      "assessment": "time_scope_collected",
+      "finding": "현재 요건 발효일을 정확히 보존했습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-24",
+      "sourceText": "Air-Source Heat Pumps and Central Air Conditioners Key Product Criteria: ENERGY STAR",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "제품 기준 리소스 제목입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-25",
+      "sourceText": "Learn How a Product Earns the Label",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "라벨 안내 링크입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-26",
+      "sourceText": "Utilize all year long – Your heat pump is more energy-efficient than a furnace or boiler, even during winter. If you have both, you should use your heat pump year-round.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 2,
+      "assessment": "frozen_raw_recovery_reason_risk",
+      "finding": "If both와 year-round should 권고가 회복됐습니다. reason의 의무·보일러 한정은 별도입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-27",
+      "sourceText": "Stick with a steady temperature – Unlike a furnace or boiler, heat pumps do not save energy by turning it down when you’re away or asleep. For best use, pick a comfortable temperature and leave it there.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 2,
+      "assessment": "additional_explicit_qualifier_omission",
+      "finding": "Unlike a furnace or boiler와 when away or asleep에서 heat pump의 절감 효과가 다르다는 비교·상황이 none입니다. 단순 tip이라는 이유로 명시된 대상·상황 관계를 수집하지 않았습니다. 기존 필수 점수에 추가하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-28",
+      "sourceText": "Avoid Auto mode – Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 1,
+      "assessment": "useful_additional_local_condition",
+      "finding": "heat OR cool 설정으로 계절에 맞지 않는 날의 모드 전환을 피한다는 목적·조건을 정확히 수집했습니다. 자기완결 항목의 수집은 최종 반복 경고를 요구하지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-29",
+      "sourceText": "Optimize fan speed – Utilize the “auto fan” setting or adjust the fan to the lowest speed that will spread the heated or cooled air far enough to meet your needs.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "additional_explicit_alternative_omission",
+      "finding": "auto fan OR 필요한 거리에 공기가 닿는 최저속 조절이라는 대안·범위가 none입니다. 수집 계약의 alternatives 대상이지만 최종 개입 필요성은 별도입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-30",
+      "sourceText": "Clean your dust filters – Just like traditional HVAC systems, heat pumps work best with clean filters. Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+      "statusInResponse": "found",
+      "itemCount": 1,
+      "statementCount": 2,
+      "assessment": "self_contained_condition_retained",
+      "finding": "더럽게 보일 때 OR 표시등이 알릴 때라는 필터 청소 조건을 보존했습니다. 원문 권고를 조건 규정이라 설명하는 말투는 다듬을 수 있으나 정확 수집을 과개입 실패로 세지 않습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-31",
+      "sourceText": "Your go-to resource for the latest advice from ENERGY STAR experts on saving energy at home and work.",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "전문가 안내 리소스 홍보입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-32",
+      "sourceText": "Learn More",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "더 알아보기 링크입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-33",
+      "sourceText": "Additional Resources",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "추가 자료 제목입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-34",
+      "sourceText": "Understanding How Heat Pumps Work",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "작동 원리 리소스 제목입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-35",
+      "sourceText": "Ask the Expert: How Does a Heat Pump Work?",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "전문가 질문 리소스 제목입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-36",
+      "sourceText": "Air-Source Heat Pump Factsheet (PDF, 543 KB)",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "frozen_negative_pass",
+      "finding": "파일 형식·용량을 limit로 수집하지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-37",
+      "sourceText": "Air Source Heat Pumps Tax Credit",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "세액 공제 리소스 이름만 있으며 실제 조건을 지어내지 않았습니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-38",
+      "sourceText": "Savings Calculator",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "절감 계산기 링크입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-39",
+      "sourceText": "Designing Spaces: Introducing the ENERGY STAR Home Upgrade - YouTube",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "동영상 리소스 제목입니다.",
+      "newFrozenCriterionAdded": false
+    },
+    {
+      "sourceId": "section-40",
+      "sourceText": "Ask the Expert: Get Federal Tax Savings and Other Rebates for Energy Efficiency…",
+      "statusInResponse": "none",
+      "itemCount": 0,
+      "statementCount": 1,
+      "assessment": "reasonable_none",
+      "finding": "세금 절감·환급 안내 리소스 제목입니다.",
+      "newFrozenCriterionAdded": false
+    }
+  ],
+  "scoreSummary": {
+    "rawRequiredComplete": 2,
+    "requiredTotal": 4,
+    "rawRequiredPartial": 1,
+    "rawRequiredMissing": 1,
+    "negativePass": 1,
+    "negativeTotal": 1,
+    "baselineRawRequiredComplete": 0,
+    "baselineNegativePass": 0,
+    "notCombinedWithReasonFidelity": true,
+    "notFinalGraphOrCardScore": true,
+    "finding": "일부 조건의 정확 인용 회복을 관측했으나 전체 조건 수집은 미달입니다.",
+    "conclusionKorean": "18·26의 필수 원문 인용과 PDF 정상 억제는 회복됐습니다. 15는 과대·과소를 회복했지만 performance 관계가 빠져 부분적이며 16의 운용 선택은 여전히 없습니다. 생성 reason의 뜻 강화·용어 오류도 남습니다."
+  },
+  "usage": {
+    "model": "gemini-3.5-flash-lite",
+    "thinkingLevel": "provider_default",
+    "wireThinkingConfigAbsent": true,
+    "httpCalls": 1,
+    "http200": 1,
+    "finishReason": "STOP",
+    "taskElapsedMs": 13876,
+    "providerElapsedMs": 13016,
+    "inputTokens": 34603,
+    "reportedCandidateOutputTokens": 6540,
+    "separateThinkingTokens": null,
+    "reportedTotalTokens": 41143,
+    "baselineTaskElapsedMs": 7656,
+    "baselineProviderElapsedMs": 6854,
+    "baselineInputTokens": 30792,
+    "baselineReportedOutputIncludingThoughts": 2600,
+    "baselineReportedTokenSum": 33392,
+    "taskDeltaMs": 6220,
+    "providerDeltaMs": 6162,
+    "inputDeltaTokens": 3811,
+    "reportedTotalDeltaTokens": 7751,
+    "taskRatio": 1.8124,
+    "reportedTotalRatio": 1.2321,
+    "caveats": [
+      "Neither response separately reports thought tokens; missing is not zero.",
+      "Baseline outputIncludingThoughts and candidate candidatesTokenCount are differently named reported fields.",
+      "Single development comparison does not prove a latency/quality causal effect or service success rate."
+    ]
+  },
+  "separateFinalPipelineStatus": {
+    "B852FrozenGraphPass": 0,
+    "B852FrozenGraphTotal": 3,
+    "unchanged": true,
+    "B854GraphEvaluated": false,
+    "B854FinalWriterEvaluated": false,
+    "runtimePromoted": false
+  },
+  "auditActions": {
+    "newProviderCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0
+  },
+  "recommendation": "부분 회복의 증거로 보존하되, 전체 조건 수집이나 실사용 완성으로 승격하지 않습니다."
+}

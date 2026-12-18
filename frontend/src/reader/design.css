@@ -1,4 +1,5 @@
 :root {
+  color-scheme:light;
   --font-size-large:24px; --font-size-medium:15px; --font-size-small:12px;
   --color-bg:#f8fafc; --color-card:white; --color-text:#0f172a;
   --color-accent:#2563eb; --color-accent-soft:#eff6ff; --color-border:#e2e8f0;
@@ -9,9 +10,18 @@
 .app-header .brand-logo-svg,.brand-logo-svg {width:auto;height:40px;max-width:45vw;object-fit:contain}
 .sheet-header .brand {transform:none}
 .sheet-header {position:sticky;top:0;z-index:2}
-.sheet[open] {animation:enter-sheet .2s ease-out}
-@keyframes enter-sheet {from {opacity:0;transform:translateX(14px)}}
-@media(prefers-reduced-motion:reduce){.sheet[open]{animation:none}}
+/* Peer tabs share a fast crossfade with a subtle 1% depth change. */
+:root {--reader-tab-duration:100ms;--reader-tab-easing:ease-in-out;--reader-tab-scale:.99}
+::view-transition-group(root) {animation-duration:var(--reader-tab-duration);animation-timing-function:var(--reader-tab-easing)}
+::view-transition-old(root),::view-transition-new(root) {transform-origin:50% 50%}
+::view-transition-old(root) {animation:reader-tab-out var(--reader-tab-duration) var(--reader-tab-easing) both}
+::view-transition-new(root) {animation:reader-tab-in var(--reader-tab-duration) var(--reader-tab-easing) both}
+::view-transition {pointer-events:none}
+@keyframes reader-tab-out {from {opacity:1;transform:scale(1)} to {opacity:0;transform:scale(var(--reader-tab-scale))}}
+@keyframes reader-tab-in {from {opacity:0;transform:scale(var(--reader-tab-scale))} to {opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root){animation:none!important}
+}
 .opinions {padding:18px 16px}
 .opinions h2 {font-size:16px;margin-bottom:14px}
 .overview {max-height:30dvh;overflow:auto;scrollbar-width:thin}
@@ -20,25 +30,67 @@
 .section-title {cursor:pointer}
 .section-title .chevron {margin-left:auto}
 .reader-shell .context {margin-top:18px}
-.night {
-  color-scheme:dark;--color-bg:#0f172a;--color-card:#1e293b;--color-text:#f8fafc;
-  --color-accent:#93c5fd;--color-accent-soft:#1e3a5f;--color-border:#475569
-}
-.night :is(.sheet,.sheet-header,.settings-header,.settings-body,.settings-group,.settings-nav-row,.settings-toggle-row,.settings-radio-row,.app-header,.reading-context,.opinion-entry,.perspective,.check,.original,.article-evidence,.notice,input:not(.switch),select,textarea,button:not(.primary)) {
-  color:var(--color-text);background:var(--color-card);border-color:var(--color-border)
-}
-.night .reader-shell :is(h1,h2,h3,p,small,summary,blockquote,span,label,li,div:not(.opinion-gauge)) {
-  color:var(--color-text);border-color:var(--color-border)
-}
-.night .reader-shell :is(.check-label,.status,.settings-row-icon,.settings-group,.settings-panel,.settings-page,.settings-content,blockquote,.paragraph-navigation,.notice,.about-feature,.opinion-entry,.check,.reading-context,.reader-markdown mark) {
-  background:var(--color-bg);color:var(--color-text)
-}
-.night .reader-shell :is(a,.source-link,.text-button,.eyebrow,.caption,.settings-value,.narrative-scope) {color:var(--color-accent)}
-.night button:hover:not(:disabled) {background:var(--color-accent-soft)}
 .opinions > :not(summary) {margin-inline:0}
 .opinions .opinion-legend {grid-template-columns:repeat(auto-fit,minmax(85px,1fr));margin-block:8px}
 .opinion-entry,.context {scroll-margin-top:58px}
 
-.settings-header.settings-home {grid-template-columns:auto 1fr 34px;gap:8px}
-.settings-home h2 {text-align:left;font-size:15px}
-.night .reader-shell :is(.loading-counts,.loading-steps li span,.loading-source-note,.loading-elapsed,.settings-info-row,.settings-action-row,.settings-radio-group,.about-content) {background:var(--color-card);color:var(--color-text)}
+.settings-header {grid-template-columns:34px 1fr}
+
+/* Every top-level tab shares the same logo/title origin and baseline. */
+.reader-tab-header {height:48px;min-height:48px;padding:0 14px 0 16px;flex-shrink:0}
+.reader-tab-header .brand {transform:none;gap:8px;min-width:0}
+.reader-tab-header .brand-logo-svg {flex-shrink:0}
+.reader-tab-header .reader-tab-title {margin:0;font:inherit;line-height:1.2;white-space:nowrap;outline:none}
+
+/* The launcher opens a centred start screen, with settings always in the header. */
+.welcome {display:grid;grid-template-rows:1fr auto;justify-items:center;padding:28px 28px 20px}
+.welcome-copy {align-self:center;text-align:center;margin:0;padding:0;max-width:330px}
+.welcome h1 {font-size:26px;line-height:1.45;margin:12px 0}
+.welcome p {font-size:14px;line-height:1.75}
+.welcome .primary {justify-content:center;gap:12px;margin-top:28px;height:52px}
+.welcome .about-link {margin:24px 0 0}
+
+/* Keep one reading surface throughout generation. No blocking loading screen. */
+.continuous-results{margin:0 auto;width:100%;box-sizing:border-box}
+.analysis-live-status{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:28px;margin:0 0 14px;font-size:12px;color:#8b93a1}
+.status-shimmer{background:linear-gradient(100deg,#858d9a 20%,#c5cbd3 45%,#858d9a 70%);background-size:240% 100%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:status-shimmer 1.9s ease-in-out infinite}
+.stop-analysis{background:none!important;border:0;padding:4px 0;color:#8b93a1;font-size:11px;flex:none;cursor:pointer}
+.reading-flow{padding:8px 0 22px}
+.reading-flow h2{font-size:16px;margin:0 0 18px;font-weight:650}
+.flow-overview article+article{margin-top:24px}
+.flow-overview h3{font-size:14px;margin:0 0 10px;font-weight:600}
+.flow-overview .reader-markdown{font-size:14px;line-height:1.9}
+.flow-draft{margin-top:22px;border-top:1px solid var(--color-border,#edf0f4);padding-top:16px}
+.draft-note{display:block;color:#939ba8;font-size:10px;margin-top:8px}
+@keyframes status-shimmer{from{background-position:180% 0}to{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){.status-shimmer{animation:none;background:none;color:#8b93a1}}
+.judgment-underline{background:transparent;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-skip-ink:none}
+.judgment-unchecked{ text-decoration-color:#8b95a5 }
+.judgment-legend{margin-top:16px;color:#8b95a5;font-size:11px}.judgment-legend summary{display:flex;align-items:center;gap:5px;cursor:pointer;list-style:none}.judgment-legend span{display:block;width:fit-content;margin-top:10px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}.judgment-legend p{line-height:1.7;margin-top:12px}
+.collection-gap{font-size:11px;line-height:1.8;color:#8b93a1;border-left:2px solid #b8c1ce;padding-left:10px}
+/* Sentence classifications are underlines, not a second paragraph background. */
+.context-mark{background:transparent!important;border-radius:0!important;padding:0!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-skip-ink:none}
+.context-mark.check-supported{text-decoration-color:#17834a;text-decoration-thickness:3px;background:rgba(23,131,74,.09)}.context-mark.check-contradicted{text-decoration-color:#c35560}.context-mark.check-contested{text-decoration-color:#c9a32b}.context-mark.check-opinion{text-decoration-color:#8954df}.context-mark.check-needs_verification{text-decoration-color:#8b95a5}
+
+.research-panel{margin:16px 0;border-top:1px solid var(--border,#e5e8ef)}
+.research-claim{padding:14px 0;border-bottom:1px solid var(--border,#e5e8ef);font-size:13px}
+.research-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.research-label{font-size:12px;color:#8b95a5}.research-label.supported{color:#17834a;font-weight:600}.research-label.contradicted{color:#c35560}.research-label.uncertain{color:#b08d25}
+.research-heading button{display:flex;align-items:center;gap:4px;border:0;background:none;color:var(--primary,#376bcd);padding:4px 0;font:inherit;cursor:pointer}
+.research-claim summary{display:flex;align-items:center;gap:6px;color:#8b95a5;cursor:pointer;list-style:none}
+.research-claim summary::-webkit-details-marker{display:none}
+.research-claim blockquote{margin:8px 0;padding:0 0 0 10px;border-left:2px solid #d5dbe6;line-height:1.7;color:var(--muted,#697588)}
+.research-source{margin:12px 0}.research-source a,.external-perspectives a{color:var(--primary,#376bcd);text-decoration:none}
+.research-claim small,.external-perspectives>p{color:#8b95a5;font-size:11px}.research-error{color:#aa5c53;font-size:12px;overflow-wrap:anywhere}
+
+/* Reading continues between selective interventions, without certifying the paragraph. */
+.reading-companion{padding:8px 0 16px;animation:companion-in .1s ease-in-out}
+.companion-label{display:flex;align-items:center;gap:7px;margin-bottom:12px;color:var(--color-accent);font-size:12px;font-weight:600}
+.companion-orientation{padding:18px;border:1px solid var(--color-border);border-radius:14px;background:var(--color-card)}
+.companion-orientation .reader-markdown{font-size:14px;line-height:1.85}
+.companion-links{margin-top:24px}.companion-links h3{font-size:12px;font-weight:600;color:var(--color-text);opacity:.65;margin:0 0 8px}
+.companion-links button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;padding:13px 0;background:transparent;border:0;border-bottom:1px solid var(--color-border);text-align:left;color:var(--color-text);font-size:14px;line-height:1.6;cursor:pointer}
+.companion-links button>span{display:flex;flex-direction:column;gap:3px}.companion-links small{font-size:11px;opacity:.55}.companion-links svg{flex-shrink:0;color:var(--color-accent)}
+.companion-links button:hover{color:var(--color-accent)}.companion-links button:focus-visible{outline:2px solid var(--color-accent);outline-offset:3px;border-radius:4px}
+@keyframes companion-in{from{opacity:0;transform:scale(.99)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.reading-companion{animation:none}}

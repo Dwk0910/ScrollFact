@@ -1,0 +1,24 @@
+{
+  "scope": "기존 실패 글 개발 회귀. 새 자료 평가나 전체 기사 완료 평가가 아님.",
+  "implementation": {
+    "fixed": "상대 구간 검토 대기 카드를 거절로 세던 문제와 거절 수 감소 시 새 프리뷰를 막던 문제",
+    "invariants": [
+      "상대 구간 검토 전 카드 비공개",
+      "원문 인용 검증 유지",
+      "이전 카드와 검토 범위 롤백 방지"
+    ],
+    "runtime": "B869 PID39563; /v1/reader/status 재확인, 계정/키/설정 보존",
+    "browserVerification": false
+  },
+  "comparisons": {
+    "beforeAfterReferences": "각 1회. 둘 다 section71→74 관계를 제안했으므로 주석 경로 추가의 의미 품질 향상은 입증되지 않음. 비율 세부 설명 및 section103 범위 누락이 남음. 상대 구간 미검토로 공개 카드 0이며 raw 제안 성공을 서비스 성공으로 세지 않음.",
+    "crossSourceComparison": "4개 잘못된 비교(자기 source 또는 원문에 없는 생략부호) 보류. 기존 유효 관계도 줄어 운영 승격하지 않음.",
+    "hydrogen": "60초 클라이언트 타임아웃 뒤 재시도 429 RESOURCE_EXHAUSTED. 답변 미수신으로 품질 비교 불가; 사용량 미보고를 0으로 세지 않음."
+  },
+  "lessons": "103개 모두 실제 요청 포함 검증",
+  "qualityPassed": false,
+  "goalComplete": false,
+  "checks": "checks.json",
+  "usage": "usage.json",
+  "deployment": "deployment.json"
+}

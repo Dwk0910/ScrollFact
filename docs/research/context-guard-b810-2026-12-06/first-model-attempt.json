@@ -1,0 +1,31 @@
+{
+  "httpCalls": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 1676,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "provider_failed",
+      "elapsedMs": 1351,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    }
+  ],
+  "elapsedMs": 4389,
+  "reportedStatus": "partial",
+  "inventoryStatus": "inventory_unavailable",
+  "unreviewedSourceCount": 69,
+  "semanticEvaluation": "not evaluated; no response",
+  "usage": "unreported, not zero"
+}

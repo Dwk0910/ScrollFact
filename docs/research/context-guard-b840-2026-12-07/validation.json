@@ -1,0 +1,23 @@
+{
+  "backend": {
+    "tests": 915,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 12,
+    "passed": 903
+  },
+  "backendBootJar": true,
+  "apiTests": {
+    "tests": 33,
+    "passed": 33,
+    "failures": 0
+  },
+  "browser": "controlled snapshots using production React modules in Chrome",
+  "diagnostic": "running localhost server; no AI calls",
+  "externalAiCallsInB840": 0,
+  "frontend": {
+    "lint": "passed",
+    "build": "passed",
+    "extensionFilesChecked": 90
+  }
+}

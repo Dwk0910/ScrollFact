@@ -1,0 +1,132 @@
+{
+  "runs": [
+    {
+      "label": "sync-link-references",
+      "status": "failed",
+      "code": "gemini_incomplete_response",
+      "httpCalls": 1,
+      "elapsedMs": 34174,
+      "usage": {
+        "promptTokenCount": 43637,
+        "candidatesTokenCount": 2734,
+        "totalTokenCount": 59621,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43637
+          }
+        ],
+        "thoughtsTokenCount": 13250,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 33623,
+          "inputTokens": 43637,
+          "outputTokens": 2734,
+          "thinkingTokens": 13250
+        }
+      ],
+      "verifiedPromptSha256": "b87729bc7caf4947910255e43e13579387a040296a4c81119bd3385958cf9da2",
+      "requiredLessons": "complete"
+    },
+    {
+      "label": "sync-link-references-medium",
+      "status": "context_structurally_validated",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 11659,
+      "usage": {
+        "promptTokenCount": 43637,
+        "candidatesTokenCount": 4145,
+        "totalTokenCount": 47782,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43637
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 11122,
+          "inputTokens": 43637,
+          "outputTokens": 4145,
+          "thinkingTokens": null
+        }
+      ],
+      "verifiedPromptSha256": "57ab70a006a5808800311136acc4cad2a2eaa1178c0de416ca461ef782f9e4e0",
+      "requiredLessons": "complete"
+    },
+    {
+      "label": "discord-timeout-default",
+      "status": "review_partial",
+      "code": null,
+      "httpCalls": 2,
+      "elapsedMs": 26802,
+      "usage": {
+        "promptTokenCount": 55762,
+        "outputIncludingThoughts": 11092
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 13575,
+          "inputTokens": 26906,
+          "outputTokens": 1357,
+          "thinkingTokens": 4362
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 12671,
+          "inputTokens": 28856,
+          "outputTokens": 1278,
+          "thinkingTokens": 4095
+        }
+      ],
+      "verifiedPromptSha256": null,
+      "requiredLessons": null
+    }
+  ],
+  "promptAudits": [
+    {
+      "file": "sync-link-references-medium-request.json",
+      "missing": [],
+      "markerCount": 1,
+      "sha256": "c5b7a5c36cc9a8d5fbc4e89c037d592233376ddde439435354a9297ed5ed6d36"
+    },
+    {
+      "file": "sync-link-references-request.json",
+      "missing": [],
+      "markerCount": 1,
+      "sha256": "c5b7a5c36cc9a8d5fbc4e89c037d592233376ddde439435354a9297ed5ed6d36"
+    },
+    {
+      "file": "discord-timeout-default-context-repair-request.json",
+      "missing": [],
+      "markerCount": 1,
+      "sha256": "4f8606b52fb67a07460b77d01de4db758eb8212f5b338e65c4de70344073e467"
+    },
+    {
+      "file": "discord-timeout-default-context-review-request.json",
+      "missing": [],
+      "markerCount": 1,
+      "sha256": "406f42131535f9c06526b832cba51786f5ddc22b8a652fdf5d1cb8341affc1bd"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+"steam-qwen-repair","groq","qwen/qwen3.8-27b","context-repair-replay","high","failed","","not_scored","1","200","17952","HTTP_200","","","","8000","1383","49.627s","6119","8296","14415","1024"

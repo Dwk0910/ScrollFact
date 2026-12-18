@@ -1,0 +1,32 @@
+{
+  "pid": 39563,
+  "ready": true,
+  "profilesUnchanged": true,
+  "configurationUnchanged": true,
+  "runtimeJarSha256": "c3dfa302f55df7e8e4cfd84293beca7263373c54f301149d885b7c79a1b7c34d",
+  "runtimeChanges": [
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/AnalysisService.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard$MissingLink.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class"
+  ],
+  "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b868/scrollfact.jar",
+  "packagedExamples": 103,
+  "pendingCounterpartIsNotRejected": true,
+  "resolvedRejectionCanAdvancePreview": true,
+  "emptySourceReviewBoundary": true,
+  "punctuatedListFootnotes": true,
+  "graphCandidatePromoted": false,
+  "conversationScopeEnabled": false,
+  "expandedRepeatPreservesOriginal": true,
+  "focusedInventoryPromptPromoted": true,
+  "sourceLocalRangeQuotes": true,
+  "boundedReviewSources": 24,
+  "boundedReviewConditions": 8,
+  "partialContextPreview": true,
+  "semanticQualityPassed": false,
+  "sameRangeReadingsPreserved": true,
+  "isolatedReceiptErrorsContinue": true,
+  "keyedInventoryResponse": true,
+  "defaultInspectionsPerCall": 32,
+  "externalAiCallsDuringRestart": 0
+}

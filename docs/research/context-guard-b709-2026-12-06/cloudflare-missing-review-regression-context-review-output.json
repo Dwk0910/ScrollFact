@@ -1,0 +1,707 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 개별 주장이 없음"
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "오리진 웹 서버 캐시 헤더 존중 순서 및 Edge Cache TTL 규칙 설명"
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-3", "section-4", "section-5" ],
+    "reason" : "캐시하지 않는 조건들을 안내하는 상위 문장"
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Cache-Control 헤더 설정 조건에 따른 미캐시 설명"
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Set-Cookie 헤더 존재 시 미캐시 설명"
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "GET이 아닌 HTTP 요청 메서드 시 미캐시 설명"
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-7", "section-8" ],
+    "reason" : "캐시하는 조건들을 안내하는 상위 문장"
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Cache-Control public 및 max-age 조건 설명"
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Expires 헤더 미래 날짜 설정 조건 설명"
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Origin Cache Control 기능 및 요금제별 기본 설정 설명"
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Range 헤더를 통한 파일 일부 요청 및 응답 동작 설명"
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Range 요청 요구사항 안내"
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "캐시 미스 시 cache lock 사용 설명"
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "첫 번째 요청만 오리진에 전달하고 대기 후 스트리밍하는 방식 설명"
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "캐시 락의 목적 설명"
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "파일 확장자 기반 캐시 및 기본 robots.txt 캐시 설명"
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-46",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-47",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-48",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-49",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-50",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-51",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-52",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-53",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-54",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-55",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-56",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-57",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-58",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-59",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-60",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-61",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-62",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-63",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-64",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-65",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-66",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-67",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-68",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-69",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-70",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-71",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기본 캐시 파일 확장자 목록 항목"
+  }, {
+    "sourceId" : "section-72",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "추가 콘텐츠 캐시를 위한 캐시 규칙 안내"
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82" ],
+    "reason" : "상태 코드별 기본 Edge Cache TTL 안내"
+  }, {
+    "sourceId" : "section-74",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "테이블 헤더"
+  }, {
+    "sourceId" : "section-75",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "테이블 헤더"
+  }, {
+    "sourceId" : "section-76",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 설명"
+  }, {
+    "sourceId" : "section-77",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 값 설명"
+  }, {
+    "sourceId" : "section-78",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 설명"
+  }, {
+    "sourceId" : "section-79",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 값 설명"
+  }, {
+    "sourceId" : "section-80",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 설명"
+  }, {
+    "sourceId" : "section-81",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 코드별 기본 TTL 값 설명"
+  }, {
+    "sourceId" : "section-82",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기타 상태 코드 미캐시 설명"
+  }, {
+    "sourceId" : "section-83",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "캐시 커스터마이징 옵션 안내"
+  }, {
+    "sourceId" : "section-84",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "캐시 규칙을 통한 URL별 캐싱 동작"
+  }, {
+    "sourceId" : "section-85",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "링크 항목"
+  }, {
+    "sourceId" : "section-86",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Workers를 이용한 커스텀 캐싱"
+  }, {
+    "sourceId" : "section-87",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "대시보드 캐싱 설정 안내"
+  }, {
+    "sourceId" : "section-88",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "링크 항목"
+  }, {
+    "sourceId" : "section-89",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요금제 표 항목"
+  }, {
+    "sourceId" : "section-90",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요금제 표 항목"
+  }, {
+    "sourceId" : "section-91",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요금제 표 항목"
+  }, {
+    "sourceId" : "section-92",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요금제 표 항목"
+  }, {
+    "sourceId" : "section-93",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "가용성 표 항목"
+  }, {
+    "sourceId" : "section-94",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "가용성 표 항목"
+  }, {
+    "sourceId" : "section-95",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "가용성 표 항목"
+  }, {
+    "sourceId" : "section-96",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "가용성 표 항목"
+  }, {
+    "sourceId" : "section-97",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "가용성 표 항목"
+  }, {
+    "sourceId" : "section-98",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업로드 크기 표 항목"
+  }, {
+    "sourceId" : "section-99",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업로드 크기 표 항목"
+  }, {
+    "sourceId" : "section-100",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업로드 크기 표 항목"
+  }, {
+    "sourceId" : "section-101",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업로드 크기 표 항목"
+  }, {
+    "sourceId" : "section-102",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "업로드 크기 표 항목"
+  }, {
+    "sourceId" : "section-103",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "최대 업로드 크기 조정 및 Enterprise 고객 안내"
+  }, {
+    "sourceId" : "section-104",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "큰 업로드 처리를 위한 대안 안내"
+  }, {
+    "sourceId" : "section-105",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-106", "section-107" ],
+    "reason" : "캐시 가능한 파일 크기 제한 안내"
+  }, {
+    "sourceId" : "section-106",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Free, Pro, Business 고객 512MB 제한"
+  }, {
+    "sourceId" : "section-107",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Enterprise 고객 기본 5GB 제한"
+  }, {
+    "sourceId" : "section-108",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "방문자와 클라우드플레어 간 연결 상태에 따른 캐싱 영향 설명"
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "클라우드플레어가 리소스를 캐시하지 않는 조건",
+      "anchor" : {
+        "sourceId" : "section-2",
+        "quote" : "Cloudflare does not cache the resource when:"
+      },
+      "related" : [ {
+        "sourceId" : "section-3",
+        "quote" : "The Cache-Control header is set to private, no-store, no-cache, or max-age=0."
+      }, {
+        "sourceId" : "section-4",
+        "quote" : "The Set-Cookie header exists."
+      }, {
+        "sourceId" : "section-5",
+        "quote" : "The HTTP request method is anything other than a GET."
+      } ],
+      "explanation" : "클라우드플레어가 리소스를 캐시하지 않는 상황은 특정 헤더 설정이나 요청 메서드 조건에 따라 결정됩니다. Cache-Control이 private, no-store, no-cache, max-age=0으로 설정된 경우, Set-Cookie 헤더가 존재하는 경우, 그리고 HTTP 요청 메서드가 GET이 아닌 경우에 캐시되지 않습니다.",
+      "boundary" : "이 조건들은 클라우드플레어가 캐시를 수행하지 않는 예외 상황을 설명하며, 캐시가 허용되는 조건이나 커스텀 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "클라우드플레어 CDN 및 요청 리소스",
+    "time" : "요청 처리 시점",
+    "scope" : "특정 헤더(Cache-Control, Set-Cookie) 조건 및 GET 외의 요청 메서드",
+    "relation" : "(a) 앵커는 클라우드플레어가 리소스를 캐시하지 않는 조건이 존재함을 선언합니다. (b) 관련 구절들은 캐시를 제외하는 구체적인 헤더 및 요청 메서드 조건을 명시하여 해당 규칙을 한정합니다. (c) 두 본문을 함께 고려할 때, 리소스가 캐시되지 않는 구체적인 요건이 정의됩니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "요금제별 캐시 가능 파일 크기 제한",
+      "anchor" : {
+        "sourceId" : "section-105",
+        "quote" : "Cloudflare cacheable file limits:"
+      },
+      "related" : [ {
+        "sourceId" : "section-106",
+        "quote" : "Free, Pro and Business customers have a limit of 512 MB."
+      }, {
+        "sourceId" : "section-107",
+        "quote" : "For Enterprise customers the default maximum cacheable file size is 5 GB. Contact your account team or Cloudflare Support to request a limit increase."
+      } ],
+      "explanation" : "클라우드플레어의 캐시 가능 파일 크기 제한은 요금제에 따라 다르게 적용됩니다. 무료(Free), 프로(Pro), 비즈니스(Business) 요금제 이용 고객에게는 512MB 제한이 적용되는 반면, 엔터프라이즈(Enterprise) 고객의 기본 최대 캐시 가능 파일 크기는 5GB입니다.",
+      "boundary" : "이 설명은 요금제별 캐시 가능 파일 크기 한도에만 적용되며, 업로드 크기 제한이나 기타 캐싱 규칙에는 직접 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "클라우드플레어 요금제별 고객",
+    "time" : "문서 작성 및 기능 적용 시점",
+    "scope" : "Free, Pro, Business 요금제 고객은 512MB, Enterprise 고객은 기본 5GB",
+    "relation" : "(a) 앵커는 클라우드플레어의 캐시 가능 파일 크기 제한이 있음을 일반적으로 언급합니다. (b) 관련된 구절들은 요금제(Free/Pro/Business 대 Enterprise)에 따라 구체적인 파일 크기 제한 수치를 규정하여 적용 범위를 한정합니다. (c) 두 본문을 함께 고려할 때, 캐시 가능 파일 크기 제한은 요금제별로 512MB 또는 5GB로 다르게 적용된다는 더 구체적인 읽기가 성립합니다."
+  } ]
+}

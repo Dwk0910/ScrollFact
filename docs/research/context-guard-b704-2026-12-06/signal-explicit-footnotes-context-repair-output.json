@@ -1,0 +1,54 @@
+{
+  "inspections" : [ {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-5", "section-13", "section-14" ],
+    "reason" : "전화번호 비표시 기본값에 대한 개요이며, 연락처 저장 예외와 설정 변경 방법을 설명하는 섹션 5, 13, 14와 연결됩니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "연락처에 저장된 사람들에게는 전화번호가 계속 보인다는 예외 조건이 해당 본문 내에 자체적으로 포함되어 있습니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "최신 버전 사용자 중 연락처 미저장자에 대한 전화번호 비표시 조건과 예외가 자체적으로 설명되어 있습니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 변경을 통해 전화번호를 '모두' 또는 '아무도 안 보임'으로 설정할 수 있는 방법과 예외가 자체 설명되어 있습니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "전화번호 비표시 기본값과 연락처 예외 및 설정",
+      "anchor" : {
+        "sourceId" : "section-4",
+        "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+      },
+      "related" : [ {
+        "sourceId" : "section-5",
+        "quote" : "If you use Signal, your phone number will no longer be visible to everyone you chat with by default. People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+      }, {
+        "sourceId" : "section-13",
+        "quote" : "Once these features roll out, your phone number will no longer be visible in Signal to anyone running the latest version of Signal who doesn’t already have it saved in their phone’s contacts. This means that when you participate in group chats, message people 1-1, and make Signal calls, your phone number won’t show up unless the person has it saved (you can also limit this further, as detailed below). Your Signal profile name and photo will continue to be visible."
+      }, {
+        "sourceId" : "section-14",
+        "quote" : "If you’d still like everyone to see your phone number when messaging them, you can change the default by going to Settings > Privacy > Phone Number > Who can see my number. You can either choose to have your phone number visible to “Everyone” you message on Signal or “Nobody.” If you select “Nobody,” the only people who will see your phone number in Signal are people who already have it saved to their phone’s contacts."
+      } ],
+      "explanation" : "Signal은 전화번호 비표시 기본값 도입을 통해 전화번호가 더 이상 모든 사람에게 보이지 않게 하지만, 상대방이 연락처에 번호를 저장하고 있거나 사용자가 설정에서 '모두'로 변경하는 등의 예외 및 설정 옵션에 따라 가시성이 달라집니다.",
+      "boundary" : "연락처 저장 여부 및 프라이버시 설정에 따른 전화번호 표시 범위와 예외 조건"
+    },
+    "verdict" : "supported",
+    "target" : "Signal 사용자 및 대화 상대",
+    "time" : "기능 도입 이후",
+    "scope" : "전화번호 비표시 기본값과 연락처 저장 및 설정 변경에 따른 예외 범위",
+    "relation" : "(a) Anchor states the new default that your phone number will no longer be visible to everyone in Signal. (b) Related passages qualify this by explaining that contacts with saved numbers still see it and users can change settings. (c) The combined reading clarifies the exact operational scope and exceptions of the default privacy change."
+  } ]
+}

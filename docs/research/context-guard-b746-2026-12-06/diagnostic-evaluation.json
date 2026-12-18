@@ -1,0 +1,56 @@
+{
+  "gemini": [
+    {
+      "id": "r1",
+      "verdict": "requires_condition",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r2",
+      "verdict": "different_method",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r3",
+      "verdict": "no_dependency",
+      "matchesManualExpected": false
+    },
+    {
+      "id": "r4",
+      "verdict": "no_dependency",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r5",
+      "verdict": "requires_condition",
+      "matchesManualExpected": true
+    }
+  ],
+  "groq": [
+    {
+      "id": "r1",
+      "verdict": "requires_condition",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r2",
+      "verdict": "no_dependency",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r3",
+      "verdict": "requires_condition",
+      "matchesManualExpected": true
+    },
+    {
+      "id": "r4",
+      "verdict": "requires_condition",
+      "matchesManualExpected": false
+    },
+    {
+      "id": "r5",
+      "verdict": "requires_condition",
+      "matchesManualExpected": true
+    }
+  ]
+}

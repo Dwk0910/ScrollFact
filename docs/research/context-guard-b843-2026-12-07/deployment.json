@@ -1,0 +1,23 @@
+{
+  "pid": 5534,
+  "ready": true,
+  "profilesUnchanged": true,
+  "configurationUnchanged": true,
+  "model": "gemini-3.5-flash-lite",
+  "provider": "Google Gemini",
+  "jarSha256": "a5c7d1ef908ae68387dec9fae708c449864b162ca0f22961bb100f1e33b31bdf",
+  "packagedExamples": 101,
+  "externalAiCalls": 0,
+  "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b840/scrollfact.jar",
+  "reviewMode": "source_review (default)",
+  "checks": {
+    "tests": 935,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 918,
+    "bootJar": true,
+    "jarSha256": "a5c7d1ef908ae68387dec9fae708c449864b162ca0f22961bb100f1e33b31bdf",
+    "externalAiCalls": 0
+  }
+}

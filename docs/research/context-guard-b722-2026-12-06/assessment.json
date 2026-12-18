@@ -1,0 +1,51 @@
+{
+  "newDocument": true,
+  "newDomain": false,
+  "priorCorpusUrlSearchMatches": 0,
+  "browser": {
+    "matched": 60,
+    "failed": 0,
+    "installedExtensionE2E": false
+  },
+  "production": {
+    "cards": 3,
+    "declaredUnreviewed": 0,
+    "qualityPass": false,
+    "observedOmissions": [
+      "section-9 to section-49 exception",
+      "section-32 jointly to section-33,34,35",
+      "section-24 explicit previous-question detail"
+    ],
+    "recoveredRelation": "section-54 to section-55",
+    "semanticIssues": [
+      "context-1 converts would be into may and omits straight qualifier; boundary overbroad no applicability claim",
+      "context-3 heading and explanation shift external redistribution to receiving program",
+      "context-2 no effect on other distribution conditions unsupported; no link back to section-9"
+    ]
+  },
+  "listCandidate": {
+    "cards": 0,
+    "unreviewedSources": 8,
+    "jointLists": [
+      "list-1",
+      "list-3"
+    ],
+    "independentList": "list-2",
+    "qualityPass": false,
+    "benefit": "Detected incomplete joint sets despite self_contained inspections",
+    "regression": "No cards and lost previous exception link",
+    "noRepairExecuted": "Research list repair not implemented; do not imply equivalent two-stage comparison"
+  },
+  "usage": {
+    "httpCalls": 2,
+    "inputTokens": 30120,
+    "answerTokens": 7648,
+    "thoughtTokens": 11798,
+    "totalTokens": 49566,
+    "elapsedMs": [
+      22738,
+      21292
+    ]
+  },
+  "conclusion": "Do not promote list candidate. Implement repair of structural list omissions while preserving prior valid output, then independent fresh-source evaluation. All-sites success unproved."
+}

@@ -1,0 +1,32 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "status": "review_completed_not_quality_pass",
+  "usage": {
+    "promptTokenCount": 23149,
+    "outputIncludingThoughts": 13410
+  },
+  "httpCalls": 2,
+  "elapsedMs": 32730,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 20471,
+      "inputTokens": 9544,
+      "outputTokens": 3746,
+      "thinkingTokens": 5252
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 11693,
+      "inputTokens": 13605,
+      "outputTokens": 1034,
+      "thinkingTokens": 3378
+    }
+  ]
+}

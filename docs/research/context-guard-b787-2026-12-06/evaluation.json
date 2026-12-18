@@ -1,0 +1,47 @@
+{
+  "qualityPass": false,
+  "protocolStatus": "completed",
+  "requiredRelationsPresent": 2,
+  "requiredRelationsTotal": 3,
+  "missed": "section-26 -> section-30",
+  "failure": "exact comparisons to nearby headings/authentication context accepted as same_scope; governing offline/internet distinction not compared",
+  "httpCalls": 2,
+  "elapsedMs": 39712,
+  "usage": {
+    "outputIncludingThoughts": 17677,
+    "promptTokenCount": 66613
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 25636,
+      "inputTokens": 31410,
+      "outputTokens": 5052,
+      "thinkingTokens": 7185
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 13455,
+      "inputTokens": 35203,
+      "outputTokens": 1617,
+      "thinkingTokens": 3823
+    }
+  ],
+  "promptChecks": [
+    {
+      "phase": "review",
+      "missing": []
+    },
+    {
+      "phase": "repair",
+      "missing": []
+    }
+  ],
+  "productionEnabled": false
+}

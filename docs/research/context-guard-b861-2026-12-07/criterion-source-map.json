@@ -1,0 +1,35 @@
+{
+  "frozenCriteriaSha256": "0f0f76cdc0ce43b6e298e60defd373db008a14e13e0d3e81db11ec4fe0262664",
+  "mappings": [
+    {
+      "id": "copy2-metadata-platform-limits",
+      "claimSourceIds": [
+        "section-43"
+      ],
+      "qualifierSourceIds": [
+        "section-4"
+      ]
+    },
+    {
+      "id": "copyfileobj-current-position",
+      "claimSourceIds": [
+        "section-7",
+        "section-10"
+      ],
+      "qualifierSourceIds": [
+        "section-7"
+      ]
+    },
+    {
+      "id": "rmtree-platform-symlink-security",
+      "claimSourceIds": [
+        "section-73"
+      ],
+      "qualifierSourceIds": [
+        "section-77",
+        "section-84",
+        "section-90"
+      ]
+    }
+  ]
+}

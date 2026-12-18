@@ -1,0 +1,48 @@
+{
+  "scope": "source-local inventory transport, not semantic completion",
+  "capturedReplay": {
+    "externalAiCalls": 0,
+    "candidates": 34,
+    "pendingSources": 0,
+    "preserved": "HTTPS and cross-origin iframe conditions share the same original quote; both reasons retained",
+    "source": "tmp/context-guard-b866/range-replay-output.json"
+  },
+  "actualCollection": {
+    "httpCalls": 1,
+    "http200": 1,
+    "elapsedMs": 3639,
+    "inputTokens": 35328,
+    "outputIncludingThoughts": 473,
+    "beforeDuplicateFixPending": [
+      "section-8"
+    ]
+  },
+  "limitations": [
+    "Exact quotes do not validate explanation or applicability.",
+    "Mechanical part boundaries may cut code at awkward positions.",
+    "Long-document review output truncation remains.",
+    "The MDN document is a development regression, not a fresh held-out success."
+  ],
+  "finalReview": {
+    "httpCalls": 2,
+    "attemptHttp": [
+      503,
+      200
+    ],
+    "elapsedMs": 39692,
+    "usage": {
+      "outputIncludingThoughts": 15983,
+      "promptTokenCount": 43017
+    },
+    "finish": {
+      "finishReason": "MAX_TOKENS",
+      "inputTokens": 43017,
+      "outputTokens": 15983
+    },
+    "publicStatus": "partial",
+    "cards": 0,
+    "qualityPassed": false,
+    "reason": "Source inventory recovered, but final review truncated at combined output/thinking limit; no final guidance. No additional retries after this finding."
+  },
+  "runtime": "B866 PID35608; source-local quote range and same-range deduplication deployed; 101 existing examples retained"
+}

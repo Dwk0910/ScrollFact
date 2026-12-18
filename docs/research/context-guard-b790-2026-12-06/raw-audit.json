@@ -1,0 +1,180 @@
+{
+  "judgments" : [ {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      } ],
+      "meaning" : "기본적으로 브라우저 확장 프로그램은 선택한 볼트 타임아웃 동작에 따라 마스터 비밀번호로 로그인하거나 잠금을 해제하도록 요구합니다.",
+      "quote" : "기본적으로 브라우저 확장 프로그램은 선택한 볼트 타임아웃 동작에 따라 마스터 비밀번호로 로그인하거나 잠금을 해제하도록 요구해요.",
+      "reason" : "원문의 'By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.' 내용과 일치합니다.",
+      "verdict" : "supported"
+    }, {
+      "evidence" : [ {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 창을 닫은 후 마스터 비밀번호 대신 PIN으로 잠금을 해제하려면 PIN 설정 시 '브라우저 재시작 시 마스터 비밀번호로 잠금' 옵션을 해제해야 합니다.",
+      "quote" : "다만 브라우저 창을 닫은 후 마스터 비밀번호 대신 PIN으로 잠금을 해제하려면, PIN을 설정할 때 '브라우저 재시작 시 마스터 비밀번호로 잠금' 옵션을 해제해야 해요.",
+      "reason" : "원문의 'To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.' 내용과 정확히 부합합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-2"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 확장 프로그램의 재시작 시 잠금 해제 인증 수단과 관련된 설명입니다.",
+      "quote" : "이 설명은 브라우저 확장 프로그램의 재시작 시 잠금 해제 인증 수단(마스터 비밀번호 또는 PIN)에만 적용되며, 다른 앱이나 타임아웃 시간 설정에는 영향을 주지 않아요.",
+      "reason" : "원문에서 브라우저 확장 프로그램의 재시작 시 동작과 PIN 옵션을 다루고 있으나, 다른 앱이나 타임아웃 시간 설정에 영향이 없다는 배타적 범위는 원문에 명시되어 있지 않은 경계 설정입니다. 그러나 카드 작성의 맥락 설명으로서 참으로 수용 가능합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-3"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기를 사용하는 경우 볼트 잠금 해제를 위해 생체 인식이나 PIN을 활성화해야 하며, 그렇지 않으면 세션 타임아웃 시 잠금 대신 항상 로그아웃됩니다.",
+      "quote" : "볼트 타임아웃 시 기본 동작은 볼트를 잠그는 것이지만, 신뢰할 수 있는 기기를 사용할 때는 생체 인식이나 PIN을 반드시 활성화해야 해요. 생체 인식이나 PIN을 활성화하지 않은 상태에서 세션 타임아웃이 발생하면 잠금 대신 항상 로그아웃 처리돼요.",
+      "reason" : "원문의 'If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.' 내용에 의해 뒷받침됩니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-5"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기를 사용할 때의 타임아웃 동작 조건에 대한 설명입니다.",
+      "quote" : "이 조건은 신뢰할 수 있는 기기를 사용할 때의 타임아웃 동작(잠금 대 로그아웃)에만 적용되며, 일반 기기나 타임아웃 시간 설정에는 영향을 주지 않아요.",
+      "reason" : "신뢰할 수 있는 기기에서의 생체 인식/PIN 필수 및 타임아웃 시 로그아웃 고정 규칙을 다루고 있으며 원문의 범위와 일치합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-6"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "기본 타임아웃 액션이 잠금이라도 신뢰할 수 있는 기기에서 생체 인증이나 PIN이 활성화되지 않았다면 세션 타임아웃 시 로그아웃 처리됩니다.",
+      "quote" : "기본 타임아웃 액션으로 잠금을 설정하더라도, 신뢰할 수 있는 기기를 사용하면서 생체 인증이나 PIN을 활성화하지 않은 경우에는 세션 타임아웃 시 잠금 대신 항상 로그아웃 처리돼요.",
+      "reason" : "원문에서 기본 동작이 Lock이더라도 신뢰할 수 있는 기기에서 생체 인식이나 PIN이 없으면 항상 로그아웃된다는 규정과 일치합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-8"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기 환경에서 생체 인증이나 PIN이 설정되지 않은 경우 타임아웃 동작이 로그아웃으로 고정되는 예외 상황을 설명합니다.",
+      "quote" : "이 조건은 신뢰할 수 있는 기기 환경에서 생체 인증이나 PIN이 설정되지 않았을 때 타임아웃 동작이 로그아웃으로 고정되는 예외를 설명해요.",
+      "reason" : "원문의 예외 규정(If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking)을 정확히 설명합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-9"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 확장 프로그램은 기본적으로 타임아웃 액션에 따라 마스터 비밀번호로 로그인/해제하도록 요구하지만, PIN 설정 시 관련 옵션을 해제하면 PIN으로 해제할 수 있습니다.",
+      "quote" : "브라우저 확장 프로그램은 기본적으로 선택한 타임아웃 액션에 따라 마스터 비밀번호로 로그인하거나 해제하도록 요구해요. 하지만 PIN을 설정할 때 '브라우저 재시작 시 마스터 비밀번호로 잠금' 옵션을 해제하면 마스터 비밀번호 대신 PIN으로 해제할 수 있어요.",
+      "reason" : "원문의 섹션 18과 19의 내용을 모두 정확하게 반영하고 있습니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-11"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 재시작 시 마스터 비밀번호 요구 기본 설정에 대한 PIN 해제 예외 옵션 설정 방법 안내입니다.",
+      "quote" : "이 설명은 브라우저 재시작 시 마스터 비밀번호 요구 기본 설정에 대해 PIN으로 해제하기 위한 예외 옵션 설정 방법을 안내해요.",
+      "reason" : "원문에서 제공하는 기본 동작과 예외 설정 옵션에 대한 설명과 일치합니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-12"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션",
+      "quote" : "브라우저 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션",
+      "reason" : "카드 내용과 원문의 주제를 정확히 요약한 제목입니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-1"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기에서의 잠금 및 로그아웃 조건",
+      "quote" : "신뢰할 수 있는 기기에서의 잠금 및 로그아웃 조건",
+      "reason" : "카드 내용의 핵심 주제인 신뢰 기기 환경에서의 잠금 및 로그아웃 조건을 잘 나타냅니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-4"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기 환경에서의 타임아웃 액션 예외",
+      "quote" : "신뢰할 수 있는 기기 환경에서의 타임아웃 액션 예외",
+      "reason" : "해당 카드의 설명을 정확히 요약하는 헤딩입니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-7"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 확장 프로그램 재시작 시 PIN 해제 예외 설정",
+      "quote" : "브라우저 확장 프로그램 재시작 시 PIN 해제 예외 설정",
+      "reason" : "브라우저 확장 프로그램의 예외 설정 내용을 명확히 제목으로 표현했습니다.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-10"
+  } ]
+}

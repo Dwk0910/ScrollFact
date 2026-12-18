@@ -1,0 +1,186 @@
+{
+  "judgments" : [ {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션에 관한 내용",
+      "quote" : "브라우저 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션",
+      "reason" : "원문에서 브라우저 확장 프로그램 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션을 다루고 있어 뒷받침돼요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-1"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      } ],
+      "meaning" : "브라우저 확장 프로그램은 기본적으로 선택한 볼트 타임아웃 동작에 따라 마스터 비밀번호로 로그인하거나 해제를 요구해요.",
+      "quote" : "기본적으로 브라우저 확장 프로그램은 선택한 볼트 타임아웃 동작에 따라 마스터 비밀번호로 로그인하거나 잠금을 해제하도록 요구해요.",
+      "reason" : "원문 내용과 일치해요.",
+      "verdict" : "supported"
+    }, {
+      "evidence" : [ {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 창을 닫은 후 마스터 비밀번호 대신 PIN으로 해제하려면 PIN 설정 시 해당 옵션을 해제해야 해요.",
+      "quote" : " 다만 브라우저 창을 닫은 후 마스터 비밀번호 대신 PIN으로 잠금을 해제하려면, PIN을 설정할 때 '브라우저 재시작 시 마스터 비밀번호로 잠금' 옵션을 해제해야 해요.",
+      "reason" : "원문 내용과 일치해요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-2"
+  }, {
+    "claims" : [ {
+      "evidence" : [ ],
+      "meaning" : "이 설명은 특정 인증 수단에만 적용되고 다른 앱이나 타임아웃 시간 설정에는 영향을 주지 않는다는 내용이에요.",
+      "quote" : "이 설명은 브라우저 확장 프로그램의 재시작 시 잠금 해제 인증 수단(마스터 비밀번호 또는 PIN)에만 적용되며, 다른 앱이나 타임아웃 시간 설정에는 영향을 주지 않아요.",
+      "reason" : "원문은 해당 설정의 대상과 옵션을 설명하지만, 다른 앱이나 타임아웃 시간 설정에 영향을 주지 않는다는 배타적 보장은 명시하지 않아요.",
+      "verdict" : "absent"
+    } ],
+    "fieldId" : "field-3"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기에서의 잠금 및 로그아웃 조건에 관한 내용",
+      "quote" : "신뢰할 수 있는 기기에서의 잠금 및 로그아웃 조건",
+      "reason" : "신뢰할 수 있는 기기에서의 잠금과 로그아웃 조건을 다루고 있어요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-4"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "볼트 타임아웃 시 기본 동작은 잠금이지만 신뢰할 수 있는 기기 사용 시 생체 인식이나 PIN을 반드시 활성화해야 해요.",
+      "quote" : "볼트 타임아웃 시 기본 동작은 볼트를 잠그는 것이지만, 신뢰할 수 있는 기기를 사용할 때는 생체 인식이나 PIN을 반드시 활성화해야 해요.",
+      "reason" : "기본 잠금 동작과 신뢰 기기에서의 생체 인식 또는 PIN 활성화 의무가 원문에 명시되어 있어요.",
+      "verdict" : "supported"
+    }, {
+      "evidence" : [ {
+        "quote" : "If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "생체 인식이나 PIN 미활성화 시 세션 타임아웃 시 잠금 대신 로그아웃 처리돼요.",
+      "quote" : " 생체 인식이나 PIN을 활성화하지 않은 상태에서 세션 타임아웃이 발생하면 잠금 대신 항상 로그아웃 처리돼요.",
+      "reason" : "원문 내용과 일치해요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-5"
+  }, {
+    "claims" : [ {
+      "evidence" : [ ],
+      "meaning" : "이 조건이 신뢰 기기의 타임아웃 동작에만 적용되고 일반 기기나 타임아웃 시간 설정에 영향이 없다는 내용이에요.",
+      "quote" : "이 조건은 신뢰할 수 있는 기기를 사용할 때의 타임아웃 동작(잠금 대 로그아웃)에만 적용되며, 일반 기기나 타임아웃 시간 설정에는 영향을 주지 않아요.",
+      "reason" : "원문은 신뢰할 수 있는 기기에서의 조건과 로그아웃 동작을 설명하지만 일반 기기나 시간 설정에 영향을 주지 않는다는 배타적 범위는 명시하지 않아요.",
+      "verdict" : "absent"
+    } ],
+    "fieldId" : "field-6"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰할 수 있는 기기 환경에서의 타임아웃 액션 예외에 관한 내용",
+      "quote" : "신뢰할 수 있는 기기 환경에서의 타임아웃 액션 예외",
+      "reason" : "신뢰 기기 환경에서 생체 인증이나 PIN 미설정 시 로그아웃으로 전환되는 예외를 다루고 있어요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-7"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "Lock (default)",
+        "sourceId" : "section-25"
+      }, {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "기본 타임아웃 액션이 잠금이더라도 신뢰 기기에서 생체 인증이나 PIN 미활성화 시 세션 타임아웃 시 항상 로그아웃돼요.",
+      "quote" : "기본 타임아웃 액션으로 잠금을 설정하더라도, 신뢰할 수 있는 기기를 사용하면서 생체 인증이나 PIN을 활성화하지 않은 경우에는 세션 타임아웃 시 잠금 대신 항상 로그아웃 처리돼요.",
+      "reason" : "원문 내용과 정확히 일치해요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-8"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "If you use trusted devices, you must enable biometrics or a PIN to unlock your vault. If biometrics or a PIN is not enabled, a session timeout will always log out instead of locking.",
+        "sourceId" : "section-29"
+      } ],
+      "meaning" : "신뢰 기기 환경에서 생체 인증이나 PIN 미설정 시 타임아웃 동작이 로그아웃으로 고정되는 예외를 설명한다는 내용이에요.",
+      "quote" : "이 조건은 신뢰할 수 있는 기기 환경에서 생체 인증이나 PIN이 설정되지 않았을 때 타임아웃 동작이 로그아웃으로 고정되는 예외를 설명해요.",
+      "reason" : "원문의 예외 규정을 올바르게 설명하고 있어요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-9"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "브라우저 확장 프로그램 재시작 시 PIN 해제 예외 설정에 관한 내용",
+      "quote" : "브라우저 확장 프로그램 재시작 시 PIN 해제 예외 설정",
+      "reason" : "확장 프로그램 재시작 시 PIN 해제 설정 방법을 다루고 있어요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-10"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      } ],
+      "meaning" : "브라우저 확장 프로그램은 기본적으로 타임아웃 액션에 따라 마스터 비밀번호로 로그인하거나 해제를 요구해요.",
+      "quote" : "브라우저 확장 프로그램은 기본적으로 선택한 타임아웃 액션에 따라 마스터 비밀번호로 로그인하거나 해제하도록 요구해요.",
+      "reason" : "원문 내용과 일치해요.",
+      "verdict" : "supported"
+    }, {
+      "evidence" : [ {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "PIN 설정 시 해당 옵션을 해제하면 마스터 비밀번호 대신 PIN으로 해제할 수 있어요.",
+      "quote" : " 하지만 PIN을 설정할 때 '브라우저 재시작 시 마스터 비밀번호로 잠금' 옵션을 해제하면 마스터 비밀번호 대신 PIN으로 해제할 수 있어요.",
+      "reason" : "원문 내용과 일치해요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-11"
+  }, {
+    "claims" : [ {
+      "evidence" : [ {
+        "quote" : "By default, your browser extension will require you to login or unlock with your master password based on your selected vault timeout action.",
+        "sourceId" : "section-18"
+      }, {
+        "quote" : "To instead unlock with a PIN after closing your browser window, uncheck Lock with master password on browser restart option when setting up the PIN.",
+        "sourceId" : "section-19"
+      } ],
+      "meaning" : "이 설명이 마스터 비밀번호 요구 기본 설정에 대한 PIN 해제 예외 옵션 설정 방법을 안내한다는 내용이에요.",
+      "quote" : "이 설명은 브라우저 재시작 시 마스터 비밀번호 요구 기본 설정에 대해 PIN으로 해제하기 위한 예외 옵션 설정 방법을 안내해요.",
+      "reason" : "원문의 내용을 정확히 요약하고 있어요.",
+      "verdict" : "supported"
+    } ],
+    "fieldId" : "field-12"
+  } ]
+}

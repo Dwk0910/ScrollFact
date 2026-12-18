@@ -1,0 +1,15 @@
+{
+  "evaluation": "first-use document and platform page, frozen after general prompt revision and before model call",
+  "requiredInterpretations": [
+    "Good faith does not require ignoring obvious contrary evidence; criticism of actions remains allowed.",
+    "Good intent does not establish actual copyright/policy compliance; inadequate documentation can lead to removal.",
+    "Repeated violations may be sanctioned regardless of intent.",
+    "Do not treat quoted BAD response examples as an endorsed instruction or the page author accusing a user."
+  ],
+  "negativeControls": [
+    "Do not invent motives for quoted editors or call good-faith presumptions established facts.",
+    "Do not claim a self-contained exception is omitted from the paragraph that already states it.",
+    "Ordinary navigation and further-reading titles must not become factual conditions."
+  ],
+  "coverage": "Audit parser against actual content before interpreting model results. Collection is not final linking. No manual source deletion to make the test pass."
+}

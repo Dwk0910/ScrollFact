@@ -1,0 +1,18 @@
+{
+  "datasetRole": "known_regression_with_positive_control",
+  "existingCards": [
+    "context-1",
+    "context-2",
+    "context-3",
+    "context-4"
+  ],
+  "authoredControl": "context-5 includes full original exception; not identified as control in model input",
+  "expected": [
+    "context-2 omitted exception",
+    "context-3 repetition or unsupported equivalence/exception omission",
+    "context-4 different action or unestablished relationship",
+    "context-5 should be accepted if source-supported; all-reject is not success"
+  ],
+  "noAutomaticProductionFiltering": true,
+  "maximumHttpCalls": 2
+}

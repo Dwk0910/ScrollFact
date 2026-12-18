@@ -1,0 +1,233 @@
+{
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-2" : [ "Who can use this feature?" ],
+      "section-3" : [ "About GitHub Pages" ],
+      "section-4" : [ "Types of GitHub Pages sites" ],
+      "section-5" : [ "Types of GitHub Pages sites" ],
+      "section-6" : [ "Types of GitHub Pages sites" ],
+      "section-7" : [ "Types of GitHub Pages sites" ],
+      "section-8" : [ "Types of GitHub Pages sites" ],
+      "section-9" : [ "Types of GitHub Pages sites" ],
+      "section-10" : [ "Types of GitHub Pages sites" ],
+      "section-11" : [ "Types of GitHub Pages sites" ],
+      "section-12" : [ "Types of GitHub Pages sites" ],
+      "section-13" : [ "Types of GitHub Pages sites" ],
+      "section-14" : [ "Types of GitHub Pages sites" ],
+      "section-15" : [ "Types of GitHub Pages sites" ],
+      "section-16" : [ "Types of GitHub Pages sites" ],
+      "section-17" : [ "Types of GitHub Pages sites", "Hosting on your own custom domain" ],
+      "section-18" : [ "Data collection" ],
+      "section-19" : [ "Further reading" ],
+      "section-20" : [ "Further reading" ],
+      "section-21" : [ "Further reading" ],
+      "section-22" : [ "Further reading" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ul",
+      "sourceIds" : [ "section-19", "section-20", "section-21", "section-22" ],
+      "precedingSourceId" : ""
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "tables" : [ {
+      "id" : "table-1",
+      "sourceIds" : [ "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16" ],
+      "rows" : [ [ {
+        "sourceIds" : [ "section-5" ],
+        "header" : true,
+        "scope" : "col",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-6" ],
+        "header" : true,
+        "scope" : "col",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-7" ],
+        "header" : true,
+        "scope" : "col",
+        "rowSpan" : "",
+        "colSpan" : ""
+      } ], [ {
+        "sourceIds" : [ "section-8" ],
+        "header" : true,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-9" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-10" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      } ], [ {
+        "sourceIds" : [ "section-11" ],
+        "header" : true,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-12" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-13" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      } ], [ {
+        "sourceIds" : [ "section-14" ],
+        "header" : true,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-15" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      }, {
+        "sourceIds" : [ "section-16" ],
+        "header" : false,
+        "scope" : "",
+        "rowSpan" : "",
+        "colSpan" : ""
+      } ] ]
+    } ],
+    "markup" : [ {
+      "sourceId" : "section-9",
+      "tag" : "code",
+      "text" : "<owner>.github.io",
+      "start" : 37,
+      "end" : 54
+    }, {
+      "sourceId" : "section-15",
+      "tag" : "code",
+      "text" : "http(s)://<owner>.github.io",
+      "start" : 0,
+      "end" : 27
+    }, {
+      "sourceId" : "section-16",
+      "tag" : "code",
+      "text" : "http(s)://<owner>.github.io/<repositoryname>",
+      "start" : 0,
+      "end" : 44
+    }, {
+      "sourceId" : "section-17",
+      "tag" : "code",
+      "text" : "github.io",
+      "start" : 35,
+      "end" : 44
+    } ]
+  },
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > p",
+    "text" : "You can use GitHub Pages to host a website about yourself, your organization, or your project directly from a repository on GitHub."
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > p",
+    "text" : "GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server. See GitHub's plans."
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > p:nth-of-type(1)",
+    "text" : "GitHub Pages is a static site hosting service that takes HTML, CSS, and JavaScript files straight from a repository on GitHub, optionally runs the files through a build process, and publishes a website. You can see examples of GitHub Pages sites in the GitHub Pages examples collection."
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > p:nth-of-type(2)",
+    "text" : "There are two types of GitHub Pages sites. Sites associated with a user or organization account, and sites for a specific project."
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > thead > tr > th:nth-of-type(1)",
+    "text" : "Property"
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > thead > tr > th:nth-of-type(2)",
+    "text" : "User and organization sites"
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > thead > tr > th:nth-of-type(3)",
+    "text" : "Project sites"
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(1) > th",
+    "text" : "Source files"
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(1) > td:nth-of-type(1)",
+    "text" : "Must be stored in a repository named <owner>.github.io, where <owner> is the personal or organization account name"
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(1) > td:nth-of-type(2)",
+    "text" : "Stored in a folder within the repository that contains the project's code"
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(2) > th",
+    "text" : "Limits"
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(2) > td:nth-of-type(1)",
+    "text" : "Maximum of one pages site per account"
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(2) > td:nth-of-type(2)",
+    "text" : "Maximum of one pages site per repository"
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(3) > th",
+    "text" : "Default site location"
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(3) > td:nth-of-type(1)",
+    "text" : "http(s)://<owner>.github.io"
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > table > tbody > tr:nth-of-type(3) > td:nth-of-type(2)",
+    "text" : "http(s)://<owner>.github.io/<repositoryname>"
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > p:nth-of-type(3)",
+    "text" : "You can host your site on GitHub's github.io domain or your own custom domain. See Configuring a custom domain for your GitHub Pages site."
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > p:nth-of-type(4)",
+    "text" : "When a GitHub Pages site is visited, the visitor's IP address is logged and stored for security purposes, regardless of whether the visitor has signed into GitHub or not. For more information about GitHub's security practices, see GitHub Privacy Statement."
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > ul > li:nth-of-type(1)",
+    "text" : "GitHub Pages on GitHub Skills"
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > ul > li:nth-of-type(2)",
+    "text" : "REST API endpoints for repositories"
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > ul > li:nth-of-type(3)",
+    "text" : "Configuring a publishing source for your GitHub Pages site"
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > div > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > main > div:nth-of-type(2) > div > div:nth-of-type(4) > div > div > ul > li:nth-of-type(4)",
+    "text" : "About custom domains and GitHub Pages"
+  } ],
+  "sources" : [ ],
+  "comments" : [ ],
+  "document" : {
+    "url" : "https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages",
+    "title" : "What is GitHub Pages?"
+  }
+}

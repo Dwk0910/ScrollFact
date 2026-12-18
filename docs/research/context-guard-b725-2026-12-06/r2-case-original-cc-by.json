@@ -1,0 +1,232 @@
+{
+  "sources" : [ ],
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div:nth-of-type(1) > article::sf-paragraph(1)",
+    "text" : "https://creativecommons.org/licenses/by/4.0/"
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > div > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "See the legal code"
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(1)",
+    "text" : "Share — copy and redistribute the material in any medium or format for any purpose, even commercially."
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(2)",
+    "text" : "Adapt — remix, transform, and build upon the material for any purpose, even commercially."
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(1) > li:nth-of-type(3)",
+    "text" : "The licensor cannot revoke these freedoms as long as you follow the license terms."
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(1)",
+    "text" : "Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use."
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > ol:nth-of-type(2) > li:nth-of-type(2)",
+    "text" : "No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits."
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > p:nth-of-type(1)",
+    "text" : "You do not have to comply with the license for elements of the material in the public domain or where your use is permitted by an applicable exception or limitation."
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > main > div > div:nth-of-type(2) > p:nth-of-type(2)",
+    "text" : "No warranties are given. The license may not give you all of the permissions necessary for your intended use. For example, other rights such as publicity, privacy, or moral rights may limit how you use the material."
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > main > div > div:nth-of-type(3) > p:nth-of-type(1)",
+    "text" : "This deed highlights only some of the key features and terms of the actual license. It is not a license and has no legal value. You should carefully review all of the terms and conditions of the actual license before using the licensed material."
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > main > div > div:nth-of-type(3) > p:nth-of-type(2)",
+    "text" : "Creative Commons is not a law firm and does not provide legal services. Distributing, displaying, or linking to this deed or the license that it summarizes does not create a lawyer-client or any other relationship."
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > p",
+    "text" : "Creative Commons is the nonprofit behind the open licenses and other legal tools that allow creators to share their work. Our legal tools are free to use."
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(1)",
+    "text" : "Learn more about our work"
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(2)",
+    "text" : "Learn more about CC Licensing"
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(3)",
+    "text" : "Support our work"
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(4)",
+    "text" : "Use the license for your own material."
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(5)",
+    "text" : "Licenses List"
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > main > div > div:nth-of-type(4) > ul > li:nth-of-type(6)",
+    "text" : "Public Domain List"
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(1) > article::sf-paragraph(0)",
+    "text" : "return to reference appropriate credit — If supplied, you must provide the name of the creator and attribution parties, a copyright notice, a license notice, a disclaimer notice, and a link to the material. CC licenses prior to Version 4.0 also require you to provide the title of the material if supplied, and may have other slight differences."
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(1) > article > ul > li",
+    "text" : "More info"
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article::sf-paragraph(0)",
+    "text" : "return to reference indicate if changes were made — In 4.0, you must indicate if you modified the material and retain an indication of previous modifications. In 3.0 and earlier license versions, the indication of changes is only required if you create a derivative."
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article > ul > li:nth-of-type(1)",
+    "text" : "Marking guide"
+  }, {
+    "id" : "section-23",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(2) > article > ul > li:nth-of-type(2)",
+    "text" : "More info"
+  }, {
+    "id" : "section-24",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(3) > article::sf-paragraph(0)",
+    "text" : "return to reference technological measures — The license prohibits application of effective technological measures, defined with reference to Article 11 of the WIPO Copyright Treaty."
+  }, {
+    "id" : "section-25",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(3) > article > ul > li",
+    "text" : "More info"
+  }, {
+    "id" : "section-26",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(4) > article::sf-paragraph(0)",
+    "text" : "return to reference exception or limitation — The rights of users under exceptions and limitations, such as fair use and fair dealing, are not affected by the CC licenses."
+  }, {
+    "id" : "section-27",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(4) > article > ul > li",
+    "text" : "More info"
+  }, {
+    "id" : "section-28",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(5) > article::sf-paragraph(0)",
+    "text" : "return to reference publicity, privacy, or moral rights — You may need to get additional permissions before using the material as you intend."
+  }, {
+    "id" : "section-29",
+    "selector" : "html > body > main > div > footer > article > ul > li:nth-of-type(5) > article > ul > li",
+    "text" : "More info"
+  } ],
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-1" : [ "Canonical URL" ],
+      "section-3" : [ "You are free to:" ],
+      "section-4" : [ "You are free to:" ],
+      "section-5" : [ "You are free to:" ],
+      "section-6" : [ "Under the following terms:" ],
+      "section-7" : [ "Under the following terms:" ],
+      "section-8" : [ "Notices:" ],
+      "section-9" : [ "Notices:" ],
+      "section-10" : [ "Notice" ],
+      "section-11" : [ "Notice" ],
+      "section-12" : [ "Notice" ],
+      "section-13" : [ "Notice" ],
+      "section-14" : [ "Notice" ],
+      "section-15" : [ "Notice" ],
+      "section-16" : [ "Notice" ],
+      "section-17" : [ "Notice" ],
+      "section-18" : [ "Notice" ],
+      "section-19" : [ "Notice" ],
+      "section-20" : [ "Notice" ],
+      "section-21" : [ "Notice" ],
+      "section-22" : [ "Notice" ],
+      "section-23" : [ "Notice" ],
+      "section-24" : [ "Notice" ],
+      "section-25" : [ "Notice" ],
+      "section-26" : [ "Notice" ],
+      "section-27" : [ "Notice" ],
+      "section-28" : [ "Notice" ],
+      "section-29" : [ "Notice" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ol",
+      "sourceIds" : [ "section-3", "section-4", "section-5" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-2",
+      "kind" : "ol",
+      "sourceIds" : [ "section-6", "section-7" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-3",
+      "kind" : "ul",
+      "sourceIds" : [ "section-13", "section-14", "section-15", "section-16", "section-17", "section-18" ],
+      "precedingSourceId" : "section-12"
+    }, {
+      "id" : "list-4",
+      "kind" : "ul",
+      "sourceIds" : [ "section-19", "section-21", "section-24", "section-26", "section-28" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-5",
+      "kind" : "ul",
+      "sourceIds" : [ "section-20" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-4"
+    }, {
+      "id" : "list-6",
+      "kind" : "ul",
+      "sourceIds" : [ "section-22", "section-23" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-4"
+    }, {
+      "id" : "list-7",
+      "kind" : "ul",
+      "sourceIds" : [ "section-25" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-4"
+    }, {
+      "id" : "list-8",
+      "kind" : "ul",
+      "sourceIds" : [ "section-27" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-4"
+    }, {
+      "id" : "list-9",
+      "kind" : "ul",
+      "sourceIds" : [ "section-29" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-4"
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "references" : [ {
+      "sourceId" : "section-6",
+      "targetSourceIds" : [ "section-19", "section-20" ],
+      "label" : "appropriate credit"
+    }, {
+      "sourceId" : "section-6",
+      "targetSourceIds" : [ "section-21", "section-22", "section-23" ],
+      "label" : "indicate if changes were made"
+    }, {
+      "sourceId" : "section-7",
+      "targetSourceIds" : [ "section-24", "section-25" ],
+      "label" : "technological measures"
+    }, {
+      "sourceId" : "section-8",
+      "targetSourceIds" : [ "section-26", "section-27" ],
+      "label" : "exception or limitation"
+    }, {
+      "sourceId" : "section-9",
+      "targetSourceIds" : [ "section-28", "section-29" ],
+      "label" : "publicity, privacy, or moral rights"
+    } ]
+  },
+  "document" : {
+    "url" : "https://creativecommons.org/licenses/by/4.0/",
+    "title" : "Attribution 4.0 International — Creative Commons"
+  },
+  "comments" : [ ]
+}

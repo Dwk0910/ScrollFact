@@ -33,6 +33,7 @@ export default defineConfig(({ command, mode }) => ({
         coaching: 'coaching.html',
         festival: 'festival.html',
         reader: 'reader.html',
+        pico: 'pico.html',
         firstEdition: 'first-edition.html',
         deductions: 'deductions.html',
         deductionSite: 'deduction-site.html',

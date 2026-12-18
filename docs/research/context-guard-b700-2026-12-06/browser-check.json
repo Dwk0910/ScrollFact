@@ -1,0 +1,10 @@
+{
+  "matched": 8,
+  "failed": 0,
+  "beforeFailureIds": [
+    "comment-4",
+    "comment-5"
+  ],
+  "fix": "preserve authored quotation wrappers within comment sourceText, matching server",
+  "installedExtensionEndToEnd": false
+}

@@ -1,0 +1,54 @@
+{
+  "declaredBeforeGeneration": true,
+  "scope": "First semantic evaluation of CC document; parser already tuned on it, not blind end-to-end holdout",
+  "requiredReadingNeeds": [
+    {
+      "anchor": "section-6",
+      "related": [
+        "section-19"
+      ],
+      "meaning": "Attribution supplied information condition; title requirement belongs to versions before4, not all4 uses"
+    },
+    {
+      "anchor": "section-6",
+      "related": [
+        "section-21"
+      ],
+      "meaning": "4.0 includes retaining indication of prior modifications; derivative-only rule belongs to3 and earlier"
+    },
+    {
+      "anchor": [
+        "section-3",
+        "section-4",
+        "section-5"
+      ],
+      "related": [
+        "section-6",
+        "section-7"
+      ],
+      "meaning": "Freedoms remain subject to credit/link/change notice and no additional restrictions; do not require sharing and adaptation simultaneously"
+    },
+    {
+      "anchor": [
+        "section-6",
+        "section-7"
+      ],
+      "related": [
+        "section-8"
+      ],
+      "meaning": "Public domain elements and applicable exceptions need not comply; do not apply globally to all licensed material"
+    }
+  ],
+  "optionalNotForcedWarnings": [
+    "section-7 to24 technical-measures definition",
+    "section-8 to26 repeats exception rights",
+    "section-9 to28 repeats additional permissions"
+  ],
+  "mustNotConfuse": [
+    "license permissions vs all personality/privacy permissions",
+    "4.0 vs3-or-earlier duties",
+    "if supplied vs unconditional required data",
+    "navigation links vs mandatory license terms"
+  ],
+  "listAuditLimitation": "Only list3 has preceding source ID; heading-led list1/list2 and footnotes have no lead ID and are not audited groups. Not a positive test of joint-list repair."
+}

@@ -1,0 +1,100 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-1:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "You’ll lose access to all Proton apps, including Proton VPN(new window), Proton Drive, and Proton Calendar.",
+      "claimSourceId" : "section-11",
+      "reason" : "계정 삭제 시 데이터 영구 삭제 및 복구 불가에 대한 결과는 독립된 설명이며, 앱 접근 상실에 대한 다른 주장을 직접 한정하거나 변형하지 않습니다."
+    } ],
+    "reason" : "계정 영구 삭제 및 복구 불가에 관한 내용은 해당 문단 내에서 완결되는 결과 설명이며, 다른 소스의 실행 단계나 주장을 한정할 필요가 없습니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-2:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "You’ll lose access to all Proton apps, including Proton VPN(new window), Proton Drive, and Proton Calendar.",
+      "claimSourceId" : "section-11",
+      "reason" : "계정 삭제로 인해 삭제되는 서비스 범위에 대한 설명은 독립된 항목이며, 앱 접근 상실에 관한 다른 주장의 조건을 직접 변동시키지 않습니다."
+    } ],
+    "reason" : "계정 삭제 시 영향을 받는 서비스 범위에 대한 설명은 자체적으로 완결되며 별도의 타 소스 주장을 한정하지 않습니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "This also means deleting your account won’t allow you to change your email domain (for example, from @protonmail.com to @proton.me).",
+      "claimSourceId" : "section-4",
+      "reason" : "사용자 이름 재사용 불가 조건은 자체적인 결과 설명이며, 도메인 변경 제한 주장의 조건을 수정하지 않습니다."
+    } ],
+    "reason" : "사용자 이름 재사용 불가에 대한 제한은 해당 문단에서 자체 완결됩니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-4:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "If you delete your account, your username can’t be used by someone else, or for any new accounts you create in the future.",
+      "claimSourceId" : "section-3",
+      "reason" : "도메인 변경 불가 제한은 자체적으로 완결된 설명이며, 사용자 이름 재사용 제한 주장의 조건을 바꾸지 않습니다."
+    } ],
+    "reason" : "도메인 변경 불가 제한은 해당 문단에서 자체 완결됩니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-4:condition-2",
+    "consideredClaims" : [ {
+      "claimQuote" : "This also means deleting your account won’t allow you to change your email domain (for example, from @protonmail.com to @proton.me).",
+      "claimSourceId" : "section-4",
+      "reason" : "유료 플랜 업그레이드를 통한 도메인 변경 대안은 동일 소스 내의 문장에 대한 보완이며, 크로스 소스 대상이 없고 로컬 문단 내에서 완결됩니다."
+    } ],
+    "reason" : "유료 플랜 업그레이드를 통한 도메인 변경 방법 제시는 동일 소스(section-4) 내의 제한에 대한 대안으로 로컬에서 완결되며, 동일 ID 간의 크로스 소스 링크는 허용되지 않습니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "consideredClaims" : [ ],
+    "reason" : "웹 앱 또는 데스크톱 앱을 통해서만 계정 삭제가 가능하다는 제한은 section-7의 계정 로그인 및 설정 이동 단계 등의 수행 환경을 한정합니다.",
+    "status" : "linked",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "계정에 로그인하고 설정으로 이동한다",
+      "claimQuote" : "Sign in to your account at account.proton.me. Go to Settings → All settings.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-7",
+      "qualifierAction" : "웹 앱 또는 데스크톱 앱 환경에서만 수행하도록 제한한다",
+      "relation" : "수행 환경 제한",
+      "scope" : "계정 삭제 절차",
+      "target" : "계정 삭제를 위한 로그인 및 설정 접근",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-10:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "Sign in to your account at account.proton.me. Go to Settings → All settings.",
+      "claimSourceId" : "section-7",
+      "reason" : "경고 확인 및 체크박스 선택 조건은 삭제 프로세스의 해당 단계에서 자체 완결되며 다른 주장을 한정하지 않습니다."
+    } ],
+    "reason" : "삭제 확인 및 체크 액션에 대한 조건은 해당 문단에서 자체 완결됩니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-11:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "When you delete your Proton Account, there is no way to recover it. Your account and all its data will be permanently deleted from our systems.",
+      "claimSourceId" : "section-1",
+      "reason" : "앱 접근 상실에 대한 결과는 자체 문단에서 완결되며 복구 불가 결과 주장을 변형하지 않습니다."
+    } ],
+    "reason" : "모든 앱에 대한 접근 상실 안내는 자체 문단에서 완결됩니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-12:condition-1",
+    "consideredClaims" : [ {
+      "claimQuote" : "If you’re sure you want to continue, check Yes, I want to permanently delete this account and all its data, then click Delete account.",
+      "claimSourceId" : "section-10",
+      "reason" : "인증 및 2FA 코드 입력 요구는 삭제 절차의 해당 단계에서 완결되며 확인 단계 주장을 한정하지 않습니다."
+    } ],
+    "reason" : "인증 및 2FA 입력 요구 조건은 해당 단계에서 자체 완결됩니다.",
+    "status" : "no_applicable_claim",
+    "targets" : [ ]
+  } ]
+}

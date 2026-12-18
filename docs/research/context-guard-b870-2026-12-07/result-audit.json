@@ -1,0 +1,73 @@
+{
+  "qualificationGuide": {
+    "v1": {
+      "candidates": 65,
+      "missingFrozenPositiveSourceNumbers": [
+        9,
+        64,
+        84,
+        88,
+        97,
+        113
+      ],
+      "promoted": false
+    },
+    "v2": {
+      "candidates": 80,
+      "frozenPositiveSourcesCollected": 37,
+      "frozenPositiveSourcesTotal": 37,
+      "unwantedFrozenSourcesRemaining": [
+        8
+      ],
+      "unreviewedCollectionSourceIds": [],
+      "limitations": [
+        "section77 reason still implies TL3 eligibility is necessary; collection reasons are not passed as source facts to relationship review.",
+        "Candidate count decrease does not prove relationship quality or general recall."
+      ]
+    },
+    "unchanged": [
+      "Full original, original source IDs and all103 failure lessons",
+      "Exact range quotation restoration and uncertainty retention",
+      "No manual deletion of input passages",
+      "No HTTP503 retry removal"
+    ]
+  },
+  "freshDocument": {
+    "url": "https://en.wikipedia.org/wiki/Wikipedia:Assume_good_faith",
+    "firstUseEvidence": "No URL matches in docs/research and tmp before fetching; expectations fixed before model call. One new document is not a general performance estimate.",
+    "bodySources": 83,
+    "titleIncluded": true,
+    "staticTextAudit": {
+      "initialMismatches": 7,
+      "explanation": "All seven selected nodes contain a duplicate shortcut label in display:none descendants; actual visible text equals extracted text. Not evidence of wrong node identity.",
+      "syntheticSelectorsNotAudited": 5,
+      "mainParagraphsMissing": 0,
+      "notVerified": [
+        "dynamic browser DOM",
+        "image pixels",
+        "live highlight coordinates"
+      ]
+    },
+    "collectedConditions": 18,
+    "sourceInspections": 84,
+    "sourceUnreviewed": [],
+    "unresolvedConditions": 14,
+    "publishedCards": 0,
+    "status": "partial",
+    "semanticOutcome": "Failed useful cross-paragraph relation discovery. No false completion claim. Definitions in source25/30 not fully collected; obvious contrary-evidence qualifier source15 not linked to source9; raw negative comparisons include shortened or invented ellipsis quotations which remain unresolved."
+  },
+  "fetchFailure": {
+    "mozilla": "Downloaded page was a 209-character load-error shell, not the article. No AI request sent with that shell; successful extraction of one block was not counted as article coverage."
+  },
+  "acceptedLimits": [
+    "Model semantic omission, overcollection and nonexclusive-scope inference remain; no automatic credibility verdict.",
+    "Program local4-call/90s policy also limits long documents and is not an AI semantic failure; not changed in this work.",
+    "External factual verification not implemented by source-only Context Guard."
+  ],
+  "fullQualityPassed": false,
+  "repeatResearchStoppedByUserDeadline": true,
+  "finalDisposition": "사용자가 AI 출력의 남은 한계를 수용하고 17시간30분 전 마감 요청. 구현·검사·서버 반영·기록을 마무리하며 자동 반복 연구 종료; 모든 글의 의미 품질 완료를 주장하지 않음.",
+  "runtimeDeployment": "deployment.json",
+  "checks": "checks.json",
+  "metricCorrection": "중간 안내에서38곳이라고 잘못 말했으나 동결 목록을 재집계한 실제 수는37곳. 모두 해당 source의 후보가 존재함."
+}

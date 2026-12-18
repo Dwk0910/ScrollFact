@@ -1,0 +1,49 @@
+{
+  "case": "Proton delete-account B801 reused regression, not unseen",
+  "httpCalls": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 4128,
+      "inputTokens": 26879,
+      "outputTokens": 1073,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 9569,
+      "inputTokens": 29871,
+      "outputTokens": 810,
+      "thinkingTokens": 3106
+    }
+  ],
+  "elapsedMs": 14376,
+  "reportedUsage": {
+    "outputIncludingThoughts": 4989,
+    "promptTokenCount": 56750
+  },
+  "missingThinkingTokensIsNotZero": true,
+  "inventoryCandidates": 7,
+  "allCandidatesActuallySent": true,
+  "generatedReasonsSent": false,
+  "requiredLinksRecovered": 0,
+  "requiredLinksTotal": 2,
+  "cards": 0,
+  "status": "partial",
+  "pendingCandidates": [
+    "section-1:condition-1",
+    "section-2:condition-1",
+    "section-3:condition-1",
+    "section-4:condition-1",
+    "section-6:condition-1",
+    "section-10:condition-1",
+    "section-12:condition-1"
+  ],
+  "deployed": false
+}

@@ -22,24 +22,132 @@ public class AnalysisService {
     private final ObjectMapper mapper;
     private final ThreadPoolExecutor workers = new ThreadPoolExecutor(2, 2, 0, TimeUnit.SECONDS, new ArrayBlockingQueue<>(8));
     private final ExecutorService sources = Executors.newFixedThreadPool(4);
-    record Preview(List<ReadingNarrative.Unit> readingUnits) {}
-    record Draft(long revision,String text) {}
-    record StreamFrame(JobView job, Preview preview, Draft draft) {
-        StreamFrame(JobView job,Preview preview){this(job,preview,null);}
+    record Preview(List<ReadingNarrative.Unit> readingUnits,long revision,DocumentInfo document,
+                   List<Passage> passages,
+                   @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.ALWAYS) ContextGuard.Report contextGuard, String overview) {
+        Preview(List<ReadingNarrative.Unit> units,long revision,DocumentInfo document,List<Passage> passages,ContextGuard.Report guard){this(units,revision,document,passages,guard,"");}
+        Preview(List<ReadingNarrative.Unit> units){this(units,1,null,List.of(),null);}
     }
+    record Draft(long revision,String text) {}
+    record ContextDraft(long revision,String stage,String text) {}
+    record StreamFrame(JobView job, Preview preview, Draft draft,
+                       @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.ALWAYS) ContextDraft contextDraft) {
+        StreamFrame(JobView job,Preview preview){this(job,preview,null,null);}
+        StreamFrame(JobView job,Preview preview,Draft draft){this(job,preview,draft,null);}
+    }
+    private final Set<String> originalJobs=ConcurrentHashMap.newKeySet();
     private final ConcurrentMap<String,Draft> drafts=new ConcurrentHashMap<>();
-    private synchronized void draft(String id,String text) {
-        if(Thread.currentThread().isInterrupted() || terminal(find(id)))throw new CancellationException();
+    private final ConcurrentMap<String,ContextDraft> contextDrafts=new ConcurrentHashMap<>();
+    private final ConcurrentMap<String,Long> contextDraftRevisions=new ConcurrentHashMap<>();
+    private synchronized void contextDraft(String id,String snapshotId,DocumentInfo document,List<Passage> body,String stage,String text) {
+        var preview=previousPreview(id,snapshotId,document,body);
+        if(stage==null){contextDrafts.remove(id);return;}
+        if(!Set.of("context-inventory","context-graph","context-review","context-anchor","context-repair").contains(stage)
+            ||text==null||text.length()>1_000_000)throw new IllegalArgumentException("Invalid context draft");
+        // Context and overview run independently; the first prose must not wait
+        // for another task to create a preview.
+        if(preview==null)previews.put(id,new Preview(List.of(),1,document,body,null));
+        var previous=contextDrafts.get(id);
+        long revision=previous==null||text.isEmpty()||!stage.equals(previous.stage())
+            ?contextDraftRevisions.merge(id,1L,Long::sum):previous.revision();
+        contextDrafts.put(id,new ContextDraft(revision,stage,text));
+    }
+    private synchronized void draft(String id,String snapshotId,String text) {
+        requireActive(id,snapshotId);
+        // The body is complete. A delayed transport callback must not put an older
+        // model draft above the already checked body or later context cards.
+        var preview=previews.get(id);if(preview!=null&&!preview.readingUnits().isEmpty())return;
         drafts.compute(id,(key,previous)->new Draft(previous==null?1:previous.revision()+(text.isEmpty()?1:0),text));
     }
     private final ConcurrentMap<String, Preview> previews = new ConcurrentHashMap<>();
-    private synchronized void preview(String id,List<ReadingNarrative.Unit> units) {
-        if(Thread.currentThread().isInterrupted() || terminal(find(id))) throw new CancellationException();
-        previews.put(id,new Preview(List.copyOf(units))); drafts.remove(id);
+    OriginalUpdates updates(String id,String snapshotId,DocumentInfo document,List<Passage> passages) {
+        var body=List.copyOf(ReadingNarrative.body(passages));
+        return new OriginalUpdates() {
+            @Override public void overviewReady(String text){previewOverview(id,snapshotId,document,body,text);}
+            @Override public void bodyReady(List<ReadingNarrative.Unit> units){previewBody(id,snapshotId,document,body,units);}
+            @Override public void contextReady(ContextGuard.Report report){previewContext(id,snapshotId,document,body,report);}
+            @Override public void contextDraft(String stage,String text){AnalysisService.this.contextDraft(id,snapshotId,document,body,stage,text);}
+        };
+    }
+    private void requireActive(String id,String snapshotId) {
+        var entity=repository.findById(id).orElseThrow(CancellationException::new);
+        if(Thread.currentThread().isInterrupted()||terminal(entity)||!Objects.equals(entity.snapshotId,snapshotId))
+            throw new CancellationException();
+    }
+    private Preview previousPreview(String id,String snapshotId,DocumentInfo document,List<Passage> body) {
+        requireActive(id,snapshotId);
+        var previous=previews.get(id);
+        if(previous!=null&&(!previous.document().equals(document)||!previous.passages().equals(body)))
+            throw new CancellationException("Preview source snapshot changed");
+        return previous;
+    }
+    private synchronized void previewOverview(String id,String snapshotId,DocumentInfo document,List<Passage> body,String text) {
+        var previous=previousPreview(id,snapshotId,document,body);
+        if(text==null||text.isBlank()||text.codePointCount(0,text.length())>350)throw new IllegalArgumentException("Invalid overview");
+        previews.put(id,new Preview(previous==null?List.of():previous.readingUnits(),previous==null?1:previous.revision()+1,document,body,previous==null?null:previous.contextGuard(),text));
+    }
+    private synchronized void previewBody(String id,String snapshotId,DocumentInfo document,List<Passage> body,List<ReadingNarrative.Unit> units) {
+        var previous=previousPreview(id,snapshotId,document,body);
+        // One generation owns this job. The fallback callback after the narrative
+        // returns is a duplicate; a different late body is never a replacement.
+        if(previous!=null&&!previous.readingUnits().isEmpty())return;
+        var drafts=units.stream().map(unit->new ReadingNarrative.Draft(
+            unit.sourceIds().get(unit.sourceIds().size()-1),unit.title(),unit.paragraphs())).toList();
+        var checked=ReadingNarrative.validate(drafts,body);
+        var snapshots=new ArrayList<ReadingNarrative.Unit>();var ids=new HashSet<String>();
+        for(int index=0;index<units.size();index++) {
+            var unit=units.get(index);var validated=checked.get(index);
+            if(unit.id()==null||unit.id().isBlank()||!ids.add(unit.id())||!unit.sourceIds().equals(validated.sourceIds())
+                ||!unit.paragraphs().equals(validated.paragraphs()))
+                throw new ReaderValidationFailure("PREVIEW_BODY_REFERENCE","/preview/readingUnits/"+index);
+            snapshots.add(new ReadingNarrative.Unit(unit.id(),validated.sourceIds(),validated.title(),validated.paragraphs()));
+        }
+        previews.put(id,new Preview(List.copyOf(snapshots),previous==null?1:previous.revision()+1,document,body,
+            previous==null?null:previous.contextGuard(),previous==null?"":previous.overview()));
+        this.drafts.remove(id);
+    }
+    private synchronized void previewContext(String id,String snapshotId,DocumentInfo document,List<Passage> body,ContextGuard.Report report) {
+        var previous=previousPreview(id,snapshotId,document,body);
+        // Independent source-first inspection can arrive before the narrative.
+        // The report is validated below against the original snapshot, not generated text.
+        if(previous==null)previous=new Preview(List.of(),0,document,body,null);
+        var input=new EvaluationInput(document,body,List.of());
+        var checked=ContextGuard.readBatches(mapper.valueToTree(report.cards()),input);
+        if(checked.rejected()!=0||checked.cards().size()!=report.cards().size()||report.rejected()<0
+            ||!Set.of("not_analyzed","partial","completed").contains(report.status())
+            ||("not_analyzed".equals(report.status())&&!checked.cards().isEmpty()))
+            throw new ReaderValidationFailure("PREVIEW_CONTEXT_REFERENCE","/preview/contextGuard");
+        ContextGuard.Coverage coverage=null;
+        if(report.coverage()!=null) {
+            var expected=new HashSet<>(ContextGuard.sourceIds(input));
+            var reviewed=report.coverage().reviewedSourceIds();var unreviewed=report.coverage().unreviewedSourceIds();
+            var distinct=new HashSet<>(reviewed);boolean valid=distinct.size()==reviewed.size();
+            for(String source:unreviewed)valid&=distinct.add(source);
+            if(!valid||!distinct.equals(expected)||!"model_review".equals(report.coverage().method())
+                ||("completed".equals(report.status())&&!unreviewed.isEmpty()))
+                throw new ReaderValidationFailure("PREVIEW_CONTEXT_COVERAGE","/preview/contextGuard/coverage");
+            coverage=new ContextGuard.Coverage(report.coverage().method(),List.copyOf(reviewed),List.copyOf(unreviewed));
+        }
+        // The internal inventory contains all proposals and diagnostics. The live
+        // preview needs only the public checked cards and honest coverage state.
+        var next=new ContextGuard.Report(report.status(),checked.cards(),report.rejected(),coverage,null);
+        var old=previous.contextGuard();
+        if(old!=null) {
+            if(old.equals(next))return;
+            // A repair can resolve a rejected/uncertain candidate. That count is a current
+            // result statistic, not a revision clock. Preserve cards and reviewed coverage
+            // below, but do not block a newer result merely because rejection decreased.
+            if(!next.cards().containsAll(old.cards()))return;
+            if(old.coverage()!=null&&(next.coverage()==null||!next.coverage().reviewedSourceIds().containsAll(old.coverage().reviewedSourceIds())))return;
+            if("completed".equals(old.status())&&!"completed".equals(next.status()))return;
+        }
+        previews.put(id,new Preview(previous.readingUnits(),previous.revision()+1,document,body,next,previous.overview()));
+        contextDrafts.remove(id);
+        drafts.remove(id);
     }
     public synchronized StreamFrame frame(String id) {
         var job=get(id);
-        return new StreamFrame(job, previews.get(id),drafts.get(id));
+        return new StreamFrame(job, previews.get(id),drafts.get(id),contextDrafts.get(id));
     }
     private final ConcurrentMap<String, WorkProgress> details = new ConcurrentHashMap<>();
     private final ConcurrentMap<String, Future<?>> running = new ConcurrentHashMap<>();
@@ -70,9 +178,10 @@ public class AnalysisService {
         var selectedReader = reader.snapshot();
         var task = new FutureTask<Void>(() -> { process(entity.id, input, selectedReader, selectedNarrative,selectedPerspectives,selectedOriginal); return null; });
         running.put(entity.id, task);
+        if(selectedOriginal!=null)originalJobs.add(entity.id);
         try { workers.execute(task); }
         catch (RejectedExecutionException e) {
-            running.remove(entity.id); repository.deleteById(entity.id);
+            running.remove(entity.id); originalJobs.remove(entity.id); repository.deleteById(entity.id);
             throw new ApiFailure(429, "queue_full", "분석 대기열이 가득 찼습니다. 잠시 후 다시 시도해 주세요.");
         }
         return view(entity);
@@ -81,11 +190,43 @@ public class AnalysisService {
     public synchronized com.fasterxml.jackson.databind.JsonNode result(String id) {
         var entity = find(id);
         if (!"completed".equals(entity.status)) throw new ApiFailure(409, "result_not_ready", "완료된 분석 결과가 아직 없습니다.");
-        try { return mapper.readTree(entity.resultJson); }
+        try {
+            var result=mapper.readTree(entity.resultJson);
+            if("original".equals(result.path("kind").asText())&&"analyzed".equals(result.path("opinionStatus").asText())
+                &&result.path("commentInterpretations").isArray()&&result.path("commentInterpretations").isEmpty())
+                return mapper.valueToTree(mapper.treeToValue(result,OriginalContentAnalysis.Result.class));
+            return result;
+        }
         catch (Exception e) { throw new ApiFailure(500, "invalid_stored_result", "저장된 결과를 읽지 못했습니다."); }
     }
+    private final Set<String> recovering=ConcurrentHashMap.newKeySet();
+    public com.fasterxml.jackson.databind.JsonNode retry(String id) {
+        OriginalContentAnalysis.Result previous;String previousJson;
+        synchronized(this) {
+            var entity=find(id);
+            if(!"completed".equals(entity.status))throw new ApiFailure(409,"result_not_ready","진행 중인 분석은 완료 후 이어서 복구할 수 있어요.");
+            previousJson=entity.resultJson;
+            try {previous=mapper.readValue(previousJson,OriginalContentAnalysis.Result.class);}
+            catch(Exception e){throw new ApiFailure(422,"recovery_unsupported","이 분석은 부분 복구를 지원하지 않아요.");}
+            if(!"original".equals(previous.kind())||!"selective".equals(previous.readingMode()))throw new ApiFailure(422,"recovery_unsupported","원문 맥락 분석에서만 부분 복구를 지원해요.");
+            if(!recovering.add(id))throw new ApiFailure(409,"recovery_running","미완료 부분을 이미 복구 중이에요.");
+        }
+        try {
+            var repaired=reader.snapshotRecovery().recover(previous,sources);
+            synchronized(this) {
+                var entity=find(id);
+                if(!Objects.equals(entity.resultJson,previousJson))throw new ApiFailure(409,"recovery_superseded","새 결과가 있어 이전 복구를 적용하지 않았어요.");
+                entity.resultJson=mapper.writeValueAsString(repaired);repository.saveAndFlush(entity);
+                return mapper.valueToTree(repaired);
+            }
+        }catch(ApiFailure failure){throw failure;}
+        catch(InterruptedException failure){Thread.currentThread().interrupt();throw new ApiFailure(503,"recovery_cancelled","복구를 중단했어요. 완료된 결과는 유지해요.");}
+        catch(Exception failure){throw new ApiFailure(502,"recovery_incomplete","남은 분석을 마치지 못했어요. 완료된 결과는 유지해요.");}
+        finally{recovering.remove(id);}
+    }
     public synchronized void delete(String id) {
-        details.remove(id); previews.remove(id); drafts.remove(id);
+        originalJobs.remove(id);
+        details.remove(id); previews.remove(id); drafts.remove(id);contextDrafts.remove(id);contextDraftRevisions.remove(id);
         Future<?> task = running.remove(id);
         if (task != null) task.cancel(true);
         workers.purge();
@@ -113,9 +254,11 @@ public class AnalysisService {
         if (Thread.currentThread().isInterrupted() || terminal(entity)) throw new CancellationException();
         entity.resultJson = mapper.writeValueAsString(result); entity.status = "completed"; entity.phase = null;
         entity.finishedAt = System.currentTimeMillis(); repository.saveAndFlush(entity);
+        drafts.remove(id);contextDrafts.remove(id);contextDraftRevisions.remove(id);
     }
     private synchronized void fail(String id, ApiFailure failure) {
         drafts.remove(id);
+        contextDrafts.remove(id);contextDraftRevisions.remove(id);
         repository.findById(id).ifPresent(entity -> {
             if (terminal(entity)) return;
             entity.status = "failed"; entity.phase = null; entity.error = failure.getMessage();
@@ -186,7 +329,7 @@ public class AnalysisService {
                 for (var image : page.images()) {
                     if (Thread.currentThread().isInterrupted()) throw new InterruptedException();
                     details.put(id, new WorkProgress("images", page.passages().size(), page.comments().size(), page.commentAreaDetected(), page.images().size(), imageInputs.size(), imageFailures, 0, 0, 0));
-                    var data = fetcher.fetchImage(image);
+                    var data = selectedOriginal!=null&&!selectedOriginal.supportsImages()?new ImageInput(image,"","","현재 Groq 모델은 이미지 입력을 지원하지 않아 캡션만 분석했어요."):fetcher.fetchImage(image);
                     if (data.available() && imageBytes + data.base64().length() > 12_000_000) data = new ImageInput(image, "", "", "이번 요청의 전체 이미지 용량을 초과했어요");
                     if (data.available()) imageBytes += data.base64().length(); else imageFailures++;
                     imageInputs.add(data);
@@ -194,19 +337,25 @@ public class AnalysisService {
                 var allPassages = new ArrayList<>(page.passages()); allPassages.addAll(page.comments());
                 for (var image : page.images()) allPassages.add(new Passage(image.id(), image.selector(), image.caption().isBlank() ? "본문 이미지" : image.caption()));
                 details.put(id, new WorkProgress("requesting", page.passages().size(), page.comments().size(), page.commentAreaDetected(), page.images().size(), imageInputs.size(), imageFailures, 1, 1, 0));
-                var evaluationInput = new EvaluationInput(new DocumentInfo(meta.url(), meta.title()), List.copyOf(allPassages), List.copyOf(documents), List.copyOf(imageInputs), event -> {
+                var documentInfo=new DocumentInfo(meta.url(),meta.title());
+                var originalUpdates=selectedOriginal==null?null:updates(id,meta.snapshotId(),documentInfo,page.passages());
+                var evaluationInput = new EvaluationInput(documentInfo, List.copyOf(allPassages), List.copyOf(documents), List.copyOf(imageInputs), event -> {
                     if (Thread.currentThread().isInterrupted()) throw new CancellationException();
                     details.computeIfPresent(id, (key, value) -> value.ai(event));
-                }, page.context(),selectedOriginal==null?null:text->draft(id,text));
+                }, page.context(),selectedOriginal==null?null:text->draft(id,meta.snapshotId(),text),originalUpdates);
                 if (selectedOriginal != null) {
-                    var result=selectedOriginal.analyze(evaluationInput, units -> preview(id,units), sources);
+                    // Parsed source is usable immediately, even if the provider is rate limited.
+                    originalUpdates.contextReady(ContextGuard.reviewUnavailable(evaluationInput));
+                    // Include time already spent queued/extracting, leaving room to serialize the result.
+                    long remaining=28_000-(System.currentTimeMillis()-find(id).createdAt);
+                    var result=selectedOriginal.analyze(evaluationInput,originalUpdates::bodyReady,sources,remaining);
                     complete(id,new OriginalContentAnalysis.Result("1.0","original",id,meta.snapshotId(),evaluationInput.document(),
                         meta.htmlBytes(),page.passages(),page.comments(),page.commentAreaDetected(),
                         imageInputs.stream().map(image -> new ImageResult(image.material().id(),image.material().selector(),image.material().url(),
                             image.material().caption().isBlank()?"본문 이미지":image.material().caption(),image.available(),image.failure())).toList(),
                         result.readingUnits(),result.sourceBlocks(),result.perspectives(),result.commentInterpretations(),
-                        page.comments().isEmpty()?"no_comments":"analyzed","not_requested",page.context(),page.sourceUrls(),
-                        result.stages(),result.inputTokens(),result.outputTokens(),result.contextGuard()));
+                        OriginalContentAnalysis.opinionStatus(page.comments().size(),result.perspectives()),"not_requested",page.context(),page.sourceUrls(),
+                        result.stages(),result.inputTokens(),result.outputTokens(),result.contextGuard(),result.overview(),selectedOriginal.selective()?"selective":"narrative",result.issues()));
                     return;
                 }
                 var completionResult = selectedReader.analyze(evaluationInput);
@@ -234,18 +383,18 @@ public class AnalysisService {
             org.slf4j.LoggerFactory.getLogger(AnalysisService.class).error("Analysis failed job={} stage=internal exceptionType={}", id, e.getClass().getSimpleName());
             fail(id, new ApiFailure(500, "internal_error", "분석 중 내부 오류가 발생했습니다. 오류 번호 " + id + "로 서버 로그를 확인해 주세요."));
         }
-        finally { pending.forEach(f -> f.cancel(true)); running.remove(id); org.slf4j.MDC.remove("analysisId"); }
+        finally { pending.forEach(f -> f.cancel(true)); running.remove(id); originalJobs.remove(id); org.slf4j.MDC.remove("analysisId"); }
     }
     @EventListener(ApplicationReadyEvent.class)
     public synchronized void recoverInterrupted() {
         for (var entity : repository.findAll()) if (!terminal(entity)) fail(entity.id, new ApiFailure(503, "server_restarted", "서버가 재시작되어 분석이 중단되었습니다. 다시 분석해 주세요."));
     }
-    @Scheduled(fixedDelay = 30_000)
+    @Scheduled(fixedDelay = 1_000)
     public synchronized void expire() {
         long now = System.currentTimeMillis();
         for (var entity : repository.findAll()) {
-            if (!terminal(entity) && now - entity.createdAt > Duration.ofMinutes(10).toMillis()) {
-                fail(entity.id, new ApiFailure(504, "analysis_timeout", "분석 제한 시간 10분을 초과했습니다."));
+            if (!terminal(entity) && now - entity.createdAt > (originalJobs.contains(entity.id)?29_000:Duration.ofMinutes(10).toMillis())) {
+                fail(entity.id, new ApiFailure(504, "analysis_timeout", originalJobs.contains(entity.id)?"분석 대기 시간이 길어져 중단했어요. 받은 내용은 화면에 남겨 뒀어요.":"분석 제한 시간 10분을 초과했습니다."));
                 Future<?> task = running.remove(entity.id); if (task != null) task.cancel(true);
             } else if (entity.finishedAt != null && now - entity.finishedAt > Duration.ofMinutes(30).toMillis()) delete(entity.id);
         }

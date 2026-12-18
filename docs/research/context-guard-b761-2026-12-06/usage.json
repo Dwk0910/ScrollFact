@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "resolvedModel": "openai/gpt-oss-120b",
+  "status": "structurally_validated",
+  "elapsedMs": 11532,
+  "httpCalls": 1,
+  "attempts": [
+    {
+      "number": 1,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "http": 200,
+      "rateHeaders": {
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "419",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "56.857s"
+      },
+      "providerUsage": {
+        "completion_tokens": 4953,
+        "prompt_tokens": 7092,
+        "total_tokens": 12045,
+        "reasoning_tokens": 2070
+      },
+      "classification": "HTTP_200",
+      "elapsedMs": 11507
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "requestedUrl": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+  "finalUrl": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+  "status": 200,
+  "contentType": "science_news_article",
+  "downloadedAt": "2026-12-06T19:02:45.677069+00:00",
+  "bytes": 284873,
+  "sha256": "a97b7d8ade0a1ab0bd5f39403eba4aae2016e8baa3e7f6cde62bc0399ae0a21f",
+  "caseId": "new-nasa-dart",
+  "title": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+  "publisher": "NASA",
+  "visiblePageAuthor": "Emily Furfaro",
+  "writtenBy": "Ajai Raj / Johns Hopkins Applied Physics Laboratory",
+  "authorScope": "기관 과학 보도. 페이지 게시자·기사 작성자·인용 연구자를 구분한다.",
+  "publishedAt": "2023-03-01T16:00:00-05:00",
+  "modifiedAt": "2026-07-30T13:32:37-04:00",
+  "canonicalUrl": "https://www.nasa.gov/centers-and-facilities/marshall/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+  "canonicalNote": "사이트 분류 경로 별칭을 가리킨다. 확보한 실제 URL과 전체 HTML은 바꾸지 않았다.",
+  "selectionReason": "앞의 기술 효과/수치와 뒤의 준비조건/측정범위 연결을 평가할 수 있는 새 주제의 기사. 무조건적인 경고를 요구하지 않는다.",
+  "bodyInspection": {
+    "auditSelector": "article .entry-content",
+    "selectorIsNotAddedToProduction": true,
+    "pElements": 23,
+    "nonEmptyP": 22,
+    "mainNarrativeParagraphs": 14,
+    "institutionalContextParagraphs": 1,
+    "headingAsP": 1,
+    "referenceAndBylineAndContactP": 6,
+    "captions": 2,
+    "images": 2,
+    "videoIframes": 1,
+    "tables": 0,
+    "definitionLists": 0
+  },
+  "priorUsage": {
+    "checkedAt": "2026-12-06T19:01:59.984697+00:00",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b846"
+    ],
+    "checks": {
+      "exact_url": {
+        "query": "https://www.nasa.gov/science-research/planetary-science/nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method/",
+        "exitCode": 1,
+        "matchingFiles": [],
+        "stderr": ""
+      },
+      "article_slug": {
+        "query": "nasas-dart-data-validates-kinetic-impact-as-planetary-defense-method",
+        "exitCode": 1,
+        "matchingFiles": [],
+        "stderr": ""
+      },
+      "article_title": {
+        "query": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+        "exitCode": 1,
+        "matchingFiles": [],
+        "stderr": ""
+      },
+      "topic": {
+        "query": "Dimorphos",
+        "exitCode": 1,
+        "matchingFiles": [],
+        "stderr": ""
+      }
+    }
+  },
+  "domainPriorUse": "NASA/ScienceNASA는 이전 연구에 사용되었다. 새 도메인 평가라고 주장하지 않는다.",
+  "searchVerification": {
+    "searchAndWebOpenMatchedOriginal": true,
+    "webSourceTitle": "NASA’s DART Data Validates Kinetic Impact as Planetary Defense Method",
+    "rawHtmlStatus": 200,
+    "noLoginOrChallenge": true
+  },
+  "inputIntegrity": {
+    "originalHtmlUnchanged": true,
+    "aliasByteIdentical": true,
+    "productionParserRun": false,
+    "apiCalls": 0,
+    "secretsRead": false
+  },
+  "limitations": [
+    "실제 운영 추출·원문 연결·모델 의미 품질은 아직 미평가다.",
+    "이미지 픽셀과 영상은 판독하지 않았다. 캡션/HTML참조만 보존한다.",
+    "페이지 작성자와 Written by가 다르고 canonical 경로가 다르므로 메타데이터를 무리하게 하나로 해석하지 않는다."
+  ]
+}

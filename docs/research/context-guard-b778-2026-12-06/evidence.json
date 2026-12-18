@@ -1,0 +1,84 @@
+{
+  "runs": [
+    {
+      "label": "sync-condition-inventory",
+      "status": "context_structurally_validated",
+      "httpCalls": 1,
+      "elapsedMs": 21372,
+      "usage": {
+        "promptTokenCount": 24486,
+        "candidatesTokenCount": 2961,
+        "totalTokenCount": 33549,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24486
+          }
+        ],
+        "thoughtsTokenCount": 6102,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 20653,
+          "inputTokens": 24486,
+          "outputTokens": 2961,
+          "thinkingTokens": 6102
+        }
+      ],
+      "verifiedPromptSha256": "3b95a647304a3cdb528c20260e1b7a39a16229d4c5b3a05858d69738ff8aa468",
+      "requiredLessons": "complete"
+    },
+    {
+      "label": "sync-condition-linker",
+      "status": "context_structurally_validated",
+      "httpCalls": 1,
+      "elapsedMs": 14763,
+      "usage": {
+        "promptTokenCount": 26723,
+        "candidatesTokenCount": 1469,
+        "totalTokenCount": 32703,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 26723
+          }
+        ],
+        "thoughtsTokenCount": 4511,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 14195,
+          "inputTokens": 26723,
+          "outputTokens": 1469,
+          "thinkingTokens": 4511
+        }
+      ],
+      "verifiedPromptSha256": "b85dc3ca2a2ae43e9fd20ac6aa217bdce4d79b8b931e5b66a9cc3818afc3c301",
+      "requiredLessons": "complete"
+    }
+  ],
+  "requests": [
+    {
+      "file": "sync-condition-inventory-request.json",
+      "systemSha256": "d8364469542d1225ef63253e8e93c82c960825db23d2e61afa8a0ce333b2df40",
+      "missing": [],
+      "markerCount": 1
+    },
+    {
+      "file": "sync-condition-linker-request.json",
+      "systemSha256": "abfa2ae6b8f56719890c31b4973179c249748973ae4a8d87e8da90891087a757",
+      "missing": [],
+      "markerCount": 1
+    }
+  ]
+}

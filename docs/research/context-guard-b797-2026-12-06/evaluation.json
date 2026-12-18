@@ -1,0 +1,16 @@
+{
+  "classification": "automatically_generated_candidates_on_development_regression",
+  "inventoryCandidates": 14,
+  "inventoryUnreviewedSources": 0,
+  "allCandidatePairs": 322,
+  "plannedPairBatchSize": 40,
+  "successfulPairBatches": 0,
+  "allPairStates": "unreviewed",
+  "failure": "MAX_TOKENS after HTTP503 then HTTP200",
+  "httpCalls": 3,
+  "elapsedMs": 56653,
+  "reportedTokens": 82372,
+  "unreported503Usage": true,
+  "humanSelectedPairs": false,
+  "productionEnabled": false
+}

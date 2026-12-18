@@ -1,0 +1,188 @@
+{
+  "auditId": "B842",
+  "auditedAt": "2026-12-06T18:40:53.720239+00:00",
+  "classification": "first_unused_source_evaluation_failed_at_inventory_validation",
+  "criteriaUnchanged": true,
+  "criterionSha256": "062f9bc533d79e34d51de72494a2feac1b2cc25088c7c2202ec5310dce632719",
+  "caseSha256": "4c56d89f6aa49b970554e4b9e242d86beee9c15a13a2820bf1d11e442f6c7865",
+  "reviewedContent": "provider answer text only; thought/signature not emitted or used as evidence",
+  "transport": {
+    "model": "gemini-3.5-flash-lite",
+    "httpCalls": 1,
+    "httpStatuses": [
+      200
+    ],
+    "finishReason": "STOP",
+    "providerElapsedMs": 6893,
+    "jobElapsedMs": 7727,
+    "inputTokens": 29206,
+    "reportedOutputTokens": 2377,
+    "separateThinkingTokens": null,
+    "knownReportedTokenSum": 31583
+  },
+  "rawAnswer": {
+    "inspectionCount": 49,
+    "uniqueSourceIds": 49,
+    "expectedSourceCount": 49,
+    "statusCounts": {
+      "none": 37,
+      "found": 12
+    },
+    "candidateQuoteCount": 14,
+    "exactlyLocatedCandidateQuotes": 13,
+    "misattributedCandidateQuotes": 1
+  },
+  "productionAcceptedResult": {
+    "status": "inventory_unavailable",
+    "failureCode": "CONTEXT_CONDITION_INVENTORY",
+    "failureLocation": "quote",
+    "retainedCandidateCount": 0,
+    "retainedInspectionCount": 0,
+    "unreviewedSourceCount": 49,
+    "graphStageRun": false,
+    "finalCardStageRun": false
+  },
+  "sourceExtractionWasMissingRequiredText": false,
+  "requiredCriteriaInventoryAssessment": [
+    {
+      "criterionId": "single-file-project-packing-has-resource-exceptions",
+      "rawCollectionStatus": "required_exception_available_in_raw_answer",
+      "rawFoundSourceIds": [
+        "section-5"
+      ],
+      "notes": "section-4의 일반 경고는 none이나 section-5가 실제 예외를 수집했다. 중복 경고 제목의 none을 별도 필수 누락으로 세지 않는다.",
+      "retainedCandidateIds": [],
+      "downstreamConnectionStatus": "not_run"
+    },
+    {
+      "criterionId": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+      "rawCollectionStatus": "partial_missing_disable_only_effect",
+      "rawFoundSourceIds": [
+        "section-21",
+        "section-23",
+        "section-25",
+        "section-27"
+      ],
+      "rawMissingQualifierSourceIds": [
+        "section-28",
+        "section-29"
+      ],
+      "notes": "두 Use와 두 Write의 존재 조건/결과는 수집했으나 Disable AutoPack의 기존 묶음 유지 및 자동 옵션만 끄는 효과는 수집하지 않았다. section-28은 효과를 포함한 옵션명이며 단순 UI 경로 라벨과 다르다.",
+      "retainedCandidateIds": [],
+      "downstreamConnectionStatus": "not_run"
+    },
+    {
+      "criterionId": "selective-unpack-does-not-always-write-or-reload",
+      "rawCollectionStatus": "partial_missing_remove_pack_no_write_or_reload",
+      "rawFoundSourceIds": [
+        "section-36"
+      ],
+      "rawMissingQualifierSourceIds": [
+        "section-32"
+      ],
+      "supportingTermSourceId": "section-31",
+      "notes": "Use original path의 경로 존재/자동 재읽기 미수행은 수집했지만 Remove Pack의 실제 쓰기·재읽기 미수행 제한은 정의라는 이유로 제외했다. section-31의 옵션명 none 자체만으로 실패라 하지는 않는다.",
+      "retainedCandidateIds": [],
+      "downstreamConnectionStatus": "not_run"
+    }
+  ],
+  "actualSemanticCollectionOmissions": [
+    {
+      "sourceId": "section-28",
+      "original": "Disable AutoPack, keep all packed files",
+      "returnedStatus": "none",
+      "returnedReason": "옵션 라벨명입니다.",
+      "classification": "effect_in_option_name",
+      "audit": "keep all packed files라는 효과 범위를 가진 이름이다. 이 설명을 포함한 section-29까지 none이므로 관련 모드의 핵심 효과가 후보에서 빠졌다."
+    },
+    {
+      "sourceId": "section-29",
+      "original": "Only deactivates the Automatically Pack Resources option.",
+      "returnedStatus": "none",
+      "returnedReason": "자동 패킹 옵션만 비활성화한다는 설명입니다.",
+      "classification": "effect_only_definition",
+      "audit": "Only는 수행 범위를 제한한다. 정의라는 문장 형식만으로 조건 후보에서 제외하면 Unpack Resources 일반 설명의 예외 효과를 연결할 수 없다."
+    },
+    {
+      "sourceId": "section-32",
+      "original": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+      "returnedStatus": "none",
+      "returnedReason": "실제 파일 쓰기나 드라이브 로딩 없이 마크만 변경한다는 정의입니다.",
+      "classification": "negative_effect_definition",
+      "audit": "without actually writing it or reloading은 실제 동작의 제한이다. if 구문이 없어도 개별 해제 안내의 오해를 막는 조건이다."
+    }
+  ],
+  "quoteAddressFailure": {
+    "reportedSourceId": "section-37",
+    "reportedSourceText": "Overwrite <original file path>",
+    "quote": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+    "actualSourceId": "section-38",
+    "actualSourceText": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+    "actualSourceReturnedStatus": "none",
+    "actualSourceReturnedReason": "옵션 라벨명입니다.",
+    "classification": "existing_source_quote_misattributed_to_preceding_term",
+    "note": "원문에 없는 내용을 만들어낸 것이 아니라 실제 뒤 설명을 앞 옵션명 sourceId에 붙였다. 내용 발견과 원문 주소 연결 실패를 구분한다. 자동으로 주소를 고치거나 성공으로 재분류하지 않았다."
+  },
+  "notCountedAsSemanticOmissions": [
+    {
+      "sourceIds": [
+        "$title",
+        "section-1",
+        "section-19",
+        "section-30"
+      ],
+      "reason": "제목/일반 기능 설명은 연결 대상 anchor일 수 있지만 이 수집 단계에서 조건이 없는 none 자체는 실패가 아니다. 전체 원문은 후속 입력에 남을 계획이다."
+    },
+    {
+      "sourceIds": [
+        "section-4"
+      ],
+      "reason": "일반 경고와 구체 예외의 중복. 구체 예외 section-5가 raw에 수집되어 경고 제목 none 자체를 필수 누락으로 세지 않는다."
+    },
+    {
+      "sourceIds": [
+        "section-3",
+        "section-6",
+        "section-7",
+        "section-8",
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-16",
+        "section-17",
+        "section-18",
+        "section-41",
+        "section-42",
+        "section-43",
+        "section-45",
+        "section-46",
+        "section-47"
+      ],
+      "reason": "경고/참고 라벨과 메뉴 경로의 none은 타당하다. 효과·제약을 실제로 포함한 옵션 이름/정의와 구별해야 한다."
+    },
+    {
+      "sourceIds": [
+        "section-38"
+      ],
+      "reason": "원문 설명의 내용은 section-37에 잘못 붙어 있다. 단순 내용 미발견이 아니라 sourceId 오연결이다."
+    }
+  ],
+  "conclusions": [
+    "HTTP200·49행 완성은 유효한 조건 수집 성공이 아니다. 원문 주소 1개 오류 때문에 현재 검증기가 결과 전체를 거부했다.",
+    "정확히 연결된 raw 13인용이 존재하지만 운영 결과 후보0/49구간 미검토다. 정상 후보가 실제 다음 단계로 전달된 것으로 세면 안 된다.",
+    "검증 실패를 제외해도 Disable AutoPack 효과와 Remove Pack의 파일 쓰기/재읽기 제한이 수집되지 않아 필수2·3의 원문 조건이 부분 누락된다.",
+    "첫 미사용 실호출 결과는 수집 검증 실패로 고정한다. 동일 글을 후속 코드/지침 수정에 사용하면 개발 회귀로 분류한다."
+  ],
+  "followUpChecks": [
+    "정확한 기존 인용을 보존하는 복구를 구현한다면 invalid source와 의미 none을 구분하고 오연결된 항목을 정상으로 자동 승격하지 않아야 한다.",
+    "기능 정의·only/without·효과를 포함한 옵션명을 실제 조건 후보로 포착하는지 별도 확인이 필요하다. 단순 if 구문이나 라벨 여부만으로 고르면 안 된다.",
+    "정의 목록의 옵션명/설명 짝과 중복 previous option의 대상 보존을 일반 구조로 평가한다. 이 문서 전용 sourceId나 내용 하드코딩은 하지 않는다."
+  ],
+  "auditActions": {
+    "newApiCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "modelPromptChanges": 0,
+    "originalResultRewritten": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "inspections" : [ {
+    "links" : [ ],
+    "reason" : "타 조건이 해당 제목의 포괄적 의미를 실질적으로 변경하지 않으므로 연결이 필요 없습니다.",
+    "sourceId" : "$title",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드에 대한 일반적인 설명으로 다른 조건이 본질적인 내용을 바꾸지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "저장 제한에 대한 일반적 설명으로 다른 조건이 이 진술을 직접적으로 한정하지 않습니다.",
+    "sourceId" : "section-2",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 시작에 대한 설명으로 다른 조건에 의해 내용이 크게 달라지지 않습니다.",
+    "sourceId" : "section-3",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드 브라우징 중 발생하는 상황의 목록을 도입하는 문장이므로 추가 조건이 필요 없습니다.",
+    "sourceId" : "section-4",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "자동 로그인 제한에 대한 독립적인 설명입니다.",
+    "sourceId" : "section-5",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 종료 후 데이터 미유지에 대한 설명입니다.",
+    "sourceId" : "section-6",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "종료 시 북마크와 다운로드 파일 유지에 대한 설명입니다.",
+    "sourceId" : "section-7",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "프라이버시의 한계에 대한 설명으로 다른 조건이 의미를 변경하지 않습니다.",
+    "sourceId" : "section-8",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 시작 방법 안내의 도입부입니다.",
+    "sourceId" : "section-9",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 크롬을 여는 안내 단계입니다.",
+    "sourceId" : "section-10",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "메뉴에서 새 시크릿 창을 선택하는 안내 단계입니다.",
+    "sourceId" : "section-11",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 창이 열리는 결과에 대한 설명입니다.",
+    "sourceId" : "section-12",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 아이콘 표시 확인에 대한 설명입니다.",
+    "sourceId" : "section-13",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "키보드 단축키 안내의 도입부입니다.",
+    "sourceId" : "section-14",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "특정 운영체제 단축키 사용 안내입니다.",
+    "sourceId" : "section-15",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "Mac 운영체제 단축키 사용 안내입니다.",
+    "sourceId" : "section-16",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "타사 쿠키 차단에 관한 독립된 설명입니다.",
+    "sourceId" : "section-17",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 세션 종료 방법에 대한 설명입니다.",
+    "sourceId" : "section-18",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "열린 창 개수 확인에 대한 설명입니다.",
+    "sourceId" : "section-19",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 시크릿 창을 여는 단계입니다.",
+    "sourceId" : "section-20",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "창 닫기 안내의 도입부입니다.",
+    "sourceId" : "section-21",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "특정 운영체제에서 창을 닫는 방법입니다.",
+    "sourceId" : "section-22",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "Mac에서 창을 닫는 방법입니다.",
+    "sourceId" : "section-23",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내입니다.",
+    "sourceId" : "section-24",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내입니다.",
+    "sourceId" : "section-25",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "피드백 수집 안내입니다.",
+    "sourceId" : "section-26",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "추가 도움말 안내입니다.",
+    "sourceId" : "section-27",
+    "status" : "no_link"
+  } ]
+}

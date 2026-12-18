@@ -66,6 +66,19 @@ export function linkedContext(data:ReaderLink,field:HTMLElement,draft:string,
     sources.push({id:p.id,kind:'본문',text:p.text,summary:summaries.get(p.id)?.slice(0,350)})
     if(sources.filter(s=>s.kind==='본문').length===3)break
   }
+  // Keep the remaining original article available too: lexical top-three alone can
+  // omit an exception that contradicts a question's premise. Never cite AI summaries.
+  const included=new Set(sources.map(s=>s.id))
+  let remaining=6000-sources.reduce((n,s)=>n+s.text.length,0)
+  const background:string[]=[]
+  for(const p of data.passages){
+    if(included.has(p.id)||p.id.startsWith('comment-')||p.id.startsWith('image-'))continue
+    if(p.text.length+2>remaining)continue
+    const live=resolve(p.selector,p.text)
+    if(!live||live.element.contains(field)||normalize(live.text)!==normalize(p.text))continue
+    background.push(p.text);included.add(p.id);remaining-=p.text.length+2
+  }
+  if(background.length)sources.push({id:'scrollfact-article-context',kind:'본문',text:background.join('\n\n')})
   if(!sources.length)return visible
-  return {origin:'ScrollFact',sources,incomplete:connected.some(id=>!sources.some(s=>s.id===id))}
+  return {origin:'ScrollFact',sources,incomplete:connected.some(id=>!included.has(id))}
 }

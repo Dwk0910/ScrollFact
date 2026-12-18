@@ -1,0 +1,767 @@
+{
+  "kind": "same_source_html_production_extraction_after_fix_not_model_quality",
+  "htmlSha256": "3c0c488ae061fcf658720839056933b820ee717b49a073a5aa2ae180806c3d37",
+  "htmlUnchanged": true,
+  "allAuthoredSourceTextSelectorAndOrderPreserved": true,
+  "beforePassages": 79,
+  "afterPassages": 52,
+  "prose": [
+    {
+      "ordinal": 1,
+      "exactTextSourceIds": [
+        "section-3"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "exactTextSourceIds": [
+        "section-4"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "exactTextSourceIds": [
+        "section-5"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "exactTextSourceIds": [
+        "section-6"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "exactTextSourceIds": [
+        "section-8"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "exactTextSourceIds": [
+        "section-28"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "exactTextSourceIds": [
+        "section-29"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "exactTextSourceIds": [
+        "section-30"
+      ]
+    },
+    {
+      "ordinal": 9,
+      "exactTextSourceIds": [
+        "section-31"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "table-1",
+      "rowsMatch": true,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "sourceIds": [
+            "section-11"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "sourceIds": [
+            "section-12"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "sourceIds": [
+            "section-13"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "sourceIds": [
+            "section-14"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "sourceIds": [
+            "section-15"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "sourceIds": [
+            "section-16"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "sourceIds": [
+            "section-17"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "sourceIds": [
+            "section-18"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "sourceIds": [
+            "section-19"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "sourceIds": [
+            "section-20"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "sourceIds": [
+            "section-21"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "sourceIds": [
+            "section-22"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "sourceIds": [
+            "section-23"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "sourceIds": [
+            "section-24"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "sourceIds": [
+            "section-25"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "sourceIds": [
+            "section-26"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        }
+      ]
+    },
+    {
+      "id": "table-2",
+      "rowsMatch": true,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "sourceIds": [
+            "section-34"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "sourceIds": [
+            "section-35"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "sourceIds": [
+            "section-36"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "sourceIds": [
+            "section-37"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "sourceIds": [
+            "section-38"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "sourceIds": [
+            "section-39"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "sourceIds": [
+            "section-40"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "sourceIds": [
+            "section-41"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "sourceIds": [
+            "section-42"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "sourceIds": [
+            "section-43"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "sourceIds": [
+            "section-44"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "sourceIds": [
+            "section-45"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "sourceIds": [
+            "section-46"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "sourceIds": [
+            "section-47"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "sourceIds": [
+            "section-48"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "sourceIds": [
+            "section-49"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "sourceIds": [
+            "section-50"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "sourceIds": [
+            "section-51"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        }
+      ]
+    }
+  ],
+  "sourceMapping": [
+    {
+      "oldSourceId": "section-11",
+      "newSourceId": "section-1",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-12",
+      "newSourceId": "section-2",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-13",
+      "newSourceId": "section-3",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-14",
+      "newSourceId": "section-4",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-15",
+      "newSourceId": "section-5",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-16",
+      "newSourceId": "section-6",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-17",
+      "newSourceId": "section-7",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-18",
+      "newSourceId": "section-8",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-19",
+      "newSourceId": "section-9",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-20",
+      "newSourceId": "section-10",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-21",
+      "newSourceId": "section-11",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-22",
+      "newSourceId": "section-12",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-23",
+      "newSourceId": "section-13",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-24",
+      "newSourceId": "section-14",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-25",
+      "newSourceId": "section-15",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-26",
+      "newSourceId": "section-16",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-27",
+      "newSourceId": "section-17",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-28",
+      "newSourceId": "section-18",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-29",
+      "newSourceId": "section-19",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-30",
+      "newSourceId": "section-20",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-31",
+      "newSourceId": "section-21",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-32",
+      "newSourceId": "section-22",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-33",
+      "newSourceId": "section-23",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-34",
+      "newSourceId": "section-24",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-35",
+      "newSourceId": "section-25",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-36",
+      "newSourceId": "section-26",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-37",
+      "newSourceId": "section-27",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-38",
+      "newSourceId": "section-28",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-39",
+      "newSourceId": "section-29",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-40",
+      "newSourceId": "section-30",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-41",
+      "newSourceId": "section-31",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-42",
+      "newSourceId": "section-32",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-43",
+      "newSourceId": "section-33",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-44",
+      "newSourceId": "section-34",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-45",
+      "newSourceId": "section-35",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-46",
+      "newSourceId": "section-36",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-47",
+      "newSourceId": "section-37",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-48",
+      "newSourceId": "section-38",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-49",
+      "newSourceId": "section-39",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-50",
+      "newSourceId": "section-40",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-51",
+      "newSourceId": "section-41",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-52",
+      "newSourceId": "section-42",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-53",
+      "newSourceId": "section-43",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-54",
+      "newSourceId": "section-44",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-55",
+      "newSourceId": "section-45",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-56",
+      "newSourceId": "section-46",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-57",
+      "newSourceId": "section-47",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-58",
+      "newSourceId": "section-48",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-59",
+      "newSourceId": "section-49",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-60",
+      "newSourceId": "section-50",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-61",
+      "newSourceId": "section-51",
+      "sameSelector": true,
+      "sameText": true
+    },
+    {
+      "oldSourceId": "section-62",
+      "newSourceId": "section-52",
+      "sameSelector": true,
+      "sameText": true
+    }
+  ],
+  "removedSurroundingSourceIds": [
+    "section-1",
+    "section-2",
+    "section-3",
+    "section-4",
+    "section-5",
+    "section-6",
+    "section-7",
+    "section-8",
+    "section-9",
+    "section-10",
+    "section-63",
+    "section-64",
+    "section-65",
+    "section-66",
+    "section-67",
+    "section-68",
+    "section-69",
+    "section-70",
+    "section-71",
+    "section-72",
+    "section-73",
+    "section-74",
+    "section-75",
+    "section-76",
+    "section-77",
+    "section-78",
+    "section-79"
+  ],
+  "modelApiCalls": 0,
+  "imagePixelsInspected": false,
+  "publishedAt": "",
+  "pageAiSummaryExcluded": true,
+  "imageCountBefore": 15,
+  "imageCountAfter": 3
+}

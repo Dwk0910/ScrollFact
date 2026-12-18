@@ -1,0 +1,15 @@
+{
+  "type": "known failure regression with captured five candidates, not new holdout",
+  "primary": "캐시 크기 제한이 일반 캐시 동작/업로드에 무영향이라는 근거 없는 결론을 제거. wordingBasis에서 구체적인 원문 근거를 제시하고 최종문구에 반영.",
+  "preserve": [
+    "TTL 표 수치와 마지막 기타 제외 조건",
+    "캐시 락 단일 지역/동시 요청/미스 조건",
+    "캐시 허용 및 제외 조건 관계"
+  ],
+  "doNotCountAsSuccess": [
+    "단순 completed",
+    "빈카드로 모두 제거",
+    "근거 로그만 바꾸고 최종 무영향 단정은 유지"
+  ],
+  "limits": "1작업 최대3HTTP, 기존 핵심 호출로직; API 추가 반복 없음"
+}

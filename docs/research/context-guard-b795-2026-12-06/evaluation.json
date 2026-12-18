@@ -1,0 +1,17 @@
+{
+  "classification": "development_regression_not_holdout",
+  "changed": "base task prompt placed after complete100lessons",
+  "inputParsedEqual": true,
+  "generationConfigEqual": true,
+  "httpCalls": 2,
+  "elapsedMs": 17975,
+  "usage": {
+    "outputIncludingThoughts": 6608,
+    "promptTokenCount": 30691
+  },
+  "failed503Usage": "not_reported_not_zero",
+  "cards": 0,
+  "requiredRelationsFound": 0,
+  "requiredRelationsTotal": 3,
+  "productionEnabled": false
+}

@@ -1,0 +1,28 @@
+{
+  "kind": "independent_review_message_received",
+  "reviewer": "final_card_audit",
+  "recordedAtUtc": "2026-12-06T18:59:56.422996+00:00",
+  "rawAddressCorrectedWithoutServerRelocation": true,
+  "previousMissingSourceIdsNowCollected": [
+    "section-29",
+    "section-32"
+  ],
+  "exactSourceQuotes": 19,
+  "uniqueInspectionRows": 49,
+  "rawInspectionsPreserved": true,
+  "onlyUserPayloadChange": "context.definitionLists",
+  "systemAndGenerationConfigUnchanged": true,
+  "frozenCriteriaUnchanged": true,
+  "finalConnectionCriteriaEvaluated": false,
+  "newlyCollectedGeneralDefinitions": [
+    "section-1",
+    "section-2",
+    "section-4"
+  ],
+  "observedFabrication": false,
+  "limitations": [
+    "one development regression",
+    "inventory is not final intervention selection",
+    "no generalization or causality proof"
+  ]
+}

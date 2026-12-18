@@ -1,0 +1,17 @@
+{
+  "candidate": "wordingBasis before final card; five captured candidates supplied",
+  "status": "rejected_and_reverted",
+  "httpCalls": 3,
+  "elapsedMs": 50463,
+  "inputTokens": 23401,
+  "outputIncludingThoughtTokens": 21000,
+  "failure": [
+    "근거 로그가 무영향 단정을 반복하며 실제 근거를 주지 않음",
+    "기존 잘못된 후보 안내를 그대로 수용",
+    "추가 무영향 단정과 역방향 중복 카드 생성",
+    "109개 원문 중 최초 검토 목록28개만 출력"
+  ],
+  "notCausalComparison": "B707과 달리 후보5개를 공급해 후보/순서 효과 분리 불가. 이 조합의 실패만 확인.",
+  "productionFix": "미검토 원문도 repairTargets에 포함하고 새 inspection 행을 mergeRepair에 추가. 의미 품질 해결과 구분.",
+  "unseenEvaluation": false
+}

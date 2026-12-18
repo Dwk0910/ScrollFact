@@ -1,0 +1,21 @@
+{
+  "scope": "Existing Syncthing final 19-pair batch; no new document evaluation",
+  "structuralPending": [],
+  "positivePairs": [
+    "p82",
+    "p83"
+  ],
+  "manualAssessment": {
+    "p82": "Valid explicit revert action ends preservation.",
+    "p83": "Valid because conflict copy is deleted upon explicit revert; do not infer cluster winning means every local change is lost."
+  },
+  "evaluationCorrection": "Cluster version winning alone may preserve local modifications in a conflict copy. Earlier expectation of unconditional preservation failure was too broad; retain original-file vs copy distinction.",
+  "limitations": [
+    "Single observation",
+    "Negative controls limited to this batch",
+    "Observation receipt completeness is not semantic completeness",
+    "A-side claim selection can still omit statements",
+    "Fresh Discord original HTML unavailable; no AI evaluation"
+  ],
+  "servicePromoted": false
+}

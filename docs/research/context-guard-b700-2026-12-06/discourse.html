@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>How anonymous is the anonymous mode? - Product Support - Discourse Meta</title>
+    <meta name="description" content="In the anonymous mode, it is not clear how strong is this anonymity. 
+Are the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?">
+    <meta name="generator" content="Discourse 2026.12.0-latest - https://github.com/discourse/discourse version b69b9c02e63f78d44c1598919081d0e6406abf4f">
+<link rel="icon" type="image/png" href="https://global.discourse-cdn.com/meta/optimized/3X/b/3/b33be9538df3547fcf9d1a51a4637d77392ac6f9_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://global.discourse-cdn.com/meta/optimized/4X/b/1/2/b12885a6f292ceffc222608846855f25a272835b_2_180x180.jpeg">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1a1a1a">
+
+<meta name="color-scheme" content="light dark">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987" />
+
+<meta name="discourse-track-view-session-id" content="UaFYtHDI963yHka77CZjFMuH1G51C4nQ">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://meta.discourse.org/opensearch.xml" title="Discourse Meta Search">
+
+        <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987" hreflang="x-default" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=en" hreflang="en" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=zh_CN" hreflang="zh-CN" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=es" hreflang="es" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=fr" hreflang="fr" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=de" hreflang="de" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=pt_BR" hreflang="pt-BR" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=it" hreflang="it" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=ar" hreflang="ar" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=ja" hreflang="ja" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=ru" hreflang="ru" />
+      <link rel="alternate" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987?tl=ko" hreflang="ko" />
+
+    <link href="https://sea3.discourse-cdn.com/meta/stylesheets/color_definitions_meta-light_144_331_e89dcd672bfe4272723d9df009caecf05939fc72.css?__ws=meta.discourse.org" media="(prefers-color-scheme: light)" rel="stylesheet" class="light-scheme" data-scheme-id="144"/><link href="https://sea3.discourse-cdn.com/meta/stylesheets/color_definitions_meta-dark_145_331_9e80c9a5d989fa1ec1daa57dabbeb0cb233da38e.css?__ws=meta.discourse.org" media="(prefers-color-scheme: dark)" rel="stylesheet" class="dark-scheme" data-scheme-id="145"/>
+
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/automation_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="automation"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/boards_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="boards"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/chat_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="chat"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/checklist_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-ai_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-ai"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-assign_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-assign"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-cakeday_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-cakeday"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-chat-integration_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-chat-integration"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-customer-flair-plugin_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-customer-flair-plugin"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-data-explorer_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-data-explorer"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-details_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-doc-categories_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-doc-categories"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-events_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-events"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-gamification_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-gamification"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-github_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-github"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-hubspot_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-hubspot"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-lazy-videos_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-local-dates_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-math_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-math"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-new-features-feeds_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-new-features-feeds"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-personalized-feed_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-personalized-feed"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-presence_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-reactions_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-rewind_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-rewind"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-salesforce_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-salesforce"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-saved-searches_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-saved-searches"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-solved_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-solved"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-suggested-edits_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-suggested-edits"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-templates_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-theme-install-button_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-theme-install-button"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-topic-voting_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-user-notes_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-user-notes"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-workflows_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-workflows"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-yearly-review_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="discourse-yearly-review"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/footnote_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/hosted-site_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="hosted-site"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/live_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="live"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/poll_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/spoiler-alert_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/chat_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="chat_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-ai_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-ai_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-assign_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-assign_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-customer-flair-plugin_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-customer-flair-plugin_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-events_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-events_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-gamification_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-gamification_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-reactions_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-rewind_mobile_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-rewind_mobile"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/chat_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="chat_desktop"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-ai_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-ai_desktop"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-events_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-events_desktop"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-gamification_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-gamification_desktop"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/discourse-reactions_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/poll_desktop_271b0310002ed7864c62a1598441c67a6dffc667.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_264_8e0e88979677df08eb55cd7e0d04238b2486cec1.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="264" data-theme-name="custom header links (icons)"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_409_9121ba3f11d79ad513a78b04b41825a2f35cdca8.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="409" data-theme-name="custom topic list ads"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_334_d400e9b01663f28be003a70748246104ee19e672.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="334" data-theme-name="design experiments"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_129_6530cfaea12ca02c8ce8d9e7fedda9982ab1ba10.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="129" data-theme-name="discotoc"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_171_eb72de978605e1fcfd50958000fc52a5b27e19dd.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="171" data-theme-name="discourse icon"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_428_33600403d8b8ae29c0166385f62859a99fe40a16.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="428" data-theme-name="discourse lucide icons"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_425_fea83b9101e0698073bc67517a569403723ae6f4.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="425" data-theme-name="discourse meta embed component"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_440_737b4380f290c6f49073d0d911104d5dfddbb255.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="440" data-theme-name="discourse pele"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_222_1683b29f48b0b40225f238a4ed74f9d26ffec5b6.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="222" data-theme-name="docs card filter"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_412_5b326aaee0b4e1fe87b86e2a7c30a090ddbd6722.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="412" data-theme-name="ftee badges"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_180_4ac64e1ecdb2242794f5efd29e7eb32b05e17867.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="180" data-theme-name="placeholder forms"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_202_630e0b9e05b85c9b32dafe3a2d9cb962acf4a3b2.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="202" data-theme-name="reply template"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_279_f5299651d52e903e444a703eaf01b32dd98cda60.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="279" data-theme-name="sidebar theme toggle"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_155_4056a52d91943fce66cbb77c11ec7695872ca2bc.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="155" data-theme-name="tag icons"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_208_900e4f2d7eb1d252578ead128bc804ff6bc55f59.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="208" data-theme-name="team pm likes"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_184_79839566dae41016799912c2d06f409c2f974a6e.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="184" data-theme-name="topic thumbnails"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_230_9db44e96aa17be5192943aceeaaf3e58ce32b5ec.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="230" data-theme-name="unformatted code detector"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_236_2e0f17c3c3b704112d6b7aed99fccd0549731fc9.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="236" data-theme-name="user card directory"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_309_a42a73942719fbb09d5d7d1705554457777faf60.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="309" data-theme-name="whisper warning"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_331_4be3c2cdda44eb6e3542c52e57916e5a595dc820.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="331" data-theme-name="meta branded"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_404_94f9a80e63f4058dde826dbd72953ff91aaf6c3a.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="404" data-theme-name="collapse ai triage whispers"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_194_7695538da95410435111260c42db238e6d696621.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="194" data-theme-name="create-poll-first"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_379_fc6f996dd16ca3e7782e750cf7256139807b1bc5.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="379" data-theme-name="developer guides noedit"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_439_5a25a09841536d499619f6989a70b1508e6070b4.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="439" data-theme-name="discovery sidebar"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_437_8e01b39148090faacaf1d29224676c0fa6617089.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="437" data-theme-name="fix: ai usage tables"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_358_10e688587cf2febb63f43aa13441276d3d3be709.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="358" data-theme-name="hide &#39;check doc&#39;"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_165_c915d9ba3751778034c8a262b5c21ce19a6f486a.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="165" data-theme-name="hide sidebar for anon - hidden whispers for non-staff"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_298_abdf3e90cf4faee564c83a09c3f144eb3a5fe67d.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="298" data-theme-name="logo avatar exception"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_421_8eede74bc7a4934b323311b40660ce0b594dc9cb.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="421" data-theme-name="meta branded hotfixes"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_436_6e99599e4ba00db6a5090bedaa522e5b9eae62ef.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="436" data-theme-name="meta branded livestream layout fix"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_418_258a9137d17b819e199aa376b2a1cc8b322f63f1.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="418" data-theme-name="sales mutual action plan table styling"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_267_77d2c1c529037f7488e704369a69afedbcb6d95f.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="267" data-theme-name="tech advocate only group assign header button"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_434_66abd997626949d94034023f3a5372ba19b40088.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="434" data-theme-name="tech advocate only whisper toggle re-positioning"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/common_theme_355_c21243f8e58f1387d9129bfe77f09bef507f969b.css?__ws=meta.discourse.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="355" data-theme-name="topic voting customisations"/>
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/mobile_theme_180_e9eed7d83c47440dfae434ebb040b9a7fc4296db.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="180" data-theme-name="placeholder forms"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/mobile_theme_184_a0f13f7c7552c3cba0f487fb9e56d0513587a189.css?__ws=meta.discourse.org" media="(width < 40rem)" rel="stylesheet" data-target="mobile_theme" data-theme-id="184" data-theme-name="topic thumbnails"/>
+  <link href="https://sea3.discourse-cdn.com/meta/stylesheets/desktop_theme_222_0c7df098b4e33b34ca5d3cb98ba1ed06ebcd658e.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="222" data-theme-name="docs card filter"/>
+<link href="https://sea3.discourse-cdn.com/meta/stylesheets/desktop_theme_427_bfeeb5793d21bc3d1363ef8f1b934ec94df47325.css?__ws=meta.discourse.org" media="(width >= 40rem)" rel="stylesheet" data-target="desktop_theme" data-theme-id="427" data-theme-name="full width (center-main-outlet)"/>
+
+
+
+
+    <meta http-equiv="origin-trial" content="Avxkn9pqiyK+1F1LLCIuXTFKanihzkcBp9P63oOYbFG3xZdBX56KG7ffcvWPy2R1QrcGCtLSXEEx+BEz8m95+AwAAABTeyJvcmlnaW4iOiJodHRwczovL21ldGEuZGlzY291cnNlLm9yZzo0NDMiLCJmZWF0dXJlIjoiQmFkZ2luZyIsImV4cGlyeSI6MTU1NjIyNDYwM30=">
+<script defer="" data-domain="meta.discourse.org,rollup-meta.discourse.org,rollup-all.discourse.org" src="https://www.discourse.org/js/script.outbound-links.tagged-events.js" nonce="PkLdowGjhmECjunBRzxv3G8yF"></script>
+<meta name="ahrefs-site-verification" content="07293e630779edf08a6b9b4d1e302e1a182ba6e2861118d7a92b66ea08fb11b0">
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;How anonymous is the anonymous mode?&#39;" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987.rss" />
+    <meta property="og:site_name" content="Discourse Meta" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://global.discourse-cdn.com/meta/original/4X/c/8/9/c899fb03a18cb86f3e071e2c8bc20a09fd9975d0.jpeg" />
+<meta property="og:image" content="https://global.discourse-cdn.com/meta/original/4X/c/8/9/c899fb03a18cb86f3e071e2c8bc20a09fd9975d0.jpeg" />
+<meta property="og:url" content="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987" />
+<meta name="twitter:url" content="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987" />
+<meta property="og:title" content="How anonymous is the anonymous mode?" />
+<meta name="twitter:title" content="How anonymous is the anonymous mode?" />
+<meta property="og:description" content="In the anonymous mode, it is not clear how strong is this anonymity.  Are the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?" />
+<meta name="twitter:description" content="In the anonymous mode, it is not clear how strong is this anonymity.  Are the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?" />
+<meta property="og:article:section" content="Product Support" />
+<meta property="og:article:section:color" content="CE96C9" />
+<meta property="og:article:tag" content="anonymous-mode" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="1 min 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="21 ❤" />
+<meta property="article:published_time" content="2022-06-15T01:43:35+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    <link rel="alternate" type="text/markdown" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987.md">
+    
+<script type="application/ld+json">{"@context":"http://schema.org","@type":"QAPage","name":"How anonymous is the anonymous mode?","datePublished":"2022-06-15T01:43:35.210Z","mainEntity":{"@type":"Question","answerCount":6,"author":{"@type":"Person","name":"elopio","url":"https://meta.discourse.org/u/elopio"},"dateModified":"2022-06-15T01:43:35.378Z","datePublished":"2022-06-15T01:43:35.210Z","name":"How anonymous is the anonymous mode?","text":"In the anonymous mode, it is not clear how strong is this anonymity.\n\nAre the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?","upvoteCount":2,"suggestedAnswer":[{"@type":"Answer","author":{"@type":"Person","name":"ClawdiaWolf","url":"https://meta.discourse.org/u/ClawdiaWolf"},"dateModified":"2022-06-15T02:58:24.784Z","datePublished":"2022-06-15T02:58:24.757Z","text":"There’s really only two ways that I know of to deanonymize an anonymous mode account, one is IP matching the accounts and the other would be checking the mapping records in the database that maps the anonymous accounts to the real user.","upvoteCount":3,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/2"},{"@type":"Answer","author":{"@type":"Person","name":"RGJ","url":"https://meta.discourse.org/u/RGJ"},"dateModified":"2022-06-15T06:40:07.544Z","datePublished":"2022-06-15T06:40:07.518Z","text":"The IP address method is not reliable.\n\nYes, any admin can look it up.","upvoteCount":5,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/3"},{"@type":"Answer","author":{"@type":"Person","name":"ClawdiaWolf","url":"https://meta.discourse.org/u/ClawdiaWolf"},"dateModified":"2022-06-16T12:12:18.022Z","datePublished":"2022-06-16T12:12:17.682Z","text":"Sorry, a bad habit slipped in there when I replied. On a rather large instance I’m a moderator on I get yelled at for posting responses that are too detailed, so I tend to answer the question without going into too much detail. I forgot that here it’s actually okay to get into the details. :slight_smile:\n\nThank you for posting that link, I knew I’d seen an DE query on here that could look it up with a topic and post id before but couldn’t find it when searching. :slight_smile:\n\nI don’t usually need to do that kind of lookup so I usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users. :slight_smile:","upvoteCount":3,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/4"},{"@type":"Answer","author":{"@type":"Person","name":"RGJ","url":"https://meta.discourse.org/u/RGJ"},"dateModified":"2022-06-16T12:21:17.787Z","datePublished":"2022-06-16T12:21:17.764Z","text":"[image] Claudia:\n\nI usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users.\n\nYou might want to minimize the amount of privacy that you violate :wink:","upvoteCount":0,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/5"},{"@type":"Answer","author":{"@type":"Person","name":"ClawdiaWolf","url":"https://meta.discourse.org/u/ClawdiaWolf"},"dateModified":"2022-06-16T12:31:44.023Z","datePublished":"2022-06-16T12:25:08.673Z","text":"[image] Richard - Communiteq:\n\nYou might want to minimize the amount of privacy that you violate :wink:\n\nWe don’t use anonymous mode for general posting. We use it to run short story contests where the stories are posted anonymously and after voting closes the posters are revealed. The DE query we use is only used by the script that runs at the end of the contest to change the post owners to the real users. :slight_smile:","upvoteCount":5,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/6"},{"@type":"Answer","author":{"@type":"Person","name":"RGJ","url":"https://meta.discourse.org/u/RGJ"},"dateModified":"2022-06-16T12:53:56.264Z","datePublished":"2022-06-16T12:53:56.245Z","text":"That’s a pretty cool use case for the anonymous posting function!","upvoteCount":3,"url":"https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/7"}]}}</script>
+  </head>
+  <body class="crawler ">
+    
+    <header>
+  <a href="/">Discourse Meta</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/how-anonymous-is-the-anonymous-mode/229987">How anonymous is the anonymous mode?</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/support/6" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #CE96C9'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Product Support</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+        <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+          <meta itemprop="name" content="How anonymous is the anonymous mode?" />
+          <link itemprop="item" href="https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987" />
+          <meta itemprop="position" content="2" />
+        </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://meta.discourse.org/tag/anonymous-mode' class='discourse-tag' rel="tag">anonymous-mode</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="https://schema.org/QAPage">
+      <meta itemprop='name' content='How anonymous is the anonymous mode?'>
+      <link itemprop='url' href='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987'>
+      <meta itemprop='datePublished' content='2022-06-15T01:43:35Z'>
+      <meta itemprop='keywords' content='anonymous-mode'>
+
+      <section class="ai-published-summary">
+  <h2>AI-generated summary</h2>
+  <div class="ai-published-summary__text" itemprop="abstract">
+    <p>A discussion about the anonymity of Discourse’s anonymous mode is underway. <a href="/t/-/229987/1">elopio</a> inquires about the strength of this anonymity, wondering if admins can identify users. <a href="/t/-/229987/2">ClawdiaWolf</a> shares that admins can deanonymize users through IP matching or database mapping records. However, <a href="/t/-/229987/3">RGJ</a> points out that <strong>any admin can look up the user’s identity</strong> via a <a href="https://meta.discourse.org/t/32566?silent=true">data explorer</a> query.</p>
+<p><a href="/t/-/229987/4">ClawdiaWolf</a> reveals that she uses a query to dump the 20 most recent anonymous mode accounts and their associated users, but <a href="/t/-/229987/5">RGJ</a> advises minimizing privacy violations. <a href="/t/-/229987/6">ClawdiaWolf</a> explains that their community uses anonymous mode for short story contests, where the posters are revealed after voting closes, and the query is only used by a script to change the post owners to the real users. <a href="/t/-/229987/7">RGJ</a> finds this to be a <strong>cool use case</strong> for the anonymous posting function.</p>
+  </div>
+</section>
+
+
+        <div itemprop="mainEntity" itemscope="itemscope" itemtype="https://schema.org/Question">
+          <meta itemprop='answerCount' content='6'><meta itemprop='datePublished' content='2022-06-15T01:43:35Z'><meta itemprop='name' content='How anonymous is the anonymous mode?'><meta itemprop='upvoteCount' content='2'>
+
+
+          <div id='post_1' data-qa-question="true" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/elopio'><span itemprop="name">elopio</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/elopio'>
+                (Leo Arias)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2022-06-15T01:43:35Z' class='post-time'>
+                    June 15, 2022,  1:43am
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-15T01:43:35Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>In the <a href="https://meta.discourse.org/t/enabling-and-using-anonymous-mode/155638">anonymous mode</a>, it is not clear how strong is this anonymity.</p>
+<p>Are the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?</p>
+            </div>
+
+
+
+            
+
+
+          </div>
+          <div id='post_2' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/ClawdiaWolf'><span itemprop="name">ClawdiaWolf</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/ClawdiaWolf'>
+                (Claudia)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-15T02:58:24Z' class='post-time'>
+                    June 15, 2022,  2:58am
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-15T02:58:24Z'>
+              <span itemprop="position">2</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>There’s really only two ways that I know of to deanonymize an anonymous mode account, one is IP matching the accounts and the other would be checking the mapping records in the database that maps the anonymous accounts to the real user.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='3'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/2'>
+          </div>
+          <div id='post_3' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/RGJ'><span itemprop="name">RGJ</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/RGJ'>
+                (Richard - Communiteq)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-15T06:40:07Z' class='post-time'>
+                    June 15, 2022,  6:40am
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-15T06:40:07Z'>
+              <span itemprop="position">3</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>The IP address method is not reliable.</p>
+<p>Yes, <a href="https://meta.discourse.org/t/protect-spam-via-anonym-mode/227569/5">any admin can look it up</a>.</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='5'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/3'>
+          </div>
+          <div id='post_4' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/ClawdiaWolf'><span itemprop="name">ClawdiaWolf</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/ClawdiaWolf'>
+                (Claudia)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-16T12:12:17Z' class='post-time'>
+                    June 16, 2022, 12:12pm
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-16T12:12:18Z'>
+              <span itemprop="position">4</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>Sorry, a bad habit slipped in there when I replied. On a rather large instance I’m a moderator on I get yelled at for posting responses that are too detailed, so I tend to answer the question without going into too much detail. I forgot that here it’s actually okay to get into the details. <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+<p>Thank you for posting that link, I <em>knew</em> I’d seen an DE query on here that could look it up with a topic and post id before but couldn’t find it when searching. <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+<p>I don’t usually need to do that kind of lookup so I usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users. <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='3'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/4'>
+          </div>
+          <div id='post_5' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/RGJ'><span itemprop="name">RGJ</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/RGJ'>
+                (Richard - Communiteq)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-16T12:21:17Z' class='post-time'>
+                    June 16, 2022, 12:21pm
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-16T12:21:17Z'>
+              <span itemprop="position">5</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <aside class="quote no-group" data-username="ClawdiaWolf" data-display-name="Claudia" data-post="4" data-topic="229987">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="https://sea3.discourse-cdn.com/meta/user_avatar/meta.discourse.org/clawdiawolf/48/262518_2.png" class="avatar"> Claudia:</div>
+<blockquote>
+<p>I usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users.</p>
+</blockquote>
+</aside>
+<p>You might want to minimize the amount of privacy that you violate <img src="https://emoji.discourse-cdn.com/twitter/wink.png?v=15" title=":wink:" class="emoji" alt=":wink:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='0'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/5'>
+          </div>
+          <div id='post_6' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/ClawdiaWolf'><span itemprop="name">ClawdiaWolf</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/ClawdiaWolf'>
+                (Claudia)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-16T12:25:08Z' class='post-time'>
+                    June 16, 2022, 12:25pm
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-16T12:31:44Z'>
+              <span itemprop="position">6</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <aside class="quote no-group" data-username="RGJ" data-display-name="Richard - Communiteq" data-post="5" data-topic="229987">
+<div class="title">
+<div class="quote-controls"></div>
+<img alt="" width="24" height="24" src="https://sea3.discourse-cdn.com/meta/user_avatar/meta.discourse.org/rgj/48/523185_2.png" class="avatar"> Richard - Communiteq:</div>
+<blockquote>
+<p>You might want to minimize the amount of privacy that you violate <img src="https://emoji.discourse-cdn.com/twitter/wink.png?v=15" title=":wink:" class="emoji" alt=":wink:" loading="lazy" width="20" height="20"></p>
+</blockquote>
+</aside>
+<p>We don’t use anonymous mode for general posting. We use it to run short story contests where the stories are posted anonymously and after voting closes the posters are revealed. The DE query we use is only used by the script that runs at the end of the contest to change the post owners to the real users. <img src="https://emoji.discourse-cdn.com/twitter/slight_smile.png?v=15" title=":slight_smile:" class="emoji" alt=":slight_smile:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='5'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/6'>
+          </div>
+          <div id='post_7' itemprop="suggestedAnswer" itemscope="itemscope" itemtype="https://schema.org/Answer" class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://meta.discourse.org/u/RGJ'><span itemprop="name">RGJ</span></a>
+                  <meta itemprop='url' content='https://meta.discourse.org/u/RGJ'>
+                (Richard - Communiteq)
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop="datePublished" datetime='2022-06-16T12:53:56Z' class='post-time'>
+                    June 16, 2022, 12:53pm
+                  </time>
+                  <meta itemprop='dateModified' content='2022-06-16T12:53:56Z'>
+              <span itemprop="position">7</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <p>That’s a pretty cool use case for the anonymous posting function!</p>
+            </div>
+
+
+
+            
+
+<meta itemprop='upvoteCount' content='3'><meta itemprop='url' content='https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987/7'>
+          </div>
+
+        </div>
+    </div>
+
+
+    <div id="related-topics" class="more-topics__list " role="complementary" aria-labelledby="related-topics-title">
+  <h3 id="related-topics-title" class="more-topics__list-title">
+    Related topics
+  </h3>
+  <div class="topic-list-container" itemscope itemtype='http://schema.org/ItemList'>
+    <meta itemprop='itemListOrder' content='http://schema.org/ItemListOrderDescending'>
+    <table class='topic-list'>
+      <thead>
+        <tr>
+          <th>Topic</th>
+          <th></th>
+          <th class="replies">Replies</th>
+          <th class="views">Views</th>
+          <th>Activity</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="topic-list-item" id="topic-list-item-227569">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='1'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://meta.discourse.org/t/protect-spam-via-anonym-mode/227569' class='title raw-link raw-topic-link'>Protect spam via anonym mode</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/support/6' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #CE96C9'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Product Support</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://meta.discourse.org/tag/anonymous-mode/525' class='discourse-tag'>anonymous-mode</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>4</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>889</span>
+            </td>
+            <td>
+              May 20, 2022
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-111067">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='2'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://meta.discourse.org/t/finding-originating-account-of-anonymous-posts/111067' class='title raw-link raw-topic-link'>Finding originating account of anonymous posts</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/support/6' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #CE96C9'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Product Support</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>7</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>15752</span>
+            </td>
+            <td>
+              March 11, 2019
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-256567">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='3'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://meta.discourse.org/t/if-a-user-post-an-anonymous-topic-is-he-really-anonymous-to-admin-and-hosting-company/256567' class='title raw-link raw-topic-link'>If a user post an anonymous topic, is he really anonymous to admin and hosting company?</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/community-building/65' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #12A89D'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Community Building</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://meta.discourse.org/tag/chat/317' class='discourse-tag'>chat</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>3</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>1213</span>
+            </td>
+            <td>
+              February 28, 2023
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-69434">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='4'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://meta.discourse.org/t/anonomous-mode-description-groups/69434' class='title raw-link raw-topic-link'>Anonomous Mode Description/Groups?</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/support/6' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #CE96C9'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Product Support</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>4</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>904</span>
+            </td>
+            <td>
+              September 6, 2017
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-33488">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='5'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://meta.discourse.org/t/can-staff-be-able-to-see-real-author-of-anonymous-posts/33488' class='title raw-link raw-topic-link'>Can staff be able to see real author of anonymous posts</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/contribute/feature/2' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #0088CC'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Feature</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://meta.discourse.org/tag/anonymous-mode/525' class='discourse-tag'>anonymous-mode</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>9</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>2983</span>
+            </td>
+            <td>
+              June 8, 2025
+            </td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">Categories </a>
+        </span>
+      </li>
+      
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/tos' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='https://www.discourse.org/privacy' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, best viewed with JavaScript enabled</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

@@ -84,13 +84,23 @@ final class CommentCoverageResearch {
             String id=it.next();var actual=coverage.path(id);var segments=expected.path(id).path("properties");
             if(!actual.isObject()||actual.size()!=segments.size()) throw invalid();
             for(var names=segments.fieldNames();names.hasNext();) {
-                var value=actual.path(names.next());var indexes=value.path("positionIndexes");var kind=value.path("treatment").asText();
+                String sourceRef=names.next();
+                var value=actual.path(sourceRef);var indexes=value.path("positionIndexes");var kind=value.path("treatment").asText();
                 if(!value.isObject()||value.size()!=2||!indexes.isArray()||!Set.of("represented","quoted_only","background","acknowledgement").contains(kind)) throw invalid();
                 if(kind.equals("represented")==indexes.isEmpty()) throw invalid();
                 var seen=new HashSet<Integer>();
                 for(var index:indexes) {
                     if(!index.isIntegralNumber()||!index.canConvertToInt()||index.intValue()<0
                         ||index.intValue()>=positions.at("/commentPositions/"+id).size()||!seen.add(index.intValue())) throw invalid();
+                    // A valid array index is not evidence that this source was represented.
+                    // Every claimed position must itself cite the segment (or its whole comment).
+                    var position=positions.at("/commentPositions/"+id).get(index.intValue());
+                    boolean cites=false;
+                    for(String field:List.of("positionQuoteRefs","reasonQuoteRefs"))
+                        for(var ref:position.path(field))
+                            cites |= ref.asText().equals(sourceRef)||ref.asText().equals("all");
+                    if(!cites)throw new ReaderValidationFailure("COVERAGE_REFERENCE_MISMATCH",
+                        "/coverage/"+id+"/"+sourceRef+"/positionIndexes");
                 }
             }
         }

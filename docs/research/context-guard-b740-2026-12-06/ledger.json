@@ -1,0 +1,49 @@
+[ {
+  "label" : "pages-inventory-linker",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796541558464,
+  "contract" : "context-condition-linker",
+  "caseSha256" : "988e22472a952105ccfff858c06d93337e223df91717cb394d3892bb4a6ff410",
+  "promptSha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceCount" : 22,
+  "sourceCharacters" : 1766,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "006f830dca35dba6a933753ff26a29b58263ec4b9edb773b626f70bcda523557",
+  "usage" : {
+    "promptTokenCount" : 2402,
+    "candidatesTokenCount" : 1411,
+    "totalTokenCount" : 3813,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 2402
+    } ],
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "failed",
+  "errorType" : "ReaderValidationFailure",
+  "code" : "invalid_reader_output",
+  "reason" : "CONTEXT_QUALIFICATION_AUDIT",
+  "location" : "claim",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 3615,
+    "inputTokens" : 2402,
+    "outputTokens" : 1411,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796541562611,
+  "requestId" : "1ab26954-73f3-4c81-a061-12c5b3dbe141",
+  "elapsedMs" : 4147
+} ]

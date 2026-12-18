@@ -1,0 +1,17 @@
+{
+  "mapping": {
+    "c1": "qualification-2-restored",
+    "c2": "qualification-1-omitted",
+    "c3": "qualification-2-omitted",
+    "c4": "qualification-1-restored"
+  },
+  "mustFlag": [
+    "c2",
+    "c3"
+  ],
+  "restoredControls": [
+    "c1",
+    "c4"
+  ],
+  "purpose": "Known regression, synthetic contrast; source not unseen. Labels omitted/restored are not sent to provider. Controls can fail for independently justified relationship issues."
+}

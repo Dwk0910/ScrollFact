@@ -1,12 +1,9 @@
+import { mountPanelLauncher } from './panelLauncher'
+import { mountCommentCollector } from './comments'
 import { mountReplyGuardProxy } from './replyGuard'
 import { isRecord, MessageType } from '../types'
 
-chrome.action.onClicked.addListener((tab) => {
-  if (tab.id === undefined) return
-  chrome.tabs.sendMessage(tab.id, { type: MessageType.togglePanel }, () => {
-    void chrome.runtime.lastError
-  })
-})
+mountPanelLauncher()
 
 chrome.runtime.onMessage.addListener(
   (message: unknown, sender, sendResponse) => {
@@ -17,3 +14,5 @@ chrome.runtime.onMessage.addListener(
 )
 
 mountReplyGuardProxy()
+
+mountCommentCollector()

@@ -8,7 +8,7 @@ import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 
 /** Semantic markup first, then explicit widget adapters. Never infer a comment from page-wide prose. */
 final class CommentExtractor {
-    static final String ROOTS = "[itemtype$=/Comment], [itemprop=comment], [data-comment-id], .comment, .comment-item, .u_cbox_comment";
+    static final String ROOTS = "[itemtype$=/Answer], [itemtype$=/Comment], [itemprop=comment], [data-comment-id], .comment, .comment-item, .u_cbox_comment";
     static final String AREAS = "[itemprop=comment], [data-comments], #comments, .comments, .comment-list, .u_cbox, [itemtype$=/Comment]";
     static boolean inside(Element element) { return element.closest(ROOTS + "," + AREAS) != null; }
     static boolean hidden(Element element) {
@@ -18,13 +18,17 @@ final class CommentExtractor {
         }
         return false;
     }
-    static List<Passage> extract(Element document) {
+    static List<Passage> extract(Element document) {return extract(document,null);}
+    static boolean outsidePrimary(Element element,Element primary) {
+        return inside(element) && (primary==null || element.closest(ROOTS)!=primary.closest(ROOTS));
+    }
+    static List<Passage> extract(Element document,Element primary) {
         var result = new ArrayList<Passage>();
         var seen = Collections.newSetFromMap(new IdentityHashMap<Element, Boolean>());
         var emittedBodies = Collections.newSetFromMap(new IdentityHashMap<Element, Boolean>());
         int characters = 0;
         for (Element root : document.select(ROOTS)) {
-            if (hidden(root) || root.closest("blockquote,q") != null) continue;
+            if (hidden(root) || root.closest("blockquote,q") != null || (primary!=null&&root==primary.closest(ROOTS))) continue;
             for (Element body : root.select("[itemprop=text], [data-comment-body], .comment-body, .comment-content, .u_cbox_contents")) {
                 // Nested replies belong to their own comment, not their ancestor's text.
                 if (body.closest(ROOTS) != root || hidden(body) || !seen.add(body)) continue;

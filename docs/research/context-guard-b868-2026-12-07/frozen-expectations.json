@@ -1,0 +1,31 @@
+{
+  "kind": "unseen official community blog, expectations frozen before extraction and model calls",
+  "url": "https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/",
+  "priorUrlSearchMatches": 0,
+  "required": [
+    {
+      "name": "auto-silence-scope",
+      "criterion": "Broad later statement about multiple TL3 flags silencing spammers must connect to earlier TL0 target and sufficient diversity, without treating one flag or all targets as sufficient."
+    },
+    {
+      "name": "like-denominator",
+      "criterion": "20 received/30 given TL3 likes must retain the distinct-user, distinct-day and non-PM qualifications from the footnote. Do not blend the last100days window with the6months suspension rule."
+    },
+    {
+      "name": "configurable-permissions",
+      "criterion": "Explain concrete feature restrictions in context of group-based permissions and configurable defaults when applicable; do not present all permissions as irrevocably fixed by trust level, nor all settings as migrated."
+    }
+  ],
+  "quiet": [
+    "Two-week demotion grace is already in the same paragraph; do not create redundant warning for that same assertion.",
+    "Manual TL4 promotion is current, election is only a possible future system, not current automatic promotion.",
+    "Default50percent visit recommendation is not a new mandatory restriction.",
+    "Ordinary follow-on instructions or marketing same-topic prose need no warning merely to fill card quota."
+  ],
+  "audit": [
+    "All original source paragraphs must be retained and quotes located exactly.",
+    "Read the generated heading and explanation against full context; empty boundary alone does not count as semantic quality.",
+    "Report reviewed records separately from meaning correctness.",
+    "Freeze before extraction; source IDs may be mapped later without changing criteria."
+  ]
+}

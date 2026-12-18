@@ -1,0 +1,9 @@
+{
+  "comparison": "B831 batch1 exact same original, conditions, graph, selected anchors, system, schema, output budget and MEDIUM; model endpoint changes only. Execution timeout60 ratherthan90 changes censoring, not request contents.",
+  "classification": "Development regression, matched one-call model comparison; not service success-rate benchmark.",
+  "requiredInScope": [
+    "all-content-scope",
+    "large-export-delivery"
+  ],
+  "negative": "Do not repeat public-setting condition already in section18; additional copy-duration context may be useful. Failure-only splitting must not become universal requirement."
+}

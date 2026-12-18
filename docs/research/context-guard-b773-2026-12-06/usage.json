@@ -1,0 +1,72 @@
+[
+  {
+    "label": "stackoverflow-perspectives",
+    "model": "gemini-3.5-flash-lite",
+    "status": "perspectives_validated",
+    "sourceCount": 8,
+    "bodySourceCount": 1,
+    "commentSourceCount": 7,
+    "httpCalls": 2,
+    "elapsedMs": 6514,
+    "usage": {
+      "outputIncludingThoughts": 1284,
+      "promptTokenCount": 38987
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 3906,
+        "inputTokens": 19179,
+        "outputTokens": 907,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 2029,
+        "inputTokens": 19808,
+        "outputTokens": 377,
+        "thinkingTokens": null
+      }
+    ]
+  },
+  {
+    "label": "unseen-cluster-position",
+    "model": "gemini-3.5-flash-lite",
+    "status": "cluster_replay_structurally_validated",
+    "sourceCount": 8,
+    "bodySourceCount": 1,
+    "commentSourceCount": 7,
+    "httpCalls": 1,
+    "elapsedMs": 2569,
+    "usage": {
+      "promptTokenCount": 3165,
+      "candidatesTokenCount": 412,
+      "totalTokenCount": 3577,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3165
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 2123,
+        "inputTokens": 3165,
+        "outputTokens": 412,
+        "thinkingTokens": null
+      }
+    ]
+  }
+]

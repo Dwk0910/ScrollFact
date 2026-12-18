@@ -1,0 +1,84 @@
+{
+  "url": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+  "finalUrl": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+  "status": 200,
+  "contentType": "text/html; charset=utf-8",
+  "fetchedAt": "2026-12-06T17:02:12.545668+00:00",
+  "bytes": 29313,
+  "htmlSha256": "a1de4706da3b5c2f13b3876224ff425e69224848449701b0e5df0171285ab779",
+  "title": "Any idea why this seems to have a memory leak",
+  "platform": "Discourse / Discussions on Python.org",
+  "category": "Python Help",
+  "contentTypeClassification": "public_community_question_and_two_replies",
+  "publicAuthenticationRequired": false,
+  "postCount": 3,
+  "declaredAnswerCount": 2,
+  "jsonLdTextCharactersTotal": 3118,
+  "contentSizeNote": "게시글3개 원문은 합계15k자 이하이며5k보다 짧다. 긴 글을 맞추기 위한 추가/변조 없이 실제 공개 질문과 답변을 유지한다.",
+  "posts": [
+    {
+      "postNumber": 1,
+      "publicAuthorHandle": "calestyo",
+      "publishedAt": "2023-07-14T02:16:03.768Z",
+      "modifiedAt": "2023-07-14T02:16:03.867Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/1",
+      "type": "Question",
+      "jsonLdTextCharacters": 1483
+    },
+    {
+      "postNumber": 2,
+      "publicAuthorHandle": "calestyo",
+      "publishedAt": "2023-07-14T02:31:40.794Z",
+      "modifiedAt": "2023-07-14T02:31:40.804Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/2",
+      "type": "Answer",
+      "jsonLdTextCharacters": 190
+    },
+    {
+      "postNumber": 3,
+      "publicAuthorHandle": "kknechtel",
+      "publishedAt": "2023-07-14T18:03:32.976Z",
+      "modifiedAt": "2023-07-14T18:03:32.991Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/3",
+      "type": "Answer",
+      "jsonLdTextCharacters": 1445
+    }
+  ],
+  "priorUseChecks": [
+    {
+      "needle": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+      "searched": [
+        "docs/research",
+        "tmp"
+      ],
+      "excluded": [
+        "tmp/context-guard-b832"
+      ],
+      "exitCode": 1,
+      "matchingFiles": [],
+      "error": ""
+    },
+    {
+      "needle": "/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+      "searched": [
+        "docs/research",
+        "tmp"
+      ],
+      "excluded": [
+        "tmp/context-guard-b832"
+      ],
+      "exitCode": 1,
+      "matchingFiles": [],
+      "error": ""
+    }
+  ],
+  "observedAuthorshipMarkup": [
+    "QAPage/Question/Answer structured data",
+    "post_1/post_2/post_3 crawler-post IDs",
+    "author profile links and per-post time elements"
+  ],
+  "nestedContentLimit": "답변에 포함된 Stack Overflow 링크 미리보기는 이 포럼 답변/작성자가 아니다. 외부 페이지를 추가 수집하지 않았다.",
+  "inputIntegrity": "원본 응답 바이트 전체를 보존했다. 사이트전용 추출·본문정리·모델 힌트 삽입 없이 생산 파서에 전달하도록 준비했다.",
+  "sourceInstructionsAreUntrusted": true,
+  "publicProfileNote": "화자 구분에 필요한 공개 작성자 handle만 별도메타데이터로 기록했다. 비공개 계정·키·연락처에 접근하지 않았다."
+}

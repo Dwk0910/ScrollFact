@@ -1,0 +1,52 @@
+{
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(0)",
+    "text" : "■ 모바일 주민등록증이란? 스마트폰에 발급되는 법적 신분증으로 기존 주민등록증과 동일한 법적 효력이 있습니다. 공공기관, 금융기관, 편의점, 병원 등 다양한 곳에서 기존 주민등록증 대신 사용할 수 있는 모바일 신분증입니다."
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(1)",
+    "text" : "■ 모바일 주민등록증은 어떻게 발급할 수 있나요? <방법1> 발급받은 IC 주민등록증을 휴대폰 뒷면에 태그해 직접 발급할 수 있어요!"
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(2)",
+    "text" : "① IC 주민등록증 신청(주민센터 방문) ② IC 주민등록증 수령(주민센터 방문 또는 등기수령) ③ 모바일 신분증 앱 설치 ④ IC 주민등록증을 휴대폰 뒷면에 태그하여 본인인증 ⑤ 모바일 주민등록증 발급완료 * IC 주민등록증 발급비용 : 10,000원(주민등록증 최초 발급자 무료)"
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(3)",
+    "text" : "<방법2> 실물 주민등록증을 가지고 주민센터에 방문하여 QR 코드를 촬영하면 신청 즉시 발급받을 수 있어요!"
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(4)",
+    "text" : "① 주민센터 방문 및 신청서 작성 ② 모바일 주민등록증 (재)발급 신청서 작성 ③ 모바일 신분증 앱 설치 ④ 본인인증 ⑤ 주민센터 공무원의 안내대로 QR코드 촬영 ⑥ 발급완료 *현장 QR촬영 발급비용 : 무료(휴대전화 변경 및 앱 삭제 시 주민센터 재방문 필요)"
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(5)",
+    "text" : "■ 모바일 주민등록증은 어디서 사용할 수 있나요? 모바일 주민등록증은 실물 주민등록증을 사용할 수 있는 모든 곳에서 사용할 수 있어요! · 온라인 : 정부24 등 온라인 신원확인 · 금융 : 은행 등 금융 업무 · 비금융 : 성인확인이 필요한 편의점·상점 · 병원 : 병원, 공공기관 등 신분증 제시"
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > p::sf-paragraph(6)",
+    "text" : "전 국민이 전국 어디서나 발급 가능한 국민 신분증 모바일 주민등록증으로 국민의 편의성 향상에 앞장서겠습니다."
+  } ],
+  "sources" : [ ],
+  "comments" : [ ],
+  "document" : {
+    "url" : "https://www.korea.kr/news/policyNewsView.do?newsId=148940602",
+    "title" : "안전하고 편리한 모바일 주민등록증 발급 방법!"
+  },
+  "context" : {
+    "publishedAt" : "2025-03-18T11:04:00Z",
+    "headings" : {
+      "section-1" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-2" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-3" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-4" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-5" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-6" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ],
+      "section-7" : [ "안전하고 편리한 모바일 주민등록증 발급 방법!" ]
+    },
+    "lists" : [ ],
+    "quotations" : [ ],
+    "sourceAuthors" : { }
+  }
+}

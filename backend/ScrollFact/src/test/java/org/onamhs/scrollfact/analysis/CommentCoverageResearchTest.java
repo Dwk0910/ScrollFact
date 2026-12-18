@@ -30,4 +30,23 @@ class CommentCoverageResearchTest {
         var fakeCovered=output.deepCopy();((ObjectNode)fakeCovered.at("/coverage/comment-1/s2")).set("positionIndexes",mapper.createArrayNode());
         assertThatThrownBy(()->CommentCoverageResearch.validate(fakeCovered,input,mapper)).isInstanceOf(ReaderValidationFailure.class);
     }
+    @Test void rejectsCoverageLinkedToADifferentSourceEvenWhenPositionIndexExists() throws Exception {
+        var mapper=new ObjectMapper();
+        var input=new EvaluationInput(new DocumentInfo("https://example.com","조건"),
+            List.of(new Passage("comment-1","#c","저장을 지원합니다. 개인 계정에서만 가능합니다.")),List.of());
+        var output=mapper.readTree("""
+            {"commentPositions":{"comment-1":[{"target":"저장","position":"저장 지원",
+             "reason":"","qualification":"","kind":"explanation","positionQuoteRefs":["s1"],"reasonQuoteRefs":[]}]},
+             "coverage":{"comment-1":{"s1":{"treatment":"represented","positionIndexes":[0]},
+              "s2":{"treatment":"represented","positionIndexes":[0]}}}}
+            """);
+        assertThatThrownBy(()->CommentCoverageResearch.validate(output,input,mapper))
+            .isInstanceOf(ReaderValidationFailure.class).hasMessageContaining("COVERAGE_REFERENCE_MISMATCH");
+        // Exact source linkage still cannot certify that the explanation preserves its meaning.
+        ((ArrayNode)output.at("/commentPositions/comment-1/0/positionQuoteRefs")).add("s2");
+        assertThat(CommentCoverageResearch.validate(output,input,mapper)).isEqualTo(output);
+        ((ObjectNode)output.at("/commentPositions/comment-1/0")).set("positionQuoteRefs",mapper.valueToTree(List.of("all")));
+        assertThat(CommentCoverageResearch.validate(output,input,mapper)).isEqualTo(output);
+    }
+
 }

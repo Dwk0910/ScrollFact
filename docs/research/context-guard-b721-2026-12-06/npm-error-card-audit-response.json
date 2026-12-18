@@ -1,0 +1,11 @@
+{
+  "reviews" : [ {
+    "anchorAction" : "오래전에 게시된 패키지의 배포 취소 가능 여부 및 조건 제시",
+    "cardId" : "context-1",
+    "evidenceSourceIds" : [ "section-7", "section-8", "section-9", "section-10" ],
+    "fidelity" : "faithful",
+    "reason" : "섹션 7의 앵커는 게시된 지 오래된 패키지의 배포 취소 조건을 규정하며, 관련 섹션들(8, 9, 10)은 그 구체적인 세 가지 조건을 제시하여 앵커의 내용을 정확하게 구체화합니다. 본문 내용과 일치하며 누락된 예외나 부당한 주장이 없습니다.",
+    "relatedAction" : "배포 취소에 필요한 세 가지 개별 조건(타 패키지 의존성 없음, 주간 다운로드 300회 미만, 단독 소유자/유지보수자) 제시",
+    "relationship" : "changes_interpretation"
+  } ]
+}

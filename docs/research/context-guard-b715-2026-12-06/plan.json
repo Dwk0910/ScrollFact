@@ -1,0 +1,18 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 1,
+  "allowedModels": [
+    "qwen/qwen3.8-27b"
+  ],
+  "tasks": [
+    {
+      "label": "npm-list-audit",
+      "model": "qwen/qwen3.8-27b",
+      "contract": "context-list-references",
+      "case": "npm.json",
+      "request": "request.json",
+      "reasoningEffort": "high",
+      "reasoningFormat": "hidden"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "classification": "development regression; same MediaWiki source used in B811 diagnosis",
+  "httpCalls": 2,
+  "elapsedMs": 46099,
+  "reportedTokens": {
+    "promptTokenCount": 69270,
+    "outputIncludingThoughts": 20439
+  },
+  "reportedTokenTotal": 89709,
+  "unreportedThinkingIsNotZero": true,
+  "originalPassagesIncludingTitle": 69,
+  "listGroups": 7,
+  "groupTextExactMatch": true,
+  "collectedCandidates": 16,
+  "allCandidatesForwarded": true,
+  "finalStatus": "partial",
+  "finalCards": 2,
+  "requiredGroups": 4,
+  "manualRequiredGroupsPassed": 1,
+  "groupResults": [
+    {
+      "id": "redirect-exception",
+      "proposalFound": true,
+      "finalCardFound": false
+    },
+    {
+      "id": "swap-permission",
+      "proposalFound": false,
+      "finalCardFound": false,
+      "note": "Only group introduction section-28 linked; concrete steps29/30/31 absent."
+    },
+    {
+      "id": "namespace-permission",
+      "proposalFound": true,
+      "finalCardFound": false
+    },
+    {
+      "id": "edit-permission",
+      "proposalFound": true,
+      "finalCardFound": true
+    }
+  ],
+  "semanticErrors": [
+    "History-card boundary claims other permissions/rules are unaffected without supporting evidence.",
+    "Category-update assessment strengthens not automatic into manual."
+  ],
+  "unlinkedCandidateCount": 16,
+  "productionPromoted": false,
+  "runtime": "B782 unchanged",
+  "requestSha256": "12faa083bee5fb328c0a28e4c6960421f492e2e2f613e3bce0adeeb161517317"
+}

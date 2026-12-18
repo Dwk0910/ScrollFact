@@ -1,0 +1,49 @@
+[ {
+  "label" : "pep541-literal-claim-audit",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796539444242,
+  "contract" : "context-claim-audit",
+  "caseSha256" : "4cc76792a910d2b62d2835198c8f779b86160113fd92aed0308a7e0fa9183897",
+  "promptSha256" : "203136fae9228c23018bb47614ed9f89e00497ab5c6363a3a1b44d39ae549b42",
+  "sourceCount" : 123,
+  "sourceCharacters" : 12178,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "c64db6f8ccdb18d2c496c60e3d5dc1fc614ddf99dae04d68b5e095bd53936912",
+  "usage" : {
+    "promptTokenCount" : 7640,
+    "candidatesTokenCount" : 1040,
+    "totalTokenCount" : 11945,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 7640
+    } ],
+    "thoughtsTokenCount" : 3265,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "wording_audited_not_quality_proof",
+  "acceptedCards" : 4,
+  "flaggedCards" : 0,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 10365,
+    "inputTokens" : 7640,
+    "outputTokens" : 1040,
+    "thinkingTokens" : 3265
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796539455099,
+  "requestId" : "87aed4bd-9c26-494e-940f-dc8b733de042",
+  "elapsedMs" : 10857
+} ]

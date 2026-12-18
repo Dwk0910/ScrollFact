@@ -1,0 +1,576 @@
+{
+  "inspections" : [ {
+    "impacts" : [ ],
+    "reason" : "제목 문장으로 다른 주장을 한정하는 조건이나 예외가 없습니다.",
+    "sourceId" : "$title",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "문서 업데이트 날짜 정보로 다른 주장에 영향을 주지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "지원되는 요금제 설명으로 특정 작업의 실행을 한정하지 않습니다.",
+    "sourceId" : "section-2",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "사용자가 파일을 무시하도록 설정함",
+      "claimSourceId" : "section-9",
+      "qualifierAction" : "온라인 전용 파일은 무시할 수 없음을 명시함",
+      "relation" : "파일 무시 설정의 일반적인 안내를 온라인 전용 파일 예외로 좁힘",
+      "scope" : "온라인 전용 파일 및 온라인 전용 파일을 포함하는 폴더",
+      "target" : "파일 또는 폴더 무시 설정",
+      "time" : "상시"
+    } ],
+    "reason" : "온라인 전용 파일은 무시할 수 없다는 제약 조건이 전체 무시 설정에 영향을 줍니다.",
+    "sourceId" : "section-3",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "무시된 파일의 정의를 설명할 뿐 다른 주장을 변경하지 않습니다.",
+    "sourceId" : "section-4",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "동기화되지 않는다는 사실을 설명하는 독립적인 항목입니다.",
+    "sourceId" : "section-5",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "웹에서 접근할 수 없다는 설명입니다.",
+    "sourceId" : "section-6",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로컬에서 사용 가능하다는 설명입니다.",
+    "sourceId" : "section-7",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "기능의 목적을 설명합니다.",
+    "sourceId" : "section-8",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "운영체제별 안내로 다른 주장을 직접 한정하지 않습니다.",
+    "sourceId" : "section-9",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "참고 사항으로 다른 기능에 대한 대안을 언급합니다.",
+    "sourceId" : "section-10",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Windows 운영체제 안내 도입부입니다.",
+    "sourceId" : "section-11",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "PowerShell 열기 단계입니다.",
+    "sourceId" : "section-12",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내 단계입니다.",
+    "sourceId" : "section-13",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "경로 복사 방법 안내입니다.",
+    "sourceId" : "section-14",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Windows PowerShell 명령어 실행문입니다.",
+    "sourceId" : "section-15",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-16",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변경 설명입니다.",
+    "sourceId" : "section-17",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "macOS 파일 제공자 조건문입니다.",
+    "sourceId" : "section-18",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "탐색 단계입니다.",
+    "sourceId" : "section-19",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "우클릭 단계입니다.",
+    "sourceId" : "section-20",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "동기화 안 함 클릭 단계입니다.",
+    "sourceId" : "section-21",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "버전 확인 안내입니다.",
+    "sourceId" : "section-22",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 앱 안내입니다.",
+    "sourceId" : "section-23",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "macOS 파일 제공자 조건문입니다.",
+    "sourceId" : "section-24",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 앱 열기 단계입니다.",
+    "sourceId" : "section-25",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-26",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 파일 제공자 무시 명령어입니다.",
+    "sourceId" : "section-27",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-28",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변화에 대한 참고 사항입니다.",
+    "sourceId" : "section-29",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "동기화 아이콘 관련 학습 링크입니다.",
+    "sourceId" : "section-30",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "파일 제공자 미적용 macOS 조건입니다.",
+    "sourceId" : "section-31",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 앱 열기 단계입니다.",
+    "sourceId" : "section-32",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-33",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 기존 방식 무시 명령어입니다.",
+    "sourceId" : "section-34",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-35",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변경 설명입니다.",
+    "sourceId" : "section-36",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Linux 터미널 열기 단계입니다.",
+    "sourceId" : "section-37",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-38",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Linux 무시 명령어입니다.",
+    "sourceId" : "section-39",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-40",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변경 설명입니다.",
+    "sourceId" : "section-41",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "무시 해제 섹션 도입부입니다.",
+    "sourceId" : "section-42",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Windows 무시 해제 안내입니다.",
+    "sourceId" : "section-43",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "PowerShell 열기 단계입니다.",
+    "sourceId" : "section-44",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-45",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Windows 무시 해제 명령어입니다.",
+    "sourceId" : "section-46",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-47",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 파일 제공자 조건문입니다.",
+    "sourceId" : "section-48",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "탐색 단계입니다.",
+    "sourceId" : "section-49",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "우클릭 단계입니다.",
+    "sourceId" : "section-50",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "동기화 클릭 단계입니다.",
+    "sourceId" : "section-51",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "macOS 버전 확인 안내입니다.",
+    "sourceId" : "section-52",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "팀 계정 미지원 참고 사항입니다.",
+    "sourceId" : "section-53",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 앱 안내입니다.",
+    "sourceId" : "section-54",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 파일 제공자 조건문입니다.",
+    "sourceId" : "section-55",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 열기 단계입니다.",
+    "sourceId" : "section-56",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-57",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 파일 제공자 무시 해제 명령어입니다.",
+    "sourceId" : "section-58",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-59",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "추가 코드 입력 안내입니다.",
+    "sourceId" : "section-60",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 파일 제공자 추가 무시 해제 명령어입니다.",
+    "sourceId" : "section-61",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-62",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변화 설명입니다.",
+    "sourceId" : "section-63",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "참고 사항입니다.",
+    "sourceId" : "section-64",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 학습 링크입니다.",
+    "sourceId" : "section-65",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 미적용 조건입니다.",
+    "sourceId" : "section-66",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "터미널 열기 단계입니다.",
+    "sourceId" : "section-67",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-68",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Mac 기존 방식 무시 해제 명령어입니다.",
+    "sourceId" : "section-69",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-70",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변경 설명입니다.",
+    "sourceId" : "section-71",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Linux 터미널 열기 단계입니다.",
+    "sourceId" : "section-72",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 입력 안내입니다.",
+    "sourceId" : "section-73",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Linux 무시 해제 명령어입니다.",
+    "sourceId" : "section-74",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "엔터 입력 단계입니다.",
+    "sourceId" : "section-75",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "아이콘 변경 설명입니다.",
+    "sourceId" : "section-76",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "무시 후 동작 설명입니다.",
+    "sourceId" : "section-77",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "무시된 폴더 내 파일 동작 설명입니다.",
+    "sourceId" : "section-78",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "공유 파일 동기화 예외 설명입니다.",
+    "sourceId" : "section-79",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "무시 해제 시 공유 파일 병합 설명입니다.",
+    "sourceId" : "section-80",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "운영체제별 명령어를 사용하여 파일 및 폴더를 무시함",
+      "claimSourceId" : "section-9",
+      "qualifierAction" : "Dropbox 폴더가 기본 위치가 아닌 경우 명령어가 작동하지 않아 수동 업데이트가 필요함을 명시함",
+      "relation" : "기본 제공되는 무시 명령어 사용 규칙에 대해 Dropbox 폴더 위치 변경 시 수동 조치라는 예외 조건을 추가함",
+      "scope" : "Dropbox 폴더를 기본 위치가 아닌 다른 곳으로 이동한 경우",
+      "target" : "파일 및 폴더 무시 명령어 실행",
+      "time" : "상시"
+    } ],
+    "reason" : "Dropbox 폴더 위치가 기본값이 아닐 때 기존 명령어들이 작동하지 않는다는 제약을 걸어줍니다.",
+    "sourceId" : "section-81",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "추가 읽기 링크입니다.",
+    "sourceId" : "section-82",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "피드백 질문입니다.",
+    "sourceId" : "section-83",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "긍정 피드백 응답입니다.",
+    "sourceId" : "section-84",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "부정 피드백 응답입니다.",
+    "sourceId" : "section-85",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "피드백 감사 인사입니다.",
+    "sourceId" : "section-86",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "관련 문서 링크입니다.",
+    "sourceId" : "section-87",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "관련 문서 링크입니다.",
+    "sourceId" : "section-88",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "관련 문서 링크입니다.",
+    "sourceId" : "section-89",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "관련 문서 링크입니다.",
+    "sourceId" : "section-90",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 답변 제목입니다.",
+    "sourceId" : "section-91",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 게시자 정보입니다.",
+    "sourceId" : "section-92",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-93",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-94",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 답변 항목입니다.",
+    "sourceId" : "section-95",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 게시자 정보입니다.",
+    "sourceId" : "section-96",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-97",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-98",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 답변 항목입니다.",
+    "sourceId" : "section-99",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 게시자 정보입니다.",
+    "sourceId" : "section-100",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-101",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-102",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 답변 항목입니다.",
+    "sourceId" : "section-103",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 게시자 정보입니다.",
+    "sourceId" : "section-104",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-105",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-106",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 답변 항목입니다.",
+    "sourceId" : "section-107",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 게시자 정보입니다.",
+    "sourceId" : "section-108",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-109",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "커뮤니티 통계 정보입니다.",
+    "sourceId" : "section-110",
+    "status" : "none"
+  } ]
+}

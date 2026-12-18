@@ -42,7 +42,7 @@ class GroqResearchRunnerTest {
             int limit=Math.min(4,maximum-used);
             var input=mapper.readTree(Files.readAllBytes(local(root,task.path("case").asText())));
             var captured=mapper.readTree(Files.readAllBytes(local(root,task.path("request").asText())));
-            List<Passage> passages=new ArrayList<>();for(var p:input.path("passages"))passages.add(mapper.treeToValue(p,Passage.class));
+            List<Passage> passages=ResearchPassages.read(input,mapper);
             String contract=task.path("contract").asText();
             GroqResearchReplay.validateCaptured(contract,input,captured,passages,mapper);
             String effort=task.path("reasoningEffort").asText("provider_default");
@@ -51,10 +51,12 @@ class GroqResearchRunnerTest {
                 if(!task.path("reasoningFormat").asText().equals("hidden"))throw new IllegalArgumentException("Unsupported reasoning format");
                 request=GroqResearchContract.hiddenReasoning(request);
             }
+            String verifiedPromptSha256=GroqResearchContract.verifyRequiredLessons(request,mapper);
             var record=mapper.createObjectNode().put("label",label).put("provider","groq").put("model",model)
                 .put("contract",contract).put("reasoningEffort",effort).put("semanticQuality","not_scored")
                 .put("caseSha256",hash(mapper.writeValueAsBytes(input))).put("capturedRequestSha256",hash(mapper.writeValueAsBytes(captured)))
                 .put("requestSha256",hash(mapper.writeValueAsBytes(request))).put("startedAt",System.currentTimeMillis()).put("status","running");
+            record.put("verifiedPromptSha256",verifiedPromptSha256).put("requiredLessons","complete");
             record.put("reasoningFormat",task.path("reasoningFormat").asText("provider_default"));
             var attempts=record.putArray("attempts");ledger.add(record);
             save(root.resolve(label+"-groq-request.json"),request);save(ledgerPath,ledger);
@@ -65,9 +67,13 @@ class GroqResearchRunnerTest {
                 });
                 record.put("resolvedModel",response.path("model").asText());
                 // Never save a raw provider response containing reasoning or error-message text.
+                var finalText=GroqResearchContract.finalContent(response);
+                save(root.resolve(label+"-groq-final-content.json"),mapper.createObjectNode().put("content",finalText));
+                record.put("finalContentSha256",hash(finalText.getBytes(java.nio.charset.StandardCharsets.UTF_8)));
                 var output=GroqResearchContract.output(response,mapper);save(root.resolve(label+"-groq-output.json"),output);
                 var result=GroqResearchReplay.validateOutput(contract,output,input,passages,mapper);
                 String suffix=switch(contract) {
+                    case "context-review-replay", "context-repair-replay", "context-repair-references", "context-quote-references", "context-list-references" -> "-groq-context-report.json";
                     case "comment-positions-replay" -> "-groq-comment-positions.json";
                     case "perspective-reading-replay" -> "-groq-comment-readings.json";
                     case "perspective-cluster-replay" -> "-groq-clusters.json";
@@ -78,12 +84,21 @@ class GroqResearchRunnerTest {
                 };
                 save(root.resolve(label+suffix),result);
                 record.put("status","structurally_validated");
+                if(contract.startsWith("context-")) {
+                    record.put("reviewStatus",result.path("status").asText());
+                    record.put("unreviewedSources",(result.has("unreviewedSourceIds")?result:result.path("coverage")).path("unreviewedSourceIds").size());
+                    if(result.has("proposedLinks"))record.put("proposedLinks",result.path("proposedLinks").size());
+                    if(result.has("unlinkedCandidateIds"))record.put("unlinkedCandidates",result.path("unlinkedCandidateIds").size());
+                }
             }catch(InterruptedException interrupted){record.put("status","interrupted");throw interrupted;
             }catch(Exception failure){
                 record.put("status","failed").put("errorType",failure.getClass().getSimpleName());
                 if(failure instanceof GroqResearchCaller.Failure f)record.put("reason",f.code);
                 if(failure instanceof GroqResearchContract.Failure f)record.put("reason",f.code);
+                if(failure instanceof ApiFailure f)record.put("reason",f.code);
                 if(failure instanceof ReaderValidationFailure f)record.put("reason",f.reason).put("location",f.location);
+                if(failure instanceof com.fasterxml.jackson.core.JsonProcessingException f && f.getLocation()!=null)
+                    record.put("parseLine",f.getLocation().getLineNr()).put("parseColumn",f.getLocation().getColumnNr());
                 // Other exception messages are deliberately not exported; they may include response text.
             }finally{
                 used+=attempts.size();record.put("httpCalls",attempts.size()).put("finishedAt",System.currentTimeMillis());

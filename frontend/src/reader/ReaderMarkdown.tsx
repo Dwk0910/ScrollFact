@@ -24,7 +24,7 @@ function marked(children: ReactNode, checks: ReaderCheck[]): ReactNode {
     parts.push(child.slice(end)); return parts
   })
 }
-export default function ReaderMarkdown({ text, checks = [] }: { text: string; checks?: ReaderCheck[] }) {
+export default function ReaderMarkdown({ text, checks = [], links = true }: { text: string; checks?: ReaderCheck[]; links?: boolean }) {
   return <div className="reader-markdown"><Markdown skipHtml remarkPlugins={[remarkGfm]}
     disallowedElements={['img']}
     urlTransform={url => /^(https?:\/\/|#)/i.test(url) ? url : ''}
@@ -33,7 +33,7 @@ export default function ReaderMarkdown({ text, checks = [] }: { text: string; ch
       li: ({ children }) => <li>{marked(children, checks)}</li>,
       strong: ({ children }) => <strong>{marked(children, checks)}</strong>,
       em: ({ children }) => <em>{marked(children, checks)}</em>,
-      a: ({ href, children }) => href ? <a href={href} target="_blank" rel="noopener noreferrer">{children}</a> : <span>{children}</span>,
+      a: ({ href, children }) => links && href ? <a href={href} target="_blank" rel="noopener noreferrer">{children}</a> : <span>{children}</span>,
       table: ({ children }) => <div className="markdown-table"><table>{children}</table></div>,
     }}>{text}</Markdown></div>
 }

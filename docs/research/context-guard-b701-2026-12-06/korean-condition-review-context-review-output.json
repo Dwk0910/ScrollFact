@@ -1,0 +1,252 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "제목으로 정보성 문구이며 별도의 청구 주장이 없음"
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "사이트 이동경로 내비게이션 요소임"
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "사이트 이동경로 내비게이션 요소임"
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "사이트 이동경로 내비게이션 요소임"
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "발행일자 및 부처 정보로 탐색적 요소임"
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "글자크기 설정 UI 요소임"
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "인쇄하기 목록 UI 요소임"
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증의 정의와 법적 효력에 대한 자체 완결적인 설명임"
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "IC 주민등록증을 활용한 발급 방법 안내의 도입부임"
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "IC 주민등록증 발급 절차 및 비용 조건이 자체적으로 설명되어 있음"
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "현장 QR 코드 촬영을 통한 발급 방법 안내임"
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "QR 촬영 발급 절차 및 비용, 재방문 필요 조건이 자체적으로 설명되어 있음"
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증 사용처에 대해 자체적으로 완결되게 안내함"
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모바일 주민등록증 도입 취지를 요약한 자체 완결적 문구임"
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-15" ],
+    "reason" : "텍스트 자료의 공공누리 제4유형 이용 조건을 규정하고 있으며 비텍스트 자료에 대한 예외 규정과 연결됨"
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-14" ],
+    "reason" : "텍스트를 제외한 비텍스트 자료에 대한 저작권 및 별도 허락 예외를 규정하여 앞선 이용 조건의 범위를 제한함"
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "저작권정책 담당자 안내 문구임"
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "출처 표기 의무 안내임"
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "법령 조항 명칭임"
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "저작권법 조항 제목임"
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "저작권법 제37조 출처 명시 예외 규정임"
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "출처 명시 방법에 관한 규정임"
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "접속사임"
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "법령 조항 명칭임"
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "벌칙 조항 제목임"
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "벌칙 적용 기준 규정임"
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "벌칙 호수 규정임"
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "출처 미표시 위반에 대한 벌칙 규정임"
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "저작재산권자 표지 위반 벌칙 규정임"
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "저작자 통지 위반 벌칙 규정임"
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "중개업 신고 등 관련 벌칙 규정임"
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "처벌 가능 여부 결론부임"
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "자료출처 표기임"
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "공유 UI 요소임"
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "뉴스레터 구독 UI 요소임"
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "관련기사 섹션 제목임"
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "기호 구분자임"
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "다른 기사 요약 및 링크임"
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "자료 이용 조건 및 비텍스트 자료 저작권 예외",
+      "anchor" : {
+        "sourceId" : "section-14",
+        "quote" : "이 자료는 텍스트에 한하여 공공누리 제4유형(출처표시+상업적 이용금지+변경금지)의 조건에 따라 이용할 수 있습니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-15",
+        "quote" : "단, 텍스트를 제외한 사진·이미지·일러스트·동영상 등 자료의 대부분은 정책브리핑이 저작권을 보유하고 있지 않으므로, 이용 전 해당 저작권자의 허락을 반드시 받으셔야 합니다."
+      } ],
+      "explanation" : "해당 자료의 이용 조건은 텍스트에 한정하여 공공누리 제4유형 조건이 적용되지만, 사진, 이미지, 일러스트, 동영상 등의 비텍스트 자료는 정책브리핑이 저작권을 보유하지 않으므로 이용 전 반드시 해당 저작권자의 허락을 받아야 하는 예외 조건이 존재합니다.",
+      "boundary" : "텍스트 자료의 공공누리 제4유형 이용 조건 및 비텍스트 자료(사진·이미지 등)의 별도 저작권자 허락 예외 범위"
+    },
+    "verdict" : "supported",
+    "target" : "이용자 및 정책브리핑 자료",
+    "time" : "기사 자료 이용 시점",
+    "scope" : "텍스트 자료는 공공누리 제4유형 적용, 비텍스트 자료는 저작권자 허락 필수",
+    "relation" : "(a) 앵커는 해당 자료가 텍스트에 한하여 공공누리 제4유형 조건으로 이용할 수 있다고 주장합니다. (b) 관련 문장은 텍스트를 제외한 사진, 이미지 등 비텍스트 자료의 경우 저작권자가 달라 이용 전 허락을 받아야 함을 명시하여 해당 이용 조건의 범위를 제한하고 예외를 설정합니다. (c) 두 문장이 결합하여 텍스트 자료와 비텍스트 자료의 이용 조건이 다름을 명확히 하는 좁은 읽기를 지원합니다."
+  } ]
+}

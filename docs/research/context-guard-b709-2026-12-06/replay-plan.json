@@ -1,0 +1,6 @@
+{
+  "case": "cloudflare.json",
+  "review": "cloudflare-missing-review-regression-context-review-output.json",
+  "repair": "cloudflare-missing-review-regression-context-repair-output.json",
+  "output": "cloudflare-idempotent-repair-report.json"
+}

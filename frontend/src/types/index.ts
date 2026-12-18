@@ -1,10 +1,12 @@
 export const MessageType = {
   togglePanel: 'SF_TOGGLE_PANEL',
+  openPanel: 'SF_OPEN_PANEL',
   getContext: 'SF_GET_CONTEXT',
   getPageHtml: 'GET_PAGE_HTML',
   captureDocument: 'SF_CAPTURE_DOCUMENT',
   watchSections: 'SF_WATCH_SECTIONS',
   stopWatching: 'SF_STOP_WATCHING',
+  updateInterventions: 'SF_UPDATE_INTERVENTIONS',
   scrollToSection: 'SF_SCROLL_TO_SECTION',
   activeSectionChanged: 'SF_ACTIVE_SECTION_CHANGED',
   documentChanged: 'SF_DOCUMENT_CHANGED',
@@ -18,6 +20,7 @@ export interface DocumentSnapshot {
   url: string
   title: string
   html: string
+  commentCollection?: import('../content/comments').CommentCollection
 }
 
 export interface TrustAssessment {
@@ -154,15 +157,30 @@ export interface SourceProgress {
   failed: number
 }
 export interface WorkProgress {
-  operation?: 'reading_body' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
+  operation?: 'reading_body' | 'reading_context' | 'reading_sources' | 'reading_opinions' | 'reading_details' | null
   stage: string
   paragraphs: number; comments: number; commentAreaDetected: boolean
   images: number; imagesCompleted: number; imagesFailed: number
   attempt: number; maxAttempts: number; retryAt: number
 }
+export interface ContextDraft {
+  revision: number
+  stage: 'context-inventory' | 'context-graph' | 'context-review' | 'context-anchor' | 'context-repair'
+  text: string
+}
 export interface AnalysisProgress {
+  continuation?: 'running'|'waiting'
+  connection?: 'recovering'
   draft?: { revision: number; text: string } | null
-  preview?: { readingUnits: { id: string; title: string; paragraphs: { text: string }[] }[] }
+  contextDraft?: ContextDraft | null
+  preview?: {
+    overview?: string
+    readingUnits: { id: string; title: string; sourceIds?: string[]; paragraphs: { text: string; sourceIds?: string[] }[] }[]
+    revision?: number
+    document?: { url: string; title: string }
+    passages?: { id: string; selector: string; text: string }[]
+    contextGuard?: import('../api/analyze').ContextReport | null
+  }
   detail?: WorkProgress
   phase: AnalysisPhase
   sources?: SourceProgress
@@ -190,7 +208,7 @@ export function isAnalysisJob(value: unknown): value is AnalysisJob {
     return false
   if (value.progress !== undefined && value.progress !== null) {
     const p = value.progress
-    if (!isRecord(p) || typeof p.stage !== 'string' || (p.operation != null && !['reading_body','reading_sources','reading_opinions','reading_details'].includes(String(p.operation)))
+    if (!isRecord(p) || typeof p.stage !== 'string' || (p.operation != null && !['reading_body','reading_context','reading_sources','reading_opinions','reading_details'].includes(String(p.operation)))
       || typeof p.commentAreaDetected !== 'boolean'
       || !['paragraphs','comments','images','imagesCompleted','imagesFailed','attempt','maxAttempts','retryAt'].every(k => Number.isSafeInteger(p[k]) && Number(p[k]) >= 0)
       || Number(p.imagesCompleted) > Number(p.images) || Number(p.imagesFailed) > Number(p.imagesCompleted) || Number(p.attempt) > Number(p.maxAttempts)) return false

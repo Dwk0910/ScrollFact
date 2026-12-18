@@ -1,0 +1,43 @@
+{
+  "seoul": {
+    "passages": 36,
+    "comments": 0,
+    "sentinels": {
+      "기후동행카드로 승차는 할 수 없으므로": true,
+      "22,552": true,
+      "6만 6천": true
+    }
+  },
+  "github": {
+    "passages": 3,
+    "comments": 4,
+    "sentinels": {
+      "WIP": true,
+      "public repository": true,
+      "private clone": true
+    }
+  },
+  "govuk": {
+    "passages": 25,
+    "comments": 0,
+    "sentinels": {
+      "British and Irish": true,
+      "whichever is sooner": true,
+      "passport control": true,
+      "Certificates of Entitlement": true,
+      "3 working days": true
+    }
+  },
+  "microsoft": {
+    "passages": 75,
+    "comments": 0,
+    "sentinels": {
+      "device-bound": true,
+      "Windows 10": true,
+      "Windows 11": true,
+      "Edge v142": true,
+      "personal profile": true,
+      "organization": true
+    }
+  }
+}

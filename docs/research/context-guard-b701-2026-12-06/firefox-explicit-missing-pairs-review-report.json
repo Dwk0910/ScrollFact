@@ -1,0 +1,24 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "임베디드 콘텐츠에 대한 제한적 예외 허용",
+    "anchor" : {
+      "sourceId" : "section-3",
+      "quote" : "Each website (and any embedded third-party content it loads) gets its own jar and can’t reach into anyone else’s."
+    },
+    "related" : [ {
+      "sourceId" : "section-13",
+      "quote" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+    } ],
+    "explanation" : "모든 웹사이트와 임베디드 제3자 콘텐츠가 고유한 쿠키 저장소를 받아 서로 접근할 수 없다는 원칙에 대해, 결제 프레임이나 로그인 위젯 같은 필수적인 임베디드 콘텐츠의 드문 경우에는 Storage Access API를 통해 제한적이고 임시적인 접근 예외가 허용됩니다.",
+    "boundary" : "결제 프레임이나 로그인 위젯 등 필수적인 임베디드 콘텐츠에 국한되며, 광범위한 크로스 사이트 추적을 재허용하지 않는 임시적이고 제한된 범위의 예외입니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

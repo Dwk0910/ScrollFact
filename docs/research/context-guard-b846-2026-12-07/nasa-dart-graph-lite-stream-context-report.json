@@ -1,0 +1,73 @@
+{
+  "status" : "graph_proposed_not_quality_proof",
+  "candidates" : [ {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "with limited prior observations",
+    "kind" : "limit",
+    "reason" : "소행성 자율 타겟팅이 제한된 사전 관측 상태에서 이루어졌음을 나타냅니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "without an advance reconnaissance mission",
+    "kind" : "exception",
+    "reason" : "지름이 약 0.5마일인 소행성 요격은 사전 정찰 임무 없이도 달성할 수 있음을 나타냅니다."
+  }, {
+    "id" : "section-8:condition-2",
+    "sourceId" : "section-8",
+    "quote" : "several years at a minimum, but preferably decades",
+    "kind" : "limit",
+    "reason" : "행성 방어를 위해 필요한 경고 시간의 최소 및 권장 범위를 한정합니다."
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "depending on the mass of Dimorphos",
+    "kind" : "condition",
+    "reason" : "운동량 변화가 증폭되는 배수 범위가 디모르포스의 질량에 따라 달라짐을 나타냅니다."
+  } ],
+  "resolutions" : [ {
+    "candidateId" : "section-5:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-8",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-5",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-8:condition-2",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-5",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-11",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  } ],
+  "selectedCandidateIds" : [ "section-5:condition-1", "section-8:condition-1", "section-8:condition-2", "section-13:condition-1" ],
+  "receivedCandidateIds" : [ "section-5:condition-1", "section-8:condition-1", "section-8:condition-2", "section-13:condition-1" ],
+  "unreviewedCandidateIds" : [ ],
+  "noTargetProposedCandidateIds" : [ "section-5:condition-1", "section-8:condition-1", "section-8:condition-2", "section-13:condition-1" ],
+  "unverifiedCandidateIds" : [ "section-5:condition-1", "section-8:condition-1", "section-8:condition-2", "section-13:condition-1" ],
+  "collectionUnreviewedSourceIds" : [ ],
+  "proposedLinks" : [ ],
+  "rejectedReferences" : [ ]
+}

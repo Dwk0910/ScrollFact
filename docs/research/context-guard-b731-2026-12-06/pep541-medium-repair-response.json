@@ -1,0 +1,538 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-57",
+        "startPart" : 1
+      },
+      "boundary" : "이 조건은 소유자 연락 시 요구되는 구체적인 연락 수단들에 한정됩니다.",
+      "explanation" : "패키지 소유자에게 연락할 때 사용되는 세 가지 연락 수단(프로필 이메일, 저자 이메일, 문서 및 홈페이지 이메일)은 공동으로 적용되는 필수 조건입니다.",
+      "heading" : "연락 수단 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-58",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-59",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-60",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "패키지 maintainers가 소유자에게 연락할 때 시도해야 하는 구체적인 수단들을 한정합니다.",
+    "scope" : "패키지 소유자 연락 대상",
+    "target" : "Package Index maintainers",
+    "time" : "연락 시도 기간",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-62",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 프로젝트 방치 여부를 판단하는 판정 기준에 한정됩니다.",
+      "explanation" : "프로젝트가 방치된 것으로 간주되기 위해서는 소유자 연락 불가, 지난 12개월간 릴리스 없음, 홈페이지 활동 없음의 모든 조건이 동시에 충족되어야 합니다.",
+      "heading" : "프로젝트 방치 상태 판정 기준",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-63",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-64",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-65",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "프로젝트가 방치 상태로 판정되는 구체적인 기준들을 정의합니다.",
+    "scope" : "Package Index의 모든 프로젝트",
+    "target" : "Package Index maintainers",
+    "time" : "상시",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-67",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 유지보수 목적의 이름 이전 자격에 국한됩니다.",
+      "explanation" : "방치된 프로젝트의 유지보수 권한을 이전받으려면 방치 판정, 연락 시도 증명, 포크 개선 증명, 별도 이름 포크 불가 설명, 운영자 승인이라는 모든 조건이 함께 충족되어야 합니다.",
+      "heading" : "유지보수 승계 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-68",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-69",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-70",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-71",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-72",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "방치된 프로젝트의 유지보수 승계가 이루어지기 위해 필요한 구체적인 선결 조건들을 규정합니다.",
+    "scope" : "방치된 프로젝트의 유지보수 권한 이전",
+    "target" : "Package Index maintainers 및 지원자",
+    "time" : "상시",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-75",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 이름 재사용을 위한 이전 승인 기준에 한정됩니다.",
+      "explanation" : "이름 재사용을 위해 방치된 프로젝트를 이전하려면 방치 판정, 연락 시도 증명, 새 프로젝트의 저명성, 별도 이름 포크 불가 설명, 다운로드 통계 확인, 운영자 승인의 모든 조건이 충족되어야 합니다.",
+      "heading" : "이름 재사용을 위한 이전 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-76",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-77",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-78",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-79",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-80",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-81",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "방치된 프로젝트의 이름을 재사용하기 위해 이전할 때 충족해야 하는 필수 조건들을 정의합니다.",
+    "scope" : "방치된 프로젝트의 이름 재사용",
+    "target" : "Package Index maintainers 및 지원자",
+    "time" : "상시",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "needs_link",
+    "reason" : "연락 책임 규정과 구체적인 연락 수단들 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-58", "section-59", "section-60" ],
+    "sourceId" : "section-57",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "프로필 이메일 연락 수단에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-58",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "저자 필드 이메일 연락 수단에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-59",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "문서 및 홈페이지 이메일 연락 수단에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-60",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "연락 시도 기간 제한에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-61",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "방치 프로젝트 정의와 세부 판정 기준 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-63", "section-64", "section-65" ],
+    "sourceId" : "section-62",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "연락 불가 조건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-63",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "릴리스 부재 조건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-64",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "홈페이지 활동 부재 조건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-65",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "활성 프로젝트 정의에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-68",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "유지보수 승계 조건과 세부 요건 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-68", "section-69", "section-70", "section-71", "section-72" ],
+    "sourceId" : "section-67",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "방치 상태 판정 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-68",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "연락 시도 증명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-69",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "포크 개선 증명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-70",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "포크 불가 설명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-71",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "운영자 예약 확인 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-72",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "이름 재사용 이전 조건과 세부 요건 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81" ],
+    "sourceId" : "section-75",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "방치 상태 판정 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-76",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "연락 시도 증명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-77",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "저명성 증명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-78",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "포크 불가 설명 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-79",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "다운로드 통계 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-80",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "운영자 예약 확인 요건에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-81",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "활성 프로젝트 분쟁 면책 조항과 예시 사례 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-83", "section-84", "section-85", "section-86" ],
+    "sourceId" : "section-82",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "공유 프로젝트 분쟁 예시에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-83",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "외부 소유 프로젝트 분쟁 예시에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-84",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "미병합 기여 분쟁 예시에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-85",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "소통 권고에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-86",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "무효 프로젝트 제거 규칙과 세부 기준 목록 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-88", "section-89", "section-90", "section-91", "section-92", "section-93", "section-94", "section-95", "section-96" ],
+    "sourceId" : "section-87",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "이용약관 위반 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-88",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "맬웨어 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-89",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "스팸 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-90",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "불법 콘텐츠 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-91",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "지식재산권 위반 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-92",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "이름 선점 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-93",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "행동강령 위반 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-94",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "난독화 사용 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-95",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "색인 남용 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-96",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "침해 프로젝트 규칙과 세부 기준 목록 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-101", "section-102", "section-103", "section-104" ],
+    "sourceId" : "section-100",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "저작권 침해 및 DMCA 청구 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-101",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "상표권 침해 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-102",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "특허 침해 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-103",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "진행 중인 소송 기준에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-104",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "이름 양도 요청 단계 소개와 세부 단계 목록 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-110", "section-111", "section-112", "section-113" ],
+    "sourceId" : "section-109",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "초기 연락 단계에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-110",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "기준 검토 단계에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-111",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "지원 이슈 검색 단계에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-112",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "새 이슈 생성 단계에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-113",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "NPM 선례 요약 소개와 세부 항목 목록 간의 연결이 필요합니다.",
+    "relatedSourceIds" : [ "section-115", "section-116", "section-117", "section-118" ],
+    "sourceId" : "section-114",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM 이름 선점 금지 규칙에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-115",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM 재사용 연락 규칙에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-116",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM 행동강령 준수 규칙에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-117",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM 최종 결정 권한에 대한 독립적 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-118",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-1",
+    "reason" : "목차 항목들의 나열입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-2",
+    "reason" : "구현 세부 항목 목차입니다.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-3",
+    "reason" : "문서에서 다루는 사용 사례 예시들입니다.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-4",
+    "reason" : "방치된 프로젝트의 사용 사례 예시들입니다.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-5",
+    "reason" : "활성 프로젝트 분쟁의 사용 사례 예시들입니다.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-6",
+    "reason" : "지식재산권 침해 관련 사용 사례 예시들입니다.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ "section-57" ],
+    "listId" : "list-7",
+    "reason" : "연락 수단들은 소유자 연락 시 공동으로 적용되는 조건입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-62" ],
+    "listId" : "list-8",
+    "reason" : "프로젝트가 방치 상태로 판정되기 위한 모든 기준 조건들입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-67" ],
+    "listId" : "list-9",
+    "reason" : "유지보수 승계를 위해 충족되어야 하는 공동 조건들입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-75" ],
+    "listId" : "list-10",
+    "reason" : "이름 재사용을 위해 충족되어야 하는 공동 조건들입니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-11",
+    "reason" : "이름 이전이 되지 않는 활성 프로젝트 분쟁 예시들입니다.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-12",
+    "reason" : "무효 프로젝트로 간주되어 제거되는 대안적 조건들 중 하나입니다.",
+    "relationship" : "alternatives"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-13",
+    "reason" : "침해 프로젝트로 간주될 수 있는 대안적 조건들 중 하나입니다.",
+    "relationship" : "alternatives"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-14",
+    "reason" : "이름 양도를 요청하기 위한 절차 단계들입니다.",
+    "relationship" : "procedure"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-15",
+    "reason" : "NPM 분쟁 정책 요약 예시들입니다.",
+    "relationship" : "examples"
+  } ]
+}

@@ -1,0 +1,303 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 실제 주장이 없습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "마지막 검증 날짜를 나타내는 메타데이터입니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "내비게이션 링크입니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "테일스케일 노드 간 연결 암호화에 대한 배경 설명입니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "HTTPS 웹사이트 보호에 필요한 TLS 인증서 획득 요구 사항을 설명합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기능이 활성 테일넷 이름을 사용하는 방식을 자체 설명합니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "인증서 프로비저닝을 위한 단계 도입부입니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "DNS 페이지 열기 안내입니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MagicDNS 활성화 안내입니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "HTTPS 활성화 선택 안내입니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 원장에 머신 이름과 테일넷 DNS 이름 게시 승인 안내입니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "tailscale cert 실행 안내입니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "인증서 투명성 공개 원장 및 테일넷 이름 지정 방식에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "테일넷 이름 변경 제한에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 원장에 게시되는 머신 이름과 민감한 정보 포함 시 주의사항입니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 원장과 장치 접근 제한의 독립성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 원장에 게시되는 도메인 이름 구성 요약입니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "MagicDNS의 장치 이름 자동 등록에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "베어 호스트 이름에 대한 HTTPS URL 획득 불가 및 접근 방식에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Let's Encrypt를 통한 인증서 자동 요청 및 로컬 저장 방식 설명입니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Let's Encrypt 속도 제한 초과 가능성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "인증서 90일 만료 및 tailscale cert 사용 시 사용자의 갱신 책임에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Caddy 통합 사용 시 인증서 자동 갱신에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Caddy를 통한 인증서 사용 안내입니다."
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "수동 설치 인증서 문서 참조 안내입니다."
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "HTTPS 비활성화 시 링크 및 연결 중단에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "HTTPS 비활성화 단계 도입부입니다."
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "DNS 페이지 열기 안내입니다."
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "HTTPS 비활성화 선택 안내입니다."
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "비활성화 시 인증서 미취소 및 재활성화 가능함에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "재활성화 시 활성 테일넷 DNS 이름 사용에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-32", "section-33" ],
+    "reason" : "관리 콘솔에서 인증서 상태를 확인하기 위한 전제 조건이 section-32와 section-33에 규정되어 있습니다."
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-31" ],
+    "reason" : "section-31의 인증서 상태 확인 기능을 위한 온라인 조건입니다."
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-31" ],
+    "reason" : "section-31의 인증서 상태 확인 기능을 위한 v1.56 이상 버전 조건입니다."
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 확인 단계 도입부입니다."
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "기계 페이지 열기 안내입니다."
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "기계 찾기 안내입니다."
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "기계 선택 안내입니다."
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "인증서 상태 확인 안내입니다."
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "오프라인 머신의 상태 보고 불가에 대한 자체 설명입니다."
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "보고 가능한 상태 목록 도입부입니다."
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 값 설명입니다."
+  }, {
+    "sourceId" : "section-42",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 값 설명입니다."
+  }, {
+    "sourceId" : "section-43",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 값 설명입니다."
+  }, {
+    "sourceId" : "section-44",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 값 설명입니다."
+  }, {
+    "sourceId" : "section-45",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "상태 값 설명입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "머신 인증서 상태 확인 조건",
+      "anchor" : {
+        "sourceId" : "section-31",
+        "quote" : "Within the Tailscale admin console, you can check the TLS certificate status for any machine in your network, provided the machine is:"
+      },
+      "related" : [ {
+        "sourceId" : "section-32",
+        "quote" : "online for your tailnet"
+      }, {
+        "sourceId" : "section-33",
+        "quote" : "running Tailscale v1.56 or later"
+      } ],
+      "explanation" : "테일스케일 관리 콘솔에서 네트워크 내 머신의 TLS 인증서 상태를 확인하려면 해당 머신이 테일넷에 온라인 상태이고 Tailscale v1.56 이상 버전을 실행하고 있어야 합니다.",
+      "boundary" : "이 설명은 관리 콘솔에서 인증서 상태를 조회할 수 있는 머신 자격 조건에 한정되며, 오프라인 머신의 다른 네트워크 기능 동작 여부나 인증서의 실제 유효성 판정 기준 전체를 다루지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "테일넷 내 머신 (machine in your network)",
+    "time" : "문서 기준일 및 Tailscale v1.56 이상 버전 환경",
+    "scope" : "네트워크 내의 온라인 상태이며 Tailscale v1.56 이상을 실행 중인 머신",
+    "relation" : "(a) 앵커는 관리 콘솔에서 네트워크 내 모든 머신의 TLS 인증서 상태를 확인할 수 있다고 일반적인 가능성을 제시합니다. (b) 관련 문구는 해당 확인이 가능하기 위한 필수 조건(온라인 상태 및 v1.56 이상 버전 실행)을 규정하여 범위를 좁힙니다. (c) 두 내용을 함께 고려할 때, 인증서 상태 확인은 지정된 조건을 충족하는 머신에 대해서만 가능합니다."
+  } ]
+}

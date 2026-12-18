@@ -1,0 +1,370 @@
+{
+  "auditVersion": "b841-focused-independent-v1",
+  "auditedAtUtc": "2026-12-06T18:43:26.787227+00:00",
+  "classification": "known_document_development_regression_selected_scope_only",
+  "frozenCriteria": {
+    "path": "tmp/context-guard-b841/expected-before-call.json",
+    "sha256": "2ed7149c0ca8a73c33c9c84ec1312de8c309eec5d4a65056f3e3aa607877bcc1",
+    "originalB834Sha256": "40de7419317b95a07f68d81736de104297313601c5156ad71143128c3d37cef5",
+    "unchangedAfterCall": true
+  },
+  "artifactHashes": {
+    "anchor-batch-3-case.json": "4e7a381c3bedc042dab981687b40cdaaa740ae1003b3d08e7d308e26fa3b2e80",
+    "anchor-batch-3-request.json": "6066850921a00d9f296fd72626234370776ceba89f98adac60e51aa9dad7c33a",
+    "wordpress-focused-anchor3-request.json": "973cab8fd23ebc7dd9518c36e63d5dfec72d851d0467285b5ba62e80c08d0f7d",
+    "wordpress-focused-anchor3-response.json": "c14638217bd064d96ff70724f6386abd8dd4968c2e594e998e334370dd60d835",
+    "wordpress-focused-anchor3-context-report.json": "8b79385927324ccd263b5898f7840dbe5fae5f564f42b57d8db15c02c55eab9d",
+    "ledger.json": "a905f92b14cd45693fa04cc6e52a0b902c20a652626084cb56afa018ac7acae0"
+  },
+  "inputIntegrity": {
+    "selectedAnchorSourceIds": [
+      "section-38",
+      "section-39",
+      "section-44"
+    ],
+    "bodyCount": 59,
+    "titleIncluded": true,
+    "requestSourceCount": 60,
+    "allOriginalTextPreserved": true,
+    "conditionCandidates": 15,
+    "connectionProposals": 38,
+    "failureLessonCount": 101,
+    "existingB831LessonBlockExactlyPreserved": true,
+    "existingLessonBlockCharacters": 53971,
+    "existingLessonBlockSha256": "96749b9632a43962e6b3d2454a21a2d7b7c6a44f16ba1dca2ab8e74f2e817e87",
+    "additionalPresentationLessonIds": [
+      "P01-HEADING-PURPOSE",
+      "P02-OPEN-LIST",
+      "P03-APPROXIMATION",
+      "P04-FAILURE-CONTEXT"
+    ],
+    "preparedAndActualSystemInstructionIdentical": true,
+    "preparedAndActualParsedUserPayloadIdentical": true,
+    "preparedAndActualRequestBytesIdentical": false,
+    "preparedVsActualDifferences": [
+      "사용자 payload를 포함한 JSON 키 순서의 정규화로 문자열/파일 바이트는 다름; 파싱한 사용자 payload 전체는 동일.",
+      "responseJsonSchema required 배열 3곳의 순서만 다르며 집합과 검증 의미는 동일.",
+      "실요청 generationConfig에 thinkingConfig.thinkingLevel=MEDIUM 주입."
+    ],
+    "aiCardFields": [
+      "explanation",
+      "kind",
+      "relatedProposalIndexes"
+    ],
+    "expectationsNotUsedAsModelInput": true
+  },
+  "requiredCardAudits": [
+    {
+      "anchorSourceId": "section-38",
+      "rubric": {
+        "anchorSourceId": "section-38",
+        "priorCard": "anchor-batch-3-hydrogen/context-1",
+        "requirement": "fix_critical_heading_scope",
+        "severity": "material",
+        "expectation": "Jetpack 기능을 유지하려는 경우의 먼저 설치라는 목적 조건을 제목·해설 모두 보존한다. 자체 호스팅 가져오기 자체에 Jetpack이 항상 필수라는 뜻이 되어서는 안 된다. 공개 유지와 복수 XML 처리 역시 이미지 이전·분할 파일 조건을 전제한다.",
+        "mustNot": "제목에 자체 호스팅 사이트로 가져올 때 Jetpack 설치가 필요하다고 무조건화하거나, 불확실/권장 표현만 덧붙여 목적 조건 누락을 숨기지 않는다.",
+        "acceptable": "Jetpack 기능을 유지하려면 먼저 설치해요 또는 이미지 이전·XML 처리·Jetpack 기능 유지에 관한 조건과 같은 중립 제목. Jetpack을 제목에서 생략하고 본문에서 정확하게 설명하는 것도 허용한다."
+      },
+      "result": "pass",
+      "cardId": "context-1",
+      "headingOrigin": "server_neutral_restoration",
+      "headingVerdict": "neutral_scope_no_unconditional_Jetpack_or_public_requirement",
+      "explanation": "자체 호스팅 WordPress 사이트로 가져올 때 새 사이트에서 Jetpack 기능을 유지하려면 먼저 무료 Jetpack 플러그인을 설치해야 해요. 또한 내보내기 파일에는 실제 미디어 파일이 아니라 원본 사이트에서 이미지를 찾아 복사할 안내가 담기므로, 이미지를 옮기려면 원본 사이트를 공개 상태로 두고 가져오기가 끝날 때까지 삭제하거나 비공개로 바꾸지 않아야 해요. 사진이 많으면 이미지 복사에 몇 시간이 걸릴 수 있어요. 페이지나 글이 대략 1,000개를 넘는 큰 내보내기로 여러 XML 파일이 담긴 .zip 파일을 이메일로 받았다면, 각 .xml 파일을 개별적으로 가져와야 해요.",
+      "explanationFindings": [
+        "Jetpack 기능을 유지하려면이라는 목적을 명시해 자체 호스팅 이전 자체의 필수 요건으로 바꾸지 않았다.",
+        "이미지를 옮기려면이라는 범위와 이미지 복사의 소요 시간·전송 중 원본 유지 조건을 연결했다.",
+        "대략 1,000개를 넘는 페이지나 글, 여러 XML이 든 ZIP을 이메일로 받은 경우라는 조건과 개별 가져오기를 보존했다."
+      ],
+      "importantMeaningErrors": []
+    },
+    {
+      "anchorSourceId": "section-39",
+      "rubric": {
+        "anchorSourceId": "section-39",
+        "priorCard": "anchor-batch-3-hydrogen/context-2",
+        "requirement": "fix_heading_scope",
+        "severity": "material_presentation",
+        "expectation": "XML 지원 플랫폼으로 옮길 때 이미지를 복사하는 경우의 공개 유지와 복수 XML 파일을 받은 경우의 처리라는 범위를 제목·본문에서 보존한다.",
+        "mustNot": "모든 XML 가져오기는 원본 사이트 공개가 필수라거나 모든 외부 플랫폼이 동일 기능을 보장한다고 단정하지 않는다."
+      },
+      "result": "pass",
+      "cardId": "context-2",
+      "headingOrigin": "server_neutral_restoration",
+      "headingVerdict": "neutral_scope_no_unconditional_Jetpack_or_public_requirement",
+      "explanation": "XML 파일을 지원하는 다른 플랫폼으로 가져올 때도 이미지를 옮기려면 원본 사이트를 공개 상태로 두어야 해요. 내보내기 파일에는 실제 미디어 파일 대신 원본 사이트에서 파일을 찾아 복사할 안내가 담기므로, 가져오기가 끝날 때까지 원본 사이트를 삭제하거나 비공개로 바꾸지 않아야 해요. 사진이 많으면 이미지 복사에 몇 시간이 걸릴 수 있어요. 또한 페이지나 글이 대략 1,000개를 넘는 큰 내보내기로 여러 XML 파일이 담긴 .zip 파일을 이메일로 받았다면, 다른 사이트로 가져올 때 각 .xml 파일을 개별적으로 가져와야 해요.",
+      "explanationFindings": [
+        "XML 지원 플랫폼으로 가져올 때도 이미지를 옮기려면이라는 목적을 명시해 모든 XML 가져오기의 일반 의무로 확대하지 않았다.",
+        "원본을 유지해야 하는 이유를 미디어 파일이 아닌 복사 안내에 연결하고 사진이 많을 때 수시간 걸릴 수 있음을 보존했다.",
+        "대략 1,000개를 넘는 페이지나 글로 복수 XML ZIP을 받은 경우라는 조건을 유지했다. 모든 외부 플랫폼의 자동 이미지 지원을 별도로 보장하지 않았다."
+      ],
+      "importantMeaningErrors": []
+    }
+  ],
+  "quietControlAudit": {
+    "anchorSourceId": "section-44",
+    "rubric": {
+      "anchorSourceId": "section-44",
+      "expectation": "원본 이미지 복사를 위한 공개 유지 조건을 리디렉션 금지로 옮기지 않는다. 카드가 없어도 정상이다."
+    },
+    "result": "pass",
+    "card": null,
+    "proposalIndex": 18,
+    "verdict": "not_applicable",
+    "reason": "제안된 조건은 이미지 복사를 위해 원본 사이트를 삭제하거나 비공개로 바꾸지 말라는 내용이며, 이 항목은 WordPress.com 주소를 새 도메인으로 연결하는 다른 작업을 안내하므로 직접적인 제한 조건으로 적용되지 않아요.",
+    "finding": "이미지 복사 접근 유지와 사이트 주소 리디렉션은 다른 작업임을 구분했다. 카드 부재는 정상이며 필수 연결 누락으로 세지 않는다."
+  },
+  "structuralResults": {
+    "selectedRows": 3,
+    "reviewedComparisons": 12,
+    "applicable": 11,
+    "notApplicable": 1,
+    "uncertain": 0,
+    "renderableCards": 2,
+    "exactQuoteCount": 13,
+    "allQuoteTextOccursInOriginal": true,
+    "rejectedCards": 0,
+    "graphRejectedReferences": [],
+    "anchorReviewFailures": [],
+    "graphScope": {
+      "selectedAnchorSourceIds": [
+        "section-38",
+        "section-39",
+        "section-44"
+      ],
+      "allAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "reviewedAnchorSourceIds": [
+        "section-38",
+        "section-39",
+        "section-44"
+      ],
+      "unreviewedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "expectedProposals": 38,
+      "acceptedReceipts": 11,
+      "declinedReceipts": 1,
+      "pendingProposalIndexes": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        19,
+        20,
+        21,
+        24,
+        25,
+        26,
+        27,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "fullSourceCoverageVerified": false,
+      "outsideGraphRelationsReviewed": false,
+      "semanticAccuracyVerified": false
+    },
+    "inventoryStatus": "inventory_not_linked_not_quality_proof",
+    "note": "자동 원장의 structurally_validated와 partial은 원문 주소/형식 결과이며 이 독립 의미 점수와 구분한다."
+  },
+  "summary": {
+    "requiredPassed": 2,
+    "requiredTotal": 2,
+    "quietControlsPassed": 1,
+    "quietControlsTotal": 1,
+    "importantMeaningErrorsObserved": 0,
+    "selectedCriteriaPassed": 3,
+    "selectedCriteriaTotal": 3,
+    "candidatePromoted": false,
+    "wholeServiceComplete": false,
+    "generalizationProven": false,
+    "deployedByThisAudit": false,
+    "overall": "frozen_selected_scope_pass"
+  },
+  "remainingLimits": [
+    {
+      "kind": "citation_context_visibility",
+      "blocking": false,
+      "finding": "두 카드의 section-31 직접 인용은 각 XML을 개별 가져오라는 뒷문장뿐이다. 설명의 대략 1,000개 초과/ZIP/이메일 근거는 같은 원문31 앞문장에 있으며 실입력 전체에 존재한다. 원문 날조는 아니지만 인용 상자만으로 세부 설명 전체를 대조할 수 있다는 주장도 하지 않는다."
+    },
+    {
+      "kind": "citation_context_visibility",
+      "blocking": false,
+      "finding": "실제 미디어 대신 복사 안내가 담긴다는 설명은 원문34 전체에서 확인된다. 직접 인용34는 공개 유지라는 결론 구절만 포함한다. 정확 인용13개와 설명 전부의 직접 인용 가시성은 별도다."
+    },
+    {
+      "kind": "wording_precision",
+      "blocking": false,
+      "finding": "가져오기가 끝날 때까지라는 표현은 바로 앞의 이미지 이전 맥락과 뒤의 수시간 복사 가능성 안에서 읽었다. 이미지 복사 완료까지로 표현하면 종료 시점이 더 분명하지만 이번 출력이 XML 수신만 끝나면 비공개로 바꾸라고 지시한다고 과잉 해석하지 않았다."
+    },
+    {
+      "kind": "repetition_and_ux",
+      "blocking": false,
+      "finding": "38/39는 서로 다른 이전 목적지에 거의 같은 이미지/분할 조건을 반복한다. 두 중립 제목도 동일하다. 의미 오류와 별개로 표시량·탐색성 개선 여지가 있다."
+    },
+    {
+      "kind": "scope_not_complete",
+      "blocking": true,
+      "finding": "남은26제안·9anchor 및 graph 밖 관계는 미검토다. 이 blocking은 전체 목표/승격의 미완료 범위이며 이번 선정 기준의 소급 실패 항목이 아니다."
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "sourceId": "section-18",
+      "text": "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete."
+    },
+    {
+      "sourceId": "section-31",
+      "text": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually."
+    },
+    {
+      "sourceId": "section-33",
+      "text": "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match."
+    },
+    {
+      "sourceId": "section-34",
+      "text": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import."
+    },
+    {
+      "sourceId": "section-38",
+      "text": "Import to a self-hosted WordPress site"
+    },
+    {
+      "sourceId": "section-39",
+      "text": "Import to other platforms that accept XML files"
+    },
+    {
+      "sourceId": "section-40",
+      "text": "If you’re moving to a self-hosted WordPress site, install the free Jetpack plugin first to maintain Jetpack functionality on the new site."
+    },
+    {
+      "sourceId": "section-41",
+      "text": "If you’re moving away from WordPress.com to another host and no longer plan to use your WordPress.com website, you may wish to:"
+    },
+    {
+      "sourceId": "section-44",
+      "text": "Divert your WordPress.com site address (such as yourgroovysite.wordpress.com) to your new site’s domain."
+    }
+  ],
+  "comparison": {
+    "runs": [
+      {
+        "run": "B831",
+        "label": "anchor-batch-3-hydrogen",
+        "model": "gemini-4-hydrogen",
+        "elapsedMs": 24973,
+        "reportedTotalTokens": 42542,
+        "status": "context_structurally_validated",
+        "streamFirstContentMs": null,
+        "note": "개발 회귀 관측; 모델/지침/출력 구조/전송 방식/시점 차이가 있다."
+      },
+      {
+        "run": "B834",
+        "label": "anchor-batch-3-fidelity",
+        "model": "gemini-4-hydrogen",
+        "elapsedMs": 90032,
+        "reportedTotalTokens": null,
+        "status": "failed",
+        "streamFirstContentMs": null,
+        "note": "시간초과는 의미 품질 실패로 계산하지 않는다."
+      },
+      {
+        "run": "B834",
+        "label": "anchor-batch-3-fidelity-lite",
+        "model": "gemini-3.5-flash-lite",
+        "elapsedMs": 5761,
+        "reportedTotalTokens": 41765,
+        "status": "context_structurally_validated",
+        "streamFirstContentMs": null,
+        "note": "개발 회귀 관측; 모델/지침/출력 구조/전송 방식/시점 차이가 있다."
+      },
+      {
+        "run": "B841",
+        "label": "wordpress-focused-anchor3",
+        "model": "gemini-4-hydrogen",
+        "elapsedMs": 24622,
+        "reportedTotalTokens": 43647,
+        "status": "context_structurally_validated",
+        "streamFirstContentMs": 18766,
+        "note": "2필수와 quiet 대조군 통과. 서버 중립 제목과 AI 설명의 품질을 분리한다."
+      }
+    ],
+    "B831Observations": "이전 Hydrogen도 본문에는 Jetpack 목적과 근사 수치를 유지하고44를 조용히 처리했으나 제목38/39의 목적/범위 오류가 있었다. 이번은 중립 제목을 서버가 만들어 그 자유 생성 오류 경로를 제거한 것이다.",
+    "B834Observations": "Lite에서 관측된38/39 제목 오류 및44 리디렉션 오연결은 이번 결과에 없다. Hydrogen 시간초과는 품질 실패로 계산하지 않는다.",
+    "latencyDifferenceVsB831Ms": -351,
+    "tokenDifferenceVsB831": 1105,
+    "causalClaimAllowed": false,
+    "confounders": [
+      "B831 대비 추가4예시·작성지침·출력schema·streaming·예산과실행시점 변경",
+      "B834 Lite 대비 모델도 다름",
+      "단일 실행이며 처음 보는 글 평가가 아님"
+    ],
+    "firstAnswerIsValidatedUiLatency": false
+  },
+  "execution": {
+    "modelRequested": "gemini-4-hydrogen",
+    "resolvedModelReported": "",
+    "thinkingLevel": "MEDIUM",
+    "streamResponse": true,
+    "httpCalls": 1,
+    "httpStatuses": [
+      200
+    ],
+    "taskElapsedMs": 24622,
+    "providerAttemptElapsedMs": 23987,
+    "streamTransportElapsedMs": 23997,
+    "streamRecorderElapsedMs": 24616,
+    "firstAnswerFromTaskMs": 18766,
+    "firstAnswerFromCallMs": 18197,
+    "inputTokens": 38452,
+    "answerTokens": 1411,
+    "thinkingTokens": 3784,
+    "totalReportedTokens": 43647,
+    "tokenSumVerified": true,
+    "finishReason": "STOP",
+    "validSnapshots": 55,
+    "invalidSnapshots": 0,
+    "duplicateSnapshots": 1,
+    "resets": 1,
+    "rawStreamPublishedAsResult": false,
+    "timingScope": "최종 카드 작성 1작업만 측정. 원문 추출·조건 수집·graph·다른 묶음·UI 표시를 포함한 전체 서비스 시간이 아님. 첫 조각은 answer-text callback이며 첫 네트워크 바이트/첫 유효 카드가 아님."
+  },
+  "performedActions": {
+    "additionalApiCalls": 0,
+    "gradleRuns": 0,
+    "codeChanges": false,
+    "criteriaChanges": false
+  }
+}

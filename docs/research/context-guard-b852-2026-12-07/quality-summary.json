@@ -1,0 +1,38 @@
+{
+  "evaluationId": "B852",
+  "assessment": "first unseen source evaluation; no prompt or source changes after frozen criteria",
+  "requiredRelationships": {
+    "total": 3,
+    "reachedByProposedGraph": 0
+  },
+  "finalWriterCalled": false,
+  "finalCardQuality": "not_evaluated",
+  "structuralSuccessIsSemanticSuccess": false,
+  "extraction": {
+    "originalParagraphsPreserved": 27,
+    "outputPassages": 40,
+    "unnecessaryInternalPromotionOrNavigation": 10,
+    "staticMisconnections": 0,
+    "mediaPixelsAndIndividualImageBindings": "not_evaluated"
+  },
+  "collection": {
+    "inspections": 41,
+    "exactCandidates": 11,
+    "unreviewedSourceIds": 0,
+    "missedMeaning": [
+      "continued operation below 5°F and back-up source efficiency",
+      "dual-fuel choice based on costs and environmental benefits",
+      "both undersized and oversized equipment reduce performance/comfort"
+    ],
+    "overcollection": [
+      "PDF, 543 KB"
+    ]
+  },
+  "proposedLinks": 2,
+  "notes": [
+    "Fixed targets 2 and 3 assess useful reading connections, not objective falsehood of original text.",
+    "Same-site repeat after using this result for edits becomes development regression.",
+    "No live retry after HTTP success; no writer call to compensate for graph omissions."
+  ],
+  "independentReview": "extraction_b839_review confirmed the fixed 0/3 result, exact 40+title source transfer and complete 103 lessons."
+}

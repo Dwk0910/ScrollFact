@@ -1,0 +1,10 @@
+{
+  "change": "thinkingLevel HIGH -> MEDIUM only; full original and semantic validation unchanged",
+  "successCriteria": [
+    "normal completion",
+    "exact source coverage and valid quote mapping",
+    "review joint conditions, exceptions and incorrect attribution independently"
+  ],
+  "previousFinishReason": "unknown; output plus thinking approached 16000 cap",
+  "maximumHttpCalls": 1
+}

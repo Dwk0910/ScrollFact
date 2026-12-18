@@ -1,0 +1,97 @@
+{
+  "evaluationId": "B852",
+  "classification": "first_unused_document_evaluation",
+  "overallResult": "fixed_required_relations_not_provided",
+  "fixedRequiredRelations": {
+    "provided": 0,
+    "total": 3
+  },
+  "finalWriter": {
+    "executed": false,
+    "qualityScored": false
+  },
+  "extraction": {
+    "coreParagraphsPresent": 17,
+    "coreParagraphsMissing": 0,
+    "originalPExact": 27,
+    "passages": 40,
+    "unnecessaryInternalPromotionOrNavigation": 10,
+    "cleanExtractionPass": false
+  },
+  "inventory": {
+    "inspectionRows": 41,
+    "candidates": 11,
+    "exactQuotes": 11,
+    "unreviewedSources": 0,
+    "requiredQualifierCoverage": {
+      "complete": 0,
+      "partial": 2,
+      "missingOperatingChoice": 1
+    },
+    "missedContent": [
+      "section-18: 5°F 미만에서도 계속 작동하며 보조열원 조합으로 효율을 높일 수 있음",
+      "section-15: 적정 용량의 성능/쾌적성 효과와 너무 크거나 작은 경우의 문제",
+      "section-16: 히트펌프 또는 가스/기름 furnace를 비용·환경 이익에 맞게 선택 운용"
+    ],
+    "overcollection": [
+      "section-36의 PDF, 543 KB를 limit로 해석"
+    ],
+    "internalReasonLanguage": "한국어 지시와 달리 영어. 최종 카드 표현 실패로 합산하지 않음"
+  },
+  "graph": {
+    "selectedCandidates": 11,
+    "resolutions": 11,
+    "proposedLinks": 2,
+    "rejectedReferences": 0,
+    "unreviewedCandidates": 0,
+    "unverifiedCandidates": 11,
+    "proposalAssessment": [
+      "section-14 → section-2: 원문 주소는 맞지만 이미 있는 Mini Split 링크/설명 반복",
+      "section-17 → section-18: 시험 온도의 실제 근거는 있으나 고정 관계와 5°F 미만 운용 조건은 제공하지 않음"
+    ]
+  },
+  "requestIntegrity": {
+    "fullFortyPassagesAndTitleEachStage": true,
+    "fullContextEachStage": true,
+    "failureLessonCountEachStage": 103,
+    "lessonSourceBadWhyGoodBoundaryVerified": true,
+    "allElevenCandidatesSentToGraph": true,
+    "criteriaSentToModel": false,
+    "inventoryEffectiveThinking": "wire_unspecified",
+    "graphEffectiveThinking": "HIGH"
+  },
+  "usage": {
+    "httpCalls": 2,
+    "http200": 2,
+    "reportedTokens": 74070,
+    "inventoryTaskMs": 7656,
+    "graphTaskMs": 16596,
+    "activeTaskTimeSumMs": 24252,
+    "graphFirstAnswerFromTaskMs": 15481,
+    "graphFirstAnswerFromCallMs": 14851,
+    "notServiceSuccessRateOrEndToEndLatency": true
+  },
+  "interpretation": [
+    "필수 기준 2·3은 원문의 논리 오류를 증명하는 것이 아니라 연결 안내의 유용성에 관한 사전 제품 가설이다. 관계 미제공과 오연결/허위 단정을 구분한다.",
+    "필터/날짜 조건 수집은 정상이며 곧바로 사용자 경고를 뜻하지 않는다. PDF 과수집 후보도 최종 경고로 표시된 것은 아니다.",
+    "수집 누락을 graph의 독립적 중복 실패로 세지 않는다. 최종 writer 미실행이므로 최종 카드의 문장 품질과 금지20개 전체 통과를 판정하지 않는다.",
+    "동결 기준 및 첫 실패는 그대로 보존했다. 결과에 맞춰 기준을 바꾸거나 새 교육 사례를 넣어 소급 통과하지 않았다."
+  ],
+  "detailedEvidence": [
+    "extraction-audit.json",
+    "extraction-audit.md",
+    "inventory-audit.json",
+    "inventory-audit.md",
+    "graph-audit.json",
+    "graph-audit.md",
+    "actual-request-audit.json",
+    "expectations-mapped.json"
+  ],
+  "auditActions": {
+    "providerApiCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "frozenCriteriaChanges": 0,
+    "rawLedgerChanges": 0
+  }
+}

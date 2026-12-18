@@ -1,0 +1,182 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 실제 주장이 없음."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12", "section-13" ],
+    "reason" : "토탈 쿠키 프로텍션의 기본 작동을 설명하나 퍼스트파티 쿠키 유지 및 예외 상황에 대한 제한(section-12, section-13)이 있음."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹상에서 쿠키의 문제점과 토탈 쿠키 프로텍션의 도입 배경을 설명하는 자립적 설명임."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12", "section-13" ],
+    "reason" : "모든 사이트와 임베디드 콘텐츠의 쿠키 격리를 주장하나 퍼스트파티 쿠키 및 Storage Access API 예외 사항(section-12, section-13)의 적용을 받음."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12", "section-13" ],
+    "reason" : "모든 쿠키 저장 시 사적 자에 격리된다고 하나 예외적 접근 조건(section-12, section-13)과 연계됨."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "웹 애플리케이션 내 쿠키 결속 및 트래커 추적 방지 효과에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "ETP와의 협력 관계 및 구조적 격리에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "보호 기능 부재 시 발생할 수 있는 프라이버시 위험에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "크로스 사이트 트래킹 차단 효과에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "알려진 트래커 목록 기반 도구의 한계에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "토탈 쿠키 프로텍션의 광범위한 접근 방식에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다른 브라우저의 실험과 파이어폭스의 기본 활성화 상태에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-3" ],
+    "reason" : "퍼스트파티 쿠키가 핵심 기능에서 계속 작동한다는 조건으로 section-3 등의 격리 원칙을 한정함."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-3" ],
+    "reason" : "Storage Access API를 통한 필수 임베디드 콘텐츠 예외 규정으로 section-3 등의 격리 원칙 범위를 조정함."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Standard ETP 모드에서의 기본 활성화 상태에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 메뉴에서의 쿠키 관리 및 보호 수준 선택에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "이유 목록 도입부로 단독 주장이 없음."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "개인정보 보호 효과에 대한 자립적 항목임."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "활동 추론 제한 효과에 대한 자립적 항목임."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "타겟팅 광고 추적 감소 효과에 대한 자립적 항목임."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "프라이버시와 사용자 경험 균형에 대한 자립적 설명임."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "다운로드 링크 및 안내로 관련 주장이 없음."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "뉴스 및 조언 안내로 관련 주장이 없음."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "퍼스트파티 쿠키 및 핵심 기능의 유지",
+      "anchor" : {
+        "sourceId" : "section-3",
+        "quote" : "Rather than letting a single cookie or token be reused across many different sites, Total Cookie Protection isolates cookies into site-specific “cookie jars.” Each website (and any embedded third-party content it loads) gets its own jar and can’t reach into anyone else’s."
+      },
+      "related" : [ {
+        "sourceId" : "section-12",
+        "quote" : "First-party cookies still work for sign-ins, saved settings, carts, purchases and other core features. Sites can continue to use cookies for basic security functions and accurate analytics, and most behave exactly as you expect."
+      } ],
+      "explanation" : "토탈 쿠키 프로텍션은 사이트별로 쿠키를 격리하지만, 로그인, 저장된 설정, 장바구니, 구매 등의 핵심 기능과 기본 보안 및 분석을 위한 퍼스트파티 쿠키는 정상적으로 유지되어 웹사이트의 원활한 이용을 보장합니다.",
+      "boundary" : "로그인, 장바구니, 구매 등 웹사이트의 핵심 기능과 기본 보안 및 분석을 위해 사용되는 퍼스트파티 쿠키의 작동 범위에 한정됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "파이어폭스 사용자 및 웹사이트",
+    "time" : "웹사이트 탐색 및 기능 이용 시",
+    "scope" : "로그인, 저장된 설정, 장바구니, 구매 등 핵심 기능 및 기본 보안 분석에 사용되는 퍼스트파티 쿠키",
+    "relation" : "(a) ANCHOR claims that Total Cookie Protection isolates cookies into site-specific jars so they cannot be reused across sites. (b) RELATED qualifies this by specifying that first-party cookies continue to work for sign-ins, saved settings, carts, purchases, and basic security functions. (c) The combined reading is that while cross-site third-party cookie reuse is strictly blocked, first-party cookies necessary for core website features and basic functions operate normally."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "필수 임베디드 콘텐츠에 대한 Storage Access API 예외 적용",
+      "anchor" : {
+        "sourceId" : "section-4",
+        "quote" : "Whenever a page or embedded third-party content tries to store a cookie, Total Cookie Protection puts it into that site’s private cookie jar. Other sites simply cannot read or reuse it."
+      },
+      "related" : [ {
+        "sourceId" : "section-13",
+        "quote" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+      } ],
+      "explanation" : "모든 쿠키 저장 시 사적 자에 격리되지만, 결제 프레임이나 로그인 위젯 등 필수 임베디드 콘텐츠의 드문 예외 상황에서는 Storage Access API를 통해 임시적이고 좁게 한정된 접근 권한이 부여됩니다.",
+      "boundary" : "결제 프레임이나 로그인 위젯 등 필수적인 임베디드 콘텐츠에 한하여 Storage Access API를 통해 임시적이고 제한적으로 예외가 허용되는 경우에 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "필수 임베디드 콘텐츠 (결제 프레임, 로그인 위젯 등)",
+    "time" : "임베디드 콘텐츠를 통한 인증 및 결제 처리 시",
+    "scope" : "전면적 격리 예외가 필요한 드문 상황에서의 필수 임베디드 콘텐츠",
+    "relation" : "(a) ANCHOR claims that any cookie stored by a page or embedded content is placed into a private jar and cannot be read or reused by other sites. (b) RELATED qualifies this by providing a limited exception for essential embedded content using the Storage Access API. (c) The combined reading is that while strict isolation applies by default, essential embedded content can request temporary and narrowly scoped access under rare conditions without re-establishing broad cross-site tracking."
+  } ]
+}

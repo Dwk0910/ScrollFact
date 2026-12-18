@@ -1,0 +1,168 @@
+[ {
+  "label" : "docker-production-references",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796534325314,
+  "contract" : "production-context-review",
+  "caseSha256" : "219db008896771b69aa6d55466fd7dac14404bec5d24af8446c342493a33829d",
+  "promptSha256" : "eaf93283987840025c84168cbd6581db931cc812bb7f5c6f97cb094c23f666e4",
+  "sourceCount" : 39,
+  "sourceCharacters" : 6095,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 3,
+  "requestImplementation" : "ContextGuardReviewer",
+  "productionPromptSha256" : "641e0a8c4f9fe33cca21e9488e46ac67ec09133d12f3910573345d2401a4b4c7",
+  "productionGenerationConfig" : {
+    "responseMimeType" : "application/json",
+    "responseJsonSchema" : {
+      "additionalProperties" : false,
+      "required" : [ "inspections", "decisions" ],
+      "type" : "object",
+      "properties" : {
+        "inspections" : {
+          "type" : "array",
+          "items" : {
+            "additionalProperties" : false,
+            "required" : [ "sourceId", "status", "finding", "relatedSourceIds", "reason" ],
+            "type" : "object",
+            "properties" : {
+              "sourceId" : {
+                "type" : "string"
+              },
+              "status" : {
+                "type" : "string",
+                "enum" : [ "reviewed", "uncertain" ]
+              },
+              "finding" : {
+                "type" : "string",
+                "enum" : [ "no_claim", "self_contained", "needs_link", "uncertain" ]
+              },
+              "relatedSourceIds" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "string"
+                }
+              },
+              "reason" : {
+                "type" : "string"
+              }
+            }
+          }
+        },
+        "decisions" : {
+          "type" : "array",
+          "items" : {
+            "additionalProperties" : false,
+            "required" : [ "card", "verdict", "target", "time", "scope", "relation" ],
+            "type" : "object",
+            "properties" : {
+              "card" : {
+                "additionalProperties" : false,
+                "required" : [ "kind", "heading", "anchor", "related", "explanation", "boundary" ],
+                "type" : "object",
+                "properties" : {
+                  "kind" : {
+                    "type" : "string",
+                    "enum" : [ "attribution", "condition", "contradiction", "scope", "statistic", "uncertainty" ]
+                  },
+                  "heading" : {
+                    "type" : "string"
+                  },
+                  "anchor" : {
+                    "additionalProperties" : false,
+                    "required" : [ "sourceId", "startPart", "endPart" ],
+                    "type" : "object",
+                    "properties" : {
+                      "sourceId" : {
+                        "type" : "string",
+                        "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39" ]
+                      },
+                      "startPart" : {
+                        "type" : "integer",
+                        "minimum" : 0
+                      },
+                      "endPart" : {
+                        "type" : "integer",
+                        "minimum" : 0
+                      }
+                    }
+                  },
+                  "related" : {
+                    "type" : "array",
+                    "items" : {
+                      "additionalProperties" : false,
+                      "required" : [ "sourceId", "startPart", "endPart" ],
+                      "type" : "object",
+                      "properties" : {
+                        "sourceId" : {
+                          "type" : "string",
+                          "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39" ]
+                        },
+                        "startPart" : {
+                          "type" : "integer",
+                          "minimum" : 0
+                        },
+                        "endPart" : {
+                          "type" : "integer",
+                          "minimum" : 0
+                        }
+                      }
+                    }
+                  },
+                  "explanation" : {
+                    "type" : "string"
+                  },
+                  "boundary" : {
+                    "type" : "string"
+                  }
+                }
+              },
+              "verdict" : {
+                "type" : "string",
+                "enum" : [ "supported", "unrelated", "uncertain" ]
+              },
+              "target" : {
+                "type" : "string"
+              },
+              "time" : {
+                "type" : "string"
+              },
+              "scope" : {
+                "type" : "string"
+              },
+              "relation" : {
+                "type" : "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "maxOutputTokens" : 16000,
+    "thinkingConfig" : {
+      "thinkingLevel" : "HIGH"
+    }
+  },
+  "usage" : {
+    "promptTokenCount" : 9522,
+    "outputIncludingThoughts" : 4691
+  },
+  "status" : "review_completed_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 11255,
+    "inputTokens" : 9522,
+    "outputTokens" : 1704,
+    "thinkingTokens" : 2987
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796534337072,
+  "requestId" : "345c0134-eb38-4548-95b8-5c3e1d2de3fb",
+  "elapsedMs" : 11758
+} ]

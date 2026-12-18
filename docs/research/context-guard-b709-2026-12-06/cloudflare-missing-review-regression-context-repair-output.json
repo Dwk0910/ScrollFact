@@ -1,0 +1,180 @@
+{
+  "inspections" : [ {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-7", "section-8" ],
+    "reason" : "클라우드플레어가 리소스를 캐시하는 조건을 안내하는 상위 문장으로 구체적인 헤더 조건들과 연결됨."
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82" ],
+    "reason" : "특정 상태 코드별 기본 Edge Cache TTL을 안내하는 상위 문장으로 하위 표 항목들과 연결됨."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-6" ],
+    "reason" : "Cache-Control 헤더 조건이 적용되는 상위 캐시 허용 문장과 연결됨."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-6" ],
+    "reason" : "Expires 헤더 조건이 적용되는 상위 캐시 허용 문장과 연결됨."
+  }, {
+    "sourceId" : "section-76",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "상태 코드 200, 206, 301에 대한 기본 TTL 설명이 적용되는 상위 문장과 연결됨."
+  }, {
+    "sourceId" : "section-77",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "120분 TTL 값이 적용되는 상위 TTL 안내 문장과 연결됨."
+  }, {
+    "sourceId" : "section-78",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "상태 코드 302, 303에 대한 기본 TTL 설명이 적용되는 상위 문장과 연결됨."
+  }, {
+    "sourceId" : "section-79",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "20분 TTL 값이 적용되는 상위 TTL 안내 문장과 연결됨."
+  }, {
+    "sourceId" : "section-80",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "상태 코드 404, 410에 대한 기본 TTL 설명이 적용되는 상위 문장과 연결됨."
+  }, {
+    "sourceId" : "section-81",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "3분 TTL 값이 적용되는 상위 TTL 안내 문장과 연결됨."
+  }, {
+    "sourceId" : "section-82",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "기타 상태 코드 미캐시 규칙이 적용되는 상위 TTL 안내 문장과 연결됨."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "클라우드플레어가 리소스를 캐시하지 않는 조건",
+      "anchor" : {
+        "sourceId" : "section-2",
+        "quote" : "Cloudflare does not cache the resource when:"
+      },
+      "related" : [ {
+        "sourceId" : "section-3",
+        "quote" : "The Cache-Control header is set to private, no-store, no-cache, or max-age=0."
+      }, {
+        "sourceId" : "section-4",
+        "quote" : "The Set-Cookie header exists."
+      }, {
+        "sourceId" : "section-5",
+        "quote" : "The HTTP request method is anything other than a GET."
+      } ],
+      "explanation" : "클라우드플레어가 리소스를 캐시하지 않는 상황은 특정 헤더 설정이나 요청 메서드 조건에 따라 결정됩니다. Cache-Control이 private, no-store, no-cache, max-age=0으로 설정된 경우, Set-Cookie 헤더가 존재하는 경우, 그리고 HTTP 요청 메서드가 GET이 아닌 경우에 캐시되지 않습니다.",
+      "boundary" : "이 조건들은 클라우드플레어가 캐시를 수행하지 않는 예외 상황을 설명하며, 캐시가 허용되는 조건이나 커스텀 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "클라우드플레어 CDN 및 요청 리소스",
+    "time" : "요청 처리 시점",
+    "scope" : "특정 헤더(Cache-Control, Set-Cookie) 조건 및 GET 외의 요청 메서드",
+    "relation" : "(a) 앵커는 클라우드플레어가 리소스를 캐시하지 않는 조건이 존재함을 선언합니다. (b) 관련 구절들은 캐시를 제외하는 구체적인 헤더 및 요청 메서드 조건을 명시하여 해당 규칙을 한정합니다. (c) 두 본문을 함께 고려할 때, 리소스가 캐시되지 않는 구체적인 요건이 정의됩니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "클라우드플레어가 리소스를 캐시하는 조건",
+      "anchor" : {
+        "sourceId" : "section-6",
+        "quote" : "Cloudflare does cache the resource when:"
+      },
+      "related" : [ {
+        "sourceId" : "section-7",
+        "quote" : "The Cache-Control header is set to public and max-age is greater than 0."
+      }, {
+        "sourceId" : "section-8",
+        "quote" : "The Expires header is set to a future date."
+      } ],
+      "explanation" : "클라우드플레어가 리소스를 캐시하는 조건은 Cache-Control 헤더의 public 설정 및 max-age가 0보다 큰 경우, 또는 Expires 헤더가 미래 날짜로 설정된 경우에 충족됩니다.",
+      "boundary" : "이 조건들은 클라우드플레어가 기본적으로 캐시를 수행하는 요건을 설명하며, 캐시 예외 조건이나 커스텀 캐시 규칙에는 직접 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "클라우드플레어 CDN 및 요청 리소스",
+    "time" : "요청 처리 시점",
+    "scope" : "Cache-Control(public 및 max-age > 0) 및 Expires 헤더 조건",
+    "relation" : "(a) 앵커는 클라우드플레어가 리소스를 캐시하는 조건이 존재함을 선언합니다. (b) 관련 구절들은 캐시를 허용하는 구체적인 헤더 설정 조건을 명시하여 해당 규칙을 구체화합니다. (c) 두 본문을 함께 고려할 때, 리소스가 캐시되는 구체적인 요건이 정의됩니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "HTTP 상태 코드별 기본 Edge Cache TTL",
+      "anchor" : {
+        "sourceId" : "section-73",
+        "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+      },
+      "related" : [ {
+        "sourceId" : "section-76",
+        "quote" : "200, 206, 301"
+      }, {
+        "sourceId" : "section-77",
+        "quote" : "120m"
+      }, {
+        "sourceId" : "section-78",
+        "quote" : "302, 303"
+      }, {
+        "sourceId" : "section-79",
+        "quote" : "20m"
+      }, {
+        "sourceId" : "section-80",
+        "quote" : "404, 410"
+      }, {
+        "sourceId" : "section-81",
+        "quote" : "3m"
+      }, {
+        "sourceId" : "section-82",
+        "quote" : "All other status codes are not cached by default."
+      } ],
+      "explanation" : "캐시 제어 헤더나 만료 헤더가 없는 경우, 클라우드플레어는 특정 HTTP 상태 코드(200, 206, 301은 120분, 302, 303은 20분, 404, 410은 3분)에 대해 기본 Edge Cache TTL을 적용하며, 그 외의 모든 상태 코드는 기본적으로 캐시되지 않습니다.",
+      "boundary" : "이 TTL 규칙은 캐시 제어 헤더나 만료 헤더가 존재하지 않는 경우의 기본 상태 코드별 캐시 동작에만 적용되며, 헤더가 있는 경우나 커스텀 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "HTTP 응답 상태 코드",
+    "time" : "응답 캐싱 시점",
+    "scope" : "Cache-Control 또는 Expires 헤더가 없는 응답 상태 코드별 기본 TTL 및 기타 상태 코드 미캐시",
+    "relation" : "(a) 앵커는 상태 코드별 기본 Edge Cache TTL 규칙이 있음을 일반적 선언합니다. (b) 관련 구절들은 각 상태 코드 그룹별 구체적인 TTL 값과 기타 상태 코드의 처리 방식을 명시합니다. (c) 두 본문을 함께 고려할 때, 상태 코드별 구체적인 기본 캐시 보존 기간이 확립됩니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "요금제별 캐시 가능 파일 크기 제한",
+      "anchor" : {
+        "sourceId" : "section-105",
+        "quote" : "Cloudflare cacheable file limits:"
+      },
+      "related" : [ {
+        "sourceId" : "section-106",
+        "quote" : "Free, Pro and Business customers have a limit of 512 MB."
+      }, {
+        "sourceId" : "section-107",
+        "quote" : "For Enterprise customers the default maximum cacheable file size is 5 GB. Contact your account team or Cloudflare Support to request a limit increase."
+      } ],
+      "explanation" : "클라우드플레어의 캐시 가능 파일 크기 제한은 요금제에 따라 다르게 적용됩니다. 무료(Free), 프로(Pro), 비즈니스(Business) 요금제 이용 고객에게는 512MB 제한이 적용되는 반면, 엔터프라이즈(Enterprise) 고객의 기본 최대 캐시 가능 파일 크기는 5GB입니다.",
+      "boundary" : "이 설명은 요금제별 캐시 가능 파일 크기 한도에만 적용되며, 업로드 크기 제한이나 기타 캐싱 규칙에는 직접 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "클라우드플레어 요금제별 고객",
+    "time" : "문서 작성 및 기능 적용 시점",
+    "scope" : "Free, Pro, Business 요금제 고객은 512MB, Enterprise 고객은 기본 5GB",
+    "relation" : "(a) 앵커는 클라우드플레어의 캐시 가능 파일 크기 제한이 있음을 일반적으로 언급합니다. (b) 관련된 구절들은 요금제(Free/Pro/Business 대 Enterprise)에 따라 구체적인 파일 크기 제한 수치를 규정하여 적용 범위를 한정합니다. (c) 두 본문을 함께 고려할 때, 캐시 가능 파일 크기 제한은 요금제별로 512MB 또는 5GB로 다르게 적용된다는 더 구체적인 읽기가 성립합니다."
+  } ]
+}

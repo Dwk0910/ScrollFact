@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "scope": "production React components in Chrome; controlled snapshots; no model or live analysis call",
+  "checks": [
+    "body shown before cards",
+    "context draft coexists with body and grows",
+    "draft Markdown renders without clickable URLs, cards or highlights",
+    "14px draft heading",
+    "empty revision resets and null clears draft",
+    "360px draft no overflow",
+    "checked cards append",
+    "expanded source details preserved",
+    "no unavailable source jump buttons",
+    "Markdown rendered",
+    "360px no horizontal overflow",
+    "cancel action",
+    "title and first paragraph do not trap navigation",
+    "same-paragraph counterpart remains readable",
+    "no browser exceptions"
+  ],
+  "screenshots": [
+    "/private/tmp/scrollfact-context-streaming-b856/context-draft-420.png",
+    "/private/tmp/scrollfact-context-streaming-b856/context-draft-360.png",
+    "/private/tmp/scrollfact-context-streaming-b856/progressive-context-420.png"
+  ]
+}

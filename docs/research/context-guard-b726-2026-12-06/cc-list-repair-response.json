@@ -1,0 +1,87 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-6",
+        "startPart" : 0
+      },
+      "boundary" : "이 설명은 크레딧 제공 의무의 구체적 구성 요소를 규정하며, 다른 라이선스 조건이나 권리 제한에 대해서는 별도의 조항이 적용됩니다.",
+      "explanation" : "라이선스에 따라 자료를 이용할 때는 적절한 크레딧을 제공해야 하며, 제공된 경우 창작자 및 기여자의 이름, 저작권 고지, 라이선스 고지, 면책 조항, 자료 링크 등을 포함해야 합니다.",
+      "heading" : "적절한 크레딧(Appropriate Credit) 제공 요건",
+      "kind" : "attribution",
+      "related" : [ {
+        "endPart" : 1,
+        "sourceId" : "section-19",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-19는 section-6에서 요구하는 적절한 크레딧의 구체적인 구성 요소와 버전에 따른 차이를 설명합니다.",
+    "scope" : "크레딧 제공이 요구되는 모든 자료 이용 상황",
+    "target" : "자료 이용자",
+    "time" : "CC 4.0 및 이전 버전 (버전별 차이 존재)",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-6",
+        "startPart" : 0
+      },
+      "boundary" : "이 규정은 변경 사항 표시 의무에 한정되며, 크레딧 제공이나 기술적 조치와 같은 다른 조건에는 직접 영향을 미치지 않습니다.",
+      "explanation" : "자료를 이용할 때 변경 사항이 있는지 표시해야 하며, 버전 4.0에서는 수정 여부 표시 및 이전 수정 이력 유지 의무가 적용됩니다.",
+      "heading" : "변경 사항 표시 의무 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 1,
+        "sourceId" : "section-21",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-21은 section-6의 변경 사항 표시 의무에 대한 버전별 구체적 기준을 명시합니다.",
+    "scope" : "자료를 수정하거나 개작하는 이용 상황",
+    "target" : "자료 이용자",
+    "time" : "CC 4.0 및 이전 버전",
+    "verdict" : "supported"
+  }, {
+    "card" : {
+      "anchor" : {
+        "endPart" : 1,
+        "sourceId" : "section-6",
+        "startPart" : 0
+      },
+      "boundary" : "이 안내는 변경 사항 표시 의무 이행을 위한 참고 가이드 제공에 한합니다.",
+      "explanation" : "자료를 이용하며 변경 사항을 표시할 때 참고할 수 있는 마킹 가이드 링크를 제공합니다.",
+      "heading" : "변경 사항 표시를 위한 마킹 가이드 안내",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-22",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-22는 section-6의 변경 사항 표시 의무와 연계되는 마킹 가이드 지침 링크를 제공합니다.",
+    "scope" : "변경 사항을 표시하여 자료를 이용하는 상황",
+    "target" : "자료 이용자",
+    "time" : "상시 적용",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "needs_link",
+    "reason" : "적절한 크레딧 제공, 라이선스 링크, 변경 사항 표시 의무를 규정하며, 구체적인 요건 및 마킹 가이드와 연계됩니다.",
+    "relatedSourceIds" : [ "section-19", "section-21", "section-22" ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "section-6의 변경 사항 표시 의무와 연계되는 마킹 가이드 링크입니다.",
+    "relatedSourceIds" : [ "section-6" ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "listId" : "list-3",
+    "reason" : "선행 문항 및 목록의 항목들은 각각 크레딧, 라이선스, 후원, 도구 이용 등 독립적인 주제와 링크를 안내하므로 독립적 관계입니다.",
+    "relationship" : "independent"
+  } ]
+}

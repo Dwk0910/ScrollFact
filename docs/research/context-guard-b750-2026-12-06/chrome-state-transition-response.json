@@ -1,0 +1,163 @@
+{
+  "decisions" : [ {
+    "id" : "p81",
+    "reason" : "단순한 조작 방법 안내로 A를 직접 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p82",
+    "reason" : "단순한 조작 방법 안내로 A를 직접 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p83",
+    "reason" : "쿠키 처리 방식에 대한 상세 규칙을 제공하여 A의 쿠키 관련 설명을 보완합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p84",
+    "reason" : "세션이 종료되는 시점과 조건을 정의하여 A의 '세션 종료' 개념을 구체화합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p85",
+    "reason" : "창 닫기 절차의 안내일 뿐 A의 의미를 변경하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p86",
+    "reason" : "단순한 조작 방법 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p87",
+    "reason" : "단순한 조작 방법 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p88",
+    "reason" : "동일 주제의 다른 설명일 뿐 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p89",
+    "reason" : "동일 주제의 다른 설명일 뿐 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p90",
+    "reason" : "동일 주제의 다른 설명일 뿐 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p91",
+    "reason" : "동일 주제의 다른 설명일 뿐 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p92",
+    "reason" : "동일 주제의 다른 설명일 뿐 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p93",
+    "reason" : "단순한 단축키 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p94",
+    "reason" : "단순한 단축키 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p95",
+    "reason" : "시작 안내와 직접적인 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p96",
+    "reason" : "시작 안내와 직접적인 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p97",
+    "reason" : "시작 안내와 직접적인 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p98",
+    "reason" : "시작 안내와 직접적인 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p99",
+    "reason" : "시작 안내와 직접적인 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p100",
+    "reason" : "공유된 주제일 뿐 해석을 좌우하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p101",
+    "reason" : "공유된 주제일 뿐 해석을 좌우하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p102",
+    "reason" : "공유된 주제일 뿐 해석을 좌우하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p103",
+    "reason" : "공유된 주제일 뿐 해석을 좌우하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p104",
+    "reason" : "공유된 주제일 뿐 해석을 좌우하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p105",
+    "reason" : "단순한 단축키 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p106",
+    "reason" : "단순한 단축키 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p107",
+    "reason" : "쿠키 설명일 뿐 A의 인비저블 설명에 조건을 부여하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p108",
+    "reason" : "세션 종료 설명일 뿐 A의 네트워크 가시성 설명과 무관합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p109",
+    "reason" : "창 닫기 안내일 뿐 A와 무관합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p110",
+    "reason" : "창 닫기 안내일 뿐 A와 무관합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p111",
+    "reason" : "창 닫기 안내일 뿐 A와 무관합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p112",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p113",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p114",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p115",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p116",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p117",
+    "reason" : "시작 안내 항목과 설명 항목의 단순 나열입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p118",
+    "reason" : "시작을 위한 세부 실행 방법일 뿐 조건을 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p119",
+    "reason" : "시작을 위한 세부 실행 방법일 뿐 조건을 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p120",
+    "reason" : "쿠키 관련 부가 설명일 뿐 시작 절차를 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  } ]
+}

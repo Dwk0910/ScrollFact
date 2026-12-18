@@ -1,0 +1,480 @@
+{
+  "purpose": "부분 원문 오류 이후 미실행된 다른 구간도 끝까지 검토하도록 개선",
+  "previousTurn": "실제 실패를 확인했으나 코드 변경 없이 상태를 보고한 턴. 이번 턴에서 실행 흐름을 수정했다.",
+  "classification": "development_regression_not_unseen_evaluation",
+  "source": {
+    "url": "https://docs.python.org/3/library/shutil.html",
+    "title": "shutil — High-level file operations"
+  },
+  "sourceCountIncludingTitle": 239,
+  "change": {
+    "wire": "응답을 sourceId별 object로 받아 중복 JSON key를 거절한다. 저장 계약은 기존 배열을 유지한다.",
+    "continuation": "완료된 JSON에서 개별 검토 오류를 격리한 경우 후속 batch를 계속한다. API/예산/잘린 응답/잘못된 JSON/envelope 오류는 중단한다.",
+    "noAutomaticRepair": "오인용을 다른 원문으로 이동하거나 확정하지 않는다. 잘못된 구간은 미검토로 유지하고 동일 실행에서 무한 재시도하지 않는다.",
+    "aliases": {
+      "version": "limit",
+      "alternatives": "condition"
+    },
+    "aliasesBoundary": "분류명만 제한적으로 정규화. 인용문과 설명을 변경하지 않으며 다른 종류는 거절한다."
+  },
+  "before": {
+    "receipts": 88,
+    "candidates": 73,
+    "pending": 152,
+    "unexecutedSources": 151
+  },
+  "after": {
+    "receipts": 239,
+    "candidates": 161,
+    "pending": 9,
+    "pendingSourceIds": [
+      "section-72",
+      "section-119",
+      "section-121",
+      "section-122",
+      "section-153",
+      "section-170",
+      "section-180",
+      "section-189",
+      "section-191"
+    ],
+    "unexecutedSources": 0,
+    "status": "inventory_partial",
+    "issues": [
+      {
+        "sourceId": "section-72",
+        "location": "/inspections/0/items/0/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-73"
+        ]
+      },
+      {
+        "sourceId": "section-119",
+        "location": "/inspections/0/items/1/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-121",
+          "section-122"
+        ]
+      },
+      {
+        "sourceId": "section-153",
+        "location": "/inspections/2/items/0/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-154"
+        ]
+      },
+      {
+        "sourceId": "section-170",
+        "location": "/inspections/19/items/0/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-171"
+        ]
+      },
+      {
+        "sourceId": "section-180",
+        "location": "/inspections/29/items/0/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-181"
+        ]
+      },
+      {
+        "sourceId": "section-189",
+        "location": "/inspections/6/items/0/quote",
+        "reason": "quote",
+        "matchingOtherSourceIds": [
+          "section-191"
+        ]
+      }
+    ]
+  },
+  "semanticAudit": {
+    "collection": [
+      {
+        "criterion": "copy2-metadata-platform-limits",
+        "evidence": [
+          "section-4:condition-1",
+          "section-5:condition-1",
+          "section-43:condition-1"
+        ],
+        "result": "주요 인용 수집. copy 권고와 전역 제한 간 관계 검증은 미실행"
+      },
+      {
+        "criterion": "copyfileobj-current-position",
+        "evidence": [
+          "section-7:condition-2"
+        ],
+        "result": "현재 위치부터 끝까지라는 조건 보존. 같은 문단에 명확히 있으므로 카드 생성 필요성은 별도 판단"
+      },
+      {
+        "criterion": "rmtree-platform-symlink-security",
+        "evidence": [
+          "section-77:condition-1",
+          "section-84:condition-1",
+          "section-90:condition-1"
+        ],
+        "result": "플랫폼 조건과 버전 설명 수집. 삭제 설명과의 올바른 연결/최종 안내는 미검증"
+      }
+    ],
+    "remaining": "개별 인용 주소 검증은 의미 적용 검증이 아니다. 함수 서명(dt)에 인접 설명(dd/p)의 내용을 귀속하는 6개 오류가 주로 관측됐으며, 그 설명에서 none을 반환한 3개도 재검토 대상으로 남겼다. 230개 응답의 정상 형식은 정확도 230/239를 뜻하지 않는다.",
+    "unverified": "모든 조건 누락, 모든 관계 오연결, 최종 안내의 유용성/재현성은 미검증. frozen quietControls의 최종카드 판정도 아직 없다."
+  },
+  "actualCalls": [
+    {
+      "label": "shutil-isolated-continue-lite",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796594372445,
+      "streamResponse": false,
+      "transportMode": "internal_production_stages",
+      "contract": "production-context-review",
+      "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceCount": 238,
+      "bodySourceCount": 238,
+      "commentSourceCount": 0,
+      "sourceCharacters": 31466,
+      "requestedThinkingLevel": "unspecified",
+      "thinkingLevel": "provider_default",
+      "thinkingLevelProvenance": "production_request_observer",
+      "thinkingObservationScope": "observed_production_requests",
+      "thinkingObservationComplete": true,
+      "thinkingRequests": [
+        {
+          "sequence": 1,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 2,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 3,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 4,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 5,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        }
+      ],
+      "schemaMode": "constrained",
+      "attemptMs": 45000,
+      "budgetMs": 180000,
+      "maximumHttpCalls": 8,
+      "requestImplementation": "ContextGuardInventoryCollector",
+      "inventoryBatchSize": 32,
+      "checkpointValidated": true,
+      "observedThinkingLevels": [
+        "provider_default"
+      ],
+      "thinkingConfiguration": {},
+      "usage": {
+        "outputIncludingThoughts": 12930,
+        "promptTokenCount": 261014
+      },
+      "status": "inventory_partial",
+      "failureCode": "CONTEXT_CONDITION_INVENTORY",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7327,
+          "inputTokens": 52202,
+          "outputTokens": 2386,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 9361,
+          "inputTokens": 52215,
+          "outputTokens": 2947,
+          "thinkingTokens": null
+        },
+        {
+          "number": 3,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8354,
+          "inputTokens": 52215,
+          "outputTokens": 2679,
+          "thinkingTokens": null
+        },
+        {
+          "number": 4,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8003,
+          "inputTokens": 52215,
+          "outputTokens": 2661,
+          "thinkingTokens": null
+        },
+        {
+          "number": 5,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7041,
+          "inputTokens": 52167,
+          "outputTokens": 2257,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 5,
+      "finishedAt": 1796594496302,
+      "requestId": "af30d166-9787-4297-97c0-e56a629d4326",
+      "elapsedMs": 123857
+    }
+  ],
+  "priorB862Calls": [
+    {
+      "label": "shutil-keyed-resume-lite",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796593827582,
+      "streamResponse": false,
+      "transportMode": "internal_production_stages",
+      "contract": "production-context-review",
+      "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceCount": 238,
+      "bodySourceCount": 238,
+      "commentSourceCount": 0,
+      "sourceCharacters": 31466,
+      "requestedThinkingLevel": "unspecified",
+      "thinkingLevel": "provider_default",
+      "thinkingLevelProvenance": "production_request_observer",
+      "thinkingObservationScope": "observed_production_requests",
+      "thinkingObservationComplete": true,
+      "thinkingRequests": [
+        {
+          "sequence": 1,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        }
+      ],
+      "schemaMode": "constrained",
+      "attemptMs": 45000,
+      "budgetMs": 180000,
+      "maximumHttpCalls": 8,
+      "requestImplementation": "ContextGuardInventoryCollector",
+      "inventoryBatchSize": 32,
+      "checkpointValidated": true,
+      "observedThinkingLevels": [
+        "provider_default"
+      ],
+      "thinkingConfiguration": {},
+      "usage": {
+        "promptTokenCount": 0,
+        "outputIncludingThoughts": 0
+      },
+      "status": "inventory_partial",
+      "failureCode": "provider_schema_complexity",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 400,
+          "classification": "provider_schema_complexity",
+          "elapsedMs": 1026,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796593829372,
+      "requestId": "e3c510a6-0b63-42af-a651-8316dee62bb3",
+      "elapsedMs": 1790
+    },
+    {
+      "label": "shutil-keyed-simple-resume-lite",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796593910928,
+      "streamResponse": false,
+      "transportMode": "internal_production_stages",
+      "contract": "production-context-review",
+      "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceCount": 238,
+      "bodySourceCount": 238,
+      "commentSourceCount": 0,
+      "sourceCharacters": 31466,
+      "requestedThinkingLevel": "unspecified",
+      "thinkingLevel": "provider_default",
+      "thinkingLevelProvenance": "production_request_observer",
+      "thinkingObservationScope": "observed_production_requests",
+      "thinkingObservationComplete": true,
+      "thinkingRequests": [
+        {
+          "sequence": 1,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        }
+      ],
+      "schemaMode": "constrained",
+      "attemptMs": 45000,
+      "budgetMs": 180000,
+      "maximumHttpCalls": 8,
+      "requestImplementation": "ContextGuardInventoryCollector",
+      "inventoryBatchSize": 32,
+      "checkpointValidated": true,
+      "observedThinkingLevels": [
+        "provider_default"
+      ],
+      "thinkingConfiguration": {},
+      "usage": {
+        "outputIncludingThoughts": 4380,
+        "promptTokenCount": 52183
+      },
+      "status": "inventory_partial",
+      "failureCode": "CONTEXT_CONDITION_INVENTORY",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 11474,
+          "inputTokens": 52183,
+          "outputTokens": 4380,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796593923234,
+      "requestId": "014ee70a-0c33-4f4c-8d58-865230c0f65f",
+      "elapsedMs": 12306
+    },
+    {
+      "label": "shutil-keyed-finish-lite",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796594054991,
+      "streamResponse": false,
+      "transportMode": "internal_production_stages",
+      "contract": "production-context-review",
+      "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceCount": 238,
+      "bodySourceCount": 238,
+      "commentSourceCount": 0,
+      "sourceCharacters": 31466,
+      "requestedThinkingLevel": "unspecified",
+      "thinkingLevel": "provider_default",
+      "thinkingLevelProvenance": "production_request_observer",
+      "thinkingObservationScope": "observed_production_requests",
+      "thinkingObservationComplete": true,
+      "thinkingRequests": [
+        {
+          "sequence": 1,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        }
+      ],
+      "schemaMode": "constrained",
+      "attemptMs": 45000,
+      "budgetMs": 180000,
+      "maximumHttpCalls": 8,
+      "requestImplementation": "ContextGuardInventoryCollector",
+      "inventoryBatchSize": 32,
+      "checkpointValidated": true,
+      "observedThinkingLevels": [
+        "provider_default"
+      ],
+      "thinkingConfiguration": {},
+      "usage": {
+        "outputIncludingThoughts": 4709,
+        "promptTokenCount": 52183
+      },
+      "status": "inventory_partial",
+      "failureCode": "CONTEXT_CONDITION_INVENTORY",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 12455,
+          "inputTokens": 52183,
+          "outputTokens": 4709,
+          "thinkingTokens": null
+        }
+      ],
+      "httpCalls": 1,
+      "finishedAt": 1796594068047,
+      "requestId": "ebddb75a-d47c-4b69-ae20-8a37e28bc2a3",
+      "elapsedMs": 13056
+    }
+  ],
+  "costBoundary": "B863 5HTTP 모두200. 273,944 보고 토큰. 전체123,857ms는 연구 실행기의 호출 간 대기를 포함하며 사용자 화면 지연이나 순수 모델 응답 시간으로 해석하지 않는다.",
+  "tests": {
+    "tests": 1059,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 1042
+  },
+  "testMeaning": "실제 잘못된72/73응답을 축소 fixture로 보존하고 후속 통제 응답까지 실제 로컬 HTTP로 실행. 정확한73후보 보존/72보류/후속 실행을 검증한다. 통제 응답을 모델 품질 성공으로 세지 않는다.",
+  "deployment": {
+    "pid": 32647,
+    "ready": true,
+    "profilesUnchanged": true,
+    "configurationUnchanged": true,
+    "runtimeJarSha256": "7944091950be147d802e0225d420d975f486dd2e44a2b8d9acfc139b9a714565",
+    "runtimeChanges": [
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardInventoryCollector$Batch.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardInventoryCollector$Outcome.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardInventoryCollector.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextInventoryCheckpoint.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextInventoryTransport.class"
+    ],
+    "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b861/scrollfact.jar",
+    "packagedExamples": 101,
+    "graphCandidatePromoted": false,
+    "conversationScopeEnabled": false,
+    "isolatedReceiptErrorsContinue": true,
+    "keyedInventoryResponse": true,
+    "defaultInspectionsPerCall": 32,
+    "externalAiCallsDuringRestart": 0
+  },
+  "runtimeBoundary": "검사한 클래스만 기존 B861 실행 artifact에 반영했다. 기존101개 예시 유지. 연구103예시/대화 graph 후보는 미승격. 실제 서버 재시작 후 상태/계정/설정 동일 확인, 재시작 후 외부AI 실호출0.",
+  "next": "함수 서명과 인접 설명의 출처 혼동을 일반적인 구조 단위로 해결하고, 전체 원문 연결/최종 안내를 평가한다. 기존 문서에서의 회귀와 새로운 플랫폼의 첫 평가를 분리한다.",
+  "goal": "active"
+}

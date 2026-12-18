@@ -1,0 +1,370 @@
+{
+  "reviewedAt": "2026-12-10",
+  "provenance": "공개 자료 발췌와 검토 결과. onDemand 구절은 사용자가 요청할 때 발췌문과 대조하며 나머지는 준비된 검토 결과를 SSE 재생.",
+  "sources": {
+    "room": {
+      "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0005573",
+      "title": "공유누리 · 경북도청 동락관 세미나실",
+      "quote": "좌석수 : 기본 70석, 최대 120석",
+      "sourceType": "primary_record"
+    },
+    "grant": {
+      "url": "https://council.gb.go.kr/record/main?uid=12202",
+      "title": "경북도의회 예결특위 회의록 · 2024-04-30",
+      "quote": "총투자금액 400억 이상이고 상시 고용 인원이 40명 이상이면 30억을 지원하도록 되어 있습니다.",
+      "sourceType": "primary_record"
+    },
+    "stay": {
+      "url": "https://www.gb.go.kr/gboti/page/13208/12439.do",
+      "title": "경북인재개발원 · 숙박시설 안내",
+      "quote": "교육생 숙박 편의 제공 협약 체결(9만5천원 *시중가 133천원)",
+      "sourceType": "primary_record"
+    },
+    "building": {
+      "url": "https://www.gb.go.kr/page/13214/12049.do",
+      "title": "경북인재개발원 · 청사안내",
+      "quote": "생활관(기숙) | 10실 10명 | 장애인 교육생 및 원거리 강사",
+      "sourceType": "primary_record"
+    },
+    "yna": {
+      "url": "https://www.yna.co.kr/view/AKR20260929162700053",
+      "title": "연합뉴스 · 교육생 장거리 출퇴근 (2026-09-30)",
+      "quote": "비용도 공무원 교육훈련 여비의 두배로 2명이 함께 투숙해야 겨우 충당할 수 있을 정도다.",
+      "sourceType": "secondary_report"
+    },
+    "regional": {
+      "url": "https://www.imaeil.com/page/view/2026051315451958759",
+      "title": "매일신문 · 호텔 유치와 지역 회의·숙박 기반 (2026-05-13)",
+      "quote": "서비스 투자유치보조금(30억원) 지원에 나섰다.",
+      "sourceType": "secondary_report"
+    },
+    "mou": {
+      "url": "https://www.gb.go.kr/Main/saemaul/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=506558701&B_STEP=506558700&Start=1040&V_NUM=13535&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=",
+      "title": "경상북도 · 교육생 숙박 업무협약 (2026-02-02)",
+      "quote": "스탠포드호텔 안동은 2024년 9월 개장한 4성급 관광호텔로",
+      "sourceType": "primary_record"
+    }
+  },
+  "queries": [
+    "경북 스탠포드호텔 30억 40명 고용 보조금",
+    "경상북도 청사 세미나실 120 다목적홀 140",
+    "경북 인재개발원 생활관 10실 7만원 호텔",
+    "스탠포드 34명 31명",
+    "스탠포드 정보 부존재 경북"
+  ],
+  "records": [
+    {
+      "quote": "모두 합하면 최소 65건, 3억 5천여만 원입니다.",
+      "status": "uncertain",
+      "explanation": "행사비 집계의 독립 확인은 보류해요. 원문은 정보공개 회신과 취재를 합산했지만, 이번 검색에서 지출 원장·행사별 계약 내역을 확보하지 못했어요. 같은 KBS 보도를 옮긴 게시물은 독립 증거로 세지 않았어요. 65건의 지출 총액을 그대로 낭비액으로 해석할 근거도 없어요.",
+      "citations": [],
+      "perspectives": [
+        {
+          "url": "https://www.imaeil.com/page/view/2026051315451958759",
+          "title": "매일신문 · 호텔 유치와 지역 회의·숙박 기반 (2026-05-13)",
+          "quote": "서비스 투자유치보조금(30억원) 지원에 나섰다.",
+          "reason": "이 보도는 호텔 유치를 지역의 회의·숙박 기반 확충으로 평가해요. 다만 유치 필요성이 개별 행사 지출의 적정성을 입증하지는 않아요."
+        }
+      ],
+      "readPageCount": 1
+    },
+    {
+      "quote": "다만 이 가운데 경북도가 비용을 낸 행사가 몇 건인지는 확인되지 않았습니다.",
+      "status": "uncertain",
+      "explanation": "행사비 집계의 독립 확인은 보류해요. 원문은 정보공개 회신과 취재를 합산했지만, 이번 검색에서 지출 원장·행사별 계약 내역을 확보하지 못했어요. 같은 KBS 보도를 옮긴 게시물은 독립 증거로 세지 않았어요. 65건의 지출 총액을 그대로 낭비액으로 해석할 근거도 없어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "나머지 32건 가운데 29건의 참석자가 120명 이하였습니다.",
+      "status": "uncertain",
+      "explanation": "공유누리는 세미나실의 기본 좌석과 최대 좌석을 구별하고, 건물 내 식사류 취식을 금지해요. 별도 이용정원 항목은 100명으로 적혀 있어 운영 조건 확인도 필요해요. 이는 정원만으로 식사·원탁 행사를 대체할 수 없다는 맥락을 보완하지만, 기사 속 개별 행사 인원이나 당시 예약 가능 여부를 증명하지는 않아요.",
+      "citations": [
+        {
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0005573",
+          "title": "공유누리 · 경북도청 동락관 세미나실",
+          "quote": "좌석수 : 기본 70석, 최대 120석",
+          "sourceType": "primary_record",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "100여 명이 원탁 토론과 점심을 함께하기에는 청사 시설이 맞지 않았다",
+      "status": "uncertain",
+      "explanation": "공유누리는 세미나실의 기본 좌석과 최대 좌석을 구별하고, 건물 내 식사류 취식을 금지해요. 별도 이용정원 항목은 100명으로 적혀 있어 운영 조건 확인도 필요해요. 이는 정원만으로 식사·원탁 행사를 대체할 수 없다는 맥락을 보완하지만, 기사 속 개별 행사 인원이나 당시 예약 가능 여부를 증명하지는 않아요.",
+      "citations": [
+        {
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0005573",
+          "title": "공유누리 · 경북도청 동락관 세미나실",
+          "quote": "좌석수 : 기본 70석, 최대 120석",
+          "sourceType": "primary_record",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "장소 선정 근거가 기재된 문서를 요구했더니 경북도는 \"정보 부존재\"라고 답했습니다.",
+      "status": "uncertain",
+      "explanation": "이번 검색으로 정보공개 회신 원본이나 각 부서의 비교 검토서를 확보하지 못했어요. 따라서 문서 부존재와 부서 발언은 보도에 인용된 설명으로 남겨 둬요. 검색에서 자료를 찾지 못한 사실을 문서가 존재하지 않는 증거로 사용하지 않았어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "직원들이 의자를 일일이 배치해야 한다",
+      "status": "uncertain",
+      "explanation": "이번 검색으로 정보공개 회신 원본이나 각 부서의 비교 검토서를 확보하지 못했어요. 따라서 문서 부존재와 부서 발언은 보도에 인용된 설명으로 남겨 둬요. 검색에서 자료를 찾지 못한 사실을 문서가 존재하지 않는 증거로 사용하지 않았어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "청사나 다른 시설과 비교한 근거를 담은 문서는 제시하지 않았습니다.",
+      "status": "uncertain",
+      "explanation": "이번 검색으로 정보공개 회신 원본이나 각 부서의 비교 검토서를 확보하지 못했어요. 따라서 문서 부존재와 부서 발언은 보도에 인용된 설명으로 남겨 둬요. 검색에서 자료를 찾지 못한 사실을 문서가 존재하지 않는 증거로 사용하지 않았어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "계약 방식이 적힌 28건은 모두 수의계약이었습니다.",
+      "status": "uncertain",
+      "explanation": "28건의 계약 원본과 감사·수사 결과를 확보하지 못해 계약별 적법성이나 특혜 여부는 확인할 수 없어요. 수의계약 건수와 유착·금품 거래는 서로 다른 주장이에요. 특혜라는 평가는 인용된 문제 제기이며 확정된 비리 판정으로 바꾸지 않았어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "업체에 대한 특혜로도 보일 수밖에 없다.",
+      "opinion": true,
+      "status": "uncertain",
+      "explanation": "28건의 계약 원본과 감사·수사 결과를 확보하지 못해 계약별 적법성이나 특혜 여부는 확인할 수 없어요. 수의계약 건수와 유착·금품 거래는 서로 다른 주장이에요. 특혜라는 평가는 인용된 문제 제기이며 확정된 비리 판정으로 바꾸지 않았어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "도에서 다른 업체나 내부 자원을 활용하는 게 타당해 보인다",
+      "opinion": true,
+      "status": "uncertain",
+      "explanation": "다른 업체나 내부 자원을 활용하자는 발언자의 제안이에요. 어느 대안이 더 적절한지 판단할 비용과 시설 조건의 비교 자료는 확인하지 못했어요.",
+      "citations": [],
+      "perspectives": [],
+      "readPageCount": 0
+    },
+    {
+      "quote": "지금도 34명으로 기준에 못 미칩니다.",
+      "status": "uncertain",
+      "explanation": "2024년 도의회 회의록은 이 호텔에 적용할 지원 규모와 400억 원·40명 기준을 설명해요. 다만 2026년 점검표·고용 증빙은 확보하지 못해 현재 34명과 과거 50여 명·42명을 독립 확인하지 못했어요. 환수 여부도 개별 교부조건과 유지 기간 확인 전에는 판단할 수 없어요.",
+      "citations": [
+        {
+          "url": "https://council.gb.go.kr/record/main?uid=12202",
+          "title": "경북도의회 예결특위 회의록 · 2024-04-30",
+          "quote": "총투자금액 400억 이상이고 상시 고용 인원이 40명 이상이면 30억을 지원하도록 되어 있습니다.",
+          "sourceType": "primary_record",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "개관 초기 50여 명, 올해 상반기 최다 42명까지 고용했다가 줄었다는 게 경북도의 설명입니다.",
+      "status": "uncertain",
+      "explanation": "2024년 도의회 회의록은 이 호텔에 적용할 지원 규모와 400억 원·40명 기준을 설명해요. 다만 2026년 점검표·고용 증빙은 확보하지 못해 현재 34명과 과거 50여 명·42명을 독립 확인하지 못했어요. 환수 여부도 개별 교부조건과 유지 기간 확인 전에는 판단할 수 없어요.",
+      "citations": [
+        {
+          "url": "https://council.gb.go.kr/record/main?uid=12202",
+          "title": "경북도의회 예결특위 회의록 · 2024-04-30",
+          "quote": "총투자금액 400억 이상이고 상시 고용 인원이 40명 이상이면 30억을 지원하도록 되어 있습니다.",
+          "sourceType": "primary_record",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "생활관에 묵으면 숙박 여비가 1박 2만 원이지만, 협약 호텔에 묵으면 1인당 최대 7만 원까지 지급됩니다.",
+      "status": "uncertain",
+      "explanation": "공식 숙박 안내의 생활관 이용료는 하루 2만 원이고, 별도 연합뉴스 보도는 영수증 제출 시 숙박비 7만 원과 두 명이 함께 투숙해야 하는 부담을 설명해요. 생활관 이용료와 지급 여비는 같은 개념이 아니에요. 건설·운영·외부숙박을 합친 비교 자료를 확보하지 못해 총비용 우열은 보류해요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/gboti/page/13208/12439.do",
+          "title": "경북인재개발원 · 숙박시설 안내",
+          "quote": "교육생 숙박 편의 제공 협약 체결(9만5천원 *시중가 133천원)",
+          "sourceType": "primary_record",
+          "relation": "context"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260929162700053",
+          "title": "연합뉴스 · 교육생 장거리 출퇴근 (2026-09-30)",
+          "quote": "비용도 공무원 교육훈련 여비의 두배로 2명이 함께 투숙해야 겨우 충당할 수 있을 정도다.",
+          "sourceType": "secondary_report",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 2
+    },
+    {
+      "quote": "건설비와 운영비 절감",
+      "status": "uncertain",
+      "explanation": "공식 숙박 안내의 생활관 이용료는 하루 2만 원이고, 별도 연합뉴스 보도는 영수증 제출 시 숙박비 7만 원과 두 명이 함께 투숙해야 하는 부담을 설명해요. 생활관 이용료와 지급 여비는 같은 개념이 아니에요. 건설·운영·외부숙박을 합친 비교 자료를 확보하지 못해 총비용 우열은 보류해요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/gboti/page/13208/12439.do",
+          "title": "경북인재개발원 · 숙박시설 안내",
+          "quote": "교육생 숙박 편의 제공 협약 체결(9만5천원 *시중가 133천원)",
+          "sourceType": "primary_record",
+          "relation": "context"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260929162700053",
+          "title": "연합뉴스 · 교육생 장거리 출퇴근 (2026-09-30)",
+          "quote": "비용도 공무원 교육훈련 여비의 두배로 2명이 함께 투숙해야 겨우 충당할 수 있을 정도다.",
+          "sourceType": "secondary_report",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 2
+    },
+    {
+      "quote": "비용을 비교한 자료는 없었습니다.",
+      "status": "uncertain",
+      "explanation": "공식 숙박 안내의 생활관 이용료는 하루 2만 원이고, 별도 연합뉴스 보도는 영수증 제출 시 숙박비 7만 원과 두 명이 함께 투숙해야 하는 부담을 설명해요. 생활관 이용료와 지급 여비는 같은 개념이 아니에요. 건설·운영·외부숙박을 합친 비교 자료를 확보하지 못해 총비용 우열은 보류해요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/gboti/page/13208/12439.do",
+          "title": "경북인재개발원 · 숙박시설 안내",
+          "quote": "교육생 숙박 편의 제공 협약 체결(9만5천원 *시중가 133천원)",
+          "sourceType": "primary_record",
+          "relation": "context"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260929162700053",
+          "title": "연합뉴스 · 교육생 장거리 출퇴근 (2026-09-30)",
+          "quote": "비용도 공무원 교육훈련 여비의 두배로 2명이 함께 투숙해야 겨우 충당할 수 있을 정도다.",
+          "sourceType": "secondary_report",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 2
+    },
+    {
+      "quote": "협약 요금은 방 하나에 14만 원으로, 여비 한도를 맞추려면 두 사람이 한방을 써야 합니다.",
+      "status": "uncertain",
+      "explanation": "공식 숙박 안내에는 호텔 협약가가 9만5천 원으로 적혀 있어 기사 속 객실당 14만 원과 차이가 있어요. 다만 안내의 적용 시점·객실 유형·투숙 인원이 기사와 같은지는 확인되지 않았어요. 연합뉴스도 2인 투숙 부담을 보도했으므로, 숫자 차이만으로 기사 오류를 확정하지 않고 당시 협약서·요금표 확인이 필요하다고 판단했어요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/gboti/page/13208/12439.do",
+          "title": "경북인재개발원 · 숙박시설 안내",
+          "quote": "교육생 숙박 편의 제공 협약 체결(9만5천원 *시중가 133천원)",
+          "sourceType": "primary_record",
+          "relation": "context"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20260929162700053",
+          "title": "연합뉴스 · 교육생 장거리 출퇴근 (2026-09-30)",
+          "quote": "비용도 공무원 교육훈련 여비의 두배로 2명이 함께 투숙해야 겨우 충당할 수 있을 정도다.",
+          "sourceType": "secondary_report",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 2
+    },
+    {
+      "quote": "도청에는 120석 세미나실과 140석 다목적홀, 873석 공연장이 있습니다.",
+      "status": "uncertain",
+      "explanation": "공유누리는 세미나실의 기본 좌석과 최대 좌석을 구별하고, 건물 내 식사류 취식을 금지해요. 별도 이용정원 항목은 100명으로 적혀 있어 운영 조건 확인도 필요해요. 이는 정원만으로 식사·원탁 행사를 대체할 수 없다는 맥락을 보완하지만, 기사 속 개별 행사 인원이나 당시 예약 가능 여부를 증명하지는 않아요.",
+      "citations": [
+        {
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0005573",
+          "title": "공유누리 · 경북도청 동락관 세미나실",
+          "quote": "좌석수 : 기본 70석, 최대 120석",
+          "sourceType": "primary_record",
+          "relation": "context"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "120석 세미나실",
+      "status": "supported",
+      "explanation": "2026-12-10 공개 자료 대조. 공유누리의 최대 좌석 수가 120석으로 일치해요. 기본 좌석은 70석이며, 개별 행사 개최 가능 여부까지 확인한 것은 아니에요.",
+      "citations": [
+        {
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcFacl/index.do?rsrc_no=BA10A0005573",
+          "title": "공유누리 · 경북도청 동락관 세미나실",
+          "quote": "좌석수 : 기본 70석, 최대 120석",
+          "sourceType": "primary_record",
+          "relation": "supports"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "호텔은 2024년 9월 문을 열었지만",
+      "status": "supported",
+      "explanation": "2026-12-10 공개 자료 대조. 경상북도 2026년 2월 보도자료에서 2024년 9월 개장을 확인했어요. 이 구절은 개관 시점만 확인한 결과예요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/Main/saemaul/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=506558701&B_STEP=506558700&Start=1040&V_NUM=13535&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=",
+          "title": "경상북도 · 교육생 숙박 업무협약 (2026-02-02)",
+          "quote": "스탠포드호텔 안동은 2024년 9월 개장한 4성급 관광호텔로",
+          "sourceType": "primary_record",
+          "relation": "supports"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "공무원 교육생 숙소도 이 호텔과 이어져 있습니다.",
+      "status": "supported",
+      "explanation": "2026-12-10 공개 자료 대조. 경상북도 보도자료는 인재개발원과 호텔의 교육생 숙박 협약 체결을 확인해요. 협약 존재가 특정 호텔만 선정한 과정이나 요금의 적정성을 증명하지는 않아요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/Main/saemaul/page.do?BD_CODE=bbs_bodo&B_LEVEL=0&B_NUM=506558701&B_STEP=506558700&Start=1040&V_NUM=13535&bdName=&cmd=2&dept_code=&dept_name=&key=4&mnu_uid=6792&p1=0&p2=0&tbbscode1=bbs_bodo&word=",
+          "title": "경상북도 · 교육생 숙박 업무협약 (2026-02-02)",
+          "quote": "교육생 특별 협약가 적용 및 지역 관광 활성화 위한 업무협약 체결",
+          "sourceType": "primary_record",
+          "relation": "supports"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "생활관은 몸이 불편한 교육생과 강사를 위한 10실뿐입니다.",
+      "status": "supported",
+      "explanation": "2026-12-10 공개 자료 대조. 공식 청사안내의 생활관 10실과 장애인 교육생·원거리 강사라는 이용 대상이 일치해요.",
+      "citations": [
+        {
+          "url": "https://www.gb.go.kr/page/13214/12049.do",
+          "title": "경북인재개발원 · 청사안내",
+          "quote": "생활관(기숙) | 10실 10명 | 장애인 교육생 및 원거리 강사",
+          "sourceType": "primary_record",
+          "relation": "supports"
+        }
+      ],
+      "perspectives": [],
+      "readPageCount": 1
+    },
+    {
+      "quote": "조례상 '총투자 400억 원 이상, 상시 고용 40명 이상' 구간에 주는 최대 금액입니다.",
+      "onDemand": "grant"
+    }
+  ]
+}

@@ -39,6 +39,8 @@ class NarrativeApiTest {
     private static final String HTML="<article><p>앞의 주장입니다.</p><p>그 주장의 조건입니다. <a href='https://evidence.example/report'>자료</a></p><img src='https://example.org/chart.png' alt='표'></article><div class='comments'><div data-comment-id='a'><div data-comment-body>댓글입니다.</div></div></div>";
     @BeforeEach void setup() {
         when(reader.configured()).thenReturn(true);
+        when(reader.supportsImages()).thenReturn(true);
+        try {when(reader.analyzeOverview(any())).thenReturn(new DocumentOverview.Completion("짧은 전체 요약이에요.","mock",0,0));}catch(Exception e){throw new AssertionError(e);}
         when(fetcher.fetch(anyString())).thenReturn(new SourceDocument("https://evidence.example/report","자료","출처","조건이 적힌 자료",null));
     }
     private MockHttpServletRequestBuilder request(String id,String mode) throws Exception {
@@ -181,7 +183,9 @@ class NarrativeApiTest {
         assertThat(repository.findBySnapshotId(id)).isEmpty();verify(fetcher,never()).fetch(anyString());
     }
 
-    @Test void originalModeCombinesReadingUnitsCommentsAndImagesWithoutReplacingAnchors() throws Exception {
+    @org.junit.jupiter.params.ParameterizedTest
+    @org.junit.jupiter.params.provider.ValueSource(booleans={false,true})
+    void originalModeCombinesReadingUnitsCommentsAndImagesWithoutReplacingAnchors(boolean compact) throws Exception {
         when(fetcher.fetchImage(any())).thenAnswer(call->new ImageInput(call.getArgument(0),"","","다운로드 실패"));
         when(reader.analyzeNarrative(any())).thenAnswer(call->{
             EvaluationInput input=call.getArgument(0);
@@ -201,8 +205,8 @@ class NarrativeApiTest {
         when(reader.analyzePerspectives(any())).thenAnswer(call->{
             EvaluationInput input=call.getArgument(0); assertThat(input.sources()).isEmpty();
             return new ReaderModels.PerspectiveCompletion(List.of(new ReaderModels.Perspective("댓글의 조건부 제안",
-                List.of(new ReaderModels.Entry("comment-1","댓글입니다.","")))),"mock",3,4,
-                List.of(new ReaderModels.CommentInterpretation("comment-1","주장","제안","","조건 유지")));
+                List.of(new ReaderModels.Entry("comment-1","댓글입니다.","명시된 이유 없음")))),"mock",3,4,
+                compact?List.of():List.of(new ReaderModels.CommentInterpretation("comment-1","주장","제안","","조건 유지")));
         });
         String snapshot=UUID.randomUUID().toString();
         String id=completedOriginal(snapshot,HTML);
@@ -216,11 +220,11 @@ class NarrativeApiTest {
             .andExpect(jsonPath("$.images[0].included").value(false))
             .andExpect(jsonPath("$.images[0].failure").value("다운로드 실패"))
             .andExpect(jsonPath("$.perspectives[0].label").value("댓글의 조건부 제안"))
-            .andExpect(jsonPath("$.commentInterpretations[0].qualification").value("조건 유지"))
+            .andExpect(jsonPath("$.commentInterpretations.length()").value(1))
             .andExpect(jsonPath("$.opinionStatus").value("analyzed"))
             .andExpect(jsonPath("$.verificationStatus").value("not_requested"))
             .andExpect(jsonPath("$.linkedSourceUrls[0]").value("https://evidence.example/report"))
-            .andExpect(jsonPath("$.stages.length()").value(3))
+            .andExpect(jsonPath("$.stages.length()").value(4))
             .andExpect(jsonPath("$.inputTokens").value(43)).andExpect(jsonPath("$.outputTokens").value(74));
         mvc.perform(request(snapshot,"reader")).andExpect(status().isConflict());
         verify(fetcher,never()).fetch(anyString());
@@ -242,7 +246,7 @@ class NarrativeApiTest {
             .andExpect(jsonPath("$.opinionStatus").value("no_comments"))
             .andExpect(jsonPath("$.perspectives.length()").value(0))
             .andExpect(jsonPath("$.commentInterpretations.length()").value(0))
-            .andExpect(jsonPath("$.stages.length()").value(2));
+            .andExpect(jsonPath("$.stages.length()").value(3));
         verify(reader,never()).analyzePerspectives(any()); verify(fetcher,never()).fetchImage(any());
     }
 

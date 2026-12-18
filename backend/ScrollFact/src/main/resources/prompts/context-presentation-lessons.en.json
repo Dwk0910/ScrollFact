@@ -1,0 +1,42 @@
+{
+  "version": "B834-1",
+  "purpose": "Observed presentation failures; full examples appended only to the explicit presentationFidelity research variant. Original shared 101 examples remain complete.",
+  "examples": [
+    {
+      "id": "P01-HEADING-PURPOSE",
+      "title": "A heading must preserve the purpose that makes a requirement applicable",
+      "source": "Import to a self-hosted WordPress site\nIf you’re moving to a self-hosted WordPress site, install the free Jetpack plugin first to maintain Jetpack functionality on the new site.",
+      "bad": "자체 호스팅 사이트로 가져올 때 원본 공개 유지, 개별 XML 처리, Jetpack 설치가 필요해요",
+      "why": "The original says to install Jetpack first TO MAINTAIN JETPACK FUNCTIONALITY. The heading removes that purpose and presents installation as necessary for any move to a self-hosted site. A correctly qualified explanation below does not repair a misleading heading. The image-transfer and split-file conditions also have their own prerequisites; putting them in one title must not make every step unconditional.",
+      "good": "새 사이트에서 Jetpack 기능을 유지하려면 먼저 플러그인을 설치해야 해요.",
+      "boundary": "This is about preserving the stated purpose, not banning necessary or must. If the original explicitly requires a step for all cases, retain that requirement. A multi-topic heading can name the distinct purposes without asserting that all actions are universally required."
+    },
+    {
+      "id": "P02-OPEN-LIST",
+      "title": "Do not turn illustrative content lists into exhaustive exclusions",
+      "source": "You’ll get a file that contains all the content you selected. This includes your posts, pages, comments, and links to your images.\nYour content is saved as an XML file (or a WXR file), which is a standard file format that can be read by WordPress and many other website platforms. This file contains your posts, pages, comments, categories, and tags, plus links to your media files (not the actual files).\nThe export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time.",
+      "bad": "선택한 모든 콘텐츠가 파일에 담긴다고 안내하지만, 이 내보내기 파일에는 글·페이지·댓글과 이미지 링크만 포함되며 테마 디자인이나 사용자 정의 설정, 플러그인은 빠집니다. 또한 페이지나 글이 대략 1,000개를 넘는 큰 사이트라면 파일 하나가 바로 내려받아지는 대신, 여러 XML 파일이 묶인 .zip 파일 하나가 이메일로 전달돼요.",
+      "why": "The bad explanation adds only/만 to posts, pages, comments and image links. The original ALSO includes categories and tags. This includes is not a complete boundary. The actual exclusion concerns themes, design changes, plugins and actual media files. A shorter explanation should preserve that distinction instead of closing an incomplete enumeration.",
+      "good": "기본 내보내기에는 글·페이지·댓글·카테고리·태그와 미디어 참조가 담겨요. 테마·디자인 변경·플러그인·실제 미디어 파일은 포함되지 않아요.",
+      "boundary": "An explicitly exhaustive original list may remain exhaustive. Do not add etc. to weaken a real restriction. Use a broader accurate category or preserve all relevant items when stating only; do not reconstruct a closed list from a few examples."
+    },
+    {
+      "id": "P03-APPROXIMATION",
+      "title": "Keep approximations and comparison boundaries in the rendered wording",
+      "source": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually.",
+      "bad": "일반적으로 파일은 1~2분 내에 만들어져 자동으로 다운로드되지만, 페이지나 포스트가 1000개 이상으로 대용량인 경우에는 이메일로 여러 XML 파일이 압축된 .zip 파일을 받게 돼요.",
+      "why": "Approximately more than 1000 is not a precise cutoff of 1000 or more. The output removes approximately and changes greater-than to greater-than-or-equal. A correct quotation next to the output does not fix its rewritten number. Keep the same quantity, unit, roughness and comparison in the heading and explanation.",
+      "good": "규모가 큰 내보내기, 대략 페이지나 글이 1,000개를 넘는 경우에는 여러 XML 파일이 담긴 .zip 파일을 이메일로 받게 돼요.",
+      "boundary": "Do not add uncertainty where the original gives an exact threshold. Preserve approximately only when present, and distinguish an estimated size from a guaranteed numerical trigger."
+    },
+    {
+      "id": "P04-FAILURE-CONTEXT",
+      "title": "Keep the failure context when carrying a remedy to a normal action",
+      "source": "Choose “All content” to export everything, or select specific types of content.\nIf your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:\nExport smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once.",
+      "bad": "모든 콘텐츠를 선택하거나 특정 유형을 골라 내보낼 수 있지만, 기본 파일에는 글·페이지·댓글과 이미지 참조만 포함되며 테마 디자인이나 플러그인은 제외돼요. 디자인을 포함한 전체 사이트 이동에는 마이그레이션 플러그인이 필요하며, 내용이 많을 때는 날짜나 카테고리별로 나눠서 내보낼 수 있어요.",
+      "why": "The divided export is offered under If your export fails. The bad output moves it into general guidance whenever there is much content. Even though it says can rather than must, the triggering failure context has disappeared. The normal All content action should not receive every troubleshooting remedy as if it were a general condition.",
+      "good": "내보내기가 실패한 경우에는 한 번에 처리할 콘텐츠가 너무 많을 수 있어요. 이 문제를 해결하는 방법으로 날짜·작성자·카테고리별로 나눠 내보내는 절차를 안내해요.",
+      "boundary": "If another passage explicitly gives partitioning as an ordinary optional workflow, that can be described separately. Do not infer that all large exports fail, that failure is certain, or that unrelated normal actions require the troubleshooting procedure."
+    }
+  ]
+}

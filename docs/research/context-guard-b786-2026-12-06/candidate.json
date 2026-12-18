@@ -1,0 +1,7 @@
+{
+  "change": "comparison-first property order; two conditional branches require at least one comparison for asserted self_contained/needs_link",
+  "defaultProductionEnabled": false,
+  "sourceSha256": "2fec0fae39837bdc225816772f087d190621338c1d44ab5f3667c14453f75ca3",
+  "schemaDocumentation": "https://aistudio.google.com/docs/structured-output",
+  "caution": "Official docs demonstrate anyOf; acceptance and semantic adequacy of this exact combination must be tested, not assumed."
+}

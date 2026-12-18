@@ -1,0 +1,24 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "@멘션 답장 알림과 사용 대상 조건",
+    "anchor" : {
+      "sourceId" : "section-8",
+      "quote" : "one additional user when your comment contains a @username1 reply"
+    },
+    "related" : [ {
+      "sourceId" : "section-9",
+      "quote" : "1 You can only @reply to users who have already left a comment, or edited the post. "
+    } ],
+    "explanation" : "댓글에 @username 답장이 포함되면 추가 사용자가 알림을 받아요. 다만 아무에게나 @멘션을 할 수 있는 것은 아니며, 이미 댓글을 남겼거나 게시물을 편집한 사용자에게만 @reply를 사용할 수 있어요.",
+    "boundary" : "이 조건은 @멘션 알림이 작동하는 대상 사용자의 자격 범위를 설명해요."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

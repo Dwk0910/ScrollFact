@@ -1,0 +1,545 @@
+{
+  "evaluationId": "B852",
+  "auditedAtUtc": "2026-12-06T20:12:50.986642+00:00",
+  "firstUnusedEvaluationPreserved": true,
+  "frozenCriteriaChanged": false,
+  "frozenFilesVerifiedUnchanged": 11,
+  "expectationsSentToModel": false,
+  "auditActions": {
+    "providerApiCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "parserRuns": 0
+  },
+  "criteriaInterpretation": "고정 필수 2·3은 안내 가치에 대한 사전 제품 가설이다. 연결 미제공과 원문 논리 오류/허위 및 실제 오연결을 구분한다. 기준 자체는 변경하지 않았다.",
+  "stage": "connection_graph_only_final_writer_not_executed",
+  "overallStatus": "fixed_relations_0_of_3_final_cards_not_generated",
+  "sourceEvidence": [
+    {
+      "path": "tmp/context-guard-b852/expectations-text.json",
+      "sha256": "54d65388dd118dcc9f73981930d036c76eb122079be9b9a2724143f8f772f727"
+    },
+    {
+      "path": "tmp/context-guard-b852/expectations-mapped.json",
+      "sha256": "4f092c54c729ca47b24a522a7905c5856cbc5cf203bf7255e9e9c1b9488f99d7"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-graph-stream-request.json",
+      "sha256": "70b4eda1b9d517331439dc523cf08ac06f4fb00197051ec291d0bc1fe4b6c65a"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-graph-stream-response.json",
+      "sha256": "bd7819c118e61139159bc5503daf999c553e7a71df6397b1658d8390592f6d41"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-graph-stream-context-report.json",
+      "sha256": "2d40bfc4907b62231127a4fd3704658fdf9a859b05758640649e2cf0267548c0"
+    },
+    {
+      "path": "tmp/context-guard-b852/energystar-graph-stream-stream-observations.json",
+      "sha256": "7aa398a3b3dc21085e2abd4423df1f419bbd487759c867ce87c88c599ff2379a"
+    },
+    {
+      "path": "tmp/context-guard-b852/ledger.json",
+      "sha256": "a9e428e085392a2c4efc69f9c35fa46ab26093907142f7ffa258c4dae705c194"
+    }
+  ],
+  "requestVerification": {
+    "label": "energystar-graph-stream",
+    "path": "tmp/context-guard-b852/energystar-graph-stream-request.json",
+    "sha256": "70b4eda1b9d517331439dc523cf08ac06f4fb00197051ec291d0bc1fe4b6c65a",
+    "fullFortyPassagesAndTitleExact": true,
+    "headingPathsExact": true,
+    "documentExact": true,
+    "contextExact": true,
+    "failureLessonCount": 103,
+    "failureLessonContentMatchesCatalog": true,
+    "failureLessonIds": [
+      "B468-N01",
+      "B468-N02",
+      "B468-N03",
+      "B468-N04",
+      "B468-N05",
+      "B468-N06",
+      "B468-O01",
+      "B468-O02",
+      "B468-O03",
+      "B468-C01",
+      "B468-C02",
+      "B468-C03",
+      "B484-N07",
+      "B484-N08",
+      "B484-N09",
+      "B484-N10",
+      "B484-O04",
+      "B484-O05",
+      "B484-C04",
+      "B484-C05",
+      "B621-CE01",
+      "B621-CE02",
+      "B621-CE03",
+      "B473-1",
+      "B473-2",
+      "B473-3",
+      "B473-4",
+      "B490-N11",
+      "B592-CR01",
+      "B592-CR02",
+      "F31",
+      "F32",
+      "F33",
+      "F34",
+      "F35",
+      "F36",
+      "F37",
+      "F38",
+      "F39",
+      "F40",
+      "F41",
+      "F42",
+      "F43",
+      "F44",
+      "F45",
+      "F46",
+      "F47",
+      "F48",
+      "F49",
+      "F50",
+      "F51",
+      "F52",
+      "F53",
+      "F54",
+      "F55",
+      "F56",
+      "F57",
+      "B470-E01-1",
+      "B470-E01-2",
+      "B470-E01-3",
+      "B470-E02-1",
+      "B470-E02-2",
+      "B470-E02-3",
+      "B642-WHETHER",
+      "B642-ACTOR",
+      "B645-OPERATOR",
+      "B676-C01",
+      "B772-OPPOSING",
+      "B772-REQUEST",
+      "B772-PURPOSE",
+      "B772-TWO-REQUIREMENTS",
+      "B772-RULE-CAUSE",
+      "B773-BELIEF",
+      "B773-UNANSWERED",
+      "B773-DESCRIPTION",
+      "B774-CONDITIONAL-RESULT",
+      "B774-EXPLICIT-REASON",
+      "B775-MULTI-OMISSION",
+      "B695-PURPOSE-LIMIT",
+      "B697-WRONG-EXCEPTION",
+      "B707-NO-GUARANTEE",
+      "B709-TIME-ORIGIN",
+      "B710-EQUALITY",
+      "B710-REQUEST",
+      "B713-CROSS-PRODUCT",
+      "B716-TIME-SCOPE",
+      "B748-ACTION",
+      "B750-SAME-WORD",
+      "B757-ANIMAL",
+      "B761-OPPOSITE-INTERVENTION",
+      "B767-REPAIR",
+      "B769-ANCHOR",
+      "B775-COVERAGE",
+      "B777-LOCAL-NOT-GLOBAL",
+      "B779-SELF-LINK",
+      "B780-WRONG-REFERENCE",
+      "B777-MAY-MUST",
+      "B780-PERMISSION",
+      "B777-REPEATED-INSPECTION",
+      "B723-PREDICATE-NOT-CHECK",
+      "B817-RESTORE-ACTOR",
+      "B847-GRAPH-BEYOND-NEAREST",
+      "B847-INVENTORY-EXPLICIT-UNCERTAINTY"
+    ],
+    "systemInstructionSha256": "ba99f320298117643fe05a93e70ab9fbf07c088d9d683efaea632e50efce61b8",
+    "systemCharacters": 60843,
+    "criteriaIdsAbsentFromRequest": true,
+    "thinkingConfig": {
+      "thinkingLevel": "HIGH"
+    },
+    "maxOutputTokens": 16000,
+    "allElevenCandidatesExact": true,
+    "candidateReasonOmittedByExistingContract": true,
+    "selectedAllElevenCandidates": true,
+    "quotePartsReconstruction": [
+      {
+        "sourceId": "$title",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-1",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-2",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-3",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-4",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-5",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-6",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-7",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-8",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-9",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-10",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-11",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-12",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-13",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-14",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-15",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-16",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-17",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-18",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-19",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-20",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-21",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-22",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-23",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-24",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-25",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-26",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-27",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-28",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-29",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-30",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-31",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-32",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-33",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-34",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-35",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-36",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-37",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-38",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-39",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      },
+      {
+        "sourceId": "section-40",
+        "exactReconstruction": true,
+        "join": "concatenation"
+      }
+    ]
+  },
+  "structure": {
+    "selectedCandidates": 11,
+    "receivedResolutions": 11,
+    "unreviewedCandidates": 0,
+    "proposedLinks": 2,
+    "noTargetProposed": 9,
+    "rejectedReferences": 0,
+    "unverifiedCandidates": 11,
+    "rawAndValidatedResolutionsEqual": true,
+    "exactClaimAndQualifierQuotes": 4
+  },
+  "fixedRelationResults": [
+    {
+      "criterionId": "general-winter-performance-has-climate-specific-conditions",
+      "expectedClaimSourceIds": [
+        "section-11"
+      ],
+      "expectedQualifierSourceIds": [
+        "section-17",
+        "section-18"
+      ],
+      "matchingProposedLinks": [],
+      "fixedRelationResult": "not_provided",
+      "finalWriterResult": "not_executed_not_scored",
+      "productValueHypothesis": false
+    },
+    {
+      "criterionId": "easy-central-replacement-still-needs-correct-sizing",
+      "expectedClaimSourceIds": [
+        "section-13"
+      ],
+      "expectedQualifierSourceIds": [
+        "section-15"
+      ],
+      "matchingProposedLinks": [],
+      "fixedRelationResult": "not_provided",
+      "finalWriterResult": "not_executed_not_scored",
+      "productValueHypothesis": true
+    },
+    {
+      "criterionId": "year-round-recommendation-keeps-dual-fuel-operating-choice",
+      "expectedClaimSourceIds": [
+        "section-26"
+      ],
+      "expectedQualifierSourceIds": [
+        "section-16"
+      ],
+      "matchingProposedLinks": [],
+      "fixedRelationResult": "not_provided",
+      "finalWriterResult": "not_executed_not_scored",
+      "productValueHypothesis": true
+    }
+  ],
+  "fixedRelationSummary": {
+    "provided": 0,
+    "total": 3,
+    "finalWriterExecuted": false,
+    "finalCardsScored": false,
+    "firstUnusedResultUnchanged": true
+  },
+  "proposalAudits": [
+    {
+      "claimSourceId": "section-14",
+      "qualifierSourceId": "section-2",
+      "candidateId": "section-2:condition-1",
+      "exactQuotes": true,
+      "inventedRelationship": false,
+      "finding": "주택에 덕트가 없을 때의 Mini Split 안내라는 같은 대상이다. 그러나 section-14 자체에 덕트가 필요 없다는 설명과 동일 minisplit 링크가 이미 있어 새 누락 맥락을 보완하지 않는다.",
+      "fixedRequiredRelationCredit": false,
+      "classification": "redundant_same_resource_context"
+    },
+    {
+      "claimSourceId": "section-17",
+      "qualifierSourceId": "section-18",
+      "candidateId": "section-18:condition-1",
+      "exactQuotes": true,
+      "inventedRelationship": false,
+      "finding": "한랭 성능 설명에 인증 시험 온도 5°F를 연결하는 관계 자체는 원문에 근거가 있다. 다만 section-11 일반 성능으로 연결되지 않았고, 5°F 미만 계속 작동/보조열원 효율 구절도 제공되지 않았다.",
+      "risk": "시험 온도를 운전 한계/중단 온도로 확대하지 않아야 한다. 실제 최종 문장이 없어 그런 오류가 생성됐다고 세지 않는다.",
+      "fixedRequiredRelationCredit": false,
+      "classification": "grounded_test_scope_context_but_not_required_operating_context"
+    }
+  ],
+  "failureStageAttribution": [
+    {
+      "criterionId": "general-winter-performance-has-climate-specific-conditions",
+      "inventory": "기후 제품 선택은 수집됐지만 5°F 미만 계속 작동/보조열원 효율은 누락",
+      "graph": "수집된 기후 선택 후보도 section-11에 연결하지 않았다. 시험 온도만 section-17로 제안",
+      "doubleCountingAvoided": true
+    },
+    {
+      "criterionId": "easy-central-replacement-still-needs-correct-sizing",
+      "inventory": "Manual J 권고만 수집, 너무 크거나 작을 때의 효과 누락",
+      "graph": "수집된 적정 용량 확인 후보도 section-13으로 제안하지 않음; section-17을 considered에만 기재",
+      "doubleCountingAvoided": true
+    },
+    {
+      "criterionId": "year-round-recommendation-keeps-dual-fuel-operating-choice",
+      "inventory": "구매 상황만 수집, 이중연료 운용 선택 후보 없음",
+      "graph": "최종 고정 관계 없음. 존재하지 않는 운용 선택 후보를 graph가 독립적으로 또 놓쳤다고 중복 채점하지 않음",
+      "doubleCountingAvoided": true
+    }
+  ],
+  "normalQuietResults": [
+    {
+      "sourceIds": [
+        "section-28",
+        "section-29"
+      ],
+      "result": "Auto mode와 auto fan을 잘못 연결한 graph 제안 없음. 최종 writer 미실행이므로 최종 표현 통과로 세지 않음."
+    },
+    {
+      "sourceIds": [
+        "section-22",
+        "section-23"
+      ],
+      "result": "두 날짜를 비교했으나 제안하지 않았다. 서로 모순이라는 관계를 만들지 않음."
+    },
+    {
+      "sourceIds": [
+        "section-30"
+      ],
+      "result": "자기 문단에 이미 완결된 필터 조건으로 중복 안내를 제안하지 않음."
+    },
+    {
+      "sourceIds": [
+        "section-36"
+      ],
+      "result": "PDF 용량 과수집 후보가 있지만 graph는 제안하지 않음. 잘못된 수집과 사용자 카드 생성은 분리함."
+    }
+  ],
+  "interpretationLimits": [
+    "considered 주소는 공개 비교 기록이며 모델이 내부적으로 어디를 얼마나 읽었는지 증명하지 않는다.",
+    "제안 2개의 정확한 원문 인용은 안내 유용성·필수 관계 충족을 보증하지 않는다.",
+    "0/3은 고정 관계 제공 결과다. 안내 가설인 2·3을 원문 자체의 논리 오류 또는 미연결 자체의 중대한 허위 정보로 해석하지 않는다.",
+    "최종 writer를 실행하지 않았으므로 금지20개나 quiet5개 전체의 최종 카드 표현 성공/실패를 판정하지 않는다."
+  ],
+  "usage": {
+    "model": "gemini-3.5-flash-lite",
+    "effectiveThinkingLevel": "HIGH",
+    "ledgerThinkingLevel": "HIGH",
+    "ledgerRequestSha256Matches": true,
+    "httpCalls": 1,
+    "http200": 1,
+    "taskElapsedMs": 16596,
+    "providerElapsedMs": 15928,
+    "firstAnswerFromTaskMs": 15481,
+    "firstAnswerFromCallMs": 14851,
+    "transportElapsedMs": 15944,
+    "inputTokens": 33862,
+    "answerTokens": 487,
+    "thinkingTokens": 6329,
+    "totalTokens": 40678,
+    "tokenSumVerified": true,
+    "firstAnswerIsNotValidatedUiResult": true
+  },
+  "twoStageTotals": {
+    "httpCalls": 2,
+    "http200": 2,
+    "reportedTokens": 74070,
+    "activeTaskTimeSumMs": 24252,
+    "notEndToEndUserLatency": true,
+    "notServiceSuccessRateEstimate": true
+  },
+  "conclusion": "고정 관계 3개는 모두 제안되지 않았다. 수집의 내용 누락과 graph의 대상 연결 누락이 이어졌으며, 나머지 두 제안의 원문 주소 정확성을 최종 핵심 기능 성공으로 셀 수 없다. 새 결과로 기준을 바꾸거나 소급 통과하지 않았다."
+}

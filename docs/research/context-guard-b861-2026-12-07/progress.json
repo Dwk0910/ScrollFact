@@ -1,0 +1,12 @@
+{
+  "initialEvaluation": "previously unused Python shutil full document",
+  "afterFirstCallClassification": "development regression",
+  "initialFailure": "239 source inspections in one response hit MAX_TOKENS",
+  "batchedFailure": "Even with 32 requested inspection IDs, model emitted more than 200 rows and hit MAX_TOKENS",
+  "failureLayer": "output scope and length, before connection/reader-card quality",
+  "correction": "32-source output batches with full context; allowed source IDs constrained by enum; duplicate/missing/out-of-scope rows checked on server. Array length constraints were rejected by provider and removed.",
+  "allContentMeaningVerified": false,
+  "newSiteConnectionQualityScored": false,
+  "activeRuntimeChanged": true,
+  "source": "https://docs.python.org/3/library/shutil.html"
+}

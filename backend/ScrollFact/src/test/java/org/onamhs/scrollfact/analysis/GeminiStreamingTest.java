@@ -76,4 +76,34 @@ class GeminiStreamingTest {
             assertThat(updates).containsSubsequence("버릴 초안","","새 초안");
         }finally{server.stop(0);}
     }
+    @Test void receivingTextDoesNotResetOverallDeadlineOrPublishAfterTimeout() throws Exception {
+        var updates=new CopyOnWriteArrayList<String>();
+        var executor=Executors.newCachedThreadPool();
+        var server=HttpServer.create(new InetSocketAddress("127.0.0.1",0),0);
+        server.setExecutor(executor);
+        server.createContext("/",e->{
+            e.getRequestBody().readAllBytes();
+            e.getResponseHeaders().set("Content-Type","text/event-stream");
+            e.sendResponseHeaders(200,0);
+            try {
+                for(int i=0;i<50;i++) {
+                    e.getResponseBody().write(event("이어지는 내용",null).getBytes(StandardCharsets.UTF_8));
+                    e.getResponseBody().flush();Thread.sleep(50);
+                }
+            }catch(Exception ignored){}finally{e.close();}
+        });server.start();
+        try {
+            var caller=new GeminiCaller(new GeminiCallPolicy(1,1,600,1200,1000,0,100000,1));
+            var budget=caller.budget();long start=System.nanoTime();
+            assertThatThrownBy(()->caller.call("test","test-only",URI.create("http://127.0.0.1:"+server.getAddress().getPort()),
+                "{}".getBytes(StandardCharsets.UTF_8),budget,p->{},updates::add)).isInstanceOf(ApiFailure.class);
+            assertThat(updates).anyMatch(text->!text.isEmpty());
+            assertThat(TimeUnit.NANOSECONDS.toMillis(System.nanoTime()-start)).isLessThan(2000);
+            assertThat(budget.attempts()).hasSize(1);
+            assertThat(budget.attempts().get(0).classification()).isEqualTo("CLIENT_TIMEOUT");
+            assertThat(budget.attempts().get(0).outputTokens()).isNull();
+            int count=updates.size();Thread.sleep(150);
+            assertThat(updates).hasSize(count);
+        }finally{server.stop(0);executor.shutdownNow();}
+    }
 }

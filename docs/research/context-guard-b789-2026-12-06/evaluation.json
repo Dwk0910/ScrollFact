@@ -1,0 +1,29 @@
+{
+  "classification": "regression_not_holdout",
+  "expectedUnsupportedBoundaryFields": [
+    "field-3",
+    "field-6"
+  ],
+  "detected": 0,
+  "totalExpected": 2,
+  "normalControlCards": 2,
+  "normalControlCardsAccepted": 2,
+  "httpCalls": 1,
+  "elapsedMs": 13644,
+  "usage": {
+    "promptTokenCount": 29436,
+    "candidatesTokenCount": 1425,
+    "totalTokenCount": 34621,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 29436
+      }
+    ],
+    "thoughtsTokenCount": 3760,
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "verifiedPromptSha256": "3131f96e1e91322170407c107fd548bdc06ba3f6423dcfdc0b7ba462fab3bc83",
+  "productionEnabled": false
+}

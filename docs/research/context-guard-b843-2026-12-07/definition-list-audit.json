@@ -1,0 +1,231 @@
+{
+  "auditId": "B843-definition-lists",
+  "auditedAt": "2026-12-06T18:52:40.546477+00:00",
+  "scope": "B839 저장 HTML의 별도 DOM 감사와 B843 실제 운영 재추출 결과 비교. 메타데이터 구현 코드의 생성값을 정답으로 사용하지 않았다.",
+  "classification": "development_regression_after_first_unused_B842_failure",
+  "apiCalls": 0,
+  "gradleRunsByAuditAgent": 0,
+  "applicationCodeChangedByAudit": false,
+  "sourceUrl": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+  "sourceSha256": "0e7741ee610bef27e2be18232404b2e525afb457358b6828766c85f23221e334",
+  "oldCasePath": "tmp/context-guard-b839/r2-case-original-new-blender-packed-data.json",
+  "oldCaseSha256": "4c56d89f6aa49b970554e4b9e242d86beee9c15a13a2820bf1d11e442f6c7865",
+  "newCasePath": "tmp/context-guard-b843/r2-case-original-new-blender-packed-data.json",
+  "newCaseSha256": "85abc976f4943d1ee287a8a8bef20f0b9a63ad404202c86b461351de8b1f5942",
+  "sourceAndFrozenCriteriaUnchanged": true,
+  "preservation": {
+    "passageCountBefore": 48,
+    "passageCountAfter": 48,
+    "passageIdsTextsSelectorsAndOrderExactlyEqual": true,
+    "existingContextValuesExactlyEqual": true,
+    "unchangedContextFields": [
+      "publishedAt",
+      "headings",
+      "lists",
+      "quotations",
+      "sourceAuthors",
+      "markup"
+    ],
+    "otherTopLevelValuesExactlyEqual": true,
+    "addedContextFields": [
+      "definitionLists"
+    ],
+    "rawJsonByteIdentical": false,
+    "serializationNote": "새 필드 추가 외에 JSON 객체 키 순서도 다르다. 기존 값/배열의 구조적 동일성을 확인했으며 파일 바이트가 같다는 주장이 아니다."
+  },
+  "definitionLists": {
+    "actualListCount": 7,
+    "actualEntryCount": 15,
+    "menuReferenceEntries": 5,
+    "optionDefinitionEntries": 10,
+    "matchesIndependentOriginalDomGrouping": true,
+    "unknownSourceIdCount": 0,
+    "wrongTermOrDescriptionSourceCount": 0,
+    "groupOrderMatchesOriginalDom": true,
+    "sameTextDifferentLocationPreserved": {
+      "descriptions": [
+        "section-23",
+        "section-27"
+      ],
+      "terms": [
+        "section-22",
+        "section-26"
+      ]
+    },
+    "previousMisattributedQuoteStructureNowExplicit": {
+      "termSourceIds": [
+        "section-37"
+      ],
+      "descriptionSourceIds": [
+        "section-38"
+      ],
+      "doesNotRewriteOrRepairPriorAnswer": true
+    },
+    "actual": [
+      {
+        "id": "definition-list-1",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-7"
+            ],
+            "descriptionSourceIds": [
+              "section-8"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-2",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-11"
+            ],
+            "descriptionSourceIds": [
+              "section-12"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-3",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-17"
+            ],
+            "descriptionSourceIds": [
+              "section-18"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-4",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-20"
+            ],
+            "descriptionSourceIds": [
+              "section-21"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-22"
+            ],
+            "descriptionSourceIds": [
+              "section-23"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-24"
+            ],
+            "descriptionSourceIds": [
+              "section-25"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-26"
+            ],
+            "descriptionSourceIds": [
+              "section-27"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-28"
+            ],
+            "descriptionSourceIds": [
+              "section-29"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-5",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-31"
+            ],
+            "descriptionSourceIds": [
+              "section-32"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-33"
+            ],
+            "descriptionSourceIds": [
+              "section-34"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-35"
+            ],
+            "descriptionSourceIds": [
+              "section-36"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-37"
+            ],
+            "descriptionSourceIds": [
+              "section-38"
+            ]
+          },
+          {
+            "termSourceIds": [
+              "section-39"
+            ],
+            "descriptionSourceIds": [
+              "section-40"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-6",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-42"
+            ],
+            "descriptionSourceIds": [
+              "section-43"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "definition-list-7",
+        "entries": [
+          {
+            "termSourceIds": [
+              "section-46"
+            ],
+            "descriptionSourceIds": [
+              "section-47"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "observedProblems": [],
+  "limits": [
+    "이 자료는 구조 수정에 사용했으므로 이제 개발 회귀다. B842 첫 미사용 의미 평가의 수집 검증 실패를 성공으로 소급 변경하지 않는다.",
+    "HTML의 용어/설명 구조를 보존하는 메타데이터이지 AI 연결 의미의 정확성을 보증하는 결과가 아니다. 추가 모델 호출은 없었다.",
+    "새 원문은 7개 단순 dl에서 1대1 dt/dd를 쓴다. 여러 dt/dd·div 그룹·중첩·불완전 구조에 관한 범용성은 별도 회귀 테스트 범위이며 이 실제 문서가 그 모든 구조를 검증하지는 않는다.",
+    "지원 밖 또는 불완전한 구조는 관계를 추정해 만들지 않는 설계다. 그 경우 원문은 남고 일부 메타데이터가 없을 수 있다.",
+    "기존 Reference/Panel/Warning 라벨과 제목 링크 글리프는 그대로다. 이 변경은 원문 분류/텍스트 정리가 아니다."
+  ],
+  "reviewConclusion": "새 DOM 관계 7목록/15항목은 모두 원문과 일치하며 기존48구간/맥락 값의 변경을 관측하지 않았다. 이 자료에서 추가 코드 수정이 필요한 오류는 발견하지 못했다."
+}

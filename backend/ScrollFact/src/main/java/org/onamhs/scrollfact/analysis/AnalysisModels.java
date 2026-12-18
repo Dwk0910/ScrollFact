@@ -28,11 +28,15 @@ public final class AnalysisModels {
                                    List<DiagnosticSource> sources) {}
     public record Passage(String id, String selector, String text) {}
     public record SourceList(String id,String kind,List<String> sourceIds,String precedingSourceId,
-                             @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) String parentListId) {
+                             @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) String parentListId,
+                             @com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<List<String>> items) {
         public SourceList(String id,String kind,List<String> sourceIds,String precedingSourceId) {
-            this(id,kind,sourceIds,precedingSourceId,"");
+            this(id,kind,sourceIds,precedingSourceId,"",List.of());
         }
-        public SourceList {sourceIds=List.copyOf(sourceIds);parentListId=parentListId==null?"":parentListId;}
+        public SourceList(String id,String kind,List<String> sourceIds,String precedingSourceId,String parentListId) {
+            this(id,kind,sourceIds,precedingSourceId,parentListId,List.of());
+        }
+        public SourceList {items=items==null?List.of():items.stream().map(List::copyOf).toList();sourceIds=List.copyOf(sourceIds);parentListId=parentListId==null?"":parentListId;}
     }
     /** Markup identifies a quoted span, not its speaker or whether the writer agrees. */
     public record SourceQuotation(String sourceId, String text) {}
@@ -44,7 +48,26 @@ public final class AnalysisModels {
         public SourceTable {sourceIds=List.copyOf(sourceIds);rows=rows.stream().map(List::copyOf).toList();}
     }
     public record SourceMarkup(String sourceId,String tag,String text,int start,int end) {}
-    public record DocumentContext(String publishedAt, java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) java.util.Map<String,String> commentParents,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceTable> tables,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceMarkup> markup) {
+    public record SourceReference(String sourceId,List<String> targetSourceIds,String label) {
+        public SourceReference {targetSourceIds=List.copyOf(targetSourceIds);}
+    }
+    /** Authored dt/dd grouping only; it does not verify the meaning of either side. */
+    public record SourceDefinition(List<String> termSourceIds,List<String> descriptionSourceIds) {
+        public SourceDefinition {
+            termSourceIds=termSourceIds==null?List.of():List.copyOf(termSourceIds);
+            descriptionSourceIds=descriptionSourceIds==null?List.of():List.copyOf(descriptionSourceIds);
+        }
+        boolean retainedBy(java.util.Set<String> ids) {
+            return !termSourceIds.isEmpty()&&!descriptionSourceIds.isEmpty()
+                &&ids.containsAll(termSourceIds)&&ids.containsAll(descriptionSourceIds);
+        }
+    }
+    public record SourceDefinitionList(String id,List<SourceDefinition> entries) {
+        public SourceDefinitionList {entries=entries==null?List.of():List.copyOf(entries);}
+    }
+    public record DocumentContext(String publishedAt, java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) java.util.Map<String,String> commentParents,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceTable> tables,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceMarkup> markup,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceReference> references,@com.fasterxml.jackson.annotation.JsonInclude(com.fasterxml.jackson.annotation.JsonInclude.Include.NON_EMPTY) List<SourceDefinitionList> definitionLists) {
+        public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,java.util.Map<String,String> commentParents,List<SourceTable> tables,List<SourceMarkup> markup,List<SourceReference> references){this(publishedAt,headings,lists,quotations,sourceAuthors,commentParents,tables,markup,references,List.of());}
+        public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,java.util.Map<String,String> commentParents,List<SourceTable> tables,List<SourceMarkup> markup){this(publishedAt,headings,lists,quotations,sourceAuthors,commentParents,tables,markup,List.of());}
         public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,java.util.Map<String,String> commentParents,List<SourceTable> tables){this(publishedAt,headings,lists,quotations,sourceAuthors,commentParents,tables,List.of());}
         public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors,java.util.Map<String,String> commentParents){this(publishedAt,headings,lists,quotations,sourceAuthors,commentParents,List.of());}
         public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists,List<SourceQuotation> quotations,java.util.Map<String,String> sourceAuthors){this(publishedAt,headings,lists,quotations,sourceAuthors,java.util.Map.of());}
@@ -52,6 +75,8 @@ public final class AnalysisModels {
         public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings,List<SourceList> lists){this(publishedAt,headings,lists,List.of());}
         public DocumentContext(String publishedAt,java.util.Map<String,List<String>> headings){this(publishedAt,headings,List.of());}
         public DocumentContext {
+            definitionLists=definitionLists==null?List.of():List.copyOf(definitionLists);
+            references=references==null?List.of():List.copyOf(references);
             markup=markup==null?List.of():List.copyOf(markup);
             tables=tables==null?List.of():List.copyOf(tables);
             publishedAt=publishedAt==null?"":publishedAt;
@@ -71,7 +96,8 @@ public final class AnalysisModels {
             var selectedLists = lists.stream().map(list -> new SourceList(list.id(), list.kind(),
                 list.sourceIds().stream().filter(ids::contains).toList(),
                 ids.contains(list.precedingSourceId()) ? list.precedingSourceId() : "",
-                retainedListIds.contains(list.parentListId()) ? list.parentListId() : ""))
+                retainedListIds.contains(list.parentListId()) ? list.parentListId() : "",
+                list.items().stream().map(item -> item.stream().filter(ids::contains).toList()).filter(item -> !item.isEmpty()).toList()))
                 .filter(list -> !list.sourceIds().isEmpty()).toList();
             var selectedAuthors=new java.util.LinkedHashMap<String,String>();
             sourceAuthors.forEach((id,name)->{if(ids.contains(id))selectedAuthors.put(id,name);});
@@ -80,7 +106,11 @@ public final class AnalysisModels {
             return new DocumentContext(publishedAt, selectedHeadings, selectedLists,
                 quotations.stream().filter(q -> ids.contains(q.sourceId())).toList(),selectedAuthors,selectedParents,
                 tables.stream().filter(table -> !table.sourceIds().isEmpty() && ids.containsAll(table.sourceIds())).toList(),
-                markup.stream().filter(mark -> ids.contains(mark.sourceId())).toList());
+                markup.stream().filter(mark -> ids.contains(mark.sourceId())).toList(),
+                references.stream().filter(ref -> ids.contains(ref.sourceId())&&ids.containsAll(ref.targetSourceIds())).toList(),
+                definitionLists.stream().map(list -> new SourceDefinitionList(list.id(),
+                    list.entries().stream().filter(entry -> entry.retainedBy(ids)).toList()))
+                    .filter(list -> !list.entries().isEmpty()).toList());
         }
         public static DocumentContext empty(){return new DocumentContext("",java.util.Map.of());}
     }
@@ -104,7 +134,7 @@ public final class AnalysisModels {
         public WorkProgress ai(AiProgress p) {
             // Provider events describe activity within an operation, not a new top-level operation.
             String nextOperation = switch (p.stage()) {
-                case "reading_body", "reading_sources", "reading_opinions", "reading_details" -> p.stage();
+                case "reading_body", "reading_context", "reading_sources", "reading_opinions", "reading_details" -> p.stage();
                 default -> operation;
             };
             return new WorkProgress(p.stage(), paragraphs, comments, commentAreaDetected, images,
@@ -114,11 +144,25 @@ public final class AnalysisModels {
     public record SourceDocument(String url, String title, String publisher, String text, String failure) {
         public boolean available() { return failure == null; }
     }
+    /** Internal delivery of completed, source-checked snapshots; never provider token fragments. */
+    public interface OriginalUpdates {
+        default void opinionsReady(ReaderModels.PerspectiveCompletion completion) {}
+        default void overviewReady(String text) {}
+        default void bodyReady(List<ReadingNarrative.Unit> units) {}
+        default void contextReady(ContextGuard.Report report) {}
+        /** Display-only answer prose; null stage clears it. Never a validated card. */
+        default void contextDraft(String stage,String text) {}
+    }
     public record EvaluationInput(DocumentInfo document, List<Passage> passages, List<SourceDocument> sources,
                                   @com.fasterxml.jackson.annotation.JsonIgnore List<ImageInput> images,
                                   @com.fasterxml.jackson.annotation.JsonIgnore java.util.function.Consumer<AiProgress> progress,
                                   @com.fasterxml.jackson.annotation.JsonIgnore DocumentContext context,
-                                  @com.fasterxml.jackson.annotation.JsonIgnore java.util.function.Consumer<String> draft) {
+                                  @com.fasterxml.jackson.annotation.JsonIgnore java.util.function.Consumer<String> draft,
+                                  @com.fasterxml.jackson.annotation.JsonIgnore OriginalUpdates updates,
+                                  @com.fasterxml.jackson.annotation.JsonIgnore java.util.Set<String> reviewSourceIds,
+                                  @com.fasterxml.jackson.annotation.JsonIgnore ReaderModels.PerspectiveCompletion previousOpinions) {
+        public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress,DocumentContext context,java.util.function.Consumer<String> draft,OriginalUpdates updates){this(document,passages,sources,images,progress,context,draft,updates,null,null);}
+        public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress,DocumentContext context,java.util.function.Consumer<String> draft) {this(document,passages,sources,images,progress,context,draft,null);}
         public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress,DocumentContext context) {this(document,passages,sources,images,progress,context,null);}
         public EvaluationInput(DocumentInfo document,List<Passage> passages,List<SourceDocument> sources,List<ImageInput> images,java.util.function.Consumer<AiProgress> progress) {this(document,passages,sources,images,progress,DocumentContext.empty());}
         public EvaluationInput(DocumentInfo document, List<Passage> passages, List<SourceDocument> sources) { this(document, passages, sources, List.of(), p -> {}); }

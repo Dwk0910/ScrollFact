@@ -1,0 +1,99 @@
+{
+  "source": "https://docs.python.org/3/library/shutil.html",
+  "evaluation": "initial unseen attempt followed by development fixes, not held-out successes",
+  "inputSourcesIncludingTitle": 239,
+  "lastRunSelectedSources": 32,
+  "lastRunReturnedRows": 39,
+  "validSourceInspections": 31,
+  "retainedCandidates": 14,
+  "pendingSourceCount": 208,
+  "localCriterionCollected": true,
+  "metadataLimitationCollected": true,
+  "rmtreeCriterionReviewed": false,
+  "graphQualityAssessed": false,
+  "finalCardsAssessed": false,
+  "semanticSuccess": false,
+  "remainingError": "Last permitted source ID repeated 8 times; isolated as uncertain; other unexecuted sources remain pending.",
+  "backendChecks": {
+    "tests": 1050,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 17,
+    "passed": 1033,
+    "bootJar": "passed"
+  },
+  "stages": [
+    {
+      "label": "unseen-shutil-inventory-lite",
+      "status": "failed",
+      "failureCode": null,
+      "code": "gemini_incomplete_response",
+      "httpCalls": 1,
+      "elapsedMs": 41795,
+      "usage": {
+        "promptTokenCount": 53099,
+        "candidatesTokenCount": 15983,
+        "totalTokenCount": 69082,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53099
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "inventoryBatchSize": null,
+      "finishReason": "MAX_TOKENS"
+    },
+    {
+      "label": "shutil-production-batched-inventory-lite",
+      "status": "inventory_partial",
+      "failureCode": "context_inventory_incomplete",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 32604,
+      "usage": {
+        "promptTokenCount": 51954,
+        "outputIncludingThoughts": 15984
+      },
+      "inventoryBatchSize": 32,
+      "finishReason": null
+    },
+    {
+      "label": "shutil-production-bounded-schema-lite",
+      "status": "inventory_partial",
+      "failureCode": "provider_schema_complexity",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 1769,
+      "usage": {
+        "promptTokenCount": 0,
+        "outputIncludingThoughts": 0
+      },
+      "inventoryBatchSize": 32,
+      "finishReason": null
+    },
+    {
+      "label": "shutil-production-id-scope-lite",
+      "status": "inventory_partial",
+      "failureCode": "CONTEXT_CONDITION_INVENTORY",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 7190,
+      "usage": {
+        "promptTokenCount": 52050,
+        "outputIncludingThoughts": 2151
+      },
+      "inventoryBatchSize": 32,
+      "finishReason": null
+    }
+  ],
+  "docs": [
+    "https://aistudio.google.com/docs/structured-output"
+  ],
+  "documentationFinding": "Provider docs warn that nested array length bounds plus enums can cause excessive schema branching. Actual 32-row minItems/maxItems schema failed with HTTP400; removing length bounds retained ID constraints and returned HTTP200.",
+  "apiCallsConserved": "Stopped after first duplicate-source batch failure; no automatic blind repair or further batch calls.",
+  "runtimePromotion": "Only production collection batching, permitted source-ID schema and task-specific output-scope instruction; graph changes remain research.",
+  "httpCalls": 4,
+  "reportedTokens": 191221
+}

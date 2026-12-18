@@ -1,0 +1,37 @@
+[
+  {
+    "file": "r2-case-original-gitlab-export.json",
+    "before": 271,
+    "after": 271,
+    "passagesExactEqual": true,
+    "fullInputExactEqual": true
+  },
+  {
+    "file": "r2-case-original-mediawiki-move.json",
+    "before": 68,
+    "after": 68,
+    "passagesExactEqual": true,
+    "fullInputExactEqual": true
+  },
+  {
+    "file": "r2-case-original-nfm-visit.json",
+    "before": 74,
+    "after": 74,
+    "passagesExactEqual": true,
+    "fullInputExactEqual": true
+  },
+  {
+    "file": "r2-case-original-proton-delete.json",
+    "before": 17,
+    "after": 17,
+    "passagesExactEqual": true,
+    "fullInputExactEqual": true
+  },
+  {
+    "file": "r2-case-original-wordpress-export.json",
+    "before": 59,
+    "after": 59,
+    "passagesExactEqual": true,
+    "fullInputExactEqual": true
+  }
+]

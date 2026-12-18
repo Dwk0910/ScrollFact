@@ -100,6 +100,55 @@ textarea:focus{outline:1px solid #aec8fc;outline-offset:4px}
 .comparison{margin-top:10px;padding-top:10px;border-top:1px solid #dfe5ef}
 @container (max-width:360px){.comparison div{grid-template-columns:1fr;gap:1px}}
 
-.review-state{font-size:11px;color:#64748b;white-space:nowrap;padding:0 9px;order:1;line-height:1.4}.review-state:empty{display:none}.shell:has(.review-state:not(:empty)){min-width:180px}
+.review-state{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
 
 .row>.logo{order:0}.row>.actions{order:2}.shell:not(.wide) .actions{display:none}.wide .review-state{display:none}
+
+.nav #add-request{display:grid;place-items:center;box-sizing:border-box;width:32px;height:32px;padding:0;margin:0;border:1px dashed #b9c5d8;border-radius:50%;background:none}
+.nav #add-request svg{display:block;width:16px;height:16px;pointer-events:none}
+.request-form{margin:12px 0;padding:12px;background:#f6f8fc;border-radius:12px}
+.request-form label{display:block;font-size:12px;font-weight:600;margin-bottom:8px}
+.request-form input{width:100%;font:inherit;font-size:13px;padding:9px;border:1px solid #cad4e3;border-radius:8px;background:#fff;color:#17233a}
+.request-form>div{display:flex;justify-content:flex-end;gap:8px;margin-top:8px}
+.request-form button{width:auto;padding:0 10px;border-radius:8px;font-size:12px}
+.request-form button[type=submit]{background:#2463ed;color:white}
+
+.changes{margin-top:12px;font-size:13px;line-height:1.7;color:#526077}
+
+.changes del{color:#8b5151;background:#fff1f1;padding:1px 4px;border-radius:4px;text-decoration-thickness:1px}
+.changes ins{color:#185c43;background:#eaf7f1;padding:1px 4px;border-radius:4px;text-decoration:none}
+
+/* Keep one editable suggestion primary; reveal its full-sentence diff on demand. */
+.changes-panel{margin:10px 0 0;font-size:12px;color:#647187}
+.changes-panel summary{cursor:pointer;padding:4px 0;list-style:none;display:flex;align-items:center;gap:6px}
+.changes-panel summary::-webkit-details-marker{display:none}
+.changes-panel summary::before{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .12s}
+.changes-panel[open] summary::before{transform:rotate(45deg)}
+.changes{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;margin:6px 0 12px}
+.changes :is(del,ins){box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.nav button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inner,.actions,textarea{min-width:0}
+textarea{overflow-wrap:anywhere}
+
+.request-form .request-templates{display:grid;grid-template-columns:1fr;justify-content:stretch;gap:4px;margin:0 0 10px}
+.request-templates button{display:block;text-align:left;width:100%;height:auto;min-height:30px;padding:6px 8px;background:white;border:1px solid #e3e8ef;white-space:normal}
+
+/* A finding is not a clean bill of health. Keep the round logo, with a neutral information badge. */
+.review-only .logo::after{content:'i';position:absolute;right:0;bottom:0;width:14px;height:14px;border-radius:50%;background:var(--bg,#fff);color:var(--muted,#65748b);border:1px solid currentColor;font:600 11px/14px sans-serif;text-align:center}
+.findings{list-style:none;margin:12px 0 0;padding:0}.findings li+li{margin-top:12px}.findings blockquote{margin:0;padding:4px 10px;border-left:2px solid #99a6bb;font-size:13px}.findings p{margin:6px 0 0;font-size:13px}
+
+/* Keep the existing expanding shell; reveal only newly opened content. */
+@keyframes reply-content-in{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:none}}
+.request-form:not([hidden]),.changes-panel[open] .changes{animation:reply-content-in 180ms ease-out}
+.nav button:active{transform:scale(.97)}
+.nav button{transition:background-color .14s,color .14s,transform .14s}
+@media(prefers-reduced-motion:reduce){.request-form,.changes,.nav button{animation:none!important;transition:none!important}}
+
+/* Deletion review shows the untouched draft, never a rewritten reply. */
+.deletion-only .changes {font-size:16px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere;color:#18233b}
+.deletion-only .changes del {color:#a52335;background:#fff0f2;text-decoration:line-through;text-decoration-color:#d32f3f;text-decoration-thickness:2px}
+.deletion-only .apply .keycap {font-size:12px;white-space:nowrap}
+.deletion-only .apply svg {display:none}
+
+.deletion-only .apply,.deletion-only.expanded .apply {width:auto;min-width:112px;flex-shrink:0;justify-content:center;padding:0 9px}
+.deletion-only .apply .keycap {position:static;opacity:1;border:0;background:none;padding:0;line-height:1.5}

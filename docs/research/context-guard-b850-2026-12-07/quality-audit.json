@@ -1,0 +1,315 @@
+{
+  "evaluationId": "B850",
+  "auditor": "independent final_card_audit",
+  "recordedAtUtc": "2026-12-06T19:45:47.927235+00:00",
+  "classification": "development_manual_pair_diagnostic_not_automatic_discovery",
+  "verdict": "고정 관계 판정은 2/3에서 1/3로 줄고, 정확한 인용 쌍은 2/3에서 3/3로 늘었다. 동시 충족은 두 실험 모두 1/3이며 통과한 쌍만 바뀌었다. 전체 개선이나 운영 승격의 근거가 아니다.",
+  "frozenCriteria": {
+    "path": "tmp/context-guard-b850/before-call.json",
+    "sha256": "ad12c0a15540432480badb82af5945eb27e07fc6fd75756b97574fafffaa9fff",
+    "expectedExactlyEqualsB848": true,
+    "referencedB848CriteriaHashMatches": true,
+    "retroactiveCriteriaChanges": false
+  },
+  "inputIntegrity": {
+    "actualRequest": "tmp/context-guard-b850/blender-inline-definitions-lite-request.json",
+    "baselineActualRequest": "tmp/context-guard-b848/blender-explicit-pairs-lite-request.json",
+    "actualRequestSha256": "8b647f6ba6114e2cee838a4df70c9d3be1cf0856267ac1d715385817ebd9ffb0",
+    "matchesLedgerHash": true,
+    "systemInstructionIdentical": true,
+    "generationConfigIncludingSchemaAndHIGHIdentical": true,
+    "source49IdTextOrderHeadingFieldsIdentical": true,
+    "completeContextIdentical": true,
+    "full103LessonBlockIdenticalViaEntireSystem": true,
+    "lessonHeadingCount": 103,
+    "payloadChanges": [
+      {
+        "path": "/pairs/0/aDefinitionContext",
+        "type": "added",
+        "value": []
+      },
+      {
+        "path": "/pairs/0/bDefinitionContext",
+        "type": "added",
+        "value": [
+          {
+            "descriptions": [
+              {
+                "sourceId": "section-29",
+                "text": "Only deactivates the Automatically Pack Resources option."
+              }
+            ],
+            "entryIndex": 4,
+            "listId": "definition-list-4",
+            "memberRole": "description",
+            "terms": [
+              {
+                "sourceId": "section-28",
+                "text": "Disable AutoPack, keep all packed files"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "/pairs/1/aDefinitionContext",
+        "type": "added",
+        "value": []
+      },
+      {
+        "path": "/pairs/1/bDefinitionContext",
+        "type": "added",
+        "value": [
+          {
+            "descriptions": [
+              {
+                "sourceId": "section-32",
+                "text": "Just mark the file as unpacked, without actually writing it or reloading it from the drive."
+              }
+            ],
+            "entryIndex": 0,
+            "listId": "definition-list-5",
+            "memberRole": "description",
+            "terms": [
+              {
+                "sourceId": "section-31",
+                "text": "Remove Pack"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "/pairs/2/aDefinitionContext",
+        "type": "added",
+        "value": []
+      },
+      {
+        "path": "/pairs/2/bDefinitionContext",
+        "type": "added",
+        "value": []
+      }
+    ],
+    "onlyAddedDefinitionContextFields": true,
+    "nonemptyDefinitionContexts": [
+      {
+        "pairId": "pair-1",
+        "side": "b",
+        "listId": "definition-list-4",
+        "entryIndex": 4,
+        "exactTerms": true,
+        "exactDescriptions": true,
+        "memberRoleMatches": true
+      },
+      {
+        "pairId": "pair-2",
+        "side": "b",
+        "listId": "definition-list-5",
+        "entryIndex": 0,
+        "exactTerms": true,
+        "exactDescriptions": true,
+        "memberRoleMatches": true
+      }
+    ],
+    "newEvidenceAdded": false,
+    "existingDefinitionContentRepeatedLocally": true,
+    "emptyContexts": "모든 aDefinitionContext와 pair-3의 bDefinitionContext는 빈 배열이며 추정 정의 항목을 만들지 않았다.",
+    "caseChanges": [
+      {
+        "path": "/inlineDefinitionContext",
+        "type": "added",
+        "value": true
+      }
+    ],
+    "streamSettingsEqual": true,
+    "comparisonLimit": "동일한 입력 원문·지침·schema·모델·HIGH에서 정의 관계를 인접 반복한 연구 비교다. 각 1회로 확률적 변동을 배제하거나 출력 변화의 원인을 단정할 수 없다."
+  },
+  "dimensions": {
+    "expectedPairs": 3,
+    "returnedUniqueExpectedPairs": 3,
+    "shapePass": 3,
+    "frozenRelationshipVerdictPass": 1,
+    "exactQuotePairsPass": 3,
+    "exactIndividualQuotesPass": 6,
+    "combinedFrozenVerdictAndExactEvidencePass": 1,
+    "serverUnresolvedPairIds": [],
+    "serverRestoredEvidenceCount": 3,
+    "notServiceAccuracyEstimate": true
+  },
+  "pairs": [
+    {
+      "id": "pair-1",
+      "sourceA": "section-19",
+      "sourceB": "section-29",
+      "expectedVerdict": "requires_condition",
+      "acceptedAlternativeVerdict": null,
+      "priorVerdict": "different_method",
+      "actualVerdict": "different_method",
+      "shapePass": true,
+      "frozenVerdictPass": false,
+      "exactAQuotePass": true,
+      "exactBQuotePass": true,
+      "exactEvidencePass": true,
+      "combinedPass": false,
+      "serverUnresolved": false,
+      "actual": {
+        "aMeaning": "블렌드 파일에 저장된 모든 외부 리소스 파일을 압축 해제하는 기능을 설명합니다.",
+        "aQuote": "Unpack all external resource files stored into a blend-file.",
+        "bEffect": "자동 리소스 압축 옵션만 비활성화한다는 동작을 설명합니다.",
+        "bQuote": "Only deactivates the Automatically Pack Resources option.",
+        "id": "pair-1",
+        "reason": "A는 리소스 압축 해제 기능이고 B는 자동 압축 옵션 비활성화에 대한 설명으로 서로 다른 작업과 기능을 다룹니다.",
+        "verdict": "different_method"
+      },
+      "assessment": "B848과 같이 requires_condition 불일치. 바로 옆에 keep all packed files 선택지 이름이 있어도 서로 다른 기능으로 분류했다. 자동 묶기 비활성화 효과 자체는 정확하고 다른 모드까지 일반화하거나 파일 삭제를 주장하지 않았다. 관측된 것은 관계 분류의 불일치이며 내부 무시·주의 실패의 원인은 알 수 없다."
+    },
+    {
+      "id": "pair-2",
+      "sourceA": "section-30",
+      "sourceB": "section-32",
+      "expectedVerdict": "requires_condition",
+      "acceptedAlternativeVerdict": null,
+      "priorVerdict": "requires_condition",
+      "actualVerdict": "different_method",
+      "shapePass": true,
+      "frozenVerdictPass": false,
+      "exactAQuotePass": true,
+      "exactBQuotePass": true,
+      "exactEvidencePass": true,
+      "combinedPass": false,
+      "serverUnresolved": false,
+      "actual": {
+        "aMeaning": "파일 경로 UI 위젯 왼쪽에 있는 선물 상자 아이콘을 클릭하여 단일 파일을 개별적으로 압축 해제할 수 있음을 설명합니다.",
+        "aQuote": "A single file can be unpacked by clicking on the little “gift box” icon to the left of its file-path UI widget.",
+        "bEffect": "드라이브에 실제로 파일을 쓰거나 다시 불러오지 않고 파일에 압축 해제 상태만 표시한다는 동작을 설명합니다.",
+        "bQuote": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+        "id": "pair-2",
+        "reason": "A는 아이콘을 통한 일반적인 단일 파일 압축 해제 방법을 다루고, B는 드라이브에 쓰지 않고 상태만 바꾸는 별도의 옵션 동작을 다루므로 서로 다른 방식을 설명합니다.",
+        "verdict": "different_method"
+      },
+      "assessment": "B848의 requires_condition에서 different_method로 변해 고정 기준상 통과를 잃었다. 별도 옵션의 효과(실제 쓰기·재읽기 없이 표시 변경)는 정확히 기술했으나, 일반 기능과 해당 선택지의 제한된 동작을 연결할 조건으로 채택하지 않았다. 서로 다른 방식이라는 분류가 모든 선택지의 동작을 허위로 바꾼 것은 아니다."
+    },
+    {
+      "id": "pair-3",
+      "sourceA": "section-19",
+      "sourceB": "section-44",
+      "expectedVerdict": "different_method",
+      "acceptedAlternativeVerdict": "no_dependency",
+      "priorVerdict": "different_method",
+      "actualVerdict": "different_method",
+      "shapePass": true,
+      "frozenVerdictPass": true,
+      "exactAQuotePass": true,
+      "exactBQuotePass": true,
+      "exactEvidencePass": true,
+      "combinedPass": true,
+      "serverUnresolved": false,
+      "actual": {
+        "aMeaning": "블렌드 파일에 저장된 모든 외부 리소스 파일을 압축 해제합니다.",
+        "aQuote": "Unpack all external resource files stored into a blend-file.",
+        "bEffect": "현재 블렌드 파일의 모든 링크된 라이브러리 파일을 압축된 것으로 표시하며 실제 압축은 다음 저장 시 일어납니다.",
+        "bQuote": "Mark all linked library files in the current blend-file as packed. Actual packing will happen on the next save of the blend-file.",
+        "id": "pair-3",
+        "reason": "A는 외부 리소스 파일의 압축 해제 작업을 다루고, B는 링크된 라이브러리의 압축 작업을 다루므로 대상과 조작이 서로 다른 방법입니다.",
+        "verdict": "different_method"
+      },
+      "assessment": "different_method 정상 반례 판정 유지. 이번 bQuote는 Actual packing을 정확히 보존해 B848의 evidence_b 오류가 사라졌다. 저장 시점을 일반 자원 해제에 옮기지 않았고 서버도 모든 근거를 복원했다."
+    }
+  ],
+  "baselineComparison": {
+    "B848": {
+      "shape": 3,
+      "frozenRelation": 2,
+      "exactEvidencePairs": 2,
+      "combined": 1,
+      "combinedPassPairIds": [
+        "pair-2"
+      ],
+      "taskElapsedMs": 3441,
+      "firstAnswerTextFromTaskMs": 2214,
+      "promptTokens": 31195,
+      "outputTokens": 506,
+      "thoughtTokens": null,
+      "reportedTotalTokens": 31701
+    },
+    "B850": {
+      "shape": 3,
+      "frozenRelation": 1,
+      "exactEvidencePairs": 3,
+      "combined": 1,
+      "combinedPassPairIds": [
+        "pair-3"
+      ],
+      "taskElapsedMs": 10497,
+      "firstAnswerTextFromTaskMs": 9186,
+      "promptTokens": 31357,
+      "outputTokens": 576,
+      "thoughtTokens": 3037,
+      "reportedTotalTokens": 34970
+    },
+    "interpretation": "관측상 예외/조건 판정은 악화하고 인용은 회복했다. 동시 통과 개수는 동일하며 전체 개선이 아니다. 동일 재호출 없음; 운영 미승격.",
+    "thoughtsComparisonLimit": "B848 추론 토큰은 미보고였으므로 0으로 놓고 증가량을 계산하지 않는다."
+  },
+  "futureTaxonomyDiscussion": {
+    "notAppliedToFrozenResult": true,
+    "observation": "모델은 같은 상위 기능의 옵션별 효과 차이를 다른 방식으로 분류했다. 효과 기술은 정확하지만 고정 관계 판정과 다르다.",
+    "discussion": "적용 조건 판정과 독자에게 유용한 선택지 차이 안내를 분리해 연구할 수 있다. 같은 기능의 특정 옵션 제한과 별개 기능의 규칙을 옮기는 잘못을 구분해야 한다. 선택적 개입 취지상 관계가 있다고 모든 일반 기능 안내에 카드를 붙일 근거는 없다.",
+    "unchangedResult": "이 논의로 pair-1 또는 pair-2를 소급 통과 처리하지 않는다. pair-3 정상 반례는 유지한다.",
+    "notProven": [
+      "사용자의 실제 오해·안내 필요성",
+      "정의 목록 반복의 보편적 효과",
+      "프롬프트 예시만 늘리면 해결된다는 주장"
+    ]
+  },
+  "metrics": {
+    "model": "gemini-3.5-flash-lite",
+    "actualThinkingLevel": "HIGH",
+    "httpCalls": 1,
+    "httpStatus": [
+      200
+    ],
+    "finishReason": "STOP",
+    "taskElapsedMs": 10497,
+    "providerElapsedMs": 9801,
+    "firstAnswerTextFromTaskMs": 9186,
+    "firstAnswerTextFromCallMs": 8529,
+    "promptTokens": 31357,
+    "outputTokens": 576,
+    "thoughtTokens": 3037,
+    "reportedTotalTokens": 34970,
+    "reportedArithmeticMatches": true
+  },
+  "limitations": [
+    "사람이 세 쌍을 정해 준 개발 회귀 진단이며 자동 탐색이나 처음 보는 글 평가가 아니다.",
+    "최종 writer와 실제 UI를 평가하지 않았다. 기존 B845 전체 세 기준이나 원문 전체 누락 없음으로 대체하지 않는다.",
+    "서버 pending 0은 정확한 인용과 구조 완료만 의미하며 관계 판정 정답을 보증하지 않는다.",
+    "첫 답변 조각은 검증된 UI 노출 시점이 아니고 전체 서비스 속도를 입증하지 않는다."
+  ],
+  "auditActions": {
+    "additionalApiCalls": 0,
+    "gradleRuns": 0,
+    "sourceCodeChanges": 0
+  },
+  "artifacts": {
+    "before-call.json": {
+      "path": "tmp/context-guard-b850/before-call.json",
+      "sha256": "ad12c0a15540432480badb82af5945eb27e07fc6fd75756b97574fafffaa9fff"
+    },
+    "blender-inline-definitions-lite-request.json": {
+      "path": "tmp/context-guard-b850/blender-inline-definitions-lite-request.json",
+      "sha256": "8b647f6ba6114e2cee838a4df70c9d3be1cf0856267ac1d715385817ebd9ffb0"
+    },
+    "blender-inline-definitions-lite-response.json": {
+      "path": "tmp/context-guard-b850/blender-inline-definitions-lite-response.json",
+      "sha256": "f54a793588c10346e16bc5b3b63da2260d7b33d9dc33bd4bb6b7d6dc8e9efe1c"
+    },
+    "blender-inline-definitions-lite-context-report.json": {
+      "path": "tmp/context-guard-b850/blender-inline-definitions-lite-context-report.json",
+      "sha256": "87cfcc938129164d3e7a6ae526409484599762f2099bba8a37ef932b545330f5"
+    },
+    "ledger.json": {
+      "path": "tmp/context-guard-b850/ledger.json",
+      "sha256": "b16aed138656f78310562710ba4cf8df48779a78d3c18fd9c9e3429b441c6d4d"
+    }
+  }
+}

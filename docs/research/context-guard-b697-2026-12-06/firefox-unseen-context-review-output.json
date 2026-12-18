@@ -1,0 +1,182 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 별도의 주장이 없습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-14" ],
+    "reason" : "기본 실행 조건이 섹션 14의 표준 추적 방지 모드 조건과 연계됩니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "쿠키의 개인정보 문제점과 역할 변화에 대한 독립적인 설명입니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "쿠키 격리 방식을 설명하는 자립적인 구절입니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "쿠키가 개인 쿠키 저장소에 저장되는 방식을 설명합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "실제 웹 애플리케이션에서의 쿠키 결속 효과를 설명합니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "ETP와의 협력 및 구조적 격리 방식을 설명합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "크로스 사이트 추적 차단이 필요한 이유를 설명합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "개인정보 보호 및 광고 데이터베이스 격리 효과를 설명합니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기존 추적기 목록 기반 도구의 한계를 설명합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "모든 사이트를 대상으로 하는 포괄적 접근 방식을 설명합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "다른 브라우저의 접근 방식과 파이어폭스의 기본 활성화 상태를 설명합니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-13" ],
+    "reason" : "첫 주체 쿠키의 정상 작동 설명이 섹션 13의 제한적 예외 조건과 연계됩니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12" ],
+    "reason" : "임베디드 콘텐츠의 예외 처리가 섹션 12의 쿠키 기능 설명과 연계됩니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "표준 추적 방지 모드에서 기본 활성화된다는 조건이 섹션 1의 기본 실행 설명과 연계됩니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 메뉴를 통한 제어 및 다중 계정 컨테이너 연동을 설명합니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "목록을 도입하는 제목 성격의 문장입니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "개인정보 보호 효과를 나열하는 자립적 항목입니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "행동 추론 제한 효과를 나열하는 자립적 항목입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "타겟 광고 감소 효과를 나열하는 자립적 항목입니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "파이어폭스 개인정보 보호 기능을 종합적으로 요약합니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "다운로드 유도 링크입니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 및 뉴스 안내 문구입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "표준 추적 방지 모드에서의 기본 활성화 조건",
+      "anchor" : {
+        "sourceId" : "section-1",
+        "quote" : "Total Cookie Protection is Firefox’s strongest privacy protection, built right into the Firefox browser. It keeps every site’s cookies separate, so third-party tracking can’t easily follow your online activity from page to page, and it runs by default — no extensions or add-ons required."
+      },
+      "related" : [ {
+        "sourceId" : "section-14",
+        "quote" : "Total Cookie Protection is enabled by default in Firefox’s Standard Enhanced Tracking Protection mode, so most Firefox users already benefit from it."
+      } ],
+      "explanation" : "섹션 1에서는 추가 확장 프로그램 없이 기본적으로 실행된다고 설명하고 있으나, 섹션 14에 따르면 이는 Firefox의 표준 추적 방지(Standard ETP) 모드에서 기본 활성화되는 조건에 기반합니다.",
+      "boundary" : "Firefox의 표준 추적 방지(Standard ETP) 모드가 활성화된 기본 환경에 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "Total Cookie Protection",
+    "time" : "기본 실행 상태",
+    "scope" : "Firefox 표준 추적 방지(Standard ETP) 모드 사용자",
+    "relation" : "두 문장을 함께 읽으면 Total Cookie Protection이 추가 설치 없이 작동한다는 일반적 설명이 표준 추적 방지 모드라는 구체적인 기능적 조건에 의해 뒷받침됨을 알 수 있습니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "필수 임베디드 콘텐츠에 대한 Storage Access API 예외 조건",
+      "anchor" : {
+        "sourceId" : "section-12",
+        "quote" : "First-party cookies still work for sign-ins, saved settings, carts, purchases and other core features. Sites can continue to use cookies for basic security functions and accurate analytics, and most behave exactly as you expect."
+      },
+      "related" : [ {
+        "sourceId" : "section-13",
+        "quote" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+      } ],
+      "explanation" : "섹션 12는 첫 주체 쿠키와 핵심 기능이 정상 작동함을 설명하지만, 섹션 13은 결제 창이나 로그인 위젯 같은 필수 임베디드 콘텐츠에 대해 Storage Access API를 통해 예외적으로 임시 접근이 허용되는 세부 조건을 보완합니다.",
+      "boundary" : "로그인, 장바구니 등 일반적 첫 주체 쿠키 기능 및 Storage Access API를 사용하는 제한된 예외 상황에 적용됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "첫 주체 쿠키 및 필수 임베디드 콘텐츠",
+    "time" : "웹사이트 이용 및 브라우징 시",
+    "scope" : "핵심 기능의 첫 주체 쿠키 및 Storage Access API 예외가 적용되는 필수 임베디드 콘텐츠",
+    "relation" : "두 문장을 함께 읽음으로써 쿠키가 일반적으로 어떻게 유지되는지와 예외적인 상황에서 Storage Access API를 통해 어떻게 제한적으로 처리되는지 정확한 적용 범위를 파악할 수 있습니다."
+  } ]
+}

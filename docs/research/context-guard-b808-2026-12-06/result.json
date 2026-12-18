@@ -1,0 +1,39 @@
+{
+  "kind": "existing Proton regression, not unseen",
+  "httpCalls": 2,
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 4278,
+      "inputTokens": 26878,
+      "outputTokens": 1170,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 19929,
+      "inputTokens": 31107,
+      "outputTokens": 2857,
+      "thinkingTokens": 5467
+    }
+  ],
+  "elapsedMs": 24863,
+  "reportedUsage": {
+    "promptTokenCount": 57985,
+    "outputIncludingThoughts": 9494
+  },
+  "candidateCount": 11,
+  "noApplicableClaimCount": 11,
+  "cards": 0,
+  "returnedStatus": "completed",
+  "requiredRecovered": 0,
+  "requiredTotal": 2,
+  "qualityPassed": false,
+  "productionDeployed": false
+}

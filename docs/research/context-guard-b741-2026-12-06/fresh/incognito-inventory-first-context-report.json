@@ -1,0 +1,287 @@
+{
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 브라우징 시 저장되는 정보가 제한되는 조건입니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "Your Incognito session ends when you close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션이 종료되는 조건을 설명합니다."
+  }, {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:",
+    "kind" : "condition",
+    "reason" : "구글 계정이나 다른 웹사이트에 자동 로그인되지 않는 조건입니다."
+  }, {
+    "id" : "section-6:condition-1",
+    "sourceId" : "section-6",
+    "quote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:",
+    "kind" : "condition",
+    "reason" : "시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건입니다."
+  }, {
+    "id" : "section-7:condition-1",
+    "sourceId" : "section-7",
+    "quote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 종료 시 북마크와 다운로드 파일은 유지되는 조건입니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드가 프라이버시를 유지해주지만 활동이 완전히 보이지 않게 하지는 않는다는 한계와 조건입니다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "Mac: Press ⌘ + Shift + n.",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "In Incognito mode, third-party cookies are blocked by default.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본적으로 차단되는 조건입니다."
+  }, {
+    "id" : "section-17:condition-2",
+    "sourceId" : "section-17",
+    "quote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+    "kind" : "exception",
+    "reason" : "예외적으로 특정 사이트에서 타사 쿠키를 허용할 수 있는 예외 조항입니다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "To end your Incognito session, you must close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 하는 필수 조건입니다."
+  }, {
+    "id" : "section-19:condition-1",
+    "sourceId" : "section-19",
+    "quote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+    "kind" : "condition",
+    "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건입니다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 창을 닫는 방법과 조건입니다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Mac: At the top left, select Close .",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 창을 닫는 방법과 조건입니다."
+  } ],
+  "status" : "inventory_not_linked_not_quality_proof",
+  "unlinkedCandidateIds" : [ "section-2:condition-1", "section-3:condition-1", "section-5:condition-1", "section-6:condition-1", "section-7:condition-1", "section-8:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-17:condition-2", "section-18:condition-1", "section-19:condition-1", "section-22:condition-1", "section-23:condition-1" ],
+  "unreviewedSourceIds" : [ ],
+  "inspections" : [ {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "$title",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "none"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+      "reason" : "시크릿 모드 브라우징 시 저장되는 정보가 제한되는 조건입니다."
+    } ],
+    "reason" : "시크릿 모드 사용 시 정보가 제한되는 조건이 포함되어 있습니다.",
+    "sourceId" : "section-2",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Your Incognito session ends when you close all Incognito windows.",
+      "reason" : "시크릿 세션이 종료되는 조건을 설명합니다."
+    } ],
+    "reason" : "세션 종료 조건이 포함되어 있습니다.",
+    "sourceId" : "section-3",
+    "status" : "found"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-4",
+    "status" : "none"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:",
+      "reason" : "구글 계정이나 다른 웹사이트에 자동 로그인되지 않는 조건입니다."
+    } ],
+    "reason" : "자동 로그인 제한에 대한 조건이 포함되어 있습니다.",
+    "sourceId" : "section-5",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:",
+      "reason" : "시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건입니다."
+    } ],
+    "reason" : "사이트 데이터 및 기록 유지에 대한 조건이 포함되어 있습니다.",
+    "sourceId" : "section-6",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:",
+      "reason" : "시크릿 모드 종료 시 북마크와 다운로드 파일은 유지되는 조건입니다."
+    } ],
+    "reason" : "북마크 및 다운로드 파일 유지에 대한 조건이 포함되어 있습니다.",
+    "sourceId" : "section-7",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible.",
+      "reason" : "시크릿 모드가 프라이버시를 유지해주지만 활동이 완전히 보이지 않게 하지는 않는다는 한계와 조건입니다."
+    } ],
+    "reason" : "시크릿 모드의 한계에 대한 조건이 포함되어 있습니다.",
+    "sourceId" : "section-8",
+    "status" : "found"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-9",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-10",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-11",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-12",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-13",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-14",
+    "status" : "none"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "reason" : "특정 운영체제에서 단축키를 사용하는 조건입니다."
+    } ],
+    "reason" : "운영체제별 단축키 사용 조건이 포함되어 있습니다.",
+    "sourceId" : "section-15",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Mac: Press ⌘ + Shift + n.",
+      "reason" : "Mac 운영체제에서 단축키를 사용하는 조건입니다."
+    } ],
+    "reason" : "Mac 단축키 사용 조건이 포함되어 있습니다.",
+    "sourceId" : "section-16",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "In Incognito mode, third-party cookies are blocked by default.",
+      "reason" : "시크릿 모드에서 타사 쿠키가 기본적으로 차단되는 조건입니다."
+    }, {
+      "kind" : "exception",
+      "quote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+      "reason" : "예외적으로 특정 사이트에서 타사 쿠키를 허용할 수 있는 예외 조항입니다."
+    } ],
+    "reason" : "타사 쿠키 차단 및 예외 허용에 대한 조건과 예외가 포함되어 있습니다.",
+    "sourceId" : "section-17",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "To end your Incognito session, you must close all Incognito windows.",
+      "reason" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 하는 필수 조건입니다."
+    } ],
+    "reason" : "세션 종료를 위한 필수 조건이 포함되어 있습니다.",
+    "sourceId" : "section-18",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+      "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건입니다."
+    } ],
+    "reason" : "여러 창이 열려 있는지 확인하는 조건이 포함되어 있습니다.",
+    "sourceId" : "section-19",
+    "status" : "found"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-20",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-21",
+    "status" : "none"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "reason" : "특정 운영체제에서 창을 닫는 방법과 조건입니다."
+    } ],
+    "reason" : "운영체제별 창 닫기 조건이 포함되어 있습니다.",
+    "sourceId" : "section-22",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Mac: At the top left, select Close .",
+      "reason" : "Mac 운영체제에서 창을 닫는 방법과 조건입니다."
+    } ],
+    "reason" : "Mac 운영체제에서의 창 닫기 조건이 포함되어 있습니다.",
+    "sourceId" : "section-23",
+    "status" : "found"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-24",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-25",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-26",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "자격 요건이나 제한 조건이 포함되어 있지 않습니다.",
+    "sourceId" : "section-27",
+    "status" : "none"
+  } ]
+}

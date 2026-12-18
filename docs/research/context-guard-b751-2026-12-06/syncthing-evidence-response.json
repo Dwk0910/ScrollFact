@@ -1,0 +1,155 @@
+{
+  "decisions" : [ {
+    "aMeaning" : "수신 전용 폴더에서 로컬 수정 사항이 보존되며 '동기화 안 됨' 상태를 유발하지 않음",
+    "aQuote" : "any local modifications are preserved and do not cause the folder to become “out of sync”.",
+    "bEffect" : "클러스터의 모든 변경 사항이 적용되고 재배포되며, 로컬 변경 사항은 다른 장치로 배포되지 않음",
+    "bQuote" : "In this mode, all changes from the cluster are applied and redistributed to other devices",
+    "id" : "p81",
+    "reason" : "B는 수신 전용 폴더의 일반적인 작동 방식을 설명할 뿐 A의 로컬 수정 사항 보존에 대한 예외나 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "수신 전용 폴더에서 로컬 수정 사항이 보존되며 동기화 안 됨 상태를 유발하지 않음",
+    "aQuote" : "any local modifications are preserved and do not cause the folder to become “out of sync”.",
+    "bEffect" : "로컬 변경 사항이 감지되면 '변경 사항 되돌리기' 버튼이 표시되고 활성화 시 로컬 수정이 취소됨",
+    "bQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "id" : "p82",
+    "reason" : "B는 로컬 변경 사항을 되돌리는 기능을 설명하며 A에 기술된 로컬 변경 보존 상태에 대한 종료 조건을 제시함",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "수신 전용 폴더에서 로컬 수정 사항이 보존되며 동기화 안 됨 상태를 유발하지 않음",
+    "aQuote" : "any local modifications are preserved and do not cause the folder to become “out of sync”.",
+    "bEffect" : "클러스터에 의해 수정된 파일은 충돌을 일으키고 '변경 사항 되돌리기' 사용 시 충돌 복사본이 삭제됨",
+    "bQuote" : "Being a receive-only folder, the sync conflict copy will not be sent to the cluster - and will be deleted if “Revert Local Changes” is used.",
+    "id" : "p83",
+    "reason" : "B는 동기화 충돌 및 충돌 복사본의 처리에 대해 설명하며 A의 로컬 수정 보존 상태를 직접적으로 변경하거나 제한하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "폴더 설정에서 폴더를 '보내기 전용 모드'로 설정할 수 있음",
+    "bQuote" : "A folder can be set in “send only mode” among the folder settings.",
+    "id" : "p84",
+    "reason" : "B는 보내기 전용 모드 설정 방법을 다루므로 수신 전용 폴더의 되돌리기 기능과 관련이 없음",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "보내기 전용 모드는 변경이 예상되지 않거나 바람직하지 않은 참조 복사본 장치에서 사용하도록 의도됨",
+    "bQuote" : "The intention is for this to be used on devices where a “reference copy” of files are kept",
+    "id" : "p85",
+    "reason" : "B는 보내기 전용 폴더의 사용 의도를 설명하며 수신 전용 폴더의 되돌리기 동작에 영향을 주지 않음",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "보내기 전용 모드에서는 다른 장치의 모든 변경 사항이 무시됨",
+    "bQuote" : "In send only mode, all changes from other devices in the cluster are ignored.",
+    "id" : "p86",
+    "reason" : "B는 보내기 전용 폴더의 동작을 설명하므로 수신 전용 폴더의 되돌리기 기능과 무관함",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "보내기 전용 폴더가 동기화되지 않을 때 '변경 사항 무시' 버튼이 표시됨",
+    "bQuote" : "When a send only folder becomes out of sync, a red “Override Changes” button is shown at the bottom of the folder details.",
+    "id" : "p87",
+    "reason" : "B는 보내기 전용 폴더의 버튼을 다루므로 수신 전용 폴더의 '변경 사항 되돌리기'와는 대상이 다름",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "보내기 전용 폴더에서 버튼 클릭 시 호스트의 현재 상태가 클러스터에 강제 적용됨",
+    "bQuote" : "Clicking this button will enforce this host’s current state on the rest of the cluster.",
+    "id" : "p88",
+    "reason" : "B는 보내기 전용 폴더의 '변경 사항 무시' 버튼 동작을 설명하므로 수신 전용 폴더의 기능과 관련 없음",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "버전 0.14.50에 추가됨",
+    "bQuote" : "Added in version 0.14.50.",
+    "id" : "p89",
+    "reason" : "B는 도입된 버전을 나타내는 단순 배경 정보이며 A의 동작 조건에 영향을 주지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "수신 전용 폴더는 클러스터의 모든 변경 사항을 적용하고 재배포하지만 로컬 변경은 배포하지 않음",
+    "bQuote" : "The receive only folder is the logical opposite of the send only folder.",
+    "id" : "p90",
+    "reason" : "B는 수신 전용 폴더의 개념을 설명하며 A의 되돌리기 버튼 작동 방식에 대한 추가 조건을 부여하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "aQuote" : "Activating this will cause the local modifications to be undone - added files will be deleted, modified or deleted files will be re-synced from the cluster.",
+    "bEffect" : "클러스터에 의해 수정된 파일은 충돌을 일으키며 '변경 사항 되돌리기' 사용 시 충돌 복사본이 삭제됨",
+    "bQuote" : "Being a receive-only folder, the sync conflict copy will not be sent to the cluster - and will be deleted if “Revert Local Changes” is used.",
+    "id" : "p91",
+    "reason" : "B는 동기화 충돌 복사본의 처리를 설명하며 A의 되돌리기 동작 설명에 대한 부가적인 결과일 뿐 새로운 제한 조건을 만들지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "폴더 설정에서 폴더를 '보내기 전용 모드'로 설정할 수 있음",
+    "bQuote" : "A folder can be set in “send only mode” among the folder settings.",
+    "id" : "p92",
+    "reason" : "B는 보내기 전용 모드 설정을 다루며 수신 전용 폴더의 충돌 처리 방식과 무관함",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "보내기 전용 모드는 변경이 예상되지 않거나 바람직하지 않은 참조 복사본 장치에서 사용하도록 의도됨",
+    "bQuote" : "The intention is for this to be used on devices where a “reference copy” of files are kept",
+    "id" : "p93",
+    "reason" : "B는 보내기 전용 폴더의 사용 목적을 설명하며 수신 전용 폴더의 충돌 해결 방식과 관련이 없음",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "보내기 전용 모드에서는 다른 장치의 변경 사항이 무시됨",
+    "bQuote" : "In send only mode, all changes from other devices in the cluster are ignored.",
+    "id" : "p94",
+    "reason" : "B는 보내기 전용 폴더의 동작을 다루므로 수신 전용 폴더의 충돌 규정과 무관함",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "보내기 전용 폴더가 동기화되지 않을 때 '변경 사항 무시' 버튼이 표시됨",
+    "bQuote" : "When a send only folder becomes out of sync, a red “Override Changes” button is shown at the bottom of the folder details.",
+    "id" : "p95",
+    "reason" : "B는 보내기 전용 폴더의 버튼에 관한 내용으로 수신 전용 폴더의 충돌 처리와 관련 없음",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "보내기 전용 폴더에서 버튼 클릭 시 호스트의 현재 상태가 클러스터에 강제 적용됨",
+    "bQuote" : "Clicking this button will enforce this host’s current state on the rest of the cluster.",
+    "id" : "p96",
+    "reason" : "B는 보내기 전용 폴더의 버튼 작동을 설명하므로 수신 전용 폴더의 충돌 규칙과 무관함",
+    "verdict" : "different_method"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "버전 0.14.50에 추가됨",
+    "bQuote" : "Added in version 0.14.50.",
+    "id" : "p97",
+    "reason" : "B는 버전 정보에 불과하며 A의 충돌 해결 규칙에 영향을 주지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "수신 전용 폴더는 클러스터의 모든 변경 사항을 적용하고 재배포하지만 로컬 변경은 배포하지 않음",
+    "bQuote" : "The receive only folder is the logical opposite of the send only folder.",
+    "id" : "p98",
+    "reason" : "B는 수신 전용 폴더의 성격을 설명하며 A의 충돌 해결 규칙에 대한 추가 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "수정된 파일이 클러스터에 의해 수정될 때 동기화 충돌이 발생하고 클러스터 버전이 승자가 됨",
+    "aQuote" : "In normal operation, a locally modified file that is subsequently modified by the cluster will cause a sync conflict. The conflict will be resolved with the cluster version as the winner.",
+    "bEffect" : "로컬 변경 사항 감지 시 '변경 사항 되돌리기' 버튼이 표시되고 로컬 수정이 취소됨",
+    "bQuote" : "When local changes have been detected Syncthing will show a red “Revert Local Changes” button on the folder.",
+    "id" : "p99",
+    "reason" : "B는 되돌리기 버튼의 동작을 설명하며 A의 동기화 충돌 해결 규칙 자체를 변경하거나 제한하지 않음",
+    "verdict" : "no_dependency"
+  } ]
+}

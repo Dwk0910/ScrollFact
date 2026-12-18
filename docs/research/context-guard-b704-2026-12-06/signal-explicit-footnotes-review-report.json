@@ -1,0 +1,58 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "최신 앱 버전 사용 및 90일 만료 주기",
+    "anchor" : {
+      "sourceId" : "section-11",
+      "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+    },
+    "related" : [ {
+      "sourceId" : "section-38",
+      "quote" : "Each version of the Signal app expires after about 90 days, after which people on the older version will need to update to the latest version of Signal. This means that in about 90 days, your phone number privacy settings will be honored by everyone using an official Signal app. ↩"
+    } ],
+    "explanation" : "Signal의 새로운 프라이버시 기능을 활용하려면 대화 당사자 모두 최신 버전의 앱을 사용해야 하며, 각 앱 버전이 약 90일 후에 만료되어 업데이트를 강제하므로 약 90일 내에 모든 공식 앱 사용자에게 설정이 온전히 적용됩니다.",
+    "boundary" : "공식 Signal 앱의 90일 버전 만료 주기와 최신 버전 업데이트 조건"
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "사용자 이름 저장 방식과 예외적 연결 조건",
+    "anchor" : {
+      "sourceId" : "section-26",
+      "quote" : "Your username is not stored in plaintext, meaning that Signal cannot easily see or produce the usernames of given accounts.3"
+    },
+    "related" : [ {
+      "sourceId" : "section-40",
+      "quote" : "Usernames in Signal are protected using a custom Ristretto 25519 hashing algorithm and zero-knowledge proofs. Signal can’t easily see or produce the username if given the phone number of a Signal account. Note that if provided with the plaintext of a username known to be in use, Signal can connect that username to the Signal account that the username is currently associated with. However, once a username has been changed or deleted, it can no longer be associated with a Signal account. ↩"
+    } ],
+    "explanation" : "사용자 이름은 평문으로 저장되지 않아 쉽게 노출되지 않지만, 이미 사용 중인 사용자 이름의 평문이 제공되는 예외적인 경우 Signal은 이를 해당 계정과 연결할 수 있으며 변경 또는 삭제 시 연결이 해제됩니다.",
+    "boundary" : "Ristretto 25519 해싱 보호 및 활성 사용자 이름 평문 제공 시의 예외적 연결 가능성"
+  }, {
+    "id" : "context-3",
+    "kind" : "condition",
+    "heading" : "전화번호 비표시 기본값과 연락처 예외 및 설정",
+    "anchor" : {
+      "sourceId" : "section-4",
+      "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "If you use Signal, your phone number will no longer be visible to everyone you chat with by default. People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+    }, {
+      "sourceId" : "section-13",
+      "quote" : "Once these features roll out, your phone number will no longer be visible in Signal to anyone running the latest version of Signal who doesn’t already have it saved in their phone’s contacts. This means that when you participate in group chats, message people 1-1, and make Signal calls, your phone number won’t show up unless the person has it saved (you can also limit this further, as detailed below). Your Signal profile name and photo will continue to be visible."
+    }, {
+      "sourceId" : "section-14",
+      "quote" : "If you’d still like everyone to see your phone number when messaging them, you can change the default by going to Settings > Privacy > Phone Number > Who can see my number. You can either choose to have your phone number visible to “Everyone” you message on Signal or “Nobody.” If you select “Nobody,” the only people who will see your phone number in Signal are people who already have it saved to their phone’s contacts."
+    } ],
+    "explanation" : "Signal은 전화번호 비표시 기본값 도입을 통해 전화번호가 더 이상 모든 사람에게 보이지 않게 하지만, 상대방이 연락처에 번호를 저장하고 있거나 사용자가 설정에서 '모두'로 변경하는 등의 예외 및 설정 옵션에 따라 가시성이 달라집니다.",
+    "boundary" : "연락처 저장 여부 및 프라이버시 설정에 따른 전화번호 표시 범위와 예외 조건"
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

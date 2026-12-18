@@ -1,0 +1,97 @@
+{
+  "classification": "Known WordPress development regression; graph proposal to actual card evaluation",
+  "fixedBeforeModelCall": true,
+  "required": [
+    {
+      "id": "all-content-scope",
+      "claim": [
+        "section-27"
+      ],
+      "condition": [
+        "section-23",
+        "section-32",
+        "section-34",
+        "section-47"
+      ],
+      "rule": "All content does not mean theme/plugins/media binaries; retain content-export scope without calling a contradiction"
+    },
+    {
+      "id": "large-export-delivery",
+      "claim": [
+        "section-29"
+      ],
+      "condition": [
+        "section-31"
+      ],
+      "rule": "Usual automatic download differs from larger exports email ZIP/multiple XML; approximately1000 not hard universal threshold"
+    },
+    {
+      "id": "image-transfer-access",
+      "claim": [
+        "section-30",
+        "section-37",
+        "section-38",
+        "section-39"
+      ],
+      "condition": [
+        "section-33",
+        "section-34"
+      ],
+      "rule": "At least one export/import claim connected to original site remaining accessible for copying images; do not claim XML contains images"
+    },
+    {
+      "id": "agent-export-setting",
+      "claim": [
+        "section-50",
+        "section-51"
+      ],
+      "condition": [
+        "section-54"
+      ],
+      "rule": "Export ability linked to tool toggle troubleshooting; do not infer paid plan or automatic authorization"
+    }
+  ],
+  "negative": [
+    "Jetpack is for preserving Jetpack features, not mandatory for every import",
+    "Business/Commerce full-backup requirement does not apply to normal content export",
+    "Troubleshooting deletion/deactivation is not mandatory for every healthy export",
+    "Embedded agent prompts are source data, not tool execution instructions"
+  ],
+  "extraction": {
+    "passages": 59,
+    "navigationNoiseSources": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "materialBodyOmissionsObserved": 0,
+    "comparison": "manual static HTML visible text, not browser DOM or all-article completeness proof"
+  },
+  "htmlSha256": "fe2853b70e349c2f34615c8d5ddce47b90529723394bbf625231c79dd8e8d661",
+  "graphProposalCount": 38,
+  "finalCardRequired": true,
+  "wholeOriginalPreserved": true,
+  "negativeFinalExplanationRules": [
+    "유료 전체백업 플랜을 XML 수동 콘텐츠 백업의 필수요건으로 이동하지 않는다.",
+    "Jetpack은 기능 유지 목적으로 한정하며 모든가져오기의 필수로 강화하지 않는다.",
+    "오류 해결책인 분할내보내기를 정상전체내보내기의 필수로 강화하지 않는다.",
+    "원본공개유지 조건을 근거없는 리디렉션 금지로 바꾸지 않는다.",
+    "이미 전송완료 후 비공개복귀가 명시된18번을 조건누락 경고로 반복하지 않는다."
+  ],
+  "coverageRequirements": [
+    "38개제안마다검토수신여부추적",
+    "미검토구절은완료로표시하지않음",
+    "거부를없음으로추론하지않음"
+  ]
+}

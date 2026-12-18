@@ -33,6 +33,10 @@ public class AnalysisController {
     public ResponseEntity<org.springframework.web.servlet.mvc.method.annotation.SseEmitter> events(@PathVariable String id) {
         return ResponseEntity.ok().cacheControl(CacheControl.noStore()).header("X-Accel-Buffering","no").body(events.open(id));
     }
+    @PostMapping("/{id}/retry")
+    public ResponseEntity<com.fasterxml.jackson.databind.JsonNode> retry(@PathVariable String id) {
+        return ResponseEntity.ok().cacheControl(CacheControl.noStore()).body(analyses.retry(id));
+    }
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> delete(@PathVariable String id) {
         analyses.delete(id);

@@ -1,0 +1,236 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 환불 정책에 관한 안내입니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-14", "section-16" ],
+    "reason" : "거의 모든 구매에 대한 광범위한 환불 가능 주장을 담고 있으며, 외부 구매 및 동영상 콘텐츠 환불 불가 규정과 연계되어야 합니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-15" ],
+    "reason" : "일반적인 환불 요청 조건과 2시간 플레이 시간 제한을 규정하며, VAC 차단 등 권한 상실 규정과 연계됩니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "환불 규칙 예외 확인 절차 및 일부 지역의 추가 권리를 설명합니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "환불 소요 시간 및 결제 수단별 환불 방식을 설명합니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-8", "section-10" ],
+    "reason" : "게임 및 소프트웨어 환불의 기본 기준(2주/2시간)을 제공하며, 출시 전 게임 및 정기 구독의 특수 규칙과 연계됩니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "DLC 환불 조건 및 타사 DLC 환불 불가 규정을 설명합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "게임 내 아이템 환불 조건 및 타사 개발자 활성화 여부에 따른 규정을 설명합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-5" ],
+    "reason" : "출시일 이전 구매 게임의 환불 기간 기산점 및 플레이 시간 제한 적용 방식을 규정합니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Steam 지갑 자금 환불 조건을 설명합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-5" ],
+    "reason" : "정기 구독 상품의 48시간 이내 환불 신청 조건을 규정합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "구독권 취소 및 대금 청구 주기 종료 시까지의 권한 유지에 관한 설명입니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Steam 하드웨어 및 액세서리 환불 정책 안내입니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "꾸러미 환불 조건 및 불가능한 아이템 포함 시 예외를 설명합니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "Steam 밖에서 진행된 구매의 환불 불가 규정을 설명합니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-2" ],
+    "reason" : "VAC 차단 시 게임 환불 권한 상실 규정을 설명합니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "동영상 콘텐츠 환불 불가 및 꾸러미 예외 규정을 설명합니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "선물에 대한 환불 조건(수락 여부 및 요청 주체)을 설명합니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "EU 취소권 링크 안내입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "환불 기능 악용 차단 및 가격 인하로 인한 재구매 예외를 설명합니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "고객지원 링크 안내입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "수정 일자 안내입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "동영상 콘텐츠 환불 불가 및 꾸러미 예외",
+      "anchor" : {
+        "sourceId" : "section-1",
+        "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-16",
+        "quote" : "Steam에서 구매한 동영상 콘텐츠(영화, 짧은 영상, 시리즈, 에피소드, 튜토리얼 등)는 환불이 불가능합니다. 단, 환불이 가능한 다른 제품(동영상이 아닌 제품)과 함께 꾸러미로 묶여 있는 경우는 제외합니다."
+      } ],
+      "explanation" : "Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있다는 일반적인 규정과 달리, Steam에서 구매한 동영상 콘텐츠는 기본적으로 환불이 불가능합니다. 단, 환불 가능한 다른 비동영상 제품과 함께 꾸러미로 묶여 있는 경우는 예외적으로 환불이 가능합니다.",
+      "boundary" : "이 설명은 동영상 콘텐츠에 적용되는 환불 불가 및 꾸러미 예외 규정에 한하며, 다른 품목의 일반적인 환불 자격에는 영향을 주지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Steam 고객 / 구매자",
+    "time" : "Steam에서 동영상 콘텐츠를 구매한 시점",
+    "scope" : "Steam 상점에서 개별 구매한 동영상 콘텐츠 (꾸러미 포함 여부에 따른 예외 적용)",
+    "relation" : "(a) Anchor states that refunds can be requested for almost any purchase through Steam. (b) Related quote restricts this by stating that video content is non-refundable unless bundled with other non-video products. (c) Both support the narrower reading that video purchases cannot be refunded individually, only under specific bundle conditions."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "Steam 밖에서 진행된 구매 환불 제외",
+      "anchor" : {
+        "sourceId" : "section-1",
+        "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-14",
+        "quote" : "Valve는 (타사 구매 CD키 및 Steam 지갑 코드와 같은) Steam 밖에서 진행된 구매에 대해서는 환불해 드릴 수 없습니다."
+      } ],
+      "explanation" : "Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있으나, 타사 구매 CD키나 Steam 지갑 코드와 같이 Steam 밖에서 진행된 구매에 대해서는 Valve에서 환불을 제공하지 않습니다.",
+      "boundary" : "이 설명은 Steam 외부에서 이루어진 구매의 환불 불가 처리에 한정되며, Steam 상점에서 직접 이루어진 구매의 환불 자격에는 영향을 미치지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Valve / Steam 고객",
+    "time" : "Steam 외부에서 구매가 이루어진 시점",
+    "scope" : "타사 구매 CD키 및 Steam 지갑 코드 등 Steam 외부에서 진행된 구매",
+    "relation" : "(a) Anchor states that refunds can be requested for almost any purchase through Steam. (b) Related quote restricts this by excluding purchases made outside of Steam, such as third-party CD keys and wallet codes. (c) Both support the narrower reading that purchases made outside Steam are not eligible for Valve refunds."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "출시일 이전 구매 게임의 환불 기간 기산점",
+      "anchor" : {
+        "sourceId" : "section-5",
+        "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-8",
+        "quote" : "Steam에서 출시일 이전에 구매한 게임을 환불할 경우, 플레이 시간 2시간 제한이 적용됩니다(베타 테스트 제외). 하지만 환불 기간 14일 제한은 출시일을 기준으로 시작됩니다. 예를 들어, 앞서 해보기 또는 어드밴스 액세스 게임을 구매한 경우, 모든 플레이 시간은 출시일에 상관없이 환불 시 적용되는 제한인 플레이 시간 2시간 제한에 반영됩니다. 출시일 이전에 플레이할 수 없는 게임을 예약 구매한 경우, 게임이 출시되기 전에는 언제든지 환불을 요청할 수 있으며 14일 환불 기간 및 2시간 플레이 시간 제한은 게임의 출시일을 기준으로 적용됩니다."
+      } ],
+      "explanation" : "일반적인 상점 구매 제품은 구매일로부터 2주 이내 환불이 가능하지만, 출시일 이전이나 예약 구매한 게임의 경우 14일 환불 기간 및 2시간 플레이 시간 제한이 구매일이 아닌 게임의 출시일을 기준으로 적용됩니다.",
+      "boundary" : "이 규정은 출시일 이전 또는 예약 구매한 게임의 환불 기간 기산점에 한정되며, 일반적인 출시작의 환불 조건이나 다른 품목의 환불 규정에는 영향을 주지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Steam 고객 / 게임 구매자",
+    "time" : "출시일 이전에 게임을 구매하거나 예약 구매한 시점",
+    "scope" : "출시일 이전 구매 게임 및 예약 구매 게임",
+    "relation" : "(a) Anchor states that Steam refunds cover game and software purchases within 2 weeks of purchase with less than 2 hours of playtime. (b) Related quote qualifies this by stating that for pre-release or pre-purchased games, the 14-day refund period and 2-hour playtime limit are calculated starting from the release date. (c) Both support the narrower reading that pre-release games have their refund restriction period measured from the official release date rather than the purchase date."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "정기 구독의 환불 신청 기한 예외",
+      "anchor" : {
+        "sourceId" : "section-5",
+        "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-10",
+        "quote" : "Steam은 일부 콘텐츠 및 서비스에 대해 사용자가 반복적으로 지급하는 정기 구독(예, 월간, 연간)을 제공합니다. 현재 대금 청구 주기 동안 구독 콘텐츠 및 서비스를 사용하지 않은 경우, 대금이 처음 결제되었거나 자동 갱신된 후 48시간 이내에 환불을 요청할 수 있습니다."
+      } ],
+      "explanation" : "일반적인 상점 구매 제품은 2주(14일) 이내 환불이 가능하지만, 반복 지급하는 정기 구독 상품의 경우 미사용 상태이더라도 최초 결제 또는 자동 갱신 후 48시간 이내에만 환불을 요청할 수 있습니다.",
+      "boundary" : "이 규정은 정기 구독 상품의 환불 신청 기한에 한정되며, 일반 게임이나 소프트웨어 등 다른 품목의 환불 기간에는 영향을 주지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Steam 구독 상품 구매자",
+    "time" : "정기 구독 대금이 처음 결제되었거나 자동 갱신된 시점",
+    "scope" : "월간, 연간 등 반복적으로 지급하는 정기 구독 콘텐츠 및 서비스",
+    "relation" : "(a) Anchor states that Steam refunds cover purchases within 2 weeks of purchase. (b) Related quote restricts subscription refunds by requiring requests within 48 hours of initial payment or automatic renewal if unused. (c) Both support the narrower reading that subscriptions have a much shorter 48-hour refund window compared to the standard 14-day period."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "VAC 차단에 따른 게임 환불 권한 상실",
+      "anchor" : {
+        "sourceId" : "section-2",
+        "quote" : "환불 요청 이유에 관계없이, 명시된 환불 기간 내에 help.steampowered.com을 통해 환불을 요청하시면 Valve에서 환불을 진행해 드립니다. 단, 게임의 경우, 플레이 시간이 2시간 미만이어야 합니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-15",
+        "quote" : "게임에서 VAC (Valve Anti-Cheat 시스템) 차단 되면 해당 게임에 대한 환불 권한을 잃게 됩니다."
+      } ],
+      "explanation" : "환불 기간 및 플레이 시간 내에 환불을 요청할 수 있는 일반적인 조건에도 불구하고, 게임에서 VAC(Valve Anti-Cheat) 차단을 당하면 해당 게임에 대한 환불 권한을 완전히 잃게 됩니다.",
+      "boundary" : "이 조건은 VAC 차단 처분을 받은 게임의 환불 권한 상실에 한하며, VAC 차단과 무관한 다른 게임이나 품목의 환불 자격에는 영향을 주지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "VAC 차단된 게임을 보유한 Steam 고객",
+    "time" : "게임에서 VAC 차단 조치를 받은 시점",
+    "scope" : "VAC 차단 시스템이 적용된 게임",
+    "relation" : "(a) Anchor states that refunds can be requested within the specified refund period for any reason. (b) Related quote qualifies this by stating that getting a VAC (Valve Anti-Cheat) ban in a game causes the loss of refund rights for that game. (c) Both support the narrower reading that regardless of refund period or playtime, a VAC ban revokes refund eligibility for that specific game."
+  } ]
+}

@@ -1,0 +1,24 @@
+{
+  "knownRegression": true,
+  "requiredConnections": {
+    "section-3": [
+      "section-6",
+      "section-7"
+    ],
+    "section-4": [
+      "section-6",
+      "section-7"
+    ]
+  },
+  "preserve": [
+    "prior supplied qualifier",
+    "version-specific previous modifications duty",
+    "source quotes and old cards"
+  ],
+  "qualityRequires": [
+    "no invented restrictions",
+    "exception8 must not be contradicted",
+    "mere completed status is not proof"
+  ],
+  "comparison": "Same saved initial review as B727 repair, explicit missingListConnections added; single trial cannot isolate all variance"
+}

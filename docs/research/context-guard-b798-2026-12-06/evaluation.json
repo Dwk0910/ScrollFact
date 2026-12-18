@@ -1,0 +1,92 @@
+{
+  "classification": "development_regression_not_heldout",
+  "httpCalls": 1,
+  "elapsedMs": 17638,
+  "usage": {
+    "promptTokenCount": 34908,
+    "candidatesTokenCount": 7041,
+    "totalTokenCount": 41949,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 34908
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "thinkingTokensReported": false,
+  "requiredLessons": "complete",
+  "finishReason": "STOP",
+  "onlyRequestChange": "thinkingLevel HIGH to MEDIUM",
+  "decisions": 40,
+  "invalidReferences": [
+    {
+      "reason": "reference_a",
+      "id": "p97"
+    },
+    {
+      "reason": "reference_b",
+      "id": "p72"
+    },
+    {
+      "reason": "reference_b",
+      "id": "p71"
+    },
+    {
+      "reason": "reference_a",
+      "id": "p84"
+    }
+  ],
+  "meaningErrors": [
+    {
+      "id": "p71",
+      "issue": "required section-5 to section-6 exception missed; endpoints interpreted in reverse"
+    },
+    {
+      "id": "p252",
+      "issue": "section-18 UI step and section-16 SCIM precondition dismissed despite correct local paraphrases"
+    },
+    {
+      "id": "p280",
+      "issue": "section-20 and section-16 explained as unrelated section-7 and removal UI"
+    }
+  ],
+  "fairOrdering": {
+    "pairs": 322,
+    "first40QualifierCounts": {
+      "section-1": 3,
+      "section-2": 3,
+      "section-4": 3,
+      "section-5": 3,
+      "section-6": 3,
+      "section-7": 3,
+      "section-8": 3,
+      "section-9": 3,
+      "section-10": 3,
+      "section-11": 3,
+      "section-13": 3,
+      "section-14": 3,
+      "section-15": 2,
+      "section-16": 2
+    },
+    "expectedRanks": [
+      {
+        "a": "section-5",
+        "b": "section-6",
+        "rank": 5
+      },
+      {
+        "a": "section-21",
+        "b": "section-16",
+        "rank": 140
+      },
+      {
+        "a": "section-21",
+        "b": "section-2",
+        "rank": 72
+      }
+    ],
+    "liveModelTest": false
+  },
+  "productionEnabled": false
+}

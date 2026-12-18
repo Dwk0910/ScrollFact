@@ -1,0 +1,418 @@
+{
+  "classification": "독립 오프라인 코드·원응답 감사; 추가 API0/Gradle0/운영수정0",
+  "scope": "B829 개발 회귀 결과, 미사용 평가 아님",
+  "artifactSha256": {
+    "case.json": "ea6418b432684fc9aced0b806ecd331bac666f8c8f267417edcc858962a26217",
+    "expected-before-call.json": "b7027247e65a60828144a639d481c093a9db96ef50be59eb42f1a1720def930d",
+    "wordpress-graph-reviewed-response.json": "40d11523fe0f5b6b3b1e29df0ebcc5b297db16ada294493bd240dea8a6039328",
+    "wordpress-graph-reviewed-context-report.json": "afb99b86280bbb6a04380c363e126acfb67bf4cc2d4bfc0e61f57f137462c2e2",
+    "wordpress-graph-reviewed-request.json": "4b7a494b61d83bbe41d6c7d547fb33b0395f25ec897988a1833801bdf924ce22"
+  },
+  "actualResult": {
+    "cards": 0,
+    "rejected": 6,
+    "status": "partial",
+    "coverage": {
+      "method": "model_review",
+      "reviewedSourceIds": [
+        "$title",
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7",
+        "section-8",
+        "section-9",
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16",
+        "section-17",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-24",
+        "section-25",
+        "section-26",
+        "section-27",
+        "section-28",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-35",
+        "section-36",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-41",
+        "section-42",
+        "section-43",
+        "section-44",
+        "section-45",
+        "section-46",
+        "section-48",
+        "section-49",
+        "section-50",
+        "section-51",
+        "section-52",
+        "section-53",
+        "section-56",
+        "section-57",
+        "section-58"
+      ],
+      "unreviewedSourceIds": [
+        "section-18",
+        "section-23",
+        "section-31",
+        "section-33",
+        "section-34",
+        "section-40",
+        "section-47",
+        "section-54",
+        "section-55",
+        "section-59"
+      ]
+    },
+    "graphProposalCoverage": {
+      "expected": 38,
+      "acceptedReceipts": 14,
+      "declinedReceipts": 0,
+      "unreviewed": 24,
+      "semanticAccuracyVerified": false
+    }
+  },
+  "directCause": "6개 모두 anchor와 동일한 인용이 related에 포함되어 ContextGuard.read에서 거부. 인용 참조 복원 실패가 원인이 아니다. 10개 미검토 표시는 needs_link에 대응하는 카드가 없는 후속 결과다.",
+  "cardAudits": [
+    {
+      "decisionIndex": 0,
+      "heading": "이미지 전송을 위한 공개 가시성 설정 조건",
+      "anchorSourceId": "section-18",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [
+        "section-33"
+      ],
+      "wouldRemainEmptyAfterSelfRemoval": false,
+      "card": {
+        "anchor": {
+          "sourceId": "section-18",
+          "quote": "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete."
+        },
+        "related": [
+          {
+            "sourceId": "section-18",
+            "quote": "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete."
+          },
+          {
+            "sourceId": "section-33",
+            "quote": "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match."
+          }
+        ],
+        "explanation": "다른 사이트로 이미지와 콘텐츠를 원활하게 전송하려면 내보내기 전에 사이트 가시성을 공개(Public)로 설정해야 해요. 전송이 완료된 뒤에는 다시 비공개로 바꿀 수 있어요."
+      }
+    },
+    {
+      "decisionIndex": 1,
+      "heading": "내보내기 파일의 디자인 요소 미포함 및 마이그레이션 플러그인 안내",
+      "anchorSourceId": "section-23",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [
+        "section-47"
+      ],
+      "wouldRemainEmptyAfterSelfRemoval": false,
+      "card": {
+        "anchor": {
+          "sourceId": "section-23",
+          "quote": "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins. To export your entire site, including design elements, use a migration plugin."
+        },
+        "related": [
+          {
+            "sourceId": "section-23",
+            "quote": "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins. To export your entire site, including design elements, use a migration plugin."
+          },
+          {
+            "sourceId": "section-47",
+            "quote": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. "
+          }
+        ],
+        "explanation": "기본 내보내기 파일에는 게시물, 페이지, 댓글 등은 포함되지만 테마 디자인, 커스텀, 플러그인은 포함되지 않아요. 디자인 요소까지 포함해 전체 사이트를 내보내려면 별도의 마이그레이션 플러그인을 사용해야 해요."
+      }
+    },
+    {
+      "decisionIndex": 2,
+      "heading": "대용량 내보내기 시 .zip 파일 수신 및 개별 가져오기",
+      "anchorSourceId": "section-31",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [],
+      "wouldRemainEmptyAfterSelfRemoval": true,
+      "card": {
+        "anchor": {
+          "sourceId": "section-31",
+          "quote": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually."
+        },
+        "related": [
+          {
+            "sourceId": "section-31",
+            "quote": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually."
+          }
+        ],
+        "explanation": "페이지나 포스트가 1000개를 넘는 대용량 내보내기의 경우, 여러 XML 파일이 담긴 단일 .zip 파일을 이메일로 받게 돼요. 다른 사이트에 가져올 때는 이 XML 파일들을 각각 개별적으로 가져와야 해요."
+      }
+    },
+    {
+      "decisionIndex": 3,
+      "heading": "미디어 파일 참조 방식과 원본 사이트 공개 유지 필요성",
+      "anchorSourceId": "section-34",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [
+        "section-33"
+      ],
+      "wouldRemainEmptyAfterSelfRemoval": false,
+      "card": {
+        "anchor": {
+          "sourceId": "section-34",
+          "quote": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import."
+        },
+        "related": [
+          {
+            "sourceId": "section-34",
+            "quote": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import."
+          },
+          {
+            "sourceId": "section-33",
+            "quote": "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match."
+          }
+        ],
+        "explanation": "내보내기 파일에는 실제 사진이나 동영상 파일이 들어있지 않고 새 사이트가 파일을 찾아 복사할 수 있는 지시 사항만 포함돼요. 새 사이트가 이 지시를 따라 이미지를 복사해야 하므로 원본 사이트를 공개 상태로 유지해야 해요."
+      }
+    },
+    {
+      "decisionIndex": 4,
+      "heading": "내보내기 백업의 한계와 상위 플랜의 전체 백업 솔루션",
+      "anchorSourceId": "section-47",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [],
+      "wouldRemainEmptyAfterSelfRemoval": true,
+      "card": {
+        "anchor": {
+          "sourceId": "section-47",
+          "quote": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+        },
+        "related": [
+          {
+            "sourceId": "section-47",
+            "quote": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+          }
+        ],
+        "explanation": "내보내기 파일은 written content와 이미지 참조만 포함하므로 테마나 플러그인 백업에는 한계가 있어요. 완전한 백업 솔루션이 필요한 경우 Business 또는 Commerce 플랜 사이트는 언제든지 전체 백업을 다운로드하거나 복원할 수 있어요."
+      }
+    },
+    {
+      "decisionIndex": 5,
+      "heading": "콘텐츠 과다로 인한 내보내기 실패 원인 및 해결 방법",
+      "anchorSourceId": "section-55",
+      "referenceRestoration": "valid_by_recorded_quoteParts",
+      "allReviewDimensionsPresent": true,
+      "exactSelfRelatedIndices": [
+        0
+      ],
+      "actualRejectRule": "ContextGuard.read: item.equals(anchor)",
+      "rejectLocationAtAudit": "ContextGuard.java:293",
+      "distinctRelatedAfterExactSelfRemoval": [
+        "section-56",
+        "section-59"
+      ],
+      "wouldRemainEmptyAfterSelfRemoval": false,
+      "card": {
+        "anchor": {
+          "sourceId": "section-55",
+          "quote": "If your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:"
+        },
+        "related": [
+          {
+            "sourceId": "section-55",
+            "quote": "If your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:"
+          },
+          {
+            "sourceId": "section-56",
+            "quote": "Deactivate any plugins on your site (which are not included in the export file anyway.)"
+          },
+          {
+            "sourceId": "section-59",
+            "quote": "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once."
+          }
+        ],
+        "explanation": "내보내기가 실패하는 주된 원인은 한 번에 처리하기에는 사이트 콘텐츠가 너무 많기 때문이에요. 이를 해결하려면 플러그인을 비활성화하고, 스팸 댓글을 지우고, 불필요한 페이지를 삭제하거나, 날짜·작성자·카테고리별로 나누어 분할 내보내기를 해야 해요."
+      }
+    }
+  ],
+  "requiredFinalGroups": [
+    {
+      "id": "all-content-scope",
+      "finalCardPresent": false,
+      "rawTargetAddressesPresent": [
+        {
+          "candidateId": "section-23:condition-1",
+          "claimSourceId": "section-27"
+        },
+        {
+          "candidateId": "section-23:condition-2",
+          "claimSourceId": "section-27"
+        },
+        {
+          "candidateId": "section-34:condition-1",
+          "claimSourceId": "section-27"
+        }
+      ],
+      "rawTargetAddressPresenceIsNotSemanticSuccess": true,
+      "reason": "최종 cards는 0이다. 원응답 카드의 anchor도 사전 기준의 claim 쪽에 놓이지 않았다."
+    },
+    {
+      "id": "large-export-delivery",
+      "finalCardPresent": false,
+      "rawTargetAddressesPresent": [
+        {
+          "candidateId": "section-31:condition-1",
+          "claimSourceId": "section-29"
+        }
+      ],
+      "rawTargetAddressPresenceIsNotSemanticSuccess": true,
+      "reason": "최종 cards는 0이다. 원응답 카드의 anchor도 사전 기준의 claim 쪽에 놓이지 않았다."
+    },
+    {
+      "id": "image-transfer-access",
+      "finalCardPresent": false,
+      "rawTargetAddressesPresent": [
+        {
+          "candidateId": "section-33:condition-1",
+          "claimSourceId": "section-37"
+        },
+        {
+          "candidateId": "section-33:condition-2",
+          "claimSourceId": "section-37"
+        },
+        {
+          "candidateId": "section-34:condition-2",
+          "claimSourceId": "section-37"
+        }
+      ],
+      "rawTargetAddressPresenceIsNotSemanticSuccess": true,
+      "reason": "최종 cards는 0이다. 원응답 카드의 anchor도 사전 기준의 claim 쪽에 놓이지 않았다."
+    },
+    {
+      "id": "agent-export-setting",
+      "finalCardPresent": false,
+      "rawTargetAddressesPresent": [
+        {
+          "candidateId": "section-54:condition-1",
+          "claimSourceId": "section-50"
+        }
+      ],
+      "rawTargetAddressPresenceIsNotSemanticSuccess": true,
+      "reason": "최종 cards는 0이다. 원응답 카드의 anchor도 사전 기준의 claim 쪽에 놓이지 않았다."
+    }
+  ],
+  "finalRequiredPassCount": 0,
+  "finalRequiredTotal": 4,
+  "rawAddressGroupPresenceCount": 4,
+  "semanticIssues": [
+    {
+      "where": "decision-2 + section-31:condition-1 target",
+      "severity": "scope_strengthening",
+      "original": "approximately more than 1000 pages or posts",
+      "observed": "1000개를 넘는/초과하는, scope 1000개 이상",
+      "finding": "대략적 큰 규모 예시를 확정적인 수치 기준으로 강화하고 >와 >=도 혼용했다."
+    },
+    {
+      "where": "section-47:condition-2 -> section-48",
+      "severity": "wrong_applicability",
+      "finding": "유료 전체백업 대안의 플랜 범위를 XML 수동 콘텐츠 백업 단계에 narrows_general로 연결했다. 결정4의 문장 자체는 전체백업 대안임을 유지하므로 실제 게시 문장이 유료 가입을 강요했다고 과장하지 않는다."
+    },
+    {
+      "where": "section-59:condition-1 -> section-27",
+      "severity": "failure_context_expansion",
+      "finding": "오류 해결 목록의 분할 내보내기를 일반 모든 콘텐츠 선택 단계의 제한으로 연결했다. time에는 오류 발생 시 또는 대용량이라고 범위를 넓혔다. 결정5는 오류 맥락을 유지하지만 해당 일반 단계의 카드로 생성되지는 않았다."
+    },
+    {
+      "where": "section-40:condition-1 -> section-38",
+      "severity": "purpose_scope_risk",
+      "finding": "관계 설명에는 Jetpack 기능 유지 목적이 남아 있다. scope는 자체 호스팅 이전 전체, time은 이전 직전 또는 직후여서 원문 first를 보존하지 않는다. 모든 가져오기에 Jetpack 필수라는 최종 문장이 공개된 것은 아니다."
+    },
+    {
+      "where": "decisions-0-and-3",
+      "severity": "redundant_intervention",
+      "finding": "공개 유지와 전송 후 비공개 복귀/이미지 복사 목적을 이미 설명한 문단을 anchor로 다시 설명한다. 일반 가져오기 주장에 누락된 조건을 연결한 성공으로 세지 않는다."
+    },
+    {
+      "where": "decision-5",
+      "severity": "citation_and_wording_fidelity",
+      "finding": "설명은 스팸 댓글·불필요한 페이지 삭제를 포함하지만 related는55/56/59여서 실제 목록57/58이 없다. 원문 pending comments와 posts를 설명에서 생략하고 pages/posts you do not want to export를 불필요한 페이지로 바꾼다. 심각한 원문 역전과는 구분한다."
+    }
+  ],
+  "normalizationReview": {
+    "recommendation": "정확한 self-related 중복만 원문 검증 후 제외하는 좁은 정리는 검토 가능",
+    "conditions": [
+      "quote 검증을 먼저 수행",
+      "제외 후 관련 구절이 0개면 거부",
+      "동일 source의 다른 인용은 보존",
+      "나머지 중복/실제 인용량/주소 검증 유지",
+      "원응답과 정리 진단 보존",
+      "의미 승인이나 방향 교정은 하지 않음"
+    ],
+    "predictedStructurallyRetainedDecisionIndices": [
+      0,
+      1,
+      3,
+      5
+    ],
+    "actualProductionReplayExecuted": false,
+    "requiredFinalPassCountWouldStillBe": 0
+  },
+  "nextExperiment": {
+    "notNewIdea": "단계 분리/작은 쌍 묶음 자체는 B746·B799·B817·B824에서 이미 시행했다. 수동 소수 쌍 성공을 일반화하면 안 된다.",
+    "specificChangeToEvaluate": "발견된 제안ID를 최종 검토 결과의 기본 단위로 삼고, 대상·조건·설명을 독립된 세 목록에서 다시 맞추도록 하는 중복 계약을 줄인다. 정해진 source ID와 인용을 그대로 둔 채 각 제안에 채택/거절/불확실을 기록하고, 채택한 관계의 최종 안내만 작성하게 한다. 이는 기존 쌍 검토의 최종 카드 연동 개선이며 새로 검증된 해법이 아니다.",
+    "preserve": [
+      "전체 원문",
+      "전체 101개 실패 예시",
+      "아직 살피지 않은 제안과 원문 구간",
+      "조건의 대상·시점·범위와 부분완료 상태",
+      "새 제안 발견 가능 경로와 불확실 상태"
+    ],
+    "counterfactualControl": "크기만 바꾸거나 전체 지침을 축소하지 않고, 최종 출력의 중복 관계 재작성만 줄인 대비가 필요하다. 채택된 pair ID를 출력했다고 의미 정확성을 보증하지 않는다."
+  }
+}

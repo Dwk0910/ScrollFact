@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "scope": "production React components in Chrome; controlled snapshots; no model or live analysis call",
+  "checks": [
+    "body shown before cards",
+    "checked cards append",
+    "expanded source details preserved",
+    "no unavailable source jump buttons",
+    "Markdown rendered",
+    "360px no horizontal overflow",
+    "cancel action",
+    "title and first paragraph do not trap navigation",
+    "same-paragraph counterpart remains readable",
+    "no browser exceptions"
+  ],
+  "screenshot": "progressive-context-420.png"
+}

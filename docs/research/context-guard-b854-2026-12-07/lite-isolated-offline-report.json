@@ -1,0 +1,719 @@
+{
+  "inspections" : [ {
+    "items" : [ ],
+    "reason" : "Air-Source Heat Pumps 제목",
+    "sourceId" : "$title",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "$title:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "파트너 안내",
+    "sourceId" : "section-1",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-1:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes.",
+      "reason" : "비용 절감을 위해 덕트 시스템이 있는 집에 ASHP를 설치하는 조건과 방법을 설명한다."
+    }, {
+      "kind" : "exception",
+      "quote" : "(For homes without ductwork, see www.energystar.gov/minisplit.)",
+      "reason" : "덕트가 없는 집에 대한 예외적인 안내 경로를 제시한다."
+    } ],
+    "reason" : "냉난방 비용과 덕트 시스템 유무에 따른 설치 조건을 설명한다.",
+    "sourceId" : "section-2",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-2:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-2:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-2:s3",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ 1 ],
+      "statementId" : "section-2:s4",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "ENERGY STAR 인증 ASHP의 효율과 작동 원리 설명",
+    "sourceId" : "section-3",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-3:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-3:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-3:s3",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "제품 찾기 안내",
+    "sourceId" : "section-4",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-4:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "모델 탐색 안내",
+    "sourceId" : "section-5",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-5:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "환급 안내",
+    "sourceId" : "section-6",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-6:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "최고 효율 제품 안내",
+    "sourceId" : "section-7",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-7:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "최고 효율 제품 보기",
+    "sourceId" : "section-8",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-8:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "홈 업그레이드 시작",
+    "sourceId" : "section-9",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-9:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "지금 업그레이드",
+    "sourceId" : "section-10",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-10:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "히트 펌프 작동 원리 설명",
+    "sourceId" : "section-11",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-11:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-11:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-11:s3",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "덕트형 및 미니 스플릿 시스템 구분 제목",
+    "sourceId" : "section-12",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-12:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-12:s2",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+      "reason" : "대부분의 지역에서 중앙 에어컨이나 용광로 교체가 필요할 때 대체품으로 설치할 수 있는 조건을 제시한다."
+    } ],
+    "reason" : "중앙 ASHP 시스템 설치 조건과 대체 설치 가능 범위를 규정한다.",
+    "sourceId" : "section-13",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-13:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-13:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-13:s3",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "exception",
+      "quote" : "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house.",
+      "reason" : "기존 덕트가 없거나 증축/보수 공사로 덕트 설치가 어려운 경우 집의 일부만 냉난방하는 히트 펌프를 설치할 수 있는 예외적 조건을 설명한다."
+    }, {
+      "kind" : "definition",
+      "quote" : "Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit.",
+      "reason" : "미니 스플릿 히트 펌프(덕트리스 히트 펌프)의 정의와 설치 방식을 정의한다."
+    } ],
+    "reason" : "덕트가 없는 주택에서 미니 스플릿 히트 펌프를 설치하는 조건과 정의를 설명한다.",
+    "sourceId" : "section-14",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-14:s1",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ 1 ],
+      "statementId" : "section-14:s2",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-14:s3",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "limit",
+      "quote" : "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+      "reason" : "공간에 비해 너무 크거나 작은 시스템은 주거 편의 요구를 충족하기 어렵다는 한계를 제시한다."
+    }, {
+      "kind" : "condition",
+      "quote" : "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+      "reason" : "계약자가 Manual J 도구를 사용하여 적절한 시스템 크기를 검증해야 하는 조건을 규정한다."
+    } ],
+    "reason" : "올바른 장비 크기 선정의 중요성과 계약자의 Manual J 검증 조건을 설명한다.",
+    "sourceId" : "section-15",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-15:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-15:s2",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-15:s3",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 1 ],
+      "statementId" : "section-15:s4",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+      "reason" : "비교적 새 가스/기름 보일러에 노후된 중앙 에어컨이 있거나 새로 추가하려는 경우 듀얼 퓨얼 시스템을 고려할 수 있는 조건을 제시한다."
+    } ],
+    "reason" : "듀얼 퓨얼 시스템 도입을 고려할 수 있는 기존 장비 상태 조건을 설명한다.",
+    "sourceId" : "section-16",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-16:s1",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-16:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-16:s3",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home.",
+      "reason" : "겨울철 기온이 정기적으로 영하로 떨어지는 기후에 거주하는 경우 계약자와 상담하여 적합한 유닛을 선택해야 하는 조건을 제시한다."
+    } ],
+    "reason" : "추운 기후 지역에서의 계약자 상담 및 유닛 선택 조건을 설명한다.",
+    "sourceId" : "section-17",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-17:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-17:s2",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-17:s3",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-17:s4",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "limit",
+      "quote" : "The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F.",
+      "reason" : "ENERGY STAR 인증을 위해 화씨 5도까지 저온 성능을 테스트해야 하는 요구사항을 규정한다."
+    }, {
+      "kind" : "condition",
+      "quote" : "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+      "reason" : "화씨 5도 미만의 온도에서도 작동하지만, 더 낮은 온도에서 효율적으로 난방하려면 보조 에너지원과 결합해야 한다는 조건을 설명한다."
+    } ],
+    "reason" : "저온 기후 인증 시험 기준과 화씨 5도 이하에서의 보조 에너지원 결합 조건을 설명한다.",
+    "sourceId" : "section-18",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-18:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-18:s2",
+      "status" : "found"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-18:s3",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 1 ],
+      "statementId" : "section-18:s4",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "유틸리티 인센티브 안내",
+    "sourceId" : "section-19",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-19:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-19:s2",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "구매 가이드 및 계약자 고용 안내",
+    "sourceId" : "section-20",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-20:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-20:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-20:s3",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-20:s4",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-20:s5",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "인증 장비 찾기 가이드",
+    "sourceId" : "section-21",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-21:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-21:s2",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-21:s3",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "limit",
+      "quote" : "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+      "reason" : "공기열원 히트펌프가 ENERGY STAR 라벨을 최초로 획득한 시점을 한정한다."
+    } ],
+    "reason" : "최초 인증 시점의 역사적 정보를 제공한다.",
+    "sourceId" : "section-22",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-22:s1",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "limit",
+      "quote" : "Current Requirements effective date: January 1, 2023",
+      "reason" : "현재 요구사항의 발효일을 한정한다."
+    } ],
+    "reason" : "현재 요건의 효력 발생일을 규정한다.",
+    "sourceId" : "section-23",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-23:s1",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "핵심 제품 기준 안내",
+    "sourceId" : "section-24",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-24:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "라벨 획득 방법 학습 안내",
+    "sourceId" : "section-25",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-25:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "If you have both, you should use your heat pump year-round.",
+      "reason" : "보일러와 히트 펌프 둘 다 가지고 있는 경우 연중 내내 히트 펌프를 사용해야 한다는 조건을 제시한다."
+    } ],
+    "reason" : "히트 펌프와 보일러를 모두 보유한 경우의 연중 사용 조건을 설명한다.",
+    "sourceId" : "section-26",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-26:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-26:s2",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "일정한 온도 유지 팁 안내",
+    "sourceId" : "section-27",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-27:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ ],
+      "statementId" : "section-27:s2",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+      "reason" : "계절에 맞지 않게 더운 날이나 추운 날 시스템이 모드를 전환하는 것을 방지하기 위해 '난방' 또는 '냉방'으로 설정해야 하는 조건을 제시한다."
+    } ],
+    "reason" : "자동 모드 회피를 위한 고정 설정 조건을 설명한다.",
+    "sourceId" : "section-28",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-28:s1",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "팬 속도 최적화 팁 안내",
+    "sourceId" : "section-29",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-29:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+      "reason" : "필터가 육안으로 더럽거나 필터 표시등이 켜졌을 때 청소해야 하는 조건을 규정한다."
+    } ],
+    "reason" : "히트 펌프 필터 청소 조건을 설명한다.",
+    "sourceId" : "section-30",
+    "status" : "found",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-30:s1",
+      "status" : "none"
+    }, {
+      "itemIndexes" : [ 0 ],
+      "statementId" : "section-30:s2",
+      "status" : "found"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "전문가 조언 리소스 안내",
+    "sourceId" : "section-31",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-31:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "더 알아보기",
+    "sourceId" : "section-32",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-32:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "추가 리소스 제목",
+    "sourceId" : "section-33",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-33:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "히트 펌프 작동 원리 이해 리소스",
+    "sourceId" : "section-34",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-34:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "전문가에게 묻기 리소스",
+    "sourceId" : "section-35",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-35:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "팩트시트 리소스",
+    "sourceId" : "section-36",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-36:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "세액 공제 리소스",
+    "sourceId" : "section-37",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-37:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "절감 계산기 리소스",
+    "sourceId" : "section-38",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-38:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "디자인 스페이스 유튜브 리소스",
+    "sourceId" : "section-39",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-39:s1",
+      "status" : "none"
+    } ]
+  }, {
+    "items" : [ ],
+    "reason" : "연방 세금 절감 및 리베이트 리소스",
+    "sourceId" : "section-40",
+    "status" : "none",
+    "statementReviews" : [ {
+      "itemIndexes" : [ ],
+      "statementId" : "section-40:s1",
+      "status" : "none"
+    } ]
+  } ],
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "To cut these costs, an air source heat pump (ASHP) can be installed and connected to the conventional forced-air ductwork system that is typical of most American homes.",
+    "kind" : "condition",
+    "reason" : "비용 절감을 위해 덕트 시스템이 있는 집에 ASHP를 설치하는 조건과 방법을 설명한다."
+  }, {
+    "id" : "section-2:condition-2",
+    "sourceId" : "section-2",
+    "quote" : "(For homes without ductwork, see www.energystar.gov/minisplit.)",
+    "kind" : "exception",
+    "reason" : "덕트가 없는 집에 대한 예외적인 안내 경로를 제시한다."
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+    "kind" : "condition",
+    "reason" : "대부분의 지역에서 중앙 에어컨이나 용광로 교체가 필요할 때 대체품으로 설치할 수 있는 조건을 제시한다."
+  }, {
+    "id" : "section-14:condition-1",
+    "sourceId" : "section-14",
+    "quote" : "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house.",
+    "kind" : "exception",
+    "reason" : "기존 덕트가 없거나 증축/보수 공사로 덕트 설치가 어려운 경우 집의 일부만 냉난방하는 히트 펌프를 설치할 수 있는 예외적 조건을 설명한다."
+  }, {
+    "id" : "section-14:condition-2",
+    "sourceId" : "section-14",
+    "quote" : "Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit.",
+    "kind" : "definition",
+    "reason" : "미니 스플릿 히트 펌프(덕트리스 히트 펌프)의 정의와 설치 방식을 정의한다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+    "kind" : "limit",
+    "reason" : "공간에 비해 너무 크거나 작은 시스템은 주거 편의 요구를 충족하기 어렵다는 한계를 제시한다."
+  }, {
+    "id" : "section-15:condition-2",
+    "sourceId" : "section-15",
+    "quote" : "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+    "kind" : "condition",
+    "reason" : "계약자가 Manual J 도구를 사용하여 적절한 시스템 크기를 검증해야 하는 조건을 규정한다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+    "kind" : "condition",
+    "reason" : "비교적 새 가스/기름 보일러에 노후된 중앙 에어컨이 있거나 새로 추가하려는 경우 듀얼 퓨얼 시스템을 고려할 수 있는 조건을 제시한다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home.",
+    "kind" : "condition",
+    "reason" : "겨울철 기온이 정기적으로 영하로 떨어지는 기후에 거주하는 경우 계약자와 상담하여 적합한 유닛을 선택해야 하는 조건을 제시한다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "The ENERGY STAR certification requires third-party verified performance for low temperatures, testing ASHPs down to 5°F.",
+    "kind" : "limit",
+    "reason" : "ENERGY STAR 인증을 위해 화씨 5도까지 저온 성능을 테스트해야 하는 요구사항을 규정한다."
+  }, {
+    "id" : "section-18:condition-2",
+    "sourceId" : "section-18",
+    "quote" : "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower.",
+    "kind" : "condition",
+    "reason" : "화씨 5도 미만의 온도에서도 작동하지만, 더 낮은 온도에서 효율적으로 난방하려면 보조 에너지원과 결합해야 한다는 조건을 설명한다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+    "kind" : "limit",
+    "reason" : "공기열원 히트펌프가 ENERGY STAR 라벨을 최초로 획득한 시점을 한정한다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Current Requirements effective date: January 1, 2023",
+    "kind" : "limit",
+    "reason" : "현재 요구사항의 발효일을 한정한다."
+  }, {
+    "id" : "section-26:condition-1",
+    "sourceId" : "section-26",
+    "quote" : "If you have both, you should use your heat pump year-round.",
+    "kind" : "condition",
+    "reason" : "보일러와 히트 펌프 둘 다 가지고 있는 경우 연중 내내 히트 펌프를 사용해야 한다는 조건을 제시한다."
+  }, {
+    "id" : "section-28:condition-1",
+    "sourceId" : "section-28",
+    "quote" : "Make sure your heat pump is set to “heat” or “cool” to avoid the system switching modes during unseasonably warm or cold days.",
+    "kind" : "condition",
+    "reason" : "계절에 맞지 않게 더운 날이나 추운 날 시스템이 모드를 전환하는 것을 방지하기 위해 '난방' 또는 '냉방'으로 설정해야 하는 조건을 제시한다."
+  }, {
+    "id" : "section-30:condition-1",
+    "sourceId" : "section-30",
+    "quote" : "Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+    "kind" : "condition",
+    "reason" : "필터가 육안으로 더럽거나 필터 표시등이 켜졌을 때 청소해야 하는 조건을 규정한다."
+  } ],
+  "status" : "inventory_not_linked_not_quality_proof",
+  "unlinkedCandidateIds" : [ "section-2:condition-1", "section-2:condition-2", "section-13:condition-1", "section-14:condition-1", "section-14:condition-2", "section-15:condition-1", "section-15:condition-2", "section-16:condition-1", "section-17:condition-1", "section-18:condition-1", "section-18:condition-2", "section-22:condition-1", "section-23:condition-1", "section-26:condition-1", "section-28:condition-1", "section-30:condition-1" ],
+  "unreviewedSourceIds" : [ ],
+  "statementInventory" : {
+    "status" : "receipts_complete",
+    "receiptScope" : "validated_source_rows_only",
+    "semanticValidated" : false,
+    "expectedStatementCount" : 74,
+    "receivedStatementCount" : 74,
+    "completedStatementCount" : 74,
+    "unreviewedStatementIds" : [ ],
+    "issues" : [ ]
+  }
+}

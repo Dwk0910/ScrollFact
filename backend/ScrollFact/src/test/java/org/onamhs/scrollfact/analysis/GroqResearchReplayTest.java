@@ -8,6 +8,22 @@ import static org.assertj.core.api.Assertions.*;
 
 class GroqResearchReplayTest {
     final ObjectMapper mapper=new ObjectMapper();
+    @Test void contextReplayPreservesProductionInputSchemaAndCoverageChecks()throws Exception {
+        var input=mapper.readTree("{\"document\":{\"url\":\"https://example.org\",\"title\":\"제목\"}}");
+        var passages=List.of(new AnalysisModels.Passage("p1","#private","원문"));
+        var reviewer=new ContextGuardReviewer("unused","gemini-placeholder",java.net.URI.create("https://example.invalid"),mapper,null,(s,n)->{});
+        var captured=mapper.readTree(reviewer.request(ReferenceReaderResearch.input(input,passages,mapper),ContextGuard.unavailable()));
+        GroqResearchReplay.validateCaptured("context-review-replay",input,captured,passages,mapper);
+        var wire=GroqResearchContract.request(captured,"openai/gpt-oss-120b","high",mapper);
+        assertThat(wire.at("/messages/1/content").asText()).doesNotContain("#private");
+        assertThat(wire.at("/response_format/json_schema/schema")).isEqualTo(captured.at("/generationConfig/responseJsonSchema"));
+        var output=mapper.readTree("{\"inspections\":[{\"sourceId\":\"$title\",\"status\":\"reviewed\",\"finding\":\"no_claim\",\"relatedSourceIds\":[],\"reason\":\"제목 확인\"}],\"decisions\":[]}");
+        var result=GroqResearchReplay.validateOutput("context-review-replay",output,input,passages,mapper);
+        assertThat(result.path("status").asText()).isEqualTo("partial");
+        assertThat(result.at("/coverage/unreviewedSourceIds/0").asText()).isEqualTo("p1");
+        ((ObjectNode)captured.at("/systemInstruction/parts/0")).put("text","changed prompt");
+        assertThatThrownBy(()->GroqResearchReplay.validateCaptured("context-review-replay",input,captured,passages,mapper)).isInstanceOf(IllegalArgumentException.class);
+    }
     @Test void multiPositionReplayUsesExistingContractAndRejectsInventedReferences() throws Exception {
         var input=mapper.readTree("{\"document\":{\"url\":\"https://example.org\",\"title\":\"기록\"}}");
         var passages=List.of(new AnalysisModels.Passage("comment-1","#c","보관은 허용해요. 공개는 동의가 필요해요."));

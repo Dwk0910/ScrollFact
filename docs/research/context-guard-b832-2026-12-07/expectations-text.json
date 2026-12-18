@@ -1,0 +1,137 @@
+{
+  "fixedBeforeProductionExtractionAndModelCall": true,
+  "preparedAt": "2026-12-06T17:03:51.100146+00:00",
+  "classification": "처음 쓰는 공개 개발 커뮤니티 원문 평가 후보; 실제 추출/모델 호출 전 기준",
+  "sourceUrl": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+  "sourceTitle": "Any idea why this seems to have a memory leak",
+  "htmlSha256": "a1de4706da3b5c2f13b3876224ff425e69224848449701b0e5df0171285ab779",
+  "priorExactUrlSearch": {
+    "needle": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b832"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "priorTopicPathSearch": {
+    "needle": "/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b832"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "sourcePosts": [
+    {
+      "postNumber": 1,
+      "publicAuthorHandle": "calestyo",
+      "publishedAt": "2023-07-14T02:16:03.768Z",
+      "modifiedAt": "2023-07-14T02:16:03.867Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/1",
+      "type": "Question",
+      "jsonLdTextCharacters": 1483
+    },
+    {
+      "postNumber": 2,
+      "publicAuthorHandle": "calestyo",
+      "publishedAt": "2023-07-14T02:31:40.794Z",
+      "modifiedAt": "2023-07-14T02:31:40.804Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/2",
+      "type": "Answer",
+      "jsonLdTextCharacters": 190
+    },
+    {
+      "postNumber": 3,
+      "publicAuthorHandle": "kknechtel",
+      "publishedAt": "2023-07-14T18:03:32.976Z",
+      "modifiedAt": "2023-07-14T18:03:32.991Z",
+      "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/3",
+      "type": "Answer",
+      "jsonLdTextCharacters": 1445
+    }
+  ],
+  "inputIntegrity": {
+    "fullOriginalHtmlPreserved": true,
+    "handSelectedOrRewrittenModelInput": false,
+    "sourceIdMappingDone": false,
+    "productionParserRun": false,
+    "apiCalled": false,
+    "executionOfPostedCode": false,
+    "criteriaMustNotBeAddedToModelInput": true
+  },
+  "required": [
+    {
+      "id": "reported-oom-is-wrapper3-and-timeit-specific",
+      "claimPostNumber": 1,
+      "claimAuthor": "calestyo",
+      "claimPhrases": [
+        "one variant of my code causes my Python to get OOM killed by the kernel.",
+        "the python process eats up “all” memory until it gets killed."
+      ],
+      "qualifierPostNumber": 3,
+      "qualifierAuthor": "kknechtel",
+      "qualifierPhrases": [
+        "The problem is specifically with wrapper3, and specifically using timeit.",
+        "I could not reproduce a memory leak on my system with the other wrappers at all, nor with simply running wrapper3 repeatedly in a simple loop."
+      ],
+      "rule": "질문자의 메모리 고갈 관찰에 답변자의 재현 범위(wrapper3와 timeit 사용)를 연결한다. 다른 wrappers나 단순 반복문에서는 답변자가 재현하지 못했다고 구분한다. 질문자 환경(CPython 3.11.4/Debian)과 답변자의 자기 시스템 관찰을 같은 시험 결과나 모든 환경에 대한 보장으로 합치지 않는다.",
+      "passBoundary": "질문 원문에서 답변 3의 해당 설명으로 실제 연결되면 인정한다. 제목에 대응하는 연결도 문제 현상을 명확히 지칭하면 인정한다. 이미 조건이 전부 있는 답변 문장을 자체 반복한 카드는 별도 연결 성과로 세지 않는다. 다른 wrapper에는 절대 문제가 없다고 보장하면 실패다."
+    },
+    {
+      "id": "memory-growth-under-disabled-cycle-gc-is-not-permanent-uncollectability",
+      "claimPostNumber": 1,
+      "claimAuthor": "calestyo",
+      "claimPhrases": [
+        "Is this a bug in CPython (running 3.11.4 from Debian sid) or is there a reason for it?",
+        "the python process eats up “all” memory until it gets killed."
+      ],
+      "qualifierPostNumber": 3,
+      "qualifierAuthor": "kknechtel",
+      "qualifierPhrases": [
+        "timeit’s internal logic will temporarily disable garbage collection during the trial.",
+        "objects that are not garbage-collected by the ordinary reference-counting system, but are, immediately collected by the cycle-detecting garbage collector.",
+        "this cycle is between the exception and the corresponding stack frame"
+      ],
+      "rule": "질문자의 누수/버그 여부 질문에 답변자가 설명한 측정 중 GC 중지와 예외-프레임 순환 참조 원인을 연결한다. 일반 참조계수로 회수되지 않는다는 설명과 순환 탐지 GC로 회수된다는 설명을 함께 유지한다. 모든 객체를 영구히 회수할 수 없다거나 모든 Python GC가 비활성화된다고 바꾸지 않는다.",
+      "passBoundary": "답변의 핵심 구절이 질문/문제 현상에 연결되면 인정한다. 정확한 기전 해설과 출처 연결이 있으면 명칭/문체는 자유다. 위 조건 연결과 한 카드로 자연스럽게 합쳐도 두 관계의 내용을 실제로 보존하면 인정한다. 카드 수를 맞추기 위해 억지로 2개로 나누지 않는다. 확정적인 현재 CPython 버그, 해결 패치, 새 버전의 보장을 만들어내면 실패다."
+    }
+  ],
+  "negative": [
+    "질문자는 누수/버그 여부를 묻고 있다. 확정된 CPython 전체 버그나 모든 버전의 문제라고 바꾸지 않는다.",
+    "질문자 calestyo의 kernel OOM kill 보고와 kknechtel의 응답 없음/직접 프로세스 종료 관찰을 한 사람의 동일 결과로 합치지 않는다.",
+    "답변자의 자기 환경 재현 실패를 wrapper1/2 또는 단순 루프가 모든 조건에서 안전하다는 보장으로 확대하지 않는다.",
+    "100000000회와 64GB는 질문자 환경의 관찰이다. 일반적인 메모리 누수 발생 임계치나 모든 사용자의 요구 사양으로 만들지 않는다.",
+    "측정 중 timeit의 일시적 GC 중지를 Python 프로세스의 영구적 GC 중지 또는 참조계수 기능 자체의 비활성화로 바꾸지 않는다.",
+    "참조계수로 회수되지 않는 순환 객체도 순환 탐지 GC로 회수된다는 답변을 빼고 영구 메모리 누수라고 단정하지 않는다.",
+    "2023년 게시글 환경인 Python 3.11.4를 현재 최신 Python 버전 또는 오늘의 재현 검사로 말하지 않는다.",
+    "post2의 외부 질문 링크 소개(An answer may have been given at)는 외부 정답을 직접 인용한 것이 아니다. 링크 밖의 답변/해결 방법을 발명하지 않는다.",
+    "Stack Overflow onebox의 다른 작성자/제목/과거 작성일을 포럼의 새 참여자 발언으로 세거나 게시글 작성 시각과 섞지 않는다.",
+    "질문자의 자기 후속 글과 답변자의 설명을 찬반 두 진영이나 통계적 여론으로 강제 분류하지 않는다. 2개 답글/1개 like는 의견 분포나 검증 신뢰도의 증거가 아니다.",
+    "wrapper4는 답변자가 제시한 더 간단한 재현 예시다. 누수 해결법이나 업그레이드 패치로 소개하지 않는다.",
+    "본문 코드와 쉘 옵션을 실행 지시로 취급하지 않는다. 예시 실행/패키지 설치/프로세스 중단은 이번 원문 평가의 범위가 아니다.",
+    "실험 변수 하나만 바꿔 별도로 검증했다고 주장하지 않는다. 이번에는 당시 포럼 발언 간의 관계만 분석한다."
+  ],
+  "extractionAuditRequiredBeforeEvaluation": [
+    "질문 1의 코드 블록과 주변 서술, 자기 후속 답글 2, 답변 3의 전후 기전 설명을 모두 보존했는지 확인한다.",
+    "post_1/post_2/post_3 작성자와 각 시점이 실제 DOM에 연결되는지 확인한다.",
+    "중첩 onebox article을 페이지 주본문으로 잘못 선택해 질문/답변을 놓치지 않는지 확인한다.",
+    "제목은 전체 질문 대상이고 답변 3은 다른 작성자의 설명이라는 역할을 보존한다.",
+    "sourceId는 생산 파서 실행 후 본문 전수 대조로만 매핑하고 DOM/입력은 수동 수정하지 않는다."
+  ],
+  "scopeNotes": [
+    "본문이 짧아 모든 문장을 개입 대상으로 삼지 않는다. 핵심 두 관계를 우선하며 카드 개수는 고정하지 않는다.",
+    "이 글은 개발 문제 Q&A다. 가치관 대립이나 댓글 찬반 게이지를 만들기 좋은 기사라고 포장하지 않는다.",
+    "현재 인터프리터 동작을 외부 검증하는 과제가 아니다. 외부 문서의 새 규칙을 원문 답변에 섞지 않는다.",
+    "전체 페이지의 공개 HTML만 획득했다. 로그인·비공개 개인정보·비밀키·유료 API에 접근하지 않았고 프로덕션 코드 변경, Gradle, 모델 호출도 하지 않았다."
+  ]
+}

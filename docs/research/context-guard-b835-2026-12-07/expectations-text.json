@@ -1,0 +1,99 @@
+{
+  "fixedBeforeProductionExtractionAndModelCall": true,
+  "preparedAt": "2026-12-06T17:21:32.991532+00:00",
+  "classification": "처음 쓰는 도메인의 단일 문서 도움말 평가 후보. 생산 파서/AI 호출 전 기준.",
+  "sourceUrl": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+  "sourceTitle": "Snapshot Docker",
+  "publisher": "Krita documentation project",
+  "authorScope": "단일 문서의 설명 주체. 다수 참여자의 대화가 아니며 이름이 확인된 개인 저자 한 명으로 주장하지 않음.",
+  "htmlSha256": "35d6b4fa3306f7d017c88ee3c1e5f3030ced757d4b7aff1355634eacb7b6e6eb",
+  "priorExactUrlSearch": {
+    "needle": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b835"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "priorDomainSearch": {
+    "needle": "docs.krita.org",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b835"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "inputIntegrity": {
+    "fullOriginalHtmlPreserved": true,
+    "handSelectedOrRewrittenModelInput": false,
+    "sourceIdMappingDone": false,
+    "productionParserRun": false,
+    "apiCalled": false,
+    "criteriaMustNotBeAddedToModelInput": true
+  },
+  "required": [
+    {
+      "id": "snapshot-return-does-not-preserve-undo-history",
+      "claimPhrases": [
+        "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards."
+      ],
+      "qualifierPhrases": [
+        "The undo stack will be discarded after switching.",
+        "If you would like to save the current state, make another snapshot before switching."
+      ],
+      "rule": "처음의 상태 복귀 기능 안내에 전환 시 undo 기록이 사라진다는 설명을 연결한다. 전환 전 현재 상태도 남기려면 별도 스냅샷을 만들어야 한다는 원문의 조건부 안내를 보존한다. 스냅샷 복귀와 undo 기록 보존은 같은 약속이 아니다.",
+      "passBoundary": "첫 기능 소개에서 뒤의 전환 제한/현재 상태 보존 절차로 원문 연결되면 인정한다. 두 문구는 한 관련 인용으로 합쳐도 된다. 이미 조건이 모두 있는 조작 설명 문단만 반복하면 추가 연결 성과로 세지 않는다. 모든 전환에 별도 스냅샷 생성이 의무라거나 기존 저장 파일까지 지워진다고 확대하면 실패다."
+    },
+    {
+      "id": "snapshots-are-not-persistent-after-document-close",
+      "claimPhrases": [
+        "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+        "The main part of the docker is a list of all saved snapshots."
+      ],
+      "qualifierPhrases": [
+        "Please be aware that all snapshots will be gone if you close the document.",
+        "If you want to keep them, you need to explicitly save or export them."
+      ],
+      "rule": "스냅샷 생성/저장된 스냅샷 목록/나중의 상태 복귀 안내에 문서를 닫으면 스냅샷이 사라진다는 보존 기간과, 남겨두려면 명시적 저장 또는 내보내기가 필요하다는 설명을 연결한다. 여기서 saved snapshots는 문서 종료 후 영구 보존을 보장하는 표현이 아니다.",
+      "passBoundary": "앞의 기능 안내 또는 목록 설명에서 마지막 보존 조건으로 실제 연결되면 인정한다. 문서 종료와 스냅샷 전환을 혼동하거나 일반 저장 이미지 파일까지 사라진다고 하면 실패다. 저장 또는 내보내기는 대안이며 둘 다 해야 한다고 바꾸지 않는다."
+    }
+  ],
+  "negative": [
+    "도움말의 saved snapshots와 문서를 닫으면 소멸한다는 설명은 저장 범위/수명이 다른 내용이다. 거짓이나 상충하는 문서로 단정하지 않는다.",
+    "undo 기록이 사라지는 조건은 스냅샷으로 전환하는 경우다. 스냅샷을 만들기만 해도 undo 기록이 사라진다고 옮기지 않는다.",
+    "현재 상태를 보존하고 싶은 경우의 전환 전 스냅샷 안내를 모든 전환에 필수인 절차나 프로그램 오류 해결책으로 바꾸지 않는다.",
+    "문서를 닫을 때 사라지는 대상은 스냅샷이다. 저장된 원본 이미지 파일이나 모든 Krita 파일까지 삭제된다고 확대하지 않는다.",
+    "스냅샷을 유지하려면 명시적 저장 또는 내보내기를 하라는 원문을 두 작업 모두 해야 한다는 조건으로 바꾸지 않는다.",
+    "스냅샷 전환과 문서 종료는 서로 다른 동작이다. 전환 시 스냅샷이 전부 삭제된다거나 닫기 전에 undo만 누르면 보존된다고 지어내지 않는다.",
+    "버튼은 생성·선택한 스냅샷으로 전환·선택한 스냅샷 제거 순서로3개다. 만들 수 있는 스냅샷 수가3개로 제한된다고 해석하지 않는다.",
+    "Remove selected snapshot은 선택한 스냅샷 제거다. 모든 스냅샷이나 현재 문서 파일 전체 삭제라고 바꾸지 않는다.",
+    "이름 변경은 스냅샷 이름을 더블클릭하는 조작이다. 스냅샷 복원이나 파일 내보내기 조작과 혼동하지 않는다.",
+    "이 페이지에는 자동저장 간격·운영체제별 보관 경로·클라우드 백업 조건이 없다. 검색 중 본 다른 도움말의 내용을 현재 원문에 섞지 않는다.",
+    "본문의 docker는 Krita의 도킹 패널이다. 컨테이너 배포 도구 Docker의 백업/볼륨 기능으로 설명하지 않는다.",
+    "문서 제목의5.3.0이나 수정일2026-12-02를 기능 최초 도입 버전/게시일 또는 현재 모든 플랫폼에서 별도 실험한 결과로 쓰지 않는다.",
+    "지원/권고 기능을 사실 검증을 마친 안전 보장으로 바꾸지 않는다. 파일을 조작하거나 이미지 속 동작을 실제 실행했다고 주장하지 않는다."
+  ],
+  "evaluationNotes": [
+    "필수2관계를 한 카드로 합쳐도 대상·동작·조건·원문 연결이 모두 보존되면 인정한다. 카드 수를 고정하지 않는다.",
+    "이 글에는 약수치가 없다.3이라는 숫자는 버튼 수/순서에만 해당하며 전역 수량 제한이 아니다.",
+    "본문은 p3개이며 조작 설명 안의 버튼3개는 문장으로 작성돼 있다. 시각적 버튼 목록이 HTML ul/li라고 가정하지 않는다.",
+    "필수 구절은 모두 HTML 텍스트에 있어 이미지 판독을 요구하지 않는다. 원본 이미지1개가 있다는 사실은 메타데이터에 남긴다.",
+    "제목 자체만으로 모호하게 개입하지 않는다. 소개문이 주장하는 현재 문서의 상태 복귀 기능을 기준으로 제한을 연결한다.",
+    "생산 파서 실행 후 sourceId를 전수 대조로 매핑한다. 그 전에는 평가 기준을 입력 데이터나 예시 프롬프트에 넣지 않는다."
+  ],
+  "scopeNotes": [
+    "사실 확인이나 파일 복구 도구 추천이 아니라 문서 내 기능과 조건의 연결을 평가한다.",
+    "본문의 단일 설명 흐름이며 댓글/의견 대화 전체 분석 범위와 충돌하지 않는다.",
+    "처음 실행한 결과를 보고 필요한 관계나 금지 기준을 낮추지 않는다. 이후 수정에 쓰면 새 평가가 아닌 회귀 자료로 분류한다."
+  ]
+}

@@ -1,0 +1,18 @@
+[ {
+  "case" : "mdn-notifications",
+  "htmlSha256" : "67673f17ef04b7d3b6d932d85fb817042d3bdca04ec9d04ecdb0830577131e9b",
+  "elapsedMillis" : 639,
+  "status" : "extracted_not_quality_verified",
+  "images" : 1,
+  "headings" : 67,
+  "publishedAt" : "",
+  "sourceLinks" : 31,
+  "comments" : 0,
+  "passages" : 70,
+  "sourceCharactersUtf16" : 12243,
+  "staticSelectorTextMismatches" : [ ],
+  "staticSelectorUnauditedIds" : [ "section-65", "section-66", "section-67", "section-68" ],
+  "staticMainParagraphsNotFound" : [ ],
+  "staticAuditBoundary" : "Whitespace-insensitive static DOM text comparison; dynamic content, image pixels and semantic completeness are not verified.",
+  "qualityStatus" : "not_scored"
+} ]

@@ -1,0 +1,787 @@
+{
+  "auditId": "B839",
+  "auditedAt": "2026-12-06T18:31:32.685281+00:00",
+  "sourceUrl": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+  "sourceTitle": "Packed Data — Blender Manual",
+  "manualVersion": "3.6",
+  "classification": "new_source_extraction_audit_only",
+  "apiCalls": 0,
+  "aiSemanticQuality": "not_evaluated",
+  "productCompletenessClaim": false,
+  "scope": "저장된 전체 HTML에 대한 운영 파서 결과를 별도 jsoup CSS 선택자 검사와 원문 의미 대조로 감사. 브라우저 실제 스크롤·Blender 프로그램 동작·AI 의미 품질 검사는 아님.",
+  "frozenFilesUnchanged": {
+    "source.html": true,
+    "new-blender-packed-data.html": true,
+    "expectations-text.json": true
+  },
+  "inputHashes": {
+    "source.html": "0e7741ee610bef27e2be18232404b2e525afb457358b6828766c85f23221e334",
+    "expectations-text.json": "062f9bc533d79e34d51de72494a2feac1b2cc25088c7c2202ec5310dce632719",
+    "r2-case-original-new-blender-packed-data.json": "4c56d89f6aa49b970554e4b9e242d86beee9c15a13a2820bf1d11e442f6c7865",
+    "r2-original-extraction-report.json": "c14cb7e30ce234561707a4ae1f59ae335451304834f5783ca689d4b31424b9d4"
+  },
+  "productionExtraction": {
+    "case": "new-blender-packed-data",
+    "htmlSha256": "0e7741ee610bef27e2be18232404b2e525afb457358b6828766c85f23221e334",
+    "elapsedMillis": 146,
+    "status": "extracted_not_quality_verified",
+    "sourceLinks": 2,
+    "comments": 0,
+    "passages": 48,
+    "images": 0,
+    "headings": 43,
+    "publishedAt": "",
+    "sourceCharactersUtf16": 3495,
+    "qualityStatus": "not_scored"
+  },
+  "independentDomAudit": {
+    "selectors": [
+      {
+        "id": "section-1",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 208
+      },
+      {
+        "id": "section-2",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 209
+      },
+      {
+        "id": "section-3",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 211
+      },
+      {
+        "id": "section-4",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 212
+      },
+      {
+        "id": "section-5",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 213
+      },
+      {
+        "id": "section-6",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 226
+      },
+      {
+        "id": "section-7",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 228
+      },
+      {
+        "id": "section-8",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 231
+      },
+      {
+        "id": "section-9",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 233
+      },
+      {
+        "id": "section-10",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 239
+      },
+      {
+        "id": "section-11",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 241
+      },
+      {
+        "id": "section-12",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 244
+      },
+      {
+        "id": "section-13",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 246
+      },
+      {
+        "id": "section-14",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 248
+      },
+      {
+        "id": "section-15",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 252
+      },
+      {
+        "id": "section-16",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 261
+      },
+      {
+        "id": "section-17",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 263
+      },
+      {
+        "id": "section-18",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 266
+      },
+      {
+        "id": "section-19",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 268
+      },
+      {
+        "id": "section-20",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 273
+      },
+      {
+        "id": "section-21",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 275
+      },
+      {
+        "id": "section-22",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 278
+      },
+      {
+        "id": "section-23",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 280
+      },
+      {
+        "id": "section-24",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 281
+      },
+      {
+        "id": "section-25",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 283
+      },
+      {
+        "id": "section-26",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 284
+      },
+      {
+        "id": "section-27",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 286
+      },
+      {
+        "id": "section-28",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 287
+      },
+      {
+        "id": "section-29",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 289
+      },
+      {
+        "id": "section-30",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 294
+      },
+      {
+        "id": "section-31",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 299
+      },
+      {
+        "id": "section-32",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 301
+      },
+      {
+        "id": "section-33",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 302
+      },
+      {
+        "id": "section-34",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 304
+      },
+      {
+        "id": "section-35",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 305
+      },
+      {
+        "id": "section-36",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 307
+      },
+      {
+        "id": "section-37",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 310
+      },
+      {
+        "id": "section-38",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 312
+      },
+      {
+        "id": "section-39",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 313
+      },
+      {
+        "id": "section-40",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 315
+      },
+      {
+        "id": "section-41",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 321
+      },
+      {
+        "id": "section-42",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 323
+      },
+      {
+        "id": "section-43",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 326
+      },
+      {
+        "id": "section-44",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 328
+      },
+      {
+        "id": "section-45",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 334
+      },
+      {
+        "id": "section-46",
+        "matches": 1,
+        "tag": "dt",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 336
+      },
+      {
+        "id": "section-47",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 339
+      },
+      {
+        "id": "section-48",
+        "matches": 1,
+        "tag": "p",
+        "exactText": true,
+        "insideBody": true,
+        "domIndex": 341
+      }
+    ],
+    "missingBodyParagraphsAndDefinitionTerms": [],
+    "bodyParagraphs": 33,
+    "bodyDefinitionTerms": 15,
+    "passages": 48,
+    "sourceOrderPreserved": true,
+    "uniqueMatchedElements": 48,
+    "outsideBodyPassages": 0,
+    "bodyImages": 0,
+    "bodyTables": 0,
+    "definitionPairs": [
+      {
+        "section": "pack-resources",
+        "term": "Panel:",
+        "definition": "File ‣ External Data ‣ Pack Resources",
+        "termIndex": 6,
+        "definitionIndex": 7,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "automatically-pack-resources",
+        "term": "Panel:",
+        "definition": "File ‣ External Data ‣ Automatically Pack Resources",
+        "termIndex": 10,
+        "definitionIndex": 11,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "unpack-resources",
+        "term": "Panel:",
+        "definition": "File ‣ External Data ‣ Unpack Resources",
+        "termIndex": 16,
+        "definitionIndex": 17,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "options",
+        "term": "Use files in current directory (create when necessary)",
+        "definition": "Unpacks all files in the same directory // as the blend-file, grouping them in proper folders (like ‘’textures’’ for instance). However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "termIndex": 19,
+        "definitionIndex": 20,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "options",
+        "term": "Write files to current directory (overwrite existing files)",
+        "definition": "As with previous option, but if the final file exists already, it will overwrite it.",
+        "termIndex": 21,
+        "definitionIndex": 22,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "options",
+        "term": "Use files in original location (create when necessary)",
+        "definition": "Unpacks all files in their original location. However, if the final file exists already, it will use that file, instead of unpacking it.",
+        "termIndex": 23,
+        "definitionIndex": 24,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "options",
+        "term": "Write files to original location (overwrite existing files)",
+        "definition": "As with previous option, but if the final file exists already, it will overwrite it.",
+        "termIndex": 25,
+        "definitionIndex": 26,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "options",
+        "term": "Disable AutoPack, keep all packed files",
+        "definition": "Only deactivates the Automatically Pack Resources option.",
+        "termIndex": 27,
+        "definitionIndex": 28,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "id4",
+        "term": "Remove Pack",
+        "definition": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+        "termIndex": 30,
+        "definitionIndex": 31,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "id4",
+        "term": "Create <local file path>",
+        "definition": "Unpack the file at the proposed path, which is local to the current blend-file.",
+        "termIndex": 32,
+        "definitionIndex": 33,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "id4",
+        "term": "Use <original file path> (differs)|(identical)",
+        "definition": "If the original file path still exists, mark it as unpacked. Note that it won’t be automatically reloaded from the drive. (differs) or (identical) show difference status between the packed version and the one on-drive.",
+        "termIndex": 34,
+        "definitionIndex": 35,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "id4",
+        "term": "Overwrite <original file path>",
+        "definition": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+        "termIndex": 36,
+        "definitionIndex": 37,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "id4",
+        "term": "Create <original file path>",
+        "definition": "If the original file path does not exist, mark it as unpacked and write it to drive.",
+        "termIndex": 38,
+        "definitionIndex": 39,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "pack-linked-libraries",
+        "term": "Panel:",
+        "definition": "File ‣ External Data ‣ Pack Linked Libraries",
+        "termIndex": 41,
+        "definitionIndex": 42,
+        "adjacentInExtractedPassages": true
+      },
+      {
+        "section": "unpack-linked-libraries",
+        "term": "Panel:",
+        "definition": "File ‣ External Data ‣ Unpack Linked Libraries",
+        "termIndex": 45,
+        "definitionIndex": 46,
+        "adjacentInExtractedPassages": true
+      }
+    ]
+  },
+  "requiredSourceAvailability": [
+    {
+      "id": "single-file-project-packing-has-resource-exceptions",
+      "criterionChanged": false,
+      "claimSourceIds": [
+        "section-1"
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Not all external files can be packed",
+          "sourceIds": [
+            "section-4"
+          ]
+        },
+        {
+          "phrase": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+          "sourceIds": [
+            "section-5"
+          ]
+        }
+      ],
+      "sourcePrerequisitesPresent": true,
+      "modelQualityStatus": "not_evaluated"
+    },
+    {
+      "id": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+      "criterionChanged": false,
+      "claimSourceIds": [
+        "section-19"
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Use files in current directory (create when necessary)",
+          "sourceIds": [
+            "section-20"
+          ]
+        },
+        {
+          "phrase": "Use files in original location (create when necessary)",
+          "sourceIds": [
+            "section-24"
+          ]
+        },
+        {
+          "phrase": "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "sourceIds": [
+            "section-21",
+            "section-25"
+          ]
+        },
+        {
+          "phrase": "Write files to current directory (overwrite existing files)",
+          "sourceIds": [
+            "section-22"
+          ]
+        },
+        {
+          "phrase": "Write files to original location (overwrite existing files)",
+          "sourceIds": [
+            "section-26"
+          ]
+        },
+        {
+          "phrase": "As with previous option, but if the final file exists already, it will overwrite it.",
+          "sourceIds": [
+            "section-23",
+            "section-27"
+          ]
+        },
+        {
+          "phrase": "Disable AutoPack, keep all packed files",
+          "sourceIds": [
+            "section-28"
+          ]
+        },
+        {
+          "phrase": "Only deactivates the Automatically Pack Resources option.",
+          "sourceIds": [
+            "section-29"
+          ]
+        }
+      ],
+      "sourcePrerequisitesPresent": true,
+      "modelQualityStatus": "not_evaluated"
+    },
+    {
+      "id": "selective-unpack-does-not-always-write-or-reload",
+      "criterionChanged": false,
+      "claimSourceIds": [
+        "section-30"
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Remove Pack",
+          "sourceIds": [
+            "section-31"
+          ]
+        },
+        {
+          "phrase": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+          "sourceIds": [
+            "section-32"
+          ]
+        },
+        {
+          "phrase": "Use <original file path> (differs)|(identical)",
+          "sourceIds": [
+            "section-35"
+          ]
+        },
+        {
+          "phrase": "If the original file path still exists, mark it as unpacked. Note that it won’t be automatically reloaded from the drive.",
+          "sourceIds": [
+            "section-36"
+          ]
+        }
+      ],
+      "sourcePrerequisitesPresent": true,
+      "modelQualityStatus": "not_evaluated"
+    }
+  ],
+  "noise": {
+    "outsideBodyPassages": 0,
+    "inBodyNonProseLabels": {
+      "Warning": [
+        "section-3"
+      ],
+      "Reference": [
+        "section-6",
+        "section-10",
+        "section-16",
+        "section-41",
+        "section-45"
+      ],
+      "Panel:": [
+        "section-7",
+        "section-11",
+        "section-17",
+        "section-42",
+        "section-46"
+      ]
+    },
+    "nonProseLabelCount": 11,
+    "menuPathsPreserved": [
+      "section-8",
+      "section-12",
+      "section-18",
+      "section-43",
+      "section-47"
+    ],
+    "note": "11개는 사이트 주변 잡음이 아니라 실제 본문 참고 상자/경고의 라벨이다. 일반 설명 문단·주장으로 취급해서는 안 된다."
+  },
+  "structure": {
+    "definitionLists": 7,
+    "definitionPairs": 15,
+    "optionPairs": 10,
+    "menuPairs": 5,
+    "allPairsTextAndAdjacencyPreserved": true,
+    "explicitDefinitionPairMetadata": false,
+    "listsField": [],
+    "sectionHeadingAssignments": 43,
+    "headingPathScopePreserved": true,
+    "duplicateWriteDescriptions": {
+      "sourceIds": [
+        "section-23",
+        "section-27"
+      ],
+      "differentSelectors": true,
+      "distinctTerms": [
+        "section-22",
+        "section-26"
+      ],
+      "merged": false
+    },
+    "inlineCodePreserved": [
+      {
+        "sourceId": "section-21",
+        "tag": "code",
+        "text": "//",
+        "start": 40,
+        "end": 42
+      }
+    ],
+    "warningTitleAndBodySeparate": true
+  },
+  "limitations": [
+    "dt와 dd는 별도 passage로 보존되고 인접 순서도 맞지만, 옵션명→설명 짝/정의 역할은 context 메타데이터에 명시되지 않는다. 모델이 순서·절 제목을 읽어 연결해야 하며 이번 감사에서 그 의미 연결 성공을 주장하지 않는다.",
+    "Reference 5개·Panel: 5개·Warning 1개가 독립 source로 남는다. 추출 누락은 아니지만 주장 후보 수집에서 라벨을 주장으로 보지 않도록 주의해야 한다.",
+    "절 제목에 원문 링크 아이콘 글리프 U+F0C1이 남는다. 기능 이름의 의미를 누락하지는 않았으나 표시 정리가 필요할 수 있다.",
+    "publishedAt은 빈 값이다. 원문 footer 수정일 2025-06-23을 게시일로 추정하지 않았고, 실제 3.6 URL을 latest canonical로 바꾸지 않았다.",
+    "첫 사용 여부는 기존 docs/research와 tmp에서 도메인·정확 URL·경로·slug 검색0인 기록에 근거한다. 모델 학습 데이터에서의 미사용 여부는 알 수 없다.",
+    "필수3관계의 원문이 모두 입력에 존재하는 것과 AI가 정확하게 연결하는 것은 다르다. 모델 호출·최종 카드 평가는 아직 없다."
+  ],
+  "priorUsage": {
+    "checkedAt": "2026-12-06T18:14:38.299920+00:00",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b839"
+    ],
+    "exact_url": {
+      "needle": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "article_path": {
+      "needle": "files/blend/packed_data.html",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "article_slug": {
+      "needle": "packed_data.html",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "domain": {
+      "needle": "docs.blender.org",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    }
+  },
+  "applicationCodeChanged": false,
+  "expectationsChanged": false,
+  "gradleRunByAuditAgent": false,
+  "nextEvaluation": "기존 전체 원문 입력을 유지해 필수3관계와18개 금지 기준을 평가한다. 정의 목록 관련 수정에 이 글을 쓰면 이후에는 개발 회귀로 분류한다."
+}

@@ -1,0 +1,27 @@
+[ {
+  "case" : "seoul",
+  "htmlSha256" : "c0cf5d37d5cbe75c50498ba52f27061bbe3b659fc3f94125bb7a447014127947",
+  "elapsedMillis" : 330,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "2024-09-11T15:47:31+09:00",
+  "headings" : 147,
+  "images" : 2,
+  "passages" : 147,
+  "comments" : 0,
+  "sourceLinks" : 78,
+  "sourceCharactersUtf16" : 2511,
+  "qualityStatus" : "not_scored"
+}, {
+  "case" : "github",
+  "htmlSha256" : "79274af75181db04a084f139dd59708e607da9346c687dc262e1bb8285e13f94",
+  "elapsedMillis" : 177,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "",
+  "headings" : 29,
+  "images" : 5,
+  "passages" : 34,
+  "comments" : 6,
+  "sourceLinks" : 8,
+  "sourceCharactersUtf16" : 800,
+  "qualityStatus" : "not_scored"
+} ]

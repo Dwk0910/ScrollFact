@@ -292,11 +292,26 @@ for (const stage of ['retry_wait', 'rate_wait']) test(`propagates ${stage} detai
 });
 
 const originalFixtures = ['limited-service-http-b666-2026-12-05', 'actual-article-http-b670-2026-12-05', 'image-capture-b671-2026-12-05'].map(dir => JSON.parse(readFileSync(new URL(`../../docs/research/${dir}/result.json`, import.meta.url),'utf8')))
+test('parent comment references survive reader conversion and reject missing or cyclic parents',()=>{
+ const api=setup(()=>{throw new Error('no network')})
+ const data=structuredClone(originalFixtures.find(data=>data.comments.length>=2))
+ const [parent,child]=data.comments
+ data.context={commentParents:{[child.id]:parent.id}}
+ assert.equal(api.isOriginalResult(data),true)
+ assert.equal(api.originalReaderView(data).context.commentParents[child.id],parent.id)
+ for(const parents of [{[child.id]:'missing'},{[child.id]:child.id},{[child.id]:parent.id,[parent.id]:child.id},{[child.id]:42}]){
+  assert.equal(api.isOriginalResult({...data,context:{commentParents:parents}}),false)
+ }
+})
 test('original accepts saved body/comment/image results and rejects broken grounding', () => {
   const api = setup(() => { throw new Error('no network') })
   for (const data of originalFixtures) assert.equal(api.isOriginalResult(data), true, data.document.title)
   for (const name of ['scope-and-statistic','trial-not-causation']) {
     const data=JSON.parse(readFileSync(new URL(`../../docs/research/context-guard-b690-2026-12-06/${name}.json`,import.meta.url),'utf8'))
+    assert.equal(api.isOriginalResult(data),true,name)
+  }
+  for (const name of ['govuk','microsoft']) {
+    const data=JSON.parse(readFileSync(new URL(`../../docs/research/context-guard-b691-2026-12-06/${name}.json`,import.meta.url),'utf8'))
     assert.equal(api.isOriginalResult(data),true,name)
   }
   const bad = structuredClone(originalFixtures[0]); bad.readingUnits[0].paragraphs[0].sourceIds = ['unknown']
@@ -466,6 +481,189 @@ test('generated text grows before final JSON, resets on retry, then switches to 
   assert.ok(progress.at(-1).preview)
 })
 
+function checkedPreviewFixture(data, revision, withCard = false) {
+  const preview = { revision, document: structuredClone(data.document), passages: structuredClone(data.passages),
+    readingUnits: structuredClone(data.readingUnits), contextGuard: null }
+  if (withCard) preview.contextGuard = { status: 'partial', rejected: 0,
+    coverage: { method: 'model_review', reviewedSourceIds: [], unreviewedSourceIds: ['$title', ...data.passages.map(p=>p.id)] },
+    cards: [{ id: 'early-card', kind: 'condition', heading: '연결된 조건',
+      anchor: {sourceId:data.passages[0].id,quote:data.passages[0].text},
+      related: [{sourceId:data.passages[1].id,quote:data.passages[1].text}],
+      explanation: '두 원문을 함께 읽는 안내입니다.', boundary: '외부 사실 확인은 하지 않았어요.' }] }
+  return preview
+}
+
+test('context text streams beside checked body, replaces retries, and rejects stale draft replay', async () => {
+  const data=originalFixtures[0], progress=[], calls=[]
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+  const draft=(revision,text,stage='context-review')=>({revision,text,stage})
+  const frames=[
+    {job:running,preview:checkedPreviewFixture(data,1),contextDraft:draft(1,'함께')},
+    {job:running,contextDraft:draft(1,'함께 읽을 조건이에요.')},
+    {job:running,contextDraft:draft(2,'')},
+    {job:running,contextDraft:draft(2,'수정된 안내예요.')},
+    {job:running,contextDraft:draft(1,'오래된 안내')},
+    {job:running,contextDraft:null},
+    {job:running,contextDraft:draft(2,'닫힌 안내')},
+    {job:running,contextDraft:draft(3,'새로운 연결을 확인해요.','context-anchor')},
+    {job:{...running,status:'completed'},contextDraft:null},
+  ]
+  const api=setup(async(url,init)=>{
+    calls.push(init.method??'GET')
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+    assert.ok(url.endsWith('/result'))
+    assert.equal(progress.at(-1).contextDraft,null,'clear before waiting for the final result request')
+    return response(data)
+  })
+  await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+  const streamed=progress.filter(p=>p.preview)
+  assert.deepEqual(streamed.map(p=>p.contextDraft?.text??null),['함께','함께 읽을 조건이에요.','','수정된 안내예요.','수정된 안내예요.',null,null,'새로운 연결을 확인해요.',null])
+  assert.ok(streamed.every(p=>p.preview.revision===1 && !p.draft))
+  assert.deepEqual(calls,['POST','GET','GET'])
+})
+
+test('invalid context drafts clear provisional text and recover only the same job', async () => {
+  const data=originalFixtures[0]
+  const invalid=[
+    {revision:0,stage:'context-review',text:'invalid'},
+    {revision:1.5,stage:'context-review',text:'invalid'},
+    {revision:2,stage:'internal-reasoning',text:'private'},
+    {revision:2,stage:'context-review',text:{reason:'private'}},
+    {revision:2,stage:'context-review',reason:'private'},
+    {revision:1,stage:'context-graph',text:'stage changed without a new revision'},
+  ]
+  for (const contextDraft of invalid) {
+    const progress=[],calls=[]
+    const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+    const frames=[{job:running,contextDraft:{revision:1,stage:'context-review',text:'검토 전 안내'}},{job:running,contextDraft}]
+    const api=setup(async(url,init)=>{
+      calls.push(init.method??'GET')
+      if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+      if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+      assert.equal(progress.at(-1).contextDraft,null)
+      return response(url.endsWith('/result')?data:{...running,status:'completed'})
+    })
+    await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+    assert.ok(progress.some(p=>p.contextDraft?.text==='검토 전 안내'))
+    assert.ok(progress.every(p=>!p.contextDraft||p.contextDraft.text==='검토 전 안내'))
+    assert.deepEqual(calls,['POST','GET','GET','GET'])
+  }
+})
+
+test('EOF, broken stream, and other snapshot clear context drafts before read-only recovery', async () => {
+  const data=originalFixtures[0]
+  for(const ending of ['eof','broken','snapshot']) {
+    const progress=[],calls=[]
+    const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+    const good={job:running,contextDraft:{revision:1,stage:'context-review',text:'임시 안내'}}
+    const tail=ending==='broken'?'event:analysis\ndata:{broken}\n\n':ending==='snapshot'?'event:analysis\ndata:'+JSON.stringify({job:{...running,snapshotId:'other-snapshot'},contextDraft:{revision:2,stage:'context-review',text:'다른 글'}})+'\n\n':''
+    const api=setup(async(url,init)=>{
+      calls.push(init.method??'GET')
+      if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+      if(url.endsWith('/events'))return new Response('event:analysis\ndata:'+JSON.stringify(good)+'\n\n'+tail,{headers:{'Content-Type':'text/event-stream'}})
+      assert.equal(progress.at(-1).contextDraft,null,'disconnect clears before polling')
+      return response(url.endsWith('/result')?data:{...running,status:'completed'})
+    })
+    await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+    assert.ok(progress.some(p=>p.contextDraft?.text==='임시 안내'))
+    assert.ok(progress.every(p=>p.contextDraft?.text!=='다른 글'))
+    assert.deepEqual(calls,['POST','GET','GET','GET'])
+  }
+})
+
+test('failure and explicit cancellation never retain a context draft as a result', async () => {
+  const data=originalFixtures[0]
+  for(const ending of ['failed','abort']) {
+    const progress=[],calls=[],controller=new AbortController()
+    const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+    const frames=[{job:running,contextDraft:{revision:1,stage:'context-repair',text:'검토 중 안내'}},
+      {job:{...running,status:'failed',error:'검증 실패'},contextDraft:null}]
+    const api=setup(async(url,init)=>{
+      calls.push(init.method??'GET')
+      if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+      if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+      if(init.method==='DELETE')return new Response(null,{status:204})
+      throw new Error('no result or polling after terminal failure')
+    })
+    await assert.rejects(api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},controller.signal,p=>{
+      progress.push(p)
+      if(ending==='abort'&&p.contextDraft)controller.abort()
+    }),ending==='failed'?/검증 실패/:/abort/i)
+    assert.equal(progress.at(-1).contextDraft,null)
+    assert.equal(calls.filter(c=>c==='POST').length,1)
+    assert.equal(calls.includes('DELETE'),ending==='abort')
+  }
+})
+
+test('checked previews preserve original-mode source coverage beyond the old 200-unit cap', () => {
+  const api=setup(()=>{throw new Error('no provider request')})
+  for(const count of [201,1000]) {
+    const passages=Array.from({length:count},(_,i)=>({id:`p${i}`,selector:`#p${i}`,text:`원문 목록 항목 ${i}`}))
+    const units=passages.map(p=>({id:`u-${p.id}`,title:'항목 안내',sourceIds:[p.id],paragraphs:[{sourceIds:[p.id],text:p.text}]}))
+    const preview={revision:1,document:{url:snapshot.url,title:'긴 원문'},passages,readingUnits:units,contextGuard:null}
+    assert.equal(api.isReadingPreview(preview,snapshot.url),true)
+    const grouped={...preview,readingUnits:[{id:'group',title:'목록 안내',sourceIds:passages.map(p=>p.id),paragraphs:units.flatMap(u=>u.paragraphs)}]}
+    assert.equal(api.isReadingPreview(grouped,snapshot.url),true)
+    const missing=structuredClone(grouped);missing.readingUnits[0].paragraphs.pop()
+    assert.equal(api.isReadingPreview(missing,snapshot.url),false,'long previews still require complete source coverage')
+  }
+})
+
+test('checked body and context snapshots arrive before completion without stale or legacy rollback', async () => {
+  const data=originalFixtures[0], progress=[], calls=[]
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing',progress:{operation:'reading_context',stage:'requesting',paragraphs:data.passages.length,comments:0,commentAreaDetected:false,images:0,imagesCompleted:0,imagesFailed:0,attempt:1,maxAttempts:2,retryAt:0}}
+  const first=checkedPreviewFixture(data,1), second=checkedPreviewFixture(data,2,true)
+  const stale=checkedPreviewFixture(data,1);stale.readingUnits[0].title='오래된 본문'
+  const frames=[first,second,stale,{readingUnits:stale.readingUnits}].map(preview=>({job:running,preview}))
+  frames.push({job:running,preview:null,draft:{revision:99,text:'늦은 작성 중 문구'}})
+  frames.push({job:{...running,status:'completed'}})
+  const api=setup(async(url,init)=>{
+    calls.push(init.method??'GET')
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+    if(url.endsWith('/result'))return response(data)
+    throw new Error('unexpected poll')
+  })
+  await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+  const early=progress.filter(p=>p.preview)
+  assert.deepEqual(early.map(p=>p.preview.revision),[1,2,2,2,2])
+  assert.equal(early[0].preview.contextGuard,null)
+  assert.equal(early[1].preview.contextGuard.cards[0].id,'early-card')
+  assert.equal(early[1].detail.operation,'reading_context')
+  assert.ok(early.every(p=>p.preview.readingUnits[0].title!=='오래된 본문'))
+  assert.equal(early.at(-1).draft,null)
+  assert.deepEqual(calls,['POST','GET','GET'])
+})
+
+test('invalid early grounding or source identity falls back to reading the same job', async () => {
+  const data=originalFixtures[0]
+  const mutations=[
+    p=>{p.document.url='https://different.example/article'},
+    p=>{p.revision=0},
+    p=>{delete p.passages},
+    p=>{p.passages[1].id=p.passages[0].id},
+    p=>{p.readingUnits[0].sourceIds=['invented']},
+    p=>{p.contextGuard.cards[0].related[0].quote='원문에 없는 새 인용문'},
+    p=>{p.contextGuard.coverage.unreviewedSourceIds.pop()},
+  ]
+  for(const mutate of mutations) {
+    const progress=[],calls=[],bad=checkedPreviewFixture(data,2,true);mutate(bad)
+    const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+    const frames=[{job:running,preview:checkedPreviewFixture(data,1)},{job:running,preview:bad}]
+    const api=setup(async(url,init)=>{
+      calls.push(init.method??'GET')
+      if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+      if(url.endsWith('/events'))return new Response(frames.map(frame=>'event:analysis\ndata:'+JSON.stringify(frame)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+      return response(url.endsWith('/result')?data:{...running,status:'completed'})
+    })
+    await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+    assert.ok(progress.some(p=>p.preview?.revision===1))
+    assert.ok(progress.every(p=>!p.preview||p.preview.revision===1))
+    assert.deepEqual(calls,['POST','GET','GET','GET'])
+  }
+})
+
 test('context guidance distinguishes unanalysed from empty and rejects invented source quotes',()=>{
  const api=setup(()=>{throw new Error('no request expected')})
  const passages=[{id:'p1',text:'수업 시간만 제한합니다.'}]
@@ -474,4 +672,188 @@ test('context guidance distinguishes unanalysed from empty and rejects invented 
  assert.equal(api.validContextGuard({status:'completed',cards:[],rejected:0},passages,''),true)
  assert.equal(api.validContextGuard({status:'not_analyzed',cards:[card],rejected:0},passages,'전면 금지'),false)
  assert.equal(api.validContextGuard({status:'completed',cards:[{...card,related:[{sourceId:'p1',quote:'쉬는 시간도 금지'}]}],rejected:0},passages,'전면 금지'),false)
+})
+
+test('context review coverage must partition the original sources and cannot claim completion with gaps',()=>{
+ const api=setup(()=>{throw new Error('no network')})
+ const passages=[{id:'p1',text:'첫 문단'},{id:'p2',text:'다음 문단'}]
+ const report={status:'partial',cards:[],rejected:0,coverage:{method:'model_review',reviewedSourceIds:['$title','p1'],unreviewedSourceIds:['p2']}}
+ assert.equal(api.validContextGuard(report,passages,'제목'),true)
+ assert.equal(api.validContextGuard({...report,status:'completed'},passages,'제목'),false)
+ const duplicate=structuredClone(report);duplicate.coverage.reviewedSourceIds.push('p2')
+ assert.equal(api.validContextGuard(duplicate,passages,'제목'),false)
+ const omitted=structuredClone(report);omitted.coverage.unreviewedSourceIds=[]
+ assert.equal(api.validContextGuard(omitted,passages,'제목'),false)
+})
+
+test('table citations preserve the final exception beyond six cells and enforce content budget',()=>{
+ const api=setup(()=>{throw new Error('no network')})
+ const passages=Array.from({length:8},(_,i)=>({id:`cell-${i}`,text:i===7?'그 밖의 항목은 제외됩니다.':`표의 값 ${i}`}))
+ const card={id:'g1',kind:'scope',heading:'표의 적용 범위',anchor:{sourceId:'$title',quote:'기본 규칙'},related:passages.map(p=>({sourceId:p.id,quote:p.text})),explanation:'표의 값과 예외를 함께 확인해요.',boundary:'이 표에 명시된 항목에 대한 설명이에요.'}
+ assert.equal(api.validContextGuard({status:'completed',cards:[card],rejected:0},passages,'기본 규칙'),true)
+ const large=Array.from({length:11},(_,i)=>({id:`cell-${i}`,text:'x'.repeat(1200)}))
+ assert.equal(api.validContextGuard({status:'completed',cards:[{...card,related:large.map(p=>({sourceId:p.id,quote:p.text}))}],rejected:0},large,'기본 규칙'),false)
+})
+
+
+test('accumulated context batches retain more than 24 checked cards without allowing invalid quotes',()=>{
+ const api=setup(()=>{throw new Error('no network')})
+ const passages=Array.from({length:50},(_,i)=>({id:`p${i}`,text:`원문 ${i}의 조건`}))
+ const cards=Array.from({length:25},(_,i)=>({id:`g${i}`,kind:'condition',heading:`조건 ${i}`,anchor:{sourceId:`p${i*2}`,quote:passages[i*2].text},related:[{sourceId:`p${i*2+1}`,quote:passages[i*2+1].text}],explanation:'원문의 적용 조건을 함께 확인합니다.',boundary:'명시된 범위의 안내입니다.'}))
+ const report={status:'completed',cards,rejected:0,coverage:{method:'model_review',reviewedSourceIds:passages.map(p=>p.id),unreviewedSourceIds:[]}}
+ assert.equal(api.validContextGuard(report,passages,''),true)
+ const invalid=structuredClone(report);invalid.cards[24].related[0].quote='존재하지 않는 인용'
+ assert.equal(api.validContextGuard(invalid,passages,''),false)
+ assert.equal(api.validContextGuard({...report,cards:Array.from({length:2401},(_,i)=>({...cards[0],id:`overflow-${i}`}))},passages,''),false)
+})
+
+
+test('context previews accept an empty supplementary note without relaxing original quote checks', async () => {
+  const data=originalFixtures[0],progress=[]
+  const validation=setup(()=>{throw new Error('no network')})
+  const checkedFixture=checkedPreviewFixture(data,1,true)
+  for(const boundary of ['',undefined,null,1,' ','x'.repeat(351)]) {
+    const report=structuredClone(checkedFixture.contextGuard);report.cards[0].boundary=boundary
+    assert.equal(validation.validContextGuard(report,data.passages,data.document.title),boundary==='')
+  }
+  const running={analysisId:data.analysisId,snapshotId:data.snapshotId,status:'running',phase:'summarizing'}
+  const preview=checkedPreviewFixture(data,1,true);preview.contextGuard.cards[0].boundary=''
+  const badQuote=structuredClone(preview);badQuote.revision=2;badQuote.contextGuard.cards[0].related[0].quote='없는 원문'
+  const missingNote=structuredClone(preview);missingNote.revision=3;delete missingNote.contextGuard.cards[0].boundary
+  const wrongNote=structuredClone(preview);wrongNote.revision=4;wrongNote.contextGuard.cards[0].boundary=null
+  const frames=[{job:running,preview},{job:running,preview:badQuote},{job:running,preview:missingNote},{job:running,preview:wrongNote},{job:{...running,status:'completed'}}]
+  const api=setup(async(url,init)=>{
+    if(init.method==='POST')return new Response(JSON.stringify(running),{status:202,headers:{'X-ScrollFact-Events':'1'}})
+    if(url.endsWith('/events'))return new Response(frames.map(f=>'event:analysis\ndata:'+JSON.stringify(f)+'\n\n').join(''),{headers:{'Content-Type':'text/event-stream'}})
+    if(url.endsWith('/result'))return response(data)
+    return response({...running,status:'completed'})
+  })
+  await api.createOriginalAnalyzer('https://api.example.test')({...snapshot,snapshotId:data.snapshotId,url:data.document.url},new AbortController().signal,p=>progress.push(p))
+  const checked=progress.filter(p=>p.preview?.contextGuard?.cards?.length)
+  assert.ok(checked.length>0)
+  assert.ok(checked.every(p=>p.preview.revision===1&&p.preview.contextGuard.cards[0].boundary===''))
+})
+
+
+test('short overview preview is independent of body coverage, and final overview stage is accepted',()=>{
+ const api=setup(()=>{throw new Error('no provider request')})
+ const data=structuredClone(originalFixtures[0]);data.overview='글의 쟁점과 주요 조건을 정리한 짧은 요약이에요.'
+ data.stages.push({stage:'overview',model:'openai/gpt-oss-120b',inputTokens:100,outputTokens:30})
+ assert.equal(api.isOriginalResult(data),true)
+ const preview={revision:1,document:{...data.document,url:snapshot.url},passages:data.passages,readingUnits:[],contextGuard:null,overview:data.overview}
+ assert.equal(api.isReadingPreview(preview,snapshot.url),true)
+ // A pending source snapshot carries context prose before overview completes.
+ assert.equal(api.isReadingPreview({...preview,overview:''},snapshot.url),true)
+ assert.equal(api.isReadingPreview({...preview,overview:'가'.repeat(351)},snapshot.url),false)
+ assert.equal(api.isOriginalResult({...data,overview:{text:'invalid'}}),false)
+})
+
+test('partial original results accept omitted nullable HTTP status, keeping validated content',()=>{
+ const api=setup(()=>{}),data=structuredClone(originalFixtures[0])
+ data.issues=[{stage:'context',code:'context_review_incomplete',message:'일부 원문 검토가 남았어요.'}]
+ assert.equal(api.isOriginalResult(data),true)
+ data.issues[0].providerHttpStatus='503'
+ assert.equal(api.isOriginalResult(data),false)
+})
+
+test('selective partial opinion results preserve grounded assignments but cannot claim full coverage',()=>{
+ const api=setup(()=>{throw Error('no network')});const data=structuredClone(originalFixtures[0]);
+ data.readingMode='selective';data.opinionStatus='partial';const first=data.perspectives[0].entries[0];
+ data.perspectives=[{label:'완료한 분류',entries:[first]}];data.commentInterpretations=data.commentInterpretations.filter(c=>c.blockId===first.blockId);
+ assert.equal(api.isOriginalResult(data),true);
+ data.opinionStatus='analyzed';assert.equal(api.isOriginalResult(data),false);
+ data.opinionStatus='partial';data.commentInterpretations[0].blockId='unknown';assert.equal(api.isOriginalResult(data),false);
+});
+
+test('opinion overview accepts explicit common-target stances, rejects malformed metadata',()=>{
+ const api=setup(()=>{}),base=structuredClone(originalFixtures[0]);
+ assert.equal(api.isOriginalResult(base),true);
+ for(const stance of ['support','oppose','skeptical','other','off_topic']){
+  const data=structuredClone(base);data.perspectives[0].stance=stance;data.perspectives[0].target='방과 후 학습실 확대';
+  assert.equal(api.isOriginalResult(data),true,stance);
+ }
+ for(const metadata of [{stance:'agree',target:'확대'},{stance:'support'},{target:'확대'},{stance:'support',target:''}]){
+  const data=structuredClone(base);Object.assign(data.perspectives[0],metadata);assert.equal(api.isOriginalResult(data),false);
+ }
+});
+
+
+test('AI reading layout preserves source-linked comparison and conditions',()=>{
+ const data=originalFixtures[0],api=setup(()=>{}),report=checkedPreviewFixture(data,1,true).contextGuard;
+ const c=report.cards[0];c.layout={comparison:[{label:'원문',text:'첫 설명',sourceId:c.anchor.sourceId},{label:'조건',text:'추가 조건',sourceId:c.related[0].sourceId}],conditions:[]};
+ assert.equal(api.validContextGuard(report,data.passages,data.document.title),true);
+ c.layout.comparison[1].sourceId='invented';assert.equal(api.validContextGuard(report,data.passages,data.document.title),false);
+ c.layout.comparison[1].sourceId=c.related[0].sourceId;c.layout.comparison.pop();assert.equal(api.validContextGuard(report,data.passages,data.document.title),false);
+});
+
+test('partial external verification requires evidence and preserves the unverified contract',()=>{
+ const api=setup(()=>{}),data=structuredClone(originalFixtures[0]);
+ const block=data.sourceBlocks.find(b=>data.passages.some(p=>p.id===b.id));
+ block.checks=[{quote:data.passages.find(p=>p.id===block.id).text,status:'supported',reason:'공식 자료의 해당 구절과 일치',evidence:[{url:'https://example.org/record',quote:'공식 근거',sourceType:'primary_record'}]}];
+ assert.equal(api.isOriginalResult(data),false);
+ data.verificationStatus='partial';assert.equal(api.isOriginalResult(data),true);
+ const valid=structuredClone(data);
+ block.checks[0].evidence=[];assert.equal(api.isOriginalResult(data),false);
+ for(const url of ['http://example.org/record','https://user:secret@example.org/record']){
+  const x=structuredClone(valid);x.sourceBlocks.find(b=>b.id===block.id).checks[0].evidence[0].url=url;assert.equal(api.isOriginalResult(x),false);
+ }
+ const x=structuredClone(valid);x.sourceBlocks.find(b=>b.id===block.id).checks[0].evidence[0].quote='';assert.equal(api.isOriginalResult(x),false);
+});
+
+test('lost upload acceptance retries identical payload/key and completes the same job', async () => {
+  const posts=[],progress=[]
+  const api=setup(async(url,init)=>{
+    if(init.method==='POST'){
+      posts.push(init)
+      if(posts.length===1)throw new TypeError('Failed to fetch')
+      return response(completed,202)
+    }
+    assert.ok(url.endsWith('/result'))
+    return response(fixture)
+  })
+  const result=await api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal,p=>progress.push(p))
+  assert.equal(result.analysisId,fixture.analysisId)
+  assert.equal(posts.length,2)
+  assert.equal(posts[0].body,posts[1].body)
+  assert.equal(posts[0].headers['Idempotency-Key'],posts[1].headers['Idempotency-Key'])
+  assert.ok(progress.some(p=>p.connection==='recovering'))
+})
+
+test('temporary gateway failure during upload recovers automatically', async()=>{
+  let posts=0
+  const api=setup(async(_url,init)=>init.method==='POST'
+    ? ++posts<3?response({detail:'gateway unavailable'},503):response(completed,202)
+    :response(fixture))
+  assert.equal((await api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal)).analysisId,fixture.analysisId)
+  assert.equal(posts,3)
+})
+
+test('permanent network outage is bounded and never leaks raw fetch errors',async()=>{
+  let posts=0
+  const api=setup(async()=>{posts++;throw new TypeError('Failed to fetch')})
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal),error=>{
+    assert.match(error.message,/분석 서버와 연결되지/)
+    assert.doesNotMatch(error.message,/Failed to fetch/)
+    return true
+  })
+  assert.equal(posts,3)
+})
+
+test('cancelling upload recovery prevents another upload',async()=>{
+  let posts=0
+  const controller=new AbortController()
+  const api=setup(async()=>{posts++;throw new TypeError('Failed to fetch')})
+  await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot,controller.signal,p=>{
+    if(p.connection==='recovering')controller.abort()
+  }),{name:'AbortError'})
+  assert.equal(posts,1)
+})
+
+test('invalid upload input and unconfigured providers are not retried',async()=>{
+  for(const status of [400,401,403,409,413,503]){
+    let posts=0
+    const api=setup(async()=>{posts++;return response({code:'reader_unconfigured',detail:'설정 확인 필요'},status)})
+    await assert.rejects(api.createApiAnalyzer('https://api.example.test')(snapshot,new AbortController().signal),/설정 확인 필요/)
+    assert.equal(posts,1)
+  }
 })

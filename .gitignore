@@ -35,3 +35,13 @@ __pycache__/
 # Poster rendering scratch dependencies and contact-bearing submission original
 /output/poster-2026-11-23/.build/
 /output/poster-2026-11-23/reference/user-edited-poster.hwpx
+
+# Raw research captures with embedded tokens or third-party API keys
+/docs/research/context-guard-b691-2026-12-06/govuk.html
+/docs/research/context-guard-b691-2026-12-06/microsoft.html
+/docs/research/context-guard-b699-2026-12-06/korea-mobile-id.html
+/docs/research/context-guard-b703-2026-12-06/govuk.html
+/docs/research/context-guard-b703-2026-12-06/microsoft.html
+/docs/research/context-guard-b703-2026-12-06/korea-mobile-id.html
+/docs/research/context-guard-b703-2026-12-06/github.html
+/docs/research/context-guard-b703-2026-12-06/seoul.html

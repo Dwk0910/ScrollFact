@@ -1,0 +1,102 @@
+{
+  "judgments" : [ {
+    "candidateMeaning" : "브라우저 재시작 시 마스터 비밀번호 요구와 PIN 해제 옵션을 다루는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-18", "section-19" ],
+    "fieldId" : "field-1",
+    "reason" : "순수한 조직적 레이블로 사실적 주장을 직접 담고 있지 않아요.",
+    "sourceMeaning" : "브라우저 확장 프로그램 재시작 시 마스터 비밀번호 요구 및 PIN 설정 시 옵션 해제에 대한 내용",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "기본적으로 브라우저 확장 프로그램은 선택한 볼트 타임아웃 동작에 따라 마스터 비밀번호로 로그인하거나 잠금을 해제하며, 브라우저 창 닫은 후 마스터 비밀번호 대신 PIN으로 해제하려면 PIN 설정 시 관련 옵션을 해제해야 한다는 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-18", "section-19" ],
+    "fieldId" : "field-2",
+    "reason" : "원문의 규정과 조건을 정확히 반영하고 있어요.",
+    "sourceMeaning" : "원문은 브라우저 확장 프로그램이 기본적으로 선택된 타임아웃 액션에 따라 마스터 비밀번호로 로그인 또는 해제할 것을 요구하며, 창을 닫은 후 PIN으로 해제하려면 PIN 설정 시 옵션을 해제하라고 규정함",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "이 설명이 브라우저 확장 프로그램 재시작 시 인증 수단에만 적용되고 다른 앱이나 타임아웃 시간 설정에는 영향을 주지 않는다는 경계 설정",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-18", "section-19" ],
+    "fieldId" : "field-3",
+    "reason" : "설명의 적용 범위를 올바르게 한정하고 있어요.",
+    "sourceMeaning" : "원문은 브라우저 확장 프로그램 및 창 닫힘/재시작 상황의 잠금 해제 설정에 대해 다룸",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "신뢰할 수 있는 기기에서의 잠금 및 로그아웃 조건을 나타내는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-29" ],
+    "fieldId" : "field-4",
+    "reason" : "사실 주장을 단독으로 수행하지 않는 제목 레이블이에요.",
+    "sourceMeaning" : "신뢰할 수 있는 기기 사용 시 생체 인식/PIN 필수 및 미설정 시 로그아웃 처리 규정",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "볼트 타임아웃 시 기본 동작은 잠금이지만 신뢰할 수 있는 기기에서는 생체 인식이나 PIN을 반드시 활성화해야 하며, 활성화하지 않으면 세션 타임아웃 시 잠금 대신 항상 로그아웃된다는 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-25", "section-29" ],
+    "fieldId" : "field-5",
+    "reason" : "원문의 조건과 결과를 정확하게 설명하고 있어요.",
+    "sourceMeaning" : "원문은 신뢰할 수 있는 기기를 사용할 때 볼트 해제를 위해 생체 인식이나 PIN을 반드시 활성화해야 하며, 활성화되지 않은 경우 세션 타임아웃 시 잠금이 아닌 항상 로그아웃 처리된다고 규정함",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "신뢰할 수 있는 기기 사용 시의 타임아웃 동작에만 적용되고 일반 기기나 타임아웃 시간 설정에는 영향을 주지 않는다는 범위 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-29" ],
+    "fieldId" : "field-6",
+    "reason" : "적용 범위를 정확히 제한하고 있어요.",
+    "sourceMeaning" : "해당 조건은 신뢰할 수 있는 기기에서의 타임아웃 동작에 적용됨",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "신뢰할 수 있는 기기 환경에서의 타임아웃 액션 예외를 나타내는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-29" ],
+    "fieldId" : "field-7",
+    "reason" : "구조적 레이블에 해당해요.",
+    "sourceMeaning" : "신뢰할 수 있는 기기에서 생체 인증/PIN 미설정 시 로그아웃으로 고정되는 예외 사항",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "기본 타임아웃 액션으로 잠금을 설정하더라도 신뢰할 수 있는 기기를 사용하면서 생체 인증이나 PIN을 활성화하지 않은 경우 세션 타임아웃 시 잠금 대신 항상 로그아웃 처리된다는 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-25", "section-29" ],
+    "fieldId" : "field-8",
+    "reason" : "원문의 예외 조건을 정확히 반영하고 있어요.",
+    "sourceMeaning" : "원문은 신뢰할 수 있는 기기 사용 시 생체 인식 또는 PIN이 활성화되지 않으면 세션 타임아웃 시 잠금이 아닌 항상 로그아웃된다고 명시함",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "신뢰할 수 있는 기기 환경에서 생체 인증이나 PIN이 설정되지 않았을 때 타임아웃 동작이 로그아웃으로 고정되는 예외를 설명하는 범위",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-29" ],
+    "fieldId" : "field-9",
+    "reason" : "설명의 경계를 정확하게 기술하고 있어요.",
+    "sourceMeaning" : "신뢰할 수 있는 기기 환경에서의 로그아웃 고정 예외 조건",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "브라우저 확장 프로그램 재시작 시 PIN 해제 예외 설정을 나타내는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-19" ],
+    "fieldId" : "field-10",
+    "reason" : "조직적 레이블이에요.",
+    "sourceMeaning" : "브라우저 창 닫은 후 마스터 비밀번호 대신 PIN으로 해제하는 옵션 설정",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "브라우저 확장 프로그램은 기본적으로 선택한 타임아웃 액션에 따라 마스터 비밀번호로 로그인/해제하도록 요구하지만, PIN 설정 시 관련 옵션을 해제하면 마스터 비밀번호 대신 PIN으로 해제할 수 있다는 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-18", "section-19" ],
+    "fieldId" : "field-11",
+    "reason" : "원문의 기본 규칙과 예외 옵션 설정을 정확히 전달하고 있어요.",
+    "sourceMeaning" : "원문은 기본적으로 마스터 비밀번호 요구 동작을 수행하나, 창 닫은 후 PIN으로 해제하려면 PIN 설정 시 옵션을 해제하라고 규정함",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "브라우저 재시작 시 마스터 비밀번호 요구 기본 설정에 대해 PIN으로 해제하기 위한 예외 옵션 설정 방법을 안내하는 경계",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "section-19" ],
+    "fieldId" : "field-12",
+    "reason" : "설명의 한계를 올바르게 규정하고 있어요.",
+    "sourceMeaning" : "브라우저 재시작 시 PIN 해제 옵션 설정 방법의 범위",
+    "verdict" : "supported"
+  } ],
+  "flaggedCardIds" : [ ],
+  "status" : "wording_audited_not_quality_proof",
+  "acceptedCardIds" : [ "b786-context-1", "b786-context-2", "b787-context-1", "b787-context-2" ]
+}

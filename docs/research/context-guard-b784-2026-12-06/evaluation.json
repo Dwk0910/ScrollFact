@@ -1,0 +1,42 @@
+{
+  "qualityPass": false,
+  "firstModelEvaluationOfUrl": true,
+  "scope": "default visible tab in downloaded HTML; not full tab or browser extension test",
+  "requiredRelationshipsPresent": 0,
+  "requiredRelationshipsTotal": 3,
+  "cards": 0,
+  "protocolCompleted": true,
+  "examples": 100,
+  "missingExampleFields": [],
+  "httpCalls": 2,
+  "elapsedMs": 22711,
+  "usage": {
+    "outputIncludingThoughts": 7005,
+    "promptTokenCount": 31109
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 503,
+      "classification": "HTTP_503",
+      "elapsedMs": 5488,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 15770,
+      "inputTokens": 31109,
+      "outputTokens": 2450,
+      "thinkingTokens": 4555
+    }
+  ],
+  "failure": "independent sentences were treated as self_contained without preserving cross-passage qualifications",
+  "sourceMappingCheck": "not completed: optional Python bs4 dependency unavailable; extraction does not prove browser anchoring",
+  "deployment": "unchanged B782"
+}

@@ -1,0 +1,82 @@
+{
+  "inspectionCount": 49,
+  "expectedSources": 49,
+  "validQuotes": [
+    {
+      "sourceId": "section-5",
+      "item": 0,
+      "quote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file."
+    },
+    {
+      "sourceId": "section-9",
+      "item": 0,
+      "quote": "Actual packing will happen on the next save of the blend-file."
+    },
+    {
+      "sourceId": "section-13",
+      "item": 0,
+      "quote": "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed."
+    },
+    {
+      "sourceId": "section-13",
+      "item": 1,
+      "quote": "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect."
+    },
+    {
+      "sourceId": "section-14",
+      "item": 0,
+      "quote": "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore."
+    },
+    {
+      "sourceId": "section-21",
+      "item": 0,
+      "quote": "However, if the final file exists already, it will use that file, instead of unpacking it."
+    },
+    {
+      "sourceId": "section-23",
+      "item": 0,
+      "quote": "if the final file exists already, it will overwrite it."
+    },
+    {
+      "sourceId": "section-25",
+      "item": 0,
+      "quote": "However, if the final file exists already, it will use that file, instead of unpacking it."
+    },
+    {
+      "sourceId": "section-27",
+      "item": 0,
+      "quote": "if the final file exists already, it will overwrite it."
+    },
+    {
+      "sourceId": "section-36",
+      "item": 0,
+      "quote": "If the original file path still exists, mark it as unpacked."
+    },
+    {
+      "sourceId": "section-36",
+      "item": 1,
+      "quote": "Note that it won’t be automatically reloaded from the drive."
+    },
+    {
+      "sourceId": "section-40",
+      "item": 0,
+      "quote": "If the original file path does not exist, mark it as unpacked and write it to drive."
+    },
+    {
+      "sourceId": "section-44",
+      "item": 0,
+      "quote": "Actual packing will happen on the next save of the blend-file."
+    }
+  ],
+  "invalidQuotes": [
+    {
+      "sourceId": "section-37",
+      "item": 0,
+      "original": "Overwrite <original file path>",
+      "quote": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+      "matchingOtherIds": [
+        "section-38"
+      ]
+    }
+  ]
+}

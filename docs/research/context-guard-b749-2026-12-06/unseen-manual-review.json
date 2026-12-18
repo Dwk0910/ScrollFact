@@ -1,0 +1,40 @@
+{
+  "scope": "B749 first evaluation of Syncthing Folder Types; manual review, not an exhaustive gold standard",
+  "source": "https://docs.syncthing.net/users/foldertypes.html",
+  "reviewedPairs": 99,
+  "unresolvedResponses": 0,
+  "semanticQualityPassed": false,
+  "missedLinks": [
+    {
+      "pairId": "p82",
+      "a": "section-9",
+      "b": "section-10",
+      "reason": "로컬 변경 보존을 설명할 때, 명시적 되돌리기는 변경을 제거한다는 조건이 필요하다. 단순 조작 안내로 제외했다."
+    },
+    {
+      "pairId": "p83",
+      "a": "section-9",
+      "b": "section-11",
+      "reason": "원격 후속 변경이 발생하면 클러스터 버전이 승리한다. 로컬 변경 보존의 범위·시점 제한을 부가 설명으로 제외했다."
+    }
+  ],
+  "positiveReview": [
+    {
+      "id": "p46",
+      "assessment": "버튼 표시 조건과 버튼 효과의 설명 연결은 유용할 수 있으나, 표시 조건의 예외로 분류하기에는 약함"
+    },
+    {
+      "id": "p54",
+      "assessment": "지시어 this button의 대상 및 표시 조건 연결은 타당함"
+    },
+    {
+      "id": "p99",
+      "assessment": "Revert의 동작 설명 연결은 타당하나, section-9 보존 주장에 대한 예외 누락을 대신하지 못함"
+    }
+  ],
+  "inventoryWeaknesses": [
+    "section-8에서 비전파 제한 대신 권장 사용처만 후보 인용으로 선택",
+    "section-9의 로컬/다른 장치 상태 구분을 조건 후보로 수집하지 않음"
+  ],
+  "nextHypothesis": "조작 명칭 차이만으로 제외하지 않고, B가 A에서 약속한 동일 상태를 조건부로 종료·변경하는지 확인한다. 단순 실행 절차는 계속 제외한다."
+}

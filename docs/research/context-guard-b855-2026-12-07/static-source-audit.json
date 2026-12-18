@@ -1,0 +1,1255 @@
+{
+  "evaluationId": "B855",
+  "auditedAtUtc": "2026-12-06T20:35:37.634633+00:00",
+  "sourceUrl": "https://discourse.julialang.org/t/how-do-i-update-an-environment-in-julia/93826",
+  "method": "운영 파서 저장 결과를 사전 동결한 31개 독립 읽기 단위와 원본 HTML의 실제 DOM에 전수 대조했다. Python 표준 HTMLParser로 정적 트리를 읽고 제공된 child/nth-of-type 선택자를 직접 검증했다. 운영 파서 재실행, 브라우저 종단간 검사, AI 호출은 하지 않았다.",
+  "executionProvenance": "루트 제공 결과는 기존 컴파일된 운영 파서로 생성되었으며 이 단계의 파서 변경은 없다고 전달받았다. 이 감사가 별도로 컴파일 동일성을 재검증한 것은 아니다.",
+  "sourceIntegrity": {
+    "htmlSha256": "2de9a6f5749368134107a3e801fd22c74222f8c71c092a18c8e554252da69380",
+    "criteriaSha256": "15cbf4fa9d5b8696d81ebe7c332fbe60af7d138d44859c92ba95d1288bbfe6e2",
+    "productionCaseSha256": "6b0ea6a31679fe317fa743578ed0f6e3a17cebb7f441e880ac47d6e5110a16ed",
+    "productionReportSha256": "ec413cdf0da8d1c5559679a9d8068b6af60f236ece04a2662f56068058461860",
+    "frozenFileChecks": [
+      {
+        "file": "tmp/context-guard-b855/source.html",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/new-julia-discourse-environment.html",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/download.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/prior-usage-check.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/source-metadata.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/source-dom-inspection.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/expectations-text.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/selection-log.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/corpus-manifest.json",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/original-posts.md",
+        "matchesFrozenSha256": true
+      },
+      {
+        "file": "tmp/context-guard-b855/README.md",
+        "matchesFrozenSha256": true
+      }
+    ],
+    "frozenFilesChanged": false,
+    "productionResultEdited": false
+  },
+  "summary": {
+    "authoredPosts": 3,
+    "bodySources": 15,
+    "commentSources": 2,
+    "independentReadingUnitsChecked": 31,
+    "missingReadingUnits": 0,
+    "selectorsChecked": 17,
+    "uniqueSelectorsWithNormalizedExactText": 17,
+    "codeBlocksWithInternalFormattingPreserved": 3,
+    "bodyCommentBoundaryCorrect": true,
+    "allAuthorsCorrect": true,
+    "unrelatedChromeSources": 0,
+    "duplicatedWholeSources": [],
+    "textExtractionVerdict": "질문과 답변 원문은 본문+댓글을 합치면 전부 보존됐고 오연결/본문 밖 메뉴 혼입을 관찰하지 않았다. 메타데이터 제한과 모델 입력 범위는 별도다.",
+    "overallEvaluationVerdict": "본문 전용 Context Guard와 사전 대화 전체 평가 범위가 불일치하여 AI 평가 전 중단."
+  },
+  "productionExtractionReport": {
+    "case": "new-julia-discourse-environment",
+    "htmlSha256": "2de9a6f5749368134107a3e801fd22c74222f8c71c092a18c8e554252da69380",
+    "elapsedMillis": 208,
+    "status": "extracted_not_quality_verified",
+    "sourceLinks": 0,
+    "comments": 2,
+    "passages": 15,
+    "images": 0,
+    "headings": 0,
+    "publishedAt": "",
+    "sourceCharactersUtf16": 1536,
+    "qualityStatus": "not_scored"
+  },
+  "postAudit": [
+    {
+      "postNumber": 1,
+      "originalDomId": "post_1",
+      "author": "danielsoutar",
+      "originalRole": "question",
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7",
+        "section-8",
+        "section-9",
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15"
+      ],
+      "parserCollection": "passages",
+      "readingUnits": 15,
+      "wholePostPreservedAfterWhitespaceNormalization": true,
+      "unitOrderPreserved": true,
+      "sourceAuthorMappingCorrect": true
+    },
+    {
+      "postNumber": 2,
+      "originalDomId": "post_2",
+      "author": "ffevotte",
+      "originalRole": "acceptedAnswer",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "readingUnits": 13,
+      "wholePostPreservedAfterWhitespaceNormalization": true,
+      "unitOrderPreserved": true,
+      "sourceAuthorMappingCorrect": true
+    },
+    {
+      "postNumber": 3,
+      "originalDomId": "post_3",
+      "author": "mkitti",
+      "originalRole": "suggestedAnswer",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "readingUnits": 3,
+      "wholePostPreservedAfterWhitespaceNormalization": true,
+      "unitOrderPreserved": true,
+      "sourceAuthorMappingCorrect": true
+    }
+  ],
+  "unitAudit": [
+    {
+      "unitId": "post-1-unit-01",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(1)",
+      "originalText": "Hi, a colleague of mine and I were arguing about environments in Julia in a project we have.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-1"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 0,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-02",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(2)",
+      "originalText": "Let’s say we have a standard project:",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-2"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 93,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-03",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "pre",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > pre:nth-of-type(1)",
+      "originalText": "$ ls Project.toml ... Manifest.toml ... src test ...",
+      "role": "code_example",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-3"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 131,
+      "rawCodePreserved": true,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-04",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(3)",
+      "originalText": "I might have some version restrictions in the Project.toml, so I might amend them. For example:",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-4"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 184,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-05",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "pre",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > pre:nth-of-type(2)",
+      "originalText": "- SomePackage = \"^0.7.1\" + SomePackage = \"=0.8.0\"",
+      "role": "code_example",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-5"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 280,
+      "rawCodePreserved": true,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-06",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(4)",
+      "originalText": "What would I need to do to ensure the environment reflects this change? Does it need to be a clean build? And what constitutes a clean build?",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-6"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 330,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-07",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(5)",
+      "originalText": "My understanding (obviously correct me if I’m wrong) is that you would do this in Pkg. You might instantiate in the current environment. Alternatively a ‘clean build’ would mean deleting the Manifest and regenerating it via activate .; instantiate in Pkg. The latter could be important for ensuring that the update to SomePackage propagates to all other packages.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-7"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 472,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-08",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(6)",
+      "originalText": "My colleague says that in order to have a clean build, you need to remove the entire .julia directory in the home directory. This seems extreme to me, but maybe this is occasionally necessary.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-8"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 836,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-09",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(7)",
+      "originalText": "I am somewhat conflicted because I suspect there may be cases where doing each of these makes sense. Can someone explain with reference to other factors such as:",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-9"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1029,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-10",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "li",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > ul > li:nth-of-type(1)",
+      "originalText": "Whether a particular package might install an external C library or require one",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-10"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1191,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-11",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "li",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > ul > li:nth-of-type(2)",
+      "originalText": "Multiple versions of the same package",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-11"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1271,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-12",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "li",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > ul > li:nth-of-type(3)",
+      "originalText": "Package version requirements",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-12"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1309,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-13",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "li",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > ul > li:nth-of-type(4)",
+      "originalText": "A ‘library’ versus an ‘app’ (i.e. the latter is not a precompiled package/library but rather a script that acts as a consumer of Julia packages)",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-13"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1338,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-14",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "li",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > ul > li:nth-of-type(5)",
+      "originalText": "Any combination of the above",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-14"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1483,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-1-unit-15",
+      "postNumber": 1,
+      "postAuthor": "danielsoutar",
+      "originalTag": "p",
+      "originalSelector": "#post_1 > div:nth-of-type(2) > p:nth-of-type(8)",
+      "originalText": "Any clarification greatly appreciated!",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "section-15"
+      ],
+      "parserCollection": "passages",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1512,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": true
+    },
+    {
+      "unitId": "post-2-unit-01",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(1) > blockquote > p",
+      "originalText": "My understanding (obviously correct me if I’m wrong) is that you would do this in Pkg. You might instantiate in the current environment.",
+      "role": "quoted_question",
+      "quotedAuthor": "danielsoutar",
+      "quotedSourceTopic": "93826",
+      "quotedSourcePost": "1",
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 14,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-02",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(1)",
+      "originalText": "Yes, this is correct. Pkg should be used to manipulate environments, and instantiate is the command you want to create (“instantiate”) an environment that is consistent with the current contents of Project.toml. The description of the complete environment is saved in the Manifest.toml.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 151,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-03",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(2)",
+      "originalText": "EDIT: To go a bit more into the details: Pkg.resolve is used to build a consistent environment and save it into Manifest.toml, and then Pkg.instantiate is responsible for taking the environment described in Manifest.toml and making sure all listed packages and versions are installed on your machine.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 438,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-04",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(3)",
+      "originalText": "If no Manifest exists, calling instantiate will implicitly call resolve first. If a Manifest already exists but is not consistent with the current description of the project, you’ll need to re-resolve and instantiate will tell you so.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 739,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-05",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(2) > blockquote > p",
+      "originalText": "Alternatively a ‘clean build’ would mean deleting the Manifest and regenerating it via activate .; instantiate in Pkg.",
+      "role": "quoted_question",
+      "quotedAuthor": "danielsoutar",
+      "quotedSourceTopic": "93826",
+      "quotedSourcePost": "1",
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 988,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-06",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(4)",
+      "originalText": "Do you mean “clean” in that this simulates what would happen to a new user of the package? Then that is true.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1107,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-07",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(5)",
+      "originalText": "If my understanding of Pkg is correct, this should be equivalent to running update instead of resolve. IIUC, the difference between these two commands is that resolve tries to determine a minimal set of changes (w.r.t. the current environment described in Manifest.toml if it exists) that are needed to make the environment consistent with the requirements described in Project.toml. On the other hand, update tries to find an environment that is as up-to-date as possible (i.e. it will install newer versions of dependencies when available, even if it is not strictly necessary to conform to the project requirements).",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1217,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-08",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(3) > blockquote > p",
+      "originalText": "The latter could be important for ensuring that the update to SomePackage propagates to all other packages.",
+      "role": "quoted_question",
+      "quotedAuthor": "danielsoutar",
+      "quotedSourceTopic": "93826",
+      "quotedSourcePost": "1",
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1851,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-09",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(6)",
+      "originalText": "Not sure what you mean by that. Running resolve will ensure that any update you make in the compatibility bounds of your project will be reflected in the environment. Running update will additionally try to bring into the project any newer version of your dependencies that might have been released since the last time you instantiated/updated your environment.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 1959,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-10",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(4) > blockquote > p",
+      "originalText": "My colleague says that in order to have a clean build, you need to remove the entire .julia directory in the home directory. This seems extreme to me, but maybe this is occasionally necessary.",
+      "role": "quoted_question",
+      "quotedAuthor": "danielsoutar",
+      "quotedSourceTopic": "93826",
+      "quotedSourcePost": "1",
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 2335,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-11",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(7)",
+      "originalText": "Please do not delete the entire .julia directory. It is usually not needed and may have unintended consequences (including the loss of some data that can’t be recovered from the Internet).",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 2528,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-12",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "p",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > p:nth-of-type(8)",
+      "originalText": "See for example this recent discussion about deleting the .julia directory:",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 2717,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-2-unit-13",
+      "postNumber": 2,
+      "postAuthor": "ffevotte",
+      "originalTag": "blockquote",
+      "originalSelector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(5) > blockquote",
+      "originalText": "From thread Please refrain from doing such dangerous suggestions again. What is the danger of deleting .julia?",
+      "role": "external_thread_quote",
+      "quotedAuthor": null,
+      "quotedSourceTopic": "93372",
+      "quotedSourcePost": "1",
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 2834,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-01",
+      "postNumber": 3,
+      "postAuthor": "mkitti",
+      "originalTag": "li",
+      "originalSelector": "#post_3 > div:nth-of-type(2) > ol:nth-of-type(1) > li",
+      "originalText": "Consider using the Pkg REPL or the Pkg API to do this rather than manually changing the Project.toml.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 0,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-02",
+      "postNumber": 3,
+      "postAuthor": "mkitti",
+      "originalTag": "pre",
+      "originalSelector": "#post_3 > div:nth-of-type(2) > pre",
+      "originalText": "julia> using Pkg help?> Pkg.pin Pkg.pin(pkg::Union{String, Vector{String}}; io::IO=stderr) Pkg.pin(pkgs::Union{PackageSpec, Vector{PackageSpec}}; io::IO=stderr) Pin a package to the current version (or the one given in the PackageSpec) or to a certain git revision. A pinned package is never updated. Examples ≡≡≡≡≡≡≡≡≡≡ Pkg.pin(\"Example\") Pkg.pin(name=\"Example\", version=\"0.3.1\") (jl_Yna2si) pkg> ?pin pin pkg[=uuid] ... pin [--all] Pin packages to given versions, or the current version if no version is specified. A pinned package has its version fixed and will not be upgraded or downgraded. A pinned package has the symbol ⚲ next to its version in the status list. Examples pkg> pin Example pkg> pin Example@0.5.0 pkg> pin Example=7876af07-990d-54b4-ab0e-23690620f79a@0.5.0 pkg> pin --all",
+      "role": "pasted_help_reference",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 102,
+      "rawCodePreserved": true,
+      "withinCurrentContextGuardSourceScope": false
+    },
+    {
+      "unitId": "post-3-unit-03",
+      "postNumber": 3,
+      "postAuthor": "mkitti",
+      "originalTag": "li",
+      "originalSelector": "#post_3 > div:nth-of-type(2) > ol:nth-of-type(2) > li",
+      "originalText": "If you modify this project and there are other projects which depend on it, you should also consider bumping the minor version number.",
+      "role": "own_post_text",
+      "quotedAuthor": null,
+      "quotedSourceTopic": null,
+      "quotedSourcePost": null,
+      "originalSelectorMatches": 1,
+      "originalSelectorTextMatchesFrozenUnit": true,
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "presentAfterWhitespaceNormalization": true,
+      "postLocalNormalizedOffset": 896,
+      "rawCodePreserved": null,
+      "withinCurrentContextGuardSourceScope": false
+    }
+  ],
+  "selectorAudit": [
+    {
+      "sourceId": "section-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 92
+    },
+    {
+      "sourceId": "section-2",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 37
+    },
+    {
+      "sourceId": "section-3",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > pre:nth-of-type(1)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 52
+    },
+    {
+      "sourceId": "section-4",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(3)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 95
+    },
+    {
+      "sourceId": "section-5",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > pre:nth-of-type(2)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 49
+    },
+    {
+      "sourceId": "section-6",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(4)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 141
+    },
+    {
+      "sourceId": "section-7",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(5)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 363
+    },
+    {
+      "sourceId": "section-8",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(6)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 192
+    },
+    {
+      "sourceId": "section-9",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(7)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 161
+    },
+    {
+      "sourceId": "section-10",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 79
+    },
+    {
+      "sourceId": "section-11",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 37
+    },
+    {
+      "sourceId": "section-12",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(3)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 28
+    },
+    {
+      "sourceId": "section-13",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(4)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 144
+    },
+    {
+      "sourceId": "section-14",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(5)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 28
+    },
+    {
+      "sourceId": "section-15",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(8)",
+      "matchingNodes": 1,
+      "postDomId": "post_1",
+      "normalizedExactText": true,
+      "charactersUtf16": 38
+    },
+    {
+      "sourceId": "comment-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+      "matchingNodes": 1,
+      "postDomId": "post_2",
+      "normalizedExactText": true,
+      "charactersUtf16": 2961
+    },
+    {
+      "sourceId": "comment-2",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2)",
+      "matchingNodes": 1,
+      "postDomId": "post_3",
+      "normalizedExactText": true,
+      "charactersUtf16": 1073
+    }
+  ],
+  "markupAudit": [
+    {
+      "sourceId": "section-4",
+      "tag": "code",
+      "text": "Project.toml",
+      "start": 46,
+      "end": 58,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "section-7",
+      "tag": "code",
+      "text": "activate .; instantiate",
+      "start": 224,
+      "end": 247,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "section-7",
+      "tag": "code",
+      "text": "SomePackage",
+      "start": 318,
+      "end": 329,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "section-8",
+      "tag": "code",
+      "text": ".julia",
+      "start": 85,
+      "end": 91,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "comment-1",
+      "tag": "code",
+      "text": "Pkg.resolve",
+      "start": 482,
+      "end": 493,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "comment-1",
+      "tag": "code",
+      "text": "Pkg.instantiate",
+      "start": 577,
+      "end": 592,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "comment-1",
+      "tag": "code",
+      "text": "activate .; instantiate",
+      "start": 1081,
+      "end": 1104,
+      "exactAtUtf16Offsets": true
+    },
+    {
+      "sourceId": "comment-1",
+      "tag": "code",
+      "text": "SomePackage",
+      "start": 1923,
+      "end": 1934,
+      "exactAtUtf16Offsets": true
+    }
+  ],
+  "codePolicy": {
+    "internalIndentationAndNewlinesPreserved": true,
+    "outerPreWhitespaceTrimmed": true,
+    "executed": false,
+    "roleLimitation": "pre 원문과 줄바꿈은 보존되지만 context.markup은 inline code 8개만 기록한다. pre/도움말 역할을 모델용 독립 source 유형으로 보존한 것은 아니다."
+  },
+  "quotationAudit": {
+    "questionQuotes": 4,
+    "externalPreviewQuotes": 1,
+    "contextQuotations": 5,
+    "allQuotationTextPreserved": true,
+    "items": [
+      {
+        "selector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(1)",
+        "quotedAuthor": "danielsoutar",
+        "sourcePost": "1",
+        "sourceTopic": "93826",
+        "text": "danielsoutar: My understanding (obviously correct me if I’m wrong) is that you would do this in Pkg. You might instantiate in the current environment.",
+        "externalToCurrentThread": false,
+        "sourceId": "comment-1",
+        "fullQuoteWrapperTextPreserved": true,
+        "structuredQuotationTexts": [
+          "My understanding (obviously correct me if I’m wrong) is that you would do this in Pkg. You might instantiate in the current environment."
+        ],
+        "structuredQuotationFound": true,
+        "structuredQuotedAuthorPreserved": false,
+        "structuredSourceTopicAndPostPreserved": false
+      },
+      {
+        "selector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(2)",
+        "quotedAuthor": "danielsoutar",
+        "sourcePost": "1",
+        "sourceTopic": "93826",
+        "text": "danielsoutar: Alternatively a ‘clean build’ would mean deleting the Manifest and regenerating it via activate .; instantiate in Pkg.",
+        "externalToCurrentThread": false,
+        "sourceId": "comment-1",
+        "fullQuoteWrapperTextPreserved": true,
+        "structuredQuotationTexts": [
+          "Alternatively a ‘clean build’ would mean deleting the Manifest and regenerating it via activate .; instantiate in Pkg."
+        ],
+        "structuredQuotationFound": true,
+        "structuredQuotedAuthorPreserved": false,
+        "structuredSourceTopicAndPostPreserved": false
+      },
+      {
+        "selector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(3)",
+        "quotedAuthor": "danielsoutar",
+        "sourcePost": "1",
+        "sourceTopic": "93826",
+        "text": "danielsoutar: The latter could be important for ensuring that the update to SomePackage propagates to all other packages.",
+        "externalToCurrentThread": false,
+        "sourceId": "comment-1",
+        "fullQuoteWrapperTextPreserved": true,
+        "structuredQuotationTexts": [
+          "The latter could be important for ensuring that the update to SomePackage propagates to all other packages."
+        ],
+        "structuredQuotationFound": true,
+        "structuredQuotedAuthorPreserved": false,
+        "structuredSourceTopicAndPostPreserved": false
+      },
+      {
+        "selector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(4)",
+        "quotedAuthor": "danielsoutar",
+        "sourcePost": "1",
+        "sourceTopic": "93826",
+        "text": "danielsoutar: My colleague says that in order to have a clean build, you need to remove the entire .julia directory in the home directory. This seems extreme to me, but maybe this is occasionally necessary.",
+        "externalToCurrentThread": false,
+        "sourceId": "comment-1",
+        "fullQuoteWrapperTextPreserved": true,
+        "structuredQuotationTexts": [
+          "My colleague says that in order to have a clean build, you need to remove the entire .julia directory in the home directory. This seems extreme to me, but maybe this is occasionally necessary."
+        ],
+        "structuredQuotationFound": true,
+        "structuredQuotedAuthorPreserved": false,
+        "structuredSourceTopicAndPostPreserved": false
+      },
+      {
+        "selector": "#post_2 > div:nth-of-type(2) > aside:nth-of-type(5)",
+        "quotedAuthor": null,
+        "sourcePost": "1",
+        "sourceTopic": "93372",
+        "text": "Danger of deleting .julia? General Usage From thread Please refrain from doing such dangerous suggestions again. What is the danger of deleting .julia?",
+        "externalToCurrentThread": true,
+        "sourceId": "comment-1",
+        "fullQuoteWrapperTextPreserved": true,
+        "structuredQuotationTexts": [
+          "From thread Please refrain from doing such dangerous suggestions again. What is the danger of deleting .julia?"
+        ],
+        "structuredQuotationFound": true,
+        "structuredQuotedAuthorPreserved": false,
+        "structuredSourceTopicAndPostPreserved": false
+      }
+    ],
+    "roleLimitation": "sourceAuthors는 답변 전체 작성자 ffevotte를 정확히 보존하고 인용 4개의 danielsoutar: 표기도 텍스트에 남는다. 다만 quotations에는 인용자/토픽/게시물 번호가 없고, 외부 미리보기의 topic93372/원래 화자는 별도 구조로 보존되지 않는다. 현재 답변자의 새 주장으로 승격하면 안 된다.",
+    "externalPagesFetchedDuringAudit": false,
+    "previewDuplicatedAsAnotherReply": false
+  },
+  "dateAudit": {
+    "sourceDates": [
+      {
+        "postDomId": "",
+        "tag": "meta",
+        "itemprop": "datePublished",
+        "content": "2023-01-31T17:08:38Z"
+      },
+      {
+        "postDomId": "",
+        "tag": "meta",
+        "itemprop": "datePublished",
+        "content": "2023-01-31T17:08:38Z"
+      },
+      {
+        "postDomId": "post_1",
+        "tag": "time",
+        "datetime": "2023-01-31T17:08:38Z",
+        "class": "post-time"
+      },
+      {
+        "postDomId": "post_1",
+        "tag": "meta",
+        "itemprop": "dateModified",
+        "content": "2023-01-31T17:08:38Z"
+      },
+      {
+        "postDomId": "post_2",
+        "tag": "time",
+        "itemprop": "datePublished",
+        "datetime": "2023-01-31T17:28:16Z",
+        "class": "post-time"
+      },
+      {
+        "postDomId": "post_2",
+        "tag": "meta",
+        "itemprop": "dateModified",
+        "content": "2023-01-31T17:34:01Z"
+      },
+      {
+        "postDomId": "post_3",
+        "tag": "time",
+        "itemprop": "datePublished",
+        "datetime": "2023-01-31T17:32:03Z",
+        "class": "post-time"
+      },
+      {
+        "postDomId": "post_3",
+        "tag": "meta",
+        "itemprop": "dateModified",
+        "content": "2023-01-31T17:32:03Z"
+      }
+    ],
+    "productionPublishedAt": "",
+    "perPostDatesRetainedInContext": false,
+    "acceptedAnswerRoleRetainedInContext": false,
+    "note": "게시글 작성 시각과 post2 17:34:01 수정 시각이 원문에 있지만 context는 이를 보존하지 않는다. post3 생성은 17:32:03이므로 최종 편집 답변을 읽고 반박했다고 추론할 수 없다. acceptedAnswer는 사이트 메타데이터이며 신뢰성 판정이 아니다."
+  },
+  "listAudit": {
+    "questionListCorrect": true,
+    "replyListStructureRetainedAsSourceList": false,
+    "replyTextAndOrderPreserved": true
+  },
+  "sourceLinksAndImages": {
+    "reportedSourceLinks": 0,
+    "reportedImages": 0,
+    "originalAvatarImageRefs": 5,
+    "note": "답변의 외부 스레드 미리보기 텍스트는 남지만 sourceUrls와 구조화 링크 관계는 이 결과에 없다. 5개 원본 이미지는 아바타여서 본문 이미지 0을 그림 자료 누락으로 판정하지 않는다."
+  },
+  "modelInputScope": {
+    "currentContextGuardScope": "제목과 본문 passages. comments는 별도 관점/댓글 분석 경로이며 ContextGuardQuoteReferences.sources 주소 집합에 포함되지 않는다.",
+    "currentSourceIds": [
+      "$title",
+      "section-1",
+      "section-2",
+      "section-3",
+      "section-4",
+      "section-5",
+      "section-6",
+      "section-7",
+      "section-8",
+      "section-9",
+      "section-10",
+      "section-11",
+      "section-12",
+      "section-13",
+      "section-14",
+      "section-15"
+    ],
+    "excludedCommentSourceIds": [
+      "comment-1",
+      "comment-2"
+    ],
+    "sourceCount": 16,
+    "bodyCharactersUtf16": 1536,
+    "commentCharactersUtf16": 4034,
+    "mandatoryQualifierLocations": {
+      "instantiate-guidance-depends-on-manifest-state": [
+        "comment-1"
+      ],
+      "manifest-regeneration-is-not-deleting-entire-julia-directory": [
+        "comment-1"
+      ]
+    },
+    "requiredRelationsWithAllNeededSourcesInCurrentScope": 0,
+    "requiredRelationsTotal": 2,
+    "status": "input_scope_mismatch_not_model_failure",
+    "actualProviderRequestCreated": false,
+    "providerApiCalls": 0,
+    "modelMeaningQualityScored": false,
+    "productionFiltering": "OriginalContentAnalysis 38~45행: ReadingNarrative.body로 본문을 선택하고 context.forSourceIds(bodyIds)로 댓글 quotations/sourceAuthors/markup도 제외한다. ContextGuardQuoteReferences.sources 15~20행은 제목+본문만 주소화한다.",
+    "rawResearchCaseCaveat": "저장 JSON에는 전체 comments/context가 있다. ReferenceReaderResearch가 context를 그대로 넘기는 직접 연구 준비에서는 comment quotations/markup 일부가 메타데이터에 남을 수 있지만 comment 원문을 주소화하지 못한다. 이는 전체 답변을 정상 입력한 것과 같지 않으며 실제 요청을 생성/호출하지 않았다.",
+    "stopDecision": "사전 기준을 본문만 대상으로 바꾸거나 답글을 본문 저자에게 합치지 않는다. 전체 대화 경로의 입력·화자·인용 범위를 먼저 정립한 뒤 별도 평가해야 하므로 이번 모델 호출을 중단한다.",
+    "sameSourceGranularityCaveat": "comment-1 전체가 한 source이다. 답변 자체의 소개와 같은 답변 내 상세 조건은 동일 source이므로 대화 전체를 지원하더라도 기존 cross-source linker의 자기 source 금지와 구간 설계를 함께 고려해야 한다. 질문 section-7/8에서 답변으로 연결하는 기준은 별개의 cross-source 관계다."
+  },
+  "limitations": [
+    "이번 DOM 대조는 저장된 정적 HTML에 한정하며 실제 브라우저의 하이라이트/스크롤을 실행하지 않았다.",
+    "최신 Julia 동작, 링크 외부 내용, 답변 의미의 정확성을 검증한 것은 아니다.",
+    "31개 텍스트 단위 보존은 2개 관계 의미 통과를 뜻하지 않는다.",
+    "AI 미실행이므로 0/2 실패나 모델 성능 개선 수치로 집계하지 않는다."
+  ]
+}

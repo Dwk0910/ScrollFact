@@ -4,6 +4,19 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.*;
 
 class ListContextTest {
+    @Test void multiParagraphItemsKeepTheirOwnOutcomeAndNestedItemsStaySeparate() {
+        var page=new HtmlParser().parseOriginal("""
+            <article><ol><li><p>Borrower cancels.</p><p>Borrower receives a credit.</p>
+            <ul><li><p>Special plan.</p><p>No credit.</p></li></ul></li>
+            <li><p>Host cancels.</p><p>Guest receives a refund.</p></li></ol></article>
+            ""","https://example.org/items");
+        var lists=page.context().lists();
+        assertThat(lists.get(0).items()).containsExactly(java.util.List.of("section-1","section-2"),java.util.List.of("section-5","section-6"));
+        assertThat(lists.get(1).items()).containsExactly(java.util.List.of("section-3","section-4"));
+        assertThat(page.context().forSourceIds(java.util.Set.of("section-2","section-5","section-6")).lists().get(0).items())
+            .containsExactly(java.util.List.of("section-2"),java.util.List.of("section-5","section-6"));
+        assertThatThrownBy(()->lists.get(0).items().get(0).clear()).isInstanceOf(UnsupportedOperationException.class);
+    }
     @Test void nestedListRelationshipsSurviveNarrativeProjectionWithoutInventingMissingParents() throws Exception {
         var page=new HtmlParser().parseOriginal("""
           <article><ol><li>대여 조건<ul><li>신청 후 승인<ol><li>추가 확인</li></ol></li></ul></li></ol>
@@ -16,6 +29,8 @@ class ListContextTest {
         var mapper=new com.fasterxml.jackson.databind.ObjectMapper();
         var old=mapper.readValue("{\"id\":\"a\",\"kind\":\"ul\",\"sourceIds\":[\"s1\"],\"precedingSourceId\":\"\"}",AnalysisModels.SourceList.class);
         assertThat(old.parentListId()).isEmpty();
+        assertThat(old.items()).isEmpty();
+        assertThat(mapper.valueToTree(old).has("items")).isFalse();
         assertThat(mapper.valueToTree(old).has("parentListId")).isFalse();
         var input=new AnalysisModels.EvaluationInput(new AnalysisModels.DocumentInfo("https://example.org/nested","목록"),page.passages(),java.util.List.of(),java.util.List.of(),p->{},page.context());
         var reader=new GeminiNarrativeReader("test","gemini-3-test",GeminiReader.endpoint("gemini-3-test"),mapper,

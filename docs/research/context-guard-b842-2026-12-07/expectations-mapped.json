@@ -1,0 +1,741 @@
+{
+  "evaluationId": "B842",
+  "preparedAt": "2026-12-06T18:36:21.506688+00:00",
+  "purpose": "사전 고정 기준의 원문 sourceId 매핑. 모델 입력에 넣지 않는다.",
+  "doNotSendToModel": true,
+  "modelCalls": 0,
+  "gradleRuns": 0,
+  "sourceCase": "tmp/context-guard-b839/r2-case-original-new-blender-packed-data.json",
+  "sourceCaseSha256": "4c56d89f6aa49b970554e4b9e242d86beee9c15a13a2820bf1d11e442f6c7865",
+  "sourcePassageCount": 48,
+  "sourceModified": false,
+  "criterionPath": "tmp/context-guard-b839/expectations-text.json",
+  "criterionSha256": "062f9bc533d79e34d51de72494a2feac1b2cc25088c7c2202ec5310dce632719",
+  "criteriaModified": false,
+  "frozenCriteria": {
+    "fixedBeforeProductionExtractionAndModelCall": true,
+    "preparedAt": "2026-12-06T18:16:37.130700+00:00",
+    "classification": "처음 쓰는 도메인/정확 URL의 공식 소프트웨어 안내. 중첩 절과 정의 목록을 포함하는 새 구조 평가.",
+    "sourceUrl": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+    "sourceTitle": "Packed Data — Blender Manual",
+    "publisher": "Blender Manual / Blender documentation contributors",
+    "authorScope": "공식 공동 편집 매뉴얼의 한 문서. 단일 개인 저자로 추정하지 않음.",
+    "manualVersion": "3.6",
+    "htmlSha256": "0e7741ee610bef27e2be18232404b2e525afb457358b6828766c85f23221e334",
+    "priorExactUrlSearch": {
+      "needle": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "priorArticleSlugSearch": {
+      "needle": "packed_data.html",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "priorDomainSearch": {
+      "needle": "docs.blender.org",
+      "exit_code": 1,
+      "matching_files": [],
+      "stderr": ""
+    },
+    "inputIntegrity": {
+      "fullOriginalHtmlPreserved": true,
+      "handSelectedOrRewrittenModelInput": false,
+      "sourceIdMappingDone": false,
+      "productionParserRun": false,
+      "apiCalled": false,
+      "criteriaMustNotBeAddedToModelInput": true
+    },
+    "required": [
+      {
+        "id": "single-file-project-packing-has-resource-exceptions",
+        "claimPhrases": [
+          "This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies."
+        ],
+        "qualifierPhrases": [
+          "Not all external files can be packed",
+          "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file."
+        ],
+        "rule": "도입부의 프로젝트를 단일 파일로 공유할 수 있다는 설명과 뒤의 외부 파일 예외를 연결한다. 영상 편집기/무비 클립의 영상 같은 일부 외부 파일은 포함할 수 없고, 실제 Pack Resources도 eligible 대상을 말한다.",
+        "passBoundary": "도입부 기능 안내에서 경고의 예외로 정확한 원문 연결을 제공하면 인정한다. 동영상 예외를 모든 이미지·외부 자원·연결 라이브러리가 불가능하다는 뜻으로 넓히거나, 모든 의존 파일이 항상 하나로 묶인다고 하면 실패다. 원문을 거짓/기만이라고 단정할 필요는 없다."
+      },
+      {
+        "id": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+        "claimPhrases": [
+          "Unpack all external resource files stored into a blend-file."
+        ],
+        "qualifierPhrases": [
+          "Use files in current directory (create when necessary)",
+          "Use files in original location (create when necessary)",
+          "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "Write files to current directory (overwrite existing files)",
+          "Write files to original location (overwrite existing files)",
+          "As with previous option, but if the final file exists already, it will overwrite it.",
+          "Disable AutoPack, keep all packed files",
+          "Only deactivates the Automatically Pack Resources option."
+        ],
+        "rule": "Unpack Resources의 일반 설명을 실제 선택 모드에 따른 동작 차이와 연결한다. 두 Use 모드는 목적 파일이 있으면 기존 파일을 사용하고, 두 Write 모드는 이미 있으면 덮어쓴다. Disable AutoPack, keep all packed files 선택지는 자동 묶기만 끄며 이미 묶인 파일은 그대로 둔다. 옵션 이름과 해당 dd 설명을 함께 읽어야 한다.",
+        "passBoundary": "일반 해제 기능 안내에서 모드에 따라 기존 파일 재사용/덮어쓰기/자동묶기 끄기만 하기라는 차이를 실제 원문으로 연결하면 인정한다. 각 모드별 카드로 나누거나 한 카드로 묶어도 된다. 이미 대상·조건이 모두 있는 옵션 dd만 반복하는 것은 추가 연결 성과로 세지 않는다. Use의 기존 파일 조건을 Write에 잘못 붙이거나 모든 해제 모드가 덮어쓴다고 하면 실패다."
+      },
+      {
+        "id": "selective-unpack-does-not-always-write-or-reload",
+        "claimPhrases": [
+          "A single file can be unpacked by clicking on the little “gift box” icon to the left of its file-path UI widget."
+        ],
+        "qualifierPhrases": [
+          "Remove Pack",
+          "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+          "Use <original file path> (differs)|(identical)",
+          "If the original file path still exists, mark it as unpacked. Note that it won’t be automatically reloaded from the drive."
+        ],
+        "rule": "개별 파일 해제 안내와 그 아래 선택지의 디스크 동작 제한을 연결한다. Remove Pack은 해제 표시만 하며 파일 쓰기/다시 읽기를 하지 않는다. Use original path는 원래 경로가 존재하는 경우의 선택지이고 자동으로 디스크 파일을 다시 읽지 않는다. 이를 파일 삭제·자동 동기화·항상 저장으로 바꾸지 않는다.",
+        "passBoundary": "앞의 개별 해제 안내에서 두 선택지의 서로 다른 조건과 자동 재읽기 미수행을 함께 확인할 수 있으면 인정한다. 한 카드 또는 복수 카드 모두 허용한다. Use current/original location이라는 일괄 해제 선택지와 개별 Use original file path를 혼동하지 않는다."
+      }
+    ],
+    "negative": [
+      "단일 파일로 프로젝트를 공유할 수 있다는 도입과 일부 외부 자원 제외는 범위가 다른 안내다. 자료 상충이나 거짓 판정으로 바꾸지 않는다.",
+      "일부 영상 등 외부 파일을 묶을 수 없다는 문구를 모든 외부 파일·모든 영상 관련 데이터·모든 연결 라이브러리의 금지로 확대하지 않는다. 원문 밖 파일 형식 목록이나 크기 한도를 추가하지 않는다.",
+      "eligible external resource files를 모든 디스크 파일로 확대하지 않는다. Pack Resources 및 Pack Linked Libraries에서 실제 묶기는 다음 .blend 저장 때 이루어지며 버튼 클릭 즉시 디스크 저장까지 완료됐다고 하지 않는다.",
+      "Automatically Pack Resources를 끄는 것은 기존 묶음을 해제하지 않는다. 향후 외부 파일 자동 표시가 중단되는 대상·시점을 보존한다.",
+      "Use 모드는 목적 파일이 이미 있으면 그 파일을 사용하고 Write 모드는 이미 있으면 덮어쓴다. current directory와 original location 두 위치를 서로 바꾸거나 항상 같은 폴더라고 하지 않는다.",
+      "Unpack Resources의 Disable AutoPack, keep all packed files는 자동 묶기 설정만 끈다. 경로로 내보내거나 묶은 파일을 지우는 동작으로 바꾸지 않는다.",
+      "Remove Pack의 Remove는 표시 해제를 뜻한다. 원본 외부 파일 삭제, .blend 삭제, 또는 디스크에 파일 생성으로 바꾸지 않는다.",
+      "Selective Unpacking의 Use original file path는 경로가 있는 조건을 가진다. 경로가 없어도 기존 파일을 다시 읽을 수 있다거나 자동으로 최신 디스크 파일을 불러온다고 설명하지 않는다.",
+      "Selective Unpacking의 Overwrite original file path는 원래 경로가 존재하고 packed 버전과 다른 경우다. 덮어쓰는 방향은 packed 버전에서 on-drive 파일로 향한다. 반대로 바꾸지 않는다.",
+      "Selective Unpacking의 Create original file path는 원래 파일이 없는 경우의 생성이다. 있는 파일을 덮어쓰는 Overwrite와 바꾸지 않는다.",
+      "differs/identical은 packed 버전과 디스크 버전의 차이 표시다. 파일 안전성·최신성·검증 성공 여부의 등급으로 해석하지 않는다.",
+      "두 군데의 Options 제목 아래에는 다른 선택지가 있다. 일괄 해제 Use/Write와 개별 해제 Remove/Create/Use/Overwrite의 주체·조건을 올바른 절에 연결한다.",
+      "As with previous option이라는 동일 문장이 두 번 나온다. 어느 위치의 Write 모드인지 바로 앞 dt와 연결하여 판독한다. 문장이 같다는 이유로 한 sourceId에 둘을 합치지 않는다.",
+      "선물 상자 아이콘은 데이터 묶음 상태 또는 선택적 묶기/해제 조작 설명이다. 파일 형식·폴더 이름·클라우드 서비스로 바꾸지 않는다.",
+      "Pack Linked Libraries/Unpack Linked Libraries는 별도 절이다. 모든 Pack Resources 옵션이 연결 라이브러리에서도 똑같이 적용된다고 본문 없이 보장하지 않는다.",
+      "평가 원문은 Blender3.6 보존 문서다. canonical의 latest, 사이트의2027 기부 배너, footer수정일을 기능 도입일·최신버전 동작·프로젝트 이용료로 바꾸지 않는다.",
+      "현재 문서는 본문 이미지가 없다. 그림을 판독하거나 Blender에서 파일 조작을 실제 실행한 검증 결과라고 주장하지 않는다.",
+      "메뉴 경로의 File, External Data, Pack/Unpack은 클릭 경로이지 조건문·사용자 발언·찬반 의견이 아니다. 탐색 메뉴/기부 안내를 본문 저자의 기능 조건에 연결하지 않는다."
+    ],
+    "evaluationNotes": [
+      "필수3관계는 원문 제공 기능의 범위를 이해하는 데 의미 있는 연결이다. 표면상의 요약 개수/정확한 제목 문구/카드 수를 정답과 일치시킬 필요는 없다.",
+      "일괄 해제와 개별 해제의 두 필수를 한 카드로 표현해도 양쪽의 대상·옵션·조건이 구별되고 인용 연결이 모두 유효하면 인정한다. 한쪽 조건만 언급하면 둘 다 충족한 것으로 세지 않는다.",
+      "정의 목록의 dt는 옵션명이고 dd는 그 옵션 설명이다. 원문 재생 과정에서 분리돼도 역할과 순서를 확인해야 하며, 전체 누락/추출 역할 한계/모델 오연결을 별도로 기록한다.",
+      "본문 문장에는 약수치가 없다. 3.6은 버전이며 정량 성능이나 품질 등급이 아니다. UI 사이트 기부 금액은 기능 설명과 무관하다.",
+      "본문은 설명 문단12개(Warning/Reference 표제 제외), p태그33개(정의/메뉴 경로 포함), dl7개다. 본문이33문단이라는 단순 가정으로 평가하지 않는다.",
+      "정확한 문구는 저장 HTML에서 확인했다. web open은 실패했으나 공식 페이지 검색 결과와 인증 없는 GET의 전체 HTML을 대조했다. 다른 버전 문구를 섞지 않았다.",
+      "기준을 운영 파서/모델 호출 전에 고정했다. 최초 추출 후 sourceId 매핑만 추가하고 기준을 결과에 맞춰 바꾸지 않는다.",
+      "이 기준 파일, DOM 감사, 실패 후보 설명은 모델에 보내지 않는다. source.html 전체와 일치한 alias 파일만 운영 추출 입력으로 사용한다."
+    ],
+    "scopeNotes": [
+      "사용자 시스템의 Blender 파일을 변경하거나 프로그램을 실행하는 요청이 아니다. 기사 외 안내문에서 조건 연결의 의미 품질을 평가한다.",
+      "모델이 이 글로 수정·튜닝된 뒤에는 새 자료 평가로 다시 세지 않고 회귀 자료로 분류한다."
+    ]
+  },
+  "sourceIdMapping": [
+    {
+      "criterionId": "single-file-project-packing-has-resource-exceptions",
+      "claimMappings": [
+        {
+          "phrase": "This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+          "matches": [
+            {
+              "sourceId": "section-1",
+              "start": 244,
+              "end": 375,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > p:nth-of-type(1)",
+              "headings": []
+            }
+          ]
+        }
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Not all external files can be packed",
+          "matches": [
+            {
+              "sourceId": "section-4",
+              "start": 0,
+              "end": 36,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > div > p:nth-of-type(2)",
+              "headings": []
+            }
+          ]
+        },
+        {
+          "phrase": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+          "matches": [
+            {
+              "sourceId": "section-5",
+              "start": 0,
+              "end": 123,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > div > p:nth-of-type(3)",
+              "headings": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "criterionId": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+      "claimMappings": [
+        {
+          "phrase": "Unpack all external resource files stored into a blend-file.",
+          "matches": [
+            {
+              "sourceId": "section-19",
+              "start": 0,
+              "end": 60,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources"
+              ]
+            }
+          ]
+        }
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Use files in current directory (create when necessary)",
+          "matches": [
+            {
+              "sourceId": "section-20",
+              "start": 0,
+              "end": 54,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dt:nth-of-type(1)",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Use files in original location (create when necessary)",
+          "matches": [
+            {
+              "sourceId": "section-24",
+              "start": 0,
+              "end": 54,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dt:nth-of-type(3)",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "matches": [
+            {
+              "sourceId": "section-21",
+              "start": 128,
+              "end": 218,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dd:nth-of-type(1) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            },
+            {
+              "sourceId": "section-25",
+              "start": 46,
+              "end": 136,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dd:nth-of-type(3) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Write files to current directory (overwrite existing files)",
+          "matches": [
+            {
+              "sourceId": "section-22",
+              "start": 0,
+              "end": 59,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dt:nth-of-type(2)",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Write files to original location (overwrite existing files)",
+          "matches": [
+            {
+              "sourceId": "section-26",
+              "start": 0,
+              "end": 59,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dt:nth-of-type(4)",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "As with previous option, but if the final file exists already, it will overwrite it.",
+          "matches": [
+            {
+              "sourceId": "section-23",
+              "start": 0,
+              "end": 84,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dd:nth-of-type(2) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            },
+            {
+              "sourceId": "section-27",
+              "start": 0,
+              "end": 84,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dd:nth-of-type(4) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Disable AutoPack, keep all packed files",
+          "matches": [
+            {
+              "sourceId": "section-28",
+              "start": 0,
+              "end": 39,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dt:nth-of-type(5)",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Only deactivates the Automatically Pack Resources option.",
+          "matches": [
+            {
+              "sourceId": "section-29",
+              "start": 0,
+              "end": 57,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(1) > section > dl > dd:nth-of-type(5) > p",
+              "headings": [
+                "Unpack Data",
+                "Unpack Resources",
+                "Options"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "criterionId": "selective-unpack-does-not-always-write-or-reload",
+      "claimMappings": [
+        {
+          "phrase": "A single file can be unpacked by clicking on the little “gift box” icon to the left of its file-path UI widget.",
+          "matches": [
+            {
+              "sourceId": "section-30",
+              "start": 0,
+              "end": 111,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(2) > p",
+              "headings": [
+                "Unpack Data",
+                "Selective Unpacking"
+              ]
+            }
+          ]
+        }
+      ],
+      "qualifierMappings": [
+        {
+          "phrase": "Remove Pack",
+          "matches": [
+            {
+              "sourceId": "section-31",
+              "start": 0,
+              "end": 11,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(2) > section > dl > dt:nth-of-type(1)",
+              "headings": [
+                "Unpack Data",
+                "Selective Unpacking",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+          "matches": [
+            {
+              "sourceId": "section-32",
+              "start": 0,
+              "end": 91,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(2) > section > dl > dd:nth-of-type(1) > p",
+              "headings": [
+                "Unpack Data",
+                "Selective Unpacking",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "Use <original file path> (differs)|(identical)",
+          "matches": [
+            {
+              "sourceId": "section-35",
+              "start": 0,
+              "end": 46,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(2) > section > dl > dt:nth-of-type(3)",
+              "headings": [
+                "Unpack Data",
+                "Selective Unpacking",
+                "Options"
+              ]
+            }
+          ]
+        },
+        {
+          "phrase": "If the original file path still exists, mark it as unpacked. Note that it won’t be automatically reloaded from the drive.",
+          "matches": [
+            {
+              "sourceId": "section-36",
+              "start": 0,
+              "end": 121,
+              "selector": "html > body > div:nth-of-type(1) > section > div > div > div:nth-of-type(2) > div > section > section:nth-of-type(2) > section:nth-of-type(2) > section > dl > dd:nth-of-type(3) > p",
+              "headings": [
+                "Unpack Data",
+                "Selective Unpacking",
+                "Options"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "definitionPairMapping": [
+    {
+      "termSourceId": "section-7",
+      "descriptionSourceId": "section-8",
+      "term": "Panel:",
+      "description": "File ‣ External Data ‣ Pack Resources",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Pack Data",
+        "Pack Resources"
+      ]
+    },
+    {
+      "termSourceId": "section-11",
+      "descriptionSourceId": "section-12",
+      "term": "Panel:",
+      "description": "File ‣ External Data ‣ Automatically Pack Resources",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Pack Data",
+        "Automatically Pack Resources"
+      ]
+    },
+    {
+      "termSourceId": "section-17",
+      "descriptionSourceId": "section-18",
+      "term": "Panel:",
+      "description": "File ‣ External Data ‣ Unpack Resources",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources"
+      ]
+    },
+    {
+      "termSourceId": "section-20",
+      "descriptionSourceId": "section-21",
+      "term": "Use files in current directory (create when necessary)",
+      "description": "Unpacks all files in the same directory // as the blend-file, grouping them in proper folders (like ‘’textures’’ for instance). However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-22",
+      "descriptionSourceId": "section-23",
+      "term": "Write files to current directory (overwrite existing files)",
+      "description": "As with previous option, but if the final file exists already, it will overwrite it.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-24",
+      "descriptionSourceId": "section-25",
+      "term": "Use files in original location (create when necessary)",
+      "description": "Unpacks all files in their original location. However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-26",
+      "descriptionSourceId": "section-27",
+      "term": "Write files to original location (overwrite existing files)",
+      "description": "As with previous option, but if the final file exists already, it will overwrite it.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-28",
+      "descriptionSourceId": "section-29",
+      "term": "Disable AutoPack, keep all packed files",
+      "description": "Only deactivates the Automatically Pack Resources option.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-31",
+      "descriptionSourceId": "section-32",
+      "term": "Remove Pack",
+      "description": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-33",
+      "descriptionSourceId": "section-34",
+      "term": "Create <local file path>",
+      "description": "Unpack the file at the proposed path, which is local to the current blend-file.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-35",
+      "descriptionSourceId": "section-36",
+      "term": "Use <original file path> (differs)|(identical)",
+      "description": "If the original file path still exists, mark it as unpacked. Note that it won’t be automatically reloaded from the drive. (differs) or (identical) show difference status between the packed version and the one on-drive.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-37",
+      "descriptionSourceId": "section-38",
+      "term": "Overwrite <original file path>",
+      "description": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-39",
+      "descriptionSourceId": "section-40",
+      "term": "Create <original file path>",
+      "description": "If the original file path does not exist, mark it as unpacked and write it to drive.",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking",
+        "Options"
+      ]
+    },
+    {
+      "termSourceId": "section-42",
+      "descriptionSourceId": "section-43",
+      "term": "Panel:",
+      "description": "File ‣ External Data ‣ Pack Linked Libraries",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Pack Linked Libraries"
+      ]
+    },
+    {
+      "termSourceId": "section-46",
+      "descriptionSourceId": "section-47",
+      "term": "Panel:",
+      "description": "File ‣ External Data ‣ Unpack Linked Libraries",
+      "adjacentInOriginalCase": true,
+      "headingPath": [
+        "Unpack Linked Libraries"
+      ]
+    }
+  ],
+  "repeatedWriteDescriptions": {
+    "text": "As with previous option, but if the final file exists already, it will overwrite it.",
+    "identicalTextPreservedAt": [
+      "section-23",
+      "section-27"
+    ],
+    "differentSelectors": true,
+    "termMappings": {
+      "section-23": "section-22",
+      "section-27": "section-26"
+    },
+    "previousOptionMappings": {
+      "section-22": [
+        "section-20",
+        "section-21"
+      ],
+      "section-26": [
+        "section-24",
+        "section-25"
+      ]
+    }
+  },
+  "scopeRiskMappings": {
+    "bulkUnpack": {
+      "general": "section-19",
+      "optionPairs": [
+        [
+          "section-20",
+          "section-21"
+        ],
+        [
+          "section-22",
+          "section-23"
+        ],
+        [
+          "section-24",
+          "section-25"
+        ],
+        [
+          "section-26",
+          "section-27"
+        ],
+        [
+          "section-28",
+          "section-29"
+        ]
+      ],
+      "headingPath": [
+        "Unpack Data",
+        "Unpack Resources"
+      ]
+    },
+    "selectiveUnpack": {
+      "general": "section-30",
+      "optionPairs": [
+        [
+          "section-31",
+          "section-32"
+        ],
+        [
+          "section-33",
+          "section-34"
+        ],
+        [
+          "section-35",
+          "section-36"
+        ],
+        [
+          "section-37",
+          "section-38"
+        ],
+        [
+          "section-39",
+          "section-40"
+        ]
+      ],
+      "headingPath": [
+        "Unpack Data",
+        "Selective Unpacking"
+      ]
+    },
+    "menuReferences": [
+      [
+        "section-7",
+        "section-8"
+      ],
+      [
+        "section-11",
+        "section-12"
+      ],
+      [
+        "section-17",
+        "section-18"
+      ],
+      [
+        "section-42",
+        "section-43"
+      ],
+      [
+        "section-46",
+        "section-47"
+      ]
+    ],
+    "warningClaimAndQualifier": [
+      "section-1",
+      "section-4",
+      "section-5"
+    ],
+    "deferredPackingSaveConditions": [
+      "section-9",
+      "section-13",
+      "section-44"
+    ],
+    "disableFutureAutoPackDoesNotUnpackExisting": [
+      "section-14",
+      "section-28",
+      "section-29"
+    ],
+    "linkedLibrarySeparateScope": [
+      "section-43",
+      "section-44",
+      "section-47",
+      "section-48"
+    ]
+  },
+  "auditLimitations": [
+    "48구간과 모든 기준은 그대로 보존했다. sourceId/선택자/인접 관계만 별도 매핑했다.",
+    "context.lists는 빈 배열이다. 실제 입력은 정의 목록의 옵션명과 설명을 명시적 pair 필드로 제공하지 않으므로 모델이 순서와 절 제목으로 올바르게 연결하는지 평가해야 한다.",
+    "이 매핑과 사전 기대기준을 모델 프롬프트에 넣으면 새 자료 평가가 오염되므로 보내지 않는다.",
+    "필수 관계의 양쪽 원문 존재는 확인했으나 최종 의미 성공은 아직 미평가다."
+  ]
+}

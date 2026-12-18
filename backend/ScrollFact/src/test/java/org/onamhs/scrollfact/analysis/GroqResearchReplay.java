@@ -6,9 +6,105 @@ import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 
 /** Matched research transport only; structural validity never certifies semantic quality. */
 final class GroqResearchReplay {
+    static ContextGuardSourceScope scope(String contract,JsonNode data,EvaluationInput input) {
+        var scope=ContextGuardSourceScope.from(data,input);
+        if(scope.isConversation()&&!List.of("context-condition-inventory","context-connection-graph",
+                "context-condition-linker","context-qualification-audit").contains(contract))
+            throw new IllegalArgumentException("Conversation scope is not supported by contract: "+contract);
+        return scope;
+    }
+    private static void checkDeclaredScope(String contract,JsonNode data,List<Passage> passages,ObjectMapper mapper)throws Exception {
+        // Legacy contracts without an explicit scope retain their previous input shape/validation.
+        if(data.has("contextScope"))scope(contract,data,ReferenceReaderResearch.input(data,passages,mapper));
+    }
     static void validateCaptured(String contract,JsonNode input,JsonNode captured,List<Passage> passages,ObjectMapper mapper)throws Exception {
+        checkDeclaredScope(contract,input,passages,mapper);
+        if(input.has("reviewSourceIds")&&!contract.equals("context-quote-references"))
+            throw new IllegalArgumentException("Output partition is supported only for source quote review");
         JsonNode expectedInput,expectedSchema;
         switch(contract) {
+            case "context-list-repair-references", "context-review-replay", "context-repair-replay", "context-repair-references", "context-quote-references", "context-list-references" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var reviewer=new ContextGuardReviewer("unused-offline","gemini-placeholder",java.net.URI.create("https://example.invalid"),mapper,null,(s,n)->{});
+                if(input.path("questionReview").asBoolean())reviewer.withQuestionReview();
+                if(input.has("crossSourceReview")&&!input.path("crossSourceReview").isBoolean())throw new IllegalArgumentException("crossSourceReview must be boolean");
+                if(input.path("crossSourceReview").asBoolean())reviewer.withCrossSourceReview();
+                var generated=mapper.readTree(reviewer.request(evaluated,ContextGuard.unavailable()));
+                generated=ContextScopedReviewReplay.request(input,evaluated,generated,mapper);
+                if(contract.equals("context-list-repair-references"))generated=ContextGuardListReview.repairRequest(reviewer,mapper.writeValueAsBytes(generated),input.path("previousReview"),evaluated,mapper);
+                if(contract.equals("context-repair-replay")||contract.equals("context-repair-references")) {
+                    if(!input.path("previousReview").isObject())throw new IllegalArgumentException("Missing prior context review");
+                    generated=ConditionRepairReplay.request(reviewer,input,evaluated,mapper);
+                }
+                if(contract.equals("context-quote-references")||contract.equals("context-list-references")||contract.equals("context-repair-references"))generated=ContextGuardQuoteReferences.request(generated,evaluated,mapper,input.path("wholeParagraphAnchor").asBoolean());
+                if(contract.equals("context-list-references"))generated=ContextGuardListReview.request(generated,evaluated,mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").asText().strip().equals(captured.at("/systemInstruction/parts/0/text").asText().strip()))
+                    throw new IllegalArgumentException("Captured context prompt differs from current production prompt");
+            }
+            case "context-graph-review", "context-graph-anchor-review" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var generated=contract.equals("context-graph-anchor-review")
+                    ?ContextGraphAnchorReviewReplay.request(input,evaluated,mapper)
+                    :ContextGraphReviewReplay.request(input,evaluated,mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))
+                    throw new IllegalArgumentException("Graph-assisted review prompt mismatch");
+            }
+            case "context-pair-probe" -> {
+                var generated=ContextGuardPairProbe.request(input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Condition linker prompt mismatch");
+            }
+            case "context-condition-claim-review" -> {
+                var generated=ContextGuardConditionClaimReview.request(input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Condition linker prompt mismatch");
+            }
+            case "context-connection-graph" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var generated=ContextGuardConnectionGraph.request(input,evaluated,scope(contract,input,evaluated),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Connection graph prompt mismatch");
+            }
+            case "context-condition-linker" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var generated=ContextGuardConditionLinker.request(input,evaluated,scope(contract,input,evaluated),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Condition linker prompt mismatch");
+            }
+            case "context-condition-inventory" -> {
+                var generated=ContextGuardStatementInventory.request(input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Inventory prompt mismatch");
+            }
+            case "context-qualification-audit" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var generated=ContextGuardQualificationAudit.request(evaluated,scope(contract,input,evaluated),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Qualification prompt mismatch");
+            }
+            case "context-claim-audit" -> {
+                var generated=ContextGuardClaimAudit.request(input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").equals(captured.at("/systemInstruction/parts/0/text")))throw new IllegalArgumentException("Claim audit prompt mismatch");
+            }
+            case "context-card-audit" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var generated=ContextGuardCardAudit.request(input,evaluated,mapper);
+                expectedInput=mapper.readTree(generated.at("/contents/0/parts/0/text").asText());
+                expectedSchema=generated.at("/generationConfig/responseJsonSchema");
+                if(!generated.at("/systemInstruction/parts/0/text").asText().equals(captured.at("/systemInstruction/parts/0/text").asText()))throw new IllegalArgumentException("Audit prompt mismatch");
+            }
             case "comment-positions-replay" -> {
                 var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
                 expectedInput=perspectiveReadingData(evaluated,mapper);
@@ -195,7 +291,52 @@ final class GroqResearchReplay {
         }
     }
     static JsonNode validateOutput(String contract,JsonNode output,JsonNode input,List<Passage> passages,ObjectMapper mapper)throws Exception {
+        checkDeclaredScope(contract,input,passages,mapper);
         return switch(contract) {
+            case "context-graph-anchor-review" -> ContextGraphAnchorReviewReplay.result(input,output,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-graph-review" -> ContextGraphReviewReplay.result(input,output,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-pair-probe" -> ContextGuardPairProbe.validate(output,input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-condition-claim-review" -> ContextGuardConditionClaimReview.validate(output,input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-connection-graph" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                yield ContextGuardConnectionGraph.validate(output,input,evaluated,scope(contract,input,evaluated),mapper);
+            }
+            case "context-condition-linker" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                yield ContextGuardConditionLinker.validate(output,input,evaluated,scope(contract,input,evaluated),mapper);
+            }
+            case "context-condition-inventory" -> ContextGuardStatementInventory.validate(output,input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-qualification-audit" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                yield ContextGuardQualificationAudit.validate(output,evaluated,scope(contract,input,evaluated),mapper);
+            }
+            case "context-claim-audit" -> ContextGuardClaimAudit.validate(output,input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-card-audit" -> ContextGuardCardAudit.validate(output,input,ReferenceReaderResearch.input(input,passages,mapper),mapper);
+            case "context-list-repair-references" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var patch=ContextGuardQuoteReferences.restore(output,evaluated);
+                yield mapper.valueToTree(ContextGuardListReview.reviewed(ContextGuardListReview.checkedRepair(input.path("previousReview"),patch,evaluated),evaluated));
+            }
+            case "context-list-references" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                yield mapper.valueToTree(ContextGuardListReview.reviewed(ContextGuardQuoteReferences.restore(output,evaluated),evaluated));
+            }
+            case "context-quote-references" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var restored=ContextGuardQuoteReferences.restore(output,evaluated,input.path("wholeParagraphAnchor").asBoolean());
+                if(input.path("questionReview").asBoolean())restored=ContextQuestionReview.checked(restored,evaluated);
+                if(input.path("crossSourceReview").asBoolean())restored=ContextCrossSourceComparison.checked(restored,evaluated);
+                restored=ContextScopedReviewReplay.checked(input,evaluated,restored,mapper);
+                yield mapper.valueToTree(ContextGuard.reviewed(restored,evaluated));
+            }
+            case "context-repair-replay", "context-repair-references" -> {
+                var evaluated=ReferenceReaderResearch.input(input,passages,mapper);
+                var prior=input.path("previousReview");
+                if(contract.equals("context-repair-references"))output=ContextGuardQuoteReferences.restore(output,evaluated,input.path("wholeParagraphAnchor").asBoolean());
+                if(input.path("questionReview").asBoolean())output=ContextQuestionReview.checked(output,evaluated);
+                yield mapper.valueToTree(ConditionRepairReplay.result(input,output,evaluated,mapper));
+            }
+            case "context-review-replay" -> mapper.valueToTree(ContextGuard.reviewed(output,ReferenceReaderResearch.input(input,passages,mapper)));
             case "comment-positions-replay" -> CommentPositionsResearch.validate(output,
                 ReferenceReaderResearch.input(input,passages,mapper),false,true);
             case "perspective-reading-replay" -> {

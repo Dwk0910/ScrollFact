@@ -1,0 +1,43 @@
+{
+  "experiment": "B711",
+  "datasetRole": "known_regression",
+  "productionModelChanged": false,
+  "semanticPass": false,
+  "qwen": {
+    "status": "partial",
+    "cardCount": 0,
+    "unreviewedSourceIds": [
+      "section-1",
+      "section-2",
+      "section-7",
+      "section-8",
+      "section-11",
+      "section-19"
+    ],
+    "observations": [
+      "needs_link inspections exist but decisions is empty",
+      "section-8 includes its own sourceId as a counterpart, invalid under production inspection validation",
+      "section-7 relates in-game purchases to DLC based on shared subject; applicability is not established"
+    ],
+    "httpMs": 5999,
+    "elapsedMs": 6020,
+    "promptTokens": 3972,
+    "completionTokens": 2662,
+    "totalTokens": 6634,
+    "reasoningTokensIncludedInCompletion": 1024
+  },
+  "gptOss120b": {
+    "status": "http_failure",
+    "http": 400,
+    "code": "json_validate_failed",
+    "elapsedMs": 34410,
+    "usage": null
+  },
+  "limitations": [
+    "Single sample per model",
+    "Known regression, not unseen evaluation",
+    "Initial review only; Groq harness does not run production targeted repair",
+    "Same original/prompt/schema but different tokenizer and reasoning implementation",
+    "HTTP success and structural validation are not semantic success"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "prior101PreservedExactlyInSystemPrefix": true,
+  "all103IdsAndWhyActuallyInSystem": true,
+  "sourceAndCandidateDataExactlyEqual": true,
+  "generationConfigUnchanged": true,
+  "sameSelectedCandidates": [
+    "section-1:condition-1",
+    "section-2:condition-1",
+    "section-4:condition-1",
+    "section-5:condition-1"
+  ],
+  "sourceCount": 49,
+  "totalCandidates": 19,
+  "frozenCriteriaNotSent": true
+}

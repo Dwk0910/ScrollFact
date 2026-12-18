@@ -1,0 +1,91 @@
+{
+  "inspections" : [ {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-4", "section-13" ],
+    "reason" : "최신 버전 앱 사용 조건은 전화번호 비공개 및 표시 규칙의 적용 범위와 대상을 한정합니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-4", "section-5", "section-11" ],
+    "reason" : "그룹챗 및 1-1 채팅에서의 전화번호 비공개 규칙은 기본 숨김 설정, 연락처 저장 여부 예외, 최신 버전 앱 사용 조건에 의해 구체화됩니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-5", "section-11" ],
+    "reason" : "전화번호가 더 이상 보이지 않는다는 기본 주장은 연락처 저장 여부 예외와 최신 버전 앱 사용 조건에 의해 한정됩니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-4" ],
+    "reason" : "연락처에 번호가 저장된 경우 번호가 계속 보인다는 예외는 전화번호 기본 숨김 규칙의 범위를 한정합니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "연락처에 저장된 상대방에게는 전화번호가 계속 표시됨",
+      "anchor" : {
+        "sourceId" : "section-4",
+        "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+      },
+      "related" : [ {
+        "sourceId" : "section-5",
+        "quote" : "People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+      } ],
+      "explanation" : "전화번호가 기본적으로 숨겨지지만, 상대방의 연락처에 이미 번호가 저장되어 있는 경우에는 전화번호가 계속 표시됩니다.",
+      "boundary" : "대화 상대의 전화번호부에 번호가 저장된 기존 관계에 한하며, 번호가 저장되지 않은 사용자에게는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Signal 사용자 및 대화 상대",
+    "time" : "기본 설정 변경 후",
+    "scope" : "대화 상대의 연락처에 번호가 저장된 경우",
+    "relation" : "(a) 앵커는 전화번호가 기본적으로 모든 사람에게 보이지 않게 된다고 주장합니다. (b) 관련 구절은 전화번호가 연락처에 저장되어 있는 사람들에게는 여전히 보인다는 예외 조건을 명시합니다. (c) 둘 다에 의해 뒷받침되는 더 좁은 읽기는 연락처가 없는 사람에게는 전화번호가 숨겨지지만 연락처에 저장한 사람에게는 계속 표시된다는 점입니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "최신 버전 앱 사용 필요",
+      "anchor" : {
+        "sourceId" : "section-4",
+        "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+      },
+      "related" : [ {
+        "sourceId" : "section-11",
+        "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+      } ],
+      "explanation" : "신규 프라이버시 기능이 모든 사용자에게 적용되더라도, 대화 상대와 본인 모두 최신 버전의 Signal 앱을 사용해야 해당 기능을 이용할 수 있습니다.",
+      "boundary" : "Signal 앱 최신 버전 사용 조건에 국한됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "Signal 사용자 및 대화 상대",
+    "time" : "기능 도입 후",
+    "scope" : "최신 버전의 Signal 앱을 사용하는 경우",
+    "relation" : "(a) 앵커는 전화번호가 기본적으로 더 이상 모든 사용자에게 보이지 않게 된다고 주장합니다. (b) 관련 구절은 이 기능을 활용하기 위해 자신과 대화 상대 모두 최신 버전의 앱을 사용해야 한다는 조건을 부과합니다. (c) 둘 다에 의해 뒷받침되는 더 좁은 읽기는 최신 앱 버전 사용자 간에만 해당 프라이버시 설정이 적용된다는 점입니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "최신 버전 사용 및 연락처 저장 여부에 따른 전화번호 표시 제한",
+      "anchor" : {
+        "sourceId" : "section-13",
+        "quote" : "Once these features roll out, your phone number will no longer be visible in Signal to anyone running the latest version of Signal who doesn’t already have it saved in their phone’s contacts."
+      },
+      "related" : [ {
+        "sourceId" : "section-5",
+        "quote" : "People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+      }, {
+        "sourceId" : "section-11",
+        "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+      } ],
+      "explanation" : "새로운 기능이 도입되면 최신 버전을 실행하고 연락처에 번호가 없는 사람에게는 전화번호가 보이지 않지만, 연락처에 번호가 있거나 최신 버전이 아닌 경우에 대한 예외와 조건이 적용됩니다.",
+      "boundary" : "최신 앱 버전 사용 및 대화 상대의 연락처 저장 상태에 따른 조건부 적용 범위입니다."
+    },
+    "verdict" : "supported",
+    "target" : "Signal 사용자 및 대화 상대",
+    "time" : "기능 도입 후",
+    "scope" : "최신 버전 앱 사용 및 연락처 저장 여부",
+    "relation" : "(a) 앵커는 최신 버전 실행자 중 연락처에 번호가 없는 사람에게 전화번호가 보이지 않는다고 명시합니다. (b) 관련 구절은 연락처 저장 여부와 최신 버전 앱 사용이라는 필수 조건 및 예외를 상세화합니다. (c) 둘 다에 의해 뒷받침되는 더 좁은 읽기는 최신 버전 사용 및 연락처 저장 상태에 따라 전화번호 공개 여부가 결정된다는 점입니다."
+  } ]
+}

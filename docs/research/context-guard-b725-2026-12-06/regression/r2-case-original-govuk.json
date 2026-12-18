@@ -1,0 +1,131 @@
+{
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(1) > div::sf-paragraph(0)",
+    "text" : "News story"
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > p",
+    "text" : "From today (25 February), non-visa nationals will be barred from entering the UK without an Electronic Travel Authorisation (ETA) ."
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > div > dl > dt:nth-of-type(1)",
+    "text" : "From:"
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > div > dl > dd:nth-of-type(1)",
+    "text" : "Home Office, UK Visas and Immigration and Mike Tapp MP"
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > div > dl > dt:nth-of-type(2)",
+    "text" : "Published:"
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(1) > div:nth-of-type(2) > div > dl > dd:nth-of-type(2)",
+    "text" : "24 February 2026"
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > section > div",
+    "text" : "This was first published under the 2024 to 2026 Starmer Labour government"
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(1)",
+    "text" : "Non-visa nationals who try to enter the UK without an Electronic Travel Authorisation (ETA) will be barred under new rules coming into force."
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(2)",
+    "text" : "From today (25 February), it will be mandatory for visitors to the UK to have obtained digital permission to travel. This means that airlines will prevent passengers from boarding if they do not have an ETA, eVisa or have other valid documentation."
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(3)",
+    "text" : "Visitors of 85 nationalities, including nationals of the United States, Canada and France, are now legally required to have an ETA when travelling to the UK. An ETA costs £16, permits multiple journeys, and lasts for 2 years or until the holder’s passport expires – whichever is sooner."
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(4)",
+    "text" : "The cost of an ETA is competitive and in line with other countries including the US ESTA, which costs $40 and the EU’s ETIAS, which is expected to cost €20 when it is implemented."
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(5)",
+    "text" : "British and Irish citizens, including dual citizens, are exempt from needing an ETA but will be required to present either a valid British passport or Certificate of Entitlement when travelling to the UK. This is the same approach taken by other countries, including the US, Australia and Canada. At their own discretion, carriers may accept some expired British passports as alternative documentation."
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(6)",
+    "text" : "Minister for Migration and Citizenship, Mike Tapp said:"
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > blockquote > p:nth-of-type(1)",
+    "text" : "The ETA scheme is a vital part of our work to strengthen the UK’s border security, helping to deliver a more efficient and modern service that works for both visitors and the British public."
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > blockquote > p:nth-of-type(2)",
+    "text" : "I’d urge anyone wanting to travel to the UK to ensure they are travel ready and have the right permission, to make their journey much smoother."
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(7)",
+    "text" : "ETAs are also mandatory for visitors who travel to the UK to take connecting flights and go through passport control."
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(8)",
+    "text" : "Since ETA was introduced in October 2023, over 19 million visitors have successfully applied. As of January 2026, ETA has generated over £383 million in revenue which is reinvested in improving the UK’s border and immigration system."
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(9)",
+    "text" : "The enforcement of the ETA scheme is a significant step towards digitising the immigration system and paves the way for a contactless UK border in the future. The scheme also helps to keep the border secure, preventing individuals who pose a threat from entering the UK."
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(10)",
+    "text" : "The UK has been phasing out physical documents for several years through the transition to eVisas, with over 10 million issued to date. eVisa holders, including those with EU Settlement Scheme status, need to keep their UK Visas and Immigration account up to date with their most recent passport details, to avoid travel disruption."
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(11)",
+    "text" : "As part of ongoing improvements to our services, from tomorrow (26 February), Certificates of Entitlement will be issued in digital format. This means that a certificate only needs to be applied for once, rather than expiring with your passport."
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(12)",
+    "text" : "Applying for an ETA through the UK ETA app is quick and easy, and the vast majority of applicants currently receive a decision automatically within minutes, ensuring that spontaneous trips to the UK remain possible. However, it is still recommended that visitors allow up to 3 working days before they plan to travel to receive their decision in time and, to account for the small number of cases that require additional review."
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div > p:nth-of-type(13)",
+    "text" : "Applicants are required to provide their biographic and biometric details and answer a few questions on suitability and criminality. Once a person has successfully applied, their ETA is digitally linked to their passport."
+  }, {
+    "id" : "section-23",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > p",
+    "text" : "The following links open in a new tab"
+  }, {
+    "id" : "section-24",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1)",
+    "text" : "Share on Facebook (opens in new tab)"
+  }, {
+    "id" : "section-25",
+    "selector" : "html > body > div:nth-of-type(2) > main > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2)",
+    "text" : "Share on X (opens in new tab)"
+  } ],
+  "sources" : [ ],
+  "comments" : [ ],
+  "document" : {
+    "url" : "https://www.gov.uk/government/news/uk-enforces-digital-permission-to-travel",
+    "title" : "UK enforces digital permission to travel"
+  },
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-23" : [ "Share this page" ],
+      "section-24" : [ "Share this page" ],
+      "section-25" : [ "Share this page" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ul",
+      "sourceIds" : [ "section-24", "section-25" ],
+      "precedingSourceId" : "section-23"
+    } ],
+    "quotations" : [ {
+      "sourceId" : "section-14",
+      "text" : "The ETA scheme is a vital part of our work to strengthen the UK’s border security, helping to deliver a more efficient and modern service that works for both visitors and the British public."
+    }, {
+      "sourceId" : "section-15",
+      "text" : "I’d urge anyone wanting to travel to the UK to ensure they are travel ready and have the right permission, to make their journey much smoother."
+    } ],
+    "sourceAuthors" : { }
+  }
+}

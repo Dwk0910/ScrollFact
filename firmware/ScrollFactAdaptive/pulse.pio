@@ -1,0 +1,22 @@
+.program pulse
+; Measure adjacent high/low intervals. Push a single packed pair.
+.wrap_target
+wait 0 pin 0
+wait 1 pin 0
+mov x, ~null
+high:
+jmp pin still_high
+jmp low_start
+still_high:
+jmp x-- high
+low_start:
+mov y, ~null
+low:
+jmp pin done
+jmp y-- low
+done:
+mov isr, null
+in x, 16
+in y, 16
+push noblock
+.wrap

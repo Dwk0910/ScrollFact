@@ -1,0 +1,26 @@
+{
+  "lint": "passed",
+  "build": "passed",
+  "extensionFiles": 90,
+  "apiTestsPassed": 30,
+  "browser": "passed",
+  "browserHarness": "frontend/tests/interventions-browser.mjs",
+  "scope": "Actual source modules in headless Chrome; bridge messages and sample text. Not an installed-extension end-to-end or AI quality evaluation.",
+  "checks": [
+    "exact inline ranges",
+    "BR paragraph isolation",
+    "ambiguous and invented quote withheld",
+    "selective paragraph and sentence marks",
+    "unchanged source markup",
+    "publisher rerender",
+    "panel collapse/restore",
+    "legacy diagnostic",
+    "cleanup",
+    "related-source navigation",
+    "quiet state and next guidance"
+  ],
+  "screenshots": [
+    "output/context-guard-selective/context-guard-body.png",
+    "output/context-guard-selective/context-guard-quiet.png"
+  ]
+}

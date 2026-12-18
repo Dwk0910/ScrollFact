@@ -1,0 +1,257 @@
+{
+  "status" : "graph_scope_reviewed_not_quality_proof",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "스냅샷 전환과 문서 종료 시 스냅샷 유지 조건",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards."
+    },
+    "related" : [ {
+      "sourceId" : "section-2",
+      "quote" : "The undo stack will be discarded after switching."
+    }, {
+      "sourceId" : "section-2",
+      "quote" : "If you would like to save the current state, make another snapshot before switching."
+    }, {
+      "sourceId" : "section-3",
+      "quote" : "all snapshots will be gone if you close the document."
+    }, {
+      "sourceId" : "section-3",
+      "quote" : "If you want to keep them, you need to explicitly save or export them."
+    } ],
+    "explanation" : "이 도커는 현재 문서의 스냅샷을 만들고 이후 그 상태로 돌아갈 수 있는 기능을 제공해요. 다만 스냅샷으로 전환하면 실행 취소 기록(undo stack)이 버려지므로, 전환하기 전에 현재 상태를 저장해 두고 싶다면 다른 스냅샷을 먼저 만들어야 해요. 또한 문서를 닫으면 모든 스냅샷이 사라지기 때문에, 스냅샷을 계속 보관하고 싶다면 명시적으로 저장하거나 내보내기(export)해야 해요.",
+    "boundary" : "이 안내는 Snapshot Docker에서의 스냅샷 전환과 문서 종료에 따른 동작만 설명해요. 다른 도커의 기능이나 저장 및 내보내기(export)의 구체적인 절차와 파일 형식, 그 외의 예외 사항은 원문에 나와 있지 않아요."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "스냅샷 목록과 생성 기능의 문서 종료 시 삭제·보관 조건",
+    "anchor" : {
+      "sourceId" : "section-2",
+      "quote" : "The main part of the docker is a list of all saved snapshots. At the bottom of the docker, there are three buttons: from left to right, they are Create snapshot, Switch to selected snapshot, and Remove selected snapshot. You can create a snapshot from the current state of the document by clicking Create snapshot. Click Switch to selected snapshot to switch to the selected snapshot. The undo stack will be discarded after switching. If you would like to save the current state, make another snapshot before switching. Click Remove selected snapshot to delete the selected snapshot. You can edit the names of snapshots by double-clicking them."
+    },
+    "related" : [ {
+      "sourceId" : "section-3",
+      "quote" : "all snapshots will be gone if you close the document."
+    }, {
+      "sourceId" : "section-3",
+      "quote" : "If you want to keep them, you need to explicitly save or export them."
+    } ],
+    "explanation" : "도커의 주요 영역에는 저장된 스냅샷 목록이 표시되며, 'Create snapshot' 버튼을 눌러 현재 문서 상태로 스냅샷을 만들 수 있어요. 다만 이렇게 목록에 표시되거나 새로 만든 스냅샷은 문서를 닫으면 모두 사라져요. 스냅샷을 계속 보관하고 싶다면 명시적으로 저장하거나 내보내기(export)해야 해요.",
+    "boundary" : "이 안내는 문서를 닫을 때 스냅샷이 사라진다는 점과 보관을 위해 명시적 저장 또는 내보내기가 필요하다는 조건만 다뤄요. 문서를 열어 둔 상태에서의 다른 동작 영향이나 저장 및 내보내기의 구체적인 방법과 형식은 원문에 적혀 있지 않아요."
+  } ],
+  "rejected" : 0,
+  "conditionInventory" : {
+    "inspections" : [ {
+      "sourceId" : "$title",
+      "status" : "none",
+      "reason" : "제목에는 조건, 예외, 제한 등의 한정 요소가 포함되어 있지 않습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-1",
+      "status" : "none",
+      "reason" : "기능을 설명하는 일반적인 소개 문구로 별도의 제한이나 조건이 없습니다.",
+      "items" : [ ]
+    }, {
+      "sourceId" : "section-2",
+      "status" : "found",
+      "reason" : "스냅샷 전환 시 실행 취소 스택이 폐기된다는 제한 조건과 현재 상태를 보존하기 위한 추가 스냅샷 생성 필요성이 명시되어 있습니다.",
+      "items" : [ {
+        "quote" : "The undo stack will be discarded after switching.",
+        "kind" : "limit",
+        "reason" : "선택한 스냅샷으로 전환하면 실행 취소(undo) 스택이 폐기됩니다."
+      }, {
+        "quote" : "If you would like to save the current state, make another snapshot before switching.",
+        "kind" : "condition",
+        "reason" : "현재 상태를 유지하려면 전환하기 전에 다른 스냅샷을 만들어야 합니다."
+      } ]
+    }, {
+      "sourceId" : "section-3",
+      "status" : "found",
+      "reason" : "문서를 닫을 때 모든 스냅샷이 사라진다는 예외적 상황과 이를 유지하기 위한 명시적 저장 또는 내보내기 조건이 포함되어 있습니다.",
+      "items" : [ {
+        "quote" : "all snapshots will be gone if you close the document.",
+        "kind" : "condition",
+        "reason" : "문서를 닫으면 모든 스냅샷이 사라집니다."
+      }, {
+        "quote" : "If you want to keep them, you need to explicitly save or export them.",
+        "kind" : "condition",
+        "reason" : "스냅샷을 유지하려면 명시적으로 저장하거나 내보내야 합니다."
+      } ]
+    } ],
+    "unreviewedSourceIds" : [ ],
+    "unlinkedCandidateIds" : [ "section-2:condition-1", "section-2:condition-2", "section-3:condition-1", "section-3:condition-2" ],
+    "status" : "inventory_not_linked_not_quality_proof",
+    "candidates" : [ {
+      "id" : "section-2:condition-1",
+      "sourceId" : "section-2",
+      "quote" : "The undo stack will be discarded after switching.",
+      "kind" : "limit",
+      "reason" : "선택한 스냅샷으로 전환하면 실행 취소(undo) 스택이 폐기됩니다."
+    }, {
+      "id" : "section-2:condition-2",
+      "sourceId" : "section-2",
+      "quote" : "If you would like to save the current state, make another snapshot before switching.",
+      "kind" : "condition",
+      "reason" : "현재 상태를 유지하려면 전환하기 전에 다른 스냅샷을 만들어야 합니다."
+    }, {
+      "id" : "section-3:condition-1",
+      "sourceId" : "section-3",
+      "quote" : "all snapshots will be gone if you close the document.",
+      "kind" : "condition",
+      "reason" : "문서를 닫으면 모든 스냅샷이 사라집니다."
+    }, {
+      "id" : "section-3:condition-2",
+      "sourceId" : "section-3",
+      "quote" : "If you want to keep them, you need to explicitly save or export them.",
+      "kind" : "condition",
+      "reason" : "스냅샷을 유지하려면 명시적으로 저장하거나 내보내야 합니다."
+    } ]
+  },
+  "graphProposalReceipts" : [ {
+    "candidateId" : "section-2:condition-1",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-2",
+    "qualifierQuote" : "The undo stack will be discarded after switching.",
+    "proposalIndex" : 0,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 0,
+      "reason" : "스냅샷으로 이전 상태에 돌아갈 수 있다는 설명만 보면 실행 취소 기록이 유지될 것처럼 오해할 수 있지만, 실제로는 전환 후 실행 취소 기록이 버려지기 때문이에요.",
+      "scope" : "Snapshot Docker에서 스냅샷으로 전환할 때의 실행 취소 기록(undo stack)에 적용돼요.",
+      "target" : "스냅샷으로 상태를 되돌리는 기능",
+      "time" : "스냅샷으로 전환한 뒤 (별도 기한이나 시점은 명시되지 않음).",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-2:condition-2",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-2",
+    "qualifierQuote" : "If you would like to save the current state, make another snapshot before switching.",
+    "proposalIndex" : 1,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 1,
+      "reason" : "이전 상태로 돌아가는 기능만 안내되어 있으면 현재 상태가 자동으로 남는다고 생각할 수 있으나, 현재 상태를 저장하려면 전환하기 전에 다른 스냅샷을 먼저 만들어야 하기 때문이에요.",
+      "scope" : "스냅샷으로 전환하기 전에 현재 상태를 저장해 두고 싶은 경우에 적용돼요.",
+      "target" : "스냅샷 전환 시 현재 문서 상태의 보존",
+      "time" : "스냅샷으로 전환하기 전.",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document.",
+    "proposalIndex" : 2,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 2,
+      "reason" : "문서의 복사본인 스냅샷을 만들어 나중에 돌아갈 수 있다고 설명하지만, 문서를 닫으면 모든 스냅샷이 사라진다는 유지 한계를 함께 읽어야 하기 때문이에요.",
+      "scope" : "Snapshot Docker에 생성된 모든 스냅샷에 적용돼요.",
+      "target" : "생성한 스냅샷의 유지 여부",
+      "time" : "문서를 닫는 시점 (별도 유예 기간 등은 명시되지 않음).",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "The main part of the docker is a list of all saved snapshots. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document.",
+    "proposalIndex" : 3,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 3,
+      "reason" : "목록이 '저장된 스냅샷'이라고 표현되어 있어 문서가 닫혀도 남는 것처럼 읽힐 수 있지만, 문서를 닫으면 모든 스냅샷이 사라지기 때문이에요.",
+      "scope" : "Snapshot Docker 목록에 있는 모든 스냅샷에 적용돼요.",
+      "target" : "도커 목록에 표시되는 스냅샷의 지속성",
+      "time" : "문서를 닫는 시점 (별도 기한은 명시되지 않음).",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document.",
+    "proposalIndex" : 4,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 4,
+      "reason" : "현재 문서 상태로 스냅샷을 만들 수 있다는 안내만으로는 생성된 스냅샷이 문서 종료 후에도 유지되는지 알 수 없고, 문서를 닫으면 모두 사라지기 때문이에요.",
+      "scope" : "Create snapshot으로 만든 모든 스냅샷에 적용돼요.",
+      "target" : "Create snapshot 버튼으로 생성한 스냅샷의 유지 여부",
+      "time" : "문서를 닫는 시점 (별도 기한은 명시되지 않음).",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them.",
+    "proposalIndex" : 5,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 5,
+      "reason" : "스냅샷을 만들어 두고 나중에 돌아갈 수 있다는 설명만으로는 자동 영구 저장처럼 보일 수 있으나, 계속 보관하려면 명시적으로 저장하거나 내보내기해야 하기 때문이에요.",
+      "scope" : "스냅샷을 계속 보관하려는 경우에 적용돼요.",
+      "target" : "생성한 스냅샷의 보관 방법",
+      "time" : "별도 시점은 명시되지 않음.",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "The main part of the docker is a list of all saved snapshots. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them.",
+    "proposalIndex" : 6,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 6,
+      "reason" : "목록에 '저장된 스냅샷'으로 표시되더라도 계속 보관하려면 명시적으로 저장하거나 내보내기해야 한다는 조건을 함께 알아야 하기 때문이에요.",
+      "scope" : "도커 목록의 스냅샷을 계속 보관하려는 경우에 적용돼요.",
+      "target" : "도커 목록에 있는 스냅샷의 보관 조건",
+      "time" : "별도 시점은 명시되지 않음.",
+      "verdict" : "applicable"
+    }
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them.",
+    "proposalIndex" : 7,
+    "disposition" : "accepted_receipt",
+    "comparison" : {
+      "proposalIndex" : 7,
+      "reason" : "버튼을 눌러 스냅샷을 생성하는 것만으로는 영구 보관되지 않으며, 계속 보관하려면 명시적으로 저장하거나 내보내기해야 하기 때문이에요.",
+      "scope" : "생성한 스냅샷을 계속 보관하려는 경우에 적용돼요.",
+      "target" : "Create snapshot으로 만든 스냅샷의 보관 조건",
+      "time" : "별도 시점은 명시되지 않음.",
+      "verdict" : "applicable"
+    }
+  } ],
+  "graphUnreviewedLinks" : [ ],
+  "graphRejectedReferences" : [ ],
+  "anchorReviewFailures" : [ ],
+  "graphScope" : {
+    "selectedAnchorSourceIds" : [ "section-1", "section-2" ],
+    "allAnchorSourceIds" : [ "section-1", "section-2" ],
+    "reviewedAnchorSourceIds" : [ "section-1", "section-2" ],
+    "unreviewedAnchorSourceIds" : [ ],
+    "expectedProposals" : 8,
+    "acceptedReceipts" : 8,
+    "declinedReceipts" : 0,
+    "pendingProposalIndexes" : [ ],
+    "fullSourceCoverageVerified" : false,
+    "outsideGraphRelationsReviewed" : false,
+    "semanticAccuracyVerified" : false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Online-only files and folders containing them cannot be ignored; do not equate ignoring with online-only storage.",
+    "The local-computer retention statement does not mean other devices retain files; ignoring deletes server/other-device copies.",
+    "Unignore merges only if possible; otherwise both versions remain as conflicted copies.",
+    "Commands use placeholder paths; moved Dropbox folder requires manually updated path.",
+    "File Provider and older macOS commands must not be swapped."
+  ],
+  "scope": "pre-response semantic checks, not exhaustive gold; hidden OS tab extraction is recorded separately"
+}

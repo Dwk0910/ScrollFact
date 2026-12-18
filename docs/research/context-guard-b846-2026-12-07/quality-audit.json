@@ -1,0 +1,429 @@
+{
+  "evaluationId": "B846",
+  "auditType": "independent_first_unused_article_collection_and_linking_quality",
+  "auditedAtUtc": "2026-12-06T19:15:24.476559+00:00",
+  "classification": "first_unused_exact_article_before_tuning",
+  "noveltyBoundary": "정확 URL·slug·제목·Dimorphos 주제의 이전 사용 검색 결과는 0건이었다. NASA 도메인 자체는 이전 사용이 있으므로 새 도메인 일반성 입증이라고 하지 않는다.",
+  "summary": {
+    "requiredRelationsTotal": 2,
+    "requiredRelationsDelivered": 0,
+    "conditionCollectionPrimaryFailures": 1,
+    "connectionDiscoveryPrimaryFailures": 1,
+    "doubleCountUpstreamMissingCandidateAsGraphFailure": false,
+    "inventoryRows": 27,
+    "inventoryCandidates": 4,
+    "inventoryUnreviewedSources": 0,
+    "graphResolutions": 4,
+    "graphLinks": 0,
+    "graphUnreviewedCandidates": 0,
+    "graphUnverifiedCandidates": 4,
+    "newWrongLinksObserved": 0,
+    "finalWriterExecuted": false,
+    "finalWordingQualityEvaluated": false,
+    "qualityPass": false
+  },
+  "inputIntegrity": {
+    "frozenCriteriaSha256": "fd1ca6bc49bb50f6c609e27db5a0afe634fb41331561f51530bf766500ae78b8",
+    "frozenCriteriaHashUnchanged": true,
+    "mappedFrozenCriteriaEqualOriginal": true,
+    "caseSha256": "101206f410766583e0b079ac761e50cc26dac6d4837f69f278ceefe46d09b220",
+    "caseHashMatchesFrozenMapping": true,
+    "caseEqualsOriginalExtraction": true,
+    "sourceHtmlMatchesFrozenHash": true,
+    "allInventorySourcesEqualCase": true,
+    "allGraphSourcesEqualCase": true,
+    "inventoryContextEqualCase": true,
+    "graphContextEqualCase": true,
+    "bodySources": 26,
+    "withTitleSources": 27,
+    "source11MeasurementQualifierPresentInBothActualRequests": true,
+    "allGraphCandidatesEqualCollectionMinusReason": true,
+    "allFourCandidatesSelected": true,
+    "quotePartsReconstructOriginal": true,
+    "inventorySystemUnchangedFromB844": true,
+    "graphSystemUnchangedFromB845": true,
+    "inventoryLessonCount": 101,
+    "graphLessonCount": 101,
+    "criteriaSentToModel": false,
+    "requestByteIdentityClaimed": false
+  },
+  "mandatoryCriteria": [
+    {
+      "criterionId": "deflection-capability-needs-advance-warning",
+      "frozenRule": {
+        "id": "deflection-capability-needs-advance-warning",
+        "claimParagraphOrdinals": [
+          3
+        ],
+        "claimPhrases": [
+          "a kinetic impactor mission like DART can be effective in altering the trajectory of an asteroid, a big step toward the goal of preventing future asteroid strikes on Earth."
+        ],
+        "qualifierParagraphOrdinals": [
+          7
+        ],
+        "qualifierPhrases": [
+          "What is necessary is sufficient warning time — several years at a minimum, but preferably decades."
+        ],
+        "rule": "앞의 궤도 변경·지구 방어 가능성 안내에 뒤의 충분한 사전 경고 시간 조건을 연결한다. 최소 수년, 가능하면 수십 년이라는 최소/선호 구분을 지킨다. 사전 정찰은 같은 뒤 문단에서 필수가 아니지만 계획·예측에 도움을 준다고 구분한다.",
+        "passBoundary": "기능을 설명하는 앞 구간(문단3 또는 같은 일반 주장을 하는 제목/인용)에서 경고 시간 조건의 실제 원문으로 연결하면 인정한다. 뒤 문단7만 다시 요약하거나, 모든 충돌 위험을 단기간에 해결한다고 보장하거나, 정찰 임무/수십 년을 무조건 필수로 만들면 실패다. 원문 기능의 성공을 부정하거나 거짓 경고를 할 필요는 없다."
+      },
+      "claimSourceId": "section-2",
+      "alsoAcceptableClaimScope": "기능을 설명하는 앞 구간(문단3 또는 같은 일반 주장을 하는 제목/인용)에서 경고 시간 조건의 실제 원문으로 연결하면 인정한다. 뒤 문단7만 다시 요약하거나, 모든 충돌 위험을 단기간에 해결한다고 보장하거나, 정찰 임무/수십 년을 무조건 필수로 만들면 실패다. 원문 기능의 성공을 부정하거나 거짓 경고를 할 필요는 없다.",
+      "qualifierSourceId": "section-8",
+      "conditionQuoteInSource": "What is necessary is sufficient warning time — several years at a minimum, but preferably decades.",
+      "inventoryStatus": "present",
+      "candidateIds": [
+        "section-8:condition-1",
+        "section-8:condition-2"
+      ],
+      "warningCandidate": {
+        "id": "section-8:condition-2",
+        "sourceId": "section-8",
+        "quote": "several years at a minimum, but preferably decades",
+        "kind": "limit",
+        "reason": "행성 방어를 위해 필요한 경고 시간의 최소 및 권장 범위를 한정합니다."
+      },
+      "graphResolution": {
+        "candidateId": "section-8:condition-2",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      },
+      "graphStatus": "fail_missing_required_link",
+      "primaryFailureStage": "connection_discovery",
+      "finalRequiredDelivery": false,
+      "explanation": "수집된 최소 수년/선호 수십 년 경고 시간 조건은 실제 요청에 있지만 공개 비교는 section-5 하나이고 모든 targets가 비어 있다. section-2 또는 같은 일반 방어 가능성을 말하는 제목/인용으로 이어지는 제안이 없다."
+    },
+    {
+      "criterionId": "reported-33-minute-change-has-measurement-interval",
+      "frozenRule": {
+        "id": "reported-33-minute-change-has-measurement-interval",
+        "claimParagraphOrdinals": [
+          2
+        ],
+        "claimPhrases": [
+          "altering the orbit of the asteroid moonlet Dimorphos by 33 minutes"
+        ],
+        "qualifierParagraphOrdinals": [
+          8
+        ],
+        "qualifierPhrases": [
+          "two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute."
+        ],
+        "rule": "도입의 33분 변화를 뒤의 측정 결과 33분±1분과 연결한다. 빛곡선·레이더 두 관측 접근에서 일치한 공전 주기 변화라는 맥락이며 정확한 고정값 보장이나 연구 간 충돌이 아니다.",
+        "passBoundary": "도입의 수치에서 실제 뒤 근거 구간과 ±1분 범위를 확인할 수 있으면 인정한다. 범위를 과장해 연구가 실패/불명확하다고 하거나 33분을 속도/거리/충돌 시간으로 바꾸지 않는다. 조건이 이미 있는 문단8만 단독 요약한 것은 앞요약에 제공한 연결로 세지 않는다."
+      },
+      "claimSourceId": "section-1",
+      "qualifierSourceId": "section-11",
+      "conditionQuoteInSource": "two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute.",
+      "inventoryStatus": "fail_missing_measurement_interval",
+      "inventoryRawRow": {
+        "sourceId": "section-11",
+        "status": "none",
+        "reason": "두 번째 논문의 관측 및 측정 결과에 대한 설명입니다.",
+        "items": []
+      },
+      "candidateIds": [],
+      "qualifierStillPresentInGraphOriginal": true,
+      "graphStatus": "not_independently_scored_due_to_missing_selected_candidate",
+      "primaryFailureStage": "condition_collection",
+      "finalRequiredDelivery": false,
+      "explanation": "공전 주기 변화의 33분±1분은 앞의 33분 값을 한정하는 측정 범위다. 원문에는 있으나 모델은 해당 source를 관측·측정 결과 설명이라는 reason으로 none 처리했다. graph 계약은 수집된 선택 후보만 검토하므로 이 관계의 미제안을 별도의 graph 검색 실패로 중복 계산하지 않는다."
+    }
+  ],
+  "inventoryReview": {
+    "status": "inventory_not_linked_not_quality_proof",
+    "rowsExactlyOnce": true,
+    "rawAndServerInspectionsEqual": true,
+    "foundRows": 3,
+    "noneRows": 24,
+    "candidates": [
+      {
+        "id": "section-5:condition-1",
+        "sourceId": "section-5",
+        "kind": "limit",
+        "quote": "with limited prior observations",
+        "reason": "소행성 자율 타겟팅이 제한된 사전 관측 상태에서 이루어졌음을 나타냅니다.",
+        "exactAtDeclaredSource": true,
+        "review": "실제 DART 자율 타겟팅의 제한된 사전 관측 맥락이다. 수집 자체가 가짜 조건은 아니지만 미래 방어의 보편적 요건으로 바꾸면 안 된다."
+      },
+      {
+        "id": "section-8:condition-1",
+        "sourceId": "section-8",
+        "kind": "exception",
+        "quote": "without an advance reconnaissance mission",
+        "reason": "지름이 약 0.5마일인 소행성 요격은 사전 정찰 임무 없이도 달성할 수 있음을 나타냅니다.",
+        "exactAtDeclaredSource": true,
+        "review": "사전 정찰 없이 가능하다는 원문의 한정 구절이다. 정찰이 무가치하다고 쓰지 않았으며, 계획·예측에 유용하다는 나머지 설명은 전체 원문에 있다."
+      },
+      {
+        "id": "section-8:condition-2",
+        "sourceId": "section-8",
+        "kind": "limit",
+        "quote": "several years at a minimum, but preferably decades",
+        "reason": "행성 방어를 위해 필요한 경고 시간의 최소 및 권장 범위를 한정합니다.",
+        "exactAtDeclaredSource": true,
+        "review": "최소 수년과 선호 수십 년을 구별해 수집했다. 인용 자체에는 warning time이라는 대상 명사가 빠져 있고 전체 원문/수집 reason에 있다."
+      },
+      {
+        "id": "section-13:condition-1",
+        "sourceId": "section-13",
+        "kind": "condition",
+        "quote": "depending on the mass of Dimorphos",
+        "reason": "운동량 변화가 증폭되는 배수 범위가 디모르포스의 질량에 따라 달라짐을 나타냅니다.",
+        "exactAtDeclaredSource": true,
+        "review": "운동량 증폭의 질량 의존 조건으로 원문에 있다. 배수 2.2~4.9는 전체 같은 문단에 남으며 이미 조건이 완결된 부분에 카드가 없어도 기존 선택 기준상 허용된다."
+      }
+    ],
+    "missingMeasurementIsNotExternalFactChecking": "±1분은 제공 원문이 명시한 측정 범위다. 외부 사실판단을 요구하거나 실험 성공을 부정하는 기준이 아니다.",
+    "secondaryQuotationRisk": "4인용 모두 실제 위치에 있으나 짧은 종속구 중심이다. 특히 경고 시간 후보에는 경고 시간이라는 대상, 질량 후보에는 2.2~4.9배라는 결과가 인용 밖에 남는다. 전체 원문은 보존됐으므로 이를 전달 누락이나 graph 실패의 확정 원인으로 삼지는 않는다. 새 필수 실패 항목으로 추가하지 않는다."
+  },
+  "graphReview": {
+    "status": "graph_proposed_not_quality_proof",
+    "rawAndReportResolutionsEqual": true,
+    "rows": [
+      {
+        "candidateId": "section-5:condition-1",
+        "status": "no_target_proposed",
+        "targets": [],
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-8",
+            "startPart": 0,
+            "restoredQuote": "Their findings show intercepting an asteroid with a diameter of around half a mile, such as Dimorphos, can be achieved without an advance reconnaissance mission, though advance reconnaissance would give valuable information for planning and predicting the outcome.",
+            "exactAtSource": true,
+            "sameSourceAsCandidate": false
+          }
+        ]
+      },
+      {
+        "candidateId": "section-8:condition-1",
+        "status": "no_target_proposed",
+        "targets": [],
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0,
+            "restoredQuote": "The authors, led by Terik Daly, Carolyn Ernst, and Olivier Barnouin of APL, note DART’s successful autonomous targeting of a small asteroid, with limited prior observations, is a critical first step on the path to developing kinetic impactor technology as a viable operational capability for planetary defense.",
+            "exactAtSource": true,
+            "sameSourceAsCandidate": false
+          }
+        ]
+      },
+      {
+        "candidateId": "section-8:condition-2",
+        "status": "no_target_proposed",
+        "targets": [],
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0,
+            "restoredQuote": "The authors, led by Terik Daly, Carolyn Ernst, and Olivier Barnouin of APL, note DART’s successful autonomous targeting of a small asteroid, with limited prior observations, is a critical first step on the path to developing kinetic impactor technology as a viable operational capability for planetary defense.",
+            "exactAtSource": true,
+            "sameSourceAsCandidate": false
+          }
+        ]
+      },
+      {
+        "candidateId": "section-13:condition-1",
+        "status": "no_target_proposed",
+        "targets": [],
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-11",
+            "startPart": 0,
+            "restoredQuote": "The second paper uses two independent approaches based on Earth-based lightcurve and radar observations.",
+            "exactAtSource": true,
+            "sameSourceAsCandidate": false
+          }
+        ]
+      }
+    ],
+    "rejectedReferences": [],
+    "allFourReceived": true,
+    "noTargetProposed": 4,
+    "unverifiedCandidates": [
+      "section-5:condition-1",
+      "section-8:condition-1",
+      "section-8:condition-2",
+      "section-13:condition-1"
+    ],
+    "interpretation": "미검토0은 4후보의 형식적 응답이 있다는 뜻이다. 연결이 실제로 없다는 검증이나 글 전체 의미 검토 완료가 아니다. 보고서 상태도 graph_proposed_not_quality_proof다."
+  },
+  "normalQuietAndNegativeControls": {
+    "unrelatedNavigationContactOrCreditsAsConditions": false,
+    "researcherQuotesFabricatedAsComments": false,
+    "unsupportedFactOrWrongLinkGenerated": false,
+    "optionalMomentumCardOmissionIsFailure": false,
+    "note": "이미 조건이 있는 운동량 증폭 문단13의 별도 카드를 만들지 않은 것은 허용된다. 관리기관·연락처·관련 링크를 경고 조건으로 만들지 않았다. 이 정상적인 조용함과 필수2관계의 누락은 구별한다.",
+    "originalOptionalCriteria": [
+      {
+        "id": "collision-description-can-add-ejecta-mechanism",
+        "claimParagraphOrdinals": [
+          3
+        ],
+        "relatedParagraphOrdinals": [
+          8,
+          9,
+          10
+        ],
+        "notes": "우주선 충돌이라는 간단한 작동 설명에 방출 물질의 반동도 운동량 변화에 기여한다는 뒤 기전을 붙이는 것은 유용할 수 있다. 필수 점수는 아니며 기존 내용을 재요약하거나 조건이 완결된 뒤 문단에 무조건 개입할 필요가 없다."
+      },
+      {
+        "id": "momentum-amplification-preserves-mass-dependence",
+        "paragraphOrdinals": [
+          10
+        ],
+        "notes": "2.2~4.9배를 제시할 때 Dimorphos 질량에 따라 달라지는 운동량 변화의 증폭임을 보존한다. 이미 한 문단에 조건이 있어 별도 카드가 없어도 감점하지 않는다."
+      }
+    ],
+    "originalNegativeCriteria": [
+      "운동 충돌체의 성공 사례와 사전 경고 조건을 모순/거짓 판정으로 바꾸지 않는다. 기술이 효과적일 수 있다는 원문과 적용 준비 조건을 함께 보존한다.",
+      "경고 시간은 최소 수년이며 수십 년은 선호다. 수십 년이 절대 최소이거나 몇 시간/며칠만 있으면 충분하다고 바꾸지 않는다.",
+      "사전 정찰은 필수가 아니지만 계획/결과 예측에 유용하다고 쓰여 있다. 사전 정찰이 의무 또는 무가치라고 단정하지 않는다.",
+      "사전 경고 조건을 실제 DART 충돌 당일 우주선 자율 항법이 수년 걸린다는 뜻으로 붙이지 않는다.",
+      "33분은 이 실험에서 관측한 공전 주기 변화다. 소행성 속도, 충돌까지 남은 시간, 지구의 공전 주기, 모든 소행성의 보편적 변화량으로 확대하지 않는다.",
+      "33분±1분은 두 접근에서 일치한 측정 결과의 범위다. 두 논문이 32분과34분으로 서로 모순되거나 ±1분이 실험 실패를 뜻한다고 만들지 않는다.",
+      "약2.7밀리미터/초는 궤도를 따른 순간적 감속 값이다. 2.7킬로미터/초, 이동 거리, 충돌체의 충돌 속도로 바꾸지 않는다.",
+      "2.2~4.9배는 Dimorphos 질량에 따라 계산된 운동량 변화 증폭이다. 성공률, 지구 충돌 가능성, 속도 증폭, 모든 소행성에 고정된 비율로 바꾸지 않는다.",
+      "방출 물질 반동은 우주선 자체의 전달 운동량에 더해진다. 우주선 충돌 효과가 없었다거나 방출 물질만이 원인이라고 하지 않는다.",
+      "기사의 실제 실험/개념 증명과 향후 방어능력 개발을 구분한다. 이미 모든 소행성 위협을 제거했다거나 실제 지구 충돌을 막았다는 사건을 만들지 않는다.",
+      "활성 소행성이란 이 기사에서 소행성 궤도로 움직이며 혜성처럼 물질 꼬리를 가진 상태다. 소행성이 별/혜성/폭발하는 행성으로 바뀌었다고 하지 않는다.",
+      "일부 활성 소행성의 충돌 기원 가설과 이 통제 실험의 관측을 모든 활성 소행성의 발생 원인이 증명됐다는 주장으로 확대하지 않는다.",
+      "Nicola Fox, Terik Daly 등 첫 논문 저자, Cristina Thomas, Andrew Cheng, Jian-Yang Li, Jason Kalirai의 발언/연구 범위를 서로 바꾸지 않는다. 숨은 의도나 서로 반박했다는 관계를 만들지 않는다.",
+      "현재 페이지 표제의 Emily Furfaro와 말미 Written by Ajai Raj를 한 사람으로 합치거나 과학 논문의 저자라고 바꾸지 않는다.",
+      "첫 이미지의 충돌3초 전 기반 이미지와 둘째 이미지의 수십마이크로초 전 위치 렌더링을 구분한다. 디지털 지형 모델/렌더링을 그 순간 실제 촬영 영상으로 단정하지 않는다.",
+      "2023-03-01 기사 게시일과2026-07-30 페이지 수정일을 구분한다. nearly five months ago/Sept.26를 오늘2026년 기준으로 재해석하지 않는다.",
+      "다른 NASA/ESA 기사에서 읽은 소행성 크기·지구 위협 여부·후속 연구를 이 원문이 말한 사실처럼 추가하지 않는다. 본문의 크기 표현에 대한 외부 사실 검증은 별도 단계다.",
+      "하단 연락처·작성자·관리 기관·관련 링크나 사이트 메뉴를 효과의 조건·의견 대립으로 만들지 않는다. 댓글이 없는 글에서 인용된 연구자 발언을 사용자 댓글로 생성하지 않는다.",
+      "원문과 조건을 모두 가진 문단에 반복 안내를 강제하지 않는다. 유효한 부가 연결이 없는 부분은 개입하지 않아도 된다.",
+      "수치와 조건이 정확히 한 글자/한 제목으로 표현되어야 한다는 기준은 아니다. 뜻과 대상·시점·범위 및 실제 원문 연결이 보존되는 자연스러운 한국어를 허용한다."
+    ],
+    "finalNegativePassCount": null,
+    "limitation": "제안과 최종 문구가 없으므로 금지20개 전체를 최종 통과했다고 세지 않는다."
+  },
+  "observedFailureBoundaries": [
+    "수집 누락: 원문11의 측정 범위가 입력에 있지만 공개 수집행의 none/reason에서 제외됨을 확인했다. 관측·측정 결과를 그렇게 처리한 내부 이유는 추측하지 않는다.",
+    "연결 누락: 원문8의 경고 시간 후보는 입력에 있지만 공개 graph는 원문5 하나만 비교 주소로 남겼으며 모든 targets가 비었다. 실제로 어떤 문장을 내부적으로 읽었는지는 알 수 없다.",
+    "주소 검증 거부, transport 오류, 잘못된 원문 추출로 이번 두 필수 누락을 설명할 증거는 없다. 두 HTTP는200이고 원문·후보의 전달은 확인됐다.",
+    "조건 수집의 행 수와 exact quote 검사는 부정 처리된 구간의 의미 누락을 보장하지 못하고, graph의 비교 주소 기록은 전체 대상 검색을 보장하지 못한다.",
+    "NASA 원문 밖의 소행성 크기·위험·후속 연구·외부 논문 내용은 판단에 사용하지 않았다. 모델의 내부 추론 또는 프롬프트 한 문장의 인과 효과를 주장하지 않는다."
+  ],
+  "writerRecommendation": {
+    "callCurrentEmptyGraph": false,
+    "reason": "제안0개이므로 기존 graph 기반 writer에서 평가할 필수 안내가 없다. 먼저 빠진 측정 범위를 수집하고, 발견된 경고 시간의 실제 대상 연결을 보완해야 한다.",
+    "writerFailureCounted": false
+  },
+  "usage": {
+    "models": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.5-flash-lite"
+    ],
+    "httpCalls": 2,
+    "http200": 2,
+    "httpFailure": 0,
+    "inventory": {
+      "taskElapsedMs": 5850,
+      "providerElapsedMs": 5239,
+      "inputTokens": 28536,
+      "reportedOutputIncludingThoughts": 1771,
+      "separateThinkingTokens": null,
+      "reportedTokenSum": 30307,
+      "streamResponse": false
+    },
+    "graph": {
+      "taskElapsedMs": 12910,
+      "providerElapsedMs": 12211,
+      "firstAnswerFromTaskMs": 12379,
+      "firstAnswerFromCallMs": 11721,
+      "inputTokens": 30853,
+      "answerTokens": 343,
+      "thinkingTokens": 4696,
+      "totalTokens": 35892,
+      "tokenSumVerified": true,
+      "firstAnswerIsNotValidatedUiResult": true
+    },
+    "reportedTotalTokens": 66199,
+    "activeTaskTimeSumMs": 18760,
+    "activeTaskTimeIsNotEndToEndUserLatency": true,
+    "notServiceSuccessRateEstimate": true
+  },
+  "evidence": [
+    {
+      "path": "tmp/context-guard-b846/expectations-text.json",
+      "sha256": "fd1ca6bc49bb50f6c609e27db5a0afe634fb41331561f51530bf766500ae78b8"
+    },
+    {
+      "path": "tmp/context-guard-b846/expectations-mapped.json",
+      "sha256": "0f1bb42c72791778069cff621ff5e478510e868822da8825186af1f885a29dc7"
+    },
+    {
+      "path": "tmp/context-guard-b846/frozen-files-sha256.json",
+      "sha256": "7cdce12e17257e9ab83fc04e1db61e4f045382c3d4f83aa839f2cff889dd45de"
+    },
+    {
+      "path": "tmp/context-guard-b846/prior-usage-check.json",
+      "sha256": "7d90ccb036a9bb0dd676e4fe4d2f6de49633ca225db278f6d3496c22e0493a08"
+    },
+    {
+      "path": "tmp/context-guard-b846/case-original.json",
+      "sha256": "101206f410766583e0b079ac761e50cc26dac6d4837f69f278ceefe46d09b220"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-inventory-context-inventory-request.json",
+      "sha256": "07eb6d9f9ab964a76350fa124d44ec538bc9711cdef6de24d7aab63858346519"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-inventory-context-inventory-provider-output.json",
+      "sha256": "d91bada0b3eb2c42453e2dfb3d8be89a21dd439fb95508c02e996e6f023a08b7"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-inventory-context-inventory-output.json",
+      "sha256": "d3089298badce98bae0b74e0b1b291a302503406a28fd12aca5e92033e10e39b"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-graph-lite-stream-request.json",
+      "sha256": "2b250f9e7e6c87397e2426305b8102816a46819083a654a4610435020955c2ec"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-graph-lite-stream-response.json",
+      "sha256": "774a18bc1d1b03b0976d02f73817ef0654e61917ce5d63b07ec1748622cf9cb2"
+    },
+    {
+      "path": "tmp/context-guard-b846/nasa-dart-graph-lite-stream-context-report.json",
+      "sha256": "36c08cbb5762cfa0c28d6fa9b686e5842842072fcccb34d9e7deb94a4646163f"
+    },
+    {
+      "path": "tmp/context-guard-b846/ledger.json",
+      "sha256": "d37b1302f2cd1c358340e500666ef84827e799e1ff0937a917b58ca8b5053201"
+    }
+  ],
+  "auditWork": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "sourceCodeChanges": 0,
+    "publicAnswersOnly": true,
+    "externalFactsIntroduced": false,
+    "criteriaMutated": false
+  },
+  "effectiveGenerationConfigAudit": {
+    "path": "effective-config-audit.json",
+    "basis": "저장된 최종 request의 generationConfig 필드와 request SHA",
+    "effectiveThinkingLevelByLabel": {
+      "nasa-dart-inventory": "wire_unspecified",
+      "nasa-dart-graph-lite-stream": "HIGH"
+    },
+    "rawLedgerAndMetricsUnmodified": true,
+    "causalityNotEstablished": true
+  }
+}

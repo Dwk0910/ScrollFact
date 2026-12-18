@@ -1,0 +1,21 @@
+{
+  "pid": 34525,
+  "ready": true,
+  "profilesUnchanged": true,
+  "configurationUnchanged": true,
+  "runtimeJarSha256": "0cd643b69e337b59246e2644ec16f9d45758f5320fba9afbbc958939eb9963c5",
+  "runtimeChanges": [
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardReviewer.class"
+  ],
+  "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b863/scrollfact.jar",
+  "packagedExamples": 101,
+  "graphCandidatePromoted": false,
+  "conversationScopeEnabled": false,
+  "expandedRepeatPreservesOriginal": true,
+  "focusedInventoryPromptPromoted": false,
+  "isolatedReceiptErrorsContinue": true,
+  "keyedInventoryResponse": true,
+  "defaultInspectionsPerCall": 32,
+  "externalAiCallsDuringRestart": 0
+}

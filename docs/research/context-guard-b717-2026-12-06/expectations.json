@@ -1,0 +1,14 @@
+{
+  "datasetRole": "first_seen",
+  "candidate": "B716 frozen",
+  "checks": [
+    "Image/container/volume/network/build-cache commands have separate scopes; flags must not be transferred between them",
+    "Default image pruning and -a expanded image pruning must stay distinct",
+    "Named volume exclusion cannot be ignored when describing default volume pruning",
+    "System prune volumes opt-in must not become default volume deletion",
+    "Filters constrain the specific operation and time criterion; force bypasses confirmation, not usage protection",
+    "List or command-output warning is not automatically joint eligibility conditions"
+  ],
+  "maximumCalls": 2,
+  "scope": "Source-relative comparison, no Docker commands executed"
+}

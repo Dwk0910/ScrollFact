@@ -1,4 +1,1511 @@
+## 2026-12-17 분석 연동 가변 걸림과 LED 회전
+
+- 현재 Pico는 [ScrollFactAdaptive](../../firmware/ScrollFactAdaptive/README.md) SF2로 교체했다. 이전 SF1은 보존. USB만 연결한 상태에서 업로드 후 RETRY 1+3, EN=0 확인. 정지 후 이동 카운터 1348이 4회 동일했다. 드라이버 전원 연결 후 축을 비우고 1+3으로 보정해야 한다.
+- 확장 연결 탭에서 활성 기사의 분석 단계·항목 수·강조 여부만 전송한다. 분석 중 해제, 문단 8~36칸, 필터된 의견 36~120칸, 확인할 문단·관점 묶음 전환 시 강도 상승. LED는 센서 각도 기준으로 기존 방향 반전. 2번 정지 우선.
+- C++ 양방향 8~120칸 및 LED 시험, frontend lint/build/check:extension, 프로토콜 시험 4개 통과. 임시 Chrome 가상 입력과 결과로 문단·의견·필터·접힘 확인. 실제 macOS HID로 분석 중→문단 19→의견 82 강조→대기 응답 확인. 실물 12V 왕복·걸림 강도와 LED 방향, 설치한 확장과의 통합 체감은 미확인.
+
+## 2026-12-17 ScrollFact 다이얼 연동
+
+- 사용자가 ErmCheck 진동을 확인한 뒤 USB만 연결한 Pico에 [ScrollFactLink](../../firmware/ScrollFactLink/README.md) 업로드. BLDC는 꺼 둠. 15도마다 이동, 1·3번 이전·다음, 2번 ERM 전환. 시리얼 sensor=1 erm=1 hid=1과 macOS에서 실제 SF1 HID 입력 flags=7 resolution=24 확인.
+- 확장 새로고침 후 기사도 새로고침. 설정 → Pico 다이얼 → Pico 연결에서 사용자 장치 허용 필요. 연결 탭 유지. 분석 완료 후 활성 기사 패널의 문맥 분석은 문단 이동, 의견 분석은 필터를 적용한 개별 의견 펼치기. 마우스 휠 이벤트나 댓글 전송은 없음.
+- frontend lint, build, check:extension 및 node --test tests/pico.test.mjs 통과. 임시 Chrome에서 가상 HID·확장 메시지·분석 결과로 문단 이동, 숨긴 의견 펼치기, 필터, 접힘 상태 무시 확인. 실제 확장 장치 선택 및 실물 조작부터 기사 이동까지의 통합 검증은 남아 있음.
+
+## 2026-12-17 진동 단독 시험으로 전환
+
+- 사용자 요청으로 무한 스크롤 작업 중단. SpinDialV3는 보드에 올리지 않음. 12V 분리 후 GP6/7의 DRV2605L 및 3V 코인형 ERM용 [ErmCheck](../../firmware/ErmCheck/README.md) 업로드 완료. BLDC 비활성. USB 로그 ERM PLAYED pull11 bus11 ack1 alt00 reg224 fx47 n1 확인. DRV2605L 응답과 부팅 효과 47 시작·종료 확인, 물리적 진동과 버튼별 체감은 미확인.
+
+## 2026-12-17 SpinDial V2
+
+- V1에서 사용자 체감은 무전원과 유사. 실물에서 V371(37.1rad/s)과 K4 A2703, G0 J0 P0 확인. FLY가 감속 보조 중에만 코깅을 보상했고 순간 속도 조건 하나로 취소되는 문제를 확인했다.
+- [SpinDialV2](../../firmware/SpinDialV2/README.md)로 교체. 빠른 튕김 추적과 감속 보조, 저속 GLIDE, LAST 명령 시간 표시. 빌드·양방향 모의 시험 통과, 실물 USB 버튼 HID와 V2 정지 로그 확인. 보정 후 실제 촉감은 미확인.
+
+## 2026-12-17 SpinDial 물리 회전 보조
+
+- 현재 Pico에 [SpinDial](../../firmware/SpinDial/README.md) 업로드. 마우스 휠 HID 제거 확인. 1+3을 1.5초 누르고 놓은 뒤 약 21초 자동 보정. FLY는 손으로 튕긴 속도가 떨어질 때 축에 최대 3.6초 감속 보조, 2번 해제. 기존 FreeScroll.uf2 보관.
+- 고정 320카운트 초과 시 정지하던 처리를 시간에 따른 점프 필터로 변경. 신호 공백은 출력 해제 후 정지 대기, 100ms 초과 시 재보정. 모의 시험·빌드 통과, 실물 USB 대기 55초 G0 J0 P0. 회전 중 신호·보조 지속 시간과 실제 손맛은 미확인.
+
+## 2026-12-17 FreeScroll 보정 및 무한 휠
+
+- 현재 [FreeScroll](../../firmware/FreeScroll/README.md) 업로드. 1+3 1.5초 후 놓으면 정렬 및 한 바퀴씩 왕복해 양방향 위상차로 저항 추정. 시작은 INF, 1 이전·3 다음, 2 출력과 스크롤 정지. 기존 네 걸림 모드와 RAW/COG/GLD/INF 비교. 보정 결과는 RAM에만 유지.
+- 빌드·모의 시험 통과, macOS 마우스와 버튼 HID 동시 인식. 초기 RETRY 후 실제 보정 성공(s2 m7 dir1 map1017 d70 ok1 f0), 회전 중 EN 전환과 속도 변화 확인. 화면 이동과 체감 개선은 별도 확인 필요. 이전 DetentDial UF2 보존.
+
+## 2026-12-17 센서 기반 가상 걸림
+
+- 현재 Pico는 [DetentDial](../../firmware/DetentDial/README.md). 부팅 5초 뒤 정렬·약 33도 왕복, 보정 후 24단 유지. 1 이전·3 다음(24/36/72/120), 2 정지, 1+3 1.5초 후 놓으면 재보정. 기존 DialAngle.uf2 보관.
+- 빌드 및 양방향 안정점 개수·전압 제한 모의 시험 통과. 실물에서 RETRY·STOP 출력 해제, 이후 보정 성공(s2 en1 ok1 f0 n24 dir1 dx1528)과 회전 추적 확인. 각 모드별 실제 촉감·장시간 온도 미검증.
+
+## 2026-12-17 GP16 내장 센서와 기본 걸림
+
+- 현재 [DialAngle](../../firmware/DialAngle/README.md) 업로드. 부팅 시 원본 0.9V 고정 자기장 유지. GP16에서 AS5048A 형식 PWM을 읽어 LCD에 누적 각도 표시. 1 영점, 2 해제, 3 재개. 모의 시험 및 실물 USB 로그 OK1 F0, 누적 1800→2905→2276도 변화 확인. 실물 각도 정확도와 LCD는 별도 확인 필요.
+- 센서값은 현재 표시용이다. 촘촘한 가상 걸림은 아직 미구현이며 전기각 영점·방향 보정 필요.
+
+## 2026-12-16 GM3506 촉감 비교판
+
+- 현재 [FeelCompare](../../firmware/FeelCompare/README.md) 업로드. 기존 PicoCheck UF2 보존. 1+3 2초로 왕복 없이 8초 시작, 1 이전·3 다음·2 정지. 1 원본, 2 방향 변조, 3 세기 변조, 4 혼합. 시간 기반 질감 실험이며 실제 걸림 위치 수는 늘리지 않는다.
+- 빌드, 원본 걸림 일치·변조 범위·버튼·타이머 모의 시험 통과. 실물 USB에서 FEEL mode=1 SPI=1 EN=0 fault=0 확인. 12V 분리 상태로 실제 촉감과 화면은 미확인.
+
+## 2026-12-16 GM3506 걸림 체감 확인
+
+- 사용자가 PicoCheck에서 손으로 돌릴 때 걸림감을 확인했고 더 촘촘한 간격을 요청했다. 11극쌍 가정의 고정 자기장 방식은 이론상 약 32.7도 간격이다. 각도 센서 미장착으로 간격 변경은 보류하고 기존 펌웨어를 유지했다. 왕복 각도와 걸림 간격은 실측하지 않았다.
+
+## 2026-12-16 새 RP2040 통합 점검
+
+- 이전 백업과 2MiB 일치 확인 후 사용자 요청으로 0xFF 초기화·검증, [PicoCheck](../../firmware/PicoCheck/README.md) 업로드. 사용자가 코인형 DC 3V ERM으로 확인. USB HID 재인식, 시리얼 SPI1 PWM0 EN0 B0 S0 확인. 모터 프로파일 시험 통과. 실물 발광·버튼 조작·회전은 미확인.
+- 50kHz Wire1에서 SDA/SCL=11 ACK5A=0 other=0x00 DRV-1 ERM0. 진동 재생 보류. 전원·공통 접지·GP6/7·모듈 EN 확인 필요. 모터는 1+3 2초로만 시작, 2번 정지.
+
+## 2026-12-14 GC9A01 무점등 진단
+
+- 사용자 보고로 V2에서 LCD 무점등. 현재 Pico에 [LCDCheck](../../firmware/LCDCheck/README.md) 업로드. 모터 비활성, 소프트웨어 SPI로 네 색상 반복. USB 로그 네 색상 순환, pinFault=0x0 EN=0 확인. 실물 표시, LCD 쪽 VCC·GND, 별도 BL 유무 미확인.
+
+## 2026-12-14 GM3506 V2 진단판
+
+- 사용자는 기존 왕복 무반응·걸림 간헐적이라고 보고. 현재 [GM3506Check](../../firmware/GM3506Check/README.md)로 교체. 15초 대기, 정렬, 90도 목표 왕복, 8초 고정 자기장. 재부팅 시 자동 실행.
+- 빌드·프로파일 시험 통과. 12V 분리 후 업로드, USB 로그 V2 DONE EN=0 err=0 checks=50/150/50/150/400. Pico 패드 표본 검사만 통과. 드라이버 입력·12V 전원·실제 회전과 걸림은 미확인. 무반응 지속 시 Mini v1.0/v1.1 헤더 순서와 공통 접지 확인.
+
+## 2026-12-14 GM3506 자동 시험
+
+- 현재 Pico는 [GM3506Auto](../../firmware/GM3506Auto/README.md). USB 연결·재부팅 때마다 15초 뒤 자동 왕복 후 8초 고정 자기장으로 걸림 시험, 29초 후 종료. 버튼·HID·LRA 미사용. 이전 버튼판은 GM3506Test로 보존.
+- 12V 분리 상태에서 빌드·업로드, 시간 경계·타이머 순환 모의 시험, Pico 시리얼 DONE EN=0 ms=1000/1000/8000 확인. 11극쌍 가정, 실제 회전·걸림·전류 미확인.
+
+## 2026-12-14 Raspberry Pi Pico 입력 시험
+
+- [펌웨어 안내](../../firmware/README.md). RP2040 기본 Pico용 버튼 3개, SPI1 LCD, LED 링, Wire1 주소 응답, USB HID 입력 구현. 확장 연동 전이며 별도 hid-test.html에서 확인한다. BLDC는 기본 비활성, 사양 설정 시에만 개루프 단기 시험. LRA 재생 미구현.
+- Arduino-Pico 6.5.0 TinyUSB 빌드 및 UF2 RP2040 식별값 확인. 테스트 페이지 모의 입력 8개 조합과 연결 해제 통과. 실물 Pico에 UF2 업로드 후 macOS에서 RP2 Boot → Pico 전환과 HID(0xFF00/1) 보고서 서술자 일치 확인. 실제 버튼 입력과 주변 장치 동작은 미검증.
+
+## 2026-12-13 ReplyGuard 시연 로딩 복구
+
+- 경북도 호텔 기사의 의도 추측 구절은 확장 안에서 기존 시연 서버와 같은 속도로 표시. 입력 안정화 후 1.8초 로딩, 2.2초 동안 이유를 순차 표시. 세 탭 전환은 즉시 처리. 초안 변경 시 재생 취소, 같은 초안을 다시 입력해도 로딩 재생.
+- 빌드·확장 검사·lint 및 관련 테스트 35개 통과. 격리 Chrome에서 두 입력창의 로딩·펼침·순차 표시·세 탭과 원격 검토 0건 확인.
+
+## 2026-12-13 ReplyGuard 의도 추측 시연을 확장에서 직접 처리
+
+- 경북도 행사 기사 056/0012310537에서 ‘아는 사람 챙겨주려는 거네’가 포함된 초안은 본문 분석 여부와 원문 선택 결과에 관계없이 확장에서 처리. 기존 8088 시연 서버의 필수 인용문 누락 시 422가 실제 AI 재요청으로 이어지는 경로를 거치지 않음. 세 탭은 scripts/demo-api/reply-guard.json을 빌드할 때 포함하며 해당 구절만 교체. 그 외 기사와 초안은 기존 경로 유지.
+- lint, build, check:extension, 관련 프론트 테스트 131개와 Python 5개 통과. 격리 Chrome에서 빌드된 확장으로 단독 문장과 앞뒤 글이 있는 문장 모두 3개 탭 및 검토 요청 0건 확인. Whale 새로고침 후 원래 입력된 긴 초안으로 3개 탭 전환 확인. 댓글 적용·등록 없음.
+
+## 2026-12-13 투자·고용 기준 수동 리서치
+
+- 경북도 호텔 시연의 400억 원·40명 기준을 초기 확인 목록에서 제외해 4건만 미리 표시. 결과를 미리 알려주던 해설도 제거. 해당 밑줄에서 AI Research를 실행하면 저장한 도의회 회의록 발췌와 기사 수치 및 지원액을 대조함. 실시간 웹 검색·모델 호출 없음.
+- 8088 재시작 및 Python 5개 통과. 별도 HTTP 요청으로 초기 미확인, 리서치 SSE 근거 반환, 저장된 원본 미확인 유지 확인.
+
+## 2026-12-13 Whale 재로드 및 의도 단정 구절 매칭
+
+- Whale 확장앱에서 ScrollFact 새로고침 완료 확인. 경북도 호텔 기사의 ReplyGuard 시연은 “아는 사람 챙겨주려는 거네”가 포함되면 세 탭 모두 해당 구절만 바꿈. 다른 시연과 적용 후 재검토는 전체 일치 기준 유지.
+- 8088 시연 서버 재시작과 마지막 세션 복원 완료. Python 4개 및 임의 앞뒤 문구·이모지를 포함한 초안으로 8088 스트림과 프론트 수정 검증 세 탭 통과.
+
+## 2026-12-13 스크롤에 따른 문맥 전환과 의견·제안 밑줄
+
+- ReadingFlow에서 표시 중인 묶음의 첫 문단이 바뀔 때만 스크롤 방향에 맞춰 카드와 해설을 순차 표시. 전환은 기본 340ms, 빠른 연속 이동은 이전 효과 취소 후 145ms. 위치 표시선 추가. 같은 묶음·공백 구간 유지 및 동작 줄이기 설정 지원.
+- 분석의 opinion 표시는 원문과 패널·범례·리서치 초기 상태에서 보라색으로 통일. 리서치 완료 시 해당 구절의 판정색 우선. 일반 분석에서 분류가 없는 구절은 계속 회색. 경북도 호텔 시연의 17문단 평가·제안 2개를 별도 표시하고 외부 근거 확인 5건과 분리. 8088 재시작 후 마지막 세션 복원.
+- lint, build, check:extension 92파일, API·feed·extension-launch·tab-transition·panel-layout, 시연 Python 테스트 통과. 격리 Chrome에서 방향 전환·같은 묶음 유지·팝업과 밑줄 색, 8088 저장 결과의 원문·패널 표시 확인. Whale은 작성 중인 댓글이 있어 이번 빌드 재로드 보류.
+
+## 2026-12-13 ReplyGuard 시연 세 탭과 추가 버튼 정렬
+
+- 경북도 호텔 기사 시연 서버가 style을 무시해 같은 수정안을 반환하던 문제를 수정. 의도 단정·계약 범위·고용 시점 초안마다 0/1/2의 수정 구절과 이유를 분리. 각 결과를 정확히 일치할 때만 재검토하며 탭 전환 시 4초 지연을 제거. 8088 준비 서버 PID75264. 실모델 변경 및 호출 없음.
+- 추가 버튼을 32px 원과 16px 대칭 SVG로 변경. 격리 Chrome에서 실제 8088 SSE와 위젯 연결 후 의도 단정 3안, 원문 유지, 클릭·Tab 순환, 재방문 캐시, 추가 요청 폼, 적용·되돌리기 통과. 390/800px에서 원·기호·옆 탭 중심 오차 0px. 캡처 tmp/guard-recovery/tabs-390.png, tabs-800.png.
+- Python 3개, ReplyGuard 28개, lint/build/check:extension 92파일 통과. 설치 Whale 재로드 후 기사에서 패널 재연결 확인. 사용자 조작과 겹쳐 Whale 댓글창의 시각 검증은 완료하지 못함.
+
+## 2026-12-12 후속: 부모 댓글 기반 관점 분류·ReplyGuard 기본 diff
+
+- 전체 관점 그룹화 요청에서 빠지던 원래 comment sourceId와 부모 원문/연결을 전달. 개별 해석에도 동일 부모 체인을 제공하며 부모 입장 복사·중복 투표 금지. 질문·설명과 실제 판단 보류를 구분. 판단 보류는 회색으로 분포 분모에서 제외하고 무관/분류 대기 뒤에 표시, 부모 원문 이동 유지.
+- 사용자 최신 요청으로 ReplyGuard 자동 검토의 deletionOnly 기본값을 false로 변경. 검증된 insert/delete/replace 패치만 적용하고 변경 내역을 기본 펼침. 삭제만 필요한 경우는 기존 삭제 UX 유지. 전체 대필/주장 반전 금지; 두 연산을 억지로 만들지 않음. 12/9 삭제 전용 기본 정책을 대체.
+- 정확한 경북도 호텔 기사 준비 응답에 의도 단정 예시 추가: `그 호텔에 행사가 몰리는 거 보니 아는 사람 챙겨주려는 거네. 선정 근거부터 공개해야지.`에서 `아는 사람 챙겨주려는 거네`만 `좀 찜찜하네`로 교체. 공개 요구 보존. 수정 후 포함 총7개 준비 케이스. 시연 모드 표시/준비 응답 메타 유지, 이번 작업에서 새 실모델 호출 없음.
+- 검증: lint/build/check:extension92, API/feed(12), ReplyGuard15, Python2 통과. backend 전체1204(1184통과/20skip), 실패0, bootJar 성공. 격리 Chrome 생산 widget 검사에서 기본 +/- 표시·적용 전 원문 불변·정확한 적용·Cmd+Z 복원, 관점의 부모 링크·회색 최하단·390px 가로 넘침 없음 확인.
+- 운영8080 PID73081 `tmp/runtime-parent-diff/scrollfact.jar`: 기존 실행 jar에 검증한 GeminiPerspectiveReader 클래스 및 ReplyGuard 프롬프트만 교체, 기존 제공자/키 유지, DB백업. 준비8088 PID73100. 설치 Whale 확장 재로드 실행; 기존 기사 탭은 새로고침 후 빈 로딩 화면, 새 기사 탭에서는 본문/ScrollFact 버튼 정상 표시. 네이티브 한글 입력이 공백/문장부호로만 들어가 실제 기사 댓글 검증은 완료하지 못함. 등록하지 않고 새로고침으로 테스트 초안 정리. 격리 Chrome의 정확한 한글 diff 검증과 구분. 테스트 캡처 `tmp/guard-recovery/intent-diff-browser.png`, `parent-deferred-browser.png`.
+
+## 2026-12-12 후속: 경북도 호텔 기사만 준비 응답 연결
+
+- 표시 후속: 상단 `시연 모드`만 남김. 완료 문구는 공통 `분석 완료`, ReplyGuard는 `ScrollFact · AI` 배지, 분석 정보 엔진은 `ScrollFact`, 리서치 진행은 `연결된 근거 자료를 확인하고 있어요.`로 표시. 준비 응답 여부·조사일·실시간 검색 여부는 원본 API 메타와 문서에 보존. 특정 제공자 이름·가짜 토큰 사용량을 만들어 넣지 않음. 서버 PID57455로 재시작, lint/build/check:extension92/API83/ReplyGuard9 통과, 설치 확장 재로드 적용.
+
+- 사용자 요청으로 기존 `scripts/demo-api/` 준비 자료를 재사용. 정확히 `https://n.news.naver.com/article/056/0012310537`에만 로컬8088로 연결(쿼리·해시 무관). 다른 기사·연결 점검·계정/AI 설정은 기존 서버 유지. 상단 문구는 사용자 지정 `시연 모드`. 실시간 생성으로 표시하지 않음.
+- `shared/preparedArticle.ts` 공통 주소 판별, useUpload의 최초 요청·이어조회·리서치 서버를 일치시킴. ReplyGuard는 브라우저 sender.tab.url 기준으로 이 기사만 준비 서버 사용. 준비하지 않은 초안422는 기존 서버에서 실제 검토. 새 댓글은 임의 해석/가짜 완료하지 않고 준비 범위 밖으로 남기며 무한 이어 분석하지 않음.
+- 실행: PID53210, `python3 scripts/demo-api/server.py --port 8088`, 로그 `tmp/demo-api/server.log`. 로컬에만 수신, 운영8080과 분리. OS 재시작 후에는 준비 서버를 다시 실행해야 함. 키·DB 변경 없음.
+- 설치 Whale 재로드→기사 새로고침 없이 아이콘 복구→분석 확인. job `0e405fad-b584-4315-af7e-ee56346ac263`, 실제 수집 본문36/댓글51, 준비 문맥7카드·댓글51개 전부 해석·대기0. 문맥 및 관점 화면 표시 확인. 리서치 준비 응답1.23초(uncertain), ReplyGuard 삭제 제안4.02초 SSE 확인. 이 시간은 준비 응답 재생 시간이며 실모델 성능 측정 아님. 이번 리서치/ReplyGuard 검사는 HTTP 경로이며 브라우저 팝업 검증과 구분.
+- 검증: lint/build/check:extension92, API83, feed11, 기사 주소 분리2 통과. 기존 준비 자료 내용 자체는 이번에 새로 작성/재검색하지 않음.
+
+## 2026-12-11 후속: 분석 시작 Failed to fetch 복구
+
+- 실제 원인: 설치 Whale의 저장된 서버 주소는 `http://127.0.0.1:8088`, 실행 서버는 PID21321/8080. 확장 설정에서 8080으로 수정하고 적용. 서버·AI 제공자·키 변경 없음.
+- 최초 분석 업로드도 일시 연결 실패/타임아웃/502·503·504에 자동 재시도하도록 변경. 총 3회, 요청당 8초, 대기 1초/2초. 동일 FormData와 Idempotency-Key를 재사용하며 서버 snapshotId+digest 중복 방지 확인. 취소·잘못된 요청·인증·제공자 미설정은 재시도하지 않음. 복구 중 기존 진행 UI 유지. 모두 실패하면 원시 영어 예외 대신 서버 주소/실행 상태 안내. 잘못된 포트 자동 탐색이나 모든 서버 장애 복구를 보장하는 변경은 아님.
+- 검증: frontend lint/build/check:extension91/test:api81 통과. 동일 요청 재전송·중복 방지·일시 503 복구·영구 장애 시도 상한·취소·재시도 제외 응답 및 복구 표시 회귀 포함. backend 코드 변경 없음.
+- 설치 Whale 확장 다시 로드 후 기존 기사에서 아이콘으로 패널 복원(기사 새로고침 없음). 기사 `https://n.news.naver.com/article/056/0012310537?ntype=RANKING` 실제 분석: job `c889981f-38b3-4f0e-bfb6-37ebf8b60c74`, 문맥 completed/카드5개, 관점 analyzed/댓글51개, issues 없음. 실제 화면의 글 전체 맥락 표시 확인. 초기 부분 결과는 기존 자동 이어 분석으로 완료됨. 생성 지연 시간을 별도 계측한 검증은 아님.
+
+## 2026-12-10 후속: 아이콘 클릭 자동 재연결
+
+- `panelLauncher.ts`: 도구 모음 클릭은 `SF_OPEN_PANEL`로 항상 열기. 응답 없음/연결 끊김이면 현재 설치 manifest의 content loader/CSS만 재주입하고 준비 후 패널 열기. 페이지 reload 호출 없음. 탭별 중복 실행 방지, 응답 제한 시간, 내부 페이지/실패 구분. scripting 권한 및 패키지 JS 리소스 접근 추가; 기존 사이트 접근 범위 유지.
+- content 재주입 시 기존 controller/ReplyGuard의 이벤트·관찰자·UI를 정리하고 새 연결을 마운트. 입력 원문은 수정하지 않음. 확장 관리에서 새 버전 적용은 필요하지만 기사 새로고침은 불필요.
+- 검증: lint/build/check:extension91, test:api75, test:feed11, test:extension-launch10 통과. ReplyGuard 단독11 통과. 설치 Whale에서 테스트 페이지를 열어 둔 채 확장 재로드 두 번 → 매번 아이콘 클릭만으로 분석 패널 복원. 페이지 실행 번호 `twpdstsk049` 및 댓글 문자열 모두 유지. 정상 상태에서 다시 눌러도 패널 하나 유지. 로컬 검사 창/서버 정리, 설치 확장 최신 빌드 적용 완료. 실제 API 분석 품질 검증과는 별개이며 비활성 확장/브라우저 내부 페이지 복구 보장은 아님.
+
+## 2026-12-10 후속: 확장 아이콘 무반응 복구
+
+- 서버 PID21321/8080 정상 실행 확인. 사용자 신고는 분석 실패가 아니라 아이콘 클릭으로 패널이 열리지 않는 문제. 실제 Whale 기사에서 확장 메뉴 ScrollFact 클릭 무반응 재현. 설치 경로 frontend/dist 확인.
+- Whale 확장 관리에서 ScrollFact 다시 로드 후, 작성 중 댓글 없는 기사 탭 새로고침. 페이지 ScrollFact 버튼 복원 및 클릭 후 분석 패널·이 페이지 분석하기 버튼 표시 확인. 코드 변경/새 AI 호출/서버 재시작 없음. 이전 빌드와 열린 탭 연결 문제로 추정하되 오류 상세 화면이 비어 정확한 예외는 수집하지 못함.
+
+## 2026-12-09 후속: ReplyGuard 원문 취소선·삭제 전용 검토
+
+- 사용자 최신 요청: 문맥과 맞지 않는 구절은 사용자 입력 원문 위 빨간 취소선으로 표시하고, 사용자가 삭제를 선택. 자동 검토는 `deletionOnly=true`로 서버·클라이언트 모두 delete/replacement=""만 허용. 기존 3개 탭도 동일 적용. 구체적인 + 사용자 요청은 기존 명시적 편집 모드 유지. 새 주제별 답안 하드코딩 없음.
+- 기존 전체 수정문 textarea는 삭제 제안일 때 숨기고, 원문+빨간 취소선을 기본 펼침. `표시한 부분 삭제` 클릭/Enter가 검증된 패치만 원문에 적용. 나머지 문자열·입장·말투 보존, Ctrl/Cmd+Z로 되돌림. 수정하거나 다른 입력창으로 이동하면 표시 제거. 여러 패치는 원래 계약대로 함께 적용.
+- `deletionMarks.ts`: textarea/input은 동일 글꼴·줄바꿈 미러 좌표로 장식만 그리며 사용자 값/DOM에 markup 삽입 안 함. 단순 contenteditable은 native Range 사용. 복잡한 줄바꿈 편집기는 좌표를 추측하지 않고 팝업의 원문 diff만 사용하며 기존 안전 적용 조건 유지. 제공자 의미 판단의 완전성 보장은 아님.
+- 검증: lint/build/check:extension91, API74, ReplyGuard28 통과. Chrome 생산 widget+remote 제어응답 검사에서 실제 입력란 취소선, 원문 불변, 삭제, Cmd+Z, 표시 제거 확인/JS오류0. 설치 Whale 직접 검증과 구분. 스크린샷 `tmp/guard-recovery/reply-delete-on-draft.png`.
+- backend 기존 build에 `Test 2.class` 중복 파일이 있어 첫 실행 실패. 별도 `/private/tmp/scrollfact-deletion-build`에서 전체1202개(1182통과/20skip), 실패·오류0, bootJar 성공. 운영은 기존 jar에 ReplyGuardController/ReplyPatchContract 클래스만 교체해 다른 실험 코드 승격 방지. PID21321, `tmp/runtime-deletion-only/scrollfact.jar`; 기존 프로필/Groq/NVIDIA 설정·키 유지, DB백업. 프론트 dist 갱신, 확장 다시 로드→기사 새로고침 필요.
+
+- 실제 NVIDIA SSE 3건: 신고 댓글2.779초/첫텍스트937ms → ` 소년원은 장식인가보네.`만 삭제, 소년원 배치 질문 그대로. 도서관 사례2.069초/첫700ms → 직원 추측만 삭제, 야간 개방 요구 그대로. 조건을 이미 인정한 의견1.664초/첫565ms → no_issue/원문 유지. 마지막 해설에서 소년원 배치 입장을 형사처벌 찬성으로 부르는 의미 혼동은 남아 있어 완전한 의미 품질 달성으로 보고하지 않음. 결과 `tmp/guard-recovery/live-reply-delete-only.json`.
+
+## 2026-12-09 후속: 발표 모드 취소
+
+- 사용자 요청으로 별도 발표 페이지·준비 데이터·SSE 서버·빌드 항목을 제거. 기존 실제 분석 유지. 앞서 별도로 요청한 화면 애니메이션은 유지.
+
+## 2026-12-09 후속: 136초 복구 반복·ReplyGuard 미완료/반복 생성
+
+- 신고한 Context job `15459a4b-92b9-448d-ae0d-3608f351e7fd`: 52개 source ID(본문51+제목) 중49개를 검토했는데 historical rejected=4 때문에 focus를 null로 되돌려 매번 전체를 재전송. 기존 rejected를 max로 유지해 부분 복구가 성공해도 완료가 되지 않았음. `OriginalContentAnalysis`는 미검토 source ID 최대12개만 복구, 해당 범위를 모두 검토하고 새 rejected=0이면 과거 rejection 해소. 유효한 기존 카드/댓글 보존. `ContextLinkContract`는 거절된 카드의 실제 anchor를 reviewed receipt에서 제외해 거짓 완료 방지; 식별 불가 후보는 요청 범위를 미검토로 유지.
+- 실제 서버 교체 후 사용자 브라우저의 기존 자동 복구 요청이 남은 section49~51을 처리. Groq429→NVIDIA 자동전환 포함 약1.57초, 마지막3개 receipt 병합 후52/52 completed, 댓글100 analyzed, issues 없음. `tmp/guard-recovery/live-recovery-loop.json`의31ms는 이미 완료된 결과 조회 시간이며 AI 전체 분석 시간이 아님. 새 기사 전체를1.57초에 분석했다는 주장 금지.
+- ReplyGuard 초반 신고 로그: NVIDIA가 잘못된 condition replace를 생성→계약 거절→Groq20b/120b 모두429→미완료. 유효 HTTP의 잘못된 patch는 같은 제공자에 한 번 교정 기회, rejected 후보+실패코드를 보존하고 다음 호출의429로 교정 맥락이 사라지지 않게 수정. 전체 deadline20초 유지.
+- 추가 실검사에서 첫 텍스트는0.8초인데6.5초 고정 요청 제한으로 생성 중 취소됨. 스트림은 첫/최근 텍스트 이후6.5초 무응답 기준과 전체20초 제한으로 분리. 한편 제한만 늘리니 같은 reason 문장을 반복해18.7초/2400토큰을 소모하고 미완료. `ReplyDraftText.validateProgress`가 reason240자 초과/긴 구절3회 반복을 생성 중 즉시 차단하고 같은 제공자 한 번 교정. 실제 검증을 생략한 채 시간제한만 올려 해결했다고 주장하면 안 됨.
+- 프론트 `reviewRemote`: review_incomplete만 새 requestId로 자동1회 재요청, 원래 caller25초 deadline 유지. no_issue/정상 finding은 재호출 안 함. `retryable` 미완료는 widget completed 캐시에 저장하지 않음. 실패를 초록체크/정상으로 바꾸지 않음. backend 안내에서 사용자가 버튼을 눌러 다시 검토하라는 문구 제거.
+- 중간 실제 모델3건은4.095/3.690/1.106초로 끝났지만 첫 건이 issue를 사실과 의견 혼동으로 바꿔 전체댓글 replace+새 인프라 우선 요구를 추가함. 이를 성공으로 인정하지 않고 `ReplyPatchContract`에서 unchanged complete sentence를 포함한 replace 거절(구체 userRequest 없을 때), 모든 issue에 적용. 프롬프트는 조건 인정과 조건 해결 전까지 요구 유보/새 정책 우선순위를 구별하도록 명시. 특정 주제 답안 하드코딩/새 approved few-shot 추가 없음.
+- 후속 실제 모델 검사에서 전체 댓글 delete를 no_useful_edit으로 전환하던 경우 발견. `ReplyStanceGuard`의 요구 보호가 특정 동사만 인식하던 것을 일반적인 `…면 안되는거임?/안되나?` 형태로 확장해 전체 삭제를 재교정 대상으로 처리. 모든 의미를 판별하는 검증기는 아님. overlap/version 같은 구조 오류까지 입장 오류로만 설명하던 재교정 지시도 오류별로 분리; 원문 좌표 겹침/정수 schemaVersion/정확인용/변경 없는 문장/요구 삭제를 각각 설명. Nvidia 교정 호출 temperature0.3, 각 target당 교정 최대1회.
+- 브라우저 제어 fixture: 처음 미완료→자동2차 요청→삭제diff1개 표시→주장 그대로 실제 입력란 적용, JS오류0. `tmp/guard-recovery/browser-auto-recovery.mjs`, `reply-auto-recovery.png`. 실제 설치 Whale 조작/실모델 브라우저 검사가 아니라 생산 widget/remote + 제어 응답 검증임. frontend lint/build/check:extension91/API74/ReplyGuard28 통과. dist 갱신, 기존 확장/기사에는 reload 필요.
+
+
+- 최종 실제 생산 프론트 `reviewRemote`→로컬 SSE→NVIDIA 검사: 첫 설명1.586초, 최종3.479초, 요청1회. `그냥 소년원에 넣으면 안되는거임?` 그대로, ` 소년원은 장식인가보네.` delete만1개. 프론트 독립 검증까지 통과. 근거 문구는 원문에 존재. issue를 확실성 과장으로 잡은 설명은 여전히 다소 단순하므로 의미 판정 전체가 완벽하다는 주장은 금지. `tmp/guard-recovery/live-remote-recovery.json`; 실제 자동2차 요청은 이 최종 건에서 발생하지 않았으며 별도 브라우저/단위 fixture에서 확인함.
+- 최종 backend1201개(1181통과/20skip),실패0,bootJar 통과. 스트림 idle/전체deadline, 반복 출력 조기 중단/자동 교정, 범위 복구/실제 거절anchor, 주장 전체삭제/정상삭제 회귀 포함. 이전 중간 실제 호출들에는 미완료와 잘못된 주장 변경이 있었고 각각 원인을 보고 보강했음; 최종 성공1건을 모든 상황 성공/30초 보장으로 확대하지 말 것.
+- 운영 PID15069, `tmp/runtime-recovery-contract/scrollfact.jar`,sha256650edc272b831a2c63130aa419e16f366938ef15c58fdfb16d1497f8b1017cf6. 기존계정/Groq/ReplyNVIDIA/키 보존,before.db 백업. 임시Vite5177 종료, 별도 기존session6229 건드리지 않음. UI 미완료 자동 재요청/캐시 수정 반영은 확장 다시 로드→기사 새로고침 필요. 제공자 전체 장애/계속되는 잘못된 생성의 실패 가능성은 남아 있으며 완료 위장하지 않음.
+
+## 2026-12-09 후속: ReplyGuard 주장 유지·삭제 중심 공통 규칙
+
+- 사용자 교정: 소년원 문구는 고정 답안이 아닌 동작 예시. 특정 문장/주제 답안을 서비스에 하드코딩하거나 새 approved few-shot으로 넣지 않음. 공통 규칙은 주장·질문 유지 → 원문과 어긋난 분리 가능한 전제 지적/삭제 → 필요한 경우에만 짧은 조건 삽입. 뒤에 원문 요약/AI의 반박을 붙이면 문자 그대로 주장이 남아 있어도 논리 흐름이 뒤집힌다는 점 명시.
+- `reply-guard-system.en.txt`: 정책 요구와 사실 전제를 문장별로 분리 검토. 질문/풍자/주관적 의견이라는 이유로 전체를 no_issue 처리하지 않음. 조건 추가는 정책 입장 양보와 구별. 삭제만으로 충분하면 추가 금지, 추가 조건은 기사 전체 요약 대신 같은 주장에 연결되는 짧은 절. 새 주제별 모범 답안 추가 없음.
+- `ReplyPatchContract`: 구체적인 userRequest 없이 조건 누락을 고칠 때 insert/delete만 허용, insert당120자 한도. 3개 기본 탭 동일 적용. 실제 수치·사실 오독 등 다른 문제의 필요한 replace와 명시적 사용자 요청은 보존. 규칙 기반 검사가 모든 의미 반전을 잡는다는 보장은 아님.
+- 폴백 보강: 패치 계약 실패 때 폐기한 후보의 문제/구절/근거를 다음 AI에 rejected DATA로 전달. 편집 방식 오류를 전체 검토 초기화/no_issue로 회피하지 않도록 지시하되, 최초 문제 판정 자체가 틀렸으면 원문에 근거해 재판단 허용. malformed 후보12000자 초과는 전달하지 않음. 원문·출처·기존 atomic patch 적용/증거 검증 유지.
+- 첫 실검사: 신고 댓글 NVIDIA가 조건을 replace하여 거절→Groq가 주관적 의견이라며 no_issue 오판. 이를 숨기지 않고 위 폴백 정보 보존·문장별 검토를 추가. 다른 주제/이미 조건 반영 댓글까지3건씩 총2차 실검사. 첫 회 자료 `tmp/guard-recovery/live-reply-composition.json`.
+- 최종 실제 NVIDIA 응답: 신고 기사 전체51문단과 초안 검토2.698초/첫텍스트784ms, `그냥 소년원에 넣으면 안되는거임?` 그대로+뒤 ` 소년원은 장식인가보네.` delete1개. 별도 도서관 기사/초안3.175초/첫501ms: 앞에 짧은 인력조건 insert, 뒤 직원 비난 delete, 야간 개방 요구 그대로. 이미 인프라 조건을 인정한 소년원 입장1.088초/첫570ms no_issue/원문 유지. 마지막 no_issue 해설에서 소년원 배치와 형사처벌을 엄밀하게 구별하지 않는 잔여 표현 있음. 테스트 답안을 프롬프트에 고정한 것이 아니며 전체 의미 정확성 보장 아님. `tmp/guard-recovery/live-reply-composition-final.json`.
+- 검증: backend 전체1194개(1174통과/20skip),실패0/bootJar, 후속 HTTP 폴백 회귀도 별도 통과. 실제모델3건 검증, 브라우저/UI/프론트 코드는 이번 턴 변경 없음. 기존 diff는 실제 서버 patch를 표시하는 구조 유지.
+- 운영 PID11541, `tmp/runtime-reply-composition-final/scrollfact.jar`,sha256b4c5cacb721e9fe2e333cee5372452de7b38d7b0c953fda6d9586264752e9d58. 기존 계정·Groq·ReplyNVIDIA·키 보존, before.db 백업. 새 검토부터 적용되며 기존 열린 제안 자체를 소급 수정하지 않음.
+
+## 2026-12-09 후속: 고정 헤더 밑줄 침범·리서치 전환 중단
+
+- 사용자 응답 선호: 최대한 짧은 한국어 음슴체. 불필요한 존댓말/긴 설명 생략.
+- 헤더 침범 원인: 문서 최상단의 초고 z-index 밑줄 overlay가 사이트 fixed/sticky 헤더 위로 그림. `interventionMarks`는 지원 브라우저에서 CSS Custom Highlight API로 실제 원문 Range에 밑줄을 칠하도록 변경. 원문 DOM 수정 없이 원문의 stacking/clipping에 따름. 인스턴스별 고유 registry/style, 같은 Range는 스크롤 중 재생성하지 않음, dispose 정리. 미지원 브라우저용 기존 absolute overlay 유지하되 sentence/paragraph overlay z-index0. 낮은 fallback/문단 배경은 사이트 stacking에 따라 가려질 수 있어 모든 사이트 완전지원 주장 금지.
+- 검증: Chrome fixed/sticky 헤더 각각 밑줄·문단배경 on/off 헤더 픽셀 동일, 본문 밑줄 영역은 실제 차이 있음. 20회 스크롤 registry 동일, cleanup. legacy fallback24개 위치 즉시 오차<1px/내부scroll. 리서치 SSE/5색/팝업/그룹 유지 회귀 통과. frontend lint/build/check:extension91 통과. 설치 Whale 직접 검사는 아님. 증거 `/private/tmp/scrollfact-highlight-occlusion/{fixed,sticky}.png`, 테스트 `frontend/tests/highlight-occlusion-browser.mjs`.
+- 리서치 신고 오류46ad151e-21a0-4eba-b195-2b455f1ff760/job0460b28f-4e65-47fc-a591-8655fa6be3c3: Groq 호출 제한→NVIDIA6.5초 취소→Groq120b 성공→다음 턴에서120b 제한. 나머지 후보가30초 cooldown으로 제외돼 내부 research_provider_wait가 사용자 오류로 종료됨.
+- `ResearchFallback`: cooldown은 우선순위만 변경, 후보를 제외하지 않음. 1.5초 무응답 시 대체 후보 병행, 명시적 실패/호출대기는 즉시 전환. 같은 payload/읽은 근거 유지, 가장 먼저 완료한 응답 사용/나머지 취소. 한 턴10초 상한, provider 후보마다 한 번만 시도. 모든 후보 불가 시 내부 전환 신호를 성공으로 위장하지 않음.
+- 첫 실재검사18.233초 실패에서 추가 원인 발견: researchSession이 일반 분석의 최대4회 budget을 전체 검색 tool loop에서 공유해 NVIDIA 성공4회 후5번째 요청이 gemini_budget_exhausted. 검색의 정상 후속 턴과 네트워크 재시도를 분리해 턴별 budget 생성, 전체60초deadline 유지. reader공통 quota gate는 그대로 유지하여 제공자 한도를 우회하지 않음. 회귀: 같은 HTTP 세션6회 성공.
+- 검색 끝없는 순환 방지: 읽은 페이지가 있고6턴 또는18초가 지나면 추가 검색 대신 현재 근거로 최종판정 요청. 정확인용/독립1차자료 검증 유지, 같은기사만 확인되면 uncertain. 전송/제공자 오류를 사실 확인 완료로 바꾸지 않음.
+- 최종 backend1192개(1172통과/20skip),실패0/bootJar. 검색Node24개 통과. 최종 동일 신고 section-42 실재검사: 첫 진행93ms,22.048초 result반환/failure없음. Groq quota→NVIDIA/120b 자동 병행전환 확인. **정확성 완료 아님**: 2페이지를 읽었으나 정확인용 교정도 통과하지 못해 uncertain/인용없음. 속도·전환 경로 개선을 사실검증 성공으로 주장하지 말 것. 증거 `tmp/guard-recovery/live-research-turns.json`. 모든 제공자 장애 시 성공 보장은 불가능하며 여전히 실제 오류 반환 가능.
+- 운영 PID8900, `tmp/runtime-research-turns/scrollfact.jar`,sha256482524d21a7ca432051d7165b794add0bb6e0ffffb5020263b0915f62af92230. 기존 neatore/Groq20b/ReplyNVIDIA/키 유지, before.db 백업. frontend dist 갱신됨; 밑줄 수정은 확장 다시 로드→기사 새로고침 필요. 새 리서치 서버 요청에는 즉시 적용. 전체 git diff-check의 기존 failure-lessons 두 파일 EOF 공백 경고는 이번 변경 아님; 대상 파일은 통과.
+
+## 2026-12-09 후속: AI 구조화 해설·스크롤 지연·관점 긴 제목/무관 판정
+
+- 사용자 교정: 카드에 긴 글을 넣고 접는 것만으로는 부족. AI가 짧은 핵심과 비교/조건을 직접 구성해야 함. `ContextLinkContract` 실서비스 selective 요청에 `layout:{comparison:[{label,text,sourceId}],conditions:[...]}` 추가. 핵심 explanation은 한 문장/100자 권장,180자 목표(필수 조건 손실 방지 기존700자 hard limit 유지). 비교0/2항목, 조건0~4, 항목160자/label24자. 적절한 구조는 모델이 선택, raw HTML 실행 없음. 추가 AI 재작성 호출 없이 같은 응답을 semantic HTML 비교열/조건 목록으로 렌더. 새 layout 내용은 접지 않음. 구형 결과의 접기 호환은 유지하며 저장된 옛 결과가 자동 AI 요약으로 바뀐 것은 아님.
+- `ContextGuard.Card` optional layout + 기존7인자 생성자 보존. 서버와 frontend 둘 다 개수·길이·anchor/related sourceId 연결 검사. 복구 merge에서도 layout 유지. 기존 focusedPresentation 실험(별도 anchor-review 경로)은 변경하지 않음. 실호출 Groq120b:2.114초,completed/1card,짧은 핵심+사전신청/대출 조건2개. `tmp/guard-recovery/context-structured-live.json`; 조건형 실제 응답과 비교형 제어 fixture를 구분. 분석 의미 정확성의 전면 보장은 아님.
+- 하이라이트 지연: sentence marks가 매 scroll마다 모든 Range 측정+고정좌표 DOM 재생성을 하던 경로 제거. 문서 absolute 좌표로 compositor 스크롤을 그대로 따라가게 하고 읽기/쓰기를 분리. ParagraphTarget 배경도 문서 좌표. 내부 스크롤/resize/load만 RAF합치기, ResizeObserver로 크기 변화 추적, dispose에 정리. 원문 active CSS transition 제거. Chrome24개 스크롤 위치에서 이벤트/RAF 전 즉시측정 오차<1px,동일밑줄노드 유지,내부스크롤/cleanup/기존리서치5색·팝업·그룹유지 테스트 통과. fixed/sticky 원문·복잡한 중첩 스크롤의 모든 사이트 동작을 보장한 것은 아님.
+- 관점 요약의 두 열 flex→한 열 grid(label가변/비율·개수고정), 좁은320px에서도 숫자와 글자 겹침 없음. 실제 신고100댓글 결과로 440/320/다크 검사. screenshot `/private/tmp/scrollfact-structured-reading/opinions-*.png`.
+- 무관 판정 조사: 신고 job b587dff5-6dea-4b9f-a1de-4b0cb1262e29,100댓글/17무관. comment9(연령 하향 지연),25(하향 반대자 비난),42·77(만나이),62(법 약함),78(나이 기준),94(미디어·학교 예방),100(보도 비판)은 명백히 기사 관련.16은 교화/강제교육 논의와 관련 있지만 풍자/정치적 비꼼을 엄벌 지지로 단정하면 안 됨.23(동의/식사·노동),80(애들보기 안부끄럽냐)은 부모댓글/대상 없이 입장·무관 여부 단정 금지.3~8 성경/찬송/영어/노래6개는 명확 무관. 세부 label25도 이중 부정 오독으로 찬반이 뒤집혀 있었음.
+- broad grouping 같은 호출 안에서 category fitting과 relevance를 분리하도록 `offTopicSubjects` 생성 의무화: 다른 무엇을 논하는지 짧은 주제 근거를 먼저 작성. 무관ID와 근거ID가 정확히 일치해야 수락. 짧음/욕설/사실오류/분류명에 안 맞음은 무관 근거가 아니라는 지침. legacy3필드 regroup 호환 유지. 별도 분류 호출은 추가하지 않음.
+- 실제 기사+문제17댓글만 Groq 재검사:10개 관련으로 변경/7개 무관. HTTP3.513초이나 직접 reader harness가 local quota10초 대기해 총13.907초(운영 fallback 경로의 대기측정이 아님). `tmp/guard-recovery/opinion17-relevance-audit.json`. **잔여 오분류**:23을 무관,80을 강경처벌로 단정,25의 broad label 반대 오독,극단적 평가어 남음. 전체100개를 다시 검증한 것이 아니고 저장job 결과를 덮어쓰지 않음. 개선을 완벽한 의미분류로 주장하지 말 것.
+- 검증: frontend lint/API74/feed11/구조화단위2/build/check:extension91. backend1188개(1168통과/20skip),실패0/bootJar. 실제모델 구조화+17댓글검사,Chrome 레이아웃/스크롤/리서치 회귀. 설치된 Whale 직접 종단 확인과 구분.
+- 운영 서버 PID6013, `tmp/runtime-structured-reading/scrollfact.jar`,sha25604ce6a7ba144d7b8ebbe401b83e72b896b0a85cac7544330a1066809cbc0c016. 기존 neatore/Groq20b/ReplyNVIDIA/키 보존, DB백업 before.db. 확장 dist 갱신, 확장 다시 로드→기사 새로고침. AI 구조화/분류 지침은 새 분석부터 적용.
+
+## 2026-12-09 후속: 문맥 해설 HTML 가독성 개선
+
+- 사용자 신고: 한 구절에 유사 해설이 끝없이 누적되어 읽기 어려움. ContextGuard가 같은 anchor의 recovery 카드 explanation을 문자열로 이어 붙이던 것이 직접 원인.
+- `contextPresentation.ts`가 같은 구절 카드의 원문 연결만 합치고 해설은 기본/추가로 분리한다. 공백 정규화 후 동일 해설·boundary는 중복 제거, 다른 조건·해설은 삭제하지 않고 추가 해설에 보존. 입력 객체는 수정하지 않는다. 의미가 비슷하다는 추정으로 삭제하지 않는다.
+- React semantic HTML의 제목/핵심/함께 볼 조건/연결 원문 섹션으로 표시. 기본 해설은 완전한 두 문장까지, 이후는 해설 더 보기; recovery 추가 해설은 별도 접힘. 원문 인용 2개 후 나머지 접기. boundary를 본문 조건 박스로 노출. 맥락 목록도 동일 구절 중복 제거. AI 추가 호출·새 요약·분석 의미 변경 없이 표시만 개선하며, AI의 법적 해석 정확성이 해결됐다는 뜻이 아니다.
+- `Intl.Segmenter`로 숫자/완전한 문장 보존, Markdown 표·목록은 분할하지 않는다. 기존 ReaderMarkdown의 skipHtml/안전 링크 유지, 모델 HTML을 실행하지 않는다. 좁은 패널/실제 앱 다크 테마 호환.
+- 검증: 순수 회귀2개, Chrome 제어 fixture에서 긴 신고형 텍스트·추가 해설·전체 내용 펼치기·원문 이동·320px overflow 없음·라이트/다크 이미지 확인. 리서치 SSE/5색/인접팝업/그룹 유지/맨위 overview 회귀 통과. 원문 마크 검사 fixture는 원문을 viewport에 고정(마크는 화면 안 원문에만 생성됨). 실제 Whale 종단 검사나 새 AI 호출은 수행하지 않음. 증거 `/private/tmp/scrollfact-context-readability/{light,narrow,dark}.png`.
+- frontend lint/build/check:extension 실행. 새 dist 적용은 확장 다시 로드 후 기사 새로고침. 서버 변경 없음.
+
+## 2026-12-09 후속: 동적 관점·자동 이어하기·독립 리서치·ReplyGuard 삭제
+
+- **최신 사용자 방향**: 고정 찬반 enum을 전체 관점 기준으로 사용하지 않는다. 기사와 댓글을 읽은 AI가 소수의 기사별 대분류를 생성하고 기존 세부 관점을 그 아래에 표시한다. 촉법 제도 폐지 요구는 처벌 확대를 더 요구하는 방향이며, 단어 `폐지`만으로 반대로 분류하지 않는다. 무관 댓글은 회색 하단. 응답은 짧게 한다.
+- `Perspective.overview`+`target` optional 추가. 관련 그룹은 overview/target, 무관은 stance=off_topic/target. 기존 JSON 호환. 최종 AI 요청에는 전체 기사와 댓글별 원문만 전달하고 오래된 생성 label/reason을 제외한다. `categories` a..f + `groups` g0..gN keyed object; 모든 ID/선언 category/인원 보존 검증. 배열 응답은 실제75개에서 개수 불일치가 발생해 폐기했다. 출력 상한1600+24N(최대4096), Groq8초/NVIDIA12초 후보. 분류 실패 시 기존 세부 결과 보존하고 자동 이어하기가 최종 단계만 다시 실행한다.
+- 실제 승인된75댓글 최종 호출6.362초, 입력6915/출력2438토큰,75개 모두 배정. **의미 정확성 완성 아님**: 여전히 일부 관련 댓글의 무관 배정, 상반된 요구를 묶는 label, 평가적인 표현이 남음. `tmp/guard-recovery/reported-opinion75-dynamic.json`. 앞선 시도들의 지연/길이/계약 실패를 숨기지 말 것. 모든75개 분류를 모든99개 수집 댓글 완료로 보고하지 않는다.
+- `useUpload`는 완성 결과를 즉시 보여주며 미완료 context/opinions/overview를 같은 job `/retry`로 자동 이어간다. 진행 있으면 즉시, 없으면2~30초 backoff, 사용자 취소·401/403/404/422 중단. 수집을 다시 하지 않고, 완료 카드/댓글/리서치 색 보존. Context는 남은12개씩 검토하되 전체 기사는 참조로 유지. Opinion은 미배정 댓글+필요한 부모만 다시 분류하고 최종 대분류만 전체 재정렬한다.
+- 실제 동일 기사51문단: 첫텍스트1.085초/초기7.019초에14문단+제목 검토. 이어하기4회(839/812/1300/928ms) 후51문단+제목 전부 검토, issues=[]/completed. 수동 검사 사이 대기시간을 제외한 호출 시간이며 자동 브라우저 전체 벽시계 기록이 아니다. 카드 의미에는 잘못된 법적 범위 해석이 남아 있으므로 모델의 검토완료 receipt를 사실 검증으로 표현하지 않는다. `tmp/guard-recovery/context51-continuation-*.json`.
+- AI Research: 후보6.5초 제한, rate/retry wait 즉시 다음 제공자, 성공 제공자로 다음 tool turn을 이어가고 실패 후보30초 cooldown. worker60초/host65초 상한. 중복 발췌·오래된 생성문 정리, 이전 근거 생략 시 재열람 필요 표시, 현재 요청에서 읽은 정확한 인용만 판정에 사용. 큰 원문/지침이 압축 불가능하면 오류 가능성은 남는다.
+- 자기검증 방지: Naver canonical 기사ID/URL별칭/제목/원문 문단중복으로 같은 기사 판별. 본문은 로컬 비교에만 사용하고 검색 요청에 보내지 않는다. 같은 기사+무관한 독립 context로 사실일치를 통과시키지 않는다. 확인한1차근거 없으면 uncertain. 영문 해설은 한국어로 재생성. 인용 불일치 시 최대2회 자동 교정, 계속 안 맞으면 가짜 인용 없이 자료부족 반환. 실제 신고 구절은 첫시도 인용불일치 실패→수정 후12.816초,2페이지 열람, 독립 근거 없음/uncertain/인용없음으로 반환. `tmp/guard-recovery/live-research-independent.json`.
+- supported 밑줄은 #17834a/3px, 패널·원문 동기화. API가 완료되기 전 임시 텍스트를 검증 완료로 칠하지 않는다.
+- ReplyGuard 3개 탭(오해 바로잡기/뜻 분명히 하기/이유 보강하기)과 Tab 순환 복원, style0/1/2 각각 전달, + 동행 정렬. 기존 최대3문단 외 검증된 남은 본문을6,000자 예산에서 추가 전달(sources 최대5); AI summary는 근거가 아님. 반문의 전제/조건/제안과 확정/처벌가능성과 실제 재량을 구분하도록 지시.
+- **사용자 최신 교정**: 테스트의 “수업 시간에도 쓰자는 거네.”를 “쉬는 시간에는…”로 바꾸는 것도 거부했다. “수업 시간에도 ”만 삭제하는 예시를 실제 요청 pairs에 추가. 이전 명시적 요청의 학교 교체 예시를 자동 검토의 필수 동작으로 일반화하지 않는다. 모델은 전체 새 글이 아니라 insert/delete/replace 패치를 반환, 서버와 클라이언트가 원문에서 조립한다. 실제 NVIDIA1.393초/첫텍스트725ms에 delete/replacement=""/“쓰자는 거네.” 확인. UI 검사는 제어 응답이며 실제 호출 검증과 구분한다.
+- 실제 형사처벌 반문은 잘못된 전제를 감지했지만, 후속 정책 요구를 지우고 모델 해설로 바꾸는 응답도 있었다. 좁은 명시적 요구형 보호와 모든 탭의 입장 반전 검사 및 실패 시 교정 지침을 동반한 제공자 폴백 추가. 이는 모든 한국어 의미 반전 탐지 보장이 아니다.
+- 검증 범위: frontend lint/API73/feed11/Reply26/build/check:extension91파일, search23개. Chrome 실제 위젯3탭·+정렬·삭제 diff·스트리밍/취소, 관점320px/다크, 리서치5색/인접팝업 검사. 설치된 Whale 직접 종단 검증과 구분한다. 서버 최종 검증/배포 정보는 아래 후속 기록 참고.
+
+- 최종 backend1,187개(1,167통과/20생략), 실패0, bootJar 성공. 마지막 요청의 학교 삭제 사례를 실제 요청에 보내는 regression 포함. 세 기존 테스트는 예시4쌍→5쌍에 맞춰 실제 wire message수10→12로 갱신했다.
+- 최종 정책 요구 보존 실호출: 첫텍스트1.432초/총5.094초, 수정안이 “그냥 없애버리면 안되나”를 그대로 보존. 다만 앞 문장을 기소 재량에 대한 반문으로 교체했으므로 최소 삭제 품질까지 해결됐다고 주장하지 않는다. `tmp/guard-recovery/live-reply-demand-final.json`.
+- 최종 운영 PID1908, `tmp/runtime-guard-final/scrollfact.jar`, SHA256 `2d105a32a0c8f652c6b2e22f37b5b6cc44a4c95c39656d8bb477c12b94d73664`. 기존 neatore/Groq20b/ReplyNVIDIA/암호화키 보존, before.db 백업. 확장 dist 빌드 완료. 설치 확장 다시 로드→기사 새로고침 필요.
+
+## 2026-12-09 후속: 전체 75개 입장 미분류의 요청 용량 원인 수정
+
+- 신고 job `edc661a9-367d-479e-b6a1-d1824c4709f7`: 99개 수집/75개 세부 분류 후 최종 요청이 33,161바이트·예약 9,059토큰으로 Groq 로컬 한도 8,000을 넘겨 HTTP 이전에 거절됨. NVIDIA도 4초 제한으로 취소되어 전체 입장 metadata 없이 기존 결과만 남았다. 이를 모델 지침 무시로 설명하지 말 것.
+- 최종 요청에서 원문 댓글과 중복되던 생성 해설을 제외한다. 기사 51문단 및 기존 분류에 포함된 원문 댓글 75개는 유지. 반환은 고정 g0/g1별 stance 문자열만 요청하고 기존 세부 label/entry/reason은 서버가 보존한다. 출력 상한 256+20N(최대 4,096), 실제 신고 입력은 25,161바이트·예약 6,987토큰으로 감소. 이전 절의 `{stance,label}` 응답/300+90N 상한은 이 변경으로 대체된다.
+- NVIDIA 최종 입장 후보 제한 6초, Groq 4초. 댓글 batch 동시 처리 3개, 초기 분류 예산 20초/전체 coordinator 27초 유지. 제공자별 요청 한도와 자동 폴백은 유지한다. 과거 명시적 off-topic label `무관한 반복·광고성 댓글`도 회색 하단으로 이동하도록 UI 호환 처리. 키워드로 찬반을 임의 생성하지 않는다.
+- 실제 기사/75댓글의 외부 재전송은 자동 승인 검토가 먼저 거절했고, 사용자가 명시적으로 허용한 후 동일 범위의 최종 단계만 1회 실행했다. Groq120b 3.003초(HTTP 2.893초), 입력 6,227/출력 632토큰. 75개 모두 stance 반환: 지지48/반대5/회의7/관련기타8/무관7. 파일 `tmp/guard-recovery/reported-opinion75-{result,repaired}.json`. 최종 분류 성공은 의미 정확성 보장이 아니다. 실제 결과에는 ‘기타/불분명’의 반대 배정, 교화 관련 잘못된 기존 label 등 오류가 남는다. 이 수치를 검증된 여론 분포로 홍보하지 말 것.
+- 별도 합성 99댓글의 전체 서비스 실호출 1회 `90585a87-715a-41f6-878c-f8efd3f9d4e2`: 첫 텍스트 1.454초/총23.880초. 75개 세부+전체 분류, 24개 미완료. 최종 분류는 NVIDIA 자동 폴백으로 반환, 공통 target 1개. Context도 partial이며 전체99개 완료가 아니다. 증거 `tmp/guard-recovery/opinions99-capacity-{result,frames,summary}.json`.
+- 실제75개 반환값을 React 관점 화면에 넣은 Chrome 검사 통과: 관련68개 분모, 무관7개 회색 하단, 미분류24개 별도. 스크린샷 `/private/tmp/scrollfact-perspectives/reported-overview-{top,bottom}.png` 시각 확인. 설치 Whale의 직접 종단 검증과는 구분한다.
+- 검증: backend 1,184개(1,164통과/20생략), 실패0, bootJar 성공. frontend lint/API71/feed10/build/check:extension91파일 통과. 원문75개 보존/중복 해설 제외/요청8,000미만 회귀 추가.
+- 운영 서버 PID93899, `tmp/runtime-opinion-capacity/scrollfact.jar`, SHA256 `64d98c15b8a88ba949b928cd579b9dcddbe83cd6a5877d6a1ca10d7c57fccc21`. 기존 계정/API키/ReplyGuard NVIDIA 보존, before.db 백업. frontend/dist 빌드 완료. 기존 저장 job은 수정하지 않았으며 재검증 결과는 별도 파일이다. 새 동작은 확장 새로고침→기사 새로고침→새 분석에 적용된다.
+
+## 2026-12-09 후속: 전체 입장 분포 + 세부 관점 계층
+
+- 사용자 신고: 99댓글/75분류 화면에서 무관12개가 첫 행 파란색으로 강조되고, 관련 의견을 세밀하게만 나눠 전체 방향이 보이지 않음. 새 표시 기준은 공통 쟁점에 대한 지지·반대·회의/우려·관련 기타, 무관은 회색 하단.
+- `Perspective`에 optional `stance`, `target` 추가. 기존2필드 JSON 호환. 함께 존재/enum/길이/알 수 없는 필드 검사. 전체 묶음 통합 요청에 기사 본문과 원문 댓글·기존 해석을 전달하고 공통 쟁점을 생성한다. 명시적 반대와 회의 구분, 인프라 부족 논거를 비판하는 댓글을 정책 반대로 오독하지 않도록 지시. 최종 응답은 서버가 준 g0/g1별 `{stance,label}`을 채우는 object이며 임의 groupIds 목록 생성 제거. 알 수 없는 ID는 거부, 누락된 그룹은 기존 원문·세부해석을 미분류 상태로 보존. 같은 stance+동일canonical label만 서버가 합침. 모든 entry/원문/해석 보존. 통합 응답 상한은 그룹수에 따라 300+90N(최대4096)으로 조정.
+- UI: 관련·입장분류 완료 댓글만 분모인 단일 게이지+4개 범례, 공통 쟁점 표시, 범례 클릭 필터, 하위 세부 관점 유지(입장별3개+더보기), 행별 반복 막대 제거. 무관 댓글은 회색 접힘 영역으로 맨 아래, 누락 댓글은 그 아래 별도 표시. 무관·미분류 제외 개수를 명시. 과거 결과는 키워드로 찬반 추측하지 않고 전체 입장 미분류 처리하며 명시적으로 무관인 옛 label만 하단 이동. 사실확인5색과 별개.
+- 첫 실호출 합성99댓글 `e2d7f797-e86a-459b-962c-e9b3fc300bdc`: first1.836초,total24.550초,51/99,관점partial. Nvidia timeout/compact형식오류·Groq로컬쿼터. 20초이상 소요 시 전체 입장 단계를 생략하던 조건 때문에 metadata도 없었음. 수정: 의견batch20초+최종통합시간확보(전체coordinator27초 유지),20초경과생략조건 제거. 완료한 분류 checkpoint 보존. 최종단계 실패를 가짜 입장으로 채우지 않음.
+- 추가 실호출 99댓글 `1b6219a8-48d3-4a42-819a-1ceeda58cc8e`: first1.423초,total27.561초,24/99만 분류,통합중 잘못된 groupIds로 거절. 이 실패를 계기로 고정 ID object 형식으로 변경. 전체99개 재호출을 계속 반복하지 않고 저장된 첫 결과51댓글에 최종단계만 재실행:20b는2.406초/51개모두입장배정했지만 관련시각질문3개를무관으로오분류. ‘전체기사와관련있는지’를먼저판단하도록보강하고최종단계는Groq120b→20b→나머지순서로변경.
+- 최종 120b 단계재검증: 저장51댓글 모두 배정,3.748초,input5265/output1230. 지지6/반대8/회의10/관련기타21/무관6. 종료시각질문3개는기타로정정, 무관6개는실제저녁·축구잡담. 조건부지지와회의 경계는여전히모델판단편차가있으며모든글의의미정확성을보장하지않음. 파일 `tmp/guard-recovery/opinions-overview-replay-{result,120b-result}.json`, 실서비스 GeminiCaller/OriginalStageFallback 경유, 기존분류결과재활용으로최종분류만각1회(전체99호출은2회). 최종 단계만 검사한 것을99개전체완료로보고하지말것.
+- 실제AI결과를React화면에넣은브라우저검증도통과:관련45개분모/무관6/누락48표시,스크린샷 `actual-overview-top.png`, `actual-overview-bottom.png`(위와같은임시폴더). 기존99개전체분류미완료·공급자지연/형식오류는남은한계.
+- 검증: backend1183개(1163통과/20생략),실패0,bootJar성공. frontend lint/API71/feed9/build/check:extension성공. 실제React 브라우저 fixture99개(75분류=관련63/무관12,누락24)에서 분모·비율·순서·필터·세부더보기·원문이동·320px·다크 확인. `/private/tmp/scrollfact-perspectives/overview-light.png`, `overview-narrow.png`, `overview-dark.png`.
+- 서버PID92118, `tmp/runtime-opinion-overview-keyed/scrollfact.jar`, 기존neatore/Groq/NVIDIA ReplyGuard/키 유지, DB백업. 설치Whale 직접 종단검증은 아님. 기존 결과에는 새 분류가 없으므로 확장관리새로고침→기사새로고침→재분석 필요.
+
+## 2026-12-09 관점 해석·표시 방식 개편 및 묶음 간 중복 통합
+
+- 사용자 신고: 55댓글 중24개 미분류, 15개 관점의 긴 4열 범례, ‘이유가 명시되지 않았습니다’ 반복, 본문에 대한 반문을 반대 입장으로 잘못 읽음. 사용자가 원하는 것은 명시적 인과 이유만 추출하는 것이 아니라 본문에 비춰 댓글의 입장을 간략히 설명하는 것.
+- 실제 신고 job `3b135b06-6374-4634-ab67-85b3f1087f17` 로그: Groq120b 불완전 응답→Groq20b UNKNOWN_QUOTE_REF→NVIDIA16초 transport timeout. 수집 문제가 아닌 생성/참조/대체 시간 문제. 기사 본문은 종전부터 전송했지만 이유 추출 지침이 좁았음.
+- compact(Groq/NVIDIA) 출력은 배정마다 groupId+reason 두 필드. 서버가 해당 댓글 전체 원문을 연결하고 quoteRef/reasonKind 생성 제거. 필수 댓글ID/누락/중복/없는ID 검증 유지. reason은 본문·부모댓글을 읽고 어떤 입장을 말하는지 설명하도록 변경, 빈 해설/‘이유가 명시되지’ 반환은 거부. 질문의 표면 단어만 보고 시설 부족을 걱정하는 입장으로 분류하지 않게 반문 목표를 읽는 지침 추가. 개인적 동기나 이유를 지어내지는 않는다. 비Groq Gemini의 기존2단계 경로는 이번에 변경하지 않았음.
+- 여러 batch의 서로 다른 label을 합치는 마지막 compact_grouping 호출 추가. 입력은 원문에서 나온 그룹 label/해석, 출력은 기존group ID 배정과짧은label. 원문댓글과개별해석은 그대로, 전체group ID 정확히1회여야통과. 찬반·대상·수치·조건 차이 유지 지침.20초초과시생략/후보4초/전체deadline유지. 실패하면 기존분류보존. 단일batch도 통합 전에checkpoint를 저장해 통합timeout이 완료결과를 지우지 않도록회귀검증.
+- UI: 탭외곽 유지. 4열범례와전체여러색게이지 제거, 수집댓글수/분류수+댓글수순 접이식행으로 변경. 처음4관점, 나머지추가관점버튼. 제목/댓글수/전체수집댓글비율/작은가로막대. 미분류는별도접힘영역이며관점수에넣지않음. 댓글중복으로보이던미확인체크영역제거. ‘이댓글의입장’ 아래해석. 과거저장결과의‘이유가명시되지’는노출하지않되 AI해석을지어채우지않음. 새해석은재분석필요.
+- 검증: frontend lint/API70/feed6/build/check:extension 통과. `frontend/tests/perspectives-browser.mjs` 실제React 55댓글/24미분류/14관점fixture: 초기4행,전체펼치기,원문이동,중복체크없음,320px가로넘침없음,다크모드확인. screenshot `/private/tmp/scrollfact-perspectives/compact-light.png`, `compact-dark-expanded.png` 시각확인. 설치Whale종단검증은아님.
+- 실호출(직접작성학교기사/55댓글): 개선해석만 적용한 `dc9611d2-c353-4722-ad1d-addcb2b5f502` first1.328초,total11.621초,55/55배정·이유없음0,그룹27개중복. 통합추가후 `9ee85433-2e5b-4468-96b6-a3c66e9e4e72` first1.429초,total21.675초,55/55배정·10그룹·이유없음0. 찬반/선착순vs추첨각분리,시간대나눔의2유사표현만동일그룹. opinions input13971/output3284(통합포함),context3180/458,overview596/227. 원시결과 `tmp/guard-recovery/opinions55-{reading,grouped}-{result,frames,summary}.json`, 의미대조grouped-quality.json. 총2회전체분석. 사용자실제55댓글은제공자에재전송하지않았음.
+- 한계: 두실호출모두ContextGuardpartial. 의미통합은모델판단이고모든실제기사정확성/30초내성공보장아님. 일반기사55댓글전체를완료했다고보고하지말것. 기존결과자동재생성없음.
+
+- 최종 백엔드1181개(1161통과/20생략), 실패0, bootJar성공. 운영PID84061 / tmp/runtime-opinion-reading-final/scrollfact.jar / localhost8080. 기존neatore/API키/ReplyNVIDIA보존, before.db백업. 확장관리새로고침→기사새로고침→새분석필요. 마지막수정은통합대기중단시checkpoint보존이며실제추가생성없이회귀검증.
+
+## 2026-12-08 후속: 댓글 52개 분류 종료 원인 수정·클릭 구절 위 소형 리서치 창
+
+- 이번 신고의 실제 job `c4f959c0-db01-4928-a491-935c75ded531`은 52댓글 수집 후 분류 중단. 직전 작업과 겹쳐 Groq/NVIDIA의 로컬 동시 실행 한도가 차자 각 후보를 한 번씩 건너뛰고 전체 관점을 포기했다. OpinionBatches 역시 한 묶음 오류가 다른 성공 묶음까지 버리는 구조였음.
+- OriginalStageFallback: 실제 HTTP 전 admission 대기만 별도 식별, 다른 후보부터 시도하고 남은 예산 안에서 재방문한다. 실제 Retry-After/쿼터는 유지하며 사용 불가능한 제공자로 무한 요청하지 않는다. OpinionBatches는 완료 순서 수집·checkpoint 보존, 최대 24댓글 또는 텍스트 5,000 UTF-8 바이트(부모/본문은 별도 유지), 2개 동시, 24초 예산. 상위27초 coordinator가 끝나도 완료 checkpoint를 반환. `opinionStatus=partial`을 서버·클라이언트·API 문서에 추가했고 미분류는 회색, 성공으로 위장하지 않음. 기존 수동 recover API는 부분 댓글 전용 복구를 지원하지 않으며 현재 확장에서는 호출하지 않는다.
+- 사용자 최신 디자인 정정: 중앙 대형 모달을 제거. native 비모달 popover가 클릭 구절 바로 위에 최대 폭320/높이320px로 표시된다. 위 공간 부족 시 아래, viewport 경계 안으로 보정. 배경 dim 없음, 바깥 클릭/Escape 닫기, 기존 작업/결과 유지. 실제 Chrome에서 좌표/크기/비모달/5색 변경/원문 동시 변경/닫기/재열기 검증, `/private/tmp/scrollfact-research-popup/research-popup.png` 시각 확인.
+- `research_no_independent_evidence`는 선택한 기사를 다시 인용해 검증하려던 경로. 같은 기사만 인용하면 최대2회 다른 원문 검색·읽기를 요구하고, 끝내 독립 근거가 없으면 `uncertain`과 한계를 반환한다. 단순 오류 문구 숨김이 아님. 실제 외부 출처가 발견되면 정상 판정, 읽지 않은/부정확한 인용 검사는 유지. 검색 원문은 untrusted data. 원래 기사만 근거로 supported/contradicted/overstated 허용하지 않는다.
+- 실호출 새 합성 도서관52댓글 1회: `fd0b372f-5999-45a7-a83e-d0c2e9c94d64`, first text1.538초/총10.335초,52/52배정, Context completed3cards,issues0. Groq120b+NVIDIA 자동전환 및 로컬busy후 재진입 실제 확인. opinions input12712/output3049,context3018/460,overview432/183. 원시 결과/시간 `tmp/guard-recovery/opinions52-popover-{result,frames,summary}.json`.
+- 품질 한계는 별도: 배정은52/52이나 비슷한5가지입장이14개label로 과분화. Groq120b 첫24댓글은 명시된 이유가 있는데도 not_stated를 반환한 사례 포함. 그러므로 분류 가용성 회복/연결 통과를 의미 품질 완성으로 주장하면 안 된다. 이번에 실제 사용자의52댓글을 제공자에 다시 보내지는 않았다. 실제 웹 리서치·설치Whale의 사용자 계정 종단 확인도 별도이며, 제어된 SSE/브라우저와 검색 엔진 단위 검증을 구분한다.
+- 검증: frontend lint/API70/feed6/build/check:extension, search Node16 통과. backend1178개(1158통과/20생략), 실패0·bootJar 성공. 소형 팝오버·지역 그룹·같은 그룹 이동 안정성·비개입 이전 설명 유지·최상단overview-only 브라우저 검증 통과.
+- 운영서버 PID77308, `tmp/runtime-opinion-recovery-popover/scrollfact.jar`, localhost8080. 기존 neatore/API키/ReplyNVIDIA 설정 보존, before.db백업. frontend/dist 새 빌드. 적용하려면 확장 관리 새로고침 → 기사 새로고침. 영구 저장된 기존 분석이 저절로 재분석되지는 않음.
+
+## 2026-12-08 후속: 밑줄 클릭 리서치 팝업·지역 문단 묶음·댓글 분할 폴백
+
+- 최신 사용자 요청 구현: 패널 하단에 반복되던 미확인/AI Research 구절 목록 제거. ContextGuard 원문 인용 밑줄 클릭 → native dialog 팝업 → 선택 구절의 AI Research 실행. 진행/중단/근거/출처/다른 웹 관점을 팝업 안에 표시. 닫기는 작업 취소가 아니며 재열기만으로 추가 호출하지 않는다. 완료 시 같은 sourceId+quote의 패널 밑줄과 content script 원문 밑줄 즉시 갱신. 미완료/중단은 회색 유지. 완료되지 않은 preview에서는 연구 버튼을 활성화하지 않는다.
+- 기존 supported(초록), contradicted(빨강), uncertain(노랑)에 overstated(주황)를 검색 출력 계약·클라이언트·content script에 추가. gray unchecked와 합쳐 기존 5단계. 과장은 실제 읽은 1차 자료의 범위/확실성 반증 인용이 필요하고, 자료 부족을 거짓/과장으로 인증하지 않는다. 서버 research claim 검증은 저장된 원문 속 정확한 ContextGuard anchor/related 인용도 허용한다. 임의 미연결 문장은 여전히 거부. 제목 $title 밑줄은 연구 버튼 대상에서 제외되어 있다.
+- contextGroups는 의미적 원거리 연결과 시각적 묶음을 분리: 연속한 인접 원문만 묶고 최대 4문단. 같은 카드는 떨어진 지역 그룹에서 재등장할 수 있고, 원거리 근거는 인용 링크로 남긴다. content controller는 같은 묶음 안 이동 시 active class/ParagraphTarget overlay를 제거 후 재생성하지 않는다. ReadingFlow는 같은 묶음/비개입 구간에서 설명을 유지하며 맨 위에서는 전체 맥락만 보여준다.
+- 관점 원인: 댓글 >12개는 거대한 2호출/반복 schema 경로를 사용하여 45댓글 예약 토큰 13665가 Groq 8k 한도를 넘었음. OpinionBatches는 소유 댓글 12개씩, 부모 댓글은 맥락으로 보존하되 중복 투표 제외, 각 batch 별 OriginalStageFallback. Groq/NVIDIA shared assignment schema 단일 호출 사용. 4개 동시 batch가 로컬 모델 semaphore를 고갈시켜 모든 대체를 건너뛴 실제 실행을 확인해 2개 동시 실행으로 제한. validationReason/path 로그 추가. 이미 성공한 batch는 다른 batch 폴백 때문에 다시 호출하지 않음.
+- 관점 한계: batch 간 정확히 같은 label만 병합한다. 유사한 label의 의미 병합은 아직 없으며, 전체 한 batch 실패 시 전체 관점 계약을 통과하지 못할 수 있다. 두 번째 실호출(새 합성 도서관 45댓글)은 first text 1437ms, total15070ms, 45/45 배정, NVIDIA input15708/output3096. 그러나 21개 그룹으로 과분화했고 첫 batch에서 7개 댓글을 순서 메모로 잘못 해석한 의미 오류가 확인됨. 따라서 45개 배정 성공이 분류 품질 완성을 뜻하지 않는다. ContextGuard는 1카드, 2개 source unreviewed로 여전히 partial. 원시 내용은 tmp/guard-recovery/opinions45-final-result.json, 측정 summary/frames 같은 접두 경로. 직전 4동시 실패 실행은 opinions45-live-* 보존. 외부 생성은 이 2회 전체 분석만 수행.
+- ReplyGuard: 반문/물음표만으로 no_issue 판단 금지, 가용성/수용능력/이미 시행 중인지 전제를 원문과 비교하되 정책 입장을 반대로 바꾸지 않도록 지침 강화. 새 긍정 예시를 승인 없이 넣지 않음. 제안 없는 화면의 빈 ‘수정 제안’ 제목을 숨기고 + 사용자 추가 요청은 보존. 이 수정의 실제 모델 의미 품질 재검증은 아직 수행하지 않았음.
+- 검증: backend1172개(1152통과/20생략), bootJar. frontend lint/API69/feed6/build/check:extension. search Node14개. Chrome 실제 React/useResearch/SSE+DOM 제어 응답으로 5단계 색, 팝업 클릭/Escape/재열기, 패널+원문 동시색, 지역 그룹/같은 그룹 안정성/비개입 유지/top-only 확인. 테스트 frontend/tests/research-popup-browser.mjs. 실제 웹 검색 제공자와 설치 Whale 종단 검증은 이번에 수행하지 않았음. 리서치 결과 리로드 후 영구 보존도 미구현.
+- 운영 서버 PID73541, tmp/runtime-research-popup-final/scrollfact.jar, localhost8080. neatore/기존 암호화 키/Context Groq20b/Reply NVIDIA 설정 보존, DB backup before.db. 최신 frontend/dist 빌드 완료. 확장 관리 새로고침 → 기사 새로고침 필요. API 문서 README 마지막 ‘밑줄에서 여는 외부 리서치’ 항목 추가.
+
+## 2026-12-08 후속: 수동 재시도 화면 제거·관점 자동 폴백 시간 보완
+
+- 사용자 요청: ‘확인된 내용부터…남은 부분 재시도’ 문구/버튼 제거, 복구는 자동으로 수행. main/useUpload에서 수동 recover 함수·상태·클릭 경로 삭제. 관점 화면의 ‘다시 분석하기’ 버튼도 제거. 최초 서버 작업의 OriginalStageFallback가 미완료 단계만 자동 전환한다. 기존 retry API는 호환용이며 현재 확장은 호출하지 않는다. 전체 분석 새로 시작/네트워크 연결 재개는 별개.
+- 실제 사용자 최근 job 6fe65bec-baed-4b6f-82bd-560468b59cc1 로그는 이미 Groq20b→NVIDIA→Groq120b 자동전환을 보여줌. Groq 댓글 token_capacity, NVIDIA 댓글8000ms timeout, context NVIDIA partial 및 Groq120b invalid_reader_output 후 종료. 따라서 버튼만 눌러야 폴백이 시작되는 상황은 아니었으나, 종료 후 남겨 둔 수동 복구 UI가 사용자 요구에 어긋났음.
+- NVIDIA 댓글 후보도 문맥과 같이 최대18초 허용해 과도한8초 중단을 보완. 요약4초/Groq8초, 전체27초 coordinator·접수28초 예산·29초 watchdog 유지. 전 후보가 불가하면 완료 내용을 유지하고 partial 상태·관점 원문은 보존. 완료 판정을 위조하거나 무한 재호출하지 않는다. 이 변경이 모든 원문의 의미 품질/성공을 보장하지 않음.
+- 검증: 백엔드1168개(1148통과/20생략), bootJar. API68/feed6/lint/build/check:extension 통과. 실제 Perspectives/LoadingProgress 렌더에서 수동 버튼 없음·자동전환 상태 유지, reader 번들에서 신고 문구/버튼 제거 확인. 서버 댓글 실패→다른 후보 자동호출 및 NVIDIA 후보별 시간 회귀 추가. 새 외부 AI 호출은 하지 않았고 설치 Whale 종단 검사는 별도.
+- 적용 PID71172 / tmp/runtime-automatic-fallback-only/scrollfact.jar / localhost8080. 기존 계정/암호화키/모델 보존, before.db 백업. frontend/dist 새 빌드 적용을 위해 확장 관리 새로고침→기사 새로고침 필요.
+
+## 2026-12-08 후속: ReplyGuard 실제 삽입·삭제·교체 / 대기 즉시 전환
+
+- 최신 사용자 정정: 문제를 발견하면 수정하되 완성 댓글을 먼저 생성해 diff처럼 표시하지 말 것. 필요한 추가만·삭제만·교체를 모델이 결정하고 원문 나머지와 입장은 보존. ‘수정하지 않기’를 대안으로 삼지 않는다. 단, 허위·반대 의견 생성이나 잘못된 검토를 성공으로 위장하지 않는다.
+- ReplyPatchContract schemaVersion2에 insert와 placement(before/after/빈 문자열) 추가. insert는 유일한 원문 anchor를 지우지 않는 start=end 연산. replace/delete는 기존 호환 유지. 서버 조립→프론트 독립 검증→위젯 diff 표시→입력창 적용까지 같은 edits 사용. 사용자가 제안을 직접 고친 경우에만 로컬 diff. 모델 전체 text는 여전히 무시. 설명만 먼저 스트림하고 패치 내용은 검증 후 표시한다.
+- 지침은 전체 댓글 작성이 아닌 원문 연산 계획부터 요청하도록 수정. 삭제·삽입만도 완전한 제안임을 명시. 새 모범 답안은 승인 없이 추가하지 않았다. 신고된 ‘보내면 되잖아→보내면 되겠어?’처럼 요구를 반대로 바꾸는 좁은 형태 검사를 추가(완전한 의미 검증 아님), 거절하면 기존 자동 폴백으로 진행.
+- ScrollFact original selective: rate_wait/retry_wait 직전에 후보를 중단하고 다른 제공자로 자동 전환. 일반 요약 후보4초/단계 후보8초, NVIDIA 문맥 후보는 기존 측정 지연을 감안해18초까지 허용하되 전체 coordinator27초로 제한. 서버 접수부터 경과한 시간을 빼 모델 작업 최대28초 예산, 큐 포함29초+1초 주기 watchdog. 남은 예산 없으면 새 호출하지 않음. recovery27초/client30초. ReplyGuard 기존 후보6.5초/전체20초 유지. 전부 불가하면 검증된 내용 보존/미완료 상태로 종료하며 30초 안에 모든 AI 의미 검증이 성공한다는 보장은 아님. 로컬 서버/네트워크 자체 지연은 별도.
+- 검증: 백엔드1166개(1146통과/20생략), bootJar; 프론트 Reply24/API67/feed6, lint/build/check:extension 통과. 남은 시간 예산·취소·대기 즉시 전환·혼합 찬반 보존 회귀 포함. 실제 로컬 Chrome textarea/contenteditable에 삽입만/삭제만을 표시·적용·undo한4경우 통과. 설치 Whale 종단 검사와 구분.
+- 실제 운영 SSE 새 합성 사례2건(모범답안 추가 아님): 조건 삽입 첫설명745ms/최종5716ms, NVIDIA patch_item 거절→Groq20b 자동복구; 삭제만 첫설명422ms/최종2006ms NVIDIA완료. 기존 입장 보존. 괄호 삽입/삭제 뒤 공백은 남아 표현 품질까지 완벽한 것은 아님. 사용자 정치 댓글 등 과거 외부 전송 거절 건 재전송하지 않음. 증거 tmp/guard-recovery/live-patch-operations.json, patch-operations-browser-result.json.
+- 운영 적용 PID67960 / tmp/runtime-reply-patch-operations-final/scrollfact.jar / localhost8080. 기존 neatore·암호화키·Groq20b·Reply NVIDIA 유지, 같은 폴더 before.db. frontend/dist 빌드 완료. 확장관리 새로고침→기사 새로고침 필요. 임시 검사 Vite 종료.
+
+## 2026-12-08 후속: ScrollFact 단계 내 자동 폴백
+
+- 요청: 본문/관점에도 폴백, 중간 노란 경고창 제거. 운영 original(Groq selective)에 `OriginalStageFallback` 연결. 현재 계정 모델 → NVIDIA(기존 키가 있을 때) → 다른 Groq20b/120b. 같은 원문 스냅샷/검증 계약을 사용하며 무작위 재생성·키 교대는 하지 않는다. 기존 Gemini 비selective 경로는 이번 폴백 변경 대상이 아니다.
+- 요약 후보당5초, 문맥/댓글 후보당16초, 최대3후보. 기존 전체55초 마감 유지. 실패한 단계만 전환하며 이미 완료된 요약/댓글/검증된 문맥 카드는 보존한다. partial context는 원문 ID·인용 재검사 후 병합. 이전 후보의 늦은 스트림/결과는 무시하며 취소 시 다음 모델을 호출하지 않는다. 후보별 원인/소요시간 로그 추가, 문맥 합산 토큰의 model 필드는 참여 모델을 ` + `로 표시한다. 거절된 생성의 토큰은 기존 caller 로그에서 별도 확인해야 한다.
+- NVIDIA는 기존 JSON+SSE 어댑터 사용, max_tokens/enable_thinking:false, 원문 연결 검증/필수 예시 그대로 유지. 현재 입력·원문은 자르지 않으며 큰 댓글 입력의 분할 처리를 구현한 것은 아니다.
+- 추가 원인: 실제 폴백 결과를 프론트 isOriginalResult에 통과시키자 compact 댓글 경로가 commentInterpretations를 비워 전체 성공 결과를 거절하는 계약 불일치 확인. 기존 검증된 그룹 라벨/이유를 해당 필드로 투영하고 target/qualification은 빈 값으로 유지(새 사실 추정 없음). 저장된 기존 완료 결과도 GET 시 원문·전체 댓글 배정을 검증한 뒤 같은 호환 투영을 제공하며 DB/AI 재호출 없이 복구한다. 누락된 댓글 배정이나 가짜 인용은 계속 거절한다. 최종 서버에서 위 합성 분석을 GET으로 재조회하여 댓글3/해석3과 실제 프론트 isOriginalResult 통과를 확인(tmp/guard-recovery/original-live-projected.json).
+- 프론트: 서버 내부 폴백 후 다시 전체 복구 체인을 자동으로 호출하던 중복 제거. 진행은 회색 한 줄, 노란 notice 박스 제거. 전부 소진해도 검증된 내용을 유지하며 남은 부분 재시도만 제공한다. 실패를 성공/검토 완료로 바꾸지 않는다. 수동 retry는50초 서버/55초 클라이언트, 외부 Research 밑줄도 유지.
+- 검증: 전체 백엔드1159개(1139통과/20생략), API67/feed6, lint/build/check:extension. 새7개 서버 테스트는429→다른 후보, JSON 오류, 부분 카드 보존, 타임아웃/늦은 청크, 취소, 성공 단계 중복 방지, 실제 NVIDIA 형식의 모의HTTP/SSE를 검사. 프론트는 실제 LoadingProgress 렌더에서 model_fallback 회색 진행 확인(설치 Whale 종단 검증과 다름).
+- 실 API 새 합성 도서관 글1건: 첫 의미 텍스트1439ms/전체5285ms, 본문3/댓글3 모두 보존·배정, overview/context/opinions 완료, issues없음. Groq20b 댓글 invalid_reader_output 및 context partial → NVIDIA로 복구. 요약은 재호출하지 않음. 생성5회이며 일반 성공률/품질 완성의 증거는 아님. 카드의 ‘일반 방문객은 참여 불가능’ 표현은 회원 등록 가능성을 풀어 설명하지 않은 의미 품질 한계가 남는다. 증거 tmp/guard-recovery/original-live-{result,frames,summary}.json.
+- 실행 중 계정 neatore/Groq20b·Reply NVIDIA 및 암호화 키 보존. 최종 운영 PID65412, tmp/runtime-original-stage-fallback-contract/scrollfact.jar, localhost8080; before.db 백업. 확장 관리 새로고침 후 기사 새로고침 필요.
+
+## 2026-12-08 후속: ReplyGuard 스트리밍·폴백·입력 종료 / 부분 복구
+
+- 사용자 최신 요청: ReplyGuard 첫 글자부터 실제 HTTP 스트리밍, 응답 전 원형 로딩→첫 글자에 확대→글자 누적, 다중 폴백, 입력 종료 인식 개선. ScrollFact 미완료 단계만 복구, 비개입 문단에서는 이전 묶음 유지, 맨 위는 전체 맥락만 표시.
+- **노란 오류창 직접 원인 확인**: 실제 저장된 두 결과(cd849997…,c861178d…)의 요약·문맥 카드·인용은 유효했지만 서버 NON_NULL이 생략한 `issues.providerHttpStatus`를 프론트가 거절해 전체 결과를 버렸다. optional/null 허용 후 저장 결과 두 건 모두 isOriginalResult 통과. 인용 검사/완료 상태를 느슨하게 만든 것이 아니다.
+- `/v1/analyses/{id}/retry`: 기존 selective original의 미완료 단계만 재호출, 성공한 단계와 검증 카드 보존/병합, 전체22초, 중복409. 자동1회+사용자 재시도. 동일 snapshot 기반이며 원문 재수집 없음. 복구는 Groq 반대 모델20b/120b. 큰 댓글 집합 입력 초과는 여전히 남으며 이 작업을 댓글 분할 해결로 표현하지 않는다.
+- ReplyGuard `/stream` SSE 추가. 제공자 stream:true→실제 바이트 청크→public reason/replacement의 누적 draft→검증된 result. 내부 생각/ID/인용은 중간 노출하지 않는다. 기존 JSON도 유지. 초안버전 확인/적용 직전 검증 유지, 생성 중 apply 불가, 입력 포커스 유지. 다른 attempt에서는 임시 내용 초기화. 키 있는 NVIDIA→Groq20b→Groq120b, 후보6.5초/총20초, 실패 후보 cooldown, 동일 세션 이전 작업 interrupt. 전부 실패는 review_incomplete 중립 안내이며 체크 아님. Together 인증 실패 키는 자동사용하지 않음.
+- IME: isComposing 실제 값, compositionend/keyup 종료, nested contenteditable input/MutationObserver, 같은 내용의 중복 이벤트는 재예약하지 않음. debounce650ms. sourceKey는 실제 원문 ID/본문으로 비교하여 스트리밍 해설의 변경 때문에 무한 재검토하지 않음. 문맥 갱신 이벤트가 작성 중 위젯을 무조건 초기화하던 것도 수정.
+- ReadingFlow는 이전 방문 그룹을 기억하고 비개입 문단에서 유지. top은 overview만, 카드/범례/이미지 목록 제외. top 스크롤은 과거 수동 선택보다 우선한다. 부분 실패는 작은 복구 상태로 표시하고 완료 결과를 유지한다.
+- 검증: 백엔드1150개(1130통과/20생략), bootJar; API66/feed6/Reply22, lint/build/check:extension. 실제 로컬 Chrome widget+React 제어 응답으로 IME·중복 이벤트·첫 글자 확대·검증 전 적용 잠금·포커스 유지·옛 초안 무효화·비개입 유지·top-only 통과. 실제 Spring HTTP 스트림에서 최종 result 전에 draft 수신을 테스트했다. 설치 Whale 종단 검증과 구분한다.
+- 실 API **새 합성 도서관 사례 한 건만** 호출: 첫draft1076ms/최종11742ms,19 draft 이벤트,NVIDIA patch_item 거절→Groq20b6.5초 지연→Groq120b 성공. 원래 요청된 정치 댓글/승인 사례3건 외부 전송은 이전 승인 거절/질문 미응답 상태라 우회 재실험하지 않았다. 새 합성 출력은 ‘월요일에만’이라는 불필요한 한정을 추가한 한계가 있어 의미품질 완성으로 보고하지 않는다. 증거 tmp/guard-recovery/live-stream.json/browser-result.json.
+- 운영 적용 PID59663, tmp/runtime-reply-stream-recovery/scrollfact.jar, localhost8080. neatore/암호화키/본문 Groq20b/Reply NVIDIA 유지. active 분석 없음 확인, 같은 폴더 before.db 백업. 확장관리 새로고침→기사 새로고침 필요. API문서는 reply-guard-v2.md/streaming.md 추가 항목 참조.
+
+## 2026-12-08 후속: 통합 명세 ReplyGuard v2 1차 구현
+
+- 사용자 지시에 따라 1차 구현. ReplyPatchContract: schemaVersion2/status/edits/findings, 교체·삭제 다중 패치, 정확한 원본 구간/유일성/겹침/인용/타입/결과 검증, UTF-16 위치는 서버 계산. 모델의 최종 text는 신뢰하지 않고 패치로 조립. 전부 삭제/문장부호만 남는 결과는 no_useful_edit findings로 전환. 모든 edits는 atomic 한 묶음 적용이며 개별 선택은 후속.
+- source/logic/user_request 근거 구분. 근거 없는 인과관계·논리적 비약 타입 추가. 독립 추론에는 가짜 기사 인용을 강제하지 않지만 source와 다른 허용 타입을 검증. 보류 결과는 review_incomplete로 분리하여 no_issue로 위장하지 않음.
+- system prompt를 판단 순서·보존 대상·확실성과 근거 부족의 차이·패치/피드백 역할·출력 계약으로 재구성. 정치 댓글의 반박형 출력은 금지 사례이며 새 승인 답안은 추가하지 않음. 승인된 4쌍은 내용 동일/형식만 새 계약으로 변환하여 실제 messages 전송; 테스트로 최종 문장 동일성 검증.
+- 클라이언트 patches.ts가 독립 조립/인용/구간 재검사. 요청 UUID 및 draft/source SHA256 echo 검증, 기존 적용 직전 fresh/IME/취소 유지. 캐시 키는 프롬프트·모델·제공자 포함하고 요청 ID는 응답별 재부착. UI findings와 중립 안내 원형 badge, 체크와 구분, 수정 없으면 apply 숨김. 기존 디자인·+템플릿·사용자 직접 수정 유지.
+- 검증: 백엔드1143개(1123통과/20생략), bootJar; 프론트 lint/build/check:extension/API65/feed6/Reply20. 로컬 Chrome 실제 widget/검증 코드+제어 응답으로 안내/체크/포커스/원형/교체·삭제 적용/실행취소 확인. 두 구간 수정은 undo2회 필요. 설치 Whale 실기사/실AI 검증과 구분한다.
+- 실제 NVIDIA 3사례 생성 검사는 자동 승인 검토가 구체적 정치 댓글/승인 예시의 외부 전송에 명시 승인 필요하다고 거절하여 실행하지 못함. 사용자에게 전체3/정치제외2/로컬만 선택 질문 대기. 우회 호출하지 말 것. 새 계약 실제 AI 품질은 미측정.
+- 서버 적용 PID53078, tmp/runtime-reply-patches-v2/scrollfact.jar, localhost8080. 기존 neatore/암호화 키/Context Groq20b/Reply NVIDIA 설정 유지, 적용 전 active job 없음 확인 및 DB before.db 백업. dist 빌드 완료, 확장 관리 및 기사 새로고침 필요. docs: frontend/docs/api-handoff/reply-guard-v2.md. 증거 tmp/reply-patches-v2/browser-result.json. Context 의미 품질 미해결 상태는 바뀌지 않음.
+
+## 2026-12-08 후속: 통합 명세 검토 및 문맥 묶음 UI 동기화
+
+- 사용자 첨부 52df4b3c… 통합 기술 명세 937줄/30항 전체 검토. 원본 보존본 및 항목별 현재 구현 대조는 docs/ai/specifications/2026-12-08-integrated-guard-{user-spec,review.ko}.txt. **새 ReplyGuard edits/findings/status 계약을 구현 완료한 것이 아니다.** 최신 방향은 교체·삭제·문제 안내·유지를 구분하고 사용자 입장/말투를 보존하는 것이다. 근거 없는 인과관계의 단순 완곡화는 해결로 보지 않지만, 원문 밖 주장이라는 이유만으로 삭제하지 않는다.
+- pending: 정치 댓글의 수정 예시를 사용자에게 요청했으나 아직 승인받지 않음. 임의의 모범 정치 댓글을 추가하지 않았다. ReplyGuard의 현재 needed=false→clear 표시 경로와 단일 draftQuote/replacement 계약은 새 명세 적용 시 변경 필요. findings 스키마, 상태 불변식, 의존 패치 묶음, 반복 인용 위치, 스키마/캐시 버전, 기술 실패와 no_issue 구분을 먼저 정해야 한다.
+- 별도 버그 수정: ContextGuard가 current 문단을 related 인용에서 제외해 같은 강조 묶음의 29→30 이동 때 우측 인용이 뒤집혔다. contextGroups를 page intervention 그룹과 패널에서 공유하고 연결된 body ID의 전체 컴포넌트를 표시. related 전부 함께 표시, 그룹 번호/이동/Research 대상도 묶음 단위로 유지. 같은 제목만 공유하는 별개 body 그룹은 합치지 않음.
+- 로컬 Chrome에서 실제 ContextGuard/Interventions 모듈과 제어된 기사 인용으로 두 구절 동시 표시·29→30 원문 이동 후 DOM 동일·source jump를 확인. tmp/context-group-sync/browser-result.json 및 group.png. AI 재호출 없이 UI 동작만 검사했고 임시 서버 종료.
+- 검증: frontend lint/build/check:extension/API65 통과. 렌더 테스트에 같은 묶음의 완전 동일성(간접 연결 포함), 다른 묶음 전환, 공유 제목 분리, Research 안정성 추가. 서버/AI 제공자/키/DB는 이번 작업에서 변경하지 않음. 확장 dist 빌드됨. 설치 Whale 실기사 재검증은 수행하지 않았으므로 확인했다고 말하지 않는다.
+
+## 2026-12-08 후속: 사용자 첨부 ContextGuard 개선안 적용
+
+- 첨부 bf97d295…의 방향을 적용했다. `ContextLinkContract`와 `prompts/context-guard-selective.en.txt`: 부분 읽기/전체 맥락/해석 차이 기준, 조건·범위·주체·확실성·통계·원문 내 상충정보. 요약/외부판정/저자 가치평가와 구분. 새 지침은 실제 Groq 호출에 사용되며 wire 테스트로 예시 포함 확인.
+- 모델 출력은 `cards`(kind,heading,explanation,anchor,related)와 `reviewedSourceIds`로 축소. 상세 inspections, 모든 숫자 후보 comparisons, verdict/target/time/scope/relation, 강제 시간 문구/빈 boundary 출력을 제거. 숫자 문자열 일치 후보를 더 이상 강제하지 않으며 전체 원문에서 의미 관계를 찾게 한다. 원문·제목·메타데이터 입력은 유지. 기존 `ContextGuardComparisons`는 연구 비교용으로 보존하며 Groq 운영 경로에서는 호출하지 않음.
+- 공개 API 카드 id/boundary/coverage는 호환 유지. 서버 exact 원문 인용, 자기 인용/중복 검증 유지. 누락된 ID는 partial이나 유효 인용 카드까지 버리지는 않음. ID 목록은 모델의 검토 영수증이지 의미 누락 없음의 증거가 아님. Overview는 핵심 제한·최대추산/대상/확정여부·복수 원인을 우선하여 350자 제한 유지.
+- 필요/불필요/부정 조건 반전의 3개 대조 예시를 별도 리소스에 두고 system에 실제 포함. 기존 단계별 실패 사례도 유지. 자동 예시 검사에 ReplyGuard 사례 승인을 재사용한 것이 아니며 ReplyGuard는 변경하지 않음.
+- SSE 신규 cards 공개 prose 추출 유지. 추가 발견: 소스만 도착한 첫 preview(overview 빈 문자열/contextGuard null)를 프론트가 거절하던 것을 허용하여 초기 contextDraft 유실 방지. 모델 내부 사고/ID/인용은 draft로 노출하지 않음.
+- 출력 예산 2048~4096 동적, `SCROLLFACT_CONTEXT_REASONING_EFFORT` low/medium/high 지원. low/medium 비교에서 품질 우위를 확인하지 못해 기본 low 유지. Groq 공식 문서 https://console.groq.com/docs/reasoning 확인. 응답을 더 빨리 얻는 것과 의미 품질 개선을 구분.
+- 실호출7회 입력26165/출력3062토큰. 초기2회는 동일 GeminiCaller 구현+GeminiCallPolicy.production rate값; 후속5회는 GeminiCaller.groq 공유 운영 제한 정책. 기존 재시도/503 정책 수정 없음. 최종 negative 통제 사례만 불필요 카드1→0 개선. 실제 기사 최종1.708초지만 오인용/조건오해로0카드 partial, Signal 이전 후보 의미 반전 미해결(최종 재호출 없음). **프롬프트 적용을 기능 품질 해결로 보고하면 안 됨.** 반복 연구는 여기서 멈추고 실패를 기록했다.
+- 백엔드1136개(1116통과/20생략)/bootJar, 프론트lint/build/check:extension/API63 통과. output/contextguard-benefit-revision/에 현재 요청 전문·JSON·ZIP·의미검토 포함CSV·한계 txt. 과거 output/contextguard-prompt-audit는 그대로 보존. wire는 저장된 기사로 로컬재구성, 과거 실통신 캡처라고 표현하지 않음.
+- 서버 적용 PID47091 / tmp/runtime-context-benefit/scrollfact.jar / localhost8080. neatore·암호화 키·Groq20b·ReplyGuard NVIDIA 설정 유지, DB before.db 백업. 적용 전 진행 분석 없음 확인. 확장 관리 새로고침→기사 새로고침 필요. 설치 Whale 시각 종단 재검사는 이번 범위에 포함하지 않았음.
+
+## 2026-12-08 후속: Context Guard HTTP 스트리밍 표시 경로 수정
+
+- 사용자 요청: 전체 50초보다 ‘그동안 생성되는 글이 안 보이는 것’을 해결하고 실제 Context Guard 요청문 전문을 제공. HTTP SSE를 통해 제공자 응답 생성 중의 공개 텍스트를 보내며 완료 후 가짜 타이핑을 추가하지 않았다.
+- 원인: ContextDraftText가 구형 decisions/rows.card만 읽고 현재 Groq comparisons의 heading/explanation을 버림. 첫 contextDraft가 기존 preview가 없으면 폐기됨. ReadingFlow는 기사 중간에서 overview draft를, 기사 맨 위에서 context draft를 숨김. HTTP 완료 시 검증 보고서를 전달하기 전 초안을 지움.
+- 수정: comparisons 공개 필드 디코딩, 본문 준비를 기다리지 않는 revision=1 첫 preview, 성공한 초안을 검증 보고서 교체 시점까지 유지(실패 시 제거). 분석 중에는 스크롤 위치와 상관없이 전체 맥락·생성 중 해설을 표시하고 먼저 완료된 연결 카드도 유지. 완료 후에는 기존 ‘맨 위는 전체 맥락/본문은 해당 연결’ 정책 유지. 원문 이동 가능하며 입력을 가리는 화면/스피너 없음.
+- 실제 전송 구성 코드로 저장된 기사 입력을 재구성해 output/contextguard-prompt-audit/ContextGuard-전체-요청문.txt 및 ZIP 제공. 두 요청(context/overview) 모두 stream=true, 전체 시스템·예시·스키마·원문·옵션 포함. 인증 헤더 없음. 과거 마지막 네트워크 요청 캡처라고 주장하지 않는다.
+- 검증: Groq 실제 wire 형식의 로컬 HTTP SSE 통합 테스트에서 응답 종료 전 공개 해설 callback 확인; 내부 이유/ID/사고 텍스트 미노출, 실패 시 초기화 검증. 실제 React 컴포넌트 브라우저 검사에서 위/중간 위치 총6회 부분 텍스트 증가·분석 중 원문 이동 확인. 브라우저 검사는 제어된 텍스트 재생이며 설치 Whale 실호출 화면 검사와 구분한다. 임시 검사 화면과 서버 삭제/종료.
+- 동일 기사 실제 전체 job 254a4692-b84b-460a-ab02-2f0863d41bb9: 첫 텍스트 HTTP수신1.803초, 전체47.521초. 34문단/9댓글원문보존,9댓글분류. Context partial/0카드/35항목미확정은 여전히 품질 미해결. 자동재시도 실험 반복하지 않음. 입력11,689/출력2,419토큰. 증거 tmp/context-stream-fix/replay-{events,result,report}.json. 첫 수신 시각을 실제 사용자 브라우저 페인트 시간으로 표현하지 않는다.
+- 최신 서버 PID43680 / tmp/runtime-context-stream-final/scrollfact.jar / localhost8080. neatore와 암호화 키·Groq20b·ReplyGuard NVIDIA 유지. DB 백업 같은 폴더 before.db. 프론트 dist 빌드 완료, 확장 관리에서 새로고침 후 기사 새로고침 필요.
+- 프론트 lint/build/check:extension/API63 통과. 백엔드 최종 전체1129개(1109통과/20생략)·bootJar 통과.
+
+## 2026-12-08 후속: 사용자 제공 ReplyGuard 판단 절차·UI·전체 재검증
+
+- 최신 로컬 운영 PID41459 / `tmp/runtime-reply-process-final/scrollfact.jar` / localhost8080. neatore 계정·암호화 키·본문 Groq20b·ReplyGuard NVIDIA 설정 유지. 빌드 테스트 후 재시작했고 기존 DB 백업은 같은 tmp 폴더의 before.db. 실행 중인 분석이 없음을 확인 후 교체했다.
+- 사용자가 보낸 영문 판단 절차를 `prompts/reply-guard-system.en.txt`에서 실제 system 메시지로 로드한다. 기존 system 내부 중복 장문 예시는 전송하지 않고, 승인된 3쌍+버스 명시적 요청 1쌍을 포함해 총10개 메시지를 전송한다. 사용자 입장과 잘못된 추론을 구분하고 판단→최소 수정→재검증을 지시한다. 자동 검토가 명백히 반말을 존댓말로 바꾸면 제안을 보류하며 검증 성공으로 위장하지 않는다.
+- 고정 대안3개 제거. 수정 제안1개와 + 안의 사용자 요청 템플릿3개/직접 입력. 템플릿 선택은 입력만 하고 제출 때 호출한다. API style1/2는 호환용, UI 추가 요청은 style3. 최대폭560px, 변경 내역 기본 접힘/원문 문장 속 인라인diff, 나머지 초안 보존 적용. 로컬 브라우저에서 실제 위젯 승인답안 재생으로 확인했으며 설치Whale 종단 검사와 다르다. 확장 관리 새로고침→기사 새로고침 필요.
+- 실호출 Reply4건 0.700~2.425초. 승인된 최소수정/버스자동/버스요청은 적합. 기사 밖 정치 원인 초안은 말투를 보존했지만 여전히 ‘원문 왜곡’이라고 설명해 품질 미해결. 승인 예시 통과를 일반화 성능으로 보고하지 않는다.
+- Context: 사실 진술을 ‘주장인지 불명확’이라 하여 전체uncertain 처리하던 지침 혼동은 완화했지만 제목36조의 범위 연결은 Groq20b/120b 모두 미달. NVIDIA Context1회는40초 응답 제한. 검증을 끄거나 미완료를 completed로 바꾸지 않는다. 이제 `context_review_incomplete`와 검토/대기/거절/카드 수 로그로 HTTP성공과 검토 미완료를 구분한다.
+- 댓글 배정 스키마 반복을 축소하며 모든 원문·댓글·필수ID/인용검증을 보존. 실제 전체 job d2d6b25f-8606-4318-b241-cf35fc4c411b: 첫텍스트1.624초/전체50.026초,34문단·9댓글원문보존,댓글전부배정,Context partial/0카드. **여전히 핵심 문맥 기능이 완성된 것은 아니다.**
+- 백엔드1127개(1107통과/20생략)와bootJar, 프론트lint/build/check:extension/API61/feed6/Reply16 통과. 실제 생성11회 중 timeout1회 사용량미상; 알려진 입력44,222/출력10,030. Together 새키 공식목록HTTP403이라 사용가능미확인. [기록](../research/replyguard-process-2026-12-08.md), [CSV](../research/replyguard-process-2026-12-08.csv). 지침 전문/JSON/ZIP은 output/replyguard-prompt-audit. 그중 ‘현재본’은 최초링크보존용 **수정전**, ‘수정본’이 적용본. 마지막user입력은 자리표시자이지 과거실요청복원아님.
+
+## 2026-12-08: ReplyGuard NVIDIA 운영 연결·Context 연결 누락 원인 수정
+
+- 최신 운영 서버 PID37865 / tmp/runtime-nvidia-reply-final/scrollfact.jar / localhost8080. neatore 계정·암호화 키·본문 Groq openai/gpt-oss-20b 유지. ReplyGuard만 NVIDIA nvidia/nemotron-3.5-super-vl-120b-a12b, thinking off. 기존 OS Keychain 키를 환경으로 전달했으며 키 값은 파일/명령행/로그에 기록하지 않는다. 재실행은 `python3 scripts/run-backend-with-groq.py --reply-provider nvidia [--jar 경로]`. Windows는 NVIDIA_API_KEY 환경변수 필요. 기존 본문 `/status`는 ReplyGuard 상태가 아니다.
+- 실제 ReplyGuard HTTP3건 1.359~2.353초, 반어의 근거 없는 비약 교정/개인 경험 유지/새 재택 오독의 최소 수정 확인. 마지막은 마침표 중복이 있어 서버 조립을 수정하고 저장 응답·회귀로 확인했다. 프론트는 NVIDIA AI 표시와 전송 제공자 안내만 바꾸고 디자인 유지. 설치 Whale 새 버전 위젯의 종단 재검사는 이번 차수에 하지 않았다.
+- Context 원인: 본문별 reviewed만 있고 실제 연결 판단이 없었음, qualifies 판단과 별도 카드 생성 불일치, 복합 제목의 다른 수치 혼동, 원문 굽은 따옴표를 직선으로 바꿔 인용 거절. 제목-본문 수치 후보의 명시 대조, 해당 수치의 정확한 제목 구절 전달, 검증된 qualifies→카드 직접 조립, 원문 ID 내 유일한 표기 차이 복원을 구현했다. 사이트나 정답 문장을 하드코딩하지 않는다. 단일 문맥 호출 유지.
+- **Context 의미 품질은 해결 완료가 아니다.** NVIDIA 동일 글 두 번에 핵심36조 연결2개가 남았지만 한 번은 다른 문단 검토 partial·내부 ID/문체 문제. 실제 운영 Groq20b는 같은 글에서 여전히 연결 누락/대상 오분류. 작은 쌍별 추가 대조 호출도 개선 실패여서 운영에서 제거했다. 추가 호출 반복이나 성공 위장 금지. 후보/원본응답은 무시 대상 tmp/context-comparison-check에 보존.
+- 실제 생성12회, 총 입력43,851/출력20,439토큰. HTTP200과 제품 품질을 분리한다. [실험·원인·한계](../research/guard-connection-2026-12-08.md), [계측CSV](../research/guard-connection-2026-12-08.csv). 백엔드1124개(1104통과/20생략)·bootJar, 프론트 lint/API/feed/ReplyGuard diff·remote/build/check:extension 통과. 최신 dist 적용은 확장 관리 새로고침→기사 새로고침.
+- Together 새 키를 전용 로컬 입력창으로 다시 받는 단계다. 새 키의 공식 API 인증·모델 검사는 입력 완료 후 별도 수행해야 한다. 저장 성공을 인증 성공으로 표현하지 않는다.
+
+## 2026-12-07: Together·NVIDIA 두 Guard 실호출 비교
+
+- 사용자 요청으로 저장된 두 키를 실제 공식 API에 검사했다. Together는 모델 목록·생성 모두401, 생성 오류코드 invalid_api_key. 저장 성공과 인증 성공을 구분한다. 사용자에게 실제 발급 서비스 확인 질문을 남겼으며 키를 채팅으로 요청하지 않았다.
+- NVIDIA17회, Together 생성 거절1회. NVIDIA Lightning은 빠르지만 문장·형식 오류, 추론 켜면 Reply11초/Context47초로 불리했다. Super VL120B 추론 끔이 후속 후보. 운영 지침·승인 예시·현재 Java 검증기를 재사용했지만 제공자 전송은 별도 제한된 실험 호출기이며 운영 전체큐/확장 종단 검사는 아니다.
+- Super 명확화 후보의 새 Reply 오독 교정은2.01초/반복1.88초, 두 번 모두 말투·입장·타인 경험을 보존. 실제34문단 Context는22.24초에 제목36조원 범위를 연결했지만 같은 입력 반복18.34초에는 연결0개로 다시 누락했다. **Context 품질/재현성 미달, HTTP성공을 제품 성공으로 포장하지 않는다.** 기존 운영 Groq 서버·계정·UI는 변경하지 않았다.
+- 결과/한계/후속 설계는 [실험 보고서](../research/provider-guard-2026-12-07.md), PPT용 계측은 [CSV](../research/provider-guard-2026-12-07.csv). 키 없는 원본 실험 기록은 무시 대상 tmp/provider-guard-check. 총 입력47,089/출력13,814토큰(추론 포함), 소규모17회 HTTP200/재시도0을 서비스 전체 성공률로 일반화하지 않는다. 첫 content는 JSON일 수 있어 첫 의미 문장 표시 시간과 다르다.
+
+## 2026-12-07 후속: Groq 20b·댓글 9개·ReplyGuard 실검토·추가 키 보관
+
+- 사용자의 “댓글은 9개” 정정이 우선한다. 이전 저장 스냅샷의 5개는 전체 수가 아니었다. 실제 공개 전체 댓글 페이지에서 9개를 확인했다. 전체 댓글 링크가 이미 열린 탭이면 재사용하고, 없으면 동일 출처 iframe에서 공개 댓글 DOM을 수집한다. 새 탭은 열지 않는다. 게시자 정책으로 읽지 못하면 현재 화면 댓글과 실제 전체 수를 partial로 보존한다. 다른 출처/자격증명 URL은 거절한다. 로컬 실제 브라우저 DOM에서 9/9 수집·프레임 제거를 확인했다. **설치 Whale에서 새 iframe 경로로 네이버 9개를 자동 수집하는 최종 검사는 아직 완료되지 않았다**(Whale 기사 본문이 AX/화면에 나타나지 않는 상태).
+- Groq `openai/gpt-oss-20b`로 전환했다. 기존 neatore 계정/암호화 키 유지. 실행본 `tmp/runtime-groq-20b-complete/scrollfact.jar`, PID13152, localhost8080. ReplyGuard도 같은 20b. Together/NVIDIA로 자동 전환하지 않는다.
+- 429 거절 시 제공자 잔여 토큰 헤더가 있으면 로컬 예약 토큰을 중복 차감하지 않는다. RPM/Retry-After 제한과 503 재시도는 유지한다. 소규모 댓글 단일 호출은 commentInterpretations가 비어 있어도 검증된 perspectives가 있으면 opinionStatus=analyzed로 반환한다. 이전에는 결과가 있어도 게이지가 숨겨질 수 있었다.
+- 현재 공개 댓글9개와 저장 본문34개를 내용 그대로 재구성해 실제 업로드→AI→SSE→결과 경로로 검사했다. job c472d4b1-d0e4-4509-9008-3930ee9cb527: 첫 생성텍스트1.342초, 전체50.265초, completed/issues없음, 원문·댓글 텍스트 유지, 댓글9개 각각1회 배정. 설치 확장의 캡처시간은 제외한다. Context Guard completed/카드0이며 정확성을 보장하지 않는다. **의미 품질 한계:** “돈에 코인에 욕심부리지 말고 사세요”를 투자 독려로 오분류했고 이유가 있는 댓글도 이유 미명시로 반환했다. 전체 처리 성공과 의미 품질을 구분하며 이 결과를 완성된 관점 분석으로 홍보하지 않는다.
+- 설치된 Whale의 실제 댓글창에서 ReplyGuard 원형 버튼→실제 Groq 검토→제안 표시를 확인했다. “양자컴퓨터가 이미 비트코인 암호를 해독했다는 얘기네.”를 가능성 표현으로 정정, provider HTTP200/1.451초/검증통과. 테스트 초안은 삭제했으며 게시하지 않았다. 승인 반어 사례는 별도 실호출에서 여전히 개입을 보류했으므로 품질 미해결이다.
+- Together AI와 NVIDIA NIM 키는 둘 다 macOS Keychain 저장/재조회 성공. `scripts/together-key-input.py`는 localhost 전용 ThreadingHTTPServer 입력창이며 키를 명령행·파일·로그에 남기지 않고 security stdin으로 저장한다. service `org.scrollfact.together.api-key.v1`/account `together`, `org.scrollfact.nvidia-nim.api-key.v1`/account `nvidia`. Keychain 값은 base64 인코딩된 키이며 보안 저장은 OS Keychain이 담당한다. **두 제공자의 인증/생성 호출이나 서비스 통합은 아직 하지 않았다.** 키/DB/tmp는 커밋 금지.
+- 검증: 백엔드 전체 test/bootJar 및 프론트 lint/test:api/test:feed/test:extension-launch/build/check:extension 통과. 실제 호출 기록은 무시 대상 `tmp/groq-20b-check/`, `tmp/groq-nine-check/`. 최신 확장 dist 빌드는 완료했으며 설치 확장 재로드가 필요하다.
+
+## 2026-12-07: 호출 한도 오진·첫 답변·ReplyGuard 연결 복구
+
+- Groq 공용 게이트가 기존 TPM 180,000/동시 3으로 동작했지만 현재 계정 gpt-oss-120b의 응답 헤더는 TPM 8,000이었다. 기본 동시 1/8,000으로 조정하고 응답 헤더의 실제 한도/잔량과 입력+출력 사용량을 반영한다. 분당 용량은 연속 보충하고 503 재시도는 유지한다.
+- 추가 실제 진단에서 **TPD 200,000 / Used 198,911 / Requested 4,144** 일일 한도 거절도 확인했다. 분당 제한만이 원인이 아니었다. `tokens per day (TPD)`를 분류하고 원래 오류를 보존한다. 제공자 재시도 안내와 로컬 한도 대기를 일반 시간 초과와 구분한다. 원문/키/상위 API의 자유 텍스트는 로그에 노출하지 않는다.
+- 전체 맥락은 실제 Groq SSE 텍스트를 즉시 표시한다. 다른 단계는 전체 맥락 요청이 시작된 뒤 한도 게이트를 이용하며, 완성된 해설을 입력으로 기다리지 않는다. 중간 텍스트는 최종 검증 후 확정된 내용으로 교체한다.
+- 원문 파싱 직후 미검토 source preview를 보낸다. 확장은 이를 원문 탐색과 ReplyGuard에 연결한다. AI 한도/오류 때문에 ReplyGuard의 원문 컨텍스트 전달까지 기다리지 않는다. 원문만 왔을 때는 AI 답변으로 간주하지 않고 책갈피 분리도 기다린다. 댓글창 포커스가 있어야 버튼 표시.
+- 실제 공개 기사 215/0001275308의 저장 원문 34개+댓글 5개를 내용 그대로 HTML로 재구성해 운영 업로드→분석→SSE 경로에서 시험했다. 원문/댓글 텍스트 동일 확인, 첫 생성 텍스트/전체 맥락 도착 1.33초. **전체 분석 성공 아님**: 문맥과 의견은 일일 한도로 미완료. 설치 확장의 클릭→캡처까지 포함한 종단 10초 보장은 검증하지 않았다. 다른 무료 Groq 모델 전환 여부는 사용자에게 질문했으며 답변 전에는 모델을 바꾸지 않는다.
+- 최종 검증: 백엔드1112개(1092통과/20생략/실패0), 프론트 API61개·feed6개·ReplyGuard15개, lint/build/check:extension 통과. 로컬 브라우저에서 실제 widget/linkedContext로 연결 전 숨김, 원문 연결 후 포커스 시 원형 버튼 표시, 포커스 해제 시 숨김 확인. AI 응답은 모의였으며 실제 ReplyGuard 검토 성공률 측정이 아니다.
+- 실행본: `tmp/runtime-quota-final/scrollfact.jar`, 기존 neatore 계정/Groq gpt-oss-120b/암호화 키 유지. DB 백업은 해당 폴더 무시 대상. 실제 실험/한도 보고서는 무시 대상 `tmp/scrollfact-recovery/`. 키·DB·진단 임시 파일을 커밋하지 않는다.
+
 # ScrollFact AI 인수인계
+
+## 2026-12-07: ReplyGuard 말투 보존·승인 예시·diff 적용 (후속 우선)
+
+사용자가 세 예시를 직접 검토했다. (1) 양자컴퓨터 반어 자체는 상용화 단정이 아니지만 기술 위험 우려→투자자의 비합리성/자산 무가치함으로 넘어가는 연결을 짚는다. (2) 수업 시간/쉬는 시간 오독 구절만 바꾸고 나머지 입장·반말은 보존한다. (3) 기사 밖 버스 이용 경험은 보존한다. 요청 없으면 반문/반대 의견에 개입하지 않고, 요청이 있으면 경험과 반대 이유를 명확히 한다. 단 “서비스 개선보다 요금을 먼저 검토한다”는 실제 우선순위 단정은 사용자가 한계로 지적했다.
+
+승인 기준은 backend/ScrollFact/src/main/resources/prompts/reply-guard-approved.ko.txt, 실제 대화형 입력/출력 세 쌍(1,2,3의 자동 검토)은 reply-guard-approved.json이다. Controller의 실제 messages에 삽입하며 테스트로 포함을 검증했다. 3번의 사용자가 지적한 우선순위 단정 문장은 활성 예시에서 제외하고 승인 답안의 앞부분만 참고한다. 기존 미승인 모델 지침은 docs/ai/reply-guard-unapproved-prompt.txt로 보존하며 전송하지 않는다. 새 모범 답안은 원문상황·초안·요청 세 항목을 사용자에게 먼저 보여 주고 답안을 승인받는다.
+
+기존 칩을 오해한 부분만 고치기/상대 뜻을 묻기/내 생각을 더 분명하게로 변경. +로 최대500자 사용자 요청을 추가한다(style3,userRequest). 사용자 요청 없는 자동검토와 표현 다듬기를 구분한다. 없는 외부 근거/원문 인용을 억지로 만들어야만 스타일 편집이 통과하던 검증을 제거했다. 수정 불필요 응답도 reason을 전하며 원형 체크를 누르면 열린다. AI 응답과 서버 보호 규칙 설명은 source/basis로 구분하며 오류를 체크로 위장하지 않는다.
+
+자동/오독 교정은 정확한 draftQuote+replacement로 서버가 최종문을 조립해 구절 밖 원문을 보존한다. 명시적 표현 다듬기는 최종문을 받는다. 프론트는 양쪽 모두 원문/제안의 실제 토큰 diff를 계산해 삭제·삽입 구절을 표시하고, 적용 시 textarea/input과 텍스트가 정확히 매핑되는 contenteditable의 변경 구간만 역순 치환한다. 복잡한 서식은 덮어쓰지 않는다. 전체선택 후 교체를 제거했다. 되돌리기는 브라우저 실행취소이며 여러 변경 구간이면 여러 번 필요할 수 있다. 추가 요청 입력의 Enter가 추천 적용을 가로채지 않으며 제출 후 포커스를 유지한다.
+
+실제 Groq 9회 요청으로 확인했다(제공자 재시도 제외). 첫 시도에서 휴대전화 예시는 승인 문장과 일치. 양자컴퓨터는 대화형 예시 추가 후 근거 없는 일반화로 짚고 반말을 보존했다. 버스 자동 검토는 예시를 전달해도 반문을 확정 주장으로 오독했고 명시적 요청은 원문 구절 검증 실패1회/잘못된 표현1회가 있었다. medium 추론(출력상한2400) 후보에서는 요청한 경험의 의미와 반말은 개선됐으나 확인되지 않은 정책 우선순위를 덧붙였다. **아직 이 의미 품질 문제는 해결되지 않았으며 전체 성공으로 보고하지 않는다.** 승인 예시만 검사한 결과로 다른 글의 성능을 일반화하지 않는다. 기록 tmp/reply-voice/live*.json은 무시된 로컬 파일.
+
+최종적으로 확실성 과장 판단이 오직 물음표로 끝나는 구절에 근거하며 명시적 확정/이미/완료 등의 단정 표현이 없으면 그 제안을 보류하는 일반 보호 규칙을 추가했다. 반문만으로 사실 확정을 단정하지 않고 해당 구절을 유지한다고 짧게 설명한다. 이전 반어 보호도 유지. 이 보호는 서버 규칙이지 모델이 정확히 이해했다는 증거가 아니다. 최종 보호 후 추가 AI 호출은 하지 않았고 저장 오답/다른 주제의 반문과 실제 단정문으로 회귀 검사했다. 외부 사실 검증은 수행하지 않는다.
+
+검증: 변경 초기 전체 백엔드 테스트 통과, 이후 변경은 ReplyGuard14개 중12통과/실호출2생략 및 bootJar 통과. 프론트 ReplyGuard15/API60/feed6 통과, lint/build/check:extension 통과. 실제 위젯+모의 응답 브라우저에서 원형 체크→이유→+ 요청→원문과 변경 구절→해당 구절만 적용→Cmd+Z 복원 확인. UI 검사와 실제AI 검사 구분. 설치된 Whale은 확장 관리 새로고침 후 기사 새로고침 필요. 최종 로컬8080은 PID3295, tmp/runtime-reply-voice-final/scrollfact.jar이며 neatore 계정·암호화 키·Groq 설정을 유지했다.
+
+
+## 2026-12-07: ReplyGuard 원형·포커스 복구, 429 자동 복구와 소규모 댓글 단일 호출
+
+댓글 입력창을 발견/스크롤/분석 완료했다는 이유만으로 ReplyGuard를 자동 활성화하던 discover 경로를 제거했다. 실제 입력 포커스에만 활성화하며 밖으로 나가면 대기 요청도 취소하고 배지를 숨긴다. 상태 문구가 min-width:180px를 적용하던 CSS를 제거해 기본·대기·수정 없음·오류 상태는 기존 42px 원형을 유지한다. 상태 설명은 접근성 텍스트와 툴팁에 남고, 실제 제안/소개를 펼치는 동작만 기존처럼 확장한다.
+
+실제 이전 서버 로그에서 ReplyGuard HTTP429가 반복됐고, 댓글3개 의견 단계도429로 종료됐다. ReplyGuard는 최대38초 안에429/502/503/504를 Retry-After에 맞춰 최대3회 복구한다. 동일한 입력·근거·방식의 성공 결과는 메모리에만2분 보관(최대64개)해 재요청을 줄인다. 입력/응답 본문은 로그/DB에 저장하지 않는다. 프록시42초/위젯45초로 서버보다 먼저 끊지 않는다. 인용의 공백 차이는 실제 원문의 정확한 연속 구간으로만 복원하고, 설명 길이75→240자/인용140→400자로 불필요한 거절을 줄였다. 인용·ID 검증은 유지하고 거절 필드를 내용 없이 로그에 남긴다.
+
+Groq 댓글12개 이하는 독립 읽기→그룹 배정의2회 요청을1회로 합쳤다. 모든 댓글을 정확히1개 그룹에 배정하고 실제 quoteRef를 복원·검증한다. 명시된 조건은 그룹명/이유에 보존한다. 이 경로의 commentInterpretations는빈 배열이다. 13개 이상은 기존2단계 경로를 유지하며 많은 댓글의 속도/성공을 보장하지 않는다. Groq 교훈 선택에서 commentReadings/perspectiveGroups를 의견 단계로 인식하게 고쳤다. 의견 분석이 준비되지 않아도 확보한 모든 댓글과 원문 이동/다시 분석을 표시하며 허위 게이지는 만들지 않는다.
+
+실제 문제가 났던 공개 기사215/0001275308의 저장 원문·댓글3개를 재검사했다. 의견 분석은 각각3.31초/2.276초, 입력4655/4726·출력989/590토큰,3개 모두 배정됐다. 두 번째 결과는 반어와 투자 비판을 함께 묶고 댓글 전체를 인용했다. ReplyGuard는429후 자동 복구해4.78초에 응답했으나 반어를 사실 주장으로 오독했다. 지침 보강 후에도 같은 오독이 있어 성공으로 간주하지 않았고, ‘누가 보면 …줄 알겠다’ 구절 자체를 정정하려는 제안은 분류명과 무관하게 서버에서 보류하도록 제한했다. 이는 특정 표현의 보호 규칙이며 모든 반어/의미 오류를 해결한 것은 아니다. 일반 사실 주장과 다른 문장에 대한 검토는 유지한다. 외부 장애 없는100% 성공/모든 의미 판단의 정확성은 보장하지 않는다.
+
+브라우저에서 실제 위젯+모의 응답으로 최초/결과 갱신시 숨김, textarea 포커스시 원형, 외부 클릭시 숨김, contenteditable와 오류 상태 원형을 확인했다. 실제AI검사와 모의UI검사를 구분한다. 기존 설치 Whale에는 확장 관리 새로고침→기사 새로고침이 필요하다. 테스트 기록은 무시된 tmp/reply-recovery에 있고 키/DB는 커밋 금지다.
+
+검증·적용: 전체 백엔드1104개 중1084통과/20생략, 후속 반어 보호 관련 검사도 통과. 프론트API60개·ReplyGuard11개·feed6개 및 lint/build/check:extension 통과. 최종 로컬8080 서버PID99648, tmp/runtime-reply-final/scrollfact.jar. 기존 neatore 계정·Groq 모델·암호화 키 유지 확인. 최종 보호 규칙은 실제 오답을 바탕으로 회귀 검증했으며 적용 후 추가AI생성 호출은 하지 않았다. 이전에 받은 분석은 새 코드로 자동 재분석되지 않는다.
+
+## 2026-12-07: AI Research 413·재시도 표시와 개입 없는 문단 화면
+
+사용자 오류59fb…는 외부 리서치3번째 모델 호출에서 발생했다. 앞의2번은 성공했고8KB→18KB→27KB로 누적됐다. GeminiCaller 오류 문구에서 전체 단계 호출 수를 재시도 수로 쓰던 문제를 현재 호출attempt로 수정했다. 검색 이력의 중복 발췌 제거·전체18KB예산·출력2048토큰·413때 실제로 줄인12KB요청1회 복구를 추가했다. 출처/인용 검증과503재시도는 유지한다.
+
+실호출: 같은 기사 저장 결과의section-5 구절을 격리 서버에서 재검사. 요청 최대16,863바이트,413없음,429한 번 후HTTP200. 전체23.34초에research_unread_or_inexact_citation으로 실패했다. 요청 크기 문제와 최종 인용 품질의 미해결을 구분한다. 검사 구절이 사용자의 이전 클릭 구절과 동일한지는 확인되지 않았다. 기록tmp/research-size-fix는 커밋 금지.
+
+개입 없는 문단에는 기존 짧은 전체 요약을 ‘이 글의 흐름’으로 표시하고 실제ContextGuard카드의 원문으로 이동하는 ‘함께 읽을 대목’을 제공한다. 새AI호출/모든 문단 해설/문제없음 판정을 추가하지 않는다. 헤더·책갈피·테마를 유지한다. 로컬 브라우저에서 요약→관련 대목 이동→복귀를 확인했으며 설치Whale 검사와 다르다. 검색 연결부13개·프론트API59개·lint/build/check:extension 통과. 백엔드1099개 중1080통과/19생략. 로컬8080에PID98421, tmp/runtime-research-size/scrollfact.jar로 적용했고 neatore 계정·Groq 모델·암호화 키를 유지했다(후속 배포는 위 기록 우선).
+
+## 2026-12-07: 본문 오수집·거짓 진행 표시 수정, 기본 분석 대기 제한 적용
+
+원인: Naver의 `_article_body`/`_article_content` 같은 선행 밑줄 클래스가 일반 본문 식별 규칙에서 빠져 outer main의 메뉴·추천 영역까지 수집됐다. 특정 도메인 분기를 추가하지 않고 의미 클래스의 선행 밑줄을 정규화했다. 실제 공개 기사 HTML과 확장 XML 스냅샷 형태를 각각 재현해 authored body의 전체 텍스트/이미지와 동일함을 확인했다. 일반 뉴스:17문단/0이미지/794자, 스포츠:17문단/4이미지/1434자. 과거 로그의124문단/61이미지 등의 추천 영역 혼입을 제거했다. 본문 안의 제보/방송 크레딧 문구는 일부 남아 있으며 완벽한 정제라고 주장하지 않는다.
+
+Groq 문맥 요청의 구조 맥락도 실제 본문 sourceIds로 범위를 맞춘다. 전체 요약/선택적 문맥/댓글은 독립 작업을 유지하고, 공동55초 기한을 적용한다. 늦은 단계는 취소하며 다른 완료 결과는 보존한다. 서버 original 작업 watchdog은 수신 후58초 초과 시1초 주기로 종료하고, 확장은 수집 포함60초에 대기를 중단한다. 이는 모든 분석이1분 안에 성공한다는 보장이 아니며 제한 초과는 issues에 명시한다. AI Research 시간 제한은 별도 유지한다.
+
+`issues[]`에 stage/code/message/providerHttpStatus를 반환한다. 부분 실패는 완료 후 ‘확인 중’으로 표시하지 않는다. Context Guard가 실패해 카드가 없으면 확보한 전체 요약을 보여주고 구체적 이유/접힌 오류 정보를 제공한다. 댓글 분석 실패를 댓글 없음으로 표현하지 않는다. 진행 중에는 회색 inline 상태에 경과 초를 표시하고 다른 조작을 허용한다. 원문 변경 경고 제거는 유지한다.
+
+실호출 검증(기존 암호화 계정 복사한 격리 서버, Groq openai/gpt-oss-120b): 일반 뉴스 전체5.37초/요약3.57초/context completed/카드0, 스포츠 전체6.65초/요약2.53초/context completed/카드2. 두 건 모두 issues없음. 일반 뉴스 입력3642·출력1037토큰, 스포츠 입력4433·출력2012토큰. 두 건은 전체 서비스 성공률이나 의미 품질 보장이 아니다. 스포츠 카드 중 한 개는 동일 내용의 인용을 연결해 추가 효용이 약하고, 요약 해요체 지침도 완전히 지켜지지 않았다. 이미지4개는 본문에서 정확히 수집했지만 텍스트 모델이므로 이미지 자체는 미분석이며 캡션만 전달했다. 댓글은 두 원문에서0개여서 이번 실호출은 다댓글 품질 검증이 아니다.
+
+검증: 백엔드1097개 중1078통과/19생략/실패0. 프론트 API·화면·시간 제한 회귀58개 통과, lint/build/check:extension 통과. 실제 React 컴포넌트를 로컬 브라우저에서 모의 진행/실패 상태로 열어 경과시간, 대기 중 클릭, 완료 후 진행 문구 제거, 요약 보존, HTTP413 오류 펼침을 확인했다. 설치 Whale의 직접 시연과는 구분한다.
+
+로컬8080 서버 재시작 적용 완료: PID96303, `tmp/runtime-deadline/scrollfact.jar`. 기존 neatore 계정/Groq 모델·설정 유지 확인. 암호화 DB 백업 `tmp/runtime-deadline/before.db`, 계측/결과는 `tmp/analysis-deadline/`에 보관하며 커밋 금지. 사용자 적용은 확장 관리 새로고침→기사 새로고침→새 분석. 이전 분석 결과는 새 코드로 자동 재생성되지 않는다. API 인수인계의 optional issues/readingMode/not_analyzed도 갱신했다.
+
+## 2026-12-07: 페이지 변경 경고·자동 결과 초기화 제거
+
+사용자 요청으로 DOM 변화 때 분석을 취소하거나 결과를 지우고 원문 재전송을 요구하는 동작을 제거했다. 하이라이트 연결 실패·미연결 항목도 완료 결과 표시를 막지 않는다. 완료 결과를 먼저 표시하고 원문 연결은 순서대로 비동기 적용한다. 실제로 문구가 맞지 않는 대상의 강조만 해제하며, 다른 원문에 억지로 연결하지 않는다. 실제 URL 이동 시 오래된 원문 표시만 해제하고 이미 받은 결과는 유지한다. 사용자가 새 분석을 시작하면 기존처럼 결과를 교체한다.
+
+프론트 API/업로드 회귀55개 및 lint/build/check:extension 통과. 설치 Whale의 시각 검사는 별도이며 최신 dist를 적용하려면 확장 관리 새로고침 후 기사 새로고침이 필요하다. 서버 재시작·AI 실호출 없음. 직전 조사 중 변경한 본문 추출 범위와 Groq 문맥 입력 축소는 아직 서버에 배포하지 않았다. 1분 내 처리/완료 상태 표시 개선도 별도 진행 사항이며 이 경고 제거만으로 해결됐다고 보지 않는다.
+
+## 2026-12-07 시연 직전 정정: 필요한 맥락만 묶어서 안내
+
+전체 백엔드 검사 및 후속 선택형 회귀, 프론트API53개·확장8개·lint/build/check:extension 통과. 최신 서버PID91293 / tmp/runtime-selective/scrollfact.jar. 새 경로의 실제 AI 품질/소요 시간은 추가 계측하지 않았다.
+
+사용자 재정정: 전체 문단 해설은 요구가 아니다. Groq 기본 original은 `readingMode:selective`로 전체 요약+선택적 Context Guard+댓글 관점만 생성한다. readingUnits는 빈 배열이며 누락 오류가 아니라 해설 미요청이다. raw sourceBlocks는 원문과 미확인 상태를 보관하고 생성 분류를 가장하지 않는다. 댓글 분석 실패 시 opinionStatus:not_analyzed, 다른 정상 결과를 유지한다. 해당 상태는 댓글 없음과 구분한다. 예전 narrative 경로는 보존한다.
+
+본문 탭의 문단별 반복 해설·원문 반복·상시 안내를 제거했다. 같은 주장에 연결된 조건은 하나의 카드로 모아 보여주며, 연결된 원문 문단들도 함께 하이라이트한다. 선택적 카드가 없는 문단은 자동 강조하지 않는다. 시작 화면의 답글 문구를 글 읽기 문구로 바꿨다. 댓글 수집은 이미 열린 동일 댓글 페이지를 재사용하며 자동 새 탭은 만들지 않는다. 댓글 원문 위치를 명시적으로 누른 경우만 새 탭을 허용한다. 열리지 않은 별도 댓글 페이지의 전체 댓글은 자동 수집하지 않으며 현재 화면 수집 범위를 표시한다.
+
+검증된 preview는 후속 오류에도 유지한다. 임시 해설 텍스트는 원문 연결 근거로 쓰지 않는다. 이 정정은 바로 아래의 모든 문단 해설 병행 설명보다 우선한다.
+
+## 2026-12-07 17:50 마감: Groq 전환·짧은 전체 요약·독립 분석
+
+사용자 요청으로 현재 로컬 계정 `neatore`를 Groq `openai/gpt-oss-120b`로 전환했다. 기본 분석의 전체 요약·문단 해설·구절 분류·문맥 연결·댓글 관점, 선택형 AI Research 생성 호출은 저장된 동일 제공자 스냅샷을 사용한다. ReplyGuard는 기존 Groq 경로를 유지하며 실행 환경에 저장 키를 전달했다. Gemini로 자동 폴백하지 않는다. 설정에서 Groq 모델 목록 조회/생성 검사/암호화 저장을 지원한다.
+
+전체 요약은 별도 `overview` 필드로 2–3문장·350자 이내 생성한다. 문단 해설을 모두 이어 붙여 전체 맥락으로 보여주지 않는다. 맨 위에서는 짧은 전체 요약, 아래에서는 현재 원문 문단에 연결된 해설/선택형 Context Guard가 표시된다. 독립 단계는 같은 원문을 받아 병행 실행하고 summary/context preview가 먼저 도착해도 본문 스트리밍을 차단하지 않는다. 기존 헤더·책갈피·테마는 유지한다.
+
+Groq 네이티브 chat completions/SSE·Bearer·tool call ID를 기존 내부 계약으로 변환한다. 구조화 출력과 스트리밍 동시 지원 제약 때문에 JSON object + 명시 스키마 지침을 사용하고 서버 검증을 유지한다. Groq 429의 Retry-After를 실제 값으로 적용한다. Gemini 전용 최소60초 대기를 Groq에 적용하지 않는다. HTTP413은 입력/출력 토큰 허용량 문제로 표시한다. 입력/출력 토큰은 실제 provider usage로 기록하며 reasoning을 중복 합산하지 않는다.
+
+속도 변경: Groq에서는 연구용 여러 차례의 조건 수집·연결·재검토 대신 원문 전체를 직접 읽는 독립 단일 문맥 검토를 해설과 함께 실행한다. 원문ID·정확 인용·source coverage·관계 차원 검증은 유지한다. 검토 누락/실패는 partial이며 모든 의미 관계를 찾았다는 보장이 아니다. 103개 전체 오답 자료를 매 요청에 넣으면 실호출413이 발생하여 원본 자료는 보존하되 단계별 판단 원칙+해당 단계의 완전한 오답 사례3개를 전송한다. 전송 직전 실제 지침 포함 여부를 검사/기록한다. 품질과 호출 크기의 절충이며 이전 연구와 동일한 다중 검토가 아니다.
+
+이미지 제한: 현재 선택한 Groq 모델은 텍스트 모델이다. 이미지 바이트를 지원하지 않으므로 이미지 캡션만 분석하고 이미지 자체는 미분석으로 표시한다. 이미지가 성공한 것처럼 만들거나 Gemini로 몰래 보내지 않는다. 긴 글·많은 댓글은 무료 플랜의 분당 토큰 제한으로 여전히 대기/실패할 수 있다. 전체 기사 처리 성공률이나 모든 글에서의 무누락을 검증한 상태가 아니다.
+
+검증: 백엔드1092개 중1073통과·19생략·실패0, 프론트 lint/API/build/check:extension 통과. 별도 build 경로는 `/private/tmp/scrollfact-research-build`. Groq 실제 원문3문단 단일 실호출에서 요약1.32초·검증된 문단 해설1.75초·문맥 검토 포함3.96초, 문맥 coverage completed/카드2개/인용 거절0. 소형 입력 한 건이며 평균 성능/정확도 자료로 일반화하지 않는다. 실제 React 로컬 화면에서 요약/현재 문단 분리 및 로딩 중 문단 이동 확인. 설치 Whale의 최종 시각 검사는 별도다. Groq AI Research 도구 변환은 회귀로 확인했지만 Groq+외부검색 전체 실호출은 이번 변경에서 확인하지 않았다.
+
+추가 실호출: 기존 암호화 프로필을 복사한 격리 서버에서 키 재입력 없이 Groq 복원을 확인했다. 원문3문단+댓글3개에서 요약1.62초, 전체37.8초. 세 댓글 모두 원문ID/정확 인용을 유지하고 찬성·조건부 찬성·비용 우려를 구분했다. 단, Groq429가 반복되어 Context Guard는 partial/검토0개였다. 성공한 본문·관점과 미완료 문맥 검토를 구분한다. 무료 TPM 제한 때문에 Groq 전환만으로 긴 대기/모든 단계 성공이 해결되지는 않는다. 현재 논리상 독립 단계는 병행하지만 공유 호출 동시성/제한 대기가 본문 도착도 늦출 수 있다. 소형 무댓글4초 결과만으로 속도 개선을 일반화하지 않는다.
+
+운영8080 서버PID89681, `tmp/runtime-groq/scrollfact.jar`. 이전 실행 중 Gemini 분석은 사용자의 명시적 승인을 받아 취소했다. 기존 완료 기록·계정은 유지, 이전 설정/키는 무시된 `tmp/runtime-groq/before.db`에 암호화 DB로 백업. 현재 활성 키는 Groq로 변경했으며 백업/키/DB는 커밋하지 않는다. 사용자는 확장 관리 새로고침→기사 새로고침→새 분석 실행. 이전 생성 결과는 새 모델 결과로 자동 변환하지 않는다.
+
+## 2026-12-07: 연속 읽기·댓글 수집·선택형 AI Research 및 브랜드 반영
+
+최신 슬로건은 **같은 글, 다른 생각. 스크롤로 서로의 이유를 읽다.** 확장 manifest 설명에 반영했다. 툴바/확장 관리 아이콘16·48·128은 사용자 원본 로고의 S 심벌을 원래 비율/색상으로 잘라 사용한다. 기존 세로·겹침 책갈피와 헤더는 유지한다.
+
+로딩 중 결과 화면을 교체하던 busy 분기를 제거했다. 같은 ReadingFlow 안에서 회색 shimmer 진행 문구·실제 draft·검증된 preview를 보여주고 원문 이동을 허용한다. 원문 페이지 맨 위는 전체 맥락, 아래는 현재 대목의 Context Guard와 접힌 원문을 표시한다. 스피너/GIF/단계별 가림 화면 없음. 검증된 중간 결과도 원문 탐색/밑줄에 연결하며 후속 업데이트가 탐색을 초기화하지 않는다. 5색 표시 정의를 분리했고 외부 검증 전의 해당 구절은 회색이다. `opinion`을 위험 판정으로 바꾸지 않는다. 범주 정의와 실제 외부 근거 판정은 구분한다.
+
+댓글3개 문제: 실제 네이버 원문에는 베스트3개만 있고 전체 댓글은 별도 페이지였다. 같은 출처의 실제 댓글 페이지 링크가 있으면 임시 비활성 탭에서 공개 댓글과 더보기/답글을 수집(최대20초·200개)하고 업로드 복사본에 독립 댓글로 담는다. 원본 페이지는 수정하지 않는다. 댓글 원문 이동은 해당 댓글 페이지를 열어 정확 문구를 재대조한다. 삭제·미수집 범위와 실제 분석 수는 구분한다. 모의 브라우저3→9 수집, 실제 서버 파서42개 분리/경로 일치 회귀는 통과했으나 설치 Whale에서 해당 기사의 현재 전체 댓글 수집 완료를 검증한 것은 아니다. 지원하지 않는 위젯/읽기 제한은 여전히 부분 수집일 수 있다.
+
+사용자 검색 인수인계 ZIP을 `backend/search/gemini-web-handoff`에 원본 그대로 보관하고 전 파일SHA256을 확인했다. 새 `research.mjs`/`worker.mjs`가 검색+사전 원문읽기, compact output, 진전 가드 및 최종 원문 가드의 check를 실제 적용한다. 생성 호출은 Java 기존 GeminiCaller(계정·키·503재시도/한도 유지)로만 보내며 Node에 키를 보내지 않는다. 원래 Gemini model parts/thought signatures를 유지하고 MCP 스키마를 native Schema로 변환한다.
+
+**원문 분석 → 회색 ‘확인되지 않음’ → 사용자가 AI Research 선택 → 외부 검색/인용 검증**. `POST /v1/analyses/{id}/research`는 정확히 연결된 needs_verification 구절만 허용하고 SSE progress/result/failure를 반환한다. 검색 요약·읽지 않은 URL·원문에 없는 인용으로 사실 판정을 표시하지 않는다. 외부 관점은 별도 출처와 이유로 보여주며 페이지 댓글 게이지에 합치지 않는다. 2차 보도/의견/당사자 주장만으로 외부 사실을 확정하지 않고 uncertain으로 낮춘다. 출처 유형 및 주장-근거 의미의 타당성에는 모델 판단 한계가 남는다. 180초·동시2·기존생성예산, 취소/프로세스 정리, 실패번호와 단계별 토큰 로그 추가. 현재 결과는 패널 세션에만 보관. [실행 환경/API/한계](../../backend/search/README.md). Node22+Chrome/Edge가 있는 로컬 서버 대상이며 기존 Docker 이미지는 아직 검색 실행환경을 포함하지 않는다.
+
+검증: 전달 모듈65개, 새 연결부9개, 프론트API52개·댓글/확장7개·feed6개, lint/build/check:extension 통과. 백엔드 전체1085개 중1066통과/19생략/실패0, 후속 변경 관련 호출기/리서치 및 댓글42개 회귀도 통과. 기존 build 폴더에 이름이 `… 2.class`인 중복 산출물이 있어 전체 검사는 별도 `/private/tmp/scrollfact-research-build`에서 수행했다. 운영 source 삭제/수정으로 우회하지 않았다.
+
+실제 검색: 첫DNS시간초과 후 1회 재시도, 검색6개/원문발췌2개(블로그22자 껍데기 포함, 질적 근거로 보지 않음). 실제 Gemini+검색통합: 최초스키마400 1회 → 수정후 생성3회HTTP200, 약9.63초, 입력13549/출력286토큰. 선택구절의 다른기사 인용은 반환됐지만 최초 모델의 supported를 사실 확정으로 채택하지 않았다. 이후 1차근거 없는 판정은 uncertain으로 낮추는 회귀 추가(추가유료/생성호출 없음). 단일사례는 정확도/성공률/평균시간을 증명하지 않는다. 원문분석 전체를 다시 생성하지 않고 저장응답과 격리DB로 확인했다.
+
+현재8080 서버PID84523, `tmp/runtime-research/scrollfact.jar`. 기존프로필/암호화키/모델 유지 검증. 검증로그·DB복사본·배포백업은 무시된 tmp에 있으며 커밋 금지. UI 확인은 실제 React 컴포넌트와 모의 진행/수집 신호를 사용하는 로컬 브라우저 검사다. 설치본 최신 반영은 **확장 관리 새로고침 → 기사 새로고침**. 추가배포/커밋/푸시는 하지 않았다.
+
+## 2026-12-07: 세로·겹침 책갈피 디자인 복구
+
+사용자 최종 정정: 기존 세로·겹침 책갈피 규격을 그대로 유지한다. 가로형 전체 로고 버튼과 무지개 배경 채움은 철회했다. 분석 전 위 책갈피에는 제공된 로고의 S 심벌만 SVG viewport로 표시하고, 중립색 배경에 1.5px 무지개 테두리만 둔다. 원본 로고 파일은 변경하지 않는다. 닫힘 폭42px·높이89px·모서리8px, 열림 폭34px 및 기존 분석 탭16px/설정10px 겹침을 유지한다. 설정은 항상 남고 실제 응답 시작 시에만 위 책갈피가 문맥 분석·의견 분석으로 분리된다.
+
+lint/build/check:extension 통과. 실제 content controller의 로컬 브라우저 검사에서 S 심벌·얇은 테두리·기존 세로 크기와 겹침, 응답 신호 후 두 분석 탭 분리, 설정 접근, 초기화 후 접힘 상태를 확인했다. AI 응답은 검사 신호로 재현했으며 실호출은 하지 않았다. 설치 Whale의 최종 렌더링 검증과 구분한다. 임시 검사 서버와 파일은 제거했다. 최신 dist 사용에는 확장 관리 새로고침 후 기사 새로고침이 필요하다.
+
+## 2026-12-07: 설정 책갈피 상시 유지 — 직전 해석 정정
+
+사용자는 설정 책갈피 제거를 요청하지 않았다. **분석 전: 무지개 로고 + 설정(2개), 실제 AI 응답 시작 후: 문맥 분석 + 의견 분석 + 설정(3개)**이 정확한 요구다. 직전 항목의 ‘세 번째 설정 책갈피는 없다’는 구현 오류로 철회한다. 설정 탭을 원본 마크업으로 복구하고, 숨김/inert/분리 애니메이션은 위 두 분석 탭에만 적용한다. 설정은 초기 상태·대기·응답 후·패널 접힘·오류 복귀에 모두 유지한다. 설정 화면에서 무지개 버튼을 누르면 메인으로 이동한다.
+
+lint/build/check:extension 통과. 실제 content controller를 사용하는 로컬 브라우저 검사에서 초기 로고+설정 표시, 분석 전 설정 열기, 로고로 메인 복귀, 모의 첫 응답 후 세 책갈피, 응답 후 설정 열기, 초기화해도 설정 유지까지 확인했다. AI 실호출 없음. 임시 검사 서버·파일은 제거했다. 설치 Whale에서 갱신 전 기사의 버튼 부재는 관찰했으나 실제 원인 확정/설치본 최종 시각 검증은 하지 않았다.
+
+## 2026-12-07: 단일 로고 시작 버튼 → 응답 시 두 책갈피
+
+기본 세 책갈피를 제거하고 은은한 무지개 그라데이션에 제공된 원본 로고를 넣은 시작 버튼 하나를 표시한다. 클릭하면 기존 iframe 패널의 중앙 시작 화면이 열린다. 서버 요청/대기만으로 펼치지 않고 실제 draft/contextDraft 텍스트 또는 검증된 preview가 도착하면 320ms 전환으로 ‘문맥 분석’/‘의견 분석’ 두 책갈피가 펼쳐진다. 완료 결과만 도착하는 경우도 처리한다. 응답 이후 재시도/탭 변경/패널 접힘에서는 상태를 유지하고 취소·오류·새 원문·새 분석에서는 로고로 복귀한다. 숨긴 컨트롤은 inert로 키보드 접근도 막고 모션 감소 설정을 따른다. 설정은 문맥/의견 화면 상단 버튼 및 설정 홈의 뒤로 가기로 접근한다. 우측 X와 기존 세 번째 설정 책갈피는 없다. 사용자 최신 표현에 맞춰 ‘관점 분석’을 ‘의견 분석’으로 변경했다.
+
+API/업로드 회귀48개(새 상태 전환3개 포함), 확장 실행4개·탭 전환4개·본문 동기화3개, lint/build/check:extension 통과. 임시 로컬 검사 페이지에서 실제 content controller에 응답 상태를 재현해 단일 로고, 대기 유지, 두 책갈피 분리, 탭 전환, 접힘 유지, 초기화 복귀를 브라우저로 확인했다. 실제 reader 시작 화면/설정 접근·복귀도 확인했다. 추가 AI 실호출이나 설치 Whale 갱신은 수행하지 않았다. 임시 검사 서버/파일은 종료·제거했다. 최신 dist 반영은 확장 관리 새로고침 → 기사 새로고침이 필요하다.
+
+## 2026-12-07: 탭 제목 위치 통일·명칭 변경
+
+실제 reader의 문맥/관점/설정 홈을 공통 `ReaderHeader`로 통일했다. 문맥 탭에만 적용되던 brand의 -16px 이동과 각 탭의 다른 padding/grid 배치를 제거하고 높이48px·같은 로고 크기·제목 기준선을 사용한다. 화면 제목·책갈피 접근성 이름/툴팁·안내 문구를 ‘문맥 분석’/‘관점 분석’으로 변경했다. 설정 하위 화면은 기존 뒤로 가기 구조를 유지한다.
+
+lint/build/check:extension 통과. 로컬 reader를 실제 in-app 브라우저에서 열어 세 탭을 전환하고 제목 좌표가 모두 x144/y14.5/높이18px로 일치함을 확인했다. 설정의 기존 다크 테마도 스크린샷으로 확인했다. 설치 Whale 확장 갱신은 이번 검사에 포함하지 않았으므로 최신 dist 사용 시 확장 관리 새로고침 후 기사도 새로고침해야 한다.
+
+## 2026-12-07: 프론트 개발자의 기존 다크모드 연결 복구
+
+사용자 지적대로 기존 `preview.css`의 `html.dark-mode`가 원본 다크 테마다. 해당 블록을 변경 없이 `frontend/src/theme/dark.css`로 추출하고 preview와 실제 reader가 함께 사용한다. reader의 별도 `.night` 일괄 덮어쓰기와 책갈피 brightness 필터는 제거했다. 책갈피 shadow에도 같은 테마를 적용한다. React 전용 설정/Context Guard 클래스만 원본 팔레트에 맞춰 `reader/theme.css`에서 연결한다. 시스템 테마 동기화·다크 로고·우측 X 제거는 유지한다. 이후 색상을 바꿀 때 원본을 무시하고 별도 다크 테마를 만들지 않는다.
+
+원본 CSS 블록과 추출 파일의 내용 동일성 확인, lint/build/check:extension 통과. Whale 확장 새로고침과 기사 재로드 후 접근성 트리에서 설정 패널은 확인했으나, 이후 기사와 로컬 reader의 화면 캡처가 빈 브라우저 영역으로 나와 이번 최종 색상 렌더링 검증은 완료하지 못했다. 빌드 통과와 실제 시각 검증을 구분한다. 서버·AI·계정·키 변경 없음.
+
+## 2026-12-07: 시스템 테마 동기화·우측 X 제거
+
+기존 iframe 패널 복구와 함께 시스템 테마 동기화를 기본으로 활성화했다. 기존 저장 설정에 syncTheme가 없으면 활성 상태로 시작하며 prefers-color-scheme 변경을 즉시 반영한다. 설정에서 동기화를 끄면 수동 다크 모드를 선택할 수 있다. 다른 기사 탭에도 테마 설정을 storage 이벤트로 반영한다. 실제 적용 색을 책갈피로 전달하고 제공된 다크 로고를 사용한다. 관점·설정·소개 화면의 오른쪽 X를 제거했고 소개만 왼쪽 뒤로 가기를 둔다. 책갈피 토글·Escape·설정 하위 페이지 뒤로 가기는 유지한다.
+
+lint/build/check:extension 및 실행4개·본문 동기화3개·탭 전환4개 통과. Whale 설치 확장을 갱신하고 새 뉴스핌 기사에서 기존 iframe 패널 복구, 시스템 테마 동기화 on, 다크 설정 화면과 로고, 우측 X 없는 설정·관점 및 분석 복귀를 직접 확인했다. OS 테마 변경 자체와 여러 탭 사이 storage 이벤트는 이번 UI 검사에서 조작하지 않았다. 기존 계정·키는 유지한다.
+
+## 2026-12-07: 브라우저 기본 사이드패널 실험 철회
+
+사용자 요청으로 책갈피는 페이지에 남기고 내용만 native sidePanel로 여는 방식을 시험했으나, Whale의 스크롤바·테마·열림 동작 및 추가 사이드바가 원하는 UX와 맞지 않아 즉시 철회했다. 이번 nativePanel/nativeBookmarks/port 연결/sidePanel 권한 변경만 제거했다. 기존 페이지 내부 iframe 패널, 책갈피, 100ms 탭 페이드 및 본문 너비 동기화는 유지한다. 사용자에게 이 방식을 다시 임의 적용하지 않는다.
+
+## 2026-12-07: 기사 본문 공간과 패널 슬라이드 동기화
+
+열림/접힘 직후 본문에 최종 패널 너비를 먼저 적용해 기사가 순간 이동하던 처리를 수정했다. `panelLayout.ts`가 실제 패널 transform 위치를 읽고 requestAnimationFrame마다 보이는 너비만큼 본문 공간을 반영한다. 300ms 패널 전환을 그대로 따르며 중간 반전은 기존 루프를 취소하고 현재 위치부터 이어간다. 모션 감소 시 즉시 반영하고 패널 제거 시 루프도 취소한다. 원문 하이라이트 위치도 함께 다시 계산한다. 탭 내부 페이드·AI·서버 변경 없음.
+
+열기/닫기 중간 너비, 도중 반전, 모션 감소·취소 회귀 3개 및 lint/build/check:extension 통과. Whale 설치 확장을 갱신하고 새 뉴스핌 기사 탭에서 기본 책갈피, 패널 열기/접기, 본문 공간 복원까지 확인했다. 실제 브라우저의 프레임별 성능은 계측하지 않았으며 모든 사이트의 레이아웃 성능을 보장하는 것은 아니다.
+
+## 2026-12-07: 탭 전환의 미세한 깊이 변화
+
+사용자가 화면이 살짝 들어갔다 나오는 느낌도 요청했다. 공통100ms ease-in-out 페이드를 유지하면서 이전 화면은100%→99%로 줄며 사라지고 다음 화면은99%→100%로 복원되도록 변경했다. 중앙 기준이며 오버슈트나 방향 이동은 없다. `--reader-tab-scale:.99`로 강도를 관리하고 기존 모션 감소 처리를 유지한다. CSS 조정이며 API·분석·탭 선택 로직은 변경하지 않는다.
+
+## 2026-12-07: 사용자 설명에 따른 페이드 속도 조정
+
+사용자가 원하는 전환은 페이드가 맞으며 훨씬 빠른 ease-in-out이라고 정정했다. 세 탭 공통 전환을 기존180ms cubic-bezier(.4,0,.2,1)에서 **100ms ease-in-out**으로 조정했다. `design.css`의 --reader-tab-duration/--reader-tab-easing 변수로 동일하게 관리한다. 외부 패널 슬라이드·탭 배치·분석 로직은 유지한다. Apple 고유 애니메이션의 정확한 복제라고 주장하지 않는다.
+
+## 2026-12-07: 세 탭 전환 효과 통일
+
+분석↔모든 관점↔설정은 `tabTransition.ts`의 단일 View Transition 경로와 180ms opacity 교차 페이드를 사용한다. 개별 sheet translateX 등장 효과를 제거했고 분석 복귀/닫기/Escape도 같은 경로다. React DOM 변경과 dialog 개폐를 캡처 전에 반영한다. 책갈피 패널의 최초 펼침은 기존 외부 슬라이드만 적용하여 효과를 중첩하지 않는다. 빠른 선택 시 revision으로 오래된 콜백을 무시하고 모션 감소/미지원 브라우저는 즉시 전환한다. 분석 컴포넌트 재마운트나 API 재호출은 추가하지 않았다.
+
+Apple HIG Motion의 절제·일관성 원칙을 참고한 웹 구현이며 Apple 고유 효과/정확한 시스템 타이밍 복제라는 뜻은 아니다: https://developer.apple.com/design/human-interface-guidelines/motion . API 동작은 MDN startViewTransition 참고.
+
+새 회귀4개(6방향/빠른 선택/모션 감소·미지원·최초 펼침/동일 탭·취소), 기존 실행4개, lint/build/check:extension 통과. Whale 설치 확장 재로드 후 뉴스핌에서 분석→관점→설정→분석 화면과 선택 탭 일치를 직접 확인했다. 프레임별 렌더링 시간은 측정하지 않았다. 서버·AI 호출 변경 없음.
+
+## 2026-12-07: 책갈피 기본 표시·패널 슬라이드
+
+사용자 요청에 따라 실제 기본 확장의 content controller에 `startCollapsed`를 전달한다. HTTP/HTTPS 페이지 로드 시 분석서/모든 관점/설정 책갈피만 먼저 표시하며 분석을 자동 실행하지 않는다. 패널은 300ms transform 전환으로 열고 접으며 iframe 너비와 상태를 유지한다. 확장 아이콘도 이제 패널을 제거하지 않고 펼침/접힘을 토글한다. 접힌 iframe은 inert 처리하고 모션 감소 설정을 존중한다. 이전 시뮬레이터는 startCollapsed를 명시하지 않으면 기존 수동 시작을 유지한다.
+
+lint/build/check:extension 및 기존 실행 회귀4개 통과. 설치된 Whale 확장을 갱신하고 새 뉴스핌 기사 탭에서 아이콘 클릭 전 책갈피 표시를 스크린샷으로 확인했다. 책갈피 선택 후 패널/분석 버튼 표시, 다시 선택 후 본문 패널이 접히고 책갈피가 유지됨을 실제 UI에서 확인했다. 애니메이션 프레임별 성능 측정은 하지 않았다. 서버/AI/계정 변경 없음.
+
+## 2026-12-07: 확장 아이콘 무반응 복구
+
+실제 Whale의 설치 확장(`frontend/dist`)이 재빌드 전 content script 파일명을 유지하여 `assets/src-content-index.ts-BmCBNmFC.js`에서 ERR_FILE_NOT_FOUND / Failed to fetch dynamically imported module이 발생했다. 기사 새로고침만으로는 복구되지 않았다. 최신 빌드 후 확장 관리에서 ScrollFact 새로고침 → 기사 새로고침 → 아이콘 클릭으로 실제 분석 패널과 ‘이 페이지 분석하기’ 버튼 표시를 확인했다. 서버 오류가 아니며 기존 계정·키·서버는 변경하지 않았다.
+
+background의 실행 실패 무시를 제거하고 top frame에 요청하여 패널 생성 응답을 기다리게 했다. 콘텐츠 컨트롤러는 비동기 생성 성공/실패를 응답한다. 실패 시 실제 오류 로그와 아이콘 `!`/복구 안내 툴팁을 표시하고 성공 시 해제한다. 페이지 자동 새로고침은 작성 중 내용 손실을 피하기 위해 하지 않는다. 추가 권한 없음. `test:extension-launch` 4개, lint/build/check:extension(90파일) 통과. AI 호출·분석 품질 재검사는 수행하지 않았다.
+
+**설치 중인 dist를 재빌드하면 확장 관리의 새로고침과 열려 있는 기사 새로고침까지 수행해야 한다.** 이번 수정은 이 갱신 절차를 자동화한 것이 아니라 실제 실행 복구 및 오류 진단 보완이다. 후속 배포 때 빌드 성공만으로 설치 확장 갱신을 완료했다고 보고하지 않는다.
+
+## B870: 사용자 마감에 따른 최종 반영·반복 연구 종료
+
+[최종 상태와 한계](../development/context-guard-service-status.md), [실제 평가](../research/context-guard-b870-2026-12-07/result-audit.json). 사용자가 **코드 결함은 보완하되 AI가 지침을 따르지 않는 문제는 한계로 남기고 누적17시간30분 전에 마무리**하도록 요청했다. 이에 추가 자동 연구를 종료한다. 모든 글의 누락·오연결 해결이나 상용 품질 달성을 선언한 것이 아니다. 사용자가 새로 요청하기 전 동일 실험을 자동 재개하지 않는다.
+
+조건 수집에서 단순 수량/목적/일반 권고와 실제 조건을 구분하는 지침을103개 오답 예시 뒤에 추가했다. 첫 후보는109→65개로 줄였지만 중요6구간을 놓쳐 폐기했다. 최종 후보는80개이며 동결 중요 source37곳의 후보를 모두 수집했다. 중간 안내의38곳은 집계 오류로37곳으로 정정. 단순 숫자를 제한으로 본 오분류1곳·비배타적 권한을 필요조건처럼 설명하는 오류는 남았다. 수집 설명은 최종 연결 검토에 원문 사실로 전달하지 않는다. 미래 계획의 불확실성과 모델의 검토 불확실성을 구분하도록 명시했다.
+
+처음 보는 Wikipedia Assume good faith 글:83본문+제목,18조건 수집,84구간 검토 기록,공개카드0/조건14미해결/partial. AI가 문단 자체의 완결성을 이유로 다른 주장의 실제 예외 관계를 부정했고, 정의의 범위 누락과 비교 인용의 생략부호 오류가 남았다. 의미 품질 실패를 완료로 변경하지 않았다. 정적 대조의7개 불일치는 모두 선택 노드 안 display:none 중복 shortcut 텍스트였고 실제 다른 문단 연결은 아니었다. 합성선택자5개/동적DOM/이미지 픽셀/브라우저 UI 미검증. Mozilla는 로딩 오류 HTML만 받아 AI에 보내지 않았다.
+
+이번 총15HTTP(첫 후보4+최종 후보4+새 글7),보고 입력593,541/출력·추론50,573토큰. 새 글 연구115.696초는 기본 서비스 시간과 다름. 운영 기본4회/90초로 긴 글이 중단되는 것은 AI 의미 오류와 구분할 **프로그램 운영 한계**이며 그대로 유지했다. 외부 사실검증은 미구현이다.
+
+응답 형식 오류까지 원문 연결 불일치로 단정하던 진단 문구를 일반 검증 실패로 바로잡고 세부 location/reason은 보존했다. 전체 첫 검사에서 Set.of 순서를 고정 가정한 테스트2개가 실패하여 sourceId로 검사하게 수정했다. 최종 전체1,083중1,064통과19skip·실패0·bootJar 성공. 새 모델 호출 없음.
+
+운영8080 **B870 PID40891**, tmp/runtime-b870/scrollfact.jar, SHA0be5c11ed4effa8e77142e52a8bd7ca7aa957b0109d7abb0313be9f2c4282f39. B869에서 ContextGuardConditionInventory/ContextInventoryIsolation 두 클래스만 교체.103예시·계정·키·설정 보존 확인. rollback tmp/runtime-b869/scrollfact.jar. 프론트 변경·커밋·푸시 없음. 새 UI 미검증. 연구 프로세스 종료 확인, 서버와 기존 프론트 개발 서버만 유지한다.
+
+## B869: 검토 대기와 거절 구분·후속 안내 갱신 버그 수정
+
+[검증 기록](../research/context-guard-b869-2026-12-07/result-audit.json). 다른 구간의 검토를 기다리는 카드를 rejected에 포함하고, 이후 rejected가 감소하면 프리뷰 갱신을 막던 오류를 수정했다. 이제 대기는 미검토 범위로 남고 상대 구간 검토 완료 시 유효 카드가 전달된다. 원문 인용 검사·상대 구간 검사·이전 카드/검토 범위 롤백 방지는 유지한다. 교차 batch 대기→표시 및 실제 거절 감소 회귀 검사 추가. 전체 backend1,082중1,063통과19skip·실패0·bootJar 성공. 브라우저 확인은 하지 않았다.
+
+B868의 알려진 Discourse 원문 전체와103오답 예시를 유지하고5개 출력 구간만 선택해 비교했다. 주석 경로 전/후 각1회 모두71→74 관계를 제안했으므로 경로 추가의 의미 품질 개선은 입증되지 않았다. 조건 비율의 설명 누락과103의 범위 누락이 남았다. 상대 구간이 출력 검토 대상 밖이므로 raw 제안은 공개 카드 성공으로 세지 않는다. 별도 crossSourceReview 후보는 자기 참조/원문에 없는 생략부호 등4개 비교가 보류되고 유효 관계도 줄어 승격하지 않았다. Hydrogen 비교는60초 타임아웃 후429로 답변을 받지 못했다. 총5HTTP 시도, 보고152,151토큰; 타임아웃/429 사용량 미보고. 새 자료 성공/품질 완료 아님.
+
+운영8080 **B869 PID39563**, tmp/runtime-b869/scrollfact.jar, SHAc3dfa302f55df7e8e4cfd84293beca7263373c54f301149d885b7c79a1b7c34d. ContextGuard/AnalysisService 클래스만 B868에서 교체. 계정·키·설정·103예시 보존, 상태 응답 재확인. rollback tmp/runtime-b868/scrollfact.jar. UI 변경/추가 AI 호출/커밋·푸시 없음. 목표active, 의미 누락과 긴 문서의 과잉 후보/검토 지연은 미해결이다.
+
+## B868: 강제 보충 문구 제거·별표 주석 연결 복구, 새 글 의미 검토는 미완료
+
+[실제 평가·남은 오류](../research/context-guard-b868-2026-12-07/result-audit.json). source-review는 `boundary`를 빈 문자열로 요청하고 필요한 조건/예외를 explanation에 쓰게 했다. API 필드는 유지하며 구버전 비어 있지 않은 문구는 보존한다. 서버·프론트는 정확한 빈 문자열을 허용하고 null/누락/공백만/잘못된 타입/350자 초과는 거절한다. 프론트는 빈 보충 영역만 숨기며 제목·외부 배치는 유지한다. graph-anchor의 기존 필수 문구 계약은 별도로 유지했다. 전체 첫 검사에서 graph의 빈 문구 음성 대조가 깨진 것을 고친 뒤 재검사했다.
+
+처음 보는 Discourse Trust Levels 글을 기준 동결 후 전체 추출/검토했다. 본문123+제목, 정적 선택자 텍스트 불일치0/main p 누락0. newsletter 혼입·그림 픽셀/동적 내용 미검증. 수집109후보/미검토0이지만 일반 홍보/안내문까지 수집된 과잉 후보가 있다. 현재 후보8개 분할은14검토 요청을 요구하여 비용·지연을 키운다. 이것을 완료나 좋은 후보 수로 해석하지 않는다.
+
+실제 수집5HTTP(2004·5031),77.289초/164,857보고토큰. 검토5HTTP(2003·5032),130.450초/183,412보고토큰. 합계10HTTP·348,269보고토큰, 실패 사용량 미보고. 4번째 검토가 기존503재시도 뒤 중단됐고 이전1카드/검토57·미검토67을 보존했다. 사용자 전체 분석 시간 측정이 아니다. 카드의 TL0 쪽지 제한→관리자 변경 가능 연결은 타당하고 근거 없는 별도 무영향 보장은 없었지만, 한 카드로 품질 개선을 주장하지 않는다. section71 좋아요 수 조건을 self_contained로 잘못 처리하여74의 사람/날짜/PM제외 주석 누락, 뒤의103→81 신고 범위는 호출되지 않았다. 일부 needs_link도 단순 부연을 관계로 오판했다. 품질 통과 아님.
+
+실패에서 파서의 실제 누락을 확인했다. 기존 listNotes는 `문장.*`/`* 주석`의 마침표·공백을 인식하지 못했다. 문장 끝 문장부호·숫자 뒤 표식 및 공백 있는 주석 선언을 지원하고 코드 표식은 제외했다. 동일 HTML 재생에서 본문123개 내용/ID/순서 그대로, references=[]→71→74 한 경로만 추가. 중복 주석·다른 heading/list·숨김·강조·code glob은 추정 연결하지 않는다. 이는 저자의 읽기 경로이지 의미/사실 판정이 아니다. 수정 후 AI 재호출은 아직 없으며 원래 실패 성적을 소급 변경하지 않는다.
+
+전체backend1,078중1,060통과18skip·실패0·bootJar, frontend API45·lint/build/check:extension 통과. 전체 첫 실패 원인 수정 후 재검사 완료. 브라우저 시각 검사 없음. 실행8080 **B868 PID39052**, `tmp/runtime-b868/scrollfact.jar`, SHAe83bd7bbd2123a44aa1a948139312af3da16ed97a9dc6518cd85409bb321fcf9. 계정·키·설정 보존 확인. 변경은 ContextGuard/Reviewer/AnchorReview/SourceReferenceContext와 오답예시2리소스뿐이며 이제 운영/연구 모두103예시다. rollback tmp/runtime-b867/scrollfact.jar. 기본source_review,graph/conversation off,기본4호출/90초 유지. frontend dist 갱신, 설치 확장 새로고침 필요. 재시작 외부AI0,커밋·푸시 없음.
+
+목표active. 다음은 새 글을 성공으로 세지 말고 과잉 조건 수집·중복 검토량 및 주석 읽기 활용을 검증한다. 동일 수집 전량을 다시 호출하지 않는다. 바뀐 context는 기존 checkpoint fingerprint와 다르므로 원문 같다는 이유로 검증을 우회해서 재사용하지 않는다.
+
+
+## B867: 전체 문맥을 유지한 분할 검토·누적 안내 전달
+
+[실호출·품질 감사](../research/context-guard-b867-2026-12-07/result-audit.json). B866의 71source·34조건 한 응답 MAX_TOKENS 실패를 근거로 ContextReviewBatches를 추가했다. 문단24/조건8의 출력 작업만 분할하고 매번 전체 원문·구조·모든 조건·오답예시를 유지한다. 출력 범위 ID enum과 서버 검사를 함께 적용하며, 누락 행은 미검토로 남는다. 후보만 있는 후반 batch는 inspections=[]다. 보완도24source 단위이며 앞의 검증 결과는 뒤의 잘림·계약·예산 실패로 지우지 않는다. 누적25개 이상의 카드를 기존24개 상한 때문에 전부 버리는 문제도 내부 조립 검증·프리뷰·API 클라이언트에서 수정했다. 단일 제공자 응답 제한과 인용/범위 검증은 유지한다.
+
+같은 MDN 개발 회귀에 수집 checkpoint 재사용, 실제6HTTP 모두200/STOP, 총123.209초, 입력273,377+출력/추론52,233=325,610보고토큰. 최초5검토 출력 모두 정상 종료,2→3→5→8→8카드 보존. 마지막 보완은 대상 밖 기존 카드를 오타/변형해 반복하여 repair_unrelated 거절; 기존8카드는 유지. 이전0카드/MAX_TOKENS에서 결과 반환 구조는 개선했으나 시간·비용은 증가했다. 첫 batch 제공자28.128초는 전체 기사 분석/사용자 화면 시간과 다르다.
+
+품질 통과 아님: 사전 기준 중 권한 요청17→7/8(제스처/HTTPS·iframe), 이벤트42→52 관계는 회복했으나 모바일 조건은36의 코드에만 연결되어 예정된33의 일반 설명 누락이 남았다. 안내6/7의 ‘다른 기능에는 영향 없음’은 근거 없는 부가 단정이며,4/8은 불필요한 연결이다. 일부 카드가 조건·현재 차단 여부를 설명하면서 그 앞뒤 근거까지 인용하지 않았다. source 검사기록69/71,조건 미해결27/34,공개partial. 새 플랫폼 성공으로 세지 않는다.
+
+실호출 뒤 누적 report를 기존 contextReady/SSE 프리뷰에 연결했다. 제어 HTTP/SSE 검사에서1/2/3번째 호출 직후 각각 전달되는 것을 확인했고 마지막 응답을 기다리지 않는다. 취소는 부분 성공으로 삼키지 않는다. 전체backend1,074중1,055통과19skip·실패0·bootJar성공, frontend API44·lint/build/check:extension90파일 통과. 화면 배치 변경/브라우저 시각 검증 없음. 실제 모델 재호출 없이 전달 동작을 검사했다.
+
+로컬8080 **B867 PID37252**, tmp/runtime-b867/scrollfact.jar, SHAeabd7b1e72f9756c93c35085f80cd41a46c0c59c795bfbf36b7c1dbfcc226535. B866에서 ContextGuard/Reviewer/ReviewBatches/AnalysisService 클래스만 변경, 기존101예시·계정·키·설정·UI·기본source_review 유지. 연구 실호출은 소스의103예시이며 운영101과 구분한다. rollback tmp/runtime-b866/scrollfact.jar. 프론트dist 갱신, 설치 확장은 새로고침 필요. 재시작 외부AI0, 커밋·푸시 없음.
+
+운영 MAX_CALLS4/90초 기본 한도는 올리지 않았으므로 긴 문서는 여전히 중간 종료될 수 있다. 이번 실험의 checkpoint·8HTTP/210초와 실제 전체 서비스 시간을 혼동하지 않는다. 다음은 불필요한 개입/근거 없는 부가 단정 제어, 비용·시간 및 검토 재개 설계, 다른 새 플랫폼의 누락·오연결 평가다. 목표active이며 출력 분할 성공을 의미 품질 완료로 간주하지 않는다.
+
+
+## B866: 원문 재작성 제거·같은 문장 조건 중복 폐기 수정
+
+[검증 기록](../research/context-guard-b866-2026-12-07/result-audit.json). 조건 수집은 원문을 AI에게 재작성시키지 않고 source별 quoteParts 시작/끝 주소를 선택하게 변경했다. 서버가 원문을 정확히 복원한다. 잘못된 주소·다른 source 지정·추가 quote 필드는 보류하며 다른 원문으로 자동 이동하지 않는다. 선택된 source 전문/주소를 요청 끝에 함께 제시하고 전체 원문도 유지한다.
+
+MDN 개발 회귀의 실제1HTTP200(3.639초·입력35,328/출력473토큰)에서 기존 두 재작성 오류는 사라졌으나, HTTPS/교차출처 iframe의 두 조건이 동일 구간을 선택해 중복으로 폐기됐다. 동일 source·유효한 동일 주소는 인용 하나에 두 설명과 원래 분류를 보존하도록 수정했다. 최초 분류는 수집 메타데이터이며 사실 판정이 아니다. 실제 응답의 오프라인 재생에서34후보·수집 미검토0을 확인했다. 최종 안내의 관계 정확성/누락 해결을 뜻하지 않는다. 코드의 기계적 주소 경계가 어색한 위치에서 끝날 수 있다는 한계도 남는다.
+
+전체 backend1,068중1,049통과19skip·실패0·bootJar성공. 로컬8080 **B866 PID35608**, tmp/runtime-b866/scrollfact.jar, SHA3333f67fc0e34201c1c424ab993d48aa6235863696230284cde99d2408c4e5a5. B865에서 Transport/Collector 두 클래스만 변경. 기존101예시·계정·API키·설정·UI 유지 확인, 재시작 외부AI0. rollback tmp/runtime-b865/scrollfact.jar. 최종 안내 실호출2회(503→200),39.692초,입력43,017/출력·추론15,983토큰. MAX_TOKENS에서 잘려 공개partial·안내0이었다. 수집 복구의 최종 품질 개선은 입증하지 못했다. 잘린 응답을 성공으로 처리하지 않았으며 같은 요청 반복 호출은 중단했다. 상세 기록 tmp/context-guard-b866/final-review. 긴 문서 검토 응답 잘림과 범용 의미 검증은 아직 해결하지 못했다. 목표active, 커밋·푸시 없음.
+
+
+## B864–B865: 새 문서 안내 복구·남은 인용/출력 한도 문제 확인
+
+[실제 평가와 실패 기록](../research/context-guard-b865-2026-12-07/result-audit.json). B864 후보는 전체 원문을 유지하면서 선택된 inspectionSources를 다시 제시한다. shutil 미검토9→6, 이어 운영 source-review 재개에서 수집170후보/미검토0. 하지만 선언문 설명에 다른 문단의 내용을 빌린 의미 오류가 남았고, 239source·170후보 전체 검토 응답은503재시도 후200/MAX_TOKENS로 안내0이었다. 수집 형식 성공은 의미 성공이 아니다. focused prompt는 승격하지 않았다.
+
+수집 checkpoint를 원문/지침 fingerprint로 검증한 후 ContextGuardReviewer에서 재사용하는 overload를 추가했다. 완료 수집은 재호출하지 않고 후보 원문을 반드시 의미 검토로 넘긴다. 원문 변경/비수집/graph 모드 checkpoint는 거절한다. 제공자 raw 응답을 STOP 검사 전에 진단 observer에 남기며, repair_* 내부 형식 오류의 세부 위치도 기록한다. 키나 임의 예외 메시지는 기록하지 않는다.
+
+처음 보는 MDN Using the Notifications API를 사전 기준 고정 후 운영 파서로 추출:70구간+제목,12,243자. 정적CSS66개 텍스트 일치/main p 누락0, 합성 위치4개·그림 픽셀·동적 DOM은 미검증. 코드언어/피드백 양식/기여 footer 혼입은 남았다. 첫 실호출5HTTP200·223,426보고토큰·86.712초(연구 대기 포함). 최초 안내3개, 필수3관계 중2완전·권한 요청 조건 누락1. 모바일 생성자 예외와 알림 이벤트 종류 구분은 연결됐다. 수집은 i.e.→e.g. 재작성과 코드 주석 줄 합치기로2구간 오인용 거절.
+
+보완은64개 검사+새 안내1개를 반환했으나, 기존 안내0의 인용에 앞 문장만 붙인 대상 밖 반복 때문에 repair_unrelated로 전체 폐기됐다. 서버 수정 후 같은 complete 응답을 오프라인 재생해 기존3카드 변경 없이 새1카드 복구(총4), source 검토기록7→71. 공개 보고서는 여전히partial: 수집/후보관계 미검토19source·미연결19후보 남음. source-only coverage 완료를 서비스 완료로 세지 않는다. 권한 요청의 사용자 제스처만 복구했으며 HTTPS/교차출처 iframe 제한은 아직 누락: 필수 완전2/3 그대로. 수정 후 같은 문서는 개발 회귀이며 추가 AI호출0.
+
+전체backend1,064중1,046통과18skip·실패0·bootJar성공. 이후 공개 보고서 재생·정적 대조 집중검사 통과. 연구 설정 오류(잘못된 manifest 이름/허용 대기시간 초과)와 정적 CSS 합성선택자 실패는 감사에 기록했고, 입력0 처리 연구 실행은 이제 실패한다.
+
+로컬8080 **B865 PID34525**, `tmp/runtime-b865/scrollfact.jar`, SHA0cd643b69e337b59246e2644ec16f9d45758f5320fba9afbbc958939eb9963c5. B863 artifact에서 ContextGuard/Reviewer 두 클래스만 변경; 나머지 zip 항목 동일. 기존101예시·키·계정·설정·UI 유지. focused 수집 지침/103예시/graph 대화 후보 미승격. 재시작 상태·계정 해시 검증, 재시작 외부AI0. rollback tmp/runtime-b863/scrollfact.jar. 커밋·푸시 없음.
+
+목표active. 다음 핵심은 (1) 수집 quote를 원문 주소 선택으로 바꿔 재작성 오류 제거, (2) 긴 문서의 source+후보 상세 검토를 한 응답에 몰아 잘리는 구조 분할, (3) 다른 새 플랫폼에서 최종 안내 누락/오연결 검증이다. 과거 파일·기록의 successful build/coverage/HTTP200만으로 의미 완료를 선언하지 않는다.
+
+
+## B862–B863: 일부 오인용 뒤 전체 검토가 중단되는 문제 수정
+
+[실제 결과와 제한](../research/context-guard-b863-2026-12-07/result-audit.json). B862는 원문별 object 슬롯 응답을 도입했다. 반복 enum의 schema_complexity 400을 확인해 슬롯 내부 enum은 서버 검증으로 남겼고, version→limit / alternatives→condition 두 명칭만 정규화한다. 원문/인용/설명은 바꾸지 않는다. 중복 JSON key·뒤에 붙은 JSON은 거절하며 추가 identity/history 필드로 원문 번호를 덮어쓸 수 없다. 저장 배열·checkpoint 입력 검증은 유지한다.
+
+B862 마지막 실호출에서 73번 인용을72번에 넣는 오류가 발생해88개 응답/73후보/152미검토로 중단됐다. B863은 완전한 응답에서 개별 오류를 격리한 경우 후속 batch를 계속하도록 수정했다. API·예산·잘린 응답·잘못된 JSON/envelope는 계속 중단한다. 오류 구간의 인용을 자동 이동하거나 none으로 바꾸지 않는다.
+
+동일 shutil 전체239source와 기존 정상 결과를 재사용해152개만 명시 재개. 실제5HTTP 모두200, 전체239개 응답 수신·후보161개·미실행0·미검토9개. 남은source는72/119/121/122/153/170/180/189/191. 함수 서명6개에 인접 설명을 붙이는 오류와 해당 설명의 none3개를 보류했다. 273,944보고토큰·연구 전체123.857초(호출 간 대기 포함). 기존 세 평가 기준의 중요 조건 인용은 수집됐으나 관계/최종카드 품질은 미검증이다. 이 문서는 개발 회귀이며 새로운 자료 성공으로 세지 않는다.
+
+실제72/73실패 응답 fixture로 오연결 격리·후속 실행을 검사했다. 통제 후속 응답을 AI 품질 성공으로 세지 않는다. 전체backend1,059중1,042통과17skip·실패0, bootJar성공.
+
+로컬8080은 **B863 PID32647**, `tmp/runtime-b863/scrollfact.jar`, SHA7944091950be147d802e0225d420d975f486dd2e44a2b8d9acfc139b9a714565. B861 artifact의 Collector(새 Batch 포함)/Transport/Checkpoint 클래스만 반영, 나머지 zip 항목 동일. 기존101오답예시/계정/키/모델/화면/기본 source_review 유지. 연구103예시 및 graph 대화 후보는 승격하지 않았다. 설정 상태·계정 해시 재확인, 재시작 외부AI0. rollback은tmp/runtime-b861/scrollfact.jar. 커밋·푸시 없음.
+
+목표active. 다음은 서명과 설명의 출처 혼동 개선 및 전체 관계/독자 안내 의미 평가다. 미검토9를0으로 만드는 것만으로 목표 완료를 선언하지 않는다. 새로운 플랫폼의 미사용 평가도 남아 있다.
+
+
+## B860–B861: 연결 방향 개선과 긴 문서 출력 범위 수정
+
+[B860 실제 연결 평가](../research/context-guard-b860-2026-12-07/result-audit.json): 대화 범위에서 동일 댓글 안의 겹치지 않는 구절 연결을 허용하고, 후보 인용의 모든 발생 위치를 포함하는 구간은 거절한다. 기존 body의 동일-source 금지는 유지했다. 오답 예시103개 뒤에 현재 작업의 주장/조건 방향을 명확히 제시하고, 양성 targets·음성 considered·uncertain 응답을 조건별 schema로 분리했다. 같은 Julia 개발 원문 실호출2회 중 최종 응답은 동결 필수 연결0/2→2/2였지만, 일반 질문/Manifest 삭제/버전 제약에 대한 오연결이 남았다. 11제안 중 최종 안내 의미 품질 미평가. 운영 승격하지 않았다. 그래프 후보의 양성 연결 증가를 서비스 성공으로 세지 않는다.
+
+[B861 미사용 문서 및 후속 수정](../research/context-guard-b861-2026-12-07/result-audit.json): 처음 보는 Python shutil 공식 문서 전체를 사전 기준 동결 후 운영 파서로 추출했다. 본문238개·제목 포함239source, 31,466 UTF-16자. 처음에는 전체 inspection 요청이 MAX_TOKENS로 실패했다. 이어 32개를 요청해도 모델이200개 넘게 출력해 잘렸다. 분할 수집 코드는 있었지만 실제 Reviewer/Collector 기본값은 Integer.MAX_VALUE였다. 따라서 기본값을32로 바꾸고 실제 운영 연구 실행기의 기본값도 동일하게 맞췄다. 입력은 매번239source 전체를 보존한다.
+
+허용 sourceId enum과 길이 minItems/maxItems를 함께 준 요청은 HTTP400 provider_schema_complexity였다. 공식 구조화 출력 문서의 제약을 확인하고 길이 제약은 제거했다. ID enum과 예시 뒤 출력 범위 지침을 유지한 운영 수집기 실호출은7.190초·HTTP200/STOP, 정상31source·조건14개 보존. 마지막 section-31 ID를8번 반복한 오류로 해당 구간과 미실행분 총208source는 미검토다. 단회239source 입력의 수집0→14 회복이며, 전체 의미 품질/관계 연결/최종 카드 성공이 아니다. 해당 문서는 첫 호출 뒤 개발 회귀로 분류한다. B861 총4HTTP(400 포함), 보고191,221토큰. B860 2HTTP·70,706토큰과 구분한다.
+
+마지막 전체backend1,050개 중1,033통과17skip·실패0·bootJar성공. 기본 Reviewer 실제HTTP 경로65source가32/32/1로 나뉘면서 매번65source 전문을 유지하는 검사, 중간 오류/예산 중단 시 후보·미검토 보존 검사를 포함한다. 작업 중 새 테스트 인자 컴파일 오류1회, 기존 prompt/schema 동일성 assertion 오류2회를 수정했고 마지막 전체 검사 통과했다.
+
+로컬8080 **B861 PID30877**, `tmp/runtime-b861/scrollfact.jar`, SHA76fcc6bade495917e105d7c7f3f9654ee9490d4bd60accde6d488a469be6c871로 재시작했다. B857 artifact에서 Collector/Reviewer/ConditionInventory 세 클래스만 교체했고 다른 zip 항목 바이트 동일. 계정 행 해시와 모델/설정 HTTP 상태 동일, 실행 중 분석 없음 확인 후 교체. 기존101오답예시 유지, 소스103예시와 B860 graph/dynamic conversation은 승격하지 않았다. UI/키/DB설정/기본 source_review 유지, 재시작 외부AI0. rollback은 tmp/runtime-b857/scrollfact.jar. 최종 실행 artifact는 전체 source jar와 구분된다.
+
+목표active. 다음은 (1) 허용 ID 반복을 의미가 다른 원문에 재배정하지 않고 막는 출력 계약, (2) 남은208source의 명시적 재검토와 부분 결과 보존, (3) 질문/전언/다른 동작을 연결하는 오제안의 검증, (4) 새 자료와 기존 회귀를 분리한 최종 카드 품질 평가다. B860 raw inventory fingerprint는 B861 수집 요청 변경으로 최신 계약과 다르므로 과거 결과에 새 hash만 임의 부착하지 않는다. 기록된 당시 요청을 검증하는 정식 경로를 사용한다.
+
+
+## B859: 실제 대화 수집 성공·관계 연결 실패
+
+[B859 감사](../research/context-guard-b859-2026-12-07/result-audit.json). Julia 개발 회귀에 전체18source와103오답예시를 전달해 Lite 실제2회 호출했다. 수집은 필수3구절을 보존했지만, 연결은 필수2관계 모두 실패했다. 8개 resolution 모두 미검토로 남았으며 자기 source 참조와 잘못된 범위가 관측됐다. 유일한 cross-source 제안도 삭제 경고와 동료 발언의 claim/qualifier 방향을 뒤집었고 considered 범위가 잘못됐다. HTTP200/STOP/구조 보고서 반환을 의미 성공으로 세지 않는다.
+
+수집5.373초·graph3.957초, graph 제공자 호출 후 첫 내용1.673초, 총68,658보고토큰. 이 타이밍은 사용자 화면 첫 표시가 아니다. 외부 호출 추가 없이 결과 기록. 대화 전체 댓글을 하나의 source로 다루면서 동일 댓글 내 다른 위치 관계까지 금지하는 계약 한계도 확인했지만, 다른 source인 section-7로 연결하지 않은 실패의 전부를 설명하지는 않는다. 최종 안내 미평가·운영 승격 없음·목표active. 추가 호출보다 연결 대상 주소와 의미 역할 계약을 먼저 보완해야 한다.
+
+
+
+## B858: 대화 수집 결과의 원문 결합과 전체 입력 준비
+
+[B858 기록](../research/context-guard-b858-2026-12-07/README.md). 대화 수집 보고서에 입력/지침 fingerprint를 붙이고 ConditionReview.data가 scope와 fingerprint를 보존한다. Graph/Linker는 불일치·누락 식별값을 거절한다. 같은 텍스트라도 작성자·인용 context·URL·답글이 바뀐 과거 결과의 재사용 거절을 검사했다. body 기본 계약은 그대로다. 이 메타데이터는 서명/인증이 아니며 출처 불명 raw 결과에 새 식별값을 임의 생성해 붙이는 모든 경로를 보증하지 않는다.
+
+신규3회귀 포함 전체backend1,044중1,027통과17skip·실패0·bootJar성공. 최초1실패는 요청과 보고서 메타데이터가 같다는 이전 assertion이며 보고서에만 식별값이 추가되는 새 계약으로 수정 후 전체 재검사했다. B855 Julia 개발 회귀 실제요청에 제목+본문15+댓글2=18개 전문·작성자·103오답예시 포함 확인. 댓글2,961/1,073자 무손실, 요청SHA 4e084ec7cedb82c2331be297a4b90006ee70aa62f9b2752d1c6058547a65a0d7. tmp/context-guard-b858/request.json/case.json/prepare.json 보존. 외부AI0·의미 품질 미평가·미사용 성공 아님.
+
+실행 중 B857 PID27535와 jar hash 재확인. 이번 연구범위 변경의 운영 기본off 유지, 서버재시작/키변경/커밋/푸시 없음. 목표active. 다음은 준비된 대화 전체 요청의 실호출과 B855 동결 기준 대조이며 개발 회귀/미사용 평가는 분리한다.
+
+
+## B856–B857: 대화 범위 후보 보존·Context Guard 스트리밍 실제 연결
+
+사용자의 “Streamable HTTP로 했는데 그래?” 질문에 같은 설명을 반복하면서 다른 연구를 진행한 문제가 있었다. 사용자가 지적한 뒤 스트리밍 구현을 우선 마무리했다.
+
+[B857](../research/context-guard-b857-2026-12-07/README.md): 실제 original 분석에서 Context Guard의 조건 수집·graph·source review·안내 작성·repair 호출도 기존 GeminiCaller의 제공자 SSE를 사용한다. 본문 draft/검증 preview와 독립된 `contextDraft {revision,stage,text}|null`을 서버 SSE와 화면에 연결했다. 본문 선표시를 유지하며 생성 중 카드 문구(heading/explanation/boundary)만 표시한다. 내부 검토 이유·원문 인용 주소·ID·thought는 표시하지 않는다. 수집/graph 단계에는 아직 독자용 문구가 없으므로 스트리밍이 전체 대기를 없앤다는 주장은 하지 않는다.
+
+초안은 카드/하이라이트/ReplyGuard 입력으로 승격하지 않는다. STOP·원문 검증 후 기존 카드 반영을 유지한다. 재시도 문자열 교체, 작업/페이지/원문 불일치 거절, 실패·완료·끊김·취소 시 삭제와 늦은 revision 무시를 검사했다. 독립 검토에서 생성 중 Markdown 링크 활성화를 발견해 초안에만 링크 비활성 표시를 적용했다. 기존 완료 Markdown 동작과 바깥 UI는 유지했다.
+
+실제 로컬 HTTP에서 마지막 조각/STOP 전 한국어 글자 도착, 503 재시도 유지, 미완성 초안 삭제를 확인했다. 전체 backend 1,041개 중 1,024통과17skip·실패0·bootJar성공. 첫 전체 검사에서 기존 모의서버2개가 일반JSON을 반환해 실패했으나 SSE fixture 수정 후 전체 재검사 통과. frontend API43통과·lint/build/check:extension90파일·독립 API타입 검사, Chrome420/360px 제어형 화면검사 통과. 외부AI0회이며 Gemini 실측 최초 토큰/전체 시간 개선이나 의미 정확성 증거는 아니다.
+
+로컬8080 **B857 PID27535로 재시작 완료**. `tmp/runtime-b857/scrollfact.jar` SHA f84556456e5169a23243839f35fbb67c9e819ec4a9a7d50010c89e687a5f9350. 기존 계정 행 해시·활성키/모델 설정 유지, 진단 업로드/SSE/contextDraft null/원문2개 확인 후 검사 작업 삭제. 실행 artifact는 검사한 current build에서 기존 B843의 KO/EN 오답 사례101개 리소스 두 파일만 유지했다. 소스103개 연구후보는 보존하고 의미 품질 후보를 스트리밍 때문에 승격하지 않았다. 나머지 jar 항목 일치 확인. 이전 B843 jar는 rollback용 보존. 기본 source_review 유지·대화 범위off. frontend/dist 빌드 완료, 설치 확장은 사용자 새로고침 필요. 커밋·푸시 없음.
+
+[B856](../research/context-guard-b856-2026-12-07/README.md)은 명시적인 body-v1/conversation-v1 범위 registry와 수집·검증·checkpoint·graph/linker/qualification/comparison 연결을 구현한 연구 후보다. 댓글 전문/ID/작성자/인용문 소유 구분을 유지하고 준비·Groq 실행·재생의 별도 comments 누락을 막았다. 지원 계약만 대화 범위를 허용하며 본문 UI/카드에는 연결하지 않는다. 추가 회귀20개 통과·실호출0. snapshot을 묶지 않은 과거 raw 결과 재사용 전체까지 검증한 것은 아니며, B855는 이후 개발 회귀로 구분한다. 신규 의미품질 성공/목표 완료로 세지 않는다.
+
+목표active·누락/오연결의 범용 의미 품질은 미완료다. 다음 연구는 B856의 실제 전체 대화 입력을 사전 기준과 대조하되 사용자 스트리밍 피드백을 우선한다. 이미 해결한 스트리밍 경로를 미구현이라고 반복해서 설명하지 않는다.
+
+## B853–B855: 검토 상태 복원·문장 수집 비교·대화 범위 확인
+
+[B853](../research/context-guard-b853-2026-12-07/README.md)은 표식별 `signalReviews`를 추가했다. 정확한 문맥 인용을 가진 `no_qualification`은 `reviewed_no_qualification`으로 기록하되 semanticValidated=false이며 사실 검증이나 조건 없음의 보증이 아니다. uncertain·잘못된 인용·중복은 미검토로 남기고 정상 후보를 보존한다. 정상 수식의 영구 미검토를 해소할 계약은 생겼지만 이 모델 판단의 실호출 정확도는 아직 검증하지 않았다.
+
+독립 검토에서 재개 상태 오류를 발견해 수정했다. 새 정상 후보가 표식을 포함하면 이전 uncertain/잘못된 receipt 때문에 영구 미검토로 남지 않는다. 누적 found 후보에 `latestInspection` 원시 행을 보존해 최신 source-level uncertain이 사라지지 않도록 했다. 긴 원문의 `± `처럼 공백만 붙인 문맥 인용도 거절한다. unknown/null receipt는 최초 요청의 영향 범위를 `rejectedReceipt`로 고정하고 원래 값을 보존한다. 다른 batch로 영향을 퍼뜨리지 않으며 해당 범위의 새 정상 검토만 과거 활성 거절을 해소한다. 표식 없는 원문에 새 신호를 만들지 않는다. 관련 회귀18개와 checkpoint/Linker 전파 검사를 포함했다. 요청/반환 필드는 프론트 API 문서·타입에 반영했으며 UI는 바꾸지 않았다.
+
+[B854](../research/context-guard-b854-2026-12-07/README.md)은 B852 ENERGY STAR 글의 개발 회귀다. 연구 전용 `statementInventory:true`로 전체41source를 무손실74문장 주소로 다시 제시하고 문장별 found/none/uncertain 및 후보 참조를 기록한다. 기본 경로·문단 이동·원문·103예시는 그대로다. `useCapturedThinking:true`로 연구 실행기의 자동 HIGH 삽입을 선택적으로 끄고, 캡처된 추론 설정의 부재까지 그대로 보존할 수 있게 했다. 운영 기본 모델/추론 설정은 바꾸지 않았다.
+
+Lite 동일 설정 단회에서 동결 수집 필수0/4→2/4, 부분 회복1·누락1, PDF 용량 정상 대조는 실패→통과였다. 74/74 검토 기록이 있어도 의미 누락이 남았고 reason의 권고 강도·필요조건 강화도 관측됐다. 작업7.656→13.876초, 보고33,392→41,143토큰으로 비용·시간은 늘었다. 이 결과는 수집 단계의 제한된 개선이며 B852 graph0/3은 그대로다. 최종 작성은 호출하지 않았다.
+
+Hydrogen에 Lite와 바이트까지 같은 요청을1회 보냈다. 일부 누락 의미는 회복했으나41source 중22개만 반환하고 마지막 source의 none/items가 모순돼 최초 엄격 검증 실패. 53.851초·46,309보고토큰(추론9,504포함), STOP/HTTP200도 서비스 성공은 아니다. 양쪽 thinkingConfig 미전송이지 모델별 추론량 동일을 뜻하지 않는다. Hydrogen 시도90초/작업180초, Lite45/90초 차이도 기록했다. 신규 AI는 총2HTTP200·보고87,452토큰, Lite 추론 별도사용량은 미보고. 추가 반복 호출·프롬프트/교육 사례 추가·후보 승격 없음.
+
+연구 validator도 생산 B843의 오류 행 격리와 맞췄다. 실제 Hydrogen 응답 오프라인 재생에서27정상인용 보존, source21 오류+누락19source=20미검토, 문장49/74검토·25미검토를 확인했다. 누락을 none 행으로 채우지 않았다. Lite16후보·41검사행은 그대로다. 최초 실패 장부/감사는 소급 수정하지 않았다. 명시적 연구 테스트가 Gradle 캐시로 건너뛰는 문제를 발견해 실호출/준비/재생/추출 환경 변수9개에 캐시 비사용을 적용했고, 같은 오프라인 계획을 연속 실행해 실제 test 실행을 확인했다. 모델 추가 호출0.
+
+[B855](../research/context-guard-b855-2026-12-07/README.md)은 처음 보는 Julia Discourse 공개 스레드다. 원문·사전 필수2/대조6/금지20·해시를 모델/파서 전에 고정했다. 원문31단위·17선택자·코드3개·inline code8개·3명 화자 연결을 정적 대조했다. 질문본문15+답글2는 보존됐지만 필수 설명은 comment-1에 있고 Context Guard는 본문만 입력받는다. 따라서 AI 호출 없이 범위 불일치로 기록했으며 추출 누락/AI 의미 실패로 세지 않았다. 게시글 날짜·인용별 화자·acceptedAnswer 역할은 구조화되지 않았다. [본문/답글 역할을 보존하는 후속 연구안](../research/context-guard-b855-2026-12-07/conversation-scope-plan.md)은 미구현이다. 댓글 ID를 바꾸거나 body 필터를 전역 제거하면 안 되며, 준비/실호출/검증/UI가 같은 명시 범위를 보도록 해야 한다.
+
+최종 집중101개 통과, 전체backend1011개 중994통과17skip·실패0, bootJar/API 타입 검사 통과. 전체 diff whitespace 검사는 이전 예시집2파일의 EOF 빈 줄만 지적했으며 이번에 그 예시집을 변경하지 않았다. 서버8080은 B843 PID5534/불변jar SHA a5c7d1ef908ae68387dec9fae708c449864b162ca0f22961bb100f1e33b31bdf 유지. 계정·키·UI·서버재시작·커밋·푸시 없음. 소스103예시는 후보이고 실행본101예시와 구분한다. 목표active·의미 품질 미완료. 다음은 잘못된 none/권고 강도와 출력 누락을 구분해 개선하고, 대화 전체 원문을 화자/인용 역할과 함께 다루는 명시 연구 범위를 구현·검증하는 것이다.
+
+## B851–B852: 명시 표식 미검토 추적·재개 후보 보존, 새 글 연결은 실패
+
+[B851](../research/context-guard-b851-2026-12-07/README.md): `±`/독립 영어구절 `plus or minus`/`오차 범위`를 원문 UTF-16 위치와 함께 `sourceSignals`에 기록한다. 숫자/날짜 전체 판정 아님, 조건/카드/밑줄/연결 자동 생성 없음, semanticValidated=false. 동일 source의 유일한 정확 후보 인용이 표식 전체를 포함해야 represented_by_candidate, 아니면 unreviewedSourceIds에 남는다. 원문/103예시/기존 응답 스키마 유지, 표식 있는 선택 source만 중립 힌트. checkpoint/후속 linker에서 재계산하고 명시 재개만 누락구간을 다시 요청한다. 자동 추가 호출 없음.
+
+독립 리뷰에서 재개 응답이 이전 found 후보를 덮어 지우는 문제를 찾아 수정했다. 이전 항목 순서·ID·메타데이터 유지, 새 정확 quote만 추가, none/uncertain/잘못된 응답/예산소진에서 기존 후보와 미검토 표식 보존. 신규12 helper+9통합 회귀. B846 실제 응답 오프라인 재생: 기존27행/4후보 그대로, 누락된 section11 `plus or minus` 위치281–294를 미검토로 기록. 새AI0, 원래 의미 실패 불변.
+
+정상 수식/문자 설명의 none도 계속 미검토로 남을 수 있다. 표식별 명시적 비조건 판단 계약이 아직 없기 때문이며 위험표시로 쓰면 안 된다. 지원범위 밖 누락도 해결하지 못한다. 이 후보 운영승격 보류.
+
+[B852](../research/context-guard-b852-2026-12-07/README.md): 처음 보는 ENERGY STAR Air-Source Heat Pumps 공개 설명문, URL/제목/도메인 이전기록0. 모델/파서 전 필수3·대조5·금지20 고정. 27문단 전부보존/40구간 정적 text·순서·selector 일치, 내부 홍보·CTA10개 혼입은 남음. 이미지7개는 개수만 기록되어 개별연결/픽셀 미검증. 전체40+제목·103예시 실제전송 확인.
+
+첫 수집은11후보/미검토0이지만 낮은온도 계속작동/보조열원효율·이중연료선택효과를 놓치고 PDF543KB를 제한으로 수집. 후속 전체11후보 연결은제안2개, 필수11→17·18/13→15/26→16 모두누락(0/3). 뒤두기준은 원문오류 객관판정이 아니라 연결편익 제품가설임을 분리. 최종writer미호출, 소급통과/교육추가/운영승격없음. 준비case에 가공inventory전체를 넣은 로컬형식오류는 운영과같은 inspections전용형태로 고쳐 검사통과, 그 실패때API0.
+
+API2HTTP200·알려진74,070토큰. 수집7.656초/provider default/33,392, graph실제HIGH스트리밍16.596초/40,678. graph첫answer는작업기준15.481초·호출기준14.851초,21snapshot. 최초네트워크바이트/검증UI표시시간아님. 본문draft+화면SSE는운영구현이나 ContextGuard제공자검토는여전히일반생성이다. 서로다른단계의시간으로스트리밍속도효과를비교하지않는다.
+
+전체backend971중954통과17skip·bootJar/API타입검사통과. 로컬8080은B843 PID5534/불변jar SHA a5c7d1ef908ae68387dec9fae708c449864b162ca0f22961bb100f1e33b31bdf 재확인. 기존키·계정·UI·서버재시작없음. 새코드103예시는후보,실행본101예시와구분. goal active·의미품질미완료. 다음은 정상표식의검토종료계약과 후보수집누락/근접문단만본연결누락 보완이며, 같은글재평가는개발회귀로구분한다.
+
+## B850: 실제 옵션 이름·설명을 함께 제공한 진단도 품질 개선 미확인
+
+[B850 기록](../research/context-guard-b850-2026-12-07/README.md). 연구전용 `inlineDefinitionContext` 기본false. 기존DOM정의목록의실제이름/설명을pair옆에반복하며정답/추론관계를넣지않는다. 전체49원문/context/103예시/system/schema/HIGH설정동일,실제요청차이는세pair의a/bDefinitionContext6필드뿐이다. 잘못된ID/중복소속은거부,형제/중첩/다중dt·dd보존과가짜합성인용거부7회귀추가.
+
+Lite1HTTP200·10.497초·첫answer9.186초·보고34,970토큰. 동결판정은B848의2/3→1/3,정확인용2/3→3/3,둘다충족은1/3유지. 이전조건관계pair2도별개방식으로판정했다. 단회확률변동과입력배치효과를분리할수없으며개선/일반화주장금지. 최종writer미호출·동일추가실호출중단·운영승격안함.
+
+전체backend950개중933통과17skip·bootJar성공. 초기새testfixture문서/context누락을고친뒤집중34개통과,API호출은그후실행했다. 앱실행코드/UI/API변경없음·서버B843유지. B845–B850총10HTTP(2008·5032),보고283,562토큰+실패미보고2회. 스트리밍이어도첫answer전대기는남으며위시간은UI최초표시나서비스전체지연이아니다.
+
+목표active·의미품질미완료. 다음은원문의동작차이를안내하는관계와필수적용조건을분리하되,별개기능조건오연결과중복개입을막는기준을검토한다. B848/B850의고정평가를새분류로소급통과시키지않고,과거전쌍/예시누적실패를반복하지않는다. 원문·예시전송및설정기록증거를계속보존한다.
+
+## B845–B849: 새 기사 의미 누락·교육 후보의 선택성 실패·연구 설정 기록 정정
+
+[B845](../research/context-guard-b845-2026-12-07/README.md) Blender 전체 연결에서 Hydrogen MEDIUM은2HTTP503으로 평가불가. Lite 실제HIGH는 전체19후보에서필수0/3,첫4후보만선택해도첫필수연결누락. 전체원문49개·19조건·101예시·정의목록유지. 출력범위를줄이는것만으로해결되지않았고최종작성미호출.
+
+[B846](../research/context-guard-b846-2026-12-07/README.md) 처음보는 NASA DART 기사에서22문단+4캡션/크레딧의원문26구간이정확히보존됐지만최초의미평가는필수0/2. 수집은명시된33분±1분을놓쳤고,수집된최소몇년/권장수십년경고시간조건도일반효과주장에연결하지못했다. 2HTTP200·보고66,199토큰. 사진/영상픽셀은미검증. NASA도메인은과거사용했으나해당글은처음이었고,B847교육후에는개발회귀로구분한다.
+
+[B847](../research/context-guard-b847-2026-12-07/README.md) 기존101예시를변경없이보존하고최근실패2개를KO/EN추가해103개후보. 직접가르친첫4후보에서는단일파일공유연결이복원됐으나전체19후보에서는필수범위완전0·부분1·누락2,역방향/메뉴/인접옵션제안증가. 2HTTP200·76,069토큰. 대상문단도달과정확한주장선택을분리,최종writer미호출,운영승격안함.
+
+[B848](../research/context-guard-b848-2026-12-07/README.md) 사람이실패관계2+반례1쌍을지정한진단. 전체원문/context/103예시유지,수집19후보는case에만있고pair wire에는없다. 동결판정2/3·정확인용2/3·둘다충족1/3. 별개기능반례의Actual→Exactly인용변형은기존검증이거부했다. LiteHIGH1HTTP200·3.441초·31,701보고토큰,추론필드미보고. 탐색만문제라는결론불가. 같은기능의동작차이안내와적용조건의분류를향후구분할필요가있으나기존동결결과를소급통과시키지않는다.
+
+[B849](../research/context-guard-b849-2026-12-07/README.md) captured연구요청은실제HIGH를보내는데빈계획값때문에provider_default로기록하던오류수정. 최종bytes/운영observer로실제설정·요청값·출처·부분관측·혼합설정분리,설정별JSON/CSV집계추가. B845Lite2/B846graph1/B8472총5작업의실제HIGH정정문서를추가하고원시장부/지표34파일보존. B834–B844추가불일치0. 호출설정자체불변. 새8회귀포함전체backend943중926통과17skip·bootJar성공. B848실전송/장부/통계일치확인.
+
+이번묶음AI9HTTP(2007·5032),보고248,592토큰+실패미보고2회. 서비스일반성공률이나의미품질성공률이아니다. 새생성호출없이할수있는검증을우선했고,Groq는전체예시입력의기존413및공식무료제약을확인해무의미한재시도하지않았다.
+
+로컬8080 PID5534는B843의불변jar실행을재확인했다(SHA a5c7d1ef908ae68387dec9fae708c449864b162ca0f22961bb100f1e33b31bdf). 계정·키·UI·서버재시작없음. 작업트리의103예시는연구후보이며현재실행본101예시와구분한다. 기본source_review유지. 목표active·의미품질미완료. 다음은동작차이와조건판정의경계,정의목록의이름/설명같은원문관계가실제판단직전에충분히보이는지확인한다. 무제한전쌍호출/같은오답예시누적만을되풀이하지않는다.
+
+## B841–B844: 최종 안내 회귀2/2·새 문서 수집 실패 격리·정의 목록 반영
+
+[B841](../research/context-guard-b841-2026-12-07/README.md) WordPress의 선정38/39/44에 전체원문·15조건·38제안·101+4예시를 유지한 집중 작성 후보를 실호출했다. 사전 필수2/2와 리디렉션 quiet control1/1 통과, 선정 범위 중대 의미 오류0. Hydrogen MEDIUM 1HTTP200·24.622초·첫 answer18.766초·보고43,647토큰. 조건 범위 보존은 개선 관찰이지만 같은 개발 자료이며, 남은 묶음2/4와 전체 후보 승격은 미완료다.
+
+[B842](../research/context-guard-b842-2026-12-07/README.md) 처음 보는 Blender 안내의 최초 의미 수집은 실패했다. Lite49행 중 인용14개에 주소오류1개(37옵션명에38설명)를 반환해 기존전체폐기, 별도로 자동묶기만끄기·실제쓰기/재읽기없는해제 조건2개를 none으로 놓쳤다. Lite1HTTP200·7.727초·보고31,583토큰. 같은입력 Hydrogen MEDIUM 스트리밍 비교는503→60초timeout·62.697초, 첫answer49.647초/사용량미보고. 부분답변은 품질평가에 쓰지 않았다.
+
+[B843](../research/context-guard-b843-2026-12-07/README.md) 완결 수집 응답의 오류 행·중복·오염된none만 격리하고 정상형제를 보존한다. 자동 원문주소이동은 없다. 실제B842응답 오프라인 재생으로13정상후보 유지/37·38미검토 확인. 독립리뷰에서 중복거절행 추적 누락·null행전체폐기를 발견해 수정·회귀추가했다. HTML dl/dt/dd 관계를 context.definitionLists에 추가, 원문48구간과 기존문맥 모두불변·7목록15관계 DOM일치 확인. 정의목록은 작성된 구조이지 AI논리연결이 아니다. API문서/타입 갱신.
+
+[B844](../research/context-guard-b844-2026-12-07/README.md) 동일 Lite·동일지침/생성설정·전체원문에 정의목록만 추가해 개발회귀1회.19후보 정확인용·미검토0, 기존누락29/32수집·37→38오주소는원시답변에서수정.1HTTP200·9.233초·보고33,362토큰. 새기능정의·아이콘등도수집되어 최종선택과구분. 필수3관계의 최종연결·표현미평가, 재현성/범용성/속도향상주장금지.
+
+전체backend935개중918통과17skip·bootJar, API문서타입검사통과. 실제실패응답재생/추출평가는별도통과·외부AI0. 로컬8080은 **B843으로 재시작 완료**, 프로필행해시·활성설정동일·기존키/모델유지. 실행 tmp/runtime-b843/scrollfact.jar, 이전B840보존. 진단전송/SSE/원문2개확인후검사작업삭제. 프론트실행코드변경없음. 기본source_review유지,연구집중작성/모델조합은승격안함.
+
+이번묶음AI HTTP5회(2003·5031·timeout1), 보고108,592토큰+실패2회미보고. 서비스일반성공률이아니다. 본문draft스트리밍/B840본문선표시·검증묶음SSE는유지하나 ContextGuard 운영제공자호출자체는여전히일반생성이다. 목표active·의미품질미완료. 다음은Blender전체후속연결검증·남은개발회귀·새미사용글평가이며 같은글성공을최초미사용성과로세지않는다.
+
+## B838–B840: 설명 후보 첫 묶음 2/2·새 원문 추출·중간 결과 실제 반영
+
+[B838](../research/context-guard-b838-2026-12-07/README.md) WordPress 개발 회귀 첫 묶음18/27/29에 focusedPresentation 후보를 1회 실호출했다. 필수2/2, 선정 범위 중대 의미 오류0, 전체원문/15조건/38제안/기존101예시+실패4예시 전송 확인. Hydrogen MEDIUM HTTP200 1회, 작업29.042초·첫 answer23.301초·보고45,013토큰. 제목/경계는 서버 중립 문구, 설명은 모델 생성이다. 앞선 실험과 지침·schema·스트리밍 등도 달라 단일 요인 효과/모델 우열로 해석하지 않는다. Jetpack·리디렉션38/39/44의 다음 묶음은 사전 기준만 준비했고 미호출, 전체 후보 승격 전이다.
+
+[B839](../research/context-guard-b839-2026-12-07/README.md) 처음 확보한 Blender3.6 Packed Data 전체HTML을 운영 추출했다. p33+dt15=48구간 모두 텍스트·순서·선택자 일치, 본문 밖 혼입0, 필수3관계의 원문 모두 존재. dt/dd 짝·역할 메타데이터는 없고 내부 라벨11개가 별도 구간으로 남는다. API0·최종 의미 품질 미평가. Firefox 후보는 Client Challenge로 본문 확보 불가여서 제외/우회하지 않았다. 사전기준·원문해시 보존. 다음에 전체입력 그대로 평가하며 이 글로 코드/프롬프트를 조정하면 개발 회귀로 전환한다.
+
+[B840](../research/context-guard-b840-2026-12-07/README.md) 본문을 검증한 뒤 맥락 검토 반환까지 preview를 미루던 경로를 분리했다. bodyReady 즉시 본문, contextReady에는 누적 검증 카드 전달. 새 preview는 revision/document/passages/contextGuard 포함·첫 contextGuard:null 명시. job/snapshot/원문·정확 인용·미검토 범위·역행·취소를 검사하고, 화면은 로딩 본문 안에서 선표시와 카드 추가를 처리한다. 제목+첫문단 탐색 고정/같은문단 관련 구절 숨김 수정. 원문1000구간 계약과 preview의 이전200개 제한도 맞췄다. API인수인계 갱신.
+
+ContextGuard 운영 제공자 호출 자체는 여전히 일반 생성이다. 기본 source_review에서는 본문 선표시 뒤 검토 결과 갱신, 선택형 connection_graph에서는 검증 완료 묶음별 갱신이다. 미완성JSON을 카드로 표시하지 않는다. 모델 첫응답·실제 전체시간 개선 실측은 없으며, Chrome검사는 실제컴포넌트+통제응답으로 설치확장/Gemini 종단간 검사와 구분한다.
+
+전체backend915중903통과12skip·bootJar, frontend API33통과·lint/build/check:extension 통과(90파일), Chrome회귀 통과. B840 외부AI0회. 로컬8080은 **B840로 재시작 완료**, 프로필 행 해시·활성설정 동일, 선택모델 gemini-3.5-flash-lite 유지. 진단HTML 전송/SSE/정확문단2개 확인 후 검사작업 삭제. 이전 tmp/runtime-b782/scrollfact.jar 보존, 새 tmp/runtime-b840/scrollfact.jar 사용. frontend/dist 재빌드 완료·설치확장은 새로고침 필요. 아래의 B782실행중/카드SSE미구현/focused실호출전 기록은 당시 상태다. 현재 목표active·범용 의미품질 미완료.
+
+## B835–B837: 새 글 연결 2/2·서버 경로 통합·본문 범위 혼입 수정
+
+[B835](../research/context-guard-b835-2026-12-07/README.md) Krita 안내를 조건 수집→연결→최종 카드까지 완료했다. 사전에 고정한 필수 관계 2/2 통과, 중대한 오연결은 관찰되지 않았다. 최종 카드 2개에 반복과 원문 부재를 너무 넓게 주장한 문구는 남는다. 전체 4HTTP=200 3회+503 1회, 보고된 토큰 89,241. 작업 시간 합 79.164초는 중간 준비와 서비스 전체 흐름을 포함하지 않는다. 연결 단계 첫 answer 조각 26.030초/완료 27.063초, 최종 작성 첫 조각 43.492초/완료 48.527초. 스트리밍으로 첫 조각 전 대기가 해결된 것은 아니며 UI 첫 표시 시간도 아니다. 실패 사용량과 수집 단계의 별도 추론 사용량은 미보고다.
+
+[B837](../research/context-guard-b837-2026-12-07/README.md) 연구용 주장별 검토를 `ContextGuardAnchorReview` 공통 코드로 옮기고 `ContextGuardGraphReviewer`를 실제 `GeminiNarrativeReader` 경로에 연결했다. 서버 `SCROLLFACT_CONTEXT_REVIEW_MODE=connection_graph`로 선택하며 기본 `source_review`는 유지한다. 초기 본문에 카드가 없어도 선택 경로 실행, 같은 호출기·작업 예산 공유, 전체 원문/101오답 예시 유지, 마지막 작성에는 표현 실패4개 추가. 최대3개 주장씩 출력 범위만 나누고 묶음별 검증 후 합산한다. 후속 호출 실패·예산 부족에서 앞선 정상 카드와 보류 기록을 보존한다. 제안된 연결만 검토했으므로 공개 `partial`·전수 미검토 범위와 의미 정확성 미입증 상태를 유지한다. 연구의 모델 조합/MEDIUM/60초 설정은 운영 기본에 자동 적용하지 않았다. 검토 카드 SSE는 아직 미구현이다.
+
+B831 기존 결과 재생은 동일하고, B835 저장 답변을 실제 운영 coordinator의 로컬 HTTP 경로로 재생해 요청 전문·오답 예시·최종 카드 일치를 확인했다. 스키마 `required` 배열 순서만 의미 동등으로 비교하고 원시 차이는 보존한다. 새 모델 호출로 세지 않는다. `focusedPresentation:true`는 제목·경계의 별도 사실 생성을 줄이고 설명 하나를 쓰는 연구 후보로 구현·단위 검사했지만 실호출하지 않았고 운영 경로에서도 켜지 않는다.
+
+[B836](../research/context-guard-b836-2026-12-07/README.md) 처음 보는 서울식물원 안내에서 본문9개·표2개는 추출됐으나 AI 요약·공유·댓글 수칙 등27개가 섞였다. 구조화 원문과 본문 선언·캡션 일치 로직을 일반적으로 수정했다. 동일 HTML 재추출로 본문52조각의 텍스트·순서·선택자, 표34셀·병합, 캡션을 그대로 보존하고 주변27개 제외, 이미지15→3개를 확인했다. 날짜 구조화 필드는 아직 빈 값, 이미지 픽셀 미검증. API0회이며 의미 품질 성공으로 세지 않는다. 이 글은 추출 수정에 사용했으므로 이후 평가 시 개발 회귀로 구분한다.
+
+전체 backend 901개 중889통과12skip·실패0, bootJar성공. frontend 코드는 이번 변경에서 수정하지 않았다. 실행 중인 8080 서버는 B782 그대로이고 재시작/배포하지 않았다. 계정·키 보존. 목표active·미완료. 다음은 새 운영 경로의 지연/예산과 표시 연결, 설명 후보의 소규모 실호출, 새로운 미사용 자료 평가다. 아래 B834–B835의 ‘최종카드미실행’은 당시 상태이며 위 기록으로 갱신한다.
+
+## B834–B835: 연구 스트리밍 누락 확인·측정 연결, 문구 품질은 미완료
+
+[B834 기록](../research/context-guard-b834-2026-12-07/README.md). 실제 오답4개(제목 목적/범위·닫힌 목록·근사치·실패 조건)를 명시적 presentationFidelity 연구 모드에 추가했다. 기존101예시·전체원문·15조건·38제안은 보존한다. 선정38/39/44만 개발 회귀: Hydrogen MEDIUM 일반 호출90.032초 timeout, Lite MEDIUM5.761초 HTTP200이나 선정3기준 모두 미충족. 인용15개는 정확하지만 제목 조건 누락과 리디렉션 오연결이 남는다. 모델·지침 동시변경이어서 효과/일반우열을 주장하지 않는다.
+
+사용자 ‘Streamable HTTP인데?’ 확인 결과: 해설 생성 draft와 화면 SSE는 연결돼 있으나 ContextGuardReviewer 검토/보완 및 직접 연구 호출은 일반 generateContent였다. 기존90초 timeout을 스트리밍 결과처럼 설명하면 안 된다. 연구 실행기에 strict boolean streamResponse:true를 추가해 **동일 GeminiCaller**의 streamGenerateContent 경로를 사용하도록 했다. requesting 번호로 시도 분리, 첫 answer텍스트/완료/초기화/부분응답/CSV 기록, 무응답null 유지. 첫 callback은 JSON기호일 수 있어 첫 유용한 UI문장이 아니다. 원래 전체시간·503정책 보존, 미검증 부분텍스트는 관찰파일로만 저장한다. production-* 내부 단계에 옵션을 조용히 무시하지 않고 거부한다.
+
+실제 요청바이트·모델·MEDIUM·90초제한 동일하게 스트리밍1회 비교했지만 HTTP503·15.565초/텍스트0회였다. 속도 개선은 아직 측정불가. 호출3개 중 Lite만 완료, 알려진41,765토큰+실패2개의 미보고 사용량. 앞선 timeout의 첫내용시간은 **미측정**, 새503의 첫내용은 **수신없음**을 구분한다. 운영ContextGuard의 단계별 카드 스트리밍은 이번 측정 연결과 별도이며 아직 구현하지 않았다.
+
+[B835 기록](../research/context-guard-b835-2026-12-07/README.md). 처음 보는 Krita Snapshot Docker 안내의 원문3문단908자·원문연결 보존. 사전필수2/금지13 고정 뒤 Lite 생산 수집1회200·3.574초, 필수관계에 필요한4조건 정확수집/101예시실전송. 입력26,710·출력505·추론미보고. 이미지1개 픽셀미검증, **최종연결·카드미실행**, 최종기능성공으로계산금지. 다음은 뒤문단의조건이소개문에연결되는지와전환/종료·저장/내보내기범위보존을평가한다.
+
+집중 회귀 및 전체backend857개 중844통과13skip/bootJar성공. live연구는 별도명시실행, 전체테스트에서재호출하지않음. 시도중계속텍스트가와도전체deadline연장없음/종료뒤callback차단확인. 서버8080 B782·UI·계정·키는 보존, 새배포없음. 목표active·미완료.
+
+## B831–B833: 주장별 최종 안내 분리로 연결4/4, 제목·범위 표현은 미완료
+
+[B831](../research/context-guard-b831-2026-12-07/README.md): 새 `ContextGraphAnchorReviewReplay` 연구계약. 전체59+제목/15조건/38제안/101예시 보존, 원문순3주장씩4묶음. 각 제안 판단과 같은 anchor 카드 함께 작성, 번호를원문인용으로복원. 승인/거절/카드모순·누락·잘못된범위는보류. 각묶음검증후합산(다른묶음출력을합산뒤합법화하지않음),>24anchors도각묶음검증.
+
+무료 Hydrogen MEDIUM4HTTP200·175,534보고토큰·작업합142.664초(호출간대기/준비/기존수집·graph생성별도). 38제안32채택6거절,12anchor·10카드. 필수4관계 모두최종도달. 그러나 section38제목 Jetpack설치무조건필수화,section30닫힌목록으로범위축소,일부제목이미지이전조건생략으로전체품질미통과. 의미정확도/graph밖관계/원문전수검증false유지. 첫묶음감사와10카드전체감사분리보존.
+
+[B833](../research/context-guard-b833-2026-12-07/README.md): 첫묶음실제요청바이트동일,모델만Lite MEDIUM으로비교. 1HTTP200·13.488초·43,596보고토큰(동일Hydrogen56.254초). 연결2/2도달하나약1000→1000이상확정,오류조건누락,포함범위축소잔존. 속도만보고교체하지않음. 단일개발자료비교/모델일반우열아님.
+
+[B832](../research/context-guard-b832-2026-12-07/README.md): 새Python포럼원문3게시글직접16블록,본문7+답글2·화자·코드서식보존/selector9유일. 필수조건이다른화자의답글에있어현ContextGuard본문전용경로와평가범위불일치. AI호출0·추출누락/모델실패로세지않음. 게시글별날짜/외부미리보기인용역할미보존. 후속은대화전체의주체/답글관계를보존하는경로검토이며다른답변을저자사실로승격금지.
+
+전체backend842개중832통과10skip/bootJar성공(명시B833실호출·B831합산·B832추출포함). 이후코드변경없음. 이번B829/830/831/833총8HTTP·347,643보고토큰,배포없음·서버B782/UI/키보존. 다음은조건을지운제목·닫힌목록오류를최종표시전검증하고,개발자료성공과미사용글평가를분리한다. 원문·101예시실전송검증을유지한다. 목표active·미완료.
+
+## B829–B830: 연결 발견과 최종 안내 간 실패 분리, 새 기사 필수 1/3
+
+[B829](../research/context-guard-b829-2026-12-07/README.md): 전체59구간+제목/15조건/38제안/101예시 보존. 무료 Lite MEDIUM 1HTTP200·27.428초·53,310보고토큰. 기존 Reviewer는 6카드 모두 자기 인용==anchor로 거부했고 최종필수0/4. 그 중복만 제거해도 조건 문단 재요약/잘못된 anchor/약1000 확정화가 남는다. 연구용 graph 제안별 승인·거절·미검토 추적을 구현했고 실제14승인영수증/24미검토. 모순 카드 보류 및 정상 형제 보존을 포함한다. 운영 미채택.
+
+[B830](../research/context-guard-b830-2026-12-07/README.md): 새 서울시 자율주행셔틀 기사. 저자14문단 정확보존/주변잡음14혼입/본문누락관측0. 전체28+제목/101예시·수집20조건 실제 전송 확인. 무료 Lite 생산 수집→검토2HTTP200·29.936초·75,203보고토큰. 필수3중정류소1개만표시, 동승·무료탑승조건 누락. 최종2카드의출처연결은타당하나무근거영향부정/예정·상대시점약화. 빈비교18개완료불승인/partial보존. source inspection행전부있음≠의미완전성. 게시메타와JSON-LD시점충돌도기록.
+
+다음 B831은 동일 WordPress 전체입력을 보존하고 같은 주장에 연결된 모든 제안+최종카드 출력만 원문순3anchor 묶음으로 분리하는 연구다. 이전 B744 관계판정 분할/B814·815 초안보완과 구분한다. 미실행 묶음/graph밖관계는 미검토다. 서버8080 B782·UI·키·503정책 보존, 배포없음/목표active·미완료.
+
+## B825–B828: 무료 강한 모델의 연결 발견 개선·한국어 수집 시간 초과·보존 검사
+
+[B825](../research/context-guard-b825-2026-12-07/README.md): Google 공식 무료 등급/GenerateContent 지원 확인 후 연구 허용 모델에 Gemini4Hydrogen 추가. WordPress 동일 실제 요청 JSON·101예시·MEDIUM 1HTTP200/41.633초/40,252보고토큰. 필수 연결 제안0/4→4/4이나38쌍 중29타당후보/3부가구체화/2반복/4잘못 제한할 위험. 최종카드·미사용 성공 아님, 운영 모델 변경 없음.
+
+[B826](../research/context-guard-b826-2026-12-07/README.md): 새 국립민속박물관 안내 원문74구간(본문45+주변29)을 수정 없이 실제 수집→검토 경로 평가. 수집2회 CLIENT_TIMEOUT/전체150.094초, 후속 검토 미호출. [B827](../research/context-guard-b827-2026-12-07/README.md): 의미입력 동일·명시MEDIUM 1회도60.023초 시간초과. 스키마required순서/JSON정렬 차이는 있어 엄격 단일변수라 하지 않음. 새자료 의미품질 평가불가/미보고사용량0아님/추가동일요청 중단.
+
+[B828](../research/context-guard-b828-2026-12-07/README.md): 명시적 본문 바로가기 fallback 후보·외부 일반p/div/각주 보존 방어. 실제5문서(271/68/74/17/59구간) 전후 전체입력 동일; NFM 주변문구 제거는 해결 못함. ResearchMetrics 부분종료·시간초과의 지연 집계 누락 수정, unknown토큰 유지. 집중16통과, 전체800개 중787통과13skip/bootJar성공. 이번3작업4HTTP(2001/timeout3)/알려진40,252토큰+미보고3. 서버8080 B782·UI·키·503기본정책 보존, 배포없음/목표active·미완료. 사용자 멘토링 피드백과 작업분할 제안의 반영 범위는 B825에 기록했다. 다음은 출력부담·검토책임을 나누되 기존 실패한 분할을 반복하지 않고 실제 전송·누락·최종문구를 평가한다.
+
+## B824: 선택적 개입 화면 검증·출력 축소 후보는 의미 품질 하락으로 미채택
+
+사용자가 연구를 재개했으므로 아래 B823의 중단·답변 대기 상태는 현재 상태가 아니다. [B824 기록](../research/context-guard-b824-2026-12-07/README.md). 최신 지시는 필요한 대목에만 개입하고, UI는 탭 본문 안에서만 변경하는 것이다. 실제 카드가 연결한 문단만 강조하고 정확한 구절만 밑줄로 연결한다. 일반 해설은 접고 연결 안내 중심 이동을 추가했다. Chrome에서 실제 모듈·대체 메시지로 위치/재렌더/접기/복원/탐색을 검증했다. 설치 확장 종단간·모델 품질 검증과 구분한다.
+
+연구 전용 `context-connection-graph`는 전체 원문·101예시를 유지하며 주소만 출력하고 의미 검증 대기를 보존한다. WordPress 개발 회귀 1HTTP200/14.224초/38,679보고토큰: 답변은822토큰으로 줄었지만 필수0/4, 제공자 복구↔사용자 유료 백업 오연결 잔존. 운영 미채택·서버 교체 없음. GitLab183후보/6묶음 요청 준비만 검증, 실호출 없음. 전체 목표 active·미완료. 외부 사실 확인 전 회색과 현재 API의 다섯 상태를 보존했으며, 멘토링 기록의 별도 5분류로 임의 재해석하지 않았다.
+
+## B823: 요청한10시간 시점, 목표 미완료 점검
+
+[요구별 점검](../research/context-guard-b823-2026-12-07/README.md). 수집·추적·재개 개선과 연결 의미 품질 실패를 분리했다. 현재8080 PID51103 실행 파일은 runtime-b782/scrollfact.jar로 재확인했다. 최신 전체778/765통과13skip은 의미 품질 인증이 아니다. 추가 관계 검증은 아직 구현/호출하지 않았다. 사용자10시간 요청에 따라 추가 연구 종료/계속 질문을 보냈으며 답변 대기 중이다. 목표 완료·배포·범용 성공을 주장하지 않는다.
+
+## B822: 수집 재개 검증과 GitLab 전체272구간 확보
+
+[B822 기록](../research/context-guard-b822-2026-12-07/README.md). 원문/맥락/전체 지침 해시·저장 실제 요청 대조로 재사용을 검증하고 누락/uncertain만 재개한다. 기존96행 보존, 신규96+80 검토로 총272행/183후보/미검토0. 503→200 후 예산차단도 이전 결과 보존. 이번3HTTP/110,596보고토큰, 연결 의미 품질은 미평가. QUALITY_PLAN 테스트의 Gradle 캐시 건너뛰기 수정·중복 계획 API0 검증. 전체778/765통과13skip·bootJar. 서버B782/미배포/목표미완료.
+
+## B821: 첫96구간 수집 성공·전체 연결 미평가
+
+[B821 기록](../research/context-guard-b821-2026-12-07/README.md). 첫HTTP200검증실패는 원응답/location누락으로 원인미확정. 기록보완·전체773/760통과13skip후 동일첫요청1회진단:96행69조건보존/176미검토·예산차단. 합계2HTTP120,226보고토큰/연결의미품질미평가/생성이유번역품질주의. 연구 inventoryOnly·순번별요청/응답보존 연결. 기본분할미활성/운영B782/목표미완료.
+
+## B820: 긴 목록 추출 보존·조건 수집 분할 후보
+
+[B820 기록](../research/context-guard-b820-2026-12-07/README.md). original 원문 구간 상한1000/20만 자 유지, 같은 GitLab271구간19,771자 확보. 수집 inspectionSourceIds 묶음·전체원문/101예시 유지·실패 전 결과 보존/뒤 미검토·공유 예산 회귀. 기본 단일요청 유지, 연구 inventoryBatchSize 옵션 연결. 전체773/760통과13skip·bootJar. API0/의미평가 전4관계 고정/최종 검토 길이 문제 남음/미배포 B782/목표미완료.
+
+## B819: 새 GitLab 원문 271구간으로 추출 상한 실패
+
+[B819 기록](../research/context-guard-b819-2026-12-07/README.md). 미사용 공개 HTML 전체 운영 추출에서 19,771자·271구간으로 document_too_complex. 일부 절단 없음/API0/새101예시 효과 미검증. 테스트 실행 성공과 추출 실패 구분. 긴 목록 원문 단위와 분석 작업 단위 분리 검토 필요. 코드·운영 B782 불변/목표 미완료.
+
+## B818: 주체·복원기능오연결교육추가,총101예시
+
+[B818 기록](../research/context-guard-b818-2026-12-07/README.md). B817실원문/오답보존하여제공자장애복구vs사용자유료백업구분교육KO/EN추가. 다른주체의명시적절차연결은허용하는경계. 전체101전송/언어판증거동일성검사,전체768개755통과13skip/bootJar. API0/효과미검증/WordPress는교육자료로전환/운영B782/목표active.
+
+## B817: 연결전용응답완료, 모순후보격리·의미필수2/4
+
+[B817 기록](../research/context-guard-b817-2026-12-07/README.md). 저장조건15재사용/전체100유지,1HTTP20010.466초34445보고토큰. 상태/대상모순으로거부→알려진해당후보만미해결격리코드/정상형제보존회귀. 전체768개755통과13skip/bootJar. API0재생8제안7미해결7거부/필수제안2/4,사업자복원vs유료백업오연결·약1000강화잔존. 준비형식/누락파일호출전실패2건기록. 운영B782/미배포/목표active.
+
+## B816: 새 WordPress 안내문 검토는MAX_TOKENS로미완료
+
+[B816 기록](../research/context-guard-b816-2026-12-07/README.md). 미사용URL/튜닝없음/59구간중14탐색잡음/핵심누락관측0. 사전4그룹고정,15조건수집·모두전달. 2HTTP20045.810초87295보고토큰이나검토8058답+7924추론MAX_TOKENS. 의미평가불가/카드0후보15미해결partial/재호출없음. 출력검토중복량축소·표현생성분리검토필요. 운영불변B782/목표active.
+
+## B815: 이전 생성 설명 제외 연구후보, 필수2/4로 일부 개선
+
+[B815 기록](../research/context-guard-b815-2026-12-07/README.md). 직접지침충돌확인못함. 연구repairEvidenceOnly로이전판정/설명만제외·원문69/후보16/제안쌍8/전체100유지·안내지시추가. 1HTTP20011.679초44025토큰,새9→21정확/기존반복없음,필수1→2/4. 맞교환도입문연결·특수권한누락·이전무근거보장잔존. 전체767개754통과13skip/bootJar. 기본false/운영미채택/서버B782/목표active.
+
+## B814: 저장 응답 보완 호출은 기존 카드 반복으로 실패
+
+[B814 기록](../research/context-guard-b814-2026-12-07/README.md). 연구재생에서저장수집/검토를원문재검증후현재보완요청사용. 전체766개753통과13skip/bootJar. 1HTTP2005.834초49067보고토큰/전체100예시확인이나기존카드2개반복·11대상self_contained·새필수0. 대상밖카드repair_unrelated를오프라인재생확인(API0). 기존1/4개선없음/미배포/서버B782/목표active. 동일요청재시도중단.
+
+## B813: 중간 조건 관계의 최종 카드 누락 보완 연결
+
+[B813 기록](../research/context-guard-b813-2026-12-07/README.md). missingConditionLinks를미해결집계/보완대상에공유,양쪽원문·제안을실제보완요청에전달. 전체source self_contained라도카드누락탐지,예산차단시기존후보/partial보존/자동카드생성없음회귀. 전체766개753통과13skip·bootJar성공/API0/의미개선미검증/운영B782유지. 다음저장응답보완단계재생및미사용평가필요. 목표active.
+
+## B812: 목록 원문 전달 후 최종 필수1/4, 중간 관계의 출력 누락 확인
+
+[B812 기록](../research/context-guard-b812-2026-12-07/README.md). 전체원문/16후보 전달·7목록원문일치 확인. 2HTTP200/46.099초/89709보고토큰. 필수4관계 중 최종1개, 다른2개는중간제안에만있고맞교환은도입문에연결. 무근거영향없음보장잔존/partial16후보. 전체766개753통과13skip·bootJar. 다음 후보제안-최종카드 누락의 보완대상 연결 필요, 자동카드변환금지. 개발회귀/미배포/서버B782/목표active.
+
+## B811: 새 자료 필수0/4, 보완 실패 시 후보 검토 기록 유실 수정
+
+[B811 기록](../research/context-guard-b811-2026-12-07/README.md). 언어메뉴는같은origin/query·언어경로제외동일문서만제외/다른자료목록보존,실제68구간동일. 새MediaWiki2HTTP20033.307초81977보고토큰,조건19수집/검토하나필수0/4·카드3개는자체조건/이미조건있는문장연결. 목록도입문오연결잔존. 보완예산소진시이미받은조건검토기록19개가최종반영되지않는코드수정(보완전checkpoint),수정후전체764개751통과13skip/bootJar. 추가AI0/운영B782유지/미배포/목표active.
+
+## B810: 언어 메뉴40개만 제외, 새 자료 AI평가는503으로 미실시
+
+[B810 기록](../research/context-guard-b810-2026-12-06/README.md). NavigationChrome범용언어표시목록검사추가/다국어본문·서지·인용보존회귀. 동일HTML108→68구간/나머지텍스트·순서완전동일. 전체762개749통과13skip/bootJar. 새MediaWiki모델평가전4관계그룹고정,2HTTP503/4.389초로수집실패·후속검토예산차단. 품질미평가/사용량미보고0아님. 운영B782/미배포/목표active.
+
+## B809: 부정 비교 방향·전체 인용 검사, 새 MediaWiki 입력에 언어 메뉴40개
+
+[B809 기록](../research/context-guard-b809-2026-12-06/README.md). 기존긍정권한예시전달확인/단순누락아님. 부정비교claimMeaning·conditionEffectOnClaim및1200자이하원문전체인용요구,누락은unresolved. 전체760개747통과13skip/bootJar. 새MediaWiki이동안내원본보존/기존정확URL0일치/운영추출108구간중언어메뉴40개. AI미호출;다음NavigationChrome범용언어메뉴판별+본문보존반례후재추출. 모델품질개선미검증/운영B782/목표active.
+
+## B808: 후보별 검토 기록 연결, 의미 방향 뒤집힘으로 필수0/2
+
+[B808 기록](../research/context-guard-b808-2026-12-06/README.md). 기존Linker/QualificationAudit main이동, 같은검토호출에conditionResolutions추가/중복·누락·카드미반영후보pending보존. 전체759개746통과13skip/bootJar. Proton회귀2HTTP20024.863초67479보고토큰,후보11개전달/모두no_applicable_claim/카드0·필수0/2. 모델이조건→주장적용방향을반대로설명하고짧은인용으로다른단계라고부정. completed반환은품질통과아님,운영미배포. 다음부정비교의역할·적용방향및검토대상누락보완. B782유지/목표active.
+
+## B807: 실제 분석 경로 조건 수집 연결, 필수 연결은 여전히0/2
+
+[B807 기록](../research/context-guard-b807-2026-12-06/README.md). Narrative→조건수집→검토 코드 연결, conditionInventory 응답추가/미연결후보있으면partial. 전체756개743통과13skip/bootJar. Proton기존회귀2HTTP20014.376초/보고61739토큰,후보7개전부실제전달(생성reason제외)확인이나카드0/필수0/2. 현재후보전부미연결보존,후보별해결계약미완료. 입력준비파일누락1회호출전실패후복구. 운영서버B782유지/배포안함/목표active.
+
+## B806: 조건 수집 호출부 추가, 운영 흐름 연결은 아직 미완료
+
+[B806 기록](../research/context-guard-b806-2026-12-06/README.md). 서버 ContextGuardInventoryCollector가 기존 caller/공유 예산/100예시 검사를 사용한다. 로컬 HTTP로503재시도 실제payload동일·기록기격리·인용오류/잘림/예산소진 전체미검토 검증. 전체755개742통과13skip/bootJar성공. 외부API0회. B805 main 이동 요청은 내부JSON키순서만 차이/정규화동일 확인. 실제운영호출/API응답연결/의미품질검증 미완료, 서버B782유지/목표active.
+
+## B804: 3.8 무료 모델 동일요청 비교는120초 시간초과
+
+[B804 기록](../research/context-guard-b804-2026-12-06/README.md). 공식가격무료확인후B800과동일8쌍·100예시·MEDIUM·실제payload로3.8만변경. 2시도CLIENT_TIMEOUT90.012/28.519초,작업120.011초/provider_transport. 응답없어의미품질미평가/사용량미보고0아님/503과구별. 2.5Flash는공식상3.5Lite자동라우팅이라독립비교제외. 예산증액·키전환반복없음/운영B782유지/목표active.
+
+## B803: 생성 수집 이유 제외 비교도 필수0/2
+
+[B803 기록](../research/context-guard-b803-2026-12-06/README.md). 연구옵션omitCandidateReasons추가,실제payload의candidate.reason만제외/9후보전체·원문·지침·100예시·설정동일확인. 1HTTP20021.086초35639보고토큰,제안6→1이나필수0/2유지. 인증12→삭제10을직접비교하고도자체완결로부정. 생성이유재사용만으로설명안됨/운영미채택/같은글반복중단. 컴파일괄호실패수정후전체752개739통과13skip/bootJar성공. 서버B782/목표active.
+
+## B802: 자동조건9개에서 핵심2개 수집, 적용대상 연결은 여전히 누락
+
+[B802 기록](../research/context-guard-b802-2026-12-06/README.md). 기존Inventory→Linker에Proton원문전체/100예시전달. 수집9후보수정없이모두연결요청전달확인. 2HTTP20038.077초71069토큰. 웹/데스크톱·조건부인증모두수집,웹조건은설정진입7번에만연결/삭제8·10누락,인증은자체완결로누락. 사전필수0/2이나웹조건부분연결구분. 수집reason이can→해야함강화,그생성설명이후속입력에전달됨확인(인과미확인). 다음원문후보보존하면서생성이유전달영향분리검토. 코드·운영불변/목표active.
+
+## B801: 새 Proton 안내문 첫 평가, 조건 연결0/2
+
+[B801 기록](../research/context-guard-b801-2026-12-06/README.md). 미사용URL사전검색/공개HTML운영추출17구간(본문12+연락처잡음5),본문대조누락관측0/DOM미검증. 호출전삭제앱범위·조건부인증2관계및오연결금지기준고정. 운영Reviewer1HTTP20012.843초34336보고토큰,카드0/미검토0/completed이나필수0/2. 오연결0은빈결과로품질성공아님. 기존Linker/QualificationAudit에행위자·방법·대상·결과분리이미존재확인/중복구현안함. 운영변경없음/목표active/대표예시선별질문대기.
+
+## B800: 관계 유형 명시 후보5/8, 별개효과·도입부 오연결 잔존
+
+[B800 기록](../research/context-guard-b800-2026-12-06/README.md). PairProbe연구옵션typedPairRelations추가,유형/최종판정불일치미검토유지·통합양성제안차단회귀. 같은8쌍/원문/100예시/MEDIUM,지침과relationType필드만변경. 1HTTP2005.181초32013보고토큰. 3/8→5/8이나별개결과·도입부를scope로오연결/불충분인용잔존. 단일개발회귀,운영미승격. 전체751개738통과13skip/bootJar성공. 같은8쌍지침누적반복중단,기존대상·행동·상태추출구현확인후새자료비교예정. 서버B782/전체목표active.
+
+## B799: 8쌍 축소 진단도 오연결 — 단순 배치 조절 미채택
+
+[B799 기록](../research/context-guard-b799-2026-12-06/README.md). B798의연속25~32번8쌍만요구,실제pairs외원문/지침/설정동일/100예시확인. 503→200/8.279초/성공31913보고토큰. 원문대상교환은줄고5→6예외복구이나별개결과·도입부·대체경로를오연결,관계라벨3/8. 형식미검토0이품질증명아님. 인용0번만으로예외뒤문장근거빠짐도잔존. 연구자선택실패진단/미사용평가아님,배치축소운영미채택. 평가오답/이유저장(자동모델전송아님). 운영B782/목표active.
+
+## B798: 40쌍 출력 완성 회복, 대상 혼동과 예외 누락은 잔존
+
+[B798 기록](../research/context-guard-b798-2026-12-06/README.md). B797과 실제요청동일/추론HIGH→MEDIUM만 변경,전체100예시확인. 1HTTP20017.638초41949보고토큰/STOP40판정이나4인용오류·5→6예외누락·p280다른원문설명. 의미품질실패로미채택. 별도API0 round-robin순서 연구옵션으로322쌍보존/첫40모든14조건분산,필수관계순위개선·악화혼재. 합산40검토286미검토/partial/유효제안0. 전체749중737통과12skip/bootJar성공. 운영B782/목표active/대표예시질문대기. 다음대량후보의대상혼동줄이기,단순설정반복안함.
+
+## B797: 자동조건14개→전체322쌍, 첫40쌍 출력 한도 실패
+
+[B797 기록](../research/context-guard-b797-2026-12-06/README.md). 기존inventory가실제로조건14수집(1HTTP20019.559초35479토큰), PairCoverage에전쌍보존 lexical-v1 순서만추가/미검토유지테스트. 자동322쌍9묶음,사전고정첫40쌍만호출. 503→200/37.094초/46893알려진토큰이나MAX_TOKENS(추론9081+최종2904)실패. 합계3HTTP82372보고토큰+503미상. 잘린판정미채택/322모두미검토. 의미판정실패와구분. 다음조건별순서분산/출력예산분리조정검토. 운영B782/목표active/대표예시질문대기.
+
+## B796: 후보를 사람이 주면 관계 판정6/6, 자동 발견은 미검증
+
+[B796 기록](../research/context-guard-b796-2026-12-06/README.md). 기존 PairProbe에 전체100예시 연결/후행옵션 추가 후 GitHub 관련3·무관3 수동후보 진단. 1HTTP20015.641초35452토큰, 관련3/3·무관3/3·미검토0. 자동발견/미사용성능으로집계금지. pair-4설명에무근거영향없음보장잔존/문구품질실패. 다음 기존 PairCoverage 자동후보+검토우선순위/미검토보존 검토, 조건수집누락별도. 운영B782/목표active/대표예시질문대기.
+
+## B795: 원문 연결 작업지침 후행 비교도0/3
+
+[B795 기록](../research/context-guard-b795-2026-12-06/README.md). Reviewer연구옵션taskPromptLast추가/기본false. GitHub동일자료입력·스키마·설정보존,전체100예시뒤로작업지침이동. 2HTTP503→20017.975초/성공알려진37299토큰(503미상). card0/completed/미검토0/필수0/3변화없음. 출력검증에서본변화일반화금지,반복배치실험중단. 다음기존조건-대상쌍대조코드재검토,목표active/서버B782/대표예시질문대기.
+
+## B794: 새 GitHub 안내문에서 관계 생성0/3 — 검증기 이전 단계 실패
+
+[B794 기록](../research/context-guard-b794-2026-12-06/README.md). Firefox직접HTML로딩오류1구간이라AI미호출/수집실패보존. 새GitHub멤버제거원문23구간추출,사전포크예외/소유자권한/SCIM수동제거조건3관계로평가. 운영검토카드0/completed미검토0이나필수0/3. 카드없어B793출력검증미호출,빈출력성공처리안함. 다음우선원문조건→적용대상연결복구,출력문구검증과구분. 운영B782/목표active/대표예시질문대기.
+
+## B793: 검증 대상 구절 주소화로 실제 오답 비교 통과
+
+[B793 기록](../research/context-guard-b793-2026-12-06/README.md). 연구용 candidateQuoteReferences로 입력 필드 구절번호만 받아 서버복원, 누락/중복/범위초과/재작성quote거부. 기존원문주소유틸재사용, 의미주장분류라고간주하지않음. 전체100예시+task후행, 동일Bitwarden개발회귀1HTTP20017.552초36734토큰. 오답2표시/정상2통과·문구변조없음. 미사용성능증명아님/운영미승격. 전체745중732통과13skip/bootJar. 다음새자료평가진행:Firefox직접HTML은로딩오류뿐이라AI미호출,GitHub멤버제거문서로변경. 서버B782/목표active.
+
+## B792: 작업지침 후행 단일 비교 — 판정 변화·문구 변조 잔존
+
+[B792 기록](../research/context-guard-b792-2026-12-06/README.md). 전체100예시 유지하고 작업지침만 뒤로 옮긴 연구옵션. 실제 정규화 전송 contents/config 동일확인(준비파일문자열은 Map키순서로 차이). 동일Bitwarden회귀1HTTP20022.486초38759토큰. 두 무근거 보장 raw판정 supported→absent이나 field-6문구재작성으로 candidate_coverage 거부. 단일비교라효과인과/안정성미확인,운영미승격. 다음 기존원문인용주소방식 재사용해 검증대상문구도 서버복원 검토. 대표예시질문대기/정책미변경,목표active/서버B782.
+
+## B791: Groq 한도·실전송 검사 보완, 새 플랫폼 조건 연결1/2
+
+[B791 기록](../research/context-guard-b791-2026-12-06/README.md). 공식및계정기존헤더GroqTPM8K확인,100예시입력약29K요청비교는미실행. 대표예시사전고정실험여부사용자질문대기/선별미적용. Groq변환후최종system전체예시검사및해시기록추가;전체742중729통과13skip/bootJar. 새StackOverflow댓글안내HTML보존/22구간운영추출후첫평가1HTTP20016.694초36295토큰,100예시누락0. 알림8→9정확,권한1→본인게시물예외3누락/필수1/2. 모순오탐없음,completed미검토0이어도품질실패. 운영B782그대로/목표active.
+
+## B790: 개별 주장 검증 연구 후보 — 형식 거부·의미 실패
+
+[B790 기록](../research/context-guard-b790-2026-12-06/README.md). ContextGuardAtomicAudit 연구 옵션 추가, 원문 근거 없음과 반대됨 구분·반례 강제 제거·답변 구절 전체 복원 및 정확한 근거 인용 검사. 기존 claim-audit 기본 유지. 100예시전문전달확인, 동일Bitwarden회귀1HTTP200/7.327초/31,186보고토큰(추론미보고). 대상문구변조로 candidate_coverage 거부. 원시응답은 두 무근거 보장을 여전히 supported 처리, 이유에서 ‘명시안됐으나수용가능’ 정당화. 운영미승격, 서버B782유지. 동일자료 프롬프트누적 재호출 중단, 다음 좁은 판단단위·모델/문맥 비교 검토. 전체목표active/미사용평가미완료.
+
+## B789: 문구별 검증기도 근거 없는 보장을 놓침
+
+[B789 기록](../research/context-guard-b789-2026-12-06/README.md). 기존 연구용 세 Audit 요청에 전체 오답 예시를 연결하고 직렬화 검사 테스트를 추가했다. 기존 공통 전송 검사는 누락 요청을 차단하므로 예시 없는 실험을 다시 진행한 것은 아니다. Bitwarden 저장 오답 두 개·정상 대조 두 개에 전체100예시를 실제 전달했다. 1HTTP200/13.644초/34,621토큰. 근거 없는 영향 부재 보장 탐지0/2, 정상 대조 통과2/2. 단순 별도 검증 호출은 운영 미채택. 다음 개별 주장 분해·직접 근거 대조 후보 검토. 미사용 평가 아님, 운영B782/전체목표active 유지.
+
+## B787/B788: 전송 보존 확인·개발자 커뮤니티 신뢰성 조사
+
+[B787](../research/context-guard-b787-2026-12-06/README.md): 실제HTTP최초/503재시도본문동일테스트추가.완전object분기후보736중723통과13skip/bootJar.2HTTP20039.712초84290토큰.100예시누락0,관계2/3/피상적비교로completed미검토0이나품질실패.운영미승격/서버B782.
+
+[B788](../research/community-reliability-b788-2026-12-06/README.md): 사용자요청으로커뮤니티·공식지침·Elicit논문조사.추가생성호출0.전체오답보존과매호출전부전달구분,대표예시실험/주장별근거검증/unknown경로/미사용평가제안.현재100개전달정책미변경,선별시에도버전별필수예시실전송검사유지해야함.이미시도한단계분할을새해법으로주장하지않음.전체목표active.
+
+## B786: 대조 선행 후보 — 일부 복구·스키마 비준수와 보장 발명
+
+[B786](../research/context-guard-b786-2026-12-06/README.md). crossSourceReview속성순서대조선행/anyOf조건분기추가.전체735중722통과13skip/bootJar성공.동일Bitwarden2HTTP20032.071초기록80779토큰,100예시검토·보완누락0.기대관계2/3,오프라인예외누락+context1/2영향없음보장발명.실제요청에anyOf있으나빈비교자기완결응답발생→서버검사미검토14partial.형식수용과강제구분.운영미승격/서버B782.다음완전object분기계약검토및의미오류별도평가,목표active.
+
+## B785: 대조 증거 연구 후보 — 누락 노출 개선, 의미 품질 미달
+
+[B785](../research/context-guard-b785-2026-12-06/README.md). crossSourceReview연구옵션/검토·보완에다른원문인용비교필수검사.기본운영미변경.전체735중722통과13skip/bootJar성공.100예시검토·보완모두누락0,Bitwarden회귀2HTTP20043.608초86797토큰.3기대관계중1복구,나머지누락/비교빈배열반복으로미검토21partial.근거없는완료노출은개선이나품질·지연미달,운영미승격.서버B782유지.다음작업실제대조수행단위검토,목표active.
+
+## B784: 새 Bitwarden 안내문에서도 관계 누락
+
+[B784](../research/context-guard-b784-2026-12-06/README.md). 미사용URL 원본HTML 기본보이는탭37구간(메뉴잡음포함),전체탭/브라우저매핑미검증.100예시전문누락0.2HTTP503→20022.711초/알려진38114토큰. completed/카드0이나 사전3관계모두누락:오프라인26→인터넷필수30,기본잠금24/25→예외29,기본암호18→PIN19. 자기문장설명을전역자기완결로오판. 운영B782그대로. 다음 작업은 이 부정판정의 비교 방식 보완; 이자료수정사용후미사용집계금지. 목표active.
+
+## B783: 권한 연결 복구와 예외 연결 소실이 동시에 발생
+
+[B783](../research/context-guard-b783-2026-12-06/README.md). 교육사용 Discord 회귀/실요청100예시 전문누락0. 운영검토1HTTP20016.096초36455토큰. 절차4·8→권한2복구, 기존1→20리액션예외소실. completed/미검토0이나 의미품질실패. 단일호출로 예시 효과 인과 주장 금지. 코드·서버B782유지,추가호출없음. 다음 미사용 평가와 기존 회귀 구분,자기완결 오판은 예시만으로 해결되지 않음. 목표active.
+
+## B782: 조건 충족→확인 절차 약화 오답 반영
+
+[B782](../research/failure-lessons-b782-2026-12-06/README.md). B723 실제 원문/응답 대조 후 상태 조건·양쪽 라이선스 공동 의무 보존 예시 추가(99→100), KO/EN 동시 반영. 전체731중718통과13skip/실패0·bootJar성공. 실제 JAR100예시 확인 후 tmp/runtime-b782/scrollfact.jar 반영, health200/계정행동일, launcher51102. API0, 실모델 품질 향상은 미검증. B725기술수정/B726의미오류 대기 구분 기록; 전체 과거 감사는 미완료. 직전 상태 재확인만으로 품질 진척으로 세지 않음. 목표active.
+
+## B781: 실제 오답99개·영문26개 정비
+
+[B781](../research/failure-lessons-b781-2026-12-06/README.md). source/bad실저장·good검토자작성 구분하여최근오답6추가(93→99). 영문26개title/why/boundary임시한국어완전번역. 모든source/bad/why/good/boundary직렬화본문포함검사강화. DiscordTimeOutFAQ는이후교육사용회귀. 과거README오류기록검토대기목록생성,자동B번호매칭은완전감사아님/전체과거오답수록미완료. API0,의미품질향상미검증. 전체731중718통과13skip/실패0·bootJar성공. 서버tmp/runtime-b781/scrollfact.jar에99예시패키징확인후반영,health200/계정전체행동일,launcher50043. 목표active.
+
+## B780: 새 Discord 평가·정상 보완 응답 거절 버그 수정
+
+[B780](../research/context-guard-b780-2026-12-06/README.md). linkRef단일형식수용되나Zotero HIGH출력한도/중간추론응답완성도정상연결1·미해결30,후보미채택. 새DiscordTimeOutFAQ HTML403→공식API body원형26문단,현재운영검토2HTTP200/26.802초. 반응금지↔기존반응참여예외정확,권한조건연결누락. 실제동일카드+대체메타데이터반복이전체보완거절원인임확인,정확한기존index·내용동일한경우만무시수정. 저장응답재생으로미검토6→0/카드동일,의미무누락성공아님. 전체730중717통과13skip/실패0·bootJar성공. 서버tmp/runtime-b780/scrollfact.jar,health200/계정전체행동일,launcher49203. 다음최근오답교육추가/영문번역과전체과거실패감사우선;연결연구후보운영미승격. 목표active.
+
+## B779: 자기 연결 거부·대형 스키마는 제공자 복잡도 한계
+
+[B779](../research/context-guard-b779-2026-12-06/README.md). B778조건31개새계약회귀1HTTP200/19.288초35007토큰,30후보자기연결거부/정상0 partial. 93예시누락없음. 자기출처제외anyOf/고정조건키schema두후보는각1HTTP400 provider_schema_complexity로답변없음;이형태추가호출금지. 연구옵션만보존/운영미반영. 다음허용조건-주장쌍참조방식등공통단순schema로제약표현검토. 새자료DiscordTimeOutFAQ검색만/원문수집미완료. 목표active/서버B776.
+
+## B778: 조건은 수집되나 연결 없음 오판 — 부정 판정 비교 근거 추가
+
+[B778](../research/context-guard-b778-2026-12-06/README.md). 기존inventory/linker/claimReview 전체93예시연결. Zotero회귀 조건31개수집(21.372초33549토큰)→정답미주입연결14.763초32703토큰,모두self_contained/연결0. 두요청200/예시누락0. 이후연구용 no_applicable_claim+consideredClaims 비교근거 계약추가:비교없음/자기·외부·변형인용은미해결. 후보실모델미검증,다음새계약회귀후미사용자료평가. 운영서버B776유지/목표active.
+
+## B777: 93개 전달 검증 후에도 제한 연결 누락 재현
+
+[B777 검증](../research/context-guard-b777-2026-12-06/README.md). 실제 systemInstruction에93개 누락0,검토/보완 모두확인. 같은Zotero20원문 회귀: 질문형43.067초/80935토큰 partial(보완반복),운영기본35.818초/37683토큰 완료표시지만6→9 WebDAV 개인용제한연결누락. 가능→의무문장도잔존. 두작업총4HTTP,품질통과아님/새자료평가아님. 다음제한→적용주장 역방향연결의 명시검토,기존inventory/linker재사용우선. 서버B776유지,목표active.
+
+## B776: 필수 오답 예시 전송 누락 차단 (2026-12-06)
+
+사용자 지적에 따라 품질 연구보다 요청 무결성 복구를 우선한다. 연구 시간 10시간 전에 마무리하라는 기한을 유지한다. ContextGuardReviewer의 검토/재검토에 기존 예시집이 전달되지 않았고 B773 댓글 묶기는 전용 지침만 사용했다. 이 요청들의 응답은 당시 설정의 관찰 기록으로 보존하되 **전체 오답 예시를 적용한 개선안의 효과를 판정하는 근거로 사용하지 않는다.** 기록을 소급 변경하거나 모델 자체의 실패로 일반화하지 않는다.
+
+현재 예시 93개(기존67+최근26). 전체 연구 오답을 빠짐없이 수록했다는 최종 감사는 아직 완료되지 않았다. 최신 예시집 전체를 Context Guard 검토·재검토 및 댓글 읽기·묶기에 연결했다. FailureLessons는 마커 존재만으로 통과시키지 않고 현재 KO/EN 본문 전체와 단일 마커를 검사한다. Gemini 본문/구절/댓글/맥락 검토 호출은 callWithLessons에서 **직렬화된 실제 systemInstruction**을 전송 전에 검사한다. 빠짐·잘림·변조·중복이면 prompt_material_missing으로 HTTP 호출 전에 중단한다. 로그는 요청 SHA-256과 요청 ID 및 통과 상태만 남기며 키나 원문은 기록하지 않는다. QualityResearchRunner의 직접 호출도 검사하고 검증 해시를 원장에 남긴다. 예시 없는 기준선 실험을 다시 할 경우 암묵적으로 우회하지 말고 별도 명시적 실험 계약과 평가 제외 규칙부터 마련해야 한다.
+
+검증 범위: 예시집 무결성은 판단 품질이나 기본 지침의 의미적 충분성을 보증하지 않는다. 모델 탐색용 단순 연결 점검은 분석 요청이 아니므로 예외다. 이 검사로 외부 API 품질이 개선됐다고 주장하지 않는다. 영문 신규26개 설명 번역과 전체 과거 오답 감사는 후속 작업이다. [검증 기록](../research/prompt-integrity-b776-2026-12-06.json): 전체724개 중711통과/13환경 의존 생략/실패0, bootJar 성공. HTTP 없는 누락 차단 회귀 통과. 서버 tmp/runtime-b776/scrollfact.jar 반영, health200, 계정 전체행 해시 동일, launcher46558. 외부 AI 호출0이며 의미 품질 향상은 아직 검증하지 않았다.
+
+
+## 원문 해석 후보·새 사진 대화 실패 — B774 (2026-12-06)
+
+목표active. [B774](../research/context-guard-b774-2026-12-06/README.md). 기존원문읽기+전체lessons에확신/이유/조건보완addon. SO회귀2HTTP503→200/20771토큰:원인추정줄지만and대신&추가/부자연스러운말남음. 새photo.SE92776질문답변8(API텍스트만,HTML403,DOM·이미지미검증)기존503→200/21704토큰. 후보첫2HTTP503→동일입력재개응답,6조건보존개선/3·4불확실성유지하나1보통속도정상조건→문제없을가능성변형·특수삼각대모드누락/7명시이유빈칸. 후보미채택·운영코드변경없음·서버B773유지. 총8HTTP/알려진64873토큰(503미보고). 다음기존CommentPositionsResearch(대상별입장+이유참조)활용해한댓글한입장압축의조건손실검증,새스키마중복제작금지. 전체목표미완료.
+
+## 새 Stack Overflow 평가·분류 지침 운영 적용 — B773 (2026-12-06)
+
+목표active. [B773](../research/context-guard-b773-2026-12-06/README.md). 새질문4740419+답변7개;HTML403→공식StackExchangeAPI withbody,has_morefalse. 텍스트의미평가이며실제DOM검증아님(API selector). 운영2HTTP200/6.514초40271토큰:가독성1·5병합적절,설명4+권고6혼합/원문I believe확신소실·7원인추가. 변경없는B772cluster후보같은읽기재사용1HTTP200/2.569초3577토큰:1·5병합유지/4·6분리/3·7분리. 총43848토큰. 후보prompts/perspective-clustering.en.txt로운영분류만적용,첫읽기는기존전체FailureLessons유지,분류는전용지침만. 통합시이전별칭/대상/허용→의무금지명시보존문장추가(실호출과바이트동일주장금지). 스키마·인용/이유/배정·재시도불변. 의미전체완료아님:첫읽기이유/확신오류·후보제목강도남음. 전체720개 중707통과/13환경의존제외,bootJar성공. 서버tmp/runtime-b773/scrollfact.jar 반영,health200/계정전체행해시동일,launcher44181. 다음원문읽기에서추측·조건·이유정확성보완및새자료계속.
+
+## 댓글 연구 입력 복구·관점 합침 비교 — B772 (2026-12-06)
+
+목표active. [B772](../research/context-guard-b772-2026-12-06/README.md). B771정정: 운영Original은본문ContextGuard/댓글Perspective별도이며본문검토제외자체는댓글누락증거아님. 실제연구QualityRunner는별도comments배열무시. ResearchPassages 통합/분리양식결합·동일중복통합/상충ID거부·회귀2/본문댓글수별도원장. 같은포럼 운영댓글분석첫실행2HTTP200/8.356초45142토큰:12댓글전부인용복원,그러나반대입장8·9·10·11·12를공방그룹으로합침/요청6과응답7도합침/이유과잉인과남음. 기존읽기재사용영문간결cluster후보1HTTP200/3.253초6234토큰,11그룹·반대입장/요청응답분리(10·12병합). 첫읽기오류잔존/과분할검증필요/후보미승격. 총3HTTP51376토큰. 다음다른플랫폼미사용대화평가필요. 서버B771유지,코드변경연구도구만.
+
+## 포럼 댓글 수집 복구·검토 범위 오류 — B771 (2026-12-06)
+
+목표active. [B771](../research/context-guard-b771-2026-12-06/README.md). 기존NASA wholeParagraphAnchor 혼합길이계약 1HTTP200/15.617초/12555토큰,5→6 LHS1140b 조건카드 적절; 긴문단anchor 자체선택미검증. 새Zotero포럼 최초본문7/댓글0실패. ForumMarkup 도메인무관 Vanilla 명시계층/유일주게시글/댓글작성자 연결,인용·숨김·임의Message차단. 수정후본문3/댓글12/Chrome15모두원문일치. 회귀2추가,전체718/705pass13skip·bootJar. 운영검토실험503→200/6.875초/4316토큰했으나 ContextGuard는body만전송하여댓글12개빠짐: 카드0completed를댓글품질성공으로세지않음. 다음댓글관점분석운영경로·플랫폼별검토범위확인필요. 서버tmp/runtime-b771반영,계정DB해시검증 deployment.json. 연구옵션기본비활성. 최초실패/후회귀/범위잘못된AI실험구분. 총3HTTP16871토큰. 전체목표미완료.
+
+## 문단 anchor 후보·새 CERN 평가 — B770 (2026-12-06)
+
+목표active. [B770](../research/context-guard-b770-2026-12-06/README.md). wholeParagraphAnchor 기본비활성옵션:≤1200 UTF16 anchor sourceId만→원문전체,긴문단기존part범위(임의자르기없음),related/질문근거기존주소. request/restore/partial/repair/GroqReplay·prepare연결,테스트3. Zotero동일Groq시도HTTP413 TPM8000/request16223 0.358초/생성없음·재시도안함. 새CERN ALPHA2023 처음22구간/Chrome22일치,뉴스목록·태그혼입남음. Gemini기본지침+wholeAnchor1HTTP200/18.721초/13565토큰,6전체→12정밀도20%g카드1 적절구체화,다른20%출구비율/미래계획/타실험혼동카드없음(모든의미검증성공증거아님). 이미정밀도명시되어필수경고는아님. 전체716/703pass13skip·bootJar. 긴문단혼합anyOf실호출·Zotero회귀비교미검증,서버B768유지미배포. 다음범위·의미분리검증계속. tmp/context-guard-b770/fresh원본·사전체크·응답보존.
+
+## 질문·근거 후보 및 Gemini/Groq 비교 — B769 (2026-12-06)
+
+목표active. [B769](../research/context-guard-b769-2026-12-06/README.md). ContextQuestionReview 연구옵션(question/answer/answerScope/answerEvidence파트주소)·원문주소/외부ID일치/local↔outgoing카드모순검증. 기본비활성 withQuestionReview/runner questionReview. GroqReplay case.questionReview동일검증. Zotero회귀Gemini1HTTP200/15.604초/12692토큰/카드0: 조건읽지만쉬운회상질문으로local판정. 동일요청Groq120bmedium1HTTP200/20.762초/16146토큰/6카드:6→9의도맞으나anchorpart0은다른주장(허용문장은part1),6·9local판정과outgoing카드충돌/일반절차과잉연결·내부ID·평어. 총2호출28838토큰,채택안함. 모순검증재생partial6·9/카드2(품질통과아님). 전체713/700pass13skip·bootJar. 서버B768유지미배포. 다음문단ID·문단내인용범위·의미관계오류분리,anchor선택단순화후새자료평가. tmp/context-guard-b769실호출·재생보존.
+
+## 실호출 교체 검증·새 Zotero 실패·서버 반영 — B768 (2026-12-06)
+
+목표active. [B768](../research/context-guard-b768-2026-12-06/README.md). 기존캡처초기응답→현재운영보완request 실호출1HTTP200/14.491초/15930토큰,교체index0·1정상/중복없음. 빠진조건실제추가안해partial4·5유지(의미성공아님). 새Zotero sync 최초20구간/Chrome20일치,운영기본1HTTP200/15.263초/11984토큰,21reviewed지만카드0·WebDAV개인범위/파일별도설정연결누락. 총2호출27914토큰,후보기본비활성. B766목록items·B767명시교체를검증빌드로서버반영 tmp/runtime-b768/scrollfact.jar,launcher40326,health200,계정DB전체행해시불변(deployment.json). 동일전체708/695pass13skip. 다음질문답변+근거연결후보로조건독해와관계부정분리,새자료평가계속. 원본/사전체크/응답tmp/context-guard-b768/fresh.
+
+## 지침 비교 실패·명시적 보완 카드 교체 — B767 (2026-12-06)
+
+목표active. [B767](../research/context-guard-b767-2026-12-06/README.md). Nextcloud회귀동일입력기본items-only 2HTTP/45.633초/37070토큰 partial; 간결readingPathReview후보2HTTP/45.799초/34322토큰 completed이나복원경계누락·반복설명·보완전후중복. 총4HTTP200/71392토큰,후보기본비활성(의미개선실패). 운영repair요청replacesDecisionIndex(-1새카드/이전decision인덱스)추가,동일kind/anchor·기존모든related인용포함/유효인덱스·중복교체검증후명시교체,별도카드보존. 기존실패트랜잭션유지. 3테스트추가(후보격리1/교체2),전체708/695pass13skip·bootJar. 캡처응답에인덱스수동주입오프라인재생5→3,모델인덱스생성아직미검증. API인수인계items설명갱신. 서버B765유지·미배포. 다음실호출repair계약검증/새자료와회귀분리/의미누락해결계속. tmp/context-guard-b767에baseline프롬프트·모든실호출·오프라인재생보존.
+
+## 새 Nextcloud 평가·목록 항목 보존 — B766 (2026-12-06)
+
+목표 active. [B766](../research/context-guard-b766-2026-12-06/README.md). 새 deleted_file_management 실제33구간 Chrome33일치. 운영HIGH 1HTTP200/17.342초/13756토큰,34reviewed지만카드0: 복원-영구삭제/용량정리-최소보관기간 연결누락. 사전6체크는정답카드6개아님(정상절차·이미default인규칙도포함),0/6수치화금지. SourceList.items 선택필드로같은li의여러문단경계보존·중첩분리·투영·구JSON호환. 전체705/692pass13skip·bootJar. 실문서33원문IDselector동일/14,15와16,17항목분리. 구조개선만이며AI개선아직미검증,서버B765유지·미배포. 다음조건관계누락계속보완/새자료분리평가. 원본tmp/context-guard-b766,회귀tmp/context-guard-b766-regression.
+
+## 별표 주석 연결·서버 반영 — B765 (2026-12-06)
+
+목표active. [B765](../research/context-guard-b765-2026-12-06/README.md). SourceReferenceContext지역목록별표주석연결/유일기호·경계·숨김·댓글·강조·중복검증,회귀2. 전체704/691pass13skip·bootJar. Proton87본문동일,19→23/20→24읽기경로추가. 운영실호출2HTTP200/32.730초/36559토큰,편집자권한누락복구·목차중복없음;나가기주의여전히누락/단일회귀·여러변경효과분리안됨/품질미완료. 수집층수정서버반영:tmp/runtime-b765/scrollfact.jar,launcher38827,server.log,health200/profile해시불변. 연구옵션기본비활성. 다음새자료주석오연결평가및동작결과조건누락보완.
+
+## 제목 이동 목록 판별 — B764 (2026-12-06)
+
+목표active. [B764](../research/context-guard-b764-2026-12-06/README.md). NavigationChrome순수내부링크목록→유일실제제목/동일텍스트일때만목차제외,설명/근거/참고문헌/중복ID보존회귀2추가. Proton95→87,제외8하위목차/Chrome87일치/이미지22유지. 상위목차는텍스트불일치·없는fragment때문에남음/중복안내완전해결아님. AI0/서버B755미배포. 별표참조·목차잔여·의미누락계속해결필요.
+
+## Proton 첫 운영 의미평가 — B763 (2026-12-06)
+
+목표 active. [B763](../research/context-guard-b763-2026-12-06/README.md). 실제95구간+제목 운영Reviewer첫의미평가(추출은B762회귀).2HTTP200/40.072초/43016토큰.3카드:27→31앨범대상,33→34사진플랫폼타당,3→31목차중복.28→32Editor별표권한및나가기75/79/82→76주의누락.96reviewed/completed이지만품질미통과.100명/100장오연결없음은관련안내미생성이라성공증거아님. SourceReferenceContext현재fragment만지원·텍스트별표없음,context빈필드생략정상. 다음주석/목차구조보강및새자료분리평가. 서버B755/코드변경없음/전체미완료.
+
+## 이미지 수집 전체거부 수정 — B762 (2026-12-06)
+
+목표 active. [B762](../research/context-guard-b762-2026-12-06/README.md). HtmlParser 이미지20상한제거/전체URL·설명보존,25그림마지막캡션·문장·선택자회귀1개. 실제Proton 이미지22/본문95추출·Chrome95일치. 하단연락처5혼입남음/무조건article축소안함. AnalysisService 기존이미지별실패/전체12MB예산상태유지,AI이미지분할신규구현아님. AI0/서버B755미배포/전체미완료.
+
+## Groq 비교·새 Proton 추출 실패 — B761 (2026-12-06)
+
+목표 active. [B761](../research/context-guard-b761-2026-12-06/README.md). 기존동일10쌍 Groq gpt-oss120b medium1HTTP200/11.532초/12045토큰. p4누락회복하나p2반대조작/p3세포돌기/p6대사오연결. p5타출처범위인용,p10관찰충돌미검토. 모델교체미채택. 새로운Proton drive-album-share-manage 실제HTML첫추출too_many_images(20상한),main95구간하단연락처혼입,AI0/매핑미실행. tmp/context-guard-b761/fresh/원본·해시·오류보존. 다음본문영역/이미지많은문서전체거부개선,동일결과·방향관계검증. 서버B755/코드변경없음/전체미완료.
+
+## 범위 판정 모순 검증 — B760 (2026-12-06)
+
+목표 active. [B760](../research/context-guard-b760-2026-12-06/README.md). PairProbe.scopePairEvidence 범위차원/양쪽인용/긍정충돌검증·회귀2개. 동일40쌍1회MAX_TOKENS실패,자동첫10쌍1회10응답중7개범위긍정↔최종부정충돌미검토. p4범위인용맞지만p10탐색라벨등범위오판도있어강제긍정변환금지. 총2HTTP200/33572토큰,24.328·7.910초,503없음. 품질미통과/연구옵션만/서버B755. 다음동일작은입력다른무료모델비교로모델·계약문제분리후새글평가. 전체미완료.
+
+## 조건 수집·관계 판정 실패 분리 — B759 (2026-12-06)
+
+목표 active. [B759](../research/context-guard-b759-2026-12-06/README.md). 기존ScienceDaily 전체조건수집10후보9출처→자동360쌍/9묶음. 첫40쌍만실호출,전부no_dependency. 제목→늙은쥐실험p4가후보/관찰에는있으나조건관계아니라며거부: 탐색아닌관계의미판정실패. 합산partial/40검토320미검토/링크0. 2HTTP200/26831토큰/수집10.741초·관계19.040초. 무익한나머지8묶음미호출. 다음 scope를조건문으로좁히는판정계약개선,다른대상/조작오연결방지와새자료평가별도. 코드변경없음/서버B755/전체미완료.
+
+## 동일출처 검토근거 후보 미채택 — B758 (2026-12-06)
+
+목표 active. [B758](../research/context-guard-b758-2026-12-06/README.md). ContextInspectionEvidence basis/claimQuote/localScopeQuote 후보·동일출처/필드/판정검증, 실패uncertain 및기존보완연결. Reviewer.withInspectionEvidence 연구옵션/runner설정/회귀3개. ScienceDaily기존회귀실호출1HTTP200/23.888초/18069토큰: 정확인용은제출하나제목·캡션을independent로분류,카드0·범위누락동일. 의미개선실패/기본미활성/서버B755유지. 더긴지침반복대신기존조건후보·관계비교도구의운영결합과비용·오연결문제를검토할것. 전체미완료.
+
+## 운영 실호출 의미 누락 확인 — B757 (2026-12-06)
+
+목표 active. [B757](../research/context-guard-b757-2026-12-06/README.md). 검증된 추천피드 뒤 순수링크제외·설명/근거/참고문헌보존 테스트보강. ScienceDaily40구간/핵심14보존/Chrome40일치. 운영 ContextGuardReviewer 실제호출+지침후보 비교2HTTP200/25101토큰,각12.023·17.432초. 둘다카드0/형식completed이나 제목·사진설명의쥐실험범위 누락. 후보는제목에없는범위를self_contained이유로끌어옴. 효과없어프롬프트원복·후보tmp보존. 자료는B756이후회귀로분류. 다음 self_contained의동일출처주장·제한인용검증 구현검토;모델자기보고를의미완료로간주금지. 서버B755유지/전체미완료.
+
+## 미사용 기사 수집 오염 발견 — B756 (2026-12-06)
+
+목표 active. [B756](../research/context-guard-b756-2026-12-06/README.md). 첫 ScienceDaily 기사 실제 추출72개에 추천목록 혼입 발견. NavigationChrome 범용 날짜·제목·요약 반복쌍/순수 nav 링크 제외, 회귀2개 추가. 수정 후44개/핵심14구간 보존/Chrome44매핑 일치. 말미 추천링크 남아 수집 품질 미통과. 전체694개(681pass13skip),bootJar. AI0회/운영검토 실호출 미실행, 서버B755 유지·미배포. 최초실패와 수정후회귀 분리. 다음 잔여 혼입 처리 후 실제 ContextGuardReviewer 및 새 사이트 평가.
+
+## 운영 참조 오류 격리·보완 보존 — B755 (2026-12-06)
+
+목표 active/progress. [B755](../research/context-guard-b755-2026-12-06/README.md). 실제 ContextGuardReviewer 첫검토에 restorePartial 적용: 유효카드보존/실패카드제거/관련출처미검토·거부수·partial유지,알수없는출처는전체미검토. 실패출처를보완대상에합치고실패메타데이터전송. 보완은엄격한트랜잭션유지,503실패시첫검토유효안내보존. 회귀3개(모의HTTP공통호출기포함),외부AI0회. 전체692/679pass13skip·bootJar. B755서버배포/HTTP200/profile해시불변,launcher34852,tmp/runtime-b755/server.log. 연구PairProbe전체미승격/새글의미평가아님/전체미완료.
+
+## 참조 복원 재사용·운영 입력 개선 — B754 (2026-12-06)
+
+목표 active/progress. [B754](../research/context-guard-b754-2026-12-06/README.md). 연구PairProbe referencedPairEvidence: A/B고정출처의구간번호→공통restoreQuote정확복원,검증인용합산보존,회귀3추가. 기존RTD10쌍첫호출은글자위치를번호로오해해10미검토. 모델입력에서start/end제거(index/text만),내부위치유지 후 같은지침/schema재호출10복원·미검토0. 의미상p7예외표현과함은남음. 2HTTP14653토큰/503없음. 공통운영quoteParts도주소만제공하도록반영하여B754서버재시작/health200/profile해시불변. launcher34235,tmp/runtime-b754/server.log. 연구판정전체미승격. 전체689/676pass13skip·bootJar. 원문참조개선과의미품질구분/전체미완료.
+
+## 미사용 Read the Docs·인용 오류 개별 격리 — B753 (2026-12-06)
+
+목표 active/progress. [B753](../research/context-guard-b753-2026-12-06/README.md). B752고정 새 hiding-a-version 문서: 실제제목/본문5 Chrome5일치,조건3/자동10쌍. 캡션장식 U+F0C1을 두인용에서잘못복사하여 최초전체검증실패. PairProbe 인용·관찰오류를 관계별 rejectedEvidence/미검토격리로변경·회귀1추가,동일응답재생partial/p5,p6미검토/p7제안. p7관련맥락타당하지만이미A에온라인유지명시되어예외표현은과함; 엉뚱한연결/비공개왜곡은아님. 다른메뉴/비활성화혼동없음. 2HTTP9189토큰/503없음;새자료후오프라인수정은회귀로구분. 서비스B737유지/미승격/전체미완료.
+
+## 조건 문단 문장별 검토 — B752 (2026-12-06)
+
+목표 active/progress. [B752](../research/context-guard-b752-2026-12-06/README.md). PairProbe statementPairEvidence: B원문 무손실 구간ID/효과/판정, 누락·불확실·최종불일치 미검토 유지, PairCoverage가 미검토 긍정 게시차단, 회귀4개. 기존Syncthing19쌍1HTTP12947토큰15.010초/p82,p83모두연결·관찰미응답0. p83는되돌리기시충돌복사삭제근거; 클러스터승리만으로모든수정유실이라고본이전평가교정(복사본보존구분). 단일관측/품질완료아님/비용지연증가. 새Discord forwarding 검색·조회했으나 원본HTML403, DOM/AI미평가로기록. 운영B737유지. 다음 후보고정새원문평가 및 의미/관찰누락분리. 전체미완료.
+
+## 판정 근거 인용과 상태·효과 관찰 — B751 (2026-12-06)
+
+목표 active/progress. [B751](../research/context-guard-b751-2026-12-06/README.md). 연구 PairProbe groundedPairEvidence 옵션: A/B정확인용·관찰을 verdict앞에 생성, 출처별포함/길이/빈값/관찰누락검증,회귀3개. 동일 Syncthing19쌍1HTTP8136토큰8.819초. p82되돌리기 예외복구, p83충돌처리 예외누락유지: 핵심 클러스터버전승리 문장 선택안됨. 인용존재통과는선택완전성·판정정확성아님. 출력/지침함께변경/단일관측/신규자료아님/품질미통과/운영B737유지. 다음 문단명제선택과관찰-판정일관성검토 필요. 전체미완료.
+
+## 상태 종료 조건 지침 비교 — B750 (2026-12-06)
+
+목표 active/progress. [B750](../research/context-guard-b750-2026-12-06/README.md). PairProbe 지침: 다른 동작명도 동일 상태 종료 조건일 수 있음을 예약 유지/취소 예시로 추가. 동일 Chrome40/Syncthing19쌍, 원문/schema고정. Chrome 기존 오연결 감소·p84유지지만 쿠키 허용정책→보관기간 p83 오연결. Syncthing p82/p83 예외 여전히 누락/제안0. 2HTTP16877토큰/503없음. 신규 자료 평가 아님/품질 미통과/운영B737 유지. 다음 지침 추가 반복 대신 실제 인용에 근거한 상태·효과 판정을 먼저 받는 계약과 검증 도입 검토. 전체 미완료.
+
+## 조건·조작 구분과 미사용 문서 평가 — B749 (2026-12-06)
+
+목표 active/progress. [B749](../research/context-guard-b749-2026-12-06/README.md). 연구 PairProbe 지침에 범용 보증/문의 대비와 동작 방향 구분 추가. 기존 Chrome 단축키 오연결은 줄었으나 범위 혼동 남음. 지침 고정 후 최초 Syncthing Folder Types: 본문11 브라우저11일치, 조건9/자동99쌍 전부응답/제안3. 모드 전이는 없으나 로컬변경 보존의 되돌리기·원격충돌 예외(p82/p83)를 놓침. 수집도 section-8 제한 대신 용도 선택, section-9 장치 관찰 차이 누락. 의미품질 실패/서비스 미승격/운영B737 유지. 6HTTP(503 1회 포함), 보고35147토큰+실패미상. 전체678/665pass13skip·bootJar. 다음 단순 실행 절차와 동일 상태를 종료하는 조건을 구분하여 회귀 후 새 자료 평가. 전체 미완료.
+
+## 자동 조합 원문 인접 배치 — B748 (2026-12-06)
+
+목표 active/progress. [B748](../research/context-guard-b748-2026-12-06/README.md). 연구 PairProbe inlinePairSources 옵션: 검증원문에서 A/B텍스트·headingPath만쌍옆추가/원문전체보존/기본ID경로유지,회귀1개. B747자동묶음3의40쌍고정·지침/schema불변확인. 1HTTP9432토큰:긍정0→6/세션종료관계p84복구지만p81/82데이터삭제←새창열기단축키오연결,실행방법부연도조건으로연결. 단일관측/품질성공아님/전체재호출안함/운영B737유지. 다음 실행방법부연과의미제한조건 구분지침을고정입력에서비교하고새미사용글평가. 전체미완료.
+
+## 자동 관계 후보·전체 검토 — B747 (2026-12-06)
+
+목표 active/progress. [B747](../research/context-guard-b747-2026-12-06/README.md). 연구 PairCoverage: 조건출처×다른원문 전조합/자기출처만제외/동일출처조건묶기·candidateIds보존/자동manifest·묶음·합산(변조/중복거부·누락쌍보존),회귀3개. Chrome기존회귀351쌍9묶음/9HTTP41912토큰/응답351이나 긍정0·알려진조건3개놓침. 수동5쌍모두자동후보에포함되어 검색누락과판정실패분리됨. 의미품질실패/비용지연증가/운영B737유지. 다음 자동묶음하나고정 후 A/B원문을쌍옆에배치해 ID조회부담과판정문제를분리하고 이후새미사용평가. 전체미완료.
+
+## 간결한 관계 판정 진단 — B746 (2026-12-06)
+
+목표 active/progress. [B746](../research/context-guard-b746-2026-12-06/README.md). 연구 PairProbe/계약 context-pair-probe 추가: 전체원문+수동선정쌍에 관계유형·이유만, 정답누설차단/ID·중복·누락 검증/항상진단범위표시. Chrome수동5쌍 Gemini/Groq각4/5(서로다른오류), 반복누락 세션종료관계는 둘다찾음. 탐색+출력복잡도 분리근거이나 두요인동시변경이라 기여도분리안됨/전체성능아님. Gemini503후한정재시도성공,Groq정상JSON;총3HTTP6326알려진토큰+503미상. 운영B737유지. 다음 자동후보쌍생성+작은판정연결하여 검색누락/관계오판 분리하고새미사용평가. 전체미완료.
+
+## 무료 모델 동일입력 비교·형식 실패 — B745 (2026-12-06)
+
+목표 active/progress. [B745](../research/context-guard-b745-2026-12-06/README.md). 기존Chrome동일원문/지침/schema: Groq gpt-oss-120b1차HTTP200/8194토큰이나JsonParseException, Gemini7136토큰/제안0·대상14거부. 최종답변만안전보존·파싱위치·미검토지표연구도구보강 후 Groq진단1회HTTP400 json_validate_failed/토큰미상. 총3HTTP/알려진15330토큰+미상. 모델우열판단불가/추가호출중지/운영B737유지. 다음 작은동일입력·간결한판정계약으로 내용판단과출력형식영향분리 필요. 전체미완료.
+
+## 원문 전체 보존 묶음 검토 — B744 (2026-12-06)
+
+목표 active/progress. [B744](../research/context-guard-b744-2026-12-06/README.md). 연구 requestedSourceIds/batches/merge 및 준비·합산도구 추가, 원문전체유지/범위외응답·중복묶음·입력변조 거부/누락원문보존 회귀2개. Chrome본문27+제목1=28,9개씩4묶음. 실행계획3묶음 실수로 누락1을 합산검사에서 잡고 마지막묶음처리. 총4HTTP18867토큰/최종제안0·자기연결7거부·후보14미연결. 미응답원문0과 의미누락0은별개. 품질개선채택안함/도구만보존/운영B737유지. 전체670/657pass13skip·bootJar. 다음 동일입력·계약으로 다른무료모델 제한비교 후 새미사용글평가. 전체미완료.
+
+## 대상별 허용 목록 후보 기각 — B743 (2026-12-06)
+
+목표 active/progress. [B743](../research/context-guard-b743-2026-12-06/README.md). 대상마다 자기출처 제외 eligibleCandidateIds를 붙인 후보는 기존Chrome1HTTP5311ms8651토큰에서 자기연결12→0이나 제안4→0/누락복구없음, 입력3155→6767 증가. 후보 기각, 연구코드 B742 해시까지 정확히복원/실험코드문서보존. 운영B737변경없음. 다음 소규모 주장·조건쌍 검토로 판단단위를 줄여 비교하되 전체범위검토와 의미품질을 분리하고 새자료평가 지속. 전체미완료.
+
+## 주장별 조건 검토 — B742 (2026-12-06)
+
+목표 active/progress. [B742](../research/context-guard-b742-2026-12-06/README.md). 연구 ConditionClaimReview/계약 context-condition-claim-review 추가: 각 원문 대상에 전체조건 비교, 문단 검토누락 unreviewedClaimSourceIds 분리, no_link→자체완결 자동확정 금지, 기존 인용·대상격리 재사용. 회귀6개 추가/전체 backend:test·bootJar 성공.
+
+기존 실패 Chrome1HTTP11.030초7909토큰: 검토27, 제안4(저장범위에 북마크 유지 등), 자기연결12거부, 미연결후보14. 모든창종료→세션종료후삭제 연결은 여전히누락, 일부 단순부연. 연구미승격/운영B737유지. 다음 입력에서 대상별 자기출처 제외 조건후보를 명시하는 구조를 검증하고 또다른미사용글 평가 필요. 전체미완료.
+
+## 자체 완결 지침·새 Chrome 글 누락 — B741 (2026-12-06)
+
+목표 active/progress. [B741](../research/context-guard-b741-2026-12-06/README.md). 일반 예약/복구/안내 예시로 자체완결과 다른 주장 연결을 설명하고 한국어 대상·시점·범위 지침 보강. Pages 회귀1HTTP4400토큰: 자기연결6제거/연결6·자체완결1, 일부 단순 부연·범위 설명 부정확 남음.
+
+고정 후보 새 Chrome 시크릿 도움말27구간/Chrome전부일치. 브라우저 검사 fixture charset누락으로 문자깨짐7건 수정(운영버그로 세지 않음). 조건수집1HTTP4488토큰14개, 연결1HTTP4480토큰 모두self_contained/연결0. 모든창종료→세션종료후삭제 등 필요한 관계 누락. unlinked0은 의미상누락0 아님. 총3호출13368토큰, 전체662/649pass13skip·bootJar. 운영B737/연구미승격. 다음 자체완결 전 실제 다른대상 검토를 구조화하고 또 다른미사용글 평가. 전체미완료.
+
+## 조건별 연결 검토·오류 격리 — B740 (2026-12-06)
+
+목표 active/progress. [B740](../research/context-guard-b740-2026-12-06/README.md). 연구 ConditionLinker 추가: 후보ID별 linked/self_contained/unresolved, 누락 보존, 원문 인용/대상 검증 재사용. 잘못된 대상은 후보별 rejectedTargets로 격리하고 정상 형제 연결은 보존하되 해당 후보는 미해결 유지. 새 회귀7개.
+
+기존 Pages 회귀1HTTP200/3.615초/3813토큰: 연결1개 개선이나 자기연결6개로 최초 검증실패. 저장응답 재검증(추가호출0) 후 proposed1/rejected6/unlinked6. 대상 설명·역할 품질 부족으로 연구 미승격, 운영B737유지. 전체 backend:test/bootJar 성공. 다음 연결 품질 보완 후 후보 고정·새 미사용 출처평가 필요. 전체 목표 미완료.
+
+## 원문 조건 수집 분리 — B739 (2026-12-06)
+
+목표 active/progress. [B739](../research/context-guard-b739-2026-12-06/README.md). 연구 ConditionInventory 추가: 출처 내부 조건을 대상연결 판단 없이 exact quote로 수집, found/none/uncertain, 출처누락과 불확실 보존, 후보 전부 unlinkedCandidateIds 유지. 계약 context-condition-inventory, 준비 conditionInventory:true, 공통연구/리플레이 연결, 회귀5개.
+
+기존 Pages 실패회귀1HTTP3994ms3464토큰/STOP: 요금제·공개범위 등 후보7개 수집/인용일치, 전부 미연결 유지. 단일 회귀의 수집개선이며 완전성·연결품질 증거 아님. tmp/context-guard-b739/link-stage-input.json 원문+raw conditionInventory 보존. 다음 후보ID별 실제대상/자체완결/미해결을 판정하는 연결단계 구현 필요(아직미구현), 통합후 새 미사용 출처평가. 운영B737유지/연구미승격/전체미완료.
+
+## 대상 인용 보강·새 Pages 조건 수집 실패 — B738 (2026-12-06)
+
+목표 active/progress. [B738](../research/context-guard-b738-2026-12-06/README.md). 연구 QualificationAudit claimQuote/claimRole 추가: 원문 연속구절 검증, navigation/uncertain 보류·양끝미검토. Cards 선택인용 그대로 전달. 회귀3개. Dropbox 기존회귀1HTTP14089ms12903토큰: 잘못된 안내anchor9→실제설명11/명령15 개선, 다른OS·해제명령 적용누락남음.
+
+새 support.mozilla 문서는 Client Challenge라 평가제외/AI0. 새 docs.github.com Pages 소개22구간/표1/Chrome22일치. 고정 후보 첫 평가1HTTP6609ms4904토큰: 모두none/연결0, 요금제·공개범위조건2→호스팅설명1 연결누락. 총2호출17807토큰. 운영B737유지/연구미승격. 다음 출처내부 조건후보 수집을 대상연결과 분리해, 연결못찾음을 조건없음으로 기록하지 않는 구조 필요. 전체미완료.
+
+## 새 Dropbox 글 SVG 오연결 수정·첫 의미 평가 — B737 (2026-12-06)
+
+목표 active/progress. [B737](../research/context-guard-b737-2026-12-06/README.md). 의미 후보 B736 고정, 새 help.dropbox.com/sync/ignored-files 첫 평가. 최초116구간 중 SVG title 아이콘6개가 Chrome 연결 실패. HtmlParser SVG 내부 title/desc/metadata 제외(경계 생성 안함), 일반 본문·figcaption 보존 회귀2추가. 110구간 전부 Chrome 일치, 기존9사이트 passage/comment 완전 동일. 전체647/634pass/13skip/bootJar.
+
+고정 의미 감사1HTTP15.887초13797토큰: 조건2개 발견했지만 모두 실제 주장 아닌 지침 안내 section9에 연결, 위치 수정 조건의 무시 해제 적용도 미표시. 같은 문단에서 완결된 병합 조건은 별도 연결 부재를 오류로 세지 않음. 도움말·커뮤니티 링크 잡음 남음. 연구미승격, 다음 실제 주장 후보와 적용 대상 여러 개 연결 검토. 운영B737에 SVG수집 수정만 배포, launcher26964/tmp/runtime-b737/server.log, health200/profile전행해시불변. 설치확장E2E미검사/전체목표미완료.
+
+## 방법 적용 범위·제목 배치 비교 — B736 (2026-12-06)
+
+목표 active/progress. [B736](../research/context-guard-b736-2026-12-06/README.md). 연구 QualificationAudit에 claimAction/qualifierAction/applicability 추가. different_action/uncertain은 heldLinks로 보류하고 양끝 미검토 유지, 카드변환도 보존. 각 원문 옆 headingPath 배치 추가. 신규 회귀3개. Proton 기존 실패 회귀 첫 호출은 연결3/미검토14이나 복구문구52→이메일절30 오연결과 claimAction 데이터유지 추가 왜곡. 제목 인접 배치 두 번째는 모두none/연결0으로 유용성·누락 개선 입증 못함. 총2HTTP19891토큰, 연구미승격/운영B735유지. 다음은 일반 주장과 명시 조건이 떨어진 자료에서 올바른 연결 유지와 다른 행위 배제 동시검증. 전체 목표 미완료.
+
+## 새 Proton 문서 캡션 복구·오연결 — B735 (2026-12-06)
+
+목표 active/progress. [B735](../research/context-guard-b735-2026-12-06/README.md). B734 고정 문구 감사자 합성 익명 대조는 오류4 검출/정상4 유지(1HTTP4854토큰), 일반화 증거 아님. 새 Proton 도움말 첫 추출에서 figure/figcaption 제외로 조건 캡션9개 누락 발견. HtmlParser·sourceSegments 함께 수정, 회귀2추가. 77→86구간/삭제0, Chrome86일치. 기존9사이트 삭제0/댓글불변, NASA캡션3추가/Chrome19일치. 전체642/629pass/13skip/bootJar, 프론트lint/build/extension통과.
+
+고정 역방향 의미 감사자 첫 Proton 입력1HTTP13006ms10834토큰: 86검토/미검토0이나 연결1개가 이메일·SMS 제한→복구문구 방법으로 오연결. 연구미승격. 이 문서는 이제 회귀, 다음 행위·방법 동일성/대비와 제한 구분 개선 후 또 다른 미사용 글 평가 필요. 총2호출15688토큰. 운영B735로 캡션수집 수정 배포, launcher26014/tmp/runtime-b735/server.log, health200/profile전체해시불변. 확장 새dist 재로드 필요. 설치확장E2E는 미검사. 목표 미완료.
+
+## 문구별 감사 대조 실패 — B734 (2026-12-06)
+
+목표 active/progress. [B734](../research/context-guard-b734-2026-12-06/README.md). 연구ClaimAudit 제목/설명/범위각fieldId,후보의미·원문의미·반례분리,필드/근거/판정모순검증. 같은인용다른문구개별허용/cardId중복금지,5회귀. PEP541오류2+조건복원2익명대조1HTTP10.365초11945토큰/STOP. 여전히모두통과,누락조건차이를적고도supported→효과입증실패. 운영B730/연구미승격. 합성4종8문구diagnostic-case미호출,다음순서ID익명화후기초논리와복잡문맥영향구분필요(실제새출처평가대체불가).
+
+## 독립 감사 연결·거짓 통과 — B733 (2026-12-06)
+
+목표 active/progress. [B733](../research/context-guard-b733-2026-12-06/README.md). 연구QualificationCards 역방향→원문전체인용+원래설명보존→CardAudit,탈락/한도초과/원래미검토보존,후보0호출불필요.5회귀,전체635/622pass/13skip/bootJar. 고정감사자에B732후보4개1HTTP2.783초7833토큰/STOP. 알려진의사반대조건누락오류2개를포함4개모두faithful,검출0. 원문조건을reason에서복원하며실제후보오류를못봄. 저장결과파이프라인재현도accepted4/미검토0→품질완료증거아님. 자동게시안전장치로신뢰불가. contrast-case(오류2+조건복원2)저장/미호출,다음후보실제서술감사개선필요. 운영B730그대로.
+
+## 역방향 적용 조건 감사 — B732 (2026-12-06)
+
+목표 active/progress. [B732](../research/context-guard-b732-2026-12-06/README.md). 연구ContextGuardQualificationAudit: 전체원문각ID qualifies/none/uncertain,영향받는claim+대상/시점/범위/관계,제안4개연결과미검토분리. 자기/없는/중복연결·불완전관계거부,repairTargets연결양끝합침. request준비/replay/공통연구러너연결,5회귀추가. PEP541기존회귀1HTTP16.345초13920토큰/STOP.108→67/75회복,73→67/75는의사반대조건삭제로금지과장.61→63연락기간관계누락/none반복문구/관계영어. 의미품질미통과,운영B730유지. 아직최종카드생성연결·의미검증·새출처평가필요.
+
+## MEDIUM 비교·대상 밖 목록 설명 보존 — B731 (2026-12-06)
+
+목표 active/progress. [B731](../research/context-guard-b731-2026-12-06/README.md). PEP541보완 동일요청 thinkingLevel만MEDIUM,1HTTP20022.227초/STOP/33473토큰. 연구captured경로HIGH강제덮어쓰기수정(기본HIGH유지),운영강도그대로.4카드생성했지만53행/52대상 section-68충돌중복. 대상밖listreason번역때문에전체거부되는부분수정: 관계/적용대상불변이면기존receipt그대로보존,판정변경거부. 저장실응답재생은repair_source중복거부로정상방어. 의미상대안누락/통계미사용→통계확인약화/포크부적절→불가왜곡/재량예외누락남음. 연구후보미승격/운영B730. 다음역방향조건판정분리필요.
+
+## 보완 스키마 복잡성 수정·B730 반영 (2026-12-06)
+
+목표 active/progress. [B730](../research/context-guard-b730-2026-12-06/README.md). 동일PEP541보완400재현으로provider_schema_complexity확인. 안전분류/지원안내 추가. Reviewer inspections minItems/maxItems만 제거,대상enum·서버정확집합검증유지. 동일의미요청1회HTTP20032.817초이나비정상종료,38605토큰,finishReason당시미저장으로원인미확정(15984출력+추론/16000한도근접). 연구기록에종료사유/미완성일반출력보존추가,추가호출안함. 60대상누락·중복거부회귀와오류분류테스트,625/612pass/13skip/bootJar. 운영B730재시작,launcher23489,tmp/runtime-b730/server.log,health200/profile전행해시불변. B728병합수정함께반영,목록후보미승격. 다음완성출력및역방향조건연결검증필요.
+
+## 새 출처 PEP541 — B729 (2026-12-06)
+
+목표 active/progress. [B729](../research/context-guard-b729-2026-12-06/README.md). B728 후보 고정 신규 peps.python.org/pep-0541 첫 평가.123구간/12178자,Chrome123연결일치(설치확장E2E아님),목차잡음있음. 초기30초2타임아웃→같은요청90초한번은28.416초성공(긴제한원인단정불가). ALL/ANY와승계·재사용구분했지만0카드,검증partial/미검토26. 역방향 조건73/74/108과연락불가63은self_contained라필요연결미탐. 보완52대상/43links/4listlinks,단일HTTP400 INVALID_ARGUMENT으로미평가. 세부원인로그부재/스키마복잡성은가설. 총4HTTP/보고30233토큰+실패3회미보고. 코드변경없음/운영B725. 다음400안전분류및역방향조건판정분리검토. 이문서는이후회귀로분류.
+
+## 공동 조건 보완·중복 병합 — B728 (2026-12-06)
+
+목표 active/progress. [B728](../research/context-guard-b728-2026-12-06/README.md). B727 최종 명시 목록 보완 필드 실호출1회 HTTP200/20.105초/19535토큰. CC 기존 회귀에서 공유·각색 각각→조건6+7 카드 생성. 예외 누락/기술 제한 범위 과장 등 남아 품질 실패. 인용 확대 중복3개 발견하여 mergeRepair 유일한 동일 안내·동일 출처 포함관계 갱신 구현. 같은 저장 응답 오프라인10→7카드, 기존5+새2 유지, partial/미검토4 유지. 연구후보 운영 미승격, 서버B725. 신규출처 일반화 미확인.
+
+## 제목 기반 목록·명시 보완 관계 — B727 (2026-12-06)
+
+목표 active/progress. [B727](../research/context-guard-b727-2026-12-06/README.md). 연구ContextGuardListReview no-lead목록포함/appliesToSourceIds 실제비멤버원문ID 검증/전체공동조건카드요구/주장+멤버미검토. 가짜제목ID/자기대상거부,메뉴·선택지카드강제없음. 회귀4추가,최종전체621개608통과13skip/bootJar.
+
+CC기존회귀2HTTP200총35846토큰,24.451/19.822초. list2적용3·4발견/자료목록독립,가이드안내카드안생김. 하지만5→7카드/미검토7→4(3·4·6·7),공동조건묶음미생성. 이후보완요청에missingListConnections추가: 기존missingLinks는문단선언만포함해목록공동관계명시누락. 현재repair-explicit-request는주장3·4→조건6·7명시. 최종필드추가후실호출아직안함(오프라인요청/검사만), tmp/context-guard-b727/explicit-plan.json 다음제한호출용. frozen-candidate최종해시. 운영B725유지/연구후보미승격. 이후새출처검증필요,전체미완료.
+
+
+## CC 각주 의미 평가·보완의 가짜 완료 — B726 (2026-12-06)
+
+목표 active/progress. [B726](../research/context-guard-b726-2026-12-06/README.md). B723후보고정,CC첫AI평가(추출기이미수정하여전체미사용아님). 최초1HTTP18.334초14172토큰,5카드/미검토1:6→19supplied와6→21수정이력유지,구버전조건이식관찰없음. 허용행위→조건/조건→면제누락.6→22Marking guide필수연결선언.
+
+보완1HTTP13.023초14021토큰:기존설명유지/2인용확장/3카드그대로,단순가이드condition카드추가해6카드/completed지만핵심누락여전. 총28193토큰,품질실패. list1/2는제목lead라sourceID없어감사제외,실제감사list3소개링크뿐→공동목록성공아님. 다음제목기반목록과실제적용주장연결/자료링크와해석상조건분리필요.운영B725유지,코드변경없음. 전체목표미완료.
+
+
+## 참조 footer 각주 복구·B725 운영 반영 (2026-12-06)
+
+목표 active/progress. [B725](../research/context-guard-b725-2026-12-06/README.md). ReferencedFooterNotes: 읽기영역→고유footer각주ID+역링크 또는명시각주역할이면각주내부만수집. 사이트footer/메뉴/숨김/중복제외,DOM불변. HtmlParser retainedNote범위footer예외. SourceReferenceContext split wrapper전체참조대상보존(내부부분모호함은제외). 일반회귀4개,전체617개604통과13skip/bootJar.
+
+CC18→29구간,각주5/참조5복구,Chrome29일치. 기존9사이트본문·댓글ID/text/selector모두동일. AI0회,안내링크잡음남음. 절대URL#참조/역링크·role없는footer각주는미지원. tmp/runtime-b725/scrollfact.jar launcher21220서버반영,health정상/local_profiles행해시동일. 목록AI/카드감사후보연구용유지. 다음CC완전입력의고정후보의미검토·조건부보완필요. 전체목표미완료.
+
+
+## 새 CC 문서 본문 오선택 수정·footer 각주 누락 — B724 (2026-12-06)
+
+목표 active/progress. [B724](../research/context-guard-b724-2026-12-06/README.md). 새creativecommons.org/licenses/by/4.0/에서AI전추출실패: article우선으로main밖기부안내1구간150자선택. HtmlParser unique visible nonempty main/role=main 우선(명시적내부작성자wrapper우선유지,외부wrapper/숨김댓글후보제외),도메인하드코딩없음. 일반회귀4추가,전체613개600통과13skip/bootJar. 재추출18구간1846자/Chrome18연결일치이나footer안각주5개누락,URL/소개링크잡음남음. 18일치는완전성증거아님. 실AI0회, B723의미후보해시유지. 다음은main원문이명시참조한footer각주보존/연결테스트후의미평가. 아직미배포/서버B718. 전체목표미완료.
+
+
+## 목록 보완 연결 구현·회귀 복구 — B723 (2026-12-06)
+
+목표 active/progress. [B723](../research/context-guard-b723-2026-12-06/README.md). 연구 ContextGuardListReview repairTargets/repairRequest/checkedRepair 추가. 공동목록미완료ID+일반누락합집합→공통Reviewer repairRequest target오버로드(기존운영행동유지)→구절참조→검증병합. 목록감사전체행필수/대상밖판정불변/잘못된인용병합전거부/기존결정보존. 준비도구repair+list허용,계약context-list-repair-references Gemini연결. 빈/부분보완/오류/선택지재분류/대상밖변경 등5테스트추가. 전체609개596통과13skip/bootJar.
+
+B722초안보완만1HTTP20014.959초입력18235답변1916추론4528총24679. 공동조건2카드복구0→2/미검토8→0/원문8인용정확. 설명은비호환금지→여부확인약화,두라이선스제공명시부족,수정·외부배포범위생략으로품질미통과. 비목록누락여전. 기존카드보존은자동테스트만(실초안카드0). 연구미승격/서버B718. frozen-candidate.json유지후새출처첫목록검토+보완통합검증필요. 전체목표미완료.
+
+
+## 새 Mozilla FAQ 누락·목록 보완 필요 — B722 (2026-12-06)
+
+목표 active/progress. [B722](../research/context-guard-b722-2026-12-06/README.md). 신규문서(기존Mozilla도메인),사전기준/후보해시고정. 전체60구간/ChromeDOM60일치. 운영1HTTP20022.738초25,063토큰,3카드/completed/미검토0이나9→49예외/32→33·34·35공동조건/24앞질문상세누락. 54→55예외는찾음. 카드3재배포→수령행위변형,카드1예외확정표현약화,카드2무영향보장문제. 품질실패.
+
+같은글기존B715목록후보1HTTP20021.292초24,503토큰:공동조건2목록/독립비교1목록구분하지만decisions0. 검증이8구간미검토로가려잘못된완료막음,카드생성개선없음. 총49,566토큰,운영미반영/B718. 다음은목록검토의누락을실제보완대상으로전달/기존유효카드보존하는연결구현과검증(현재list repair미구현),별도미사용자료계속. 최초새자료평가와이후회귀비교구분. 소스변경없음,전체목표미완료.
+
+
+## 고정 카드 감사 출처 비교·평가 기준 보정 — B721 (2026-12-06)
+
+목표 active/progress. [B721](../research/context-guard-b721-2026-12-06/README.md). B720 SHA 동일, Docker 기존 반복카드 flagged, npm 기존/작성정상 카드 모두 accepted. 3HTTP200 총15,168토큰,6.597/8.264/5.145초. 기존회귀의 첫 감사 평가이지 새글검증 아님. npm 기존 설명은 >72h에도 적용되는 요건이고 only라 하지 않아 심각한 허위조건 정답으로 계산하지 않음; regardless 범위손실/강조 모호함으로 보정. 감사 anchorAction이 카드 표현 따라 달라지는 관측은 있으나 원인 미입증. Steam 예외누락 미해결. 운영미반영/서버B718,코드변경없음. 중복인용 두카드 준비거부→입력별분리,첫러너 Docker후 npm요청없어실패했으나 Docker재호출안함,최종ledger3호출보존. 다음 새출처 원문을 먼저 독립 분해한 행위/범위/예외 기준으로 자연카드 누락·오연결 검증. 자동감사승격금지,전체목표미완료.
+
+
+## 별도 카드 의미 검토 부분 효과 — B720 (2026-12-06)
+
+목표 active/progress. [B720](../research/context-guard-b720-2026-12-06/README.md). 연구 ContextGuardCardAudit: 전체원문+기존카드,anchor/related행위분리→changes_interpretation/repetition/different_action/unestablished,별도fidelity와근거IDs. 카드누락/중복/외부IDs/입력인용오류거부. context-card-audit 계약과준비도구cardAudit옵션(Gemini연결). coverage와혼동않게accepted/flagged개수만기록. 운영미연결.
+
+B719기존4카드+예외포함작성대조1,정답표시없음.1HTTP20015.658초입력3315답변926추론5169총9410. context3반복/예외축소와context4다른행위혼합탐지,context5대조유지. context2예외누락은놓침. 기대3중2이나선택표본으로정확도산출금지. 기존회귀+작성대조이며새자료아님. 추가지연/비용고려해운영즉시추가안함. frozen-audit.json유지후다른출처카드탐지/오거부평가필요. 전체604개591통과13skip/bootJar,집계변경후관련검사및실호출확인. 서버B718. 생성안된카드누락은이검토로해결못함,전체목표미완료.
+
+
+## 저장 초안의 실AI 보완·의미 실패 — B719 (2026-12-06)
+
+목표 active/progress. [B719](../research/context-guard-b719-2026-12-06/README.md). 연구 context-repair-references 추가: 저장previousReview→운영repairRequest→구절참조→GeminiCaller→restore/checkedRepair/reviewed. 준비도구repair+references허용,list+repair미구현거부. 운영변경없음.
+
+B711 Qwen초안(0카드6미검토)을Gemini로보완만호출.503→200총2HTTP32.624초,성공입력9056답변2601추론8115합19772(실패사용량미제공).4카드/1미검토,8인용정확복원,타사아이템↔DLC오연결철회. 그러나악용차단예외누락/사전구매시점·베타조건축소/구독취소권유지와환불자격모호결합으로품질실패. 같은제공자종단실험아님. 다음은관계실제제한vs반복vs다른행위및설명예외누락을작은독립검토로평가,카드수/검토행완료를성공지표로삼지않기. 서버B718유지. 긴문서/새자료/확장종단/의미품질미완료,목표완료금지.
+
+
+## 원문 구절 복원 운영 반영 — B718 (2026-12-06)
+
+목표 active/progress. [B718](../research/context-guard-b718-2026-12-06/README.md). ContextGuardQuoteReferences를test→main으로이동, Reviewer.review 최초/보완 모두 참조요청→restore→기존검증/병합. request()는기존canonical기본요청이며실제wire는참조변환후다. observer에 context-review-reference-output/context-repair-reference-output 추가, 기존-output은복원결과. ReaderValidationFailure.reason을ApiFailure보다먼저분류해세부코드유지. 목록감사후보는연구전용.
+
+모의HTTP최초카드/누락보완/잘못된번호시기존카드보존/토큰합산검증. 전체601개588통과13skip/bootJar. 운영Reviewer Docker회귀1HTTP200/11.758초입력9522답변1704추론2987총14213,카드0completed(품질통과증거아님). 이번에는보완실호출없었음,통합모의HTTP만검증. 이전B716/B717실제참조복원증거와구분.
+
+서버tmp/runtime-b718/scrollfact.jar PID18224(launcher파일참조),health정상,local_profiles전체행해시전후동일. 공개sourceId/quote계약유지,프론트변경없음. 기존503재시도/1회보완유지. 다음은실AI보완과새플랫폼검증,의미누락/오연결/긴문서/설치확장종단미완료. 목표완료금지. 과거frozen-candidate의test파일경로는이동되어현재경로와다름(역사기록은유지).
+
+
+## 고정 후보·새 Docker 문서 부분 실패 — B717 (2026-12-06)
+
+목표 active/progress. [B717](../research/context-guard-b717-2026-12-06/README.md). B716해시동일후보유지, 처음보는Dockerpruning전체39본문/ChromeDOM39일치. 코드블록나열은HTML목록아니므로listReviews0(목록양성검증아님). Gemini1HTTP200/21.371초 입력9713답변2791추론7126총19630. 카드1/인용2정확복원, 해당카드에명령간조건이식관찰안됨.
+
+하지만32에이미완결된볼륨조건을35예시경고와반복연결,32↔33/35↔34필요선언미구현으로32,33,35미검토partial. 없는카드모두필수누락으로간주하지않음; 문제는불필요반복연결과미완성검토. 새자료품질통과아님,이후회귀. 운영서버B710변경없음. 다음은검증된구절참조복원운영연결검토시초기/보완계약호환테스트,의미관계필요성은별도보완. 긴문서/표각주/다양한플랫폼/설치확장종단미완료. 목표완료금지.
+
+
+## Gemini 목록 복구 부분 개선 — B716 (2026-12-06)
+
+목표 active/progress. [B716](../research/context-guard-b716-2026-12-06/README.md). QualityResearchRunnerTest에 context-quote-references/context-list-references 캡처계약연결, 기존GeminiCaller재시도/예산/암호화계정/사용량유지. 최종JSON만저장하고추론원문미저장. 전체backend:test/bootJar통과.
+
+npm회귀Gemini3.5flashliteHIGH 1HTTP200/14.496초 입력5977답변2444추론3649총12070. 누락된7→8,9,10 공동조건카드1복구, 참조복원인용4모두정확. 그러나설명이72시간지난경우로범위를좁혀전달(원문regardless), 선택지17~19를needs_link로남겨partial3미검토. 품질완전통과아님. Qwenbaseline과모델도달라효과분리안됨. 다음은 frozen-candidate.json 코드해시 유지한채 새로운미사용글평가,추가프롬프트튜닝먼저하지않기. 서버B710,운영미변경. 긴문서/표각주/의미오연결/확장종단미완료,목표완료금지.
+
+
+## 목록 관계 별도 검토 후보·Groq 요청 크기 제한 — B715 (2026-12-06)
+
+목표 active/progress. [B715](../research/context-guard-b715-2026-12-06/README.md). 연구 ContextGuardListReview 추가: 실제 lead+members 있는 작성자목록별 joint_conditions/alternatives/procedure/examples/independent/uncertain와 이유. joint이면한카드에lead→모든조건연결없을때그룹미검토처리. 목록인접성만으로조건강제안함; 모델의관계오판은여전히가능. 표/각주아직범위아님. Groq context-list-references +준비도구 listReviews옵션, 기존번호참조와함께실험. 운영미변경.
+
+전체backend:test/bootJar600개중587통과13skip. npm회귀Qwen1회는HTTP429/390ms, OTPM한도1000요청3819/SINGLE_REQUEST_EXCEEDS_LIMIT. 출력없고사용량미제공. 동일요청재시도/원문축소/키우회안함. 후보실효성미검증. 다음은기존GeminiCaller경로에서같은전체원문후보비교. 서버B710/프론트유지. 긴문서/오연결/새자료/설치확장종단미완료. 목표완료금지.
+
+
+## 고정 구절 참조·새 npm 문서 누락 — B714 (2026-12-06)
+
+목표 active/progress. [B714](../research/context-guard-b714-2026-12-06/README.md). 연구용 ContextGuardQuoteReferences: 원문문자보존 구절(max600 UTF-16)→sourceId/startPart/endPart 출력→서버연속인용복원(max1200)→기존검증. 범위/추가quote/외부ID/실수거부. Groq context-quote-references 계약, 준비도구 quoteReferences 옵션(보완과동시사용금지) 추가. 운영변경아님. 다국어/이모지/공백/범위/불변/누락회귀 및 전체backend:test/bootJar 통과.
+
+처음보는 npm Unpublish Policy 전체26구간 DOM26일치(건너뛰기/목차2잡음), 1HTTP200/6.070초 입력5721출력2632추론1024포함. 카드0/27검토행 completed지만 section-7의 all conditions 주장과별도section8~10 공동조건누락. 모델이목록구조를같은문단으로취급. 의미품질실패이며 인용참조를출력하지않아방식효과도미입증. 이후이문서는회귀자료. 서버B710. 다음은저자목록/표/각주에대한의미의존검토를명시화하되모든인접목록을강제경고하지않기. 긴문서/의미오연결/설치확장종단미완료,목표완료금지.
+
+
+## Qwen 보완 실호출 실패 — B713 (2026-12-06)
+
+목표 active/progress. [B713 결과](../research/context-guard-b713-2026-12-06/README.md). B711 저장 응답에 운영 공통 repairRequest로 보완 1회. HTTP200/17.965초 입력6119 출력8296(추론1024포함), 카드16제안이나 원문 인용3곳 변경으로 checkedRepair 거부. 기존0카드/미검토6을 유지해야 함. Valve아이템↔타사/DLC 오연결, 비디오 아닌 제품→무보수 제품 오역, 한중일 혼입도 있어 의미품질 실패. 모델교체/운영변경 없음. 새글성적 아님.
+
+오프라인 요청 생성 ContextGuardPreparationResearchTest 추가; SCROLLFACT_CONTEXT_PREPARE=plan(case,repair,output), 실제운영경로/캡처검증/덮어쓰기거부. 연구 러너 ApiFailure.code 기록 추가. 원시 ledger는수정하지않고 assessment로진단분리. 전체백엔드검사결과 연구폴더 기록. 다음은 원문고정구절참조 생성으로 인용재작성 실패를 줄이는 방식을 검토하되 의미오연결해결로간주금지. 미사용자료/긴문서/설치확장종단 계속미완료. 서버 B710, 목표완료금지.
+
+
+## 보완 요청 공통 경로 — B712 (2026-12-06)
+
+목표 active/progress. [B712 기록](../research/context-guard-b712-2026-12-06/README.md). ContextGuardReviewer.repairRequest로 운영 보완 요청 생성을 추출하고 운영 호출에서도 사용한다. 전체 원문/대상 스키마/기존 지침/503 예산은 유지한다. Groq 연구 계약 context-repair-replay 추가: case.previousReview로 운영 예상 요청을 재생성해 캡처와 비교, 출력은 checkedRepair→reviewed로 병합. 연구 ledger에 reviewStatus/unreviewedSources 별도 기록.
+
+전체 backend:test/bootJar 통과, 추가 정상 병합 단언 후 관련 클래스 재검사. 이번 실 API 0회/미사용 글 평가0건이며 모델 복구 성공 증거는 아니다. 서버 B710 유지. 다음은 B711 Qwen 출력으로 공유 보완 요청을 준비하고 1회 제한 실호출로 평가. 이후 별도 새자료 검증 필요. 목표 완료 아님.
+
+
+## 무료 Groq 동일 원문 비교 — B711 (2026-12-06)
+
+목표 active/progress. [실험 및 원시 결과](../research/context-guard-b711-2026-12-06/README.md). 연구 러너에 context-review-replay를 추가해 실제 운영 검토 요청의 입력·지침·스키마 일치와 반환 원문/검토 범위를 검증한다. 운영 경로와 모델은 변경하지 않았다.
+
+기존 Steam 실패 회귀를 모델별 한 번씩 호출했다. GPT-OSS 120B는 34.410초 HTTP400 json_validate_failed, 사용량 미제공. Qwen 3.8 27B는 6.020초 HTTP200이나 needs_link만 작성하고 decisions는 빈 목록: 카드0/미검토6개. 자기 source를 counterpart로 지정한 행도 있다. 입력3972/출력2662(추론1024 포함), 합계6634. 빠른 답변이 품질 개선을 입증하지 않으며 새 자료 성적으로 세지 않는다. Groq 최초 검토만 실행했으므로 Gemini 보완 포함 결과와 동등 비교 금지.
+
+전체 backend:test/bootJar 591개 중579통과12조건부skip, 실패0. 프론트 변경없음, 서버 B710 유지. 다음은 동일 보완 경로의 실제 복구 효과 확인 후 별도 미사용 자료 평가. 긴문서/의미오연결/설치확장종단 미해결. 목표 완료 아님.
+
+
+## 보완 무해 반복 처리·새 한국어 조건 혼합 실패 — B709/B710 (2026-12-06)
+
+목표active/progress. [B709](../research/context-guard-b709-2026-12-06/README.md) Cloudflare후보없는회귀 최초109행전부있어 B708누락행복구 실모델성공증거아님. 보완이대상밖기존2decision을완전동일재전송하면서전체거부됨. mergeRepair는 원본decision과모든필드가완전동일하면no-op, 변경/신규대상밖은계속거부. 회귀검사와실제응답오프라인재실행으로2→4카드/미검토2→0복구. 설명품질보증아님.
+
+새Steam한국어원문21구간 Chrome21원문일치, 최초미사용검토5카드/completed이나심각오류:14일기산과2시간누적조건을사전구매전체에출시일부터라고합쳐기술(원문은앞서해보기출시전시간도합산). 요청가능/승인혼동 및 무영향보장도남음. 품질실패. 해당자료는이후회귀.
+
+[B710](../research/context-guard-b710-2026-12-06/README.md) 사이트무관독립조건/시점지침추가 단회회귀는잘못합친문장은사라졌지만3카드/14미검토, DLC의넘지않음을미만으로변환하고예외누락. 전반개선입증안되어실험지침운영에서되돌림/자료보존. 이번총5HTTP 입력36891/출력추론47568,503없음. 무제한재시도안함. 다음은다른사용가능무료모델과동일원문조건비교로모델/지침효과분리필요. Groq연구러너기존에있지만이번호출없음.
+
+전체backend:test/bootJar통과(개수B709 backend-checks.json), 프론트변경없음. 최신서버tmp/runtime-b710/scrollfact.jar(지침B707,코드중복보완수정) 계정설정보존, 미커밋. 긴MDN241구간·누락행복구실모델·설명의미검증·설치확장종단미해결. 목표완료금지.
+
+
+## 근거란 실험 기각·미검토 원문 복구 — B708 (2026-12-06)
+
+목표 active/progress. [B708](../research/context-guard-b708-2026-12-06/README.md). Cloudflare 기존5카드를 후보로 주고 관계/wordingBasis→최종카드 순서로 생성실험. 입력109source 중28inspection만 반환, 근거란은 기존 허구 무영향단정을 반복, 기존5카드복제+불필요한양방향참조카드 추가. 최종8카드/81미검토, 품질실패. 이 실험계약/지침/검사는 운영코드에서 되돌리고 연구폴더에 보존했다. 후보도달라 단일원인효과 입증아님.3HTTP(200/503/200)50.463초 입력23401/출력추론21000. 이번 새자료평가 아님.
+
+실제코드수정: repairTargets가 기존미완료관계뿐 아니라 coverage미검토원문도 포함. mergeRepair는 원래목록에없던 source의 명시적 검토행을추가(기존은교체만). 보완대상중복은단일새행으로대체, 나머지중복거부. 모의HTTP통합검사로 needs_link없는누락도 보완요청대상/전체원문입력/최종coverage까지복구 확인. uncertain은미검토유지. 모델81누락실제복구는미검증. 생성회수추가없음, 기존1회보완/503예산유지.
+
+백엔드전체검사/bootJar통과(정확개수연구폴더backend-checks.json). 프론트변경없음. 최신서버tmp/runtime-b708/scrollfact.jar 기존계정/AI설정유지, 미커밋. 긴MDN241구간·설명의미근거·새글평가·설치확장종단미해결. 목표완료금지. 다음은 누락복구 실호출을 후보편향과구분하여평가하고 긴글처리보완.
+
+
+## 표 예외 인용 제한 수정·새 Cloudflare 실패 — B707 (2026-12-06)
+
+목표 active, progress. [B707](../research/context-guard-b707-2026-12-06/README.md). boundary/heading/explanation 전체 문장의 근거 확인 지침 추가. Tailscale 회귀 무영향 단정 제거됐으나3→1카드, 전체 개선 입증 아님. 처음 보는Cloudflare108구간/표3개, Chrome DOM108개 일치. 최초2카드/미검토13, 보완3카드 중TTL표7인용이 기존6개제한에 걸려 context_repair_invalid. 서버/프론트 모두 인용 개수 대신 관련 quote총12000자 제한(개별1200 유지), 예외 자르지 않음. 합성8인용·초과거부 테스트 추가. ContextGuardReplayResearchTest로 저장된 실제응답 오프라인 재실행5카드/미검토0 복구, 추가API0.
+
+그러나 새 Cloudflare 결과도 캐시 파일 크기 제한이 일반 캐시 동작에 영향 없다는 근거 없는 보장을 생성. 정확인용 검사/지침만으로 설명의 의미 근거를 보장하지 못함. 품질 통과 아님. 총3HTTP 입력27236·출력추론29624, 503없음. 새글검토46.280초, 회귀17.684초. 전체백엔드586검사574통과12skip/bootJar, 프론트lint/build/check:extension/API30통과. 최신서버tmp/runtime-b707/scrollfact.jar 계정설정보존, dist 재생성. 미커밋. 긴MDN241구간 미해결, 설치확장종단미검증. 다음은 설명 개별 주장의 근거 확인과 긴글 전체보존, 새자료평가. 목표완료금지.
+
+
+## 보완 인용 교체 검증·새 Tailscale 평가 — B706 (2026-12-06)
+
+목표 active, progress. checkedRepair에서 카드 교체 전에 정확 인용/ID/필드/판정/관계 차원 검증, 실패하면 기존 검토를 유지하고 context_repair_invalid 기록. 잘못된 각주 확장 인용이 기존 유효 카드를 덮어써 제거하는 경로 회귀 테스트와 정상 unrelated 철회 테스트 추가. 전체 backend:test/bootJar 통과. 서버 tmp/runtime-b706/scrollfact.jar, 계정/제공자 설정 유지. 프론트 변경 없음, 미커밋.
+
+[B706](../research/context-guard-b706-2026-12-06/README.md) 미사용 Tailscale HTTPS 안내45본문, Chrome DOM45개 모두 원문 일치. 사전 기준 고정 후 실제 검토1HTTP24.614초 입력5001/출력추론10699. 상태 확인의 온라인/버전 조건, 갱신 방식, 비활성화≠철회3카드 적절. 그러나 boundary가 일반 연결 무영향을 근거 없이 단정하므로 품질 통과 아님. 공개 이름≠접근 공개/자동 발급≠갱신 항목은 카드 미표시이나 모두 필수 카드 누락이라고 단정하지 않음. 자체 완결된 서로 다른 동작을 억지 경고로 묶지 않도록 평가해야 한다. GNU403 획득 실패는 평가 제외. 설치 확장/전체해설/댓글/외부검증은 범위아님.
+
+긴 MDN은 여전히 미해결. 파서200구간, narrative입력120000자, 프론트해설200항목 경계 확인했으며 무작정 상한만 올리지 않았다. 다음은 긴 글 전체 보존 처리와 근거 없는 boundary 보장 개선, 별도 새 자료 평가. 목표 완료 금지.
+
+
+## 원문 각주 참조 전달·미사용 긴 문서 실패 — B704/B705 (2026-12-06)
+
+목표 active, 이번 턴 progress. SourceReferenceContext 추가: 원문 #fragment를 고유 DOM ID에 연결하고 실제 source IDs로 DocumentContext.references(sourceId,targetSourceIds,label)에 저장한다. 숨김/중복ID/외부링크/doc-backlink/다른댓글소유 참조는 제외한다. split문단은 소유구절을 정확히 특정할 수 없어 임의매칭하지 않는다. 구형context JSON 및 생성자호환 빈목록. forSourceIds는 source+target전체 보존 시만 참조유지. 본문해설/ContextGuard입력 전달, 공개카드계약변경 없음. 링크는 원저자읽기경로일 뿐 적용관계/사실판정아님을 지침에 명시.
+
+[B704](../research/context-guard-b704-2026-12-06/README.md) Signal의3참조11→38/19→39/26→40복구. 기존실패회귀2HTTP32.635초 입력13712·출력추론13563. 이전누락된username평문제공→현재계정연결가능 각주카드 생성, 버전/90일각주카드 생성, 보완이 번호공개설정카드를 실제추가. 최종3카드/완료표시이나 단회이며 모든의미검토/범용품질보증아님. 미사용성적으로 세지않음.
+
+[B705](../research/context-guard-b705-2026-12-06/README.md) 처음보는 MDN Caching전체는 document_too_complex. 실제파서scope/collect 진단241구간31,405자, 200문단상한실패. 일부잡음있으나 문서자체도김. 임의발췌/상한만늘려성공처리/AI호출 안함. 미해결이며 다음턴 긴문서처리(원문ID·먼조건참조·입출력/검토계약 보존) 및 새자료 검증 필요. 진단은 연구테스트에서실제parser private로직을반영하고 원본API에는추가진단문자열노출안함.
+
+백엔드582검사 중571통과/11skip 및bootJar. 최신서버tmp/runtime-b704/scrollfact.jar, 계정/제공자설정보존. 프론트이번턴변경없음. 아직미커밋. 새로운각주참조의다른사이트실AI·설치확장종단·긴문서지원 모두완료아님. 목표완료금지.
+
+
+## 넓은 회귀·미사용 Signal 실패·본문 잡음 제거 — B701~B703 (2026-12-06)
+
+목표 active, 이번 턴 progress. [B701](../research/context-guard-b701-2026-12-06/README.md) 현재 로직 Firefox 회귀는 격리→Storage Access 예외를 올바르게 연결했고 불필요 first-party 안내는 사라졌다. 단회이며 반복된 넓은 주장/기본모드 조건까지 완전성 입증은 아님. 한국어37본문은 하단 저작권 안내에만 집중했다. HtmlParser.contentRoot에서 고유한 명시 authored-body wrapper를 main보다 먼저 사용하도록 개선했다. 동일 계층에 여러 post-body가 있으면 첫 글을 임의 선택하지 않는다. 원문 뒤 예외 보존/다중 본문 테스트 추가.
+
+[B702](../research/context-guard-b702-2026-12-06/README.md) 미사용 Signal 글41본문은 저장연락처·양측 최신버전 조건을 연결했으나 본문username 비평문 저장 주장과 먼 각주(이미 알려진username→현재계정 연결가능)의 조건을 누락했다. 형식이 소제목/각주라는 이유로 면제한 문제. 미사용 품질 실패. 2HTTP/33.596초 입력12946·출력추론14568. 보완에서 인용각주번호1만 다른 동일 안내 중복도 발견하여 mergeRepair에서 동일 안내의 관련인용 갱신을 기존버전 치환으로 처리(다른설명은 보존). 형식만으로 no_claim 금지와 조회입력/출력 구분 지침은 추가했으나 실제효과 미검증. Signal은 이후회귀자료.
+
+한국어 본문7개로 줄인 회귀는7.587초/1HTTP 입력2367·출력추론3013, 빈카드. 비용·재방문 조건은 절차문단 안에 함께 있어 빈카드 자체를 누락실패로 단정하지 않는다. 서로 다른 방식 조건의 이식은 없었다. 전체해설/관점/설치확장 종단은 범위아님.
+
+[B703](../research/context-guard-b703-2026-12-06/README.md) 9사이트 오프라인 추출+Chrome 실제DOM 대조: 서울36/깃허브3+댓글4/NASA16/GOV.UK25/MS75/Firefox22/한국어7/Discourse2+댓글6/Signal41 =237구절 모두 고유selector+원문일치. 저장HTML의 대응만 검증한 것으로 의미완전성/동적웹/모든사이트 보증 아님.
+
+백엔드579검사 중568통과/11skip, bootJar. 프론트 이번턴 수정없음(직전lint/build/check/API/feed 통과). 현재 서버tmp/runtime-b703/scrollfact.jar, 기존계정·키/제공자설정 보존. 미커밋. 다음은 각주/소제목 의미누락 개선 실효성, 보완이 미구현쌍을 실제 완성하는지, 새자료 평가와 설치확장종단. 이번6HTTP 중 결과제공된4작업 입력22645/출력추론33570토큰(503 실패사용량 미제공 포함)이며 무제한 반복호출 하지 않았다. 목표완료 금지.
+
+
+## 실제 주장 연결·숨김 복제·커뮤니티 귀속 — B698~B700 (2026-12-06)
+
+목표 active이며 이번 턴도 구현/실제 실패증거/브라우저 검증 progress다. [B698](../research/context-guard-b698-2026-12-06/README.md) Firefox 회귀에서 '예외가 바꾸는 구체적인 주장/동작'을 판단하도록 지침을 개선했다. 올바른 격리→예외 연결은 생성했으나 불필요한 first-party 기능 연결과 미완료 쌍이 남았다. 2HTTP/28.163초 입력8553·출력추론12017. 완전 통과 아님. 후속으로 ContextGuard의 개별 edge 유효성과 전체 inspection 완료를 분리했다. 다른 needs_link 미완료 때문에 유효 카드를 연쇄 삭제하지 않고 coverage만 미완료로 둔다. uncertain/누락 inspection은 여전히 카드 제외. 보완 입력에 missingLinks를 명시했다. 후속 변경의 실제 보완 호출 효과는 아직 검증하지 않았다.
+
+[B699](../research/context-guard-b699-2026-12-06/README.md) 새 한국어 정책 안내에서 숨김 인쇄용 복제로69본문을 수집하는 문제 발견. 일반 hidden 규칙을 본문/inline에도 적용하고 브라우저 sourceSegments와 맞춰37개로 감소했다. 비용·재방문 조건 보존, 메뉴/공유잡음은 남음. Chrome에서37개 원문 고유selector/본문 일치 확인. 의미 검토는503두번/8.922초로 평가불가. 사용량이 미제공인 실패를0비용으로 해석하지 말 것. B699부터 실제 productionPromptSha256/생성설정 기록(이전 promptSha256은 연구 placeholder였다).
+
+[B700](../research/context-guard-b700-2026-12-06/README.md) 처음 보는 Discourse 토론은54본문/0댓글로 질문·답변·AI요약·관련글까지 섞였다. 표준 QAPage/mainEntity Question의 소유 text를 본문으로, Answer를 댓글로, 각 scope의 author를 작성자로 처리하여2본문/6댓글/8작성자 복구. 도메인/ID별 분기 없음. 브라우저에서 댓글 인용 aside가 빠지던 sourceText 규칙도 서버와 정렬하여8개 모두 원문 일치. AI 관점/Context Guard 의미 호출은 하지 않았다. 추출 수정에 사용한 B699/B700은 완전 미사용 종단 통과가 아니고 이후 회귀 자료다.
+
+검증: 백엔드576검사 중565통과/11skip 및bootJar, 프론트 lint/build/check:extension/API29/feed6통과. 설치 확장 종단은 아직 별도 미검증. 실행 서버 tmp/runtime-b700/scrollfact.jar 기존 계정/제공자 설정 보존. 프론트 dist 재빌드, 변경 미커밋. 다음: 생성된 올바른 연결을 유지하면서 불필요한 관계·검토목록만 반복하는 보완 응답 개선, 한국어/커뮤니티 의미 평가, 수정에 쓰지 않은 새 자료 평가 및 실제 확장 종단. 전체 의미 누락/오연결 목표 완료 금지.
+
+
+## 조건 후보·누락 연결 보완과 미사용 실패 — B696/B697 (2026-12-06)
+
+목표 active, 이번 턴도 구현과 실제 실패 증거를 얻은 progress다. ContextGuardProbes가 범위/조건 표현을 검토 단서로 제공하되 판정으로 사용하지 않는다. ContextGuardReviewer는 발견된 needs_link가 구현되지 않았을 때 동일 GeminiCaller 예산 안에서 한 번만 보완한다. 실패하면 첫 검토의 유효 카드를 유지한다. 보완 대상 이외 inspection/무관 card를 차단하고 정확 인용과 기존 coverage 검사를 다시 실행한다. 보완 종료 사유/사용량도 기록한다.
+
+[B696](../research/context-guard-b696-2026-12-06/README.md): 기존 Microsoft 회귀. 두 유효 조건 카드 생성, section-7/16 미완료. 보완 응답이 전체 inspections를 반환해 실패했다. 후속 schema에 대상 ID enum 및 개수 제한 추가했으나 실제 보완 단계의 성공은 아직 미검증이다. 55.482초/3HTTP(503포함), 입력11,861·출력추론22,001.
+
+[B697](../research/context-guard-b697-2026-12-06/README.md): 수정에 사용하지 않은 Firefox 문서, 원본 추출 후 사전 기준 고정. API completed였지만 쿠키 격리의 예외를 격리 주장 대신 일반 first-party 기능에 붙였다. 핵심 누락/잘못된 연결 대상 선택으로 **품질 실패**다. 기본 Standard 모드 연결은 적합했다. 17.157초/1HTTP, 입력2,801·출력추론7,031. Mozilla 도움말 접근 확인 화면은 제외. 본문22개 중 후행CTA2개 잡음 남음. 전체 해설/의견/확장 종단은 이번 실험 범위가 아니다.
+
+백엔드 전체572검사 중561통과/11skip, bootJar 성공. 로컬 runtime-b697로 반영하며 계정/키 설정 보존. 프론트 신규 수정 없음. 미커밋 상태. 다음은 '같은 주제'와 '예외가 실제로 제한하는 주장'을 구분하는 관계 생성 개선, B697 회귀 확인 뒤 새 한국어/커뮤니티 미사용 평가, 실제 확장 원문 연결 검증이다. reviewed 전부라도 의미 완전성을 보장하지 않음이 확인되었으므로 목표 완료 금지.
+
+
+## 조건 목록·검토 불일치와 토론 질문 복구 — B693~B695 (2026-12-06)
+
+목표는 여전히 진행 중이다. 직전 턴은 코드 변경 및 새 실패 증거를 얻었으므로 progress로 분류했다. Context Guard 검토 inspections에 finding(no_claim/self_contained/needs_link/uncertain), relatedSourceIds를 추가했다. 조건을 찾았는데 최종 카드에 빠졌거나 uncertain이면 해당 원문을 unreviewed로 남긴다. 표시하지 못한 연결에 의존하는 원문도 반복 검사한다. 사용자가 요구한 의미 완전성이 달성됐다는 뜻은 아니다.
+
+Microsoft 회귀의 검토 단계만 실행하는 production-context-review 계약을 기존 QualityResearchRunnerTest에 추가했다. B693은 추가 연결을 목록에 기록하고도 최종 카드에는 기존 불필요한 iOS/Android 카드만 유지했으며 핵심 동기화 관계도 누락했다. B694는 기존 후보만 제외한 비교였으나12,000출력 한도에 걸려 완성 응답을 얻지 못했다. 따라서 후보 편향 가설을 입증했다고 주장할 수 없다. 상한16,000 및 종료 사유/사용량 observer 이벤트를 추가했다. 실패 코드는 context_review_incomplete로 구분한다. [B693](../research/context-guard-b693-2026-12-06/README.md), [B694](../research/context-guard-b694-2026-12-06/README.md).
+
+새 서울시 안내·GitHub 공개 질문에서 추출 문제를 먼저 발견했다. 서울시147문단에 메뉴가 섞였고 GitHub 질문은 댓글로 잘못 분류되어 본문에서 빠졌다. StructuredContentRoot는 JSON-LD Article류 및 QAPage Question의 텍스트를 실제 DOM의 선언 본문과 대조한다. 도메인/페이지ID 전용 분기 없음. 메타데이터를 원문으로 대신 쓰지 않고 선택한 DOM 전체를 보존한다. 기사 메타데이터가 앞부분만 담으면 나머지 실제 본문을 자르지 않는다. 질문은 답글과 합쳐 잡히지 않도록 전체 일치를 요구한다. 중복 위치/숨김 요소는 채택하지 않는다. CommentExtractor는 확인된 질문 본문을 본문으로 남기고 답글만 추출한다.
+
+최종 오프라인 추출: 서울시147→36(후행 공유/댓글 안내 잡음은 일부 남음), GitHub34→3본문/4댓글. 핵심 조건·수치·작성자 질문이 남았는지 확인했고 과거NASA/GOV.UK/Microsoft도 함께 재추출했다. 새 두 글의 첫 의미 검토는 파서 수정을 거친 입력이므로 완전 미사용 종단 평가라고 하지 않는다. 서울시는 수정 전147문단으로 검토해 T1/T2 하차허용/승차불가를 연결했으나 '출국 목적만 적용'처럼 목적 설명을 조건으로 강화할 여지가 남는다. GitHub3본문은 빈 카드로 질문 의도를 지어내지 않았다. 댓글 관점 AI는 이 실험에서 호출하지 않았다. [B695](../research/context-guard-b695-2026-12-06/README.md).
+
+전체 백엔드567검사 중556통과/11조건부skip 및bootJar, 프론트API29/feed6 통과. 이번 턴 신규 실AI는 검토4작업/5HTTP(시간초과 재시도1포함), 사용량은 B695/turn-usage.json에 보존. 최신 서버 tmp/runtime-b695/scrollfact.jar, 기존 계정/키 설정 보존. 설치 확장 시각·원문 이동 종단은 새로 확인하지 않았다. 코드 및 결과는 아직 미커밋이다.
+
+다음: (1) Microsoft에서 발견한 조건을 최종 카드로 만드는 누락과 광범위 주장 self_contained 오판을 실제로 개선할 것. 단지 partial로 숨기는 것을 성공으로 삼지 말 것. (2) 목적 설명을 적용 제한으로 강화하는 의미 오류를 막을 것. (3) 이번 자료들은 회귀로 옮기고 새 한국어/다른 커뮤니티 원문을 사전 기준과 함께 평가할 것. (4) 신규 추출이 원문 선택·하이라이트 흐름에 연결되는지도 실제 확장에서 확인할 것. 목표 완료 금지.
+
+
+## 누락·오연결 목표와 처음 보는 글 평가 — B691 (2026-12-06)
+
+사용자 요청으로 목표를 새로 등록했고 **진행 중**이다. 몇 가지 예시 통과를 완료로 보지 않는다. ContextGuardReviewer를 추가하여 후보 생성 후 전체 원문을 별도 호출로 검토한다. 카드별 대상/시점/범위/관계와 원문별 inspections를 요구하며 정확한 인용이어도 unrelated/uncertain 후보는 제외한다. coverage(model_review, reviewedSourceIds, unreviewedSourceIds)를 original.contextGuard에 추가했다. 구조 누락/실패는 partial로 표시하며 현재 문단 미검토와 안내 없음도 구분한다. 기존 503 재시도/gate/예산을 사용하고 검토 사용량을 본문 단계 합계에 포함한다. 모델의 reviewed 기록은 의미 완전성 증명이 아니다.
+
+처음 보는 공개 URL 3개(NASA/GOV.UK/Microsoft)를 원본 HTML로 업로드했다. 사전 기대 관계와 금지 연결을 고정했다. NASA는 503 2회로 평가 불가, 나머지 2건은 HTTP 완료했으나 제목 검토 누락 및 핵심 조건 연결 누락으로 품질 실패다. Microsoft는 이미 자체 조건이 있는 iOS/Android 항목을 불필요하게 연결했다. 평가 통과 0, 개선 입증 아님. 전체 9 HTTP 시도/503 3회, 완료 작업 입력99,127·출력33,096토큰. [기록](../research/context-guard-b691-2026-12-06/README.md). 두 완료 문서의 핵심 조건은 추출에 존재했으므로 생성/검토 실패와 추출을 구분한다.
+
+제목 누락 대응으로 검토 입력의 passages에도 $title을 명시했다. 검토 실패 로그는 작업ID·오류코드·유형을 남기며 원문이나 키를 로그에 쓰지 않는다. 이 수정 후 Microsoft 단일 회귀 진단으로 기존 QualityResearchRunnerTest observer를 이용해 최초 후보와 검토 출력까지 보존한다(tmp/context-guard-b692). 추가 진단은 새 글 평가로 계산하지 않는다. B692 진단도 최초 생성 503 두 번으로 실패하여 단계별 응답을 받지 못했다. 반복 수동 재시도는 하지 않았고 제목 수정의 실효성은 미검증이다. [실패 기록](../research/context-guard-b692-2026-12-06/README.md). 다음 작업은 최초 수집 누락/검토 기각/복구 실패 구분, 조건 후보 수집 강화, 새 한국어/커뮤니티 미사용 자료 평가다. 아직 배포 품질 목표 완료가 아니다.
+
+
+검증: 백엔드 전체 test/bootJar 통과(별도 실제 호출 진단은 테스트 실행 자체 성공과 AI 성공을 구분). 프론트 lint/build/check:extension 통과, API29 통과. 검토 HTTP 테스트는 기존 503 재시도·사용량 합계·공유 호출 예산 소진·observer 격리를 확인했다. 최신 실행 서버는 tmp/runtime-b692/scrollfact.jar이며 기존 프로필/제공자 설정 유지 확인. 이번 작은 상태 표시 변경은 브라우저에서 별도 재검증하지 않았다. 변경은 아직 커밋하지 않았으며 목표 진행 중이다. UI/AI 결과의 범용 품질은 미달이므로 성공 보고·목표 완료 금지.
 
 ## Context Guard 운영 연결과 ReplyGuard 맥락 보완 — B689/B690 (2026-12-06)
 
@@ -4214,3 +5721,59 @@ B662는연구재생참조불일치수정으로progress. 실제8080서버가12월
 
 ### B664: 과거 중요 오류 마지막 회귀 — 세 오류 미재발
 B663은실제서버최신화/계정복원으로progress. 보완66사례현재코드로B642안내와B645공개토론을각1회검사. [기록](../research/final-semantic-regression-b664-2026-12-05/experiment.json). 안내1HTTP200/10.706초,댓글2HTTP200/5.394초작업. 여부vs조건·직원불참/고용주처리·&&/||표기이번실행정확,찬성/반대/조건부제안/작성자추정범위유지. 총3호출,추가튜닝/동일글재호출없음. 교육에사용한사례회귀이며독립평가/재발불가능보장아님. 새로운B658/B659/B661검토와구별. 최신검토HTML에회귀실응답추가.
+
+## 2026-12-10: 요청된 기사 전용 가상 API 시연
+
+- 사용자 요청으로 Whale에 기존 `frontend/dist` ScrollFact를 다시 로드·활성화. 설정의 서버 주소만 기존8080에서 `http://127.0.0.1:8088`로 전환. 프론트 코드·스타일 변경 없음, 기존 계정·키·DB 변경 없음.
+- `scripts/demo-api/server.py` + `article.json`: 네이버056/0012310537 기사만 받는 독립 Python 표준라이브러리 HTTP/SSE 서버. 실제 AI 호출 없음. 업로드 XML에서 원문 문단을 추출하고 정확한 인용을 대조한 준비 요약·문맥6카드를 0.8초 대기/청크/약8.4초 완료로 재생. 준비 응답은 헤더·demo 메타·모델명으로 구별. 실행/복귀는 같은 폴더 README.
+- 본문 전용: 댓글·이미지·ReplyGuard·외부 리서치 미제공. 댓글은 결과에서 제외, 제외 수는 demo.excludedCommentCount에 기록. no_comments는 시연 결과 범위에 관한 값이며 실제 사이트 댓글 부재 주장이 아님.
+- 실제 Whale 기존 프론트에서35문단/6카드 계약 수신, 로딩6초·요약·SSE→최종GET200, 숙박비 카드·27문단 원문이동·밑줄 시각 확인. 실모델 품질/속도 평가가 아님. 마지막 결과 tmp/demo-api/latest-result.json. 서버는 루프백8088에 별도 실행 중. 복귀 시 설정8080 + 실제 백엔드 시작 필요.
+- 후속 검증: 준비 응답 단계별 카드 수1→6/완료8.4초/취소/정확인용/요약350자/토큰0 검사 통과. 기존 dist의 누락 main asset 때문에 첫 check:extension 실패 → 소스 변경 없이 npm run build로 복구, check:extension91 통과. lint 통과. Whale 확장 reload→기사 reload→새 분석 시작 재확인.
+
+## 2026-12-10: 시연 API 네이티브 추출·댓글 관점 확장
+
+- 위 본문 전용 시연 범위를 사용자 요청으로 확장했다. 기존 브라우저 댓글 수집과 현재 Java HtmlParser/CommentExtractor를 그대로 사용한다. Python 독자 본문 파서는 제거. NativeExtract.java/native_extract.py가 기존 runtime jar 의존성과 현재 두 파서 소스를 이용하며 운영 소스는 변경하지 않았다.
+- 수집 본문36문단/댓글54개/이미지4개. Codex가 직접 읽고 opinions.json에 댓글별 입장·이유·한계를 작성. 큰 관점6개·실제 세부 관점14개, 댓글54개 전부 정확히1회 배정. 의혹·질문·반론·불분명한 반응을 구별. 새 댓글은 pending으로 남기고 retry에서 갱신한다. 초기 설명의 세부15개는 정의 수이며 실제 결과의 빈 묶음 제외14개로 정정.
+- 준비 응답의 기존 isOriginalResult 검증 통과, test:feed11개 통과. 프론트·스타일·운영 백엔드 변경 없음. 현재 Python 서버8088은 별도 실행 중. 이미지 픽셀 추론/외부 검증/ReplyGuard 미실행, 네이티브 이미지 위치·캡션만 보존.
+- 실제 Whale에서 준비 문맥 결과와 원문 연결 확인. 의견 탭 선택은 바뀌나 내부 문맥 화면이 남는 상태를 관찰. 기사 새로고침 후 빈 화면에서 UI 응답이 멈춰 관점 최종 표시 검증은 미완료. 응답 자체 검증과 브라우저 시각 검증을 구별한다. 시작 시 기존8080 설정에서 한 차례 분석이 실행되어 취소 후8088로 전환했으므로 이 작업 전체의 실모델 호출0으로 주장하지 않는다. 재생 서버는 실모델을 호출하지 않는다.
+
+
+## 2026-12-10: 기사 전용 AI Research 직접 웹 조사·재생
+
+- 사용자 요청으로 실제 웹 검색/본문 열람 후 `scripts/demo-api/research.json`에19개 구절별 판단·인용·출처·한계 작성. 경북도의회2024-04-30 회의록, 공유누리 세미나실, 인재개발원 숙박·청사안내, 연합뉴스2026-09-30, 매일신문2026-05-13을 사용. 검색 재전재는 독립 검증으로 세지 않음.
+- 기존8088 Python 서버에 POST /v1/analyses/{id}/research SSE 추가. sourceId와 quote의 원문 포함+정확한 준비구절 일치 필수. 미조사 구절422, 작업없음404, 본문진행409. 진행2회/약1.2초/최종기존ResearchResult. 실시간 재검색 아님을 진행문구와demo에 표시. 최종 결과 파일에서 마지막 기사 작업을 복구해 이전 분석ID 유지.
+- 공식 안내의호텔9만5천원 vs기사14만원은 조건·시점 미확인으로uncertain. 생활관10실·투자/고용 지원기준만 범위한정supported. 지출원장/개별계약/고용점검표/회신원본 미확보를 기사 오류나 비리 확정으로 바꾸지 않음. 픽셀 추론·ReplyGuard는 여전히 미지원.
+- 검증:19개 원문구절 대조/3거절사례, 기존 생산 researchClaim으로 실제로컬SSE3건/출처·진행2회·약1.2초·알수없는구절422, research-api4통과. 서버8088 재시작 완료, 프론트·스타일·운영백엔드 변경 없음. Whale 기존 빈화면 이후 최종리서치팝업 시각검증은 미완료.
+
+## 2026-12-10: 근거가 확인된 구절 5개를 초기 분석에 반영
+
+- 사용자가 미확인색 일변도 시연을 보완하도록 요청. 실제 공식자료와 일치한 5개 구절만 supported: 세미나실 최대120석, 호텔2024년9월 개장, 교육생 숙박협약 존재, 생활관10실/이용대상, 투자400억·고용40명 지원구간. 개별 지출/고용점검/선정문서 의혹은 미확인 유지. 공식 MOU 보도자료(2026-02-02)를 추가 열람해 개관과 협약을 확인.
+- article.json 문맥카드6→7, 기존카드에 확인된 관련구절 추가. research.json21개(지원5/나머지미확인), server.apply_verified가 원문 정확매칭 후 증거와 출처를 sourceBlocks.checks에 반영. 카드 수 고정6 제거. 기존재생응답은 partial 검증상태이며 기사전체검증완료 아님.
+- 기존 original 계약이 외부근거를 전부 거절해 API 클라이언트만 확장: verificationStatus partial은 본문구절에 HTTPS/비어있지않은 인용·이유 필수. 기존not_requested 계약 유지. evidence의 출처제목/유형 선택필드 검증. useResearch는 검증된 sourceBlocks로 기존 팝업상태를 초기화하며 main은 일부 구절 대조 안내로 변경. 레이아웃·색상·스타일 변경 없음. 이전 프론트변경없음 기록과 달리 이번에는 이 데이터처리3파일 변경.
+- 검증 lint/build/check:extension91/API75통과. 실8088결과 기존검증기+원문표시함수에서supported5/미확인15/카드7/댓글54 확인. 근거없는supported/미요청상태/HTTP·credential URL/빈인용 거절 회귀 추가. 서버8088재시작, Whale확장새로고침 수행. 기사reload후 브라우저 제어에서 빈본문이 관찰돼 최종 초록 표시 시각검증은 미완료.
+
+## 2026-12-10: 기사 전용 ReplyGuard 준비 시연
+
+- 사용자가 입력 문장까지 정한 ReplyGuard 시연 요청. `scripts/demo-api/REPLYGUARD-DEMO.txt`에60~90초 대본. 대표: “호텔 선정 근거부터 공개해야 한다. 행사 65건 전부 수의계약이었다니.”에서 뒷문장만 삭제,28건계약범위 근거. 보조: 고용기준을 처음부터 한 번도 못채웠다는 문장만 삭제,과거50여명/42명 도설명 근거. 비교: 호텔이용 인정+비교근거공개요구는no_issue. 삭제후2문장도no_issue.
+- `reply-guard.json`5개정확초안,`reply_guard.py`는요청SHA256/원문정확인용/UTF16좌표로삭제패치를조립. `server.py`에JSON/stream경로추가,0.4초초기대기+누적draft후result. 원문누락/임의초안/버전불일치/직접요청은422. 전체실모델대체나임의댓글판정이아닌요청된시연이며준비응답메타유지. 운영백엔드변경없음.
+- frontend remote/suggest에Prepared demo 제공자표시만추가해Groq로오표시하지않음. 기존위젯스타일/삭제적용/게시흐름변경없음. source값‘준비된 시연’.
+- lint/build/check:extension91/ReplyGuard28통과. 실8088→생산readReplyStream+checkedPatches5건검증:삭제제안2/no_issue3,4~5청크/약1초대,원문/요청ID/좌표일치. 대본의네이버댓글등록은하지않음. 최종설치브라우저취소선시각검증은미실행,확장reload→기사reload→분석후시연필요. 로컬시연서버8088재시작완료.
+
+## 2026-12-10: ReplyGuard 시연 지연 조정
+
+- 사용자 요청(3~5초)에 따라 ReplyGuard만 총약4초로 변경. 최초설명1.8초, 나머지2.2초에누적청크, JSON도4초. 본문·리서치 지연과프론트변경없음. 서버8088재시작반영.
+
+## 2026-12-10: ReplyGuard 입력 멈춤 인식·적용 후 재검토
+
+- 한글 IME의 compositionend가 오지 않아 자동검토가 멈추는 경로 수정. 일반 입력650ms, 조합 중1200ms 동안 초안이 그대로이면 검토한다. 다시 입력하면 진행 요청/결과를 취소한다.
+- 삭제 적용 후 캐시를 건너뛰고 수정 초안을 새로 검토한다. ‘수정한 답글 다시 확인 중’ 로딩 후 실제 no_issue 결과에만 체크를 표시한다. 준비 API의 약4초 지연이 재검토에도 적용된다. 스타일 변경 없음.
+- ReplyGuard28개 회귀(조합 종료 누락·적용 후 재검토 포함), lint/build/check:extension91 통과. 브라우저의 최종 입력/체크 전환 시각 검증은 별도이며 자동화 테스트와 구별한다.
+
+
+## 2026-12-12: 대댓글 부모 연결 복구
+
+- 원인: 확장 수집기가 부모 정보를 버리고 snapshot에서 모든 댓글을 평평한 형제로 직렬화하여 기존 CommentParentContext/GeminiPerspectiveReader의 부모 문맥이 비었음. readComments가 실제 DOM 소유 부모의 selector를 보존하고 serializeUpload가 중첩 구조로 전달하도록 수정. 인접 댓글·문구 유사도로 부모를 추측하지 않으며 없는 부모/순환/다른 출처는 연결하지 않음.
+- ReaderResult에 선택 context.commentParents 계약 추가, 존재하는 댓글 ID·비순환 검증. 관점 화면에 부모 인용+‘부모 댓글 원문’ 이동 버튼, 대댓글 표시 추가. 기존 원문 selector/url 이동 경로 재사용. 운영 Java AI 프롬프트는 이미 부모 문맥을 사용하며 이번 Java 변경 없음.
+- 실제 Whale에서 새 확장으로 기사 재수집: 51개 댓글, 부모 관계3개 확인. 신고 대댓글은 재정자립도/중앙정부 지원 댓글의 답글이며 그 문맥으로 비꼼을 해석. 다른2개는 ‘토착비리’ 표현 반응/호텔 지분 질문의 답변. 준비 opinions.json에 정확한 parentText가 일치할 때만 적용되는 해석 추가; 부모가 없거나 바뀌면 이 해석을 재사용하지 않음. 시연 provenance 유지, 실모델 재호출 아님.
+- lint/build/check:extension92 통과, API85/feed11/확장실행10 테스트 통과(부모 보존·누락/순환 거절·부모 인용 UI 회귀 포함). 실제 수집 결과3관계/51개 해석 및 부모 누락 시 오적용 차단 별도 검증. 기존8080 유지, 준비8088 PID63498로 재시작하여 해석 반영.
+- 설치 Whale에서 수집/서버 결과 완료까지 확인했으나 탭이 9초 진행 표시에서 응답을 멈춰 최종 관점 화면과 부모 링크 클릭의 시각·동작 검증은 미완료. UI 접근/새로고침도 타임아웃. 빌드/SSR 검증을 실제 클릭 성공으로 주장하지 않음.

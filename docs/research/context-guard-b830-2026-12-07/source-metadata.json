@@ -1,0 +1,20 @@
+{
+  "url": "https://news.seoul.go.kr/traffic/archives/515168",
+  "resolvedUrl": "https://news.seoul.go.kr/traffic/archives/515168",
+  "status": 200,
+  "bytes": 119342,
+  "sha256": "c68fcc07ef3d2a3cb84f312d4c74c50da449952685d51ba4892cfe8085c7c591",
+  "fetchedAt": "2026-12-06T16:46:48.544700+00:00",
+  "priorExactUrlSearch": {
+    "command": "rg -l --fixed-strings URL docs/research tmp --glob *.json --glob *.md --glob *.txt",
+    "matches": 0,
+    "exitCode": 1,
+    "performedBeforeCreatingThisDirectory": true
+  },
+  "additionalPriorCorpusCheck": {
+    "at": "2026-12-06T16:48:21.025431+00:00",
+    "scope": "docs/research + tmp: json/md/txt/html, excluding newly created context-guard-b830 directory",
+    "exactUrlMatches": 0,
+    "exitCode": 1
+  }
+}

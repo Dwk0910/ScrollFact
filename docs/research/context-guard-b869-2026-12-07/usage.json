@@ -1,0 +1,104 @@
+{
+  "scope": "개발 회귀: 알려진 Discourse 글, 전체 입력과 선택된 5개 출력 작업",
+  "httpCalls": 5,
+  "reportedTotalTokens": 152151,
+  "unreportedUsageIsZero": false,
+  "runs": [
+    {
+      "label": "before-note-path-lite",
+      "model": "gemini-3.5-flash-lite",
+      "elapsedMs": 13782,
+      "httpCalls": 1,
+      "status": "context_structurally_validated",
+      "usage": {
+        "promptTokenCount": 45533,
+        "candidatesTokenCount": 1101,
+        "totalTokenCount": 50843,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45533
+          }
+        ],
+        "thoughtsTokenCount": 4209,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ]
+    },
+    {
+      "label": "after-note-path-lite",
+      "model": "gemini-3.5-flash-lite",
+      "elapsedMs": 10122,
+      "httpCalls": 1,
+      "status": "context_structurally_validated",
+      "usage": {
+        "promptTokenCount": 45557,
+        "candidatesTokenCount": 1081,
+        "totalTokenCount": 49548,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45557
+          }
+        ],
+        "thoughtsTokenCount": 2910,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ]
+    },
+    {
+      "label": "compared-note-path-lite",
+      "model": "gemini-3.5-flash-lite",
+      "elapsedMs": 15490,
+      "httpCalls": 1,
+      "status": "context_structurally_validated",
+      "usage": {
+        "promptTokenCount": 45858,
+        "candidatesTokenCount": 1227,
+        "totalTokenCount": 51760,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45858
+          }
+        ],
+        "thoughtsTokenCount": 4675,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED"
+        }
+      ]
+    },
+    {
+      "label": "after-note-path-hydrogen",
+      "model": "gemini-4-hydrogen",
+      "elapsedMs": 61854,
+      "httpCalls": 2,
+      "status": "failed",
+      "usage": null,
+      "attempts": [
+        {
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT"
+        },
+        {
+          "http": 429,
+          "classification": "provider_failed"
+        }
+      ]
+    }
+  ]
+}

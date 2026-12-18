@@ -1,0 +1,45 @@
+{
+  "source": "https://wordpress.com/support/export/",
+  "classification": "new URL first model evaluation, no parser or prompt tuning on this source",
+  "htmlSha256": "fe2853b70e349c2f34615c8d5ddce47b90529723394bbf625231c79dd8e8d661",
+  "extraction": {
+    "passages": 59,
+    "navigationNoiseSources": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "materialBodyOmissionsObserved": 0,
+    "comparison": "manual static HTML visible text, not browser DOM or all-article completeness proof"
+  },
+  "conditionCandidates": 15,
+  "allForwarded": true,
+  "httpCalls": 2,
+  "maximumPlannedHttpCalls": 3,
+  "elapsedMs": 45810,
+  "usage": {
+    "outputIncludingThoughts": 20346,
+    "promptTokenCount": 66949
+  },
+  "reportedTotal": 87295,
+  "failure": "context_review_incomplete",
+  "finishReason": "MAX_TOKENS",
+  "reviewOutputTokens": 8058,
+  "reviewThinkingTokens": 7924,
+  "semanticQuality": "not evaluable: incomplete response",
+  "finalStatus": "partial",
+  "pendingCandidates": 15,
+  "cards": 0,
+  "promoted": false
+}

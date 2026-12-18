@@ -1,0 +1,27 @@
+{
+  "preparedAtUtc": "2026-12-06T19:15:26.374153+00:00",
+  "changes": {
+    "ko": {
+      "oldResourceSha256": "e7e63227e644f99807e1b52d06eaa025ada283da05566fcd30ee6e7bd2e41306",
+      "newResourceSha256": "96768b6efb142a02be6609f124cbb1d858db9463a19ace7ade005bfa8b928b35",
+      "prior101DeepEqual": true,
+      "appendedIds": [
+        "B847-GRAPH-BEYOND-NEAREST",
+        "B847-INVENTORY-EXPLICIT-UNCERTAINTY"
+      ],
+      "newCount": 103
+    },
+    "en": {
+      "oldResourceSha256": "539ef76d9c3bc51c982fb5f15343e7771a59f4c00d0fc1dca6fa0dbe155239f7",
+      "newResourceSha256": "bc4e21c04f93640b8fbd8babf55aa7018fabb8e5c6d719bcaf208a9fee8f0540",
+      "prior101DeepEqual": true,
+      "appendedIds": [
+        "B847-GRAPH-BEYOND-NEAREST",
+        "B847-INVENTORY-EXPLICIT-UNCERTAINTY"
+      ],
+      "newCount": 103
+    }
+  },
+  "runtimeChanged": false,
+  "newSemanticEffectEvaluated": false
+}

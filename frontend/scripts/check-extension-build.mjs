@@ -28,6 +28,7 @@ assert.ok(manifest.web_accessible_resources.some(({ resources }) =>
   resources.includes('src/sidepanel/index.html')), 'Embedded panel must be web accessible')
 asset('src/sidepanel/index.html')
 asset('reader.html')
+asset('pico.html')
 assert.ok(manifest.web_accessible_resources.some(({ resources }) => resources.includes('reader.html')), 'Current reader must be web accessible')
 
 let checked = 0

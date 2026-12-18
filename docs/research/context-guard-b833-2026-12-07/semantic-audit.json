@@ -1,0 +1,42 @@
+{
+  "classification": "Development regression matched-request one-call comparison, not an overall model ranking",
+  "actualRequestBytesEqual": true,
+  "actualRequestSha256": "0798b3f13aa968bdd69ad882e46d426f7e3d7ec6976c6eff89c69f077ffcc532",
+  "sourceAndExamples": "Both actual payloads contain complete current 101 lessons and 59 passages plus title; same input, scope, schema, MEDIUM and output limit. Only model endpoint changes. Timeout limits differ90s/60s, neither hit.",
+  "comparison": {
+    "hydrogenElapsedMs": 56254,
+    "liteElapsedMs": 13488,
+    "hydrogenTotalReportedTokens": 45248,
+    "liteTotalReportedTokens": 43596,
+    "requiredRelationsReachedInThisScope": {
+      "hydrogen": 2,
+      "lite": 2,
+      "total": 2
+    },
+    "notQualityPass": true
+  },
+  "findings": [
+    {
+      "sourceId": "section-18",
+      "severity": "redundant_intervention",
+      "detail": "Lite accepted all3 proposals including conditions already stated in the paragraph. New copy-duration context remains useful, so do not count the whole card as invented."
+    },
+    {
+      "sourceId": "section-27",
+      "severity": "scope_distortion",
+      "detail": "Adds closed list 글·페이지·댓글과 이미지 참조만, although source32 also includes categories and tags."
+    },
+    {
+      "sourceId": "section-27",
+      "severity": "context_condition_weakening",
+      "detail": "Failure-only smaller export remedy accepted for a normal all-content operation. Explanation says content large rather than preserving failure context; remains optional, not universally mandatory."
+    },
+    {
+      "sourceId": "section-29",
+      "severity": "quantity_strengthening",
+      "detail": "approximately more than1000 pages/posts rewritten as1000개 이상 without approximation. Exact source still cited; rendered explanation is inaccurate."
+    }
+  ],
+  "deployment": "not_adopted",
+  "reviewer": "assistant manual original/actual-output comparison"
+}

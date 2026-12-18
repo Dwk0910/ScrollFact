@@ -1,5 +1,11 @@
+import { commentPageLink, commentCount, readComments, collectLinkedComments, type CommentPage, type CollectedComment } from './comments'
+import { interventionMarks } from './interventionMarks'
+import { createPanelLayoutSync, PANEL_MOTION_MS } from './panelLayout'
 import bookmarks from '../reader/bookmarks.txt?raw'
 import bookmarkStyles from '../reader/bookmarks.css?inline'
+import launcherStyles from '../reader/launcher.css?inline'
+import launcherLogo from '../../../assets/branding/scrollfact-logo.png?inline'
+import darkTheme from '../theme/dark.css?inline'
 import { linkedContext, visibleContext, type ContextReader, type ReaderLink } from '../replyGuard/context'
 import { normalizeSource, sourceSegments, sourceText } from './sourceSegments'
 import { ParagraphTarget } from './paragraphTarget'
@@ -11,8 +17,11 @@ import {
   type DocumentSnapshot,
 } from '../types'
 
-export type ContentHandler = (message: unknown, respond: (response: unknown) => void) => void
+export type ContentHandler = (message: unknown, respond: (response: unknown) => void) => boolean | void
 export interface ContentHost {
+  collectComments?: (url:string)=>Promise<CommentPage>
+  openComment?: (comment:CollectedComment)=>Promise<void>
+  startCollapsed?: boolean
   setReplyContext?: (reader:ContextReader)=>void
   minimumPanelWidth?: number
   shadowMode?: ShadowRootMode
@@ -26,40 +35,58 @@ export interface ContentHost {
 
 // The installed extension and local simulator run this same DOM watcher and panel.
 export function mountContentController(host: ContentHost) {
+  let captureGeneration=0
   let snapshot: { snapshotId: string; url: string } | null = null
   let stopWatch: (() => void) | null = null
   let navigationTimer: number | undefined
   let panelGeneration = 0
   let panelOffset = 0
   let detachPanel: (() => void) | null = null
+  let dialState = {stage:0,items:0,emphasis:false}
+  let dialVisible: (() => boolean) | null = null
+  let toggleMountedPanel: ((open?: boolean) => void) | null = null
+  let initialPanel: Promise<void> = Promise.resolve()
   let activeId: string | null = null
   let selectedId: string | null = null
   let targets = new Map<string, HTMLElement | ParagraphTarget>()
+  let marks:ReturnType<typeof interventionMarks>|null=null
+  let selective=false
+  const collectedComments=new Map<string,CollectedComment>()
+  const externalTargets=new Map<string,CollectedComment>()
 
   const emit = host.emit
 
   function clearWatch() {
+    marks?.dispose();marks=null;selective=false
     stopWatch?.()
     stopWatch = null
     for (const element of targets.values())
       element.classList.remove('scrollfact-active')
     targets = new Map()
+    externalTargets.clear()
     activeId = null
     selectedId = null
   }
 
   function activate(id: string | null, explicit = false) {
     activeId = id
-    for (const element of targets.values()) element.classList.remove('scrollfact-active')
-    if (id) targets.get(id)?.classList.toggle('scrollfact-active', !document.getElementById('scrollfact-root')?.classList.contains('collapsed'))
-    if (id && snapshot) emit({
+    const linked=new Set(id?(marks?.groups.find(group=>group.includes(id))||[id]):[])
+    const visible=!document.getElementById('scrollfact-root')?.classList.contains('collapsed')
+    // Keep range overlays mounted while moving inside the same local group.
+    for(const [key,element] of targets){
+      const enabled=visible&&linked.has(key)&&(!selective||!!marks?.paragraphs.has(key))
+      if(element.classList.contains('scrollfact-active')!==enabled)element.classList.toggle('scrollfact-active',enabled)
+    }
+    marks?.draw()
+    if (snapshot) emit({
       type: MessageType.activeSectionChanged,
       snapshotId: snapshot.snapshotId,
-      sectionId: id, explicit,
+      sectionId: id, explicit, atStart: id === null && window.scrollY <= 16,
     })
   }
 
   function resetSnapshot() {
+    captureGeneration++
     clearWatch()
     window.clearInterval(navigationTimer)
     navigationTimer = undefined
@@ -69,13 +96,29 @@ export function mountContentController(host: ContentHost) {
   function checkLocation() {
     if (!snapshot || snapshot.url === location.href) return
     resetSnapshot()
-    emit({ type: MessageType.documentChanged })
+    // Detach old page marks on navigation; keep already received analysis visible.
   }
 
-  function captureDocument(): DocumentSnapshot {
+  async function captureDocument(): Promise<DocumentSnapshot> {
     host.setReplyContext?.(visibleContext)
     resetSnapshot()
-    const html = serializeUpload(document)
+    collectedComments.clear()
+    const generation=captureGeneration
+    const captureUrl=location.href
+    let page:CommentPage|undefined
+    const commentsUrl=commentPageLink(document)
+    if(commentsUrl&&host.collectComments){
+      try{page=await host.collectComments(commentsUrl)}catch{/* Retain current visible comments and disclose the collection gap. */}
+    }
+    if(commentsUrl&&!page){
+      try{page=await collectLinkedComments(document,commentsUrl)}catch{/* Framing can be blocked by the publisher. Keep the real collection count. */}
+    }
+    if(commentsUrl&&!page){
+      const comments=readComments(document),reportedTotal=commentCount(document)
+      page={comments,collection:{loaded:comments.length,reportedTotal,partial:true,sourceUrl:captureUrl,reason:'전체 댓글 페이지를 읽지 못해 현재 화면에 열린 댓글만 분석했어요.'}}
+    }
+    if(generation!==captureGeneration||location.href!==captureUrl)throw new Error('댓글을 읽는 동안 원문이 바뀌었어요. 다시 분석해 주세요.')
+    const html = serializeUpload(document,page?.comments,(selector,comment)=>collectedComments.set(selector,comment))
     if (new Blob([html]).size > MAX_HTML_BYTES)
       throw new Error('페이지 HTML이 20 MiB를 초과해 분석할 수 없습니다.')
     snapshot = { snapshotId: crypto.randomUUID(), url: location.href }
@@ -84,6 +127,7 @@ export function mountContentController(host: ContentHost) {
       ...snapshot,
       title: document.title,
       html,
+      ...(page?{commentCollection:page.collection}:commentsUrl?{commentCollection:{loaded:0,reportedTotal:null,partial:true,sourceUrl:commentsUrl,reason:'전체 댓글을 불러오지 못해 현재 페이지의 댓글만 분석했어요.'}}:{}),
     }
   }
 
@@ -131,7 +175,7 @@ export function mountContentController(host: ContentHost) {
     }
   }
 
-  function watchSections(value: unknown, snapshotId: unknown) {
+  function watchSections(value: unknown, snapshotId: unknown, interventions?:unknown) {
     checkLocation()
     if (!snapshot || snapshot.snapshotId !== snapshotId || !Array.isArray(value))
       return { ok: false }
@@ -155,6 +199,10 @@ export function mountContentController(host: ContentHost) {
     const originalText = new Map<string, string>()
     const matchedElements = new Set<HTMLElement | ParagraphTarget>()
     for (const spec of specs) {
+      const remote=collectedComments.get(spec.selector)
+      if(spec.id.startsWith('comment-')&&remote&&normalizeSource(remote.text)===normalizeSource(spec.text||'')){
+        externalTargets.set(spec.id,remote);continue
+      }
       const element = matchElement(spec.selector, spec.text)
       if (!element || matchedElements.has(element) || (spec.text !== undefined && textOf(element) !== normalizeSource(spec.text))) {
         unmatchedIds.push(spec.id)
@@ -165,18 +213,21 @@ export function mountContentController(host: ContentHost) {
       originalText.set(spec.id, textOf(element))
     }
 
+    selective=interventions!==undefined
+    if(selective)marks=interventionMarks(interventions,targets,()=>!document.getElementById('scrollfact-root')?.classList.contains('collapsed'))
     let frame = 0
     let mutationTimer: number | undefined
     const updateActive = () => {
       frame = 0
       checkLocation()
       if (!snapshot) return
+      if (window.scrollY <= 16) { selectedId=null;activate(null);return }
       if (selectedId) {
         const selected = targets.get(selectedId)
         if (selected?.isConnected) {
           // A site can replace the DOM node without changing its text. Restore
           // the explicit selection on the new node instead of returning early.
-          if (activeId !== selectedId || !selected.classList.contains('scrollfact-active')) activate(selectedId)
+          if (activeId !== selectedId || ((!selective || marks?.paragraphs.has(selectedId)) && !selected.classList.contains('scrollfact-active'))) activate(selectedId)
           return
         }
       }
@@ -234,9 +285,9 @@ export function mountContentController(host: ContentHost) {
           const element = matchElement(spec.selector, spec.text)
           const previous = targets.get(spec.id)
           if (element && textOf(element) !== originalText.get(spec.id)) {
-            resetSnapshot()
-            emit({ type: MessageType.documentChanged })
-            return
+            previous?.classList.remove('scrollfact-active')
+            targets.delete(spec.id)
+            continue
           }
           if (previous !== element) {
             previous?.classList.remove('scrollfact-active')
@@ -245,6 +296,7 @@ export function mountContentController(host: ContentHost) {
             activeId = null
           }
         }
+        marks?.refresh()
         schedule()
       }, 150)
     })
@@ -268,7 +320,8 @@ export function mountContentController(host: ContentHost) {
       window.removeEventListener('popstate', checkLocation)
       window.removeEventListener('hashchange', checkLocation)
     }
-    // Do not jump past the overall gauge until the reader actually scrolls the source.
+    // Attach to the current reading position even when a preview arrives mid-scroll.
+    schedule()
     return { ok: true, unmatchedIds }
   }
 
@@ -285,6 +338,9 @@ export function mountContentController(host: ContentHost) {
     panelGeneration += 1
     detachPanel?.()
     detachPanel = null
+    toggleMountedPanel = null
+    dialVisible = null
+    dialState = {stage:0,items:0,emphasis:false}
     document.getElementById('scrollfact-root')?.remove()
     setPageOffset(0)
     resetSnapshot()
@@ -296,7 +352,7 @@ export function mountContentController(host: ContentHost) {
     return Math.min(max, Math.max(min, width))
   }
 
-  async function openPanel() {
+  async function openPanel(startCollapsed = false) {
     if (document.getElementById('scrollfact-root')) return
     const generation = ++panelGeneration
     const saved = await host.loadSettings()
@@ -312,13 +368,14 @@ export function mountContentController(host: ContentHost) {
         ? saved.width
         : 420,
     )
-    let collapsed = false
+    let collapsed = startCollapsed
     const root = document.createElement('div')
     root.id = 'scrollfact-root'
     root.dataset.scrollfactRoot = 'true'
     const shadow = root.attachShadow({ mode: host.shadowMode ?? 'closed' })
     const reader = new URL(host.panelUrl, location.href).pathname.endsWith('/reader.html')
     let tool = 'analysis'
+    dialVisible = () => reader && root.isConnected && !collapsed && (tool === 'analysis' || tool === 'opinions')
     let selectClosed = false
     shadow.innerHTML = `<style>
       :host { all: initial; position: fixed !important; inset: 0 0 0 auto !important; height: 100dvh !important; z-index: 2147483646 !important; background: #ffffff !important; box-shadow: -8px 0 30px #2034280c !important; }
@@ -333,13 +390,20 @@ export function mountContentController(host: ContentHost) {
       :host(.collapsed) .expand { display: block; }
       button:focus-visible { outline: 2px solid #288563; outline-offset: -2px; }
       ${reader ? bookmarkStyles : ''}
-      .bookmark-tabs { position:absolute; right:100%; transition:none; --color-accent:#2563eb; font:14px sans-serif }
+      .bookmark-tabs,.layout.reader-closed .bookmark-tabs { position:absolute; right:100%; transition:none; --color-accent:#2563eb; font:14px sans-serif }
       .bookmark-tab { box-sizing:border-box; cursor:pointer }
-      :host(.night) .bookmark-tab { filter:brightness(.82) }
+      ${reader ? darkTheme.replaceAll('html.dark-mode', ':host(.night)') : ''}
+      :host(.night) { background:var(--color-card)!important }
+      :host(.night) .handle { border-color:var(--color-border) }
       :host(.reader) .handle { width:4px; background:transparent;border-color:#e2e8f0 }
       :host(.reader) .tools,:host(.reader) .expand { display:none }
-      @media(prefers-reduced-motion:reduce){.bookmark-tabs *{transition:none!important}}
-    </style>${reader ? '<div class="layout">'+bookmarks+'</div>' : ''}<div class="shell"><button class="handle" aria-label="패널 너비 조절. 좌우 방향키로 조절할 수 있습니다."></button><div class="body"><div class="tools"><button class="collapse" aria-label="패널 접기">접기 −</button><button class="close" aria-label="패널 닫기">닫기 ×</button></div><iframe title="ScrollFact 분석 패널"></iframe></div><button class="expand" aria-label="ScrollFact 패널 펼치기">SCROLLFACT</button></div>`
+      :host(.reader) { transform:translateX(0); transition:transform ${PANEL_MOTION_MS}ms cubic-bezier(.22,1,.36,1) }
+      :host(.reader.collapsed) { transform:translateX(100%); box-shadow:none!important }
+      :host(.reader.collapsed) .body { display:flex; visibility:hidden; transition:visibility 0s ${PANEL_MOTION_MS}ms }
+      :host(.reader.collapsed) .handle { display:block; visibility:hidden }
+      @media(prefers-reduced-motion:reduce){:host(.reader),:host(.reader.collapsed) .body,.bookmark-tabs *{transition:none!important}}
+      ${reader ? launcherStyles : ''}
+    </style>${reader ? '<div class="layout">'+bookmarks.replace('<div class="analysis-bookmarks">', '<div class="analysis-bookmarks"><button class="sf-launcher" type="button" aria-label="ScrollFact 열기" aria-expanded="false" aria-controls="reader-pane"><svg aria-hidden="true" class="sf-launcher-symbol" width="20" height="25" viewBox="200 145 420 505"><image href="'+launcherLogo+'" width="2172" height="724" /></svg></button>')+'</div>' : ''}<div class="shell"><button class="handle" aria-label="패널 너비 조절. 좌우 방향키로 조절할 수 있습니다."></button><div class="body"><div class="tools"><button class="collapse" aria-label="패널 접기">접기 −</button><button class="close" aria-label="패널 닫기">닫기 ×</button></div><iframe title="ScrollFact 분석 패널"></iframe></div><button class="expand" aria-label="ScrollFact 패널 펼치기">SCROLLFACT</button></div>`
     const frame = shadow.querySelector('iframe')!
     host.onFrameMount?.(frame)
     frame.src = host.panelUrl
@@ -350,8 +414,18 @@ export function mountContentController(host: ContentHost) {
     root.classList.toggle('reader',reader)
     const buttons = Array.from(shadow.querySelectorAll<HTMLButtonElement>('.bookmark-tab'))
     const names = ['analysis','opinions','settings']
+    const launcher = shadow.querySelector<HTMLButtonElement>('.sf-launcher')
+    let responseStarted = false
     const sync = () => {
+      root.classList.toggle('has-response', responseStarted)
+      if (launcher) {
+        launcher.inert = responseStarted
+        launcher.classList.toggle('is-active', !collapsed && tool === 'analysis')
+        launcher.setAttribute('aria-expanded', String(!collapsed && tool === 'analysis'))
+        launcher.setAttribute('aria-label', !collapsed && tool === 'analysis' ? 'ScrollFact 접기' : 'ScrollFact 열기')
+      }
       buttons.forEach((button,i)=>{
+        button.inert = names[i] !== 'settings' && !responseStarted
         const active = !collapsed && names[i] === tool
         button.classList.toggle('is-active',active)
         button.setAttribute('aria-selected',String(active))
@@ -359,14 +433,37 @@ export function mountContentController(host: ContentHost) {
       })
     }
     frame.id = 'reader-pane'
+    const layoutSync = createPanelLayoutSync(() => {
+      const transform = getComputedStyle(root).transform
+      const translated = transform === 'none' ? 0 : new DOMMatrixReadOnly(transform).m41
+      return Math.min(width, Math.max(0, width - translated))
+    }, offset => {
+      setPageOffset(offset)
+      marks?.draw()
+    })
     const apply = () => {
       sync()
       root.classList.toggle('collapsed', collapsed)
       shadow.querySelector('.layout')?.classList.toggle('reader-closed',collapsed)
       const size = collapsed ? (reader ? 0 : 44) : width
-      if (reader && activeId) targets.get(activeId)?.classList.toggle('scrollfact-active', !collapsed)
-      root.style.setProperty('width', size+'px', 'important')
-      setPageOffset(size)
+      // Keep the iframe's width stable while the whole panel slides offscreen.
+      // Bookmarks sit outside its left edge, so remain at the viewport edge.
+      root.style.setProperty('width', (reader ? width : size)+'px', 'important')
+      shadow.querySelector<HTMLElement>('.body')!.inert = collapsed
+      handle.tabIndex = collapsed ? -1 : 0
+      if (reader && root.isConnected) layoutSync.sync(size)
+      else {
+        layoutSync.cancel()
+        setPageOffset(size)
+      }
+      // Recompute source rectangles after the panel changes the page width.
+      if (reader && activeId) activate(activeId)
+      marks?.draw()
+    }
+    toggleMountedPanel = (open = false) => {
+      collapsed = open ? false : !collapsed
+      width = clampWidth(width)
+      apply()
     }
     shadow.querySelector('.collapse')!.addEventListener('click', () => {
       collapsed = true
@@ -380,13 +477,18 @@ export function mountContentController(host: ContentHost) {
     shadow.querySelector('.close')!.addEventListener('click', closePanel)
     const panelUrl = new URL(host.panelUrl, location.href)
     const origin = panelUrl.protocol === 'chrome-extension:' ? 'chrome-extension://' + panelUrl.host : panelUrl.origin
-    const sendTool = (id?:string) => frame.contentWindow?.postMessage({type:'sf-tool',tool,id},origin)
+    const sendTool = (id?:string, animate = true) => frame.contentWindow?.postMessage({type:'sf-tool',tool,id,animate},origin)
     const show = (next:string,id?:string) => {
+      const wasOpen = !collapsed
       collapsed = false
       tool = next
       apply()
-      sendTool(id)
+      sendTool(id,wasOpen)
     }
+    launcher?.addEventListener('click', () => {
+      if (!collapsed && tool === 'analysis') { collapsed = true; apply() }
+      else show('analysis')
+    })
     buttons.forEach((button,i)=>button.addEventListener('click',()=>{
       if (!collapsed && tool === names[i]) { collapsed = true; apply() }
       else show(names[i])
@@ -394,9 +496,15 @@ export function mountContentController(host: ContentHost) {
     const receive = (event:MessageEvent) => {
       if (event.source !== frame.contentWindow || event.origin !== origin || event.data?.type !== 'sf-reader-state') return
       tool = event.data.tool === 'about' ? 'analysis' : event.data.tool
+      const {stage,items} = event.data
+      dialState = Number.isInteger(stage) && stage >= 0 && stage <= 3 && Number.isInteger(items) && items >= 0
+        ? {stage,items,emphasis:event.data.emphasis === true} : {stage:0,items:0,emphasis:false}
+      const focusOnLauncher = shadow.activeElement === launcher
+      responseStarted = event.data.responseStarted === true
       selectClosed = event.data.select === true
       root.classList.toggle('night',event.data.dark === true)
       sync()
+      if (responseStarted && focusOnLauncher) buttons[0]?.focus()
     }
     const selectSource = (event:MouseEvent) => {
       if ((collapsed || tool !== 'analysis') && !selectClosed) return
@@ -415,7 +523,7 @@ export function mountContentController(host: ContentHost) {
       }
     }
     if (reader) {
-      frame.addEventListener('load',()=>sendTool())
+      frame.addEventListener('load',()=>sendTool(undefined,false))
       window.addEventListener('message',receive)
       document.addEventListener('click',selectSource)
     }
@@ -452,19 +560,44 @@ export function mountContentController(host: ContentHost) {
     }
     window.addEventListener('resize', onResize)
     detachPanel = () => {
+      layoutSync.cancel()
       window.removeEventListener('resize', onResize)
       window.removeEventListener('message',receive)
       document.removeEventListener('click',selectSource)
     }
-    document.documentElement.append(root)
     apply()
+    document.documentElement.append(root)
   }
 
   const detachMessages = host.listen((message: unknown, sendResponse) => {
       if (!isRecord(message)) return
-      if (message.type === MessageType.togglePanel) {
-        if (document.getElementById('scrollfact-root')) closePanel()
-        else void openPanel()
+      if (message.type === 'SF_PICO_STATE') {
+        checkLocation()
+        sendResponse(snapshot && dialVisible?.() && !document.hidden && document.hasFocus()
+          ? dialState : {stage:0,items:0,emphasis:false})
+        return
+      }
+      if (message.type === 'SF_PICO_TURN') {
+        checkLocation()
+        const delta = message.delta
+        if (snapshot && dialVisible?.() && !document.hidden && document.hasFocus() &&
+            typeof delta === 'number' && Number.isInteger(delta) && delta && Math.abs(delta) <= 24) {
+          emit({type: 'SF_PICO_TURN', snapshotId: snapshot.snapshotId, delta})
+          sendResponse({ok:true})
+        } else sendResponse({ok:false})
+        return
+      }
+      if (message.type === MessageType.togglePanel || message.type === MessageType.openPanel) {
+        void initialPanel.then(async () => {
+          if (!document.getElementById('scrollfact-root') && toggleMountedPanel) closePanel()
+          if (toggleMountedPanel) toggleMountedPanel(message.type === MessageType.openPanel)
+          else await openPanel()
+          sendResponse({ ok: true })
+        }).catch(error => {
+          console.error('[ScrollFact] 패널 생성 실패:', error)
+          sendResponse({ ok: false })
+        })
+        return true
       }
       if (message.type === MessageType.getPageHtml) {
         try {
@@ -481,20 +614,11 @@ export function mountContentController(host: ContentHost) {
         }
       }
       if (message.type === MessageType.captureDocument) {
-        try {
-          sendResponse({ ok: true, snapshot: captureDocument() })
-        } catch (error) {
-          sendResponse({
-            ok: false,
-            error:
-              error instanceof Error
-                ? error.message
-                : '페이지를 가져오지 못했습니다.',
-          })
-        }
+        void captureDocument().then(snapshot=>sendResponse({ok:true,snapshot}),error=>sendResponse({ok:false,error:error instanceof Error?error.message:'페이지를 가져오지 못했습니다.'}))
+        return true
       }
       if (message.type === MessageType.watchSections) {
-        const watched=watchSections(message.targets,message.snapshotId)
+        const watched=watchSections(message.targets,message.snapshotId,message.interventions)
         const info=message.replyAnalysis
         if(watched.ok && host.setReplyContext && isRecord(info) && Array.isArray(message.targets)
           && Array.isArray(info.blocks) && Array.isArray(info.perspectives)
@@ -514,12 +638,24 @@ export function mountContentController(host: ContentHost) {
         }
         sendResponse(watched)
       }
+      if (message.type === MessageType.updateInterventions) {
+        if (!snapshot || snapshot.snapshotId !== message.snapshotId) { sendResponse({ok:false}); return }
+        marks?.dispose()
+        selective=true
+        marks=interventionMarks(message.interventions,targets,()=>!document.getElementById('scrollfact-root')?.classList.contains('collapsed'))
+        activate(activeId)
+        sendResponse({ok:true})
+      }
       if (message.type === MessageType.stopWatching) {
         resetSnapshot()
         sendResponse({ ok: true })
       }
       if (message.type === MessageType.scrollToSection) {
         checkLocation()
+        const remote=typeof message.sectionId==='string'?externalTargets.get(message.sectionId):undefined
+        if(remote&&snapshot?.snapshotId===message.snapshotId&&host.openComment){
+          void host.openComment(remote).then(()=>sendResponse({ok:true}),()=>sendResponse({ok:false}));return true
+        }
         const element =
           typeof message.sectionId === 'string'
             ? targets.get(message.sectionId)
@@ -545,5 +681,10 @@ export function mountContentController(host: ContentHost) {
     },
   )
 
-  return () => { detachMessages(); closePanel() }
+  if (host.startCollapsed) {
+    initialPanel = openPanel(true).catch(error => {
+      console.error('[ScrollFact] 책갈피 초기화 실패:', error)
+    })
+  }
+  return () => { try { detachMessages() } finally { closePanel() } }
 }

@@ -18,9 +18,11 @@ final class GeminiStreamSubscriber implements HttpResponse.BodySubscriber<byte[]
     private final StringBuilder frame=new StringBuilder(),answer=new StringBuilder();
     private final ObjectNode envelope=json.createObjectNode(),candidate=json.createObjectNode();
     private final Consumer<String> update;
+    private final boolean groq;
     private Flow.Subscription subscription;
     private int received;
-    GeminiStreamSubscriber(Consumer<String> update){this.update=update;}
+    GeminiStreamSubscriber(Consumer<String> update){this(update,false);}
+    GeminiStreamSubscriber(Consumer<String> update,boolean groq){this.update=update;this.groq=groq;}
     public CompletionStage<byte[]> getBody(){return result;}
     public void onSubscribe(Flow.Subscription value){subscription=value;value.request(1);}
     public void onNext(List<ByteBuffer> buffers){
@@ -48,6 +50,7 @@ final class GeminiStreamSubscriber implements HttpResponse.BodySubscriber<byte[]
         if(data.equals("[DONE]"))return;
         JsonNode chunk=json.readTree(data);
         if(chunk==null||!chunk.isObject()||chunk.has("error"))throw new IOException("Invalid Gemini stream event");
+        if(groq)chunk=GroqProtocol.chunk(chunk,json);
         if(chunk.has("usageMetadata"))envelope.set("usageMetadata",chunk.get("usageMetadata"));
         if(chunk.has("promptFeedback"))envelope.set("promptFeedback",chunk.get("promptFeedback"));
         var item=chunk.path("candidates").path(0);

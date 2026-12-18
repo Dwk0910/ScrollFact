@@ -1,0 +1,56 @@
+[
+  {
+    "case": "seoul",
+    "exit": 0,
+    "stdout": "{\"matched\":36,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "github",
+    "exit": 0,
+    "stdout": "{\"matched\":7,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "nasa",
+    "exit": 0,
+    "stdout": "{\"matched\":16,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "govuk",
+    "exit": 0,
+    "stdout": "{\"matched\":25,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "microsoft",
+    "exit": 0,
+    "stdout": "{\"matched\":75,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "firefox",
+    "exit": 0,
+    "stdout": "{\"matched\":22,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "korea-mobile-id",
+    "exit": 0,
+    "stdout": "{\"matched\":7,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "discourse",
+    "exit": 0,
+    "stdout": "{\"matched\":8,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  },
+  {
+    "case": "signal",
+    "exit": 0,
+    "stdout": "{\"matched\":41,\"failed\":0,\"scope\":\"real HTML snapshot and production browser source mapping; not installed-extension end-to-end\"}\n",
+    "stderr": ""
+  }
+]

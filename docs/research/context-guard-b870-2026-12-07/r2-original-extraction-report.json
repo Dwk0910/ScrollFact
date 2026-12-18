@@ -1,0 +1,18 @@
+[ {
+  "case" : "wikipedia-good-faith",
+  "htmlSha256" : "8660fd0edfc8f01f91f6f1bfee406821c886e230c527470d8b85f0f06798a85f",
+  "elapsedMillis" : 1026,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "",
+  "headings" : 61,
+  "images" : 9,
+  "passages" : 83,
+  "comments" : 0,
+  "sourceLinks" : 79,
+  "sourceCharactersUtf16" : 10389,
+  "staticSelectorTextMismatches" : [ "section-6", "section-7", "section-24", "section-28", "section-33", "section-36", "section-43" ],
+  "staticSelectorUnauditedIds" : [ "section-3", "section-11", "section-12", "section-78", "section-81" ],
+  "staticMainParagraphsNotFound" : [ ],
+  "staticAuditBoundary" : "Whitespace-insensitive static DOM text comparison; dynamic content, image pixels and semantic completeness are not verified.",
+  "qualityStatus" : "not_scored"
+} ]

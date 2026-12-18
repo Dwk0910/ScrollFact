@@ -1,0 +1,27 @@
+{
+  "preparedAtUtc": "2026-12-06T18:36:12.609485+00:00",
+  "selectedAnchors": [
+    "section-38",
+    "section-39",
+    "section-44"
+  ],
+  "originalPassages": 59,
+  "caseSha256": "4e7a381c3bedc042dab981687b40cdaaa740ae1003b3d08e7d308e26fa3b2e80",
+  "requestSha256": "6066850921a00d9f296fd72626234370776ceba89f98adac60e51aa9dad7c33a",
+  "payloadKeys": [
+    "document",
+    "passages",
+    "context",
+    "candidates",
+    "readingProbes",
+    "sourceListReadings",
+    "conditionCandidates",
+    "conditionCollectionUnreviewedSourceIds",
+    "connectionProposals",
+    "quoteParts",
+    "allAnchorSourceIds",
+    "selectedAnchorSourceIds"
+  ],
+  "criteriaNotIncluded": true,
+  "requestUnchangedFromB838Preparation": true
+}

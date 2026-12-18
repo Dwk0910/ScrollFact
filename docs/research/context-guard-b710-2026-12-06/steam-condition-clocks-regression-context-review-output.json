@@ -1,0 +1,176 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 제목으로 환불 정책에 대한 구체적인 주장이 없습니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-2", "section-5", "section-10" ],
+    "reason" : "거의 모든 구매에 대해 환불이 가능하다고 안내하지만, 플레이 시간, 기간, 상품별 구체적인 조건은 후속 섹션에서 제한됩니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "환불 요청 시 플레이 시간이 2시간 미만이어야 한다는 핵심 조건을 명시합니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-2" ],
+    "reason" : "규칙에 해당하지 않아도 검토 절차가 있음을 보완합니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "환불 소요 기간 및 지급 수단에 관한 독립적인 설명입니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1", "section-8" ],
+    "reason" : "게임 및 소프트웨어 환불의 기본 기간(구매 2주 이내, 플레이 시간 2시간 미만)을 구체화합니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1", "section-5" ],
+    "reason" : "DLC 환불에 대한 별도의 조건과 타사 DLC 예외를 명시합니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "게임 내 구매 아이템의 48시간 이내 환불 조건과 예외를 규정합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1", "section-5" ],
+    "reason" : "출시일 이전 구매한 게임의 경우 14일 환불 기간이 출시일부터 시작된다는 예외 규정을 적용합니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "Steam 지갑 자금 환불은 미사용 시 14일 이내 가능함을 규정합니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "정기 구독 환불은 미사용 시 최초 결제 또는 자동 갱신 후 48시간 이내 가능함을 규정합니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "구독권 취소 방법에 관한 독립적인 설명입니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "하드웨어 환불은 별도의 정책 지침을 따른다고 명시합니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "꾸러미 환불 시 전체 플레이 시간 2시간 및 미거래 조건을 명시합니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "Steam 외에서 진행된 구매는 환불되지 않음을 규정합니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "VAC 차단 시 환불 권한을 상실함을 규정합니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "동영상 콘텐츠는 기본적으로 환불 불가함을 규정합니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "선물 환불의 조건(수락 여부에 따른 기간 및 요청자 차이)을 규정합니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "EU 취소권 관련 링크 안내입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-1" ],
+    "reason" : "환불 기능 악용 시 차단될 수 있다는 제한 조건을 명시합니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "고객지원 링크 안내입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "문서 수정 일자입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "출시일 이전 구매한 게임의 환불 기간 적용 기준",
+      "anchor" : {
+        "sourceId" : "section-8",
+        "quote" : "Steam에서 출시일 이전에 구매한 게임을 환불할 경우, 플레이 시간 2시간 제한이 적용됩니다(베타 테스트 제외). 하지만 환불 기간 14일 제한은 출시일을 기준으로 시작됩니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-5",
+        "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다."
+      } ],
+      "explanation" : "일반적인 게임 환불은 구매일로부터 2주 이내에 신청해야 하지만, 출시일 이전에 미리 구매한 게임의 경우 14일의 환불 기간은 구매일이 아닌 게임의 출시일을 기준으로 시작됩니다.",
+      "boundary" : "이 설명은 출시일 이전에 구매한 사전 예약 게임 등의 환불 기간 기산점에만 적용되며, 일반 게임의 구매일 기준 환불 기간과 구별됩니다."
+    },
+    "verdict" : "supported",
+    "target" : "Steam에서 출시일 이전에 구매한 게임",
+    "time" : "출시일 이전 구매 시점 및 출시일",
+    "scope" : "출시일 이전에 구매한 게임에 한하며, 14일 환불 기간의 시작점이 출시일로 변경됨",
+    "relation" : "(a) 앵커는 출시일 이전 구매 게임의 14일 환불 기간이 출시일부터 시작된다고 규정합니다. (b) 관련 문장은 일반적인 구매 2주 이내 환불 규칙을 제시합니다. (c) 두 문장을 함께 고려할 때 사전 구매 게임의 환불 기간 계산 기준이 구매일이 아닌 출시일로 조정됨을 명확히 합니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "정기 구독 상품의 환불 가능 시간 조건",
+      "anchor" : {
+        "sourceId" : "section-1",
+        "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다."
+      },
+      "related" : [ {
+        "sourceId" : "section-10",
+        "quote" : "현재 대금 청구 주기 동안 구독 콘텐츠 및 서비스를 사용하지 않은 경우, 대금이 처음 결제되었거나 자동 갱신된 후 48시간 이내에 환불을 요청할 수 있습니다."
+      } ],
+      "explanation" : "Steam의 거의 모든 구매가 환불 가능하지만, 정기 구독의 경우 일반적인 14일/2시간 기준 대신 최초 결제 또는 자동 갱신 후 48시간 이내이며 미사용 상태여야 한다는 특별한 조건이 적용됩니다.",
+      "boundary" : "이 조건은 정기 구독 상품의 환불 기한과 사용 여부 제한에만 적용되며, 일반 게임이나 소프트웨어의 환불 기준과는 다릅니다."
+    },
+    "verdict" : "supported",
+    "target" : "Steam 정기 구독 상품 구매자",
+    "time" : "대금 최초 결제 또는 자동 갱신 후 48시간 이내",
+    "scope" : "정기 구독 상품이며 현재 대금 청구 주기 동안 콘텐츠를 사용하지 않은 경우",
+    "relation" : "(a) 앵커는 거의 모든 구매에 대해 환불이 가능하다고 명시합니다. (b) 관련 문장은 정기 구독의 경우 48시간 이내 및 미사용이라는 별도의 엄격한 기한과 조건을 부여하여 혜택을 제한합니다. (c) 두 문장을 함께 보면 정기 구독 환불에는 별도의 제한 시간이 적용됨을 알 수 있습니다."
+  } ]
+}

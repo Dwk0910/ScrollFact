@@ -1,0 +1,24 @@
+{
+  "stage": "collection_and_connection_proposals",
+  "evaluationKind": "development_regression_not_unseen",
+  "requiredRelations": 2,
+  "collectionRequiredQuoteSpansFound": 3,
+  "collectionRequiredQuoteSpans": 3,
+  "graphRequiredRelationsPassed": 0,
+  "graphFullyValidResolutions": 0,
+  "graphPendingCandidates": 8,
+  "rawProposedLinks": 1,
+  "finalCardsAssessed": false,
+  "failures": [
+    "Manifest conditions target themselves instead of the earlier usage claim.",
+    "Deletion warning targets its own comment; the sole cross-source proposal reverses claim and qualifier and has an invalid considered range.",
+    "Conversation scope currently treats an entire comment as one source, so same-comment non-overlapping claim/qualification relationships are prohibited too broadly. This does not explain the missing cross-source section-7 target."
+  ],
+  "httpCalls": 2,
+  "reportedTokens": 68658,
+  "collectionElapsedMs": 5373,
+  "graphElapsedMs": 3957,
+  "graphFirstProviderContentMs": 1673,
+  "runtimePromoted": false,
+  "semanticSuccess": false
+}

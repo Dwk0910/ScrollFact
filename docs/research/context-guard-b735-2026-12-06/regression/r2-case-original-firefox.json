@@ -1,0 +1,130 @@
+{
+  "document" : {
+    "url" : "https://www.firefox.com/en-US/features/total-cookie-protection/",
+    "title" : "Total Cookie Protection"
+  },
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-2" : [ "What is total cookie protection?" ],
+      "section-3" : [ "What is total cookie protection?" ],
+      "section-4" : [ "How total cookie protection works" ],
+      "section-5" : [ "How total cookie protection works" ],
+      "section-6" : [ "How total cookie protection works" ],
+      "section-7" : [ "Why blocking cross-site tracking matters" ],
+      "section-8" : [ "Why blocking cross-site tracking matters" ],
+      "section-9" : [ "Total cookie protection vs. other browser privacy tools" ],
+      "section-10" : [ "Total cookie protection vs. other browser privacy tools" ],
+      "section-11" : [ "Total cookie protection vs. other browser privacy tools" ],
+      "section-12" : [ "What about website functionality?" ],
+      "section-13" : [ "What about website functionality?" ],
+      "section-14" : [ "See or manage your cookie settings" ],
+      "section-15" : [ "See or manage your cookie settings" ],
+      "section-16" : [ "Why use total cookie protection?" ],
+      "section-17" : [ "Why use total cookie protection?" ],
+      "section-18" : [ "Why use total cookie protection?" ],
+      "section-19" : [ "Why use total cookie protection?" ],
+      "section-20" : [ "Why use total cookie protection?" ],
+      "section-22" : [ "Keep up with all things Firefox" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ul",
+      "sourceIds" : [ "section-17", "section-18", "section-19" ],
+      "precedingSourceId" : "section-16"
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { }
+  },
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(1)",
+    "text" : "Total Cookie Protection is Firefox’s strongest privacy protection, built right into the Firefox browser. It keeps every site’s cookies separate, so third-party tracking can’t easily follow your online activity from page to page, and it runs by default — no extensions or add-ons required."
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(2)",
+    "text" : "On today’s web, cookies are often seen by privacy advocates as one of the web’s worst privacy properties: tiny files that can reveal a lot about your behavior. Total Cookie Protection changes how cookies work in Firefox so they help protect your privacy instead of exposing your user behavior to advertisers."
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(3)",
+    "text" : "Rather than letting a single cookie or token be reused across many different sites, Total Cookie Protection isolates cookies into site-specific “cookie jars.” Each website (and any embedded third-party content it loads) gets its own jar and can’t reach into anyone else’s."
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(4)",
+    "text" : "Whenever a page or embedded third-party content tries to store a cookie, Total Cookie Protection puts it into that site’s private cookie jar. Other sites simply cannot read or reuse it."
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(5)",
+    "text" : "In practice, that means cookies for one web application stay bound to that application, and trackers find it much harder to stitch together your browsing habits across different sites."
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(6)",
+    "text" : "Total Cookie Protection works together with Enhanced Tracking Protection (ETP). ETP blocks many known trackers using blocklists, a bit like a spam filter. Total Cookie Protection adds structural isolation for cookies and related data across all sites (even domains that aren’t yet identified as known trackers), so Firefox users get layered tracking protection by default."
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(7)",
+    "text" : "Without protections like Total Cookie Protection, third-party cookies can build an extremely detailed picture of your online activity. Advertising networks can infer sensitive information, such as health concerns, financial stress or big purchases, and combine that profile with additional information that may be sold or reused."
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(8)",
+    "text" : "By cutting off cross-site tracking through cookies, Total Cookie Protection helps keep more of your personal information and other sensitive data out of massive advertising databases. It reduces how often targeted ads and invasive ads seem to follow you after a single visit, and gives privacy-conscious customers a practical solution that works in the background."
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(9)",
+    "text" : "Many privacy tools, including Enhanced Tracking Protection, work from a list of known trackers. That model is powerful, but it always has to keep up with new domains and techniques."
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(10)",
+    "text" : "Total Cookie Protection takes a broader approach: every site gets its own cookie jar, not just sites flagged as trackers, and new tracking domains don’t need to be identified before they’re limited. Protection applies automatically, without you turning on an extra feature or installing an add-on."
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(11)",
+    "text" : "Other web browser vendors are experimenting with new standards to reduce cross-site tracking. Those efforts are still evolving and balance different tradeoffs between advertising, security and privacy. With Firefox, Total Cookie Protection is already active by default, alongside tracking protection, fingerprint defenses and supercookie protections."
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(12)",
+    "text" : "Total Cookie Protection is designed to preserve a smooth browsing experience while improving security and privacy. First-party cookies still work for sign-ins, saved settings, carts, purchases and other core features. Sites can continue to use cookies for basic security functions and accurate analytics, and most behave exactly as you expect."
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(13)",
+    "text" : "In rare cases where essential embedded content needs a limited exception (for example, a payment frame or sign-in widget), Firefox uses the Storage Access API. This allows that content to request temporary, narrowly scoped access instead of reopening broad cross-site tracking."
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(14)",
+    "text" : "Total Cookie Protection is enabled by default in Firefox’s Standard Enhanced Tracking Protection mode, so most Firefox users already benefit from it."
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(15)",
+    "text" : "From Firefox settings, you can review and clear cookies and site data for specific sites, choose between Standard, Strict Mode (ETP Strict Mode), or Custom tracking protection levels, and turn on additional information controls like fingerprint and supercookie protections. If you use multi-account containers, Total Cookie Protection works alongside them to keep work, personal, and other contexts separate."
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(16)",
+    "text" : "Total Cookie Protection helps you take back control of your privacy without changing how you browse:"
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > ul > li:nth-of-type(1)",
+    "text" : "Helps keep more of your personal information and sensitive information out of advertising databases"
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > ul > li:nth-of-type(2)",
+    "text" : "Limits how much companies can infer about your life from your online activity and behavior"
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > ul > li:nth-of-type(3)",
+    "text" : "Reduces how often targeted ads seem to follow you after a single visit or purchase"
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > main > div:nth-of-type(1) > div > div > section > p:nth-of-type(17)",
+    "text" : "If you want a web browser that respects your privacy while still delivering a fast, modern user experience, Total Cookie Protection is one of Firefox’s strongest privacy protections, working quietly in the background from the moment you install Firefox."
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > main > div:nth-of-type(2) > div > div",
+    "text" : "Download Firefox"
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > main > div:nth-of-type(3) > div > div:nth-of-type(2) > hgroup > p",
+    "text" : "Get how-tos, advice and news to make your Firefox experience work best for you."
+  } ],
+  "sources" : [ ],
+  "comments" : [ ]
+}

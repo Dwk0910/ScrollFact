@@ -1,0 +1,296 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "블로그 포스트의 제목입니다."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "게시일 정보입니다."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Signal의 미션과 프라이버시 철학에 대한 자체 설명입니다."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "목록 안내 문구입니다."
+  }, {
+    "sourceId" : "section-4",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-5", "section-13", "section-14" ],
+    "reason" : "전화번호 표시 기본값 변경에 대한 개요이며 구체적인 조건과 예외는 본문에서 다룹니다."
+  }, {
+    "sourceId" : "section-5",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호가 연락처에 저장된 사람들에게는 계속 보인다는 예외 조건이 본문에 포함되어 있습니다."
+  }, {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 도입에 대한 안내 제목입니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름의 개념과 가입 시 전화번호 필요성이 자체 설명되어 있습니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호 검색 설정 안내 제목입니다."
+  }, {
+    "sourceId" : "section-9",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호로 찾기 비활성화 시의 동작 방식에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-10",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "베타 단계 및 순차적 배포에 대한 안내입니다."
+  }, {
+    "sourceId" : "section-11",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-38" ],
+    "reason" : "최신 버전 앱 사용 필요성을 언급하며 각주 38번의 앱 만료 주기 설명과 연결됩니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "기능의 선택적 사용에 대한 자체 설명입니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호 비표시 조건 및 연락처 저장 예외에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호 표시 설정 변경 방법에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-15",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 변경에 따른 프로필 표시 변화에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-16",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "전화번호로 찾기 설정 제한 방법에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-17",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "'Everybody' 설정 시의 동작 방식에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-18",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 변경에 따른 연결 방식 변화에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-19",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "'Nobody' 설정 시의 상세 영향에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-20",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "설정 변경의 유연성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-21",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 도입 배경에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-22",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 공유 및 QR 코드 활용에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-23",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "QR 코드 생성 경로 안내입니다."
+  }, {
+    "sourceId" : "section-24",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "소셜 미디어 핸들과의 차이 및 검색 불가 특성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-25",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름으로 연결하는 방법에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-26",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-40" ],
+    "reason" : "사용자 이름이 평문으로 저장되지 않는다는 설명과 각주 40번의 알고리즘 및 예외적 평문 연결 설명이 연결됩니다."
+  }, {
+    "sourceId" : "section-27",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Signal의 프라이버시 보호 보장에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-28",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 생성 규칙 및 변경/삭제에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-29",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 생성 경로 안내입니다."
+  }, {
+    "sourceId" : "section-30",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 활용 연결 방법에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-31",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "검색 디렉터리가 없음에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-32",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "QR 코드 및 URL 재설정에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-33",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "사용자 이름 변경의 용이성과 비가시성에 대한 설명입니다."
+  }, {
+    "sourceId" : "section-34",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "요약 내용입니다."
+  }, {
+    "sourceId" : "section-35",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "지원 센터 안내 문구입니다."
+  }, {
+    "sourceId" : "section-36",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "베타 단계 안내입니다."
+  }, {
+    "sourceId" : "section-37",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "작성자 및 편집자 크레딧입니다."
+  }, {
+    "sourceId" : "section-38",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "앱 버전 90일 만료 및 업데이트 적용에 대한 각주입니다."
+  }, {
+    "sourceId" : "section-39",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "인증 및 안전 번호에 대한 각주입니다."
+  }, {
+    "sourceId" : "section-40",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "Ristretto 25519 알고리즘 및 평문 사용자 이름 연관성에 대한 각주입니다."
+  }, {
+    "sourceId" : "section-41",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "소셜 공유 링크입니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "최신 앱 버전 사용 및 90일 만료 주기",
+      "anchor" : {
+        "sourceId" : "section-11",
+        "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+      },
+      "related" : [ {
+        "sourceId" : "section-38",
+        "quote" : "Each version of the Signal app expires after about 90 days, after which people on the older version will need to update to the latest version of Signal. This means that in about 90 days, your phone number privacy settings will be honored by everyone using an official Signal app. ↩"
+      } ],
+      "explanation" : "Signal의 새로운 프라이버시 기능을 활용하려면 대화 당사자 모두 최신 버전의 앱을 사용해야 하며, 각 앱 버전이 약 90일 후에 만료되어 업데이트를 강제하므로 약 90일 내에 모든 공식 앱 사용자에게 설정이 온전히 적용됩니다.",
+      "boundary" : "공식 Signal 앱의 90일 버전 만료 주기와 최신 버전 업데이트 조건"
+    },
+    "verdict" : "supported",
+    "target" : "Signal 앱 사용자 및 대화 상대",
+    "time" : "기능 도입 후 약 90일의 앱 만료 기간",
+    "scope" : "공식 Signal 앱을 사용하는 모든 사용자",
+    "relation" : "(a) Anchor states that both users and chat partners must use the most updated version of the app to take advantage of the new features. (b) Related footnote explains that app versions expire after about 90 days and require updating, ensuring that privacy settings are honored by everyone within that timeframe. (c) The combined reading clarifies how the version requirement is operationally enforced via the 90-day expiration cycle."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "사용자 이름 저장 방식과 예외적 연결 조건",
+      "anchor" : {
+        "sourceId" : "section-26",
+        "quote" : "Your username is not stored in plaintext, meaning that Signal cannot easily see or produce the usernames of given accounts.3"
+      },
+      "related" : [ {
+        "sourceId" : "section-40",
+        "quote" : "Usernames in Signal are protected using a custom Ristretto 25519 hashing algorithm and zero-knowledge proofs. Signal can’t easily see or produce the username if given the phone number of a Signal account. Note that if provided with the plaintext of a username known to be in use, Signal can connect that username to the Signal account that the username is currently associated with. However, once a username has been changed or deleted, it can no longer be associated with a Signal account. ↩"
+      } ],
+      "explanation" : "사용자 이름은 평문으로 저장되지 않아 쉽게 노출되지 않지만, 이미 사용 중인 사용자 이름의 평문이 제공되는 예외적인 경우 Signal은 이를 해당 계정과 연결할 수 있으며 변경 또는 삭제 시 연결이 해제됩니다.",
+      "boundary" : "Ristretto 25519 해싱 보호 및 활성 사용자 이름 평문 제공 시의 예외적 연결 가능성"
+    },
+    "verdict" : "supported",
+    "target" : "Signal 및 사용자 이름 계정",
+    "time" : "사용자 이름이 활성 상태이거나 변경/삭제된 상태인 기간",
+    "scope" : "Signal 사용자 이름 및 계정 연결 기능",
+    "relation" : "(a) Anchor claims usernames are not stored in plaintext and Signal cannot easily see or produce them. (b) Related footnote qualifies this by noting that if provided with the plaintext of an active username, Signal can connect it to the account, while changed or deleted usernames cannot be associated. (c) The combined reading clarifies the exact cryptographic protection and the precise exception condition where an active plaintext username can be linked."
+  } ]
+}

@@ -51,17 +51,54 @@ class PageExtractionResearchTest {
             catch(ApiFailure failure) {
                 observation.put("elapsedMillis",(System.nanoTime()-started)/1_000_000);
                 observation.put("status","extraction_failed");observation.put("code",failure.code);
+                // Offline diagnosis only: use the actual parser's scope/segment logic, not a replacement extractor.
+                var doc=html.startsWith("<!--scrollfact-dom-v1-->")?org.jsoup.Jsoup.parse(html,row.get(1),org.jsoup.parser.Parser.xmlParser()):org.jsoup.Jsoup.parse(html,row.get(1));var parser=new HtmlParser();
+                var rootMethod=HtmlParser.class.getDeclaredMethod("contentRoot",org.jsoup.nodes.Document.class);rootMethod.setAccessible(true);
+                var primary=StructuredContentRoot.find(doc);var selected=primary;if(selected==null)selected=(org.jsoup.nodes.Element)rootMethod.invoke(parser,doc);
+                var collectMethod=HtmlParser.class.getDeclaredMethod("collect",org.jsoup.nodes.Element.class,List.class,java.util.TreeMap.class,org.jsoup.nodes.Element.class);collectMethod.setAccessible(true);
+                var segments=new ArrayList<Object>();collectMethod.invoke(parser,selected,segments,new java.util.TreeMap<Integer,String>(),primary);
+                var samples=new ArrayList<String>();int total=0;
+                for(int i=0;i<segments.size();i++) {
+                    var segment=segments.get(i);var textMethod=segment.getClass().getDeclaredMethod("text");textMethod.setAccessible(true);
+                    String text=(String)textMethod.invoke(segment);total+=text.length();
+                    if(i<5||i>=segments.size()-5)samples.add(text);
+                }
+                observation.put("diagnosticScope",HtmlParser.selector(selected));observation.put("diagnosticSegments",segments.size());observation.put("diagnosticCharacters",total);observation.put("diagnosticEnds",samples);
                 report.add(observation);continue;
             }
             observation.put("elapsedMillis",(System.nanoTime()-started)/1_000_000);
             observation.put("status","extracted_not_quality_verified");
-            var data=Map.of("document",new AnalysisModels.DocumentInfo(row.get(1),row.get(2)),"passages",page.passages(),"sources",List.of(),"context",page.context());
+            var data=Map.of("document",new AnalysisModels.DocumentInfo(row.get(1),row.get(2)),"passages",page.passages(),"comments",page.comments(),"sources",List.of(),"context",page.context());
             Files.write(root.resolve((originalOnly ? "r2-case-original-" : "case-parsed-")+row.get(0)+".json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data));
             observation.putAll(Map.of("passages",page.passages().size(),"sourceLinks",page.sourceUrls().size(),"comments",page.comments().size(),"images",page.images().size(),"headings",page.context().headings().size(),"publishedAt",page.context().publishedAt()));
             observation.put("sourceCharactersUtf16",page.passages().stream().mapToInt(p->p.text().length()).sum());
+            var staticDom=org.jsoup.Jsoup.parse(html,row.get(1));
+            var mismatches=new ArrayList<String>();var unauditedSelectors=new ArrayList<String>();
+            for(var passage:page.passages()) {
+                // Synthetic paragraph offsets require the production range locator, not
+                // Jsoup's CSS parser. Record them as unaudited rather than a false match.
+                if(passage.selector().contains("::sf-paragraph(")){unauditedSelectors.add(passage.id());continue;}
+                var node=staticDom.selectFirst(passage.selector());
+                if(node==null||!compact(node.text()).equals(compact(passage.text())))mismatches.add(passage.id());
+            }
+            observation.put("staticSelectorTextMismatches",mismatches);
+            observation.put("staticSelectorUnauditedIds",unauditedSelectors);
+            var main=staticDom.selectFirst("main");
+            if(main!=null) {
+                String extracted=page.passages().stream().map(p->compact(p.text())).collect(java.util.stream.Collectors.joining());
+                var absent=new ArrayList<String>();
+                for(var paragraph:main.select("p")) {
+                    String text=compact(paragraph.text());
+                    if(!text.isEmpty()&&!extracted.contains(text))absent.add(paragraph.text());
+                }
+                observation.put("staticMainParagraphsNotFound",absent);
+            }
+            observation.put("staticAuditBoundary","Whitespace-insensitive static DOM text comparison; dynamic content, image pixels and semantic completeness are not verified.");
             observation.put("qualityStatus","not_scored");
             report.add(observation);
         }
+        if(report.isEmpty())throw new IllegalArgumentException("No corpus HTML cases were processed. Check corpus-manifest.json and its matching HTML filenames.");
         Files.write(root.resolve(originalOnly ? "r2-original-extraction-report.json" : "production-extraction-report.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(report));
     }
+    private static String compact(String text){return text.replaceAll("(?U)\\s+","");}
 }

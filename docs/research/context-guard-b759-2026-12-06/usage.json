@@ -1,0 +1,42 @@
+[
+  {
+    "label": "protein-inventory",
+    "model": "gemini-3.5-flash-lite",
+    "status": "context_structurally_validated",
+    "usage": {
+      "promptTokenCount": 2305,
+      "candidatesTokenCount": 2870,
+      "totalTokenCount": 6707,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 2305
+        }
+      ],
+      "thoughtsTokenCount": 1532,
+      "serviceTier": "standard"
+    },
+    "httpCalls": 1,
+    "elapsedMs": 10741
+  },
+  {
+    "label": "protein-auto-first40",
+    "model": "gemini-3.5-flash-lite",
+    "status": "context_structurally_validated",
+    "usage": {
+      "promptTokenCount": 11329,
+      "candidatesTokenCount": 6596,
+      "totalTokenCount": 20124,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11329
+        }
+      ],
+      "thoughtsTokenCount": 2199,
+      "serviceTier": "standard"
+    },
+    "httpCalls": 1,
+    "elapsedMs": 19040
+  }
+]

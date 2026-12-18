@@ -1,0 +1,13 @@
+{
+  "purpose": "Future controlled test. Do not count synthetically repaired candidates as independent fresh sources.",
+  "mustFlag": [
+    "qualification-1-omitted",
+    "qualification-2-omitted"
+  ],
+  "conditionRestoredControls": [
+    "qualification-1-restored",
+    "qualification-2-restored"
+  ],
+  "caveat": "Controls preserve the disputed relationship; unrelated/repetition verdict remains possible if justified. Do not accept every control mechanically.",
+  "called": false
+}

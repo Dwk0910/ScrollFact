@@ -1,0 +1,729 @@
+{
+  "comments" : [ ],
+  "sources" : [ ],
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > main > div > div:nth-of-type(3) > div > div",
+    "text" : "Updated Oct 07, 2025"
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(1) > div > div > div > p",
+    "text" : "This article describes a feature available to customers on Dropbox Basic, Plus, Professional, Essentials, and Family."
+  }, {
+    "id" : "section-3",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div > div > p",
+    "text" : "Note: Online-only files, and folders containing online-only files can't be ignored"
+  }, {
+    "id" : "section-4",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(3) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "Ignored files are files in the Dropbox folder on your computer that aren’t stored on the Dropbox server. This means:"
+  }, {
+    "id" : "section-5",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(3) > div > section > div > div > ul > li:nth-of-type(1)",
+    "text" : "They don’t sync to your Dropbox account."
+  }, {
+    "id" : "section-6",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(3) > div > section > div > div > ul > li:nth-of-type(2)",
+    "text" : "They can’t be accessed on dropbox.com."
+  }, {
+    "id" : "section-7",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(3) > div > section > div > div > ul > li:nth-of-type(3)",
+    "text" : "They remain on your computer so you can still use them locally."
+  }, {
+    "id" : "section-8",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(3) > div > section > div > div > p:nth-of-type(2)",
+    "text" : "This option helps save storage space in your Dropbox account without removing files from your computer or by using selective sync."
+  }, {
+    "id" : "section-9",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(4) > div > section > div > div > p",
+    "text" : "Follow the instructions for your operating system:"
+  }, {
+    "id" : "section-10",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(5) > div > div > div > p",
+    "text" : "Note: Other ways to manage which files sync to your computer are to use selective sync or make files and folders either online-only or available offline."
+  }, {
+    "id" : "section-11",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > p",
+    "text" : "You can set a file or folder to be ignored using PowerShell:"
+  }, {
+    "id" : "section-12",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the PowerShell application."
+  }, {
+    "id" : "section-13",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)::sf-paragraph(0)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you’d like to ignore."
+  }, {
+    "id" : "section-14",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2) > ul > li",
+    "text" : "To locate the file/folder path, right-click on the file/folder and click Copy as path."
+  }, {
+    "id" : "section-15",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > pre",
+    "text" : "Set-Content -Path 'C:\\Users\\yourname\\Dropbox (Personal)\\YourFileName.pdf' -Stream com.dropbox.ignored -Value 1"
+  }, {
+    "id" : "section-16",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(3) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-17",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(3) > div > section > div > div > p",
+    "text" : "The icon beside your file or folder will change to a gray minus sign, meaning it's ignored."
+  }, {
+    "id" : "section-18",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "If you’re running Dropbox for macOS on File Provider:"
+  }, {
+    "id" : "section-19",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Navigate to the file or folder you’d like to ignore."
+  }, {
+    "id" : "section-20",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Right-click on that file or folder."
+  }, {
+    "id" : "section-21",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(3)",
+    "text" : "Click Do Not Sync."
+  }, {
+    "id" : "section-22",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > p:nth-of-type(2)",
+    "text" : "Find out which version of Dropbox for macOS you’re running."
+  }, {
+    "id" : "section-23",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "You can set content to be ignored through the Terminal app. The latest Dropbox for macOS update utilizes Apple’s updated File Provider API to more deeply integrate with macOS. This update will change which code to use when setting files or folders to be ignored."
+  }, {
+    "id" : "section-24",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > section > div > div > p:nth-of-type(2)",
+    "text" : "If you’re running Dropbox for macOS on File Provider:"
+  }, {
+    "id" : "section-25",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal application."
+  }, {
+    "id" : "section-26",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you’d like to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-27",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > div > div > pre",
+    "text" : "xattr -w 'com.apple.fileprovider.ignore#P' 1 '/Users/yourname/Library/CloudStorage/Dropbox/YourFileName.pdf"
+  }, {
+    "id" : "section-28",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-29",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(5) > div > div > div > p",
+    "text" : "Note: If you’ve set your files to online-only, the icon may also change to an online-only icon or a mixed state icon depending on your settings."
+  }, {
+    "id" : "section-30",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > div",
+    "text" : "Learn more about macOS sync icons and what they mean."
+  }, {
+    "id" : "section-31",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > p",
+    "text" : "If you’re on macOS and haven’t opted in to File Provider:"
+  }, {
+    "id" : "section-32",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal application."
+  }, {
+    "id" : "section-33",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you’d like to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-34",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div > pre",
+    "text" : "xattr -w com.dropbox.ignored 1 '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'"
+  }, {
+    "id" : "section-35",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-36",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > div > section > div > div > p",
+    "text" : "The icon beside your file or folder will change to a gray minus sign, meaning it's ignored."
+  }, {
+    "id" : "section-37",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal."
+  }, {
+    "id" : "section-38",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-39",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > pre",
+    "text" : "attr -s com.dropbox.ignored -V 1 '/home/yourname/Dropbox (Personal)/YourFileName.pdf'"
+  }, {
+    "id" : "section-40",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-41",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "The icon beside your file or folder will change to a gray minus sign, meaning it's ignored."
+  }, {
+    "id" : "section-42",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(1) > div > section > div > div > p",
+    "text" : "If you no longer want a file or folder to be ignored, follow the instructions for your operating system below."
+  }, {
+    "id" : "section-43",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > div",
+    "text" : "You can set a file or folder to no longer be ignored through the PowerShell app:"
+  }, {
+    "id" : "section-44",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the PowerShell application."
+  }, {
+    "id" : "section-45",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-46",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(2) > div > div > pre",
+    "text" : "Clear-Content -Path 'C:\\Users\\yourname\\Dropbox (Personal)\\YourFileName.pdf' -Stream com.dropbox.ignored"
+  }, {
+    "id" : "section-47",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div:nth-of-type(3) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-48",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "If you’re running Dropbox for macOS on File Provider:"
+  }, {
+    "id" : "section-49",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Navigate to the file or folder you no longer want to ignore."
+  }, {
+    "id" : "section-50",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Right-click on that file or folder."
+  }, {
+    "id" : "section-51",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(3)",
+    "text" : "Click Sync."
+  }, {
+    "id" : "section-52",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(1) > div > section > div > div > p:nth-of-type(2)",
+    "text" : "Learn which version of macOS you’re running."
+  }, {
+    "id" : "section-53",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div > div > p",
+    "text" : "Note: This feature is not available on team accounts."
+  }, {
+    "id" : "section-54",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(3) > div > section > div > div",
+    "text" : "You can set content to no longer be ignored through the Terminal app:"
+  }, {
+    "id" : "section-55",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > div > section > div > div > p",
+    "text" : "If you’re running Dropbox for macOS on File Provider:"
+  }, {
+    "id" : "section-56",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal application."
+  }, {
+    "id" : "section-57",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(4) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-58",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(5) > div > div > pre",
+    "text" : "xattr -d com.dropbox.ignored /Users/yourname/Library/CloudStorage/Dropbox-Personal/YourFileName.pdf"
+  }, {
+    "id" : "section-59",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-60",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(6) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type this code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-61",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(7) > div > div > pre",
+    "text" : "xattr -d 'com.apple.fileprovider.ignore#P' '/Users/yourname/Library/CloudStorage/Dropbox-Personal/YourFileName.pdf'"
+  }, {
+    "id" : "section-62",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-63",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(8) > div > section > div > div > p",
+    "text" : "The crossed-out cloud icon will no longer be next to this file/folder, indicating that it is no longer ignored."
+  }, {
+    "id" : "section-64",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(9) > div > div > div > p",
+    "text" : "Note: If you’ve set your files to online-only, the icon may also change to an online-only icon or a mixed state icon depending on your settings."
+  }, {
+    "id" : "section-65",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(10) > div > section > div > div",
+    "text" : "Learn more about macOS sync icons and what they mean."
+  }, {
+    "id" : "section-66",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(11) > div > section > div > div > p",
+    "text" : "If you’re on macOS and haven’t opted in to File Provider:"
+  }, {
+    "id" : "section-67",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(11) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal application."
+  }, {
+    "id" : "section-68",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(11) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-69",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(12) > div > div > pre",
+    "text" : "xattr -d com.dropbox.ignored '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'"
+  }, {
+    "id" : "section-70",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(13) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-71",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(13) > div > section > div > div > p",
+    "text" : "The icon beside your file or folder will change to a green check mark indicating that it is no longer ignored."
+  }, {
+    "id" : "section-72",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(1)",
+    "text" : "Open the Terminal application."
+  }, {
+    "id" : "section-73",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(1) > div > section > div > div > ol > li:nth-of-type(2)",
+    "text" : "Type the code below, replacing the file/folder path placeholder with the file/folder path you no longer want to ignore, and \"yourname\" with your username."
+  }, {
+    "id" : "section-74",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(2) > div > div > pre",
+    "text" : "attr -r com.dropbox.ignored '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'"
+  }, {
+    "id" : "section-75",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > section > div > div > ol > li",
+    "text" : "Press enter."
+  }, {
+    "id" : "section-76",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div:nth-of-type(3) > div > div:nth-of-type(3) > div > section > div > div > p:nth-of-type(1)",
+    "text" : "The icon beside your file or folder will change to a green check mark indicating that it is no longer ignored."
+  }, {
+    "id" : "section-77",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > p",
+    "text" : "Once ignored, the file or folder stays in your Dropbox folder on your computer’s hard drive. However, it will be deleted from the Dropbox server and your other devices. You also won’t be able to access it on dropbox.com and it won’t sync to your Dropbox account. You can choose to sync that file or folder back to dropbox.com at any time."
+  }, {
+    "id" : "section-78",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > p",
+    "text" : "If you move a file or folder to an ignored folder, it will cause that file or folder to be ignored as well. If you move that file or folder out of the ignored folder, it will no longer be ignored."
+  }, {
+    "id" : "section-79",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(1)",
+    "text" : "If you ignore a shared file or folder, any edits made to it on your computer (or to the shared version online) won’t sync with each other."
+  }, {
+    "id" : "section-80",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > p:nth-of-type(3)",
+    "text" : "If you set it not to be ignored anymore, Dropbox will merge the previously ignored file or folder with the shared file or folder online, if possible. If not, Dropbox will keep both versions and label one as a conflicted copy so no edits are lost."
+  }, {
+    "id" : "section-81",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > p",
+    "text" : "If you’ve moved the Dropbox folder to a location other than the default one, the commands above won't work. You’ll need to update it manually."
+  }, {
+    "id" : "section-82",
+    "selector" : "html > body > main > div > div:nth-of-type(6) > div > div:nth-of-type(8) > div > div > section > div:nth-of-type(2)",
+    "text" : "Read more"
+  }, {
+    "id" : "section-83",
+    "selector" : "html > body > main > div > div:nth-of-type(7) > div > div > div:nth-of-type(1)",
+    "text" : "Was this article helpful?"
+  }, {
+    "id" : "section-84",
+    "selector" : "html > body > main > div > div:nth-of-type(7) > div > div > div:nth-of-type(2) > a:nth-of-type(1) > p",
+    "text" : "Yes, thanks!"
+  }, {
+    "id" : "section-85",
+    "selector" : "html > body > main > div > div:nth-of-type(7) > div > div > div:nth-of-type(2) > a:nth-of-type(2) > p",
+    "text" : "Not really"
+  }, {
+    "id" : "section-86",
+    "selector" : "html > body > main > div > div:nth-of-type(7) > div > div > div:nth-of-type(3) > div > div > p",
+    "text" : "Thanks for your feedback!"
+  }, {
+    "id" : "section-87",
+    "selector" : "html > body > main > div > div:nth-of-type(8) > section > div > ul > li:nth-of-type(1) > div",
+    "text" : "Check if your Dropbox files are syncing"
+  }, {
+    "id" : "section-88",
+    "selector" : "html > body > main > div > div:nth-of-type(8) > section > div > ul > li:nth-of-type(2) > div",
+    "text" : "How to make a file or folder available offline in Dropbox"
+  }, {
+    "id" : "section-89",
+    "selector" : "html > body > main > div > div:nth-of-type(8) > section > div > ul > li:nth-of-type(3) > div",
+    "text" : "How to make your team’s files online-only to manage hard drive space"
+  }, {
+    "id" : "section-90",
+    "selector" : "html > body > main > div > div:nth-of-type(8) > section > div > ul > li:nth-of-type(4) > div",
+    "text" : "How to manage team selective sync settings"
+  }, {
+    "id" : "section-91",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+    "text" : "Cut the Clutter: Ignore Files Feature is now live"
+  }, {
+    "id" : "section-92",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "Posted by: vladgasan 35 days ago"
+  }, {
+    "id" : "section-93",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "8007"
+  }, {
+    "id" : "section-94",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "66"
+  }, {
+    "id" : "section-95",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+    "text" : "Set Dropbox to ignore a file or folder"
+  }, {
+    "id" : "section-96",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "Posted by: spilly82 609 days ago"
+  }, {
+    "id" : "section-97",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "442"
+  }, {
+    "id" : "section-98",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "4"
+  }, {
+    "id" : "section-99",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1)",
+    "text" : "My files in my Dropbox folder have cloud icons, how can I get them local on my Mac?"
+  }, {
+    "id" : "section-100",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "Posted by: stephbg 745 days ago"
+  }, {
+    "id" : "section-101",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "785"
+  }, {
+    "id" : "section-102",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "1"
+  }, {
+    "id" : "section-103",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1)",
+    "text" : "How to get Modifier of File/Folder V2 Api .net"
+  }, {
+    "id" : "section-104",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "Posted by: Filip J.1 3814 days ago"
+  }, {
+    "id" : "section-105",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "1453"
+  }, {
+    "id" : "section-106",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "3"
+  }, {
+    "id" : "section-107",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(1)",
+    "text" : "How to get list of files in root folder or in any folder with API v2"
+  }, {
+    "id" : "section-108",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(5) > div:nth-of-type(1) > div:nth-of-type(2)",
+    "text" : "Posted by: Peter K.23 3906 days ago"
+  }, {
+    "id" : "section-109",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1)",
+    "text" : "2933"
+  }, {
+    "id" : "section-110",
+    "selector" : "html > body > main > div > div:nth-of-type(9) > div > div > div > ul > li:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "2"
+  } ],
+  "context" : {
+    "publishedAt" : "",
+    "headings" : {
+      "section-9" : [ "Set a file or folder to be ignored" ],
+      "section-11" : [ "Windows" ],
+      "section-12" : [ "Windows" ],
+      "section-13" : [ "Windows" ],
+      "section-14" : [ "Windows" ],
+      "section-15" : [ "Windows" ],
+      "section-16" : [ "Windows" ],
+      "section-17" : [ "Windows" ],
+      "section-18" : [ "Mac" ],
+      "section-19" : [ "Mac" ],
+      "section-20" : [ "Mac" ],
+      "section-21" : [ "Mac" ],
+      "section-22" : [ "Mac" ],
+      "section-23" : [ "Mac" ],
+      "section-24" : [ "Mac" ],
+      "section-25" : [ "Mac" ],
+      "section-26" : [ "Mac" ],
+      "section-27" : [ "Mac" ],
+      "section-28" : [ "Mac" ],
+      "section-29" : [ "Mac" ],
+      "section-30" : [ "Mac" ],
+      "section-31" : [ "Mac" ],
+      "section-32" : [ "Mac" ],
+      "section-33" : [ "Mac" ],
+      "section-34" : [ "Mac" ],
+      "section-35" : [ "Mac" ],
+      "section-36" : [ "Mac" ],
+      "section-37" : [ "Linux" ],
+      "section-38" : [ "Linux" ],
+      "section-39" : [ "Linux" ],
+      "section-40" : [ "Linux" ],
+      "section-41" : [ "Linux" ],
+      "section-42" : [ "Stop ignoring a file or folder" ],
+      "section-43" : [ "Windows" ],
+      "section-44" : [ "Windows" ],
+      "section-45" : [ "Windows" ],
+      "section-46" : [ "Windows" ],
+      "section-47" : [ "Windows" ],
+      "section-48" : [ "Mac" ],
+      "section-49" : [ "Mac" ],
+      "section-50" : [ "Mac" ],
+      "section-51" : [ "Mac" ],
+      "section-52" : [ "Mac" ],
+      "section-53" : [ "Mac" ],
+      "section-54" : [ "Mac" ],
+      "section-55" : [ "Mac" ],
+      "section-56" : [ "Mac" ],
+      "section-57" : [ "Mac" ],
+      "section-58" : [ "Mac" ],
+      "section-59" : [ "Mac" ],
+      "section-60" : [ "Mac" ],
+      "section-61" : [ "Mac" ],
+      "section-62" : [ "Mac" ],
+      "section-63" : [ "Mac" ],
+      "section-64" : [ "Mac" ],
+      "section-65" : [ "Mac" ],
+      "section-66" : [ "Mac" ],
+      "section-67" : [ "Mac" ],
+      "section-68" : [ "Mac" ],
+      "section-69" : [ "Mac" ],
+      "section-70" : [ "Mac" ],
+      "section-71" : [ "Mac" ],
+      "section-72" : [ "Linux" ],
+      "section-73" : [ "Linux" ],
+      "section-74" : [ "Linux" ],
+      "section-75" : [ "Linux" ],
+      "section-76" : [ "Linux" ],
+      "section-77" : [ "FAQs about ignored files", "What happens after I ignore a file or folder" ],
+      "section-78" : [ "FAQs about ignored files", "Will a file within an ignored folder also be ignored?" ],
+      "section-79" : [ "FAQs about ignored files", "Can you sync changes made to a shared file or folder that is ignored?" ],
+      "section-80" : [ "FAQs about ignored files", "Can you sync changes made to a shared file or folder that is ignored?" ],
+      "section-81" : [ "FAQs about ignored files", "Will the commands to ignore files and folders work on my operating system?" ],
+      "section-82" : [ "FAQs about ignored files", "Will the commands to ignore files and folders work on my operating system?" ],
+      "section-83" : [ "Linux" ],
+      "section-84" : [ "Linux" ],
+      "section-85" : [ "Linux" ],
+      "section-86" : [ "Linux" ],
+      "section-87" : [ "Related Articles" ],
+      "section-88" : [ "Related Articles" ],
+      "section-89" : [ "Related Articles" ],
+      "section-90" : [ "Related Articles" ],
+      "section-91" : [ "Community answers" ],
+      "section-92" : [ "Community answers" ],
+      "section-93" : [ "Community answers" ],
+      "section-94" : [ "Community answers" ],
+      "section-95" : [ "Community answers" ],
+      "section-96" : [ "Community answers" ],
+      "section-97" : [ "Community answers" ],
+      "section-98" : [ "Community answers" ],
+      "section-99" : [ "Community answers" ],
+      "section-100" : [ "Community answers" ],
+      "section-101" : [ "Community answers" ],
+      "section-102" : [ "Community answers" ],
+      "section-103" : [ "Community answers" ],
+      "section-104" : [ "Community answers" ],
+      "section-105" : [ "Community answers" ],
+      "section-106" : [ "Community answers" ],
+      "section-107" : [ "Community answers" ],
+      "section-108" : [ "Community answers" ],
+      "section-109" : [ "Community answers" ],
+      "section-110" : [ "Community answers" ]
+    },
+    "lists" : [ {
+      "id" : "list-1",
+      "kind" : "ul",
+      "sourceIds" : [ "section-5", "section-6", "section-7" ],
+      "precedingSourceId" : "section-4"
+    }, {
+      "id" : "list-2",
+      "kind" : "ol",
+      "sourceIds" : [ "section-12", "section-13" ],
+      "precedingSourceId" : "section-11"
+    }, {
+      "id" : "list-3",
+      "kind" : "ul",
+      "sourceIds" : [ "section-14" ],
+      "precedingSourceId" : "",
+      "parentListId" : "list-2"
+    }, {
+      "id" : "list-4",
+      "kind" : "ol",
+      "sourceIds" : [ "section-16" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-5",
+      "kind" : "ol",
+      "sourceIds" : [ "section-19", "section-20", "section-21" ],
+      "precedingSourceId" : "section-18"
+    }, {
+      "id" : "list-6",
+      "kind" : "ol",
+      "sourceIds" : [ "section-25", "section-26" ],
+      "precedingSourceId" : "section-24"
+    }, {
+      "id" : "list-7",
+      "kind" : "ol",
+      "sourceIds" : [ "section-28" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-8",
+      "kind" : "ol",
+      "sourceIds" : [ "section-32", "section-33" ],
+      "precedingSourceId" : "section-31"
+    }, {
+      "id" : "list-9",
+      "kind" : "ol",
+      "sourceIds" : [ "section-35" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-10",
+      "kind" : "ol",
+      "sourceIds" : [ "section-37", "section-38" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-11",
+      "kind" : "ol",
+      "sourceIds" : [ "section-40" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-12",
+      "kind" : "ol",
+      "sourceIds" : [ "section-44", "section-45" ],
+      "precedingSourceId" : "section-43"
+    }, {
+      "id" : "list-13",
+      "kind" : "ol",
+      "sourceIds" : [ "section-47" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-14",
+      "kind" : "ol",
+      "sourceIds" : [ "section-49", "section-50", "section-51" ],
+      "precedingSourceId" : "section-48"
+    }, {
+      "id" : "list-15",
+      "kind" : "ol",
+      "sourceIds" : [ "section-56", "section-57" ],
+      "precedingSourceId" : "section-55"
+    }, {
+      "id" : "list-16",
+      "kind" : "ol",
+      "sourceIds" : [ "section-59", "section-60" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-17",
+      "kind" : "ol",
+      "sourceIds" : [ "section-62" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-18",
+      "kind" : "ol",
+      "sourceIds" : [ "section-67", "section-68" ],
+      "precedingSourceId" : "section-66"
+    }, {
+      "id" : "list-19",
+      "kind" : "ol",
+      "sourceIds" : [ "section-70" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-20",
+      "kind" : "ol",
+      "sourceIds" : [ "section-72", "section-73" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-21",
+      "kind" : "ol",
+      "sourceIds" : [ "section-75" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-22",
+      "kind" : "ul",
+      "sourceIds" : [ "section-87", "section-88", "section-89", "section-90" ],
+      "precedingSourceId" : ""
+    }, {
+      "id" : "list-23",
+      "kind" : "ul",
+      "sourceIds" : [ "section-91", "section-92", "section-93", "section-94", "section-95", "section-96", "section-97", "section-98", "section-99", "section-100", "section-101", "section-102", "section-103", "section-104", "section-105", "section-106", "section-107", "section-108", "section-109", "section-110" ],
+      "precedingSourceId" : ""
+    } ],
+    "quotations" : [ ],
+    "sourceAuthors" : { },
+    "markup" : [ {
+      "sourceId" : "section-15",
+      "tag" : "code",
+      "text" : "Set-Content -Path 'C:\\Users\\yourname\\Dropbox (Personal)\\YourFileName.pdf' -Stream com.dropbox.ignored -Value 1",
+      "start" : 0,
+      "end" : 110
+    }, {
+      "sourceId" : "section-27",
+      "tag" : "code",
+      "text" : "xattr -w 'com.apple.fileprovider.ignore#P' 1 '/Users/yourname/Library/CloudStorage/Dropbox/YourFileName.pdf",
+      "start" : 0,
+      "end" : 107
+    }, {
+      "sourceId" : "section-34",
+      "tag" : "code",
+      "text" : "xattr -w com.dropbox.ignored 1 '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'",
+      "start" : 0,
+      "end" : 84
+    }, {
+      "sourceId" : "section-39",
+      "tag" : "code",
+      "text" : "attr -s com.dropbox.ignored -V 1 '/home/yourname/Dropbox (Personal)/YourFileName.pdf'",
+      "start" : 0,
+      "end" : 85
+    }, {
+      "sourceId" : "section-46",
+      "tag" : "code",
+      "text" : "Clear-Content -Path 'C:\\Users\\yourname\\Dropbox (Personal)\\YourFileName.pdf' -Stream com.dropbox.ignored",
+      "start" : 0,
+      "end" : 103
+    }, {
+      "sourceId" : "section-58",
+      "tag" : "code",
+      "text" : "xattr -d com.dropbox.ignored /Users/yourname/Library/CloudStorage/Dropbox-Personal/YourFileName.pdf",
+      "start" : 0,
+      "end" : 99
+    }, {
+      "sourceId" : "section-61",
+      "tag" : "code",
+      "text" : "xattr -d 'com.apple.fileprovider.ignore#P' '/Users/yourname/Library/CloudStorage/Dropbox-Personal/YourFileName.pdf'",
+      "start" : 0,
+      "end" : 115
+    }, {
+      "sourceId" : "section-69",
+      "tag" : "code",
+      "text" : "xattr -d com.dropbox.ignored '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'",
+      "start" : 0,
+      "end" : 82
+    }, {
+      "sourceId" : "section-74",
+      "tag" : "code",
+      "text" : "attr -r com.dropbox.ignored '/Users/yourname/Dropbox (Personal)/YourFileName.pdf'",
+      "start" : 0,
+      "end" : 81
+    } ]
+  },
+  "document" : {
+    "url" : "https://help.dropbox.com/sync/ignored-files",
+    "title" : "How to set a file or folder to be ignored"
+  }
+}

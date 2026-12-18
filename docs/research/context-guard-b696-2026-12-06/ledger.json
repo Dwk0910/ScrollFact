@@ -1,0 +1,54 @@
+[ {
+  "label" : "microsoft-probes-repair",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796529463322,
+  "contract" : "production-context-review",
+  "caseSha256" : "a6ea7782968e2f8d031eb40acf14aedb4001cc73da19e285448e2924e4d55ac1",
+  "promptSha256" : "9d00576241609751392c3a6b2c300a78d38f35edfd319f24dff1002b1ccdf358",
+  "sourceCount" : 75,
+  "sourceCharacters" : 8184,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 3,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "promptTokenCount" : 11861,
+    "outputIncludingThoughts" : 22001
+  },
+  "status" : "review_partial",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 25630,
+    "inputTokens" : 4127,
+    "outputTokens" : 5421,
+    "thinkingTokens" : 6769
+  }, {
+    "number" : 2,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 503,
+    "classification" : "HTTP_503",
+    "elapsedMs" : 8604,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  }, {
+    "number" : 3,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 19979,
+    "inputTokens" : 7734,
+    "outputTokens" : 5895,
+    "thinkingTokens" : 3916
+  } ],
+  "httpCalls" : 3,
+  "finishedAt" : 1796529518804,
+  "requestId" : "c353e719-efc1-4f8d-ab67-270638973af8",
+  "elapsedMs" : 55482
+} ]

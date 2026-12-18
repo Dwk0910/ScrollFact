@@ -1,0 +1,12 @@
+{
+  "comparison": "B709최초Gemini 검토와 동일 원문·프롬프트·스키마. 제공자추론예산동일성 주장안함. Groq은1회초기검토만, Gemini보완결과와비교안함.",
+  "checks": [
+    "14일기산과출시전플레이시간누적 구분",
+    "요청가능과확정환불구분",
+    "상품별조건오연결없음",
+    "근거없는무영향보장없음",
+    "원문검토누락은partial 표시"
+  ],
+  "noAutomaticPromotion": true,
+  "maximumHttpCalls": 1
+}

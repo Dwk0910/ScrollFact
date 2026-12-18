@@ -1,0 +1,1665 @@
+{
+  "purpose": "검토한 새 문서에서 보완 전체가 폐기되는 실제 실행 오류를 수정하고, 수집·의미 누락을 별도 평가",
+  "newSource": {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Notifications_API/Using_the_Notifications_API",
+    "http": 200,
+    "bytes": 167479,
+    "sha256": "67673f17ef04b7d3b6d932d85fb817042d3bdca04ec9d04ecdb0830577131e9b"
+  },
+  "frozenCriteria": "frozen-expectations.json 및 criterion-source-map.json; 첫 모델 호출 전 작성. 최초 실호출은 미사용 자료 평가, 수정 후 재생은 개발 회귀.",
+  "extraction": {
+    "case": "mdn-notifications",
+    "htmlSha256": "67673f17ef04b7d3b6d932d85fb817042d3bdca04ec9d04ecdb0830577131e9b",
+    "elapsedMillis": 639,
+    "status": "extracted_not_quality_verified",
+    "images": 1,
+    "headings": 67,
+    "publishedAt": "",
+    "sourceLinks": 31,
+    "comments": 0,
+    "passages": 70,
+    "sourceCharactersUtf16": 12243,
+    "staticSelectorTextMismatches": [],
+    "staticSelectorUnauditedIds": [
+      "section-65",
+      "section-66",
+      "section-67",
+      "section-68"
+    ],
+    "staticMainParagraphsNotFound": [],
+    "staticAuditBoundary": "Whitespace-insensitive static DOM text comparison; dynamic content, image pixels and semantic completeness are not verified.",
+    "qualityStatus": "not_scored"
+  },
+  "extractionBoundary": "66개 정적 CSS 원문 연결 일치. 합성 위치4개는 정적 대조 제외로 표시. main p의 공백 무시 텍스트 누락0. 언어 라벨/페이지 평가 양식/기여 링크 혼입은 남아 있음. 그림 픽셀·동적 DOM 미검증. 재추출 후 입력 source 텍스트/context/document가 실제 전송 요청과 동일함을 대조했다.",
+  "initialRun": {
+    "cards": 3,
+    "sourceReviewReceipts": 7,
+    "sourceReviewPending": 64,
+    "publicStatus": "partial",
+    "failure": "repair_unrelated: 기존 안내와 모든 의미 필드가 같은 반복 응답에서 인용 앞 문장이 추가되어 보완 전체가 거절됨"
+  },
+  "fix": "수정 대상 밖 기존 카드의 명시적 교체 번호가 같고, 의미/차원 필드 모두 동일하며 같은 원문의 인용 범위만 확장된 경우 반복으로 무시한다. 확장 인용조차 기존 카드에 적용하지 않는다. 다른 의미/범위/인용 축소/출처 변경은 여전히 거절한다. 정상 대상 보완은 보존한다.",
+  "offlineReplay": {
+    "externalAiCalls": 0,
+    "cards": 4,
+    "sourceReviewReceipts": 71,
+    "publicStatus": "partial",
+    "collectionAndResolutionPendingSourceIds": [
+      "section-8",
+      "section-62",
+      "section-7",
+      "section-11",
+      "section-12",
+      "section-13",
+      "section-14",
+      "section-15",
+      "section-16",
+      "section-17",
+      "section-20",
+      "section-23",
+      "section-24",
+      "section-32",
+      "section-33",
+      "section-37",
+      "section-40",
+      "section-41",
+      "section-55"
+    ],
+    "unlinkedCandidateCount": 19,
+    "originalFirstDecisionUnchanged": true,
+    "sourceOnlyCompletedIsNotPublicCompletion": true
+  },
+  "quality": [
+    {
+      "criterion": "constructor-mobile-limit",
+      "first": "pass",
+      "afterReplay": "pass",
+      "note": "일반 생성 안내와 대부분의 모바일에서의 예외를 연결했다. 최종 설명은 대부분이라는 범위를 보존한다. 모델의 내부 relation에는 모바일 전체로 단정하는 표현이 남아 있어 표현 개선 필요."
+    },
+    {
+      "criterion": "permission-context-and-gesture",
+      "first": "fail",
+      "afterReplay": "partial_not_pass",
+      "note": "사용자 제스처 연결을 복구했지만 HTTPS와 교차출처 iframe 제약은 최종 안내에서 누락. 수집에서 i.e.를 e.g.로 고쳐 쓴 quote도 거절됐다."
+    },
+    {
+      "criterion": "notification-event-persistence",
+      "first": "pass",
+      "afterReplay": "pass",
+      "note": "생성자와 서비스워커의 이벤트 적용 대상을 구분했다."
+    }
+  ],
+  "quietControls": "최종4안내에서 default 권한을 허용으로 바꾸거나 close를 사용자 의도로 단정하는 오설명은 관측되지 않음. 나머지 정상 구간 전체에 대한 의미 정확성/모든 누락 검증은 아니다.",
+  "b864": {
+    "calls": [
+      {
+        "label": "shutil-focused-pending-lite",
+        "model": "gemini-3.5-flash-lite",
+        "credential": "existing",
+        "startedAt": 1796594745477,
+        "streamResponse": false,
+        "transportMode": "internal_production_stages",
+        "contract": "production-context-review",
+        "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+        "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceCount": 238,
+        "bodySourceCount": 238,
+        "commentSourceCount": 0,
+        "sourceCharacters": 31466,
+        "requestedThinkingLevel": "unspecified",
+        "thinkingLevel": "provider_default",
+        "thinkingLevelProvenance": "production_request_observer",
+        "thinkingObservationScope": "observed_production_requests",
+        "thinkingObservationComplete": true,
+        "thinkingRequests": [
+          {
+            "sequence": 1,
+            "stage": "context-inventory-request",
+            "thinkingLevel": "provider_default",
+            "thinkingLevelProvenance": "production_request_observer",
+            "thinkingConfig": {}
+          }
+        ],
+        "schemaMode": "constrained",
+        "attemptMs": 45000,
+        "budgetMs": 90000,
+        "maximumHttpCalls": 2,
+        "requestImplementation": "ContextGuardInventoryCollector",
+        "inventoryBatchSize": 32,
+        "checkpointValidated": true,
+        "observedThinkingLevels": [
+          "provider_default"
+        ],
+        "thinkingConfiguration": {},
+        "usage": {
+          "promptTokenCount": 52591,
+          "outputIncludingThoughts": 1227
+        },
+        "status": "inventory_partial",
+        "failureCode": "CONTEXT_CONDITION_INVENTORY",
+        "attempts": [
+          {
+            "number": 1,
+            "model": "gemini-3.5-flash-lite",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 4445,
+            "inputTokens": 52591,
+            "outputTokens": 1227,
+            "thinkingTokens": null
+          }
+        ],
+        "httpCalls": 1,
+        "finishedAt": 1796594750651,
+        "requestId": "22bb9b52-1f53-4fa1-a6ba-a5950085c8e1",
+        "elapsedMs": 5174
+      },
+      {
+        "label": "shutil-source-review-lite",
+        "model": "gemini-3.5-flash-lite",
+        "credential": "existing",
+        "startedAt": 1796594845171,
+        "streamResponse": false,
+        "transportMode": "internal_production_stages",
+        "contract": "production-context-review",
+        "caseSha256": "09ad92130c71712670658d5e62b87e4df550537076d094e381ae27e502cc7655",
+        "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sourceCount": 238,
+        "bodySourceCount": 238,
+        "commentSourceCount": 0,
+        "sourceCharacters": 31466,
+        "requestedThinkingLevel": "unspecified",
+        "thinkingLevel": "mixed",
+        "thinkingLevelProvenance": "production_request_observer",
+        "thinkingObservationScope": "observed_production_requests",
+        "thinkingObservationComplete": true,
+        "thinkingRequests": [
+          {
+            "sequence": 1,
+            "stage": "context-inventory-request",
+            "thinkingLevel": "provider_default",
+            "thinkingLevelProvenance": "production_request_observer",
+            "thinkingConfig": {}
+          },
+          {
+            "sequence": 2,
+            "stage": "context-review-request",
+            "thinkingLevel": "HIGH",
+            "thinkingLevelProvenance": "production_request_observer",
+            "thinkingConfig": {
+              "thinkingLevel": "HIGH"
+            }
+          }
+        ],
+        "schemaMode": "constrained",
+        "attemptMs": 45000,
+        "budgetMs": 180000,
+        "maximumHttpCalls": 4,
+        "requestImplementation": "ContextGuardReviewer",
+        "checkpointValidated": true,
+        "conditionInventory": true,
+        "inventoryBatchSize": 32,
+        "observedThinkingLevels": [
+          "provider_default",
+          "HIGH"
+        ],
+        "productionPromptSha256": "c4ed653676321dd68afa905c57e113d4e229bc450c04090f834a560f51c2aa87",
+        "productionGenerationConfig": {
+          "responseMimeType": "application/json",
+          "responseJsonSchema": {
+            "required": [
+              "inspections",
+              "decisions",
+              "conditionResolutions"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "inspections": {
+                "type": "array",
+                "items": {
+                  "required": [
+                    "sourceId",
+                    "status",
+                    "finding",
+                    "relatedSourceIds",
+                    "reason"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "sourceId": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "reviewed",
+                        "uncertain"
+                      ]
+                    },
+                    "finding": {
+                      "type": "string",
+                      "enum": [
+                        "no_claim",
+                        "self_contained",
+                        "needs_link",
+                        "uncertain"
+                      ]
+                    },
+                    "relatedSourceIds": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "reason": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                }
+              },
+              "decisions": {
+                "type": "array",
+                "items": {
+                  "required": [
+                    "card",
+                    "verdict",
+                    "target",
+                    "time",
+                    "scope",
+                    "relation"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "card": {
+                      "required": [
+                        "kind",
+                        "heading",
+                        "anchor",
+                        "related",
+                        "explanation",
+                        "boundary"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "attribution",
+                            "condition",
+                            "contradiction",
+                            "scope",
+                            "statistic",
+                            "uncertainty"
+                          ]
+                        },
+                        "heading": {
+                          "type": "string"
+                        },
+                        "anchor": {
+                          "required": [
+                            "sourceId",
+                            "startPart",
+                            "endPart"
+                          ],
+                          "additionalProperties": false,
+                          "properties": {
+                            "startPart": {
+                              "minimum": 0,
+                              "type": "integer"
+                            },
+                            "sourceId": {
+                              "type": "string",
+                              "enum": [
+                                "$title",
+                                "section-1",
+                                "section-2",
+                                "section-3",
+                                "section-4",
+                                "section-5",
+                                "section-6",
+                                "section-7",
+                                "section-8",
+                                "section-9",
+                                "section-10",
+                                "section-11",
+                                "section-12",
+                                "section-13",
+                                "section-14",
+                                "section-15",
+                                "section-16",
+                                "section-17",
+                                "section-18",
+                                "section-19",
+                                "section-20",
+                                "section-21",
+                                "section-22",
+                                "section-23",
+                                "section-24",
+                                "section-25",
+                                "section-26",
+                                "section-27",
+                                "section-28",
+                                "section-29",
+                                "section-30",
+                                "section-31",
+                                "section-32",
+                                "section-33",
+                                "section-34",
+                                "section-35",
+                                "section-36",
+                                "section-37",
+                                "section-38",
+                                "section-39",
+                                "section-40",
+                                "section-41",
+                                "section-42",
+                                "section-43",
+                                "section-44",
+                                "section-45",
+                                "section-46",
+                                "section-47",
+                                "section-48",
+                                "section-49",
+                                "section-50",
+                                "section-51",
+                                "section-52",
+                                "section-53",
+                                "section-54",
+                                "section-55",
+                                "section-56",
+                                "section-57",
+                                "section-58",
+                                "section-59",
+                                "section-60",
+                                "section-61",
+                                "section-62",
+                                "section-63",
+                                "section-64",
+                                "section-65",
+                                "section-66",
+                                "section-67",
+                                "section-68",
+                                "section-69",
+                                "section-70",
+                                "section-71",
+                                "section-72",
+                                "section-73",
+                                "section-74",
+                                "section-75",
+                                "section-76",
+                                "section-77",
+                                "section-78",
+                                "section-79",
+                                "section-80",
+                                "section-81",
+                                "section-82",
+                                "section-83",
+                                "section-84",
+                                "section-85",
+                                "section-86",
+                                "section-87",
+                                "section-88",
+                                "section-89",
+                                "section-90",
+                                "section-91",
+                                "section-92",
+                                "section-93",
+                                "section-94",
+                                "section-95",
+                                "section-96",
+                                "section-97",
+                                "section-98",
+                                "section-99",
+                                "section-100",
+                                "section-101",
+                                "section-102",
+                                "section-103",
+                                "section-104",
+                                "section-105",
+                                "section-106",
+                                "section-107",
+                                "section-108",
+                                "section-109",
+                                "section-110",
+                                "section-111",
+                                "section-112",
+                                "section-113",
+                                "section-114",
+                                "section-115",
+                                "section-116",
+                                "section-117",
+                                "section-118",
+                                "section-119",
+                                "section-120",
+                                "section-121",
+                                "section-122",
+                                "section-123",
+                                "section-124",
+                                "section-125",
+                                "section-126",
+                                "section-127",
+                                "section-128",
+                                "section-129",
+                                "section-130",
+                                "section-131",
+                                "section-132",
+                                "section-133",
+                                "section-134",
+                                "section-135",
+                                "section-136",
+                                "section-137",
+                                "section-138",
+                                "section-139",
+                                "section-140",
+                                "section-141",
+                                "section-142",
+                                "section-143",
+                                "section-144",
+                                "section-145",
+                                "section-146",
+                                "section-147",
+                                "section-148",
+                                "section-149",
+                                "section-150",
+                                "section-151",
+                                "section-152",
+                                "section-153",
+                                "section-154",
+                                "section-155",
+                                "section-156",
+                                "section-157",
+                                "section-158",
+                                "section-159",
+                                "section-160",
+                                "section-161",
+                                "section-162",
+                                "section-163",
+                                "section-164",
+                                "section-165",
+                                "section-166",
+                                "section-167",
+                                "section-168",
+                                "section-169",
+                                "section-170",
+                                "section-171",
+                                "section-172",
+                                "section-173",
+                                "section-174",
+                                "section-175",
+                                "section-176",
+                                "section-177",
+                                "section-178",
+                                "section-179",
+                                "section-180",
+                                "section-181",
+                                "section-182",
+                                "section-183",
+                                "section-184",
+                                "section-185",
+                                "section-186",
+                                "section-187",
+                                "section-188",
+                                "section-189",
+                                "section-190",
+                                "section-191",
+                                "section-192",
+                                "section-193",
+                                "section-194",
+                                "section-195",
+                                "section-196",
+                                "section-197",
+                                "section-198",
+                                "section-199",
+                                "section-200",
+                                "section-201",
+                                "section-202",
+                                "section-203",
+                                "section-204",
+                                "section-205",
+                                "section-206",
+                                "section-207",
+                                "section-208",
+                                "section-209",
+                                "section-210",
+                                "section-211",
+                                "section-212",
+                                "section-213",
+                                "section-214",
+                                "section-215",
+                                "section-216",
+                                "section-217",
+                                "section-218",
+                                "section-219",
+                                "section-220",
+                                "section-221",
+                                "section-222",
+                                "section-223",
+                                "section-224",
+                                "section-225",
+                                "section-226",
+                                "section-227",
+                                "section-228",
+                                "section-229",
+                                "section-230",
+                                "section-231",
+                                "section-232",
+                                "section-233",
+                                "section-234",
+                                "section-235",
+                                "section-236",
+                                "section-237",
+                                "section-238"
+                              ]
+                            },
+                            "endPart": {
+                              "minimum": 0,
+                              "type": "integer"
+                            }
+                          },
+                          "type": "object"
+                        },
+                        "related": {
+                          "type": "array",
+                          "items": {
+                            "required": [
+                              "sourceId",
+                              "startPart",
+                              "endPart"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "startPart": {
+                                "minimum": 0,
+                                "type": "integer"
+                              },
+                              "sourceId": {
+                                "type": "string",
+                                "enum": [
+                                  "$title",
+                                  "section-1",
+                                  "section-2",
+                                  "section-3",
+                                  "section-4",
+                                  "section-5",
+                                  "section-6",
+                                  "section-7",
+                                  "section-8",
+                                  "section-9",
+                                  "section-10",
+                                  "section-11",
+                                  "section-12",
+                                  "section-13",
+                                  "section-14",
+                                  "section-15",
+                                  "section-16",
+                                  "section-17",
+                                  "section-18",
+                                  "section-19",
+                                  "section-20",
+                                  "section-21",
+                                  "section-22",
+                                  "section-23",
+                                  "section-24",
+                                  "section-25",
+                                  "section-26",
+                                  "section-27",
+                                  "section-28",
+                                  "section-29",
+                                  "section-30",
+                                  "section-31",
+                                  "section-32",
+                                  "section-33",
+                                  "section-34",
+                                  "section-35",
+                                  "section-36",
+                                  "section-37",
+                                  "section-38",
+                                  "section-39",
+                                  "section-40",
+                                  "section-41",
+                                  "section-42",
+                                  "section-43",
+                                  "section-44",
+                                  "section-45",
+                                  "section-46",
+                                  "section-47",
+                                  "section-48",
+                                  "section-49",
+                                  "section-50",
+                                  "section-51",
+                                  "section-52",
+                                  "section-53",
+                                  "section-54",
+                                  "section-55",
+                                  "section-56",
+                                  "section-57",
+                                  "section-58",
+                                  "section-59",
+                                  "section-60",
+                                  "section-61",
+                                  "section-62",
+                                  "section-63",
+                                  "section-64",
+                                  "section-65",
+                                  "section-66",
+                                  "section-67",
+                                  "section-68",
+                                  "section-69",
+                                  "section-70",
+                                  "section-71",
+                                  "section-72",
+                                  "section-73",
+                                  "section-74",
+                                  "section-75",
+                                  "section-76",
+                                  "section-77",
+                                  "section-78",
+                                  "section-79",
+                                  "section-80",
+                                  "section-81",
+                                  "section-82",
+                                  "section-83",
+                                  "section-84",
+                                  "section-85",
+                                  "section-86",
+                                  "section-87",
+                                  "section-88",
+                                  "section-89",
+                                  "section-90",
+                                  "section-91",
+                                  "section-92",
+                                  "section-93",
+                                  "section-94",
+                                  "section-95",
+                                  "section-96",
+                                  "section-97",
+                                  "section-98",
+                                  "section-99",
+                                  "section-100",
+                                  "section-101",
+                                  "section-102",
+                                  "section-103",
+                                  "section-104",
+                                  "section-105",
+                                  "section-106",
+                                  "section-107",
+                                  "section-108",
+                                  "section-109",
+                                  "section-110",
+                                  "section-111",
+                                  "section-112",
+                                  "section-113",
+                                  "section-114",
+                                  "section-115",
+                                  "section-116",
+                                  "section-117",
+                                  "section-118",
+                                  "section-119",
+                                  "section-120",
+                                  "section-121",
+                                  "section-122",
+                                  "section-123",
+                                  "section-124",
+                                  "section-125",
+                                  "section-126",
+                                  "section-127",
+                                  "section-128",
+                                  "section-129",
+                                  "section-130",
+                                  "section-131",
+                                  "section-132",
+                                  "section-133",
+                                  "section-134",
+                                  "section-135",
+                                  "section-136",
+                                  "section-137",
+                                  "section-138",
+                                  "section-139",
+                                  "section-140",
+                                  "section-141",
+                                  "section-142",
+                                  "section-143",
+                                  "section-144",
+                                  "section-145",
+                                  "section-146",
+                                  "section-147",
+                                  "section-148",
+                                  "section-149",
+                                  "section-150",
+                                  "section-151",
+                                  "section-152",
+                                  "section-153",
+                                  "section-154",
+                                  "section-155",
+                                  "section-156",
+                                  "section-157",
+                                  "section-158",
+                                  "section-159",
+                                  "section-160",
+                                  "section-161",
+                                  "section-162",
+                                  "section-163",
+                                  "section-164",
+                                  "section-165",
+                                  "section-166",
+                                  "section-167",
+                                  "section-168",
+                                  "section-169",
+                                  "section-170",
+                                  "section-171",
+                                  "section-172",
+                                  "section-173",
+                                  "section-174",
+                                  "section-175",
+                                  "section-176",
+                                  "section-177",
+                                  "section-178",
+                                  "section-179",
+                                  "section-180",
+                                  "section-181",
+                                  "section-182",
+                                  "section-183",
+                                  "section-184",
+                                  "section-185",
+                                  "section-186",
+                                  "section-187",
+                                  "section-188",
+                                  "section-189",
+                                  "section-190",
+                                  "section-191",
+                                  "section-192",
+                                  "section-193",
+                                  "section-194",
+                                  "section-195",
+                                  "section-196",
+                                  "section-197",
+                                  "section-198",
+                                  "section-199",
+                                  "section-200",
+                                  "section-201",
+                                  "section-202",
+                                  "section-203",
+                                  "section-204",
+                                  "section-205",
+                                  "section-206",
+                                  "section-207",
+                                  "section-208",
+                                  "section-209",
+                                  "section-210",
+                                  "section-211",
+                                  "section-212",
+                                  "section-213",
+                                  "section-214",
+                                  "section-215",
+                                  "section-216",
+                                  "section-217",
+                                  "section-218",
+                                  "section-219",
+                                  "section-220",
+                                  "section-221",
+                                  "section-222",
+                                  "section-223",
+                                  "section-224",
+                                  "section-225",
+                                  "section-226",
+                                  "section-227",
+                                  "section-228",
+                                  "section-229",
+                                  "section-230",
+                                  "section-231",
+                                  "section-232",
+                                  "section-233",
+                                  "section-234",
+                                  "section-235",
+                                  "section-236",
+                                  "section-237",
+                                  "section-238"
+                                ]
+                              },
+                              "endPart": {
+                                "minimum": 0,
+                                "type": "integer"
+                              }
+                            },
+                            "type": "object"
+                          }
+                        },
+                        "explanation": {
+                          "type": "string"
+                        },
+                        "boundary": {
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    },
+                    "verdict": {
+                      "type": "string",
+                      "enum": [
+                        "supported",
+                        "unrelated",
+                        "uncertain"
+                      ]
+                    },
+                    "target": {
+                      "type": "string"
+                    },
+                    "time": {
+                      "type": "string"
+                    },
+                    "scope": {
+                      "type": "string"
+                    },
+                    "relation": {
+                      "type": "string"
+                    }
+                  },
+                  "type": "object"
+                }
+              },
+              "conditionResolutions": {
+                "type": "array",
+                "items": {
+                  "required": [
+                    "consideredClaims",
+                    "candidateId",
+                    "status",
+                    "reason",
+                    "targets"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "consideredClaims": {
+                      "type": "array",
+                      "items": {
+                        "required": [
+                          "claimSourceId",
+                          "claimQuote",
+                          "reason",
+                          "claimMeaning",
+                          "conditionEffectOnClaim"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "claimSourceId": {
+                            "type": "string"
+                          },
+                          "claimQuote": {
+                            "type": "string"
+                          },
+                          "reason": {
+                            "type": "string"
+                          },
+                          "claimMeaning": {
+                            "type": "string"
+                          },
+                          "conditionEffectOnClaim": {
+                            "type": "string"
+                          }
+                        },
+                        "type": "object"
+                      }
+                    },
+                    "candidateId": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": [
+                        "linked",
+                        "no_applicable_claim",
+                        "unresolved"
+                      ]
+                    },
+                    "reason": {
+                      "type": "string"
+                    },
+                    "targets": {
+                      "type": "array",
+                      "items": {
+                        "required": [
+                          "claimSourceId",
+                          "claimQuote",
+                          "claimRole",
+                          "target",
+                          "time",
+                          "scope",
+                          "relation",
+                          "claimAction",
+                          "qualifierAction",
+                          "applicability"
+                        ],
+                        "additionalProperties": false,
+                        "properties": {
+                          "claimSourceId": {
+                            "type": "string"
+                          },
+                          "claimQuote": {
+                            "type": "string"
+                          },
+                          "claimRole": {
+                            "type": "string",
+                            "enum": [
+                              "assertion",
+                              "action_step",
+                              "navigation",
+                              "uncertain"
+                            ]
+                          },
+                          "target": {
+                            "type": "string"
+                          },
+                          "time": {
+                            "type": "string"
+                          },
+                          "scope": {
+                            "type": "string"
+                          },
+                          "relation": {
+                            "type": "string"
+                          },
+                          "claimAction": {
+                            "type": "string"
+                          },
+                          "qualifierAction": {
+                            "type": "string"
+                          },
+                          "applicability": {
+                            "type": "string",
+                            "enum": [
+                              "same_action",
+                              "narrows_general",
+                              "different_action",
+                              "uncertain"
+                            ]
+                          }
+                        },
+                        "type": "object"
+                      }
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
+            "type": "object"
+          },
+          "maxOutputTokens": 16000,
+          "thinkingConfig": {
+            "thinkingLevel": "HIGH"
+          }
+        },
+        "usage": {
+          "outputIncludingThoughts": 16786,
+          "promptTokenCount": 130586
+        },
+        "status": "review_partial",
+        "attempts": [
+          {
+            "number": 1,
+            "model": "gemini-3.5-flash-lite",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 3637,
+            "inputTokens": 52414,
+            "outputTokens": 803,
+            "thinkingTokens": null
+          },
+          {
+            "number": 2,
+            "model": "gemini-3.5-flash-lite",
+            "http": 503,
+            "classification": "HTTP_503",
+            "elapsedMs": 3663,
+            "inputTokens": null,
+            "outputTokens": null,
+            "thinkingTokens": null
+          },
+          {
+            "number": 3,
+            "model": "gemini-3.5-flash-lite",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 33203,
+            "inputTokens": 78172,
+            "outputTokens": 10023,
+            "thinkingTokens": 5960
+          }
+        ],
+        "httpCalls": 3,
+        "finishedAt": 1796594942745,
+        "requestId": "06c789ca-e227-4009-b2f5-f1460a03688e",
+        "elapsedMs": 97574
+      }
+    ],
+    "finding": "선택 구간 원문을 별도로 반복하는 입력 후보는 9미검토→6으로 줄였다. 이어 source review 재개의 수집에서는 170후보/미검토0이 됐지만 get_archive_formats 설명이 다른 문단의 반환 형태를 빌려 온 의미 문제가 남았다. 전체 검토는 503 뒤200/MAX_TOKENS로 안내0. 입력 전체78,172토큰, 최종출력 한도16,000에 걸려 종료. 조건 수집 완료를 서비스 성공으로 세지 않는다.",
+    "promotion": "focused input은 미승격. 원문 fingerprint 검증 후 수집 checkpoint 재사용과 raw provider 실패 진단을 추가했다."
+  },
+  "b865Calls": [
+    {
+      "label": "new-mdn-notifications-source-review-lite",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "startedAt": 1796595125712,
+      "streamResponse": false,
+      "transportMode": "internal_production_stages",
+      "contract": "production-context-review",
+      "caseSha256": "b005b71de0bc8535dceed7f6dd7b66bd286a3f93a582135d209f5bcb03ca7c86",
+      "promptSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceCount": 70,
+      "bodySourceCount": 70,
+      "commentSourceCount": 0,
+      "sourceCharacters": 12243,
+      "requestedThinkingLevel": "unspecified",
+      "thinkingLevel": "mixed",
+      "thinkingLevelProvenance": "production_request_observer",
+      "thinkingObservationScope": "observed_production_requests",
+      "thinkingObservationComplete": true,
+      "thinkingRequests": [
+        {
+          "sequence": 1,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 2,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 3,
+          "stage": "context-inventory-request",
+          "thinkingLevel": "provider_default",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {}
+        },
+        {
+          "sequence": 4,
+          "stage": "context-review-request",
+          "thinkingLevel": "HIGH",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {
+            "thinkingLevel": "HIGH"
+          }
+        },
+        {
+          "sequence": 5,
+          "stage": "context-repair-request",
+          "thinkingLevel": "HIGH",
+          "thinkingLevelProvenance": "production_request_observer",
+          "thinkingConfig": {
+            "thinkingLevel": "HIGH"
+          }
+        }
+      ],
+      "schemaMode": "constrained",
+      "attemptMs": 45000,
+      "budgetMs": 210000,
+      "maximumHttpCalls": 6,
+      "requestImplementation": "ContextGuardReviewer",
+      "conditionInventory": true,
+      "inventoryBatchSize": 32,
+      "observedThinkingLevels": [
+        "provider_default",
+        "HIGH"
+      ],
+      "productionPromptSha256": "c4ed653676321dd68afa905c57e113d4e229bc450c04090f834a560f51c2aa87",
+      "productionGenerationConfig": {
+        "responseMimeType": "application/json",
+        "responseJsonSchema": {
+          "type": "object",
+          "properties": {
+            "inspections": {
+              "items": {
+                "type": "object",
+                "properties": {
+                  "sourceId": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "enum": [
+                      "reviewed",
+                      "uncertain"
+                    ],
+                    "type": "string"
+                  },
+                  "finding": {
+                    "enum": [
+                      "no_claim",
+                      "self_contained",
+                      "needs_link",
+                      "uncertain"
+                    ],
+                    "type": "string"
+                  },
+                  "relatedSourceIds": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "reason": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "sourceId",
+                  "status",
+                  "finding",
+                  "relatedSourceIds",
+                  "reason"
+                ]
+              },
+              "type": "array"
+            },
+            "decisions": {
+              "items": {
+                "type": "object",
+                "properties": {
+                  "card": {
+                    "type": "object",
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "attribution",
+                          "condition",
+                          "contradiction",
+                          "scope",
+                          "statistic",
+                          "uncertainty"
+                        ],
+                        "type": "string"
+                      },
+                      "heading": {
+                        "type": "string"
+                      },
+                      "anchor": {
+                        "type": "object",
+                        "properties": {
+                          "endPart": {
+                            "type": "integer",
+                            "minimum": 0
+                          },
+                          "sourceId": {
+                            "enum": [
+                              "$title",
+                              "section-1",
+                              "section-2",
+                              "section-3",
+                              "section-4",
+                              "section-5",
+                              "section-6",
+                              "section-7",
+                              "section-8",
+                              "section-9",
+                              "section-10",
+                              "section-11",
+                              "section-12",
+                              "section-13",
+                              "section-14",
+                              "section-15",
+                              "section-16",
+                              "section-17",
+                              "section-18",
+                              "section-19",
+                              "section-20",
+                              "section-21",
+                              "section-22",
+                              "section-23",
+                              "section-24",
+                              "section-25",
+                              "section-26",
+                              "section-27",
+                              "section-28",
+                              "section-29",
+                              "section-30",
+                              "section-31",
+                              "section-32",
+                              "section-33",
+                              "section-34",
+                              "section-35",
+                              "section-36",
+                              "section-37",
+                              "section-38",
+                              "section-39",
+                              "section-40",
+                              "section-41",
+                              "section-42",
+                              "section-43",
+                              "section-44",
+                              "section-45",
+                              "section-46",
+                              "section-47",
+                              "section-48",
+                              "section-49",
+                              "section-50",
+                              "section-51",
+                              "section-52",
+                              "section-53",
+                              "section-54",
+                              "section-55",
+                              "section-56",
+                              "section-57",
+                              "section-58",
+                              "section-59",
+                              "section-60",
+                              "section-61",
+                              "section-62",
+                              "section-63",
+                              "section-64",
+                              "section-65",
+                              "section-66",
+                              "section-67",
+                              "section-68",
+                              "section-69",
+                              "section-70"
+                            ],
+                            "type": "string"
+                          },
+                          "startPart": {
+                            "type": "integer",
+                            "minimum": 0
+                          }
+                        },
+                        "additionalProperties": false,
+                        "required": [
+                          "sourceId",
+                          "startPart",
+                          "endPart"
+                        ]
+                      },
+                      "related": {
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "endPart": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "sourceId": {
+                              "enum": [
+                                "$title",
+                                "section-1",
+                                "section-2",
+                                "section-3",
+                                "section-4",
+                                "section-5",
+                                "section-6",
+                                "section-7",
+                                "section-8",
+                                "section-9",
+                                "section-10",
+                                "section-11",
+                                "section-12",
+                                "section-13",
+                                "section-14",
+                                "section-15",
+                                "section-16",
+                                "section-17",
+                                "section-18",
+                                "section-19",
+                                "section-20",
+                                "section-21",
+                                "section-22",
+                                "section-23",
+                                "section-24",
+                                "section-25",
+                                "section-26",
+                                "section-27",
+                                "section-28",
+                                "section-29",
+                                "section-30",
+                                "section-31",
+                                "section-32",
+                                "section-33",
+                                "section-34",
+                                "section-35",
+                                "section-36",
+                                "section-37",
+                                "section-38",
+                                "section-39",
+                                "section-40",
+                                "section-41",
+                                "section-42",
+                                "section-43",
+                                "section-44",
+                                "section-45",
+                                "section-46",
+                                "section-47",
+                                "section-48",
+                                "section-49",
+                                "section-50",
+                                "section-51",
+                                "section-52",
+                                "section-53",
+                                "section-54",
+                                "section-55",
+                                "section-56",
+                                "section-57",
+                                "section-58",
+                                "section-59",
+                                "section-60",
+                                "section-61",
+                                "section-62",
+                                "section-63",
+                                "section-64",
+                                "section-65",
+                                "section-66",
+                                "section-67",
+                                "section-68",
+                                "section-69",
+                                "section-70"
+                              ],
+                              "type": "string"
+                            },
+                            "startPart": {
+                              "type": "integer",
+                              "minimum": 0
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "sourceId",
+                            "startPart",
+                            "endPart"
+                          ]
+                        },
+                        "type": "array"
+                      },
+                      "explanation": {
+                        "type": "string"
+                      },
+                      "boundary": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "kind",
+                      "heading",
+                      "anchor",
+                      "related",
+                      "explanation",
+                      "boundary"
+                    ]
+                  },
+                  "verdict": {
+                    "enum": [
+                      "supported",
+                      "unrelated",
+                      "uncertain"
+                    ],
+                    "type": "string"
+                  },
+                  "target": {
+                    "type": "string"
+                  },
+                  "time": {
+                    "type": "string"
+                  },
+                  "scope": {
+                    "type": "string"
+                  },
+                  "relation": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "card",
+                  "verdict",
+                  "target",
+                  "time",
+                  "scope",
+                  "relation"
+                ]
+              },
+              "type": "array"
+            },
+            "conditionResolutions": {
+              "items": {
+                "type": "object",
+                "properties": {
+                  "consideredClaims": {
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "claimSourceId": {
+                          "type": "string"
+                        },
+                        "claimQuote": {
+                          "type": "string"
+                        },
+                        "reason": {
+                          "type": "string"
+                        },
+                        "claimMeaning": {
+                          "type": "string"
+                        },
+                        "conditionEffectOnClaim": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "claimSourceId",
+                        "claimQuote",
+                        "reason",
+                        "claimMeaning",
+                        "conditionEffectOnClaim"
+                      ]
+                    },
+                    "type": "array"
+                  },
+                  "candidateId": {
+                    "type": "string"
+                  },
+                  "status": {
+                    "enum": [
+                      "linked",
+                      "no_applicable_claim",
+                      "unresolved"
+                    ],
+                    "type": "string"
+                  },
+                  "reason": {
+                    "type": "string"
+                  },
+                  "targets": {
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "claimSourceId": {
+                          "type": "string"
+                        },
+                        "claimQuote": {
+                          "type": "string"
+                        },
+                        "claimRole": {
+                          "enum": [
+                            "assertion",
+                            "action_step",
+                            "navigation",
+                            "uncertain"
+                          ],
+                          "type": "string"
+                        },
+                        "target": {
+                          "type": "string"
+                        },
+                        "time": {
+                          "type": "string"
+                        },
+                        "scope": {
+                          "type": "string"
+                        },
+                        "relation": {
+                          "type": "string"
+                        },
+                        "claimAction": {
+                          "type": "string"
+                        },
+                        "qualifierAction": {
+                          "type": "string"
+                        },
+                        "applicability": {
+                          "enum": [
+                            "same_action",
+                            "narrows_general",
+                            "different_action",
+                            "uncertain"
+                          ],
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "claimSourceId",
+                        "claimQuote",
+                        "claimRole",
+                        "target",
+                        "time",
+                        "scope",
+                        "relation",
+                        "claimAction",
+                        "qualifierAction",
+                        "applicability"
+                      ]
+                    },
+                    "type": "array"
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "consideredClaims",
+                  "candidateId",
+                  "status",
+                  "reason",
+                  "targets"
+                ]
+              },
+              "type": "array"
+            }
+          },
+          "additionalProperties": false,
+          "required": [
+            "inspections",
+            "decisions",
+            "conditionResolutions"
+          ]
+        },
+        "maxOutputTokens": 16000,
+        "thinkingConfig": {
+          "thinkingLevel": "HIGH"
+        }
+      },
+      "usage": {
+        "promptTokenCount": 196436,
+        "outputIncludingThoughts": 26990
+      },
+      "status": "review_partial",
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 6489,
+          "inputTokens": 35423,
+          "outputTokens": 1833,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8379,
+          "inputTokens": 36023,
+          "outputTokens": 2865,
+          "thinkingTokens": null
+        },
+        {
+          "number": 3,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 2054,
+          "inputTokens": 33949,
+          "outputTokens": 275,
+          "thinkingTokens": null
+        },
+        {
+          "number": 4,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 27350,
+          "inputTokens": 42635,
+          "outputTokens": 6648,
+          "thinkingTokens": 5802
+        },
+        {
+          "number": 5,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 19603,
+          "inputTokens": 48406,
+          "outputTokens": 5103,
+          "thinkingTokens": 4464
+        }
+      ],
+      "httpCalls": 5,
+      "finishedAt": 1796595212424,
+      "requestId": "b316dfa8-33fc-4de7-a9e8-3df4f5b57849",
+      "elapsedMs": 86712
+    }
+  ],
+  "tests": {
+    "tests": 1064,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 18,
+    "passed": 1046
+  },
+  "additionalChecks": "실제 complete 보완 응답의 공개 보고서까지 오프라인 재생:4안내/71개 source 검토기록/partial 유지. 전체검사 이후 선택 재생·정적 추출 대조 검사도 통과.",
+  "researchSetupFailures": [
+    "처음 corpus-manifest 파일명을 잘못 지정해 빈 추출이 됐다. 바로잡았으며, 이제 처리한 입력0이면 실행기를 실패 처리한다.",
+    "연구 대기시간240000은 실행기210000 한도를 넘어 외부 호출 전 거절됐다.210000으로 수정.",
+    "정적 CSS 대조에 합성 ::sf-paragraph 선택자를 넣어 실패했다. 합성 위치는 미검증 목록으로 분리했다. 최초 Python 정적 대조는 bs4 미설치로 실행하지 못했으며 Java/Jsoup으로 대조했다."
+  ],
+  "deployment": {
+    "pid": 34525,
+    "ready": true,
+    "profilesUnchanged": true,
+    "configurationUnchanged": true,
+    "runtimeJarSha256": "0cd643b69e337b59246e2644ec16f9d45758f5320fba9afbbc958939eb9963c5",
+    "runtimeChanges": [
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class",
+      "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardReviewer.class"
+    ],
+    "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b863/scrollfact.jar",
+    "packagedExamples": 101,
+    "graphCandidatePromoted": false,
+    "conversationScopeEnabled": false,
+    "expandedRepeatPreservesOriginal": true,
+    "focusedInventoryPromptPromoted": false,
+    "isolatedReceiptErrorsContinue": true,
+    "keyedInventoryResponse": true,
+    "defaultInspectionsPerCall": 32,
+    "externalAiCallsDuringRestart": 0
+  },
+  "next": [
+    "수집 인용을 자유 생성 문자열에서 원문 구간 주소 선택으로 바꿔 i.e./e.g. 변경과 코드 주석 재작성 문제를 줄인다. 정확 주소와 의미 적용성은 별도 검증한다.",
+    "긴 글에서 전체 source 검사와 후보별 상세 비교를 한 응답에 동시에 요구해 잘리는 구조를 나눈다. 원문 전체는 보존하고 출력 범위를 분할한다.",
+    "이번 자료는 이제 회귀다. 다른 새 플랫폼/일반 글에서 조건 누락 및 오연결과 실제 독자 안내를 평가한다."
+  ],
+  "goalStatus": "active"
+}

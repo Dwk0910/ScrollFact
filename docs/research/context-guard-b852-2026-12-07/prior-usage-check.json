@@ -1,0 +1,39 @@
+{
+  "checkedAtUtc": "2026-12-06T19:48:45.022145+00:00",
+  "checkedBeforeSourceSave": true,
+  "searchRoots": [
+    "docs/research",
+    "tmp"
+  ],
+  "method": "rg -l -i --fixed-strings; file paths only",
+  "checks": [
+    {
+      "kind": "exact_url",
+      "pattern": "https://www.energystar.gov/products/air_source_heat_pumps",
+      "exitCode": 1,
+      "matchedPaths": [],
+      "stderr": ""
+    },
+    {
+      "kind": "path",
+      "pattern": "/products/air_source_heat_pumps",
+      "exitCode": 1,
+      "matchedPaths": [],
+      "stderr": ""
+    },
+    {
+      "kind": "title",
+      "pattern": "Air-Source Heat Pumps",
+      "exitCode": 1,
+      "matchedPaths": [],
+      "stderr": ""
+    },
+    {
+      "kind": "domain",
+      "pattern": "energystar.gov",
+      "exitCode": 1,
+      "matchedPaths": [],
+      "stderr": ""
+    }
+  ]
+}

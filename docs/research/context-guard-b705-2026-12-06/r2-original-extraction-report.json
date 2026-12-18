@@ -1,0 +1,11 @@
+[ {
+  "case" : "mdn",
+  "htmlSha256" : "f6577a5841f41ad60a3f02b266c9bb9f01380b40a25b23f9f3eae0aacc7bee9a",
+  "elapsedMillis" : 525,
+  "status" : "extraction_failed",
+  "code" : "document_too_complex",
+  "diagnosticScope" : "html > body > div:nth-of-type(2) > div > main",
+  "diagnosticSegments" : 241,
+  "diagnosticCharacters" : 31405,
+  "diagnosticEnds" : [ "The HTTP cache stores a response associated with a request and reuses the stored response for subsequent requests.", "There are several advantages to reusability. First, since there is no need to deliver the request to the origin server, then the closer the client and cache are, the faster the response will be. The most typical example is when the browser itself stores a cache for browser requests.", "Also, when a response is reusable, the origin server does not need to process the request — so it does not need to parse and route the request, restore the session based on the cookie, query the DB for results, or render the template engine. That reduces the load on the server.", "Proper operation of the cache is critical to the health of the system.", "In the HTTP Caching spec, there are two main types of caches: private caches and shared caches.", "Yes", "No", "Learn how to contribute", "This page was last modified on Aug 14, 2026 by MDN contributors.", "View this page on GitHub • Report a problem with this content" ]
+} ]

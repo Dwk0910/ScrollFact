@@ -1,0 +1,66 @@
+[ {
+  "label" : "microsoft-diagnostic",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796528155581,
+  "contract" : "production-narrative",
+  "caseSha256" : "24c04a5e1aafa8e1f5b07a2317f41ef89fe4505860fc5f2e193fb97d22310169",
+  "promptSha256" : "60a4f1471a5eedfefcbe4182c060f7d5cd4005e2da2ce57f5074812a67b1f3d4",
+  "sourceCount" : 75,
+  "sourceCharacters" : 8184,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 4,
+  "progressEvents" : [ {
+    "stage" : "requesting",
+    "attempt" : 1,
+    "maxAttempts" : 4,
+    "at" : 1796528156130
+  }, {
+    "stage" : "retry_wait",
+    "attempt" : 1,
+    "maxAttempts" : 4,
+    "at" : 1796528175344
+  }, {
+    "stage" : "requesting",
+    "attempt" : 2,
+    "maxAttempts" : 4,
+    "at" : 1796528176233
+  } ],
+  "requestImplementation" : "GeminiNarrativeReader",
+  "generationScope" : "initial_and_optional_repair",
+  "actualSystemInstructionSha256" : "b3f89f6dd5b9c6a0de5126006f4ea8504a73df3657392144e65927f725527c2a",
+  "requestSha256" : "71abcc18d25a2b79953be0b3e17994196f2c190e1b26d8f65c50aa7bceb6c604",
+  "normalizedRequestSha256" : "6f9d560d23359411d43986017e9001267c290ff9274e7c706b1fe5f779b4311b",
+  "normalizedRequestVersion" : "research-stable-v1",
+  "status" : "failed",
+  "errorType" : "ApiFailure",
+  "code" : "provider_failed",
+  "providerHttp" : 503,
+  "providerStatus" : "UNAVAILABLE",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 503,
+    "classification" : "HTTP_503",
+    "elapsedMs" : 19212,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  }, {
+    "number" : 2,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 503,
+    "classification" : "provider_failed",
+    "elapsedMs" : 10319,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 2,
+  "finishedAt" : 1796528186559,
+  "requestId" : "cf343bae-49cf-4ba9-984b-2fb4c42f5df1",
+  "elapsedMs" : 30978
+} ]

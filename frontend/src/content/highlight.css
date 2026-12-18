@@ -1,21 +1,35 @@
+@property --scrollfact-focus-fill { syntax: '<color>'; inherits: false; initial-value: #eff4fa; }
+@property --scrollfact-focus-edge { syntax: '<color>'; inherits: false; initial-value: #59759d; }
+@keyframes scrollfact-focus-in {
+  from { --scrollfact-focus-fill: #f8faff; --scrollfact-focus-edge: #b1c2da; }
+  to { --scrollfact-focus-fill: #eff4fa; --scrollfact-focus-edge: #59759d; }
+}
+@keyframes scrollfact-range-in { from { opacity: .35; } to { opacity: 1; } }
 .scrollfact-active {
+  transition: none !important;
   outline: none !important;
   border-radius: 5px !important;
-  background-color: #eff4fa !important;
-  box-shadow: -8px 0 #eff4fa, -11px 0 #59759d, 8px 0 #eff4fa !important;
+  background-color: var(--scrollfact-focus-fill, #eff4fa) !important;
+  box-shadow: -8px 0 var(--scrollfact-focus-fill, #eff4fa), -11px 0 var(--scrollfact-focus-edge, #59759d), 8px 0 var(--scrollfact-focus-fill, #eff4fa) !important;
+  animation: scrollfact-focus-in 170ms ease-out !important;
 }
 .scrollfact-range-overlay {
-  position: fixed !important;
+  position: absolute !important;
   pointer-events: none !important;
-  z-index: 2147483000 !important;
+  z-index: 0 !important;
   box-sizing: border-box !important;
   border-left: 3px solid #59759d !important;
   border-radius: 5px !important;
   background: rgb(95 145 205 / 10%) !important;
   mix-blend-mode: multiply !important;
+  animation: scrollfact-range-in 170ms ease-out !important;
 }
 html.scrollfact-open body {
   box-sizing: border-box !important;
   max-width: calc(100vw - var(--scrollfact-offset, 0px)) !important;
   margin-right: var(--scrollfact-offset, 0px) !important;
 }
+
+.scrollfact-sentence-marks{position:absolute!important;left:0!important;top:0!important;width:0!important;height:0!important;pointer-events:none!important;z-index:0!important}
+
+@media(prefers-reduced-motion:reduce){.scrollfact-active,.scrollfact-range-overlay{animation:none!important}}

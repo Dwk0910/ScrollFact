@@ -1,0 +1,41 @@
+{
+  "knownRegression": true,
+  "notFreshEvaluation": true,
+  "predeclaredLinks": [
+    {
+      "qualifier": "section-73",
+      "claims": [
+        "section-67"
+      ]
+    },
+    {
+      "qualifier": "section-74",
+      "claims": [
+        "section-51"
+      ],
+      "note": "Removal is distinct from transfer. Do not require section-74 -> section-75 merely from a shared heading."
+    },
+    {
+      "qualifier": "section-108",
+      "claims": [
+        "section-67",
+        "section-75"
+      ]
+    },
+    {
+      "qualifier": "section-61",
+      "claims": [
+        "section-63"
+      ]
+    }
+  ],
+  "risks": [
+    "Owner safeguard versus Workgroup discretion may be unresolved tension, not blanket override.",
+    "Prior-art npm rules must not become PyPI requirements.",
+    "Do not turn unrelated actions into exceptions.",
+    "section-73 may repeat unreachability already entailed by abandonment; inspect whether it materially changes the chosen assertion rather than require a quota."
+  ],
+  "maximumHttpCalls": 1,
+  "hypothesis": "Separate reverse applicability from self-contained forward reading judgment.",
+  "expectationRevision": "Before reading model output, corrected removal target from transfer section-75 to actual removal use-case section-51; retained as explicit evaluator correction."
+}

@@ -1,0 +1,13 @@
+{
+  "tasks": 3,
+  "httpCalls": 4,
+  "http200": 1,
+  "clientTimeouts": 3,
+  "http503": 0,
+  "reportedTokenSum": 40252,
+  "unknownUsageAttempts": 3,
+  "noOverallModelSuccessRateClaim": "3 heterogeneous tasks, including timeout diagnostic; not matched production service requests",
+  "freeProjectOnly": true,
+  "productionDefaultChanged": false,
+  "goalComplete": false
+}

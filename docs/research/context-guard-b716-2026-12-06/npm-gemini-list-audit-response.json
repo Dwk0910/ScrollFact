@@ -1,0 +1,205 @@
+{
+  "decisions" : [ {
+    "card" : {
+      "anchor" : {
+        "endPart" : 0,
+        "sourceId" : "section-7",
+        "startPart" : 0
+      },
+      "boundary" : "이 조건은 게시된 지 72시간이 지난 패키지를 배포 취소할 수 있는 엄격한 요건을 설명합니다.",
+      "explanation" : "게시된 지 오랜 시간이 지난 패키지를 배포 취소하려면 다른 패키지의 의존성이 없고, 지난주 다운로드 수가 300회 미만이며, 단독 소유자/유지보수자여야 한다는 세 가지 조건을 모두 충족해야 합니다.",
+      "heading" : "배포 취소 필수 조건",
+      "kind" : "condition",
+      "related" : [ {
+        "endPart" : 0,
+        "sourceId" : "section-8",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-9",
+        "startPart" : 0
+      }, {
+        "endPart" : 0,
+        "sourceId" : "section-10",
+        "startPart" : 0
+      } ]
+    },
+    "relation" : "section-7은 시간과 무관하게 배포를 취소할 수 있는 전제 조건을 제시하며, section-8, 9, 10은 그 구체적인 필수 요건들을 나열하여 전체 적용 범위를 완성합니다.",
+    "scope" : "모든 조건이 공동으로 충족될 때만 패키지 배포 취소가 가능함",
+    "target" : "패키지 배포 취소를 원하는 사용자",
+    "time" : "게시 후 72시간이 지난 패키지",
+    "verdict" : "supported"
+  } ],
+  "inspections" : [ {
+    "finding" : "no_claim",
+    "reason" : "문서 제목으로 개별 주장이 없습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "$title",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "탐색 및 콘텐츠 건너뛰기 링크입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "목차 안내 문구입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "문서의 목적을 설명하는 독립된 문장입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-3",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "레지스트리 데이터의 불변성과 이름 재사용 불가 규칙이 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-4",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "예외적인 배포 취소 허용 및 대체 수단에 대한 자체 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "72시간 이내의 신규 패키지 배포 취소 조건이 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "72시간 초과 패키지의 배포 취소를 위한 필수 조건들을 제시하며 하위 항목들과 연결됩니다.",
+    "relatedSourceIds" : [ "section-8", "section-9", "section-10" ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "배포 취소 조건 중 의존성 여부를 규정하며 상위 조건 문장과 연결됩니다.",
+    "relatedSourceIds" : [ "section-7" ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "배포 취소 조건 중 주간 다운로드 수를 규정하며 상위 조건 문장과 연결됩니다.",
+    "relatedSourceIds" : [ "section-7" ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "배포 취소 조건 중 소유자/유지보수자 수를 규정하며 상위 조건 문장과 연결됩니다.",
+    "relatedSourceIds" : [ "section-7" ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "단일 버전 배포 취소 CLI 명령어가 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "모든 버전 배포 취소 CLI 명령어가 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "버전 재사용 불가 및 새 버전 게시 의무가 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "배포 취소 불가역성에 대한 자체 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "전체 버전 취소 후 24시간 대기 규칙이 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "기준 미충족 시 패키지 권장 중단 권고가 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "권장 중단 명령어를 실행하는 안내 문구이며 하위 명령어들과 연결됩니다.",
+    "relatedSourceIds" : [ "section-18", "section-19" ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "전체 패키지 권장 중단 명령어이며 상위 안내 문장과 연결됩니다.",
+    "relatedSourceIds" : [ "section-17" ],
+    "sourceId" : "section-18",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "특정 버전 권장 중단 명령어이며 상위 안내 문장과 연결됩니다.",
+    "relatedSourceIds" : [ "section-17" ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "전체 패키지 권장 중단 시 검색 결과 제외에 대한 자체 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "문서의 추가적 성격에 대한 자체 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "명령 실패 시 지원 팀 문의 안내가 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "정책 위반, 저작권, 프라이버시 관련 문의 채널이 자체 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-23",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "문서 갱신 성격에 대한 자체 설명입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-24",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "저작권 고지입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-25",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "라이선스 고지입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-26",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "listId" : "list-1",
+    "reason" : "게시 기간과 무관하게 패키지를 배포 취소하기 위해 세 가지 조건이 모두 함께 충족되어야 합니다.",
+    "relationship" : "joint_conditions"
+  }, {
+    "listId" : "list-3",
+    "reason" : "패키지 전체 또는 특정 버전을 각각 권장 중단하기 위한 선택 가능한 대안 명령어들입니다.",
+    "relationship" : "alternatives"
+  } ]
+}

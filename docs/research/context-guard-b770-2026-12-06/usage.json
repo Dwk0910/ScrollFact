@@ -1,0 +1,54 @@
+{
+  "groq": {
+    "model": "openai/gpt-oss-120b",
+    "status": "failed",
+    "elapsedMs": 358,
+    "attempts": [
+      {
+        "number": 1,
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "http": 413,
+        "rateHeaders": {
+          "retry-after": "62",
+          "x-ratelimit-limit-requests": "1000",
+          "x-ratelimit-limit-tokens": "8000",
+          "x-ratelimit-remaining-requests": "1000",
+          "x-ratelimit-remaining-tokens": "8000",
+          "x-ratelimit-reset-requests": "1ms",
+          "x-ratelimit-reset-tokens": "1ms"
+        },
+        "providerErrorCode": "rate_limit_exceeded",
+        "rateLimitKind": "TPM",
+        "rateLimit": 8000,
+        "rateRequested": 16223,
+        "rateRequestTooLarge": true,
+        "classification": "HTTP_413",
+        "elapsedMs": 350
+      }
+    ],
+    "httpCalls": 1
+  },
+  "gemini": {
+    "model": "gemini-3.5-flash-lite",
+    "status": "review_completed_not_quality_pass",
+    "elapsedMs": 18721,
+    "usage": {
+      "promptTokenCount": 5493,
+      "outputIncludingThoughts": 8072
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 18014,
+        "inputTokens": 5493,
+        "outputTokens": 1937,
+        "thinkingTokens": 6135
+      }
+    ],
+    "httpCalls": 1
+  }
+}

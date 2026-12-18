@@ -1,0 +1,52 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "scope",
+    "heading" : "출시일 이전 구매한 게임의 환불 기간 적용 기준",
+    "anchor" : {
+      "sourceId" : "section-8",
+      "quote" : "Steam에서 출시일 이전에 구매한 게임을 환불할 경우, 플레이 시간 2시간 제한이 적용됩니다(베타 테스트 제외). 하지만 환불 기간 14일 제한은 출시일을 기준으로 시작됩니다."
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다."
+    } ],
+    "explanation" : "일반적인 게임 환불은 구매일로부터 2주 이내에 신청해야 하지만, 출시일 이전에 미리 구매한 게임의 경우 14일의 환불 기간은 구매일이 아닌 게임의 출시일을 기준으로 시작됩니다.",
+    "boundary" : "이 설명은 출시일 이전에 구매한 사전 예약 게임 등의 환불 기간 기산점에만 적용되며, 일반 게임의 구매일 기준 환불 기간과 구별됩니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "정기 구독 상품의 환불 가능 시간 조건",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다."
+    },
+    "related" : [ {
+      "sourceId" : "section-10",
+      "quote" : "현재 대금 청구 주기 동안 구독 콘텐츠 및 서비스를 사용하지 않은 경우, 대금이 처음 결제되었거나 자동 갱신된 후 48시간 이내에 환불을 요청할 수 있습니다."
+    } ],
+    "explanation" : "Steam의 거의 모든 구매가 환불 가능하지만, 정기 구독의 경우 일반적인 14일/2시간 기준 대신 최초 결제 또는 자동 갱신 후 48시간 이내이며 미사용 상태여야 한다는 특별한 조건이 적용됩니다.",
+    "boundary" : "이 조건은 정기 구독 상품의 환불 기한과 사용 여부 제한에만 적용되며, 일반 게임이나 소프트웨어의 환불 기준과는 다릅니다."
+  }, {
+    "id" : "context-3",
+    "kind" : "condition",
+    "heading" : "다운로드 콘텐츠(DLC) 환불의 추가 조건",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "어떤 이유든, Steam을 통한 거의 모든 구매에 대해 환불을 요청할 수 있습니다."
+    },
+    "related" : [ {
+      "sourceId" : "section-6",
+      "quote" : "Steam 상점에서 구매한 DLC는 구매일에서 14일 이내이며, DLC 구매 후 게임 플레이 시간이 2시간을 넘지 않고, DLC를 사용, 변경, 거래하지 않은 상태에서만 환불이 가능합니다."
+    } ],
+    "explanation" : "Steam의 거의 모든 구매가 환불 가능하지만, DLC의 경우 구매 후 14일 이내 및 플레이 시간 2시간 미만이라는 조건 외에도 DLC 자체를 사용, 변경, 거래하지 않아야 한다는 추가 조건이 적용됩니다.",
+    "boundary" : "이 조건은 Steam 상점에서 구매한 DLC의 환불에만 적용되며, 본편 게임이나 다른 상품의 환불 기준과는 별개입니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-4", "section-8", "section-10", "section-11", "section-18", "section-20", "section-21" ],
+    "unreviewedSourceIds" : [ "section-1", "section-2", "section-3", "section-5", "section-6", "section-7", "section-9", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-19" ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "inspections" : [ {
+    "links" : [ ],
+    "reason" : "시작 단계 안내 및 네비게이션 성격의 텍스트이므로 직접적인 조건 연계가 필요하지 않습니다.",
+    "sourceId" : "section-9",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 크롬을 여는 일반적인 행동 단계로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-10",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 시크릿 창을 여는 메뉴 선택 단계로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-11",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 창이 열린다는 결과 설명으로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-12",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 아이콘 표시 여부를 확인하는 단순 안내입니다.",
+    "sourceId" : "section-13",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "단축키 사용을 안내하는 서두 텍스트입니다.",
+    "sourceId" : "section-14",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-15:condition-1",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-15",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "특정 운영체제별 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Windows, Linux, Chrome OS, or Googlebook",
+      "target" : "Ctrl + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Windows, Linux, Chrome OS, Googlebook 환경에서의 단축키 사용 조건과 직접 연결됩니다.",
+    "sourceId" : "section-15",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-16:condition-1",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Mac: Press ⌘ + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-16",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "Mac 운영체제에서의 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Mac",
+      "target" : "⌘ + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 환경에서의 단축키 사용 조건과 직접 연결됩니다.",
+    "sourceId" : "section-16",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-17:condition-2",
+      "claimAction" : "타사 쿠키 허용",
+      "claimQuote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "임시 허용",
+      "relation" : "기본적으로 타사 쿠키가 차단되지만, 예외적으로 사이트가 작동하지 않을 때 임시로 허용할 수 있는 예외 조항을 제공합니다.",
+      "scope" : "타사 쿠키를 사용하는 사이트",
+      "target" : "third-party cookies",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본 차단된다는 원칙과, 특정 사이트에서 예외적으로 허용할 수 있는 조건이 연결됩니다.",
+    "sourceId" : "section-17",
+    "status" : "linked"
+  } ]
+}

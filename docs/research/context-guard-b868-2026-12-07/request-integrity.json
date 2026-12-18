@@ -1,0 +1,58 @@
+[
+  {
+    "file": "discourse-review-lite-context-review-request-1.json",
+    "sources": 124,
+    "conditions": 109,
+    "sourceWork": 24,
+    "conditionWork": 8,
+    "boundarySchema": {
+      "type": "string",
+      "enum": [
+        ""
+      ]
+    },
+    "lessonIdsPresent": 103
+  },
+  {
+    "file": "discourse-review-lite-context-review-request-2.json",
+    "sources": 124,
+    "conditions": 109,
+    "sourceWork": 24,
+    "conditionWork": 8,
+    "boundarySchema": {
+      "type": "string",
+      "enum": [
+        ""
+      ]
+    },
+    "lessonIdsPresent": 103
+  },
+  {
+    "file": "discourse-review-lite-context-review-request-3.json",
+    "sources": 124,
+    "conditions": 109,
+    "sourceWork": 24,
+    "conditionWork": 8,
+    "boundarySchema": {
+      "type": "string",
+      "enum": [
+        ""
+      ]
+    },
+    "lessonIdsPresent": 103
+  },
+  {
+    "file": "discourse-review-lite-context-review-request-4.json",
+    "sources": 124,
+    "conditions": 109,
+    "sourceWork": 24,
+    "conditionWork": 8,
+    "boundarySchema": {
+      "type": "string",
+      "enum": [
+        ""
+      ]
+    },
+    "lessonIdsPresent": 103
+  }
+]

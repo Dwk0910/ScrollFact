@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "externalAiCalls": 0,
+  "checks": [
+    "gzip upload 202",
+    "SSE 200 text/event-stream",
+    "terminal event and snapshot identity",
+    "two complete original paragraphs in order",
+    "zero external sources",
+    "explicit contextDraft null in SSE"
+  ],
+  "eventCount": 2
+}

@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-06",
+  "officialDocs": [
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/models",
+    "https://console.groq.com/docs/rate-limits",
+    "https://console.groq.com/docs/model/qwen/qwen3.8-27b"
+  ],
+  "constraints": [
+    "사용자가 무료 플랜 확인한 기존 계정만 사용",
+    "스키마 준수와 의미 정확도 구분",
+    "입력/지침 동일, 제공자 추론 예산 동등성 미주장",
+    "실패 응답 사용량 미제공을 0으로 세지 않음",
+    "운영 모델 자동 전환 없음"
+  ]
+}

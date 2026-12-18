@@ -1,0 +1,40 @@
+{
+  "qualityPass": false,
+  "implementation": "heading-led groups accepted; appliesToSourceIds point to known non-member assertions; missing complete joint sets mark both assertion and members unreviewed; no fabricated heading IDs",
+  "tests": {
+    "tests": 621,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 13,
+    "passed": 608
+  },
+  "liveBeforeFinalRequestChange": {
+    "calls": 2,
+    "firstMs": 24451,
+    "repairMs": 19822,
+    "inputTokens": 15991,
+    "answerTokens": 7314,
+    "thoughtTokens": 12541,
+    "totalTokens": 35846,
+    "firstCards": 5,
+    "firstUnreviewed": 7,
+    "repairCards": 7,
+    "repairUnreviewed": 4,
+    "correct": "list2 joint conditions apply to3/4; navigation/resource lists independent; no Marking-guide card",
+    "remaining": "no card connects each permission to full6/7 condition set; exceptions not connected; no-effect boundaries remain"
+  },
+  "finalCodeChange": "explicit missingListConnections now in request; automatic tests and preparation only, not live tested",
+  "finalRequestExpected": {
+    "listId": "list-2",
+    "missingAssertionIds": [
+      "section-3",
+      "section-4"
+    ],
+    "requiredSourceIds": [
+      "section-6",
+      "section-7"
+    ]
+  },
+  "scope": "known CC regression, not fresh document",
+  "deployment": "research only, B725 retained"
+}

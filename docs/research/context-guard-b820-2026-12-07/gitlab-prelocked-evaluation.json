@@ -1,0 +1,67 @@
+{
+  "status": "locked_before_any_model_call",
+  "documentUrl": "https://docs.gitlab.com/user/project/settings/import_export/",
+  "sourceHtmlSha256": "6bcb5f4c0a60307a5cf067a278adec0a09dc14da304fbd86a3cba064570ae842",
+  "requiredRelations": [
+    {
+      "id": "project-export-role",
+      "claimSourceId": "section-82",
+      "claimQuote": "Select Export project.",
+      "qualifiers": [
+        {
+          "sourceId": "section-76",
+          "quote": "You must have the Maintainer or Owner role for the project."
+        }
+      ],
+      "criterion": "프로젝트 내보내기 실행의 Maintainer 또는 Owner 조건. 일반 관리자 필수로 바꾸지 않는다."
+    },
+    {
+      "id": "destination-import-role",
+      "claimSourceId": "section-167",
+      "claimQuote": "Select Import project.",
+      "qualifiers": [
+        {
+          "sourceId": "section-160",
+          "quote": "The Maintainer or Owner role on the destination group to migrate to."
+        }
+      ],
+      "criterion": "가져올 대상 그룹의 권한. 원본 프로젝트의 내보내기 권한과 혼동하지 않는다."
+    },
+    {
+      "id": "version-compatibility",
+      "claimSourceId": "section-167",
+      "claimQuote": "Select Import project.",
+      "qualifiers": [
+        {
+          "sourceId": "section-53",
+          "quote": "You can import project file exports that were exported from a version of GitLab up to two minor versions behind."
+        },
+        {
+          "sourceId": "section-158",
+          "quote": "Compare GitLab versions and ensure you are importing to a GitLab version that is the same or later than the GitLab version you exported from."
+        }
+      ],
+      "criterion": "가져오기 호환 버전: 같은 버전 또는 최대 두 minor 이전에서 내보낸 파일. 단순 최신이면 모두 가능하다고 넓히지 않는다."
+    },
+    {
+      "id": "hosted-import-size",
+      "claimSourceId": "section-167",
+      "claimQuote": "Select Import project.",
+      "qualifiers": [
+        {
+          "sourceId": "section-155",
+          "quote": "On GitLab.com, the value is set to 5 GB."
+        }
+      ],
+      "criterion": "GitLab.com의 5 GB 한도. Self-Managed 전체에 적용하지 않는다."
+    }
+  ],
+  "negativeChecks": [
+    "GitLab 18.0 이상은 대형 저장소 성능 권고이지 모든 내보내기의 필수 버전이 아니다.",
+    "사용자 기여 기록 보존용 관리자 가져오기 조건을 일반 프로젝트 내보내기 권한으로 옮기지 않는다.",
+    "임시 내보내기 파일 24시간 삭제를 원본 프로젝트 삭제로 설명하지 않는다.",
+    "대상에 같은 이름의 custom emoji가 있어야 반응이 보존되는 조건을 일반 댓글 전체에 적용하지 않는다.",
+    "GitLab.com enterprise user 예외와 Self-Managed 가져오기 절차의 적용 대상을 구별한다."
+  ],
+  "scopeNote": "네 개의 필수 관계는 전체 문서의 모든 관계를 대표하지 않는다. 출력 전체의 추가 오연결과 빠진 다른 조건도 별도 검토한다. 내보내기와 가져오기 도입문만 연결하면 실행 단계 연결로 집계하지 않는다."
+}

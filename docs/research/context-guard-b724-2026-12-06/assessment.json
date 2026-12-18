@@ -1,0 +1,32 @@
+{
+  "scope": "New source extraction failure discovered before AI evaluation",
+  "aiCalls": 0,
+  "initial": {
+    "passages": 1,
+    "characters": 150,
+    "wrongRoot": "outside-main announcement article"
+  },
+  "after": {
+    "passages": 18,
+    "characters": 1846,
+    "remainingMissing": "Five authored footnotes under footer within main; author fragment links absent because targets not extracted",
+    "navigationNoise": "canonical URL, legal-code link, support/navigation items retained"
+  },
+  "fix": "unique visible nonempty main before generic article; explicit authored wrapper inside main stays priority; ignore hidden/comment roots",
+  "validation": {
+    "tests": 613,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 13,
+    "passed": 600
+  },
+  "browser": {
+    "matched": 18,
+    "failed": 0,
+    "scope": "real HTML snapshot and production browser source mapping; not installed-extension end-to-end"
+  },
+  "candidate": "B723 semantic candidate hashes unchanged; not called on incomplete input",
+  "deployment": "source changed, not deployed; B718 running",
+  "next": "retain explicitly referenced authored notes under footer without importing site-wide footer navigation; test direct source mapping and forward references before generation",
+  "qualityPass": false
+}

@@ -4,7 +4,7 @@
 
 ## 지금 연결할 기능
 
-현재 확장 주 화면은 `original/1.0` 응답을 사용한다(B675 연결). 본문 해설·구절 상태·이미지 설명·댓글 의견을 한 작업에서 받는다. 본문은 Gemini, 답글 교정 ReplyGuard는 별도 Groq 연결이다. 본문을 OpenAI로 연결한 경우 `reader`만 사용 가능하며 `original`을 자동으로 reader로 바꾸지 않는다.
+현재 확장 주 화면은 `original/1.0` 응답을 사용한다(B675 연결). 본문 해설·구절 상태·이미지 설명·댓글 의견을 한 작업에서 받는다. 본문은 Groq 또는 Gemini, 답글 교정 ReplyGuard는 Groq 연결이다. 본문을 OpenAI로 연결한 경우 `reader`만 사용 가능하며 `original`을 자동으로 reader로 바꾸지 않는다.
 
 현재 제공 형태는 **사용자별 컴퓨터의 로컬 서버**를 전제로 한다. ID 로그인은 인증이 아니다. 활성 프로필은 서버 전체에서 공유되고 분석 결과에 소유권 인증이 없다. 공유 서버를 공개 배포할 수 있는 계약으로 해석하면 안 된다. 향후 제한적 서비스의 배포 범위와 인증은 별도 확정한다.
 
@@ -33,7 +33,7 @@ import { createScrollFactClient, prepareUpload, AnalysisFailed, HttpProblem } fr
 
 const api = createScrollFactClient('http://127.0.0.1:8080')
 const connection = await api.status()
-if (!connection.configured || connection.provider !== 'Google Gemini') {
+if (!connection.configured || !['Google Gemini', 'Groq'].includes(connection.provider)) {
   // Gemini 연결 설정 화면으로 안내. 여기서 분석 POST를 반복하지 않는다.
 }
 
@@ -80,7 +80,7 @@ await api.configure({ profileId: profile.id, provider: 'gemini', apiKey: entered
 const saved = await api.profile()
 ```
 
-provider 입력은 `gemini/openai`, 상태 출력의 provider는 `Google Gemini/OpenAI`다. `profile.hasKey`와 `status.configured`는 실제 생성 요청의 성공 보장이 아니다. `profile.error`가 있으면 저장 키 복원 실패를 먼저 안내한다. `preferences.mode`에는 아직 original을 저장할 수 없다. 업로드 mode만 original로 지정하고, follow 저장은 기존 reader/diagnostic 값과 함께 한다.
+provider 입력은 `groq/gemini/openai`, 상태 출력의 provider는 `Groq/Google Gemini/OpenAI`다. `profile.hasKey`와 `status.configured`는 실제 생성 요청의 성공 보장이 아니다. `profile.error`가 있으면 저장 키 복원 실패를 먼저 안내한다. `preferences.mode`에는 아직 original을 저장할 수 없다. 업로드 mode만 original로 지정하고, follow 저장은 기존 reader/diagnostic 값과 함께 한다.
 
 ## 결과 → 화면 연결표
 
@@ -130,10 +130,21 @@ original의 본문·댓글 `sourceBlocks[].summary`는 원문 복사다. 이를 
 - ReplyGuard는 동일 분석의 원문/댓글/관점과 해당 sourceIds의 해설을 전달한다. Groq 설정은 별도다.
 - 2초 순차 폴링과 operation 표시, failure.action에 따른 안내를 적용했다. 새 생성 작업을 자동 반복하지 않는다.
 - 저장 실응답을 사용한 브라우저 연결 검증을 완료했다. 설치된 확장의 모든 사이트·Windows 환경에서 성공을 보장하는 검증은 아니다.
-- 제한적 지원은 신뢰된 개인 로컬 서버, 렌더링된 본문/댓글, Gemini 원문 분석과 Groq 답글 제안이다. 공용 다중 사용자 인증·외부 사실검증 API는 제공하지 않는다.
+- 제한적 지원은 신뢰된 개인 로컬 서버, 렌더링된 본문/댓글, Groq/Gemini 원문 분석과 Groq 답글 제안이다. 공용 다중 사용자 인증·외부 사실검증 API는 제공하지 않는다.
 
 2026-12-05 B678: 실제 Whale 설치 확장에서 original 분석→해설·댓글·이미지 표시 및 댓글창 ReplyGuard→Groq→수동 적용→되돌리기를 확인했다. macOS 네이버 기사 1건 검증이며 Windows/모든 사이트 지원 보장이 아니다. 제안의 출처 귀속·단정적 말투는 추가 개선 대상이다.
 
 2026-12-05 B680: 운영 확장은 상태/결과 GET의 일시적 네트워크 오류 및 HTTP502/503/504를 최대3회 시도합니다. 생성 POST는 반복하지 않고, 사용자 중단 때만 미완료 작업을 삭제합니다. 재시도 소진 후 같은 작업을 화면에서 재개하는 기능은 아직 없으므로 새 분석을 시작하면 중복 작업이 생길 수 있습니다.
 
 2026-12-05 B681: 현재 열린 확장 패널은 조회 재시도 소진 시 “기존 분석 이어보기”로 같은 작업을 GET 조회합니다. 원문 캡처·생성 POST를 반복하지 않습니다. 서버/프로필/모드/탭 변경은 재개를 거부하며 원문 변경 시 대기 정보를 지웁니다. 이 정보는 메모리 전용이므로 패널 재로드·종료 후 복원하지 않습니다. 접수 POST 응답 유실로 작업 ID를 받지 못한 경우는 아직 별도 복구가 필요합니다.
+
+
+## 2026-12-07: Groq와 짧은 전체 요약
+
+- `original.overview?: string`: 별도로 생성한 전체 맥락, 최대 350 유니코드 문자. 기존 저장 응답에는 없을 수 있다. `readingUnits` 전체를 이 필드 대신 위쪽에 나열하지 않는다.
+- SSE `preview.overview`는 `readingUnits: []`인 상태에서 먼저 도착할 수 있다. 원문 `passages/document/snapshotId`는 계속 고정한다. 문맥 검토도 해설보다 먼저 도착할 수 있다. 본문 해설이 비어 있는 중간 상태와, 최종 해설이 원문을 누락한 상태를 구별한다.
+- `stages[].stage`에 `overview`, `context` 추가. 실제 제공자 토큰으로 집계하고, `contextGuard.coverage`의 미검토 범위를 별도로 표시한다.
+- 요약·원문 구절 분류·문맥 대조·의견 분석이 한 해설 완료 뒤에 시작되는 구조를 제거했다. 서버 작업 큐와 제공자 한도는 별도로 적용되므로 항상 HTTP 호출이 동시에 실행된다는 보장은 아니다.
+- Groq는 JSON Object Mode + 실제 SSE 텍스트를 사용한다. strict JSON Schema 스트리밍 지원이라고 주장하지 않는다. 스키마·인용·원문 범위 검사는 서버가 수행한다.
+- 모델 자동 전환 없음. Groq 오류에서 Gemini 키로 넘어가지 않는다. 연구용 오답 예시집 원본은 보존하고 Groq 요청에는 단계별 관련 사례 3개와 공통 원칙을 넣어 실제 전송 직전에 누락을 검사한다.
+- Groq 무료 등급의 TPM/TPD 제약은 남는다. 긴 입력의 분할이나 서비스 전체 성공률이 검증된 것으로 취급하지 않는다.

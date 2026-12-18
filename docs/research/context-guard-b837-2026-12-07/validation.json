@@ -1,0 +1,72 @@
+{
+  "kind": "offline_full_backend_validation",
+  "completedAtUtc": "2026-12-06T18:08:50.970340+00:00",
+  "command": "SCROLLFACT_CONTEXT_PRODUCTION_REPLAY=... SCROLLFACT_CORPUS_ROOT=... SCROLLFACT_ORIGINAL_ONLY=true ./gradlew --init-script /private/tmp/scrollfact-b667-build.gradle :backend:test :backend:bootJar",
+  "tests": {
+    "tests": 901,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 12,
+    "passed": 889
+  },
+  "focusedSuites": [
+    {
+      "suite": "org.onamhs.scrollfact.analysis.StructuredContentRootTest",
+      "tests": 17,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.ContextGuardReviewModeTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.ContextGuardGraphReviewerTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.ContextGuardAnchorReviewTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.ContextGuardProductionReplayTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.PageExtractionResearchTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "suite": "org.onamhs.scrollfact.analysis.ContextCardPresentationTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "bootJarBuilt": true,
+  "bootJarSha256": "33e5c1fed25fe668e9378a6edaccd771bd98b4ab1a313e513a686e0dc46873d7",
+  "newLiveAiCalls": 0,
+  "deployed": false,
+  "notes": [
+    "B835 recorded provider answers replayed locally; no new quality/speed score.",
+    "B836 same HTML re-extracted; no model invocation.",
+    "Initial full run failed solely on required-array order comparison; contract normalizer preserves other differences."
+  ]
+}

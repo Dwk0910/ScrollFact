@@ -1,0 +1,34 @@
+{
+  "classification": "saved-stage development regression, not unseen-source evaluation",
+  "httpCalls": 1,
+  "elapsedMs": 5834,
+  "reportedUsage": {
+    "promptTokenCount": 47649,
+    "candidatesTokenCount": 1418,
+    "totalTokenCount": 49067,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 47649
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "thinkingTokens": null,
+  "status": "rejected",
+  "rejection": "repair_unrelated",
+  "addedRequiredRelations": 0,
+  "retainedPriorRequiredRelations": 1,
+  "requiredRelationGroups": 4,
+  "newResponseDecisions": 2,
+  "findings": [
+    "Reemitted both previous cards as new decisions with replacesDecisionIndex=-1",
+    "Returned section-8 card outside the 11 repair target sources",
+    "All 11 target sources marked self_contained without resolving cross-source qualification",
+    "Unsupported unaffected-by boundary copied from previous card"
+  ],
+  "completeLessonsVerified": true,
+  "actualRequestSha256": "e384eeb544f038e5f67bcb06bfb836a7e1cdcd7bb62a2a7fe43f06a7a2dbeac2",
+  "productionPromoted": false,
+  "additionalReplayHttpCalls": 0
+}

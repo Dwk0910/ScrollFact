@@ -1,0 +1,13 @@
+{
+  "purpose": "Same complete statement request on another user-authorized free-tier model; test remaining false-none and reason fidelity without another prompt change.",
+  "model": "gemini-4-hydrogen",
+  "request": "exact saved Lite final request, normalized identically by runner",
+  "generationConfig": "unchanged, absent thinkingConfig remains absent",
+  "transport": "generateContent unchanged",
+  "timeoutMs": 90000,
+  "baselineTimeoutMs": 45000,
+  "timeoutDifferenceReason": "Prior Hydrogen latency is higher; timeout budget is not a generation setting. Do not make clean latency-superiority claims.",
+  "maximumNewHttpCalls": 2,
+  "unchangedCriteria": "collection-criteria.json; no new expected answers in prompt",
+  "beforeCall": true
+}

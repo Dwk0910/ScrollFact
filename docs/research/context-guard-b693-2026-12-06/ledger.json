@@ -1,0 +1,36 @@
+[ {
+  "label" : "microsoft-inventory",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796528367426,
+  "contract" : "production-context-review",
+  "caseSha256" : "7b71f266419da1bcf4cd87df2a9930c2af026f937010970b1002b1a6d988a6d9",
+  "promptSha256" : "49568c47756927738079761a2964d9a511150868067d1e7fec0d163cc6114ac7",
+  "sourceCount" : 75,
+  "sourceCharacters" : 8184,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "outputIncludingThoughts" : 11347,
+    "promptTokenCount" : 3775
+  },
+  "status" : "review_partial",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 22282,
+    "inputTokens" : 3775,
+    "outputTokens" : 4782,
+    "thinkingTokens" : 6565
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796528390177,
+  "requestId" : "d04272c7-5864-4698-9f91-18da28e7efab",
+  "elapsedMs" : 22751
+} ]

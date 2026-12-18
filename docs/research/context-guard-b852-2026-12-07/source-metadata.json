@@ -1,0 +1,125 @@
+{
+  "evaluationId": "B852",
+  "caseId": "new-energystar-ashp",
+  "title": "Air-Source Heat Pumps",
+  "documentTitle": "Air-Source Heat Pumps | ENERGY STAR",
+  "publisher": "ENERGY STAR",
+  "contentType": "public_consumer_explainer",
+  "requestedUrl": "https://www.energystar.gov/products/air_source_heat_pumps",
+  "finalUrl": "https://www.energystar.gov/products/air_source_heat_pumps",
+  "canonicalUrl": "https://www.energystar.gov/products/air_source_heat_pumps",
+  "httpStatus": 200,
+  "responseContentType": "text/html; charset=UTF-8",
+  "downloadedAtUtc": "2026-12-06T19:49:08.575585+00:00",
+  "bytes": 58060,
+  "sha256": "b3f7d01dea148901349875c27ee1678c406b74a61e8d5d0c478acf9495ae1d94",
+  "publishedAt": null,
+  "modifiedAt": null,
+  "dateLimit": "원본 메타데이터에 게시/수정 시각이 없다. 1995년 최초 인증 및 2023년 요건 시행일, Most Efficient 2025 표제는 페이지 게시일이 아니다.",
+  "authorScope": "기관 설명 페이지. 별도 개인 저자 표시를 찾지 못했으며 저자를 추정하지 않는다.",
+  "selectionReason": "제품의 일반 성능·교체 편의·연중 사용 권장과 떨어진 구매/운용 조건을 함께 읽어야 하는 소비자 설명문이다. 소프트웨어 설명서·NASA 기사와 다른 기관 사이트/주제이며, 모든 문단에 경고를 만들 필요가 없다.",
+  "bodyInspection": {
+    "method": "Jsoup로 저장 HTML의 DOM을 독립 읽음. ScrollFact 파서 실행 아님.",
+    "auditSelector": "main#main",
+    "selectorIsNotAddedToProduction": true,
+    "mainCount": 1,
+    "pElements": 27,
+    "nonEmptyP": 27,
+    "substantiveConsumerParagraphs": [
+      1,
+      2,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "substantiveParagraphCount": 17,
+    "headingAsP": [
+      8
+    ],
+    "historicalOrRequirementDateP": [
+      18,
+      19
+    ],
+    "referenceLinkP": [
+      20,
+      21
+    ],
+    "productOrPromoCardP": [
+      3,
+      4,
+      5,
+      6,
+      27
+    ],
+    "readingNodes": 58,
+    "imagesInsideMain": 15,
+    "tablesInsideMain": 0,
+    "imagePixelsReviewed": false
+  },
+  "priorUsage": {
+    "checkedAtUtc": "2026-12-06T19:48:45.022145+00:00",
+    "checkedBeforeSourceSave": true,
+    "searchRoots": [
+      "docs/research",
+      "tmp"
+    ],
+    "method": "rg -l -i --fixed-strings; file paths only",
+    "checks": [
+      {
+        "kind": "exact_url",
+        "pattern": "https://www.energystar.gov/products/air_source_heat_pumps",
+        "exitCode": 1,
+        "matchedPaths": [],
+        "stderr": ""
+      },
+      {
+        "kind": "path",
+        "pattern": "/products/air_source_heat_pumps",
+        "exitCode": 1,
+        "matchedPaths": [],
+        "stderr": ""
+      },
+      {
+        "kind": "title",
+        "pattern": "Air-Source Heat Pumps",
+        "exitCode": 1,
+        "matchedPaths": [],
+        "stderr": ""
+      },
+      {
+        "kind": "domain",
+        "pattern": "energystar.gov",
+        "exitCode": 1,
+        "matchedPaths": [],
+        "stderr": ""
+      }
+    ]
+  },
+  "domainPriorUse": "보관된 docs/research와 tmp에서 energystar.gov 고정문자 검색 0건. 저장 자료 범위에서 새 도메인이며 전체 인터넷/과거 삭제 기록의 미사용까지 증명하지 않는다.",
+  "inputIntegrity": {
+    "originalHtmlUnchanged": true,
+    "aliasByteIdentical": true,
+    "productionParserRun": false,
+    "apiCalls": 0,
+    "handSelectedModelInput": false,
+    "criteriaNeverModelInput": true
+  },
+  "limitations": [
+    "웹 검색·원문 HTML 다운로드·독립 DOM 읽기만 수행했다. 운영 추출/모델 의미 평가/설치 브라우저 동작은 미실행이다.",
+    "main에는 제품 찾기·리베이트 도구·관련 제품 등 주변 UI도 있다. 감사 목록에서 역할을 구분했지만 입력 HTML에서 삭제하지 않았다.",
+    "실제 이미지 픽셀·외부 링크의 추가 설명은 읽지 않았다. 필수 관계는 같은 페이지의 본문 텍스트만으로 판정한다.",
+    "이 설명 페이지의 사실관계와 최신 규정/가격을 외부 검증한 결과가 아니다. 원문 주장과 조건 연결만 평가한다."
+  ]
+}

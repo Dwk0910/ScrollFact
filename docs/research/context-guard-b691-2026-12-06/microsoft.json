@@ -1,0 +1,2282 @@
+{
+  "schemaVersion": "1.0",
+  "kind": "original",
+  "analysisId": "80dabb73-aa33-4c6b-8ab2-74bb3cc128bc",
+  "snapshotId": "c6c1adc3-6a38-4f60-a118-48b28213ca8a",
+  "document": {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/security/what-are-passkeys-why-they-matter",
+    "title": "What are passkeys and why they matter"
+  },
+  "htmlBytes": 100854,
+  "passages": [
+    {
+      "id": "section-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > section > div::sf-paragraph(0)",
+      "text": "Applies To"
+    },
+    {
+      "id": "section-2",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > section > div > details > div",
+      "text": "Windows 11 Microsoft account dashboard"
+    },
+    {
+      "id": "section-3",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(1)",
+      "text": "Passkeys are the future of signing in—simple, secure, and stress-free."
+    },
+    {
+      "id": "section-4",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(2)",
+      "text": "No typing, no guessing, no “forgot password” drama. With passkeys, you don't need to create and remember passwords. Instead of typing a password, you use your phone or device to confirm it’s really you, using your face or a fingerprint."
+    },
+    {
+      "id": "section-5",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(3)",
+      "text": "Passkeys are incredibly easy to use and intuitive, eliminating the need for complicated password creation processes and the hassle of remembering them."
+    },
+    {
+      "id": "section-6",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(4)",
+      "text": "Also, passkeys are unique to each website or application, so you don't have to worry about someone using your passkey to access other services. And unlike passwords, passkeys are resistant to phishing attempts, making them a much more secure option."
+    },
+    {
+      "id": "section-7",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(5)",
+      "text": "Best of all, you can use your passkey across all your devices, so you never have to worry about forgetting your password again!"
+    },
+    {
+      "id": "section-8",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(6)",
+      "text": "If the website or app you're using supports passkeys, you can sign in:"
+    },
+    {
+      "id": "section-9",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(1) > li:nth-of-type(1)",
+      "text": "On your computer, using Windows Hello with PIN, fingerprint, or face."
+    },
+    {
+      "id": "section-10",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(1) > li:nth-of-type(2)",
+      "text": "On your phone, using Face ID, fingerprint, or your usual unlock PIN."
+    },
+    {
+      "id": "section-11",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(1) > li:nth-of-type(3)",
+      "text": "Across all your devices. If you save a passkey to a synced credential manager (such as Microsoft Password Manager), your passkeys sync through your cloud account allowing you to sign in using a different device."
+    },
+    {
+      "id": "section-12",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(7)",
+      "text": "To get started, add a passkey to your Microsoft personal or work/school account, or accept the \"Create a passkey?\" pop-up you may see whenever you sign in to any other website that offers it."
+    },
+    {
+      "id": "section-13",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(1)",
+      "text": "Tip"
+    },
+    {
+      "id": "section-14",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(1) > div:nth-of-type(1) > p:nth-of-type(2)",
+      "text": "Watch this short video to better understand the benefits of passkeys, and how they provide a faster, safer, and easier experience compared to passwords."
+    },
+    {
+      "id": "section-15",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(8)",
+      "text": "As soon as possible!"
+    },
+    {
+      "id": "section-16",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(9)",
+      "text": "Add a passkey to your Microsoft personal or work/school account today, and if a website offers you to store a passkey on your phone or computer next time you sign in, accept it!"
+    },
+    {
+      "id": "section-17",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(2) > p",
+      "text": "Tip"
+    },
+    {
+      "id": "section-18",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(2) > ul > li:nth-of-type(1)",
+      "text": "Save your passkeys to a synced credential manager (such as Microsoft Password Manager) whenever possible. That way, your passkeys are synced and available on all your devices."
+    },
+    {
+      "id": "section-19",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(2) > ul > li:nth-of-type(2)",
+      "text": "If you want to save your passkey on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key."
+    },
+    {
+      "id": "section-20",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(10)",
+      "text": "Yes, you can use passkeys across multiple devices. Synced passkeys allow you to use your passkey anywhere the provider is. You can use Microsoft Password Manager or a third-party provider to save and use passkeys created on other devices."
+    },
+    {
+      "id": "section-21",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(11)",
+      "text": "In addition, you can use cross device authentication: a passkey might be stored on one device, and you can use it for sign-in on another device through a QR code that is generated on the device where you want to sign in. During this process, a proximity check takes place to ensure that the passkey is only being used for authentication on a device that's nearby. With this technology, you can rest assured that your passkey can't be used by a remote attacker to gain access from far away."
+    },
+    {
+      "id": "section-22",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(3) > p",
+      "text": "Tip"
+    },
+    {
+      "id": "section-23",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(3) > ul > li:nth-of-type(1)",
+      "text": "Save your passkeys to a synced credential manager whenever possible. That way, your passkeys are synced and available on all your devices."
+    },
+    {
+      "id": "section-24",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(3) > ul > li:nth-of-type(2)",
+      "text": "If you want to save your passkey locally on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key."
+    },
+    {
+      "id": "section-25",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(3) > ul > li:nth-of-type(3)",
+      "text": "If you sign in with a work or school account, your organization may limit which options you can use."
+    },
+    {
+      "id": "section-26",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(12)",
+      "text": "Yes, passkeys are designed to replace passwords. You can think of passkeys as the evolution of passwords: instead of remembering (or writing down!) your complex passwords, a passkey is linked to your device (for example, your computer or your phone)."
+    },
+    {
+      "id": "section-27",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(13)",
+      "text": "When you want to sign in to a website or application, your device acts like a magic key. No need to type anything, just confirm sign-in using your Face ID, fingerprint or PIN on your device, and it works! Passkeys are like digital keys that make signing in easier and safer."
+    },
+    {
+      "id": "section-28",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(4) > p:nth-of-type(1)",
+      "text": "Important"
+    },
+    {
+      "id": "section-29",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(4) > p:nth-of-type(2)",
+      "text": "Biometric data stays on your device and is never shared with Microsoft."
+    },
+    {
+      "id": "section-30",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(14)",
+      "text": "A passkey is made up of two parts: one stays locked on your phone or computer, and the other sits with the website or app."
+    },
+    {
+      "id": "section-31",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(15)",
+      "text": "Instead of sending a password over the Internet, your device generates a pair of keys: a private key and a public key."
+    },
+    {
+      "id": "section-32",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(2) > li:nth-of-type(1)",
+      "text": "The private key is stored securely on your device."
+    },
+    {
+      "id": "section-33",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(2) > li:nth-of-type(2)",
+      "text": "The public key is registered with the website or application."
+    },
+    {
+      "id": "section-34",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(16)",
+      "text": "When you want to sign in to the website or application, your device has to prove that it has the private key. After you unlock your private key, your device digitally signs a challenge from the website or application. The website or application verifies the signature using the public key and grants you access."
+    },
+    {
+      "id": "section-35",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(17)",
+      "text": "Yes, passkeys are considered a form of multi-factor authentication. When you use a passkey, you must use a device that stores the passkey (something you have) and unlock it with biographic information or a PIN (something you are, or something you know)."
+    },
+    {
+      "id": "section-36",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(18)",
+      "text": "Here are some possible reasons:"
+    },
+    {
+      "id": "section-37",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(1) > p",
+      "text": "To take advantage of the latest passkey features, you must use Windows 11. To verify which version of Windows your device is running, open the Settings app > System > About or use the following shortcut:"
+    },
+    {
+      "id": "section-38",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(1) > div > p",
+      "text": "About Windows"
+    },
+    {
+      "id": "section-39",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(2) > p",
+      "text": "You might have to update your Windows device. To check that your device is up to date, open the Settings app > Update & Security > Windows Update and check the update status and available updates."
+    },
+    {
+      "id": "section-40",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(2) > div > p",
+      "text": "Check for updates"
+    },
+    {
+      "id": "section-41",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(3) > p",
+      "text": "If your device is registered or managed by your organization (work or school), some passkeys options are unavailable. To check if your device is registered in your organization, open the Settings app > Accounts > Access work or school and verify if your device is connected."
+    },
+    {
+      "id": "section-42",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ol > li:nth-of-type(3) > div > p",
+      "text": "Check work or school"
+    },
+    {
+      "id": "section-43",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(19)",
+      "text": "Yes, passkeys are phishing resistant. When they are created, passkeys are associated with the specific domain that the website or app are registered with."
+    },
+    {
+      "id": "section-44",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(20)",
+      "text": "For example, a passkey created for netflix.com can only be used with netflix.com. While you may be tricked into landing on a similar looking website, your device won't present your passkey to the malicious website."
+    },
+    {
+      "id": "section-45",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(5) > p:nth-of-type(1)",
+      "text": "Note"
+    },
+    {
+      "id": "section-46",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(5) > p:nth-of-type(2)",
+      "text": "You can only create a passkey for your work/school account if supported by your organization. Contact your organization's IT Admin for more details."
+    },
+    {
+      "id": "section-47",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(21)",
+      "text": "Supported devices"
+    },
+    {
+      "id": "section-48",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(1)",
+      "text": "Windows 10 and newer."
+    },
+    {
+      "id": "section-49",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(2)",
+      "text": "macOS Ventura and newer."
+    },
+    {
+      "id": "section-50",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(3)",
+      "text": "ChromeOS 109 and newer."
+    },
+    {
+      "id": "section-51",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(4)",
+      "text": "iOS 16 and newer. Passkeys in Microsoft Authenticator require iOS 17 and newer."
+    },
+    {
+      "id": "section-52",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(5)",
+      "text": "Android 9 and newer. Passkeys in Microsoft Authenticator require Android 14 and newer."
+    },
+    {
+      "id": "section-53",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(3) > li:nth-of-type(6)",
+      "text": "Hardware security keys that support the FIDO2 protocol."
+    },
+    {
+      "id": "section-54",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(22)",
+      "text": "Supported browsers"
+    },
+    {
+      "id": "section-55",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(4) > li:nth-of-type(1)",
+      "text": "Microsoft Edge 109 or newer. Microsoft Password Manager is only available in Edge v142 and newer."
+    },
+    {
+      "id": "section-56",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(4) > li:nth-of-type(2)",
+      "text": "Safari 16 or newer."
+    },
+    {
+      "id": "section-57",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > ul:nth-of-type(4) > li:nth-of-type(3)",
+      "text": "Chrome 109 or newer."
+    },
+    {
+      "id": "section-58",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(23)",
+      "text": "Device-bound means that the passkey is stored only on the specific device where it was created and it does not sync to other devices or the cloud."
+    },
+    {
+      "id": "section-59",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(6) > p:nth-of-type(1)",
+      "text": "Note"
+    },
+    {
+      "id": "section-60",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(6) > p:nth-of-type(2)",
+      "text": "You can only sign in from that device (or with a backup passkey). If you lose the device, you lose the passkey unless you have another recovery method."
+    },
+    {
+      "id": "section-61",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(24)",
+      "text": "A synced passkey is saved in a credential manager or cloud service, such as Microsoft Password Manager. Synced passkeys can synchronize between your devices via a cloud service."
+    },
+    {
+      "id": "section-62",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(7) > p",
+      "text": "Note"
+    },
+    {
+      "id": "section-63",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(7) > ul > li:nth-of-type(1)",
+      "text": "You can log in from multiple devices without creating new passkeys."
+    },
+    {
+      "id": "section-64",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(7) > ul > li:nth-of-type(2)",
+      "text": "If you sign in with a work or school account, your organization may limit which options you can use."
+    },
+    {
+      "id": "section-65",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(25)",
+      "text": "Microsoft Password Manager is Microsoft's password and passkey management solution."
+    },
+    {
+      "id": "section-66",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(26)",
+      "text": "You can create, view, and edit passwords and passkeys, run password security checks, and access other password and passkey autofill options."
+    },
+    {
+      "id": "section-67",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(8) > p:nth-of-type(1)",
+      "text": "Note"
+    },
+    {
+      "id": "section-68",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(8) > p:nth-of-type(2)",
+      "text": "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile."
+    },
+    {
+      "id": "section-69",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > table > thead > tr > th:nth-of-type(2)",
+      "text": "If you see this screen when signing in to your Microsoft account, select Next in the on-screen prompt to be guided through creating and saving a passkey for your Microsoft account to your device or a password manager. Learn more about how to create and save a passkey."
+    },
+    {
+      "id": "section-70",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(9) > div > p",
+      "text": "Whether you have positive feedback or concerns about passkeys, we welcome your input. You can submit feedback to Microsoft by opening the Feedback Hub app , and use the category Security and Privacy > Passkey , or use the following shortcut:"
+    },
+    {
+      "id": "section-71",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > div:nth-of-type(9) > div > div > p",
+      "text": "Feedback"
+    },
+    {
+      "id": "section-72",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(27)",
+      "text": "Create and save a passkey"
+    },
+    {
+      "id": "section-73",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(28)",
+      "text": "Manage your saved passkeys"
+    },
+    {
+      "id": "section-74",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(29)",
+      "text": "Troubleshoot signing in with a passkey"
+    },
+    {
+      "id": "section-75",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > p:nth-of-type(30)",
+      "text": "Passkey information for IT admins"
+    }
+  ],
+  "comments": [],
+  "commentAreaDetected": false,
+  "images": [
+    {
+      "id": "image-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div > main > div > table > thead > tr > th:nth-of-type(1) > span > img",
+      "url": "https://support.microsoft.com/en-us/accounts-billing/media/sign-in-faster.png",
+      "caption": "Screenshot showing the Pop-up stating the ways to sign in faster using your face, fingerprint or PIN.",
+      "included": true
+    }
+  ],
+  "readingUnits": [
+    {
+      "id": "reading-unit-1",
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "title": "패스키란 무엇이며 왜 중요한가요?",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-1",
+            "section-2",
+            "section-3",
+            "section-4",
+            "section-5",
+            "section-6",
+            "section-7"
+          ],
+          "text": "문서는 Windows 11 Microsoft 계정 대시보드 등을 대상으로 패스키를 안내해요. 패스키는 복잡한 비밀번호를 만들거나 기억할 필요 없이 쉽고 안전하게 로그인할 수 있는 미래의 방식이에요. 타이핑이나 추측, “비밀번호 찾기” 과정 없이 휴대전화나 기기의 얼굴 인식, 지문, PIN 등으로 본인임을 확인해요.\n\n패스키는 각 웹사이트나 애플리케이션마다 고유하게 생성되므로 다른 서비스가 뚫려도 내 패스키가 유출될 걱정이 없어요. 또한 비밀번호와 달리 피싱 공격에 강해 훨씬 안전하며, 모든 기기에서 가로질러 사용할 수 있어 다시는 비밀번호를 잊어버릴 염려가 없어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-2",
+      "sourceIds": [
+        "section-8",
+        "section-9",
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14"
+      ],
+      "title": "패스키로 로그인하고 시작하는 방법",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-8",
+            "section-9",
+            "section-10",
+            "section-11",
+            "section-12",
+            "section-13",
+            "section-14"
+          ],
+          "text": "지원하는 웹사이트나 앱에서는 컴퓨터의 Windows Hello(PIN, 지문, 얼굴 인식), 휴대전화의 Face ID, 지문, 잠금 해제 PIN을 사용해 로그인할 수 있어요. 또한 Microsoft Password Manager 같은 동기화된 자격 증명 관리자에 저장하면 클라우드 계정을 통해 다른 기기에서도 로그인할 수 있어요.\n\n시작하려면 Microsoft 개인 또는 회사/학교 계정에 패스키를 추가하거나, 패스키를 지원하는 웹사이트에 로그인할 때 나타나는 “패스키를 만드시겠습니까?” 팝업을 수락하면 돼요. 짧은 영상을 시청하면 비밀번호보다 빠르고 안전한 패스키의 장점을 더 잘 이해할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-3",
+      "sourceIds": [
+        "section-15",
+        "section-16",
+        "section-17",
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23",
+        "section-24",
+        "section-25"
+      ],
+      "title": "패스키의 다중 기기 사용과 교차 기기 인증",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-15",
+            "section-16",
+            "section-17",
+            "section-18",
+            "section-19"
+          ],
+          "text": "가능한 한 빨리 Microsoft 개인 또는 회사/학교 계정에 패스키를 추가하고, 웹사이트에서 저장하라고 제안할 때 수락하라고 권해요. 패스키를 동기화된 자격 증명 관리자에 저장하면 모든 기기에서 사용할 수 있어요. 기기에 로컬로 저장하고 싶다면 휴대전화, 태블릿, 노트북 등 다른 기기에도 패스키를 만들어 디지털 예비 키로 활용할 수 있어요."
+        },
+        {
+          "sourceIds": [
+            "section-20",
+            "section-21",
+            "section-22",
+            "section-23",
+            "section-24",
+            "section-25"
+          ],
+          "text": "패스키는 여러 기기에서 사용할 수 있어요. Microsoft Password Manager나 타사 공급자를 통해 다른 기기에서 만든 패스키를 저장하고 쓸 수 있어요. 특히 한 기기에 저장된 패스키로 로그인하려는 기기에 표시되는 QR 코드를 스캔해 로그인하는 교차 기기 인증을 지원해요. 이때 근접성 확인(proximity check)이 이루어져 멀리 떨어진 원격 공격자가 악용할 수 없도록 안전을 보장해요. 다만 회사나 학교 계정으로 로그인할 때는 조직에 따라 사용 가능한 옵션이 제한될 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-4",
+      "sourceIds": [
+        "section-26",
+        "section-27",
+        "section-28",
+        "section-29",
+        "section-30",
+        "section-31",
+        "section-32",
+        "section-33",
+        "section-34",
+        "section-35"
+      ],
+      "title": "패스키의 보안과 작동 원리",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-26",
+            "section-27",
+            "section-28",
+            "section-29"
+          ],
+          "text": "패스키는 비밀번호를 완전히 대체하도록 설계된 진화된 형태예요. 복잡한 비밀번호를 기억하거나 적어둘 필요 없이 기기에 연결되어 마법의 열쇠처럼 작동해요. 생체 데이터는 안전하게 기기 내부에만 남으며 Microsoft와 절대 공유되지 않아요."
+        },
+        {
+          "sourceIds": [
+            "section-30",
+            "section-31",
+            "section-32",
+            "section-33",
+            "section-34",
+            "section-35"
+          ],
+          "text": "패스키는 휴대전화나 컴퓨터에 잠겨 있는 부분과 웹사이트나 앱에 있는 두 부분으로 이루어져요. 인터넷으로 비밀번호를 보내는 대신 기기가 개인 키와 공개 키 한 쌍을 생성해요. 개인 키는 기기에 안전하게 저장되고, 공개 키는 웹사이트에 등록돼요. 로그인할 때 기기는 개인 키로 웹사이트의 챌린지에 서명하고, 웹사이트는 공개 키로 이를 검증하여 접근을 허용해요.\n\n또한 패스키는 다중 요소 인증(MFA)의 한 형태예요. 패스키를 저장한 기기(가지고 있는 것)를 사용하고, 생체 정보나 PIN(자신이 누구인지 또는 알고 있는 것)으로 잠금을 해제해야 하기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-5",
+      "sourceIds": [
+        "section-36",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-40",
+        "section-41",
+        "section-42",
+        "section-43",
+        "section-44"
+      ],
+      "title": "Windows 옵션 제한 이유와 피싱 저항성",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-36",
+            "section-37",
+            "section-38",
+            "section-39",
+            "section-40",
+            "section-41",
+            "section-42"
+          ],
+          "text": "Windows 기기에서 일부 패스키 옵션이 보이지 않는 데에는 몇 가지 이유가 있을 수 있어요. 최신 기능을 쓰려면 Windows 11이 필요하며, 설정 앱의 시스템 정보나 단축키로 버전을 확인할 수 있어요. 기기가 최신 상태인지 업데이트를 확인해야 하고, 학교나 직장 조직에 등록·관리되는 기기인 경우 일부 옵션이 제한될 수 있으므로 계정 설정에서 연결 상태를 확인할 수 있어요."
+        },
+        {
+          "sourceIds": [
+            "section-43",
+            "section-44"
+          ],
+          "text": "패스키는 생성될 때 웹사이트나 앱이 등록된 특정 도메인과 연결되므로 피싱에 매우 강해요. 예를 들어 넷플릭스용으로 만든 패스키는 다른 유사한 피싱 사이트에서 속아 접속하더라도 기기가 패스키를 제출하지 않아요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-6",
+      "sourceIds": [
+        "section-45",
+        "section-46",
+        "section-47",
+        "section-48",
+        "section-49",
+        "section-50",
+        "section-51",
+        "section-52",
+        "section-53",
+        "section-54",
+        "section-55",
+        "section-56",
+        "section-57"
+      ],
+      "title": "패스키 시스템 요구 사항 및 브라우저 지원",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-45",
+            "section-46",
+            "section-47",
+            "section-48",
+            "section-49",
+            "section-50",
+            "section-51",
+            "section-52",
+            "section-53"
+          ],
+          "text": "회사/학교 계정의 패스키는 조직이 지원하는 경우에만 만들 수 있으며, 자세한 내용은 IT 관리자에게 문의해야 해요. 시스템 요구 사항으로는 Windows 10 이상, macOS Ventura 이상, ChromeOS 109 이상, iOS 16 이상, Android 9 이상, FIDO2 프로토콜을 지원하는 하드웨어 보안 키가 필요해요. 다만 Microsoft Authenticator 앱 내의 패스키는 iOS 17 이상과 Android 14 이상이 필요해요."
+        },
+        {
+          "sourceIds": [
+            "section-54",
+            "section-55",
+            "section-56",
+            "section-57"
+          ],
+          "text": "지원되는 브라우저는 Microsoft Edge 109 이상, Safari 16 이상, Chrome 109 이상이에요. 단, Microsoft Password Manager는 개인 프로필을 사용하는 Edge v142 이상에서만 사용할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": "reading-unit-7",
+      "sourceIds": [
+        "section-58",
+        "section-59",
+        "section-60",
+        "section-61",
+        "section-62",
+        "section-63",
+        "section-64",
+        "section-65",
+        "section-66",
+        "section-67",
+        "section-68",
+        "section-69",
+        "section-70",
+        "section-71",
+        "section-72",
+        "section-73",
+        "section-74",
+        "section-75"
+      ],
+      "title": "기기 결합 패스키, 동기화 패스키 및 관리자 도구",
+      "paragraphs": [
+        {
+          "sourceIds": [
+            "section-58",
+            "section-59",
+            "section-60",
+            "section-61",
+            "section-62",
+            "section-63",
+            "section-64"
+          ],
+          "text": "기기 결합(Device-bound) 패스키는 생성된 특정 기기에만 저장되고 다른 기기나 클라우드로 동기화되지 않아요. 해당 기기(또는 백업 패스키)로만 로그인할 수 있으며 기기를 잃어버리면 복구 방법이 없는 한 패스키도 잃게 돼요. 반면 동기화된(Synced) 패스키는 Microsoft Password Manager 같은 자격 증명 관리자나 클라우드 서비스에 저장되어 여러 기기 간에 동기화되므로 새 패스키를 만들지 않고도 여러 기기에서 로그인할 수 있어요. 다만 회사 또는 학교 계정에서는 조직이 옵션을 제한할 수 있어요."
+        },
+        {
+          "sourceIds": [
+            "section-65",
+            "section-66",
+            "section-67",
+            "section-68",
+            "section-69",
+            "section-70",
+            "section-71",
+            "section-72",
+            "section-73",
+            "section-74",
+            "section-75"
+          ],
+          "text": "Microsoft Password Manager는 비밀번호와 패스키를 관리하는 솔루션으로, 생성·조회·편집 및 보안 검토, 자동 완성 옵션을 제공해요. 현재 롤아웃 중이며 개인 프로필을 사용하는 Edge v142 이상에서만 사용할 수 있어요. Microsoft 계정 로그인 시 화면 안내에 따라 Next를 눌러 패스키를 만들고 저장할 수 있어요. 패스키에 대한 피드백이나 우려 사항이 있다면 피드백 허브 앱의 보안 및 개인정보(Security and Privacy > Passkey) 카테고리를 통해 제출할 수 있어요. 추가로 패스키 생성, 관리, 문제 해결, IT 관리자를 위한 정보 링크도 제공돼요."
+        }
+      ]
+    }
+  ],
+  "sourceBlocks": [
+    {
+      "id": "section-1",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Applies To",
+      "checks": []
+    },
+    {
+      "id": "section-2",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Windows 11 Microsoft account dashboard",
+      "checks": []
+    },
+    {
+      "id": "section-3",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Passkeys are the future of signing in—simple, secure, and stress-free.",
+      "checks": [
+        {
+          "quote": "Passkeys are the future of signing in—simple, secure, and stress-free.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-4",
+      "kind": "body",
+      "title": "원문",
+      "summary": "No typing, no guessing, no “forgot password” drama. With passkeys, you don't need to create and remember passwords. Instead of typing a password, you use your phone or device to confirm it’s really you, using your face or a fingerprint.",
+      "checks": [
+        {
+          "quote": "No typing, no guessing, no “forgot password” drama.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "With passkeys, you don't need to create and remember passwords.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Instead of typing a password, you use your phone or device to confirm it’s really you, using your face or a fingerprint.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-5",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Passkeys are incredibly easy to use and intuitive, eliminating the need for complicated password creation processes and the hassle of remembering them.",
+      "checks": [
+        {
+          "quote": "Passkeys are incredibly easy to use and intuitive, eliminating the need for complicated password creation processes and the hassle of remembering them.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-6",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Also, passkeys are unique to each website or application, so you don't have to worry about someone using your passkey to access other services. And unlike passwords, passkeys are resistant to phishing attempts, making them a much more secure option.",
+      "checks": [
+        {
+          "quote": "Also, passkeys are unique to each website or application, so you don't have to worry about someone using your passkey to access other services.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "And unlike passwords, passkeys are resistant to phishing attempts, making them a much more secure option.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-7",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Best of all, you can use your passkey across all your devices, so you never have to worry about forgetting your password again!",
+      "checks": [
+        {
+          "quote": "Best of all, you can use your passkey across all your devices, so you never have to worry about forgetting your password again!",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-8",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If the website or app you're using supports passkeys, you can sign in:",
+      "checks": []
+    },
+    {
+      "id": "section-9",
+      "kind": "body",
+      "title": "원문",
+      "summary": "On your computer, using Windows Hello with PIN, fingerprint, or face.",
+      "checks": [
+        {
+          "quote": "On your computer, using Windows Hello with PIN, fingerprint, or face.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-10",
+      "kind": "body",
+      "title": "원문",
+      "summary": "On your phone, using Face ID, fingerprint, or your usual unlock PIN.",
+      "checks": [
+        {
+          "quote": "On your phone, using Face ID, fingerprint, or your usual unlock PIN.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-11",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Across all your devices. If you save a passkey to a synced credential manager (such as Microsoft Password Manager), your passkeys sync through your cloud account allowing you to sign in using a different device.",
+      "checks": [
+        {
+          "quote": "Across all your devices.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "If you save a passkey to a synced credential manager (such as Microsoft Password Manager), your passkeys sync through your cloud account allowing you to sign in using a different device.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-12",
+      "kind": "body",
+      "title": "원문",
+      "summary": "To get started, add a passkey to your Microsoft personal or work/school account, or accept the \"Create a passkey?\" pop-up you may see whenever you sign in to any other website that offers it.",
+      "checks": [
+        {
+          "quote": "To get started, add a passkey to your Microsoft personal or work/school account, or accept the \"Create a passkey?\"",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "pop-up you may see whenever you sign in to any other website that offers it.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-13",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Tip",
+      "checks": []
+    },
+    {
+      "id": "section-14",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Watch this short video to better understand the benefits of passkeys, and how they provide a faster, safer, and easier experience compared to passwords.",
+      "checks": [
+        {
+          "quote": "Watch this short video to better understand the benefits of passkeys, and how they provide a faster, safer, and easier experience compared to passwords.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-15",
+      "kind": "body",
+      "title": "원문",
+      "summary": "As soon as possible!",
+      "checks": []
+    },
+    {
+      "id": "section-16",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Add a passkey to your Microsoft personal or work/school account today, and if a website offers you to store a passkey on your phone or computer next time you sign in, accept it!",
+      "checks": [
+        {
+          "quote": "Add a passkey to your Microsoft personal or work/school account today, and if a website offers you to store a passkey on your phone or computer next time you sign in, accept it!",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-17",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Tip",
+      "checks": []
+    },
+    {
+      "id": "section-18",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Save your passkeys to a synced credential manager (such as Microsoft Password Manager) whenever possible. That way, your passkeys are synced and available on all your devices.",
+      "checks": [
+        {
+          "quote": "Save your passkeys to a synced credential manager (such as Microsoft Password Manager) whenever possible.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "That way, your passkeys are synced and available on all your devices.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-19",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If you want to save your passkey on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key.",
+      "checks": [
+        {
+          "quote": "If you want to save your passkey on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-20",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Yes, you can use passkeys across multiple devices. Synced passkeys allow you to use your passkey anywhere the provider is. You can use Microsoft Password Manager or a third-party provider to save and use passkeys created on other devices.",
+      "checks": [
+        {
+          "quote": "Yes, you can use passkeys across multiple devices.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Synced passkeys allow you to use your passkey anywhere the provider is.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "You can use Microsoft Password Manager or a third-party provider to save and use passkeys created on other devices.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-21",
+      "kind": "body",
+      "title": "원문",
+      "summary": "In addition, you can use cross device authentication: a passkey might be stored on one device, and you can use it for sign-in on another device through a QR code that is generated on the device where you want to sign in. During this process, a proximity check takes place to ensure that the passkey is only being used for authentication on a device that's nearby. With this technology, you can rest assured that your passkey can't be used by a remote attacker to gain access from far away.",
+      "checks": [
+        {
+          "quote": "In addition, you can use cross device authentication: a passkey might be stored on one device, and you can use it for sign-in on another device through a QR code that is generated on the device where you want to sign in.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "During this process, a proximity check takes place to ensure that the passkey is only being used for authentication on a device that's nearby.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "With this technology, you can rest assured that your passkey can't be used by a remote attacker to gain access from far away.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-22",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Tip",
+      "checks": []
+    },
+    {
+      "id": "section-23",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Save your passkeys to a synced credential manager whenever possible. That way, your passkeys are synced and available on all your devices.",
+      "checks": [
+        {
+          "quote": "Save your passkeys to a synced credential manager whenever possible.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "That way, your passkeys are synced and available on all your devices.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-24",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If you want to save your passkey locally on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key.",
+      "checks": [
+        {
+          "quote": "If you want to save your passkey locally on your device, create passkeys on your other devices too (e.g., phone, tablet, laptop) to act as a digital spare key.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-25",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If you sign in with a work or school account, your organization may limit which options you can use.",
+      "checks": [
+        {
+          "quote": "If you sign in with a work or school account, your organization may limit which options you can use.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-26",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Yes, passkeys are designed to replace passwords. You can think of passkeys as the evolution of passwords: instead of remembering (or writing down!) your complex passwords, a passkey is linked to your device (for example, your computer or your phone).",
+      "checks": [
+        {
+          "quote": "Yes, passkeys are designed to replace passwords.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "You can think of passkeys as the evolution of passwords: instead of remembering (or writing down!)",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "your complex passwords, a passkey is linked to your device (for example, your computer or your phone).",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-27",
+      "kind": "body",
+      "title": "원문",
+      "summary": "When you want to sign in to a website or application, your device acts like a magic key. No need to type anything, just confirm sign-in using your Face ID, fingerprint or PIN on your device, and it works! Passkeys are like digital keys that make signing in easier and safer.",
+      "checks": [
+        {
+          "quote": "When you want to sign in to a website or application, your device acts like a magic key.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "No need to type anything, just confirm sign-in using your Face ID, fingerprint or PIN on your device, and it works!",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Passkeys are like digital keys that make signing in easier and safer.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-28",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Important",
+      "checks": []
+    },
+    {
+      "id": "section-29",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Biometric data stays on your device and is never shared with Microsoft.",
+      "checks": [
+        {
+          "quote": "Biometric data stays on your device and is never shared with Microsoft.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-30",
+      "kind": "body",
+      "title": "원문",
+      "summary": "A passkey is made up of two parts: one stays locked on your phone or computer, and the other sits with the website or app.",
+      "checks": [
+        {
+          "quote": "A passkey is made up of two parts: one stays locked on your phone or computer, and the other sits with the website or app.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-31",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Instead of sending a password over the Internet, your device generates a pair of keys: a private key and a public key.",
+      "checks": [
+        {
+          "quote": "Instead of sending a password over the Internet, your device generates a pair of keys: a private key and a public key.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-32",
+      "kind": "body",
+      "title": "원문",
+      "summary": "The private key is stored securely on your device.",
+      "checks": [
+        {
+          "quote": "The private key is stored securely on your device.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-33",
+      "kind": "body",
+      "title": "원문",
+      "summary": "The public key is registered with the website or application.",
+      "checks": [
+        {
+          "quote": "The public key is registered with the website or application.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-34",
+      "kind": "body",
+      "title": "원문",
+      "summary": "When you want to sign in to the website or application, your device has to prove that it has the private key. After you unlock your private key, your device digitally signs a challenge from the website or application. The website or application verifies the signature using the public key and grants you access.",
+      "checks": [
+        {
+          "quote": "When you want to sign in to the website or application, your device has to prove that it has the private key.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "After you unlock your private key, your device digitally signs a challenge from the website or application.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "The website or application verifies the signature using the public key and grants you access.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-35",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Yes, passkeys are considered a form of multi-factor authentication. When you use a passkey, you must use a device that stores the passkey (something you have) and unlock it with biographic information or a PIN (something you are, or something you know).",
+      "checks": [
+        {
+          "quote": "Yes, passkeys are considered a form of multi-factor authentication.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "When you use a passkey, you must use a device that stores the passkey (something you have) and unlock it with biographic information or a PIN (something you are, or something you know).",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-36",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Here are some possible reasons:",
+      "checks": []
+    },
+    {
+      "id": "section-37",
+      "kind": "body",
+      "title": "원문",
+      "summary": "To take advantage of the latest passkey features, you must use Windows 11. To verify which version of Windows your device is running, open the Settings app > System > About or use the following shortcut:",
+      "checks": [
+        {
+          "quote": "To take advantage of the latest passkey features, you must use Windows 11.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "To verify which version of Windows your device is running, open the Settings app > System > About or use the following shortcut:",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-38",
+      "kind": "body",
+      "title": "원문",
+      "summary": "About Windows",
+      "checks": []
+    },
+    {
+      "id": "section-39",
+      "kind": "body",
+      "title": "원문",
+      "summary": "You might have to update your Windows device. To check that your device is up to date, open the Settings app > Update & Security > Windows Update and check the update status and available updates.",
+      "checks": [
+        {
+          "quote": "You might have to update your Windows device.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "To check that your device is up to date, open the Settings app > Update & Security > Windows Update and check the update status and available updates.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-40",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Check for updates",
+      "checks": []
+    },
+    {
+      "id": "section-41",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If your device is registered or managed by your organization (work or school), some passkeys options are unavailable. To check if your device is registered in your organization, open the Settings app > Accounts > Access work or school and verify if your device is connected.",
+      "checks": [
+        {
+          "quote": "If your device is registered or managed by your organization (work or school), some passkeys options are unavailable.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "To check if your device is registered in your organization, open the Settings app > Accounts > Access work or school and verify if your device is connected.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-42",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Check work or school",
+      "checks": []
+    },
+    {
+      "id": "section-43",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Yes, passkeys are phishing resistant. When they are created, passkeys are associated with the specific domain that the website or app are registered with.",
+      "checks": [
+        {
+          "quote": "Yes, passkeys are phishing resistant.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "When they are created, passkeys are associated with the specific domain that the website or app are registered with.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-44",
+      "kind": "body",
+      "title": "원문",
+      "summary": "For example, a passkey created for netflix.com can only be used with netflix.com. While you may be tricked into landing on a similar looking website, your device won't present your passkey to the malicious website.",
+      "checks": [
+        {
+          "quote": "For example, a passkey created for netflix.com can only be used with netflix.com.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "While you may be tricked into landing on a similar looking website, your device won't present your passkey to the malicious website.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-45",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Note",
+      "checks": []
+    },
+    {
+      "id": "section-46",
+      "kind": "body",
+      "title": "원문",
+      "summary": "You can only create a passkey for your work/school account if supported by your organization. Contact your organization's IT Admin for more details.",
+      "checks": [
+        {
+          "quote": "You can only create a passkey for your work/school account if supported by your organization.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Contact your organization's IT Admin for more details.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-47",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Supported devices",
+      "checks": []
+    },
+    {
+      "id": "section-48",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Windows 10 and newer.",
+      "checks": [
+        {
+          "quote": "Windows 10 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-49",
+      "kind": "body",
+      "title": "원문",
+      "summary": "macOS Ventura and newer.",
+      "checks": [
+        {
+          "quote": "macOS Ventura and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-50",
+      "kind": "body",
+      "title": "원문",
+      "summary": "ChromeOS 109 and newer.",
+      "checks": [
+        {
+          "quote": "ChromeOS 109 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-51",
+      "kind": "body",
+      "title": "원문",
+      "summary": "iOS 16 and newer. Passkeys in Microsoft Authenticator require iOS 17 and newer.",
+      "checks": [
+        {
+          "quote": "iOS 16 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Passkeys in Microsoft Authenticator require iOS 17 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-52",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Android 9 and newer. Passkeys in Microsoft Authenticator require Android 14 and newer.",
+      "checks": [
+        {
+          "quote": "Android 9 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Passkeys in Microsoft Authenticator require Android 14 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-53",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Hardware security keys that support the FIDO2 protocol.",
+      "checks": [
+        {
+          "quote": "Hardware security keys that support the FIDO2 protocol.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-54",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Supported browsers",
+      "checks": []
+    },
+    {
+      "id": "section-55",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Microsoft Edge 109 or newer. Microsoft Password Manager is only available in Edge v142 and newer.",
+      "checks": [
+        {
+          "quote": "Microsoft Edge 109 or newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Microsoft Password Manager is only available in Edge v142 and newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-56",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Safari 16 or newer.",
+      "checks": [
+        {
+          "quote": "Safari 16 or newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-57",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Chrome 109 or newer.",
+      "checks": [
+        {
+          "quote": "Chrome 109 or newer.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-58",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Device-bound means that the passkey is stored only on the specific device where it was created and it does not sync to other devices or the cloud.",
+      "checks": [
+        {
+          "quote": "Device-bound means that the passkey is stored only on the specific device where it was created and it does not sync to other devices or the cloud.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-59",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Note",
+      "checks": []
+    },
+    {
+      "id": "section-60",
+      "kind": "body",
+      "title": "원문",
+      "summary": "You can only sign in from that device (or with a backup passkey). If you lose the device, you lose the passkey unless you have another recovery method.",
+      "checks": [
+        {
+          "quote": "You can only sign in from that device (or with a backup passkey).",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "If you lose the device, you lose the passkey unless you have another recovery method.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-61",
+      "kind": "body",
+      "title": "원문",
+      "summary": "A synced passkey is saved in a credential manager or cloud service, such as Microsoft Password Manager. Synced passkeys can synchronize between your devices via a cloud service.",
+      "checks": [
+        {
+          "quote": "A synced passkey is saved in a credential manager or cloud service, such as Microsoft Password Manager.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Synced passkeys can synchronize between your devices via a cloud service.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-62",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Note",
+      "checks": []
+    },
+    {
+      "id": "section-63",
+      "kind": "body",
+      "title": "원문",
+      "summary": "You can log in from multiple devices without creating new passkeys.",
+      "checks": [
+        {
+          "quote": "You can log in from multiple devices without creating new passkeys.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-64",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If you sign in with a work or school account, your organization may limit which options you can use.",
+      "checks": [
+        {
+          "quote": "If you sign in with a work or school account, your organization may limit which options you can use.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-65",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Microsoft Password Manager is Microsoft's password and passkey management solution.",
+      "checks": [
+        {
+          "quote": "Microsoft Password Manager is Microsoft's password and passkey management solution.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-66",
+      "kind": "body",
+      "title": "원문",
+      "summary": "You can create, view, and edit passwords and passkeys, run password security checks, and access other password and passkey autofill options.",
+      "checks": [
+        {
+          "quote": "You can create, view, and edit passwords and passkeys, run password security checks, and access other password and passkey autofill options.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-67",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Note",
+      "checks": []
+    },
+    {
+      "id": "section-68",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile.",
+      "checks": [
+        {
+          "quote": "Microsoft Password Manager is rolling out, and is only available in Edge v142 and newer, when using a personal profile.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-69",
+      "kind": "body",
+      "title": "원문",
+      "summary": "If you see this screen when signing in to your Microsoft account, select Next in the on-screen prompt to be guided through creating and saving a passkey for your Microsoft account to your device or a password manager. Learn more about how to create and save a passkey.",
+      "checks": [
+        {
+          "quote": "If you see this screen when signing in to your Microsoft account, select Next in the on-screen prompt to be guided through creating and saving a passkey for your Microsoft account to your device or a password manager.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "Learn more about how to create and save a passkey.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-70",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Whether you have positive feedback or concerns about passkeys, we welcome your input. You can submit feedback to Microsoft by opening the Feedback Hub app , and use the category Security and Privacy > Passkey , or use the following shortcut:",
+      "checks": [
+        {
+          "quote": "Whether you have positive feedback or concerns about passkeys, we welcome your input.",
+          "status": "opinion",
+          "reason": "견해나 입장으로 분류한 구절이에요.",
+          "evidence": []
+        },
+        {
+          "quote": "You can submit feedback to Microsoft by opening the Feedback Hub app , and use the category Security and Privacy > Passkey , or use the following shortcut:",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "section-71",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Feedback",
+      "checks": []
+    },
+    {
+      "id": "section-72",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Create and save a passkey",
+      "checks": []
+    },
+    {
+      "id": "section-73",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Manage your saved passkeys",
+      "checks": []
+    },
+    {
+      "id": "section-74",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Troubleshoot signing in with a passkey",
+      "checks": []
+    },
+    {
+      "id": "section-75",
+      "kind": "body",
+      "title": "원문",
+      "summary": "Passkey information for IT admins",
+      "checks": []
+    },
+    {
+      "id": "image-1",
+      "kind": "body",
+      "title": "이미지 내용",
+      "summary": "The image is a screenshot of a Microsoft account sign-in prompt titled 'Sign in faster with your face, fingerprint, or PIN'. It includes a Microsoft logo, an account email address (testuser1@live.com), an illustration featuring a face scan and a fingerprint icon inside a targeting frame, descriptive text about creating a passkey, a blue 'Next' button, and a 'Skip for now' link.",
+      "checks": [
+        {
+          "quote": "Screenshot showing the Pop-up stating the ways to sign in faster using your face, fingerprint or PIN.",
+          "status": "needs_verification",
+          "reason": "외부 자료와 아직 대조하지 않은 구절이에요.",
+          "evidence": []
+        }
+      ]
+    }
+  ],
+  "perspectives": [],
+  "commentInterpretations": [],
+  "opinionStatus": "no_comments",
+  "verificationStatus": "not_requested",
+  "context": {
+    "publishedAt": "",
+    "headings": {
+      "section-3": [
+        "What are passkeys?"
+      ],
+      "section-4": [
+        "What are passkeys?"
+      ],
+      "section-5": [
+        "Why do passkeys matter?"
+      ],
+      "section-6": [
+        "Why do passkeys matter?"
+      ],
+      "section-7": [
+        "Why do passkeys matter?"
+      ],
+      "section-8": [
+        "Why do passkeys matter?"
+      ],
+      "section-9": [
+        "Why do passkeys matter?"
+      ],
+      "section-10": [
+        "Why do passkeys matter?"
+      ],
+      "section-11": [
+        "Why do passkeys matter?"
+      ],
+      "section-12": [
+        "Why do passkeys matter?"
+      ],
+      "section-13": [
+        "Why do passkeys matter?"
+      ],
+      "section-14": [
+        "Why do passkeys matter?"
+      ],
+      "section-15": [
+        "When should you start using passkeys?"
+      ],
+      "section-16": [
+        "When should you start using passkeys?"
+      ],
+      "section-17": [
+        "When should you start using passkeys?"
+      ],
+      "section-18": [
+        "When should you start using passkeys?"
+      ],
+      "section-19": [
+        "When should you start using passkeys?"
+      ],
+      "section-20": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-21": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-22": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-23": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-24": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-25": [
+        "Frequently asked questions about passkeys",
+        "Can I use passkeys on multiple devices?"
+      ],
+      "section-26": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys a safe replacement for passwords?"
+      ],
+      "section-27": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys a safe replacement for passwords?"
+      ],
+      "section-28": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys a safe replacement for passwords?"
+      ],
+      "section-29": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys a safe replacement for passwords?"
+      ],
+      "section-30": [
+        "Frequently asked questions about passkeys",
+        "So how do passkeys actually work?"
+      ],
+      "section-31": [
+        "Frequently asked questions about passkeys",
+        "So how do passkeys actually work?"
+      ],
+      "section-32": [
+        "Frequently asked questions about passkeys",
+        "So how do passkeys actually work?"
+      ],
+      "section-33": [
+        "Frequently asked questions about passkeys",
+        "So how do passkeys actually work?"
+      ],
+      "section-34": [
+        "Frequently asked questions about passkeys",
+        "So how do passkeys actually work?"
+      ],
+      "section-35": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys considered multi-factor?"
+      ],
+      "section-36": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-37": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-38": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-39": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-40": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-41": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-42": [
+        "Frequently asked questions about passkeys",
+        "Why doesn't my Windows device have some of the passkey's options described in the article?"
+      ],
+      "section-43": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys phishing resistant?"
+      ],
+      "section-44": [
+        "Frequently asked questions about passkeys",
+        "Are passkeys phishing resistant?"
+      ],
+      "section-45": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-46": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-47": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-48": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-49": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-50": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-51": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-52": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-53": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-54": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-55": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-56": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-57": [
+        "Frequently asked questions about passkeys",
+        "System requirements for passkeys"
+      ],
+      "section-58": [
+        "Frequently asked questions about passkeys",
+        "What is a \"device-bound\" passkey?"
+      ],
+      "section-59": [
+        "Frequently asked questions about passkeys",
+        "What is a \"device-bound\" passkey?"
+      ],
+      "section-60": [
+        "Frequently asked questions about passkeys",
+        "What is a \"device-bound\" passkey?"
+      ],
+      "section-61": [
+        "Frequently asked questions about passkeys",
+        "What are \"synced\" passkeys?"
+      ],
+      "section-62": [
+        "Frequently asked questions about passkeys",
+        "What are \"synced\" passkeys?"
+      ],
+      "section-63": [
+        "Frequently asked questions about passkeys",
+        "What are \"synced\" passkeys?"
+      ],
+      "section-64": [
+        "Frequently asked questions about passkeys",
+        "What are \"synced\" passkeys?"
+      ],
+      "section-65": [
+        "Frequently asked questions about passkeys",
+        "What is Microsoft Password Manager?"
+      ],
+      "section-66": [
+        "Frequently asked questions about passkeys",
+        "What is Microsoft Password Manager?"
+      ],
+      "section-67": [
+        "Frequently asked questions about passkeys",
+        "What is Microsoft Password Manager?"
+      ],
+      "section-68": [
+        "Frequently asked questions about passkeys",
+        "What is Microsoft Password Manager?"
+      ],
+      "section-69": [
+        "Frequently asked questions about passkeys",
+        "What does \"Sign in faster with your face, fingerprint or PIN\" mean?"
+      ],
+      "section-70": [
+        "Frequently asked questions about passkeys",
+        "How can I provide feedback about my experience with passkeys?"
+      ],
+      "section-71": [
+        "Frequently asked questions about passkeys",
+        "How can I provide feedback about my experience with passkeys?"
+      ],
+      "section-72": [
+        "Learn more"
+      ],
+      "section-73": [
+        "Learn more"
+      ],
+      "section-74": [
+        "Learn more"
+      ],
+      "section-75": [
+        "Learn more"
+      ]
+    },
+    "lists": [
+      {
+        "id": "list-1",
+        "kind": "ul",
+        "sourceIds": [
+          "section-9",
+          "section-10",
+          "section-11"
+        ],
+        "precedingSourceId": "section-8"
+      },
+      {
+        "id": "list-2",
+        "kind": "ul",
+        "sourceIds": [
+          "section-18",
+          "section-19"
+        ],
+        "precedingSourceId": "section-17"
+      },
+      {
+        "id": "list-3",
+        "kind": "ul",
+        "sourceIds": [
+          "section-23",
+          "section-24",
+          "section-25"
+        ],
+        "precedingSourceId": "section-22"
+      },
+      {
+        "id": "list-4",
+        "kind": "ul",
+        "sourceIds": [
+          "section-32",
+          "section-33"
+        ],
+        "precedingSourceId": "section-31"
+      },
+      {
+        "id": "list-5",
+        "kind": "ol",
+        "sourceIds": [
+          "section-37",
+          "section-38",
+          "section-39",
+          "section-40",
+          "section-41",
+          "section-42"
+        ],
+        "precedingSourceId": "section-36"
+      },
+      {
+        "id": "list-6",
+        "kind": "ul",
+        "sourceIds": [
+          "section-48",
+          "section-49",
+          "section-50",
+          "section-51",
+          "section-52",
+          "section-53"
+        ],
+        "precedingSourceId": "section-47"
+      },
+      {
+        "id": "list-7",
+        "kind": "ul",
+        "sourceIds": [
+          "section-55",
+          "section-56",
+          "section-57"
+        ],
+        "precedingSourceId": "section-54"
+      },
+      {
+        "id": "list-8",
+        "kind": "ul",
+        "sourceIds": [
+          "section-63",
+          "section-64"
+        ],
+        "precedingSourceId": "section-62"
+      }
+    ],
+    "quotations": [],
+    "sourceAuthors": {},
+    "tables": [
+      {
+        "id": "table-1",
+        "sourceIds": [
+          "section-69"
+        ],
+        "rows": [
+          [
+            {
+              "sourceIds": [],
+              "header": true,
+              "scope": "",
+              "rowSpan": "",
+              "colSpan": ""
+            },
+            {
+              "sourceIds": [
+                "section-69"
+              ],
+              "header": true,
+              "scope": "",
+              "rowSpan": "",
+              "colSpan": ""
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "linkedSourceUrls": [
+    "https://support.microsoft.com/en-us/accounts-billing/security/create-save-passkey",
+    "https://support.microsoft.com/en-us/accounts-billing/manage/view-or-edit-your-passwords-in-microsoft-password-manager",
+    "https://support.microsoft.com/en-us/windows/security/identity-signin/manage-your-saved-passkeys",
+    "https://support.microsoft.com/en-us/accounts-billing/security/troubleshoot-signing-in-with-a-passkey",
+    "https://learn.microsoft.com/entra/identity/authentication/how-to-authentication-passkeys-fido2"
+  ],
+  "stages": [
+    {
+      "stage": "body",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 30415,
+      "outputTokens": 16439
+    },
+    {
+      "stage": "sources",
+      "model": "gemini-3.5-flash-lite",
+      "inputTokens": 24487,
+      "outputTokens": 5199
+    }
+  ],
+  "inputTokens": 54902,
+  "outputTokens": 21638,
+  "contextGuard": {
+    "status": "partial",
+    "cards": [
+      {
+        "id": "context-1",
+        "kind": "scope",
+        "heading": "Microsoft Authenticator의 패스키 요구 버전은 일반 OS 요구 사항과 달라요",
+        "anchor": {
+          "sourceId": "section-51",
+          "quote": "iOS 16 and newer. Passkeys in Microsoft Authenticator require iOS 17 and newer."
+        },
+        "related": [
+          {
+            "sourceId": "section-52",
+            "quote": "Android 9 and newer. Passkeys in Microsoft Authenticator require Android 14 and newer."
+          }
+        ],
+        "explanation": "기기 전체의 기본 시스템 요구 사항은 iOS 16과 Android 9 이상이지만, Microsoft Authenticator 앱 안에서 패스키를 이용하려면 각각 iOS 17과 Android 14 이상이 필요해요.",
+        "boundary": "기기 OS 버전이 기본 요구 사항을 만족하더라도 특정 앱 기능에는 더 높은 버전이 필요할 수 있어요."
+      }
+    ],
+    "rejected": 0,
+    "coverage": {
+      "method": "model_review",
+      "reviewedSourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7",
+        "section-8",
+        "section-9",
+        "section-10",
+        "section-11",
+        "section-12",
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16",
+        "section-17",
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23",
+        "section-24",
+        "section-25",
+        "section-26",
+        "section-27",
+        "section-28",
+        "section-29",
+        "section-30",
+        "section-31",
+        "section-32",
+        "section-33",
+        "section-34",
+        "section-35",
+        "section-36",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-40",
+        "section-41",
+        "section-42",
+        "section-43",
+        "section-44",
+        "section-45",
+        "section-46",
+        "section-47",
+        "section-48",
+        "section-49",
+        "section-50",
+        "section-51",
+        "section-52",
+        "section-53",
+        "section-54",
+        "section-55",
+        "section-56",
+        "section-57",
+        "section-58",
+        "section-59",
+        "section-60",
+        "section-61",
+        "section-62",
+        "section-63",
+        "section-64",
+        "section-65",
+        "section-66",
+        "section-67",
+        "section-68",
+        "section-69",
+        "section-70",
+        "section-71",
+        "section-72",
+        "section-73",
+        "section-74",
+        "section-75"
+      ],
+      "unreviewedSourceIds": [
+        "$title"
+      ]
+    }
+  }
+}

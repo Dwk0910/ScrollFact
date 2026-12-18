@@ -1,0 +1,348 @@
+{
+  "status" : "graph_proposed_not_quality_proof",
+  "candidates" : [ {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "Change your site to public visibility so your images can transfer to the new site.",
+    "kind" : "condition",
+    "reason" : "이미지가 새 사이트로 전송되도록 하기 위해 사이트를 공개 가시성으로 변경해야 한다는 조건을 나타냅니다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "will not include your theme design, customizations, or plugins.",
+    "kind" : "limit",
+    "reason" : "내보내기 파일에 테마 디자인, 맞춤 설정, 플러그인이 포함되지 않는다는 한계를 규정합니다."
+  }, {
+    "id" : "section-23:condition-2",
+    "sourceId" : "section-23",
+    "quote" : "To export your entire site, including design elements, use a migration plugin.",
+    "kind" : "condition",
+    "reason" : "디자인 요소를 포함한 전체 사이트를 내보내기 위한 대안으로 마이그레이션 플러그인을 사용해야 한다는 조건을 설명합니다."
+  }, {
+    "id" : "section-31:condition-1",
+    "sourceId" : "section-31",
+    "quote" : "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files.",
+    "kind" : "condition",
+    "reason" : "내보내기 항목이 약 1000페이지나 포스트를 초과할 경우 복수의 XML 파일이 포함된 .zip 파일을 이메일로 받게 된다는 적용 조건을 제시합니다."
+  }, {
+    "id" : "section-31:condition-2",
+    "sourceId" : "section-31",
+    "quote" : "When importing into another site, import each of the .xml files individually.",
+    "kind" : "condition",
+    "reason" : "다른 사이트로 가져올 때 각 XML 파일을 개별적으로 가져와야 한다는 방식을 규정합니다."
+  }, {
+    "id" : "section-33:condition-1",
+    "sourceId" : "section-33",
+    "quote" : "Don’t delete or make your original site private yet.",
+    "kind" : "condition",
+    "reason" : "원본 사이트를 아직 삭제하거나 비공개로 전환해서는 안 된다는 조건입니다."
+  }, {
+    "id" : "section-33:condition-2",
+    "sourceId" : "section-33",
+    "quote" : "Your new site needs to access it to copy your images, which can take several hours for sites with many photos.",
+    "kind" : "limit",
+    "reason" : "사진이 많은 사이트의 경우 이미지 복사에 몇 시간이 걸릴 수 있다는 소요 시간 한계를 나타냅니다."
+  }, {
+    "id" : "section-34:condition-1",
+    "sourceId" : "section-34",
+    "quote" : "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site.",
+    "kind" : "definition",
+    "reason" : "내보내기 파일에 미디어 라이브러리 파일이 직접 포함되지 않고 원본 사이트에서 파일을 복사하는 지침이 포함된다는 정의를 제공합니다."
+  }, {
+    "id" : "section-34:condition-2",
+    "sourceId" : "section-34",
+    "quote" : "This is why you need to keep your original site public and accessible",
+    "kind" : "condition",
+    "reason" : "새 사이트가 이미지를 찾아 복사할 수 있도록 원본 사이트를 공개 및 접근 가능 상태로 유지해야 한다는 조건을 설명합니다."
+  }, {
+    "id" : "section-40:condition-1",
+    "sourceId" : "section-40",
+    "quote" : "If you’re moving to a self-hosted WordPress site, install the free Jetpack plugin first to maintain Jetpack functionality on the new site.",
+    "kind" : "condition",
+    "reason" : "자가 호스팅 워드프레스 사이트로 이동하면서 기능을 유지하기 위해 무료 Jetpack 플러그인을 먼저 설치해야 한다는 조건을 규정합니다."
+  }, {
+    "id" : "section-47:condition-1",
+    "sourceId" : "section-47",
+    "quote" : "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves.",
+    "kind" : "limit",
+    "reason" : "내보내기 파일이 텍스트 콘텐츠와 이미지 참조만 포함하며 테마, 디자인 맞춤 설정, 플러그인, 실제 이미지 파일은 포함하지 않는다는 한계를 설명합니다."
+  }, {
+    "id" : "section-47:condition-2",
+    "sourceId" : "section-47",
+    "quote" : "For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time.",
+    "kind" : "condition",
+    "reason" : "전체 백업 솔루션을 이용하기 위해서는 비즈니스 또는 커머스 플랜을 보유해야 한다는 자격 조건을 나타냅니다."
+  }, {
+    "id" : "section-54:condition-1",
+    "sourceId" : "section-54",
+    "quote" : "If your agent can’t start an export, turn on the “Export site content” toggle in your MCP tool settings.",
+    "kind" : "condition",
+    "reason" : "AI 에이전트가 내보내기를 시작하지 못하는 경우 MCP 도구 설정에서 해당 토글을 켜야 한다는 해결 조건을 제시합니다."
+  }, {
+    "id" : "section-55:condition-1",
+    "sourceId" : "section-55",
+    "quote" : "If your export fails, it’s usually because your site has too much content to process at once.",
+    "kind" : "definition",
+    "reason" : "내보내기 실패가 주로 한 번에 처리하기에는 사이트 콘텐츠가 너무 많기 때문이라는 원인을 정의합니다."
+  }, {
+    "id" : "section-59:condition-1",
+    "sourceId" : "section-59",
+    "quote" : "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once.",
+    "kind" : "condition",
+    "reason" : "한 번에 모든 것을 내보내는 것 대신 특정 날짜, 작성자, 카테고리를 선택하여 콘텐츠의 작은 부분을 나누어 내보내야 한다는 조건을 규정합니다."
+  } ],
+  "resolutions" : [ {
+    "candidateId" : "section-18:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-2",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-47",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-31:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-31:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-32",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-33:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-33:condition-2",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-33",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-33",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-40:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-45",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-45",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-2",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-46",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-46",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-54:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-55:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-59",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-59",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-59:condition-1",
+    "considered" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-55",
+      "startPart" : 0
+    } ]
+  } ],
+  "selectedCandidateIds" : [ "section-18:condition-1", "section-23:condition-1", "section-23:condition-2", "section-31:condition-1", "section-31:condition-2", "section-33:condition-1", "section-33:condition-2", "section-34:condition-1", "section-34:condition-2", "section-40:condition-1", "section-47:condition-1", "section-47:condition-2", "section-54:condition-1", "section-55:condition-1", "section-59:condition-1" ],
+  "receivedCandidateIds" : [ "section-18:condition-1", "section-23:condition-1", "section-23:condition-2", "section-31:condition-1", "section-31:condition-2", "section-33:condition-1", "section-33:condition-2", "section-34:condition-1", "section-34:condition-2", "section-40:condition-1", "section-47:condition-1", "section-47:condition-2", "section-54:condition-1", "section-55:condition-1", "section-59:condition-1" ],
+  "unreviewedCandidateIds" : [ ],
+  "noTargetProposedCandidateIds" : [ "section-23:condition-2", "section-31:condition-1", "section-31:condition-2", "section-54:condition-1" ],
+  "unverifiedCandidateIds" : [ "section-18:condition-1", "section-23:condition-1", "section-23:condition-2", "section-31:condition-1", "section-31:condition-2", "section-33:condition-1", "section-33:condition-2", "section-34:condition-1", "section-34:condition-2", "section-40:condition-1", "section-47:condition-1", "section-47:condition-2", "section-54:condition-1", "section-55:condition-1", "section-59:condition-1" ],
+  "collectionUnreviewedSourceIds" : [ ],
+  "proposedLinks" : [ {
+    "candidateId" : "section-18:condition-1",
+    "claimSourceId" : "section-34",
+    "claimQuote" : "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import.",
+    "qualifierSourceId" : "section-18",
+    "qualifierQuote" : "Change your site to public visibility so your images can transfer to the new site."
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "claimSourceId" : "section-47",
+    "claimQuote" : "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. ",
+    "qualifierSourceId" : "section-23",
+    "qualifierQuote" : "will not include your theme design, customizations, or plugins."
+  }, {
+    "candidateId" : "section-33:condition-1",
+    "claimSourceId" : "section-34",
+    "claimQuote" : "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import.",
+    "qualifierSourceId" : "section-33",
+    "qualifierQuote" : "Don’t delete or make your original site private yet."
+  }, {
+    "candidateId" : "section-33:condition-2",
+    "claimSourceId" : "section-34",
+    "claimQuote" : "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import.",
+    "qualifierSourceId" : "section-33",
+    "qualifierQuote" : "Your new site needs to access it to copy your images, which can take several hours for sites with many photos."
+  }, {
+    "candidateId" : "section-34:condition-1",
+    "claimSourceId" : "section-33",
+    "claimQuote" : "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match.",
+    "qualifierSourceId" : "section-34",
+    "qualifierQuote" : "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site."
+  }, {
+    "candidateId" : "section-34:condition-2",
+    "claimSourceId" : "section-18",
+    "claimQuote" : "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete.",
+    "qualifierSourceId" : "section-34",
+    "qualifierQuote" : "This is why you need to keep your original site public and accessible"
+  }, {
+    "candidateId" : "section-40:condition-1",
+    "claimSourceId" : "section-45",
+    "claimQuote" : "Migrate your subscribers by installing the free Jetpack plugin and using the Subscriber Migration Tool.",
+    "qualifierSourceId" : "section-40",
+    "qualifierQuote" : "If you’re moving to a self-hosted WordPress site, install the free Jetpack plugin first to maintain Jetpack functionality on the new site."
+  }, {
+    "candidateId" : "section-47:condition-1",
+    "claimSourceId" : "section-23",
+    "claimQuote" : "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins. ",
+    "qualifierSourceId" : "section-47",
+    "qualifierQuote" : "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves."
+  }, {
+    "candidateId" : "section-47:condition-2",
+    "claimSourceId" : "section-46",
+    "claimQuote" : "WordPress.com already creates automatic backups of your site and stores them safely. If something goes wrong with our servers, we can restore your site from these backups.",
+    "qualifierSourceId" : "section-47",
+    "qualifierQuote" : "For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+  }, {
+    "candidateId" : "section-55:condition-1",
+    "claimSourceId" : "section-59",
+    "claimQuote" : "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once.",
+    "qualifierSourceId" : "section-55",
+    "qualifierQuote" : "If your export fails, it’s usually because your site has too much content to process at once."
+  }, {
+    "candidateId" : "section-59:condition-1",
+    "claimSourceId" : "section-55",
+    "claimQuote" : "If your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:",
+    "qualifierSourceId" : "section-59",
+    "qualifierQuote" : "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once."
+  } ],
+  "rejectedReferences" : [ ]
+}

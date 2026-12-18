@@ -1,0 +1,457 @@
+{
+  "status" : "inspected_not_quality_proof",
+  "inspections" : [ {
+    "impacts" : [ ],
+    "reason" : "독립적인 제목 문장으로 다른 주장을 한정하지 않습니다.",
+    "sourceId" : "$title",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "일반적인 복구 옵션 존재 안내로 다른 주장을 직접 한정하지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 복구 필요성 안내로 다른 구체적 주장을 한정하지 않습니다.",
+    "sourceId" : "section-2",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-3",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-4",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-5",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-6",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-7",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-8",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-9",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-10",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-11",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-12",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "목차 항목입니다.",
+    "sourceId" : "section-13",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로그인 상태에서의 비밀번호 재설정 조건 안내입니다.",
+    "sourceId" : "section-14",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비밀번호 변경 안내입니다.",
+    "sourceId" : "section-15",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 잠김 시 필요한 복구 옵션 전제조건입니다.",
+    "sourceId" : "section-16",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 옵션 종류 안내입니다.",
+    "sourceId" : "section-17",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 옵션 종류 안내입니다.",
+    "sourceId" : "section-18",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 옵션 종류 안내입니다.",
+    "sourceId" : "section-19",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 인증 단계 안내입니다.",
+    "sourceId" : "section-20",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "앱 내 메뉴 위치 안내입니다.",
+    "sourceId" : "section-21",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 입력 단계 안내입니다.",
+    "sourceId" : "section-22",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "직접 링크 안내입니다.",
+    "sourceId" : "section-23",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "인증 코드 발송 안내입니다.",
+    "sourceId" : "section-24",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "다른 복구 방법 선택 안내입니다.",
+    "sourceId" : "section-25",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "확인 메시지 안내입니다.",
+    "sourceId" : "section-26",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 인증 복구 시 데이터 손실 가능성 안내입니다.",
+    "sourceId" : "section-27",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 안내입니다.",
+    "sourceId" : "section-28",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로그인 완료 안내입니다.",
+    "sourceId" : "section-29",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 잠김 상태 안내입니다.",
+    "sourceId" : "section-30",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "SMS 인증 시작 단계입니다.",
+    "sourceId" : "section-31",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "메뉴 위치 안내입니다.",
+    "sourceId" : "section-32",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자명 입력 안내입니다.",
+    "sourceId" : "section-33",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "직접 링크 안내입니다.",
+    "sourceId" : "section-34",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "코드 전송 버튼 클릭 안내입니다.",
+    "sourceId" : "section-35",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 복구 우선 프롬프트 안내입니다.",
+    "sourceId" : "section-36",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "전화번호 접근 불가 시 처리 안내입니다.",
+    "sourceId" : "section-37",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "인증 텍스트 발송 안내입니다.",
+    "sourceId" : "section-38",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "확인 메시지 안내입니다.",
+    "sourceId" : "section-39",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "SMS 인증 복구 시 데이터 잠김 안내입니다.",
+    "sourceId" : "section-40",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 안내입니다.",
+    "sourceId" : "section-41",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "로그인 완료 안내입니다.",
+    "sourceId" : "section-42",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 잠김 상태 안내입니다.",
+    "sourceId" : "section-43",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 문구 이용 시작 단계입니다.",
+    "sourceId" : "section-44",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "메뉴 위치 안내입니다.",
+    "sourceId" : "section-45",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자명 입력 안내입니다.",
+    "sourceId" : "section-46",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "12단어 복구 문구 입력 안내입니다.",
+    "sourceId" : "section-47",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "다른 복구 방법 우선 프롬프트 안내입니다.",
+    "sourceId" : "section-48",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "문구가 없을 때 처리 안내입니다.",
+    "sourceId" : "section-49",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계속 버튼 선택 안내입니다.",
+    "sourceId" : "section-50",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "새 비밀번호 생성 안내입니다.",
+    "sourceId" : "section-51",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 자동 복원 안내입니다.",
+    "sourceId" : "section-52",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "긴급 액세스 시작 단계입니다.",
+    "sourceId" : "section-53",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "메뉴 위치 안내입니다.",
+    "sourceId" : "section-54",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이메일 또는 사용자명 입력 안내입니다.",
+    "sourceId" : "section-55",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "긴급 액세스 활성화 여부 확인 안내입니다.",
+    "sourceId" : "section-56",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "다른 복구 옵션 우선 프롬프트 안내입니다.",
+    "sourceId" : "section-57",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "연락처를 통한 비밀번호 변경 단계 안내입니다.",
+    "sourceId" : "section-58",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "신뢰하는 사람의 설정 경로 안내입니다.",
+    "sourceId" : "section-59",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "액세스 요청 방법 안내입니다.",
+    "sourceId" : "section-60",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "대기 기간 안내입니다.",
+    "sourceId" : "section-61",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비밀번호 변경 대행 안내입니다.",
+    "sourceId" : "section-62",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비밀번호 재설정 권장 사항입니다.",
+    "sourceId" : "section-63",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "재설정 후 조치 안내입니다.",
+    "sourceId" : "section-64",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 옵션 상태 확인 및 재생성 안내입니다.",
+    "sourceId" : "section-65",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "추가 복구 옵션 활성화 권장 안내입니다.",
+    "sourceId" : "section-66",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 안전 검토 페이지 안내입니다.",
+    "sourceId" : "section-67",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "제로 액세스 암호화 설명입니다.",
+    "sourceId" : "section-68",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "백업 암호화 키 필요성 설명입니다.",
+    "sourceId" : "section-69",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 문구의 역할 설명입니다.",
+    "sourceId" : "section-70",
+    "status" : "none"
+  }, {
+    "impacts" : [ {
+      "claimSourceId" : "section-70",
+      "relation" : "section-70은 복구 문구가 계정을 잠금 해제하고 데이터를 동시에 해독한다고 설명하지만, 본 문항(section-71)은 이메일이나 SMS 인증을 통한 복구의 경우 데이터가 암호화된 상태로 유지된다는 예외적 조건을 설정하여 전체 데이터 복구 동작을 한정합니다.",
+      "scope" : "이메일 또는 SMS 인증을 사용하여 계정을 복구하는 사용자",
+      "target" : "계정 복구 시 데이터 잠금 해제 및 복호화 상태",
+      "time" : "이메일 또는 SMS 인증으로 계정을 복구한 시점"
+    } ],
+    "reason" : "이메일 또는 SMS 인증을 통한 복구 시 데이터가 암호화된 상태로 유지된다는 예외 조건을 제시하여 복구 문구의 동작을 설명한 앞선 주장을 한정합니다.",
+    "sourceId" : "section-71",
+    "status" : "qualifies"
+  }, {
+    "impacts" : [ ],
+    "reason" : "데이터 해독 학습 링크 안내입니다.",
+    "sourceId" : "section-72",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "이중 비밀번호 모드에서의 복구 옵션 동작 안내입니다.",
+    "sourceId" : "section-73",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "비밀번호 재설정 시 단일 비밀번호 모드로의 전환 안내입니다.",
+    "sourceId" : "section-74",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "2FA 장치 분실 시 대응 링크 안내입니다.",
+    "sourceId" : "section-75",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "요청하지 않은 비밀번호 재설정 메시지 처리 안내입니다.",
+    "sourceId" : "section-76",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "메시지 발송 원인 설명입니다.",
+    "sourceId" : "section-77",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "계정 보안 조치 안내입니다.",
+    "sourceId" : "section-78",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "복구 이메일 주소 변경 제안입니다.",
+    "sourceId" : "section-79",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "Gmail 또는 Proton Mail 주소 변형 사용 팁입니다.",
+    "sourceId" : "section-80",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "2FA 활성화 권장 안내입니다.",
+    "sourceId" : "section-81",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "지원 안내 제목입니다.",
+    "sourceId" : "section-82",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "일반 연락처 정보입니다.",
+    "sourceId" : "section-83",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "미디어 연락처 정보입니다.",
+    "sourceId" : "section-84",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "법률 연락처 정보입니다.",
+    "sourceId" : "section-85",
+    "status" : "none"
+  }, {
+    "impacts" : [ ],
+    "reason" : "제휴 연락처 정보입니다.",
+    "sourceId" : "section-86",
+    "status" : "none"
+  } ],
+  "unreviewedSourceIds" : [ ],
+  "proposedLinks" : [ {
+    "qualifierSourceId" : "section-71",
+    "claimSourceId" : "section-70",
+    "assessment" : {
+      "claimSourceId" : "section-70",
+      "relation" : "section-70은 복구 문구가 계정을 잠금 해제하고 데이터를 동시에 해독한다고 설명하지만, 본 문항(section-71)은 이메일이나 SMS 인증을 통한 복구의 경우 데이터가 암호화된 상태로 유지된다는 예외적 조건을 설정하여 전체 데이터 복구 동작을 한정합니다.",
+      "scope" : "이메일 또는 SMS 인증을 사용하여 계정을 복구하는 사용자",
+      "target" : "계정 복구 시 데이터 잠금 해제 및 복호화 상태",
+      "time" : "이메일 또는 SMS 인증으로 계정을 복구한 시점"
+    }
+  } ]
+}

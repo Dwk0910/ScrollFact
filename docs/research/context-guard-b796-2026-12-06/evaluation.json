@@ -1,0 +1,28 @@
+{
+  "classification": "human_supplied_pair_diagnostic_not_discovery_not_holdout",
+  "positiveDetected": 3,
+  "positiveTotal": 3,
+  "negativeRejected": 3,
+  "negativeTotal": 3,
+  "unresolvedPairs": 0,
+  "generatedWordingPass": false,
+  "wordingIssue": "pair-4 reason adds unestablished no-effect guarantee; pair-1 and5 only wording requires scope care",
+  "httpCalls": 1,
+  "elapsedMs": 15641,
+  "usage": {
+    "promptTokenCount": 29815,
+    "candidatesTokenCount": 1177,
+    "totalTokenCount": 35452,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 29815
+      }
+    ],
+    "thoughtsTokenCount": 4460,
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "verifiedPromptSha256": "8722894a2eb90c493d3d15997e1ea20da6cabd331f7703776f7feeb1403d1f01",
+  "productionEnabled": false
+}

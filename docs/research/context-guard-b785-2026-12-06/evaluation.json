@@ -1,0 +1,71 @@
+{
+  "qualityPass": false,
+  "contract": "partial",
+  "requiredRelationsPresent": 1,
+  "requiredRelationsTotal": 3,
+  "cards": 2,
+  "unreviewed": [
+    "section-2",
+    "section-4",
+    "section-6",
+    "section-7",
+    "section-8",
+    "section-11",
+    "section-12",
+    "section-14",
+    "section-15",
+    "section-16",
+    "section-17",
+    "section-18",
+    "section-19",
+    "section-20",
+    "section-21",
+    "section-22",
+    "section-23",
+    "section-26",
+    "section-27",
+    "section-28",
+    "section-30"
+  ],
+  "elapsedMs": 43608,
+  "httpCalls": 2,
+  "usage": {
+    "promptTokenCount": 66311,
+    "outputIncludingThoughts": 20486
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 26548,
+      "inputTokens": 31410,
+      "outputTokens": 4392,
+      "thinkingTokens": 8320
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 16482,
+      "inputTokens": 34901,
+      "outputTokens": 3334,
+      "thinkingTokens": 4440
+    }
+  ],
+  "promptChecks": [
+    {
+      "phase": "review",
+      "examples": 100,
+      "missing": []
+    },
+    {
+      "phase": "repair",
+      "examples": 100,
+      "missing": []
+    }
+  ],
+  "productionEnabled": false
+}

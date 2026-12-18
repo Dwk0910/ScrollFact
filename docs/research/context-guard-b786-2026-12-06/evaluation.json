@@ -1,0 +1,83 @@
+{
+  "qualityPass": false,
+  "requiredRelationsPresent": 2,
+  "requiredRelationsTotal": 3,
+  "status": "partial",
+  "unreviewed": [
+    "section-6",
+    "section-7",
+    "section-8",
+    "section-10",
+    "section-11",
+    "section-12",
+    "section-15",
+    "section-16",
+    "section-17",
+    "section-20",
+    "section-26",
+    "section-27",
+    "section-28",
+    "section-30"
+  ],
+  "initialSchemaViolatingSources": [
+    "section-6",
+    "section-7",
+    "section-8",
+    "section-10",
+    "section-11",
+    "section-12",
+    "section-15",
+    "section-16",
+    "section-17",
+    "section-20",
+    "section-26",
+    "section-27",
+    "section-28",
+    "section-30"
+  ],
+  "unsupportedGuaranteeCards": [
+    "context-1",
+    "context-2"
+  ],
+  "elapsedMs": 32071,
+  "httpCalls": 2,
+  "usage": {
+    "promptTokenCount": 66840,
+    "outputIncludingThoughts": 13939
+  },
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 26089,
+      "inputTokens": 31410,
+      "outputTokens": 5128,
+      "thinkingTokens": 6886
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.5-flash-lite",
+      "http": 200,
+      "classification": "PROTOCOL_RECEIVED",
+      "elapsedMs": 5370,
+      "inputTokens": 35430,
+      "outputTokens": 1925,
+      "thinkingTokens": null
+    }
+  ],
+  "promptChecks": [
+    {
+      "phase": "review",
+      "examples": 100,
+      "missing": []
+    },
+    {
+      "phase": "repair",
+      "examples": 100,
+      "missing": []
+    }
+  ],
+  "productionEnabled": false
+}

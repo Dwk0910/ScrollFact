@@ -1,0 +1,827 @@
+{
+  "evaluationId": "B845",
+  "auditedAtUtc": "2026-12-06T19:08:39.496313+00:00",
+  "classification": "development_regression_not_unseen",
+  "scope": "전체 19후보 graph의 Hydrogen/Lite 두 작업만 평가. 뒤에 추가된 batch1은 이 감사에서 제외한다.",
+  "summary": {
+    "requiredGraphPassed": 0,
+    "requiredGraphFailed": 3,
+    "requiredGraphTotal": 3,
+    "rawResolutions": 19,
+    "rawProposed": 1,
+    "rawNoTargetProposed": 18,
+    "serverReceivedCandidates": 18,
+    "serverNoTargetProposed": 17,
+    "serverUnreviewedCandidates": [
+      "section-36:condition-2"
+    ],
+    "serverUnverifiedCandidates": 19,
+    "proposedLinks": 1,
+    "materialAdditionalContextLinksObserved": 0,
+    "finalWriterExecuted": false,
+    "finalWordingQualityEvaluated": false,
+    "finalRequiredDeliveryAchieved": false,
+    "fullServiceOrGeneralityClaim": false
+  },
+  "inputIntegrity": {
+    "acceptanceSha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9",
+    "acceptanceUnchanged": true,
+    "caseOriginalFieldsEqualToB844": true,
+    "caseInventoryInspectionsEqualToB844": true,
+    "caseInventoryPackaging": "전체 report 대신 동일 inspections를 입력하고 실제 요청에서 동일 19후보를 복원했다.",
+    "actualBodyTitleTextsAndHeadingsEqualToB844": true,
+    "actualAllContextEqualToB844": true,
+    "bodySources": 48,
+    "withTitleSources": 49,
+    "definitionLists": 7,
+    "definitionEntries": 15,
+    "candidateCount": 19,
+    "actualCandidatesEqualMinusReason": true,
+    "allCandidatesSelected": true,
+    "candidateReasonHandling": "기존 graph 요청 코드가 reason을 제거한다. quote/sourceId/kind/id 및 전체 원문은 남는다. reason 제거의 인과 효과는 이 호출만으로 판단하지 않는다.",
+    "allQuotePartsReconstructSources": true,
+    "preparedVsActualParsedUserPayloadEqual": true,
+    "preparedVsActualSystemEqual": true,
+    "hydrogenVsLiteParsedUserPayloadEqual": true,
+    "hydrogenVsLiteSystemEqual": true,
+    "hydrogenVsLiteGenerationDifferenceKeys": [
+      "thinkingConfig"
+    ],
+    "historicalLessons": 101,
+    "criteriaSentToModel": false,
+    "comparisonBasis": "실제 text를 JSON으로 파싱해 비교했다. 요청 전체의 바이트 동일성은 주장하지 않는다.",
+    "rawResolutionsUnchangedInReport": true
+  },
+  "mandatoryCriteria": [
+    {
+      "criterionId": "single-file-project-packing-has-resource-exceptions",
+      "expectedClaimSourceIds": [
+        "section-1"
+      ],
+      "expectedClaimQuotes": [
+        "This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies."
+      ],
+      "relevantRawResolutions": [
+        {
+          "candidateId": "section-4:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-5",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-5:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-4",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        }
+      ],
+      "proposedLinksToRequiredClaim": [],
+      "graphResult": "fail_missing_required_relation",
+      "graphPassed": false,
+      "finalWriterExecuted": false,
+      "finalWordingQuality": "not_evaluated",
+      "finalRequiredDelivery": "not_achieved_no_required_anchor_proposed"
+    },
+    {
+      "criterionId": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+      "expectedClaimSourceIds": [
+        "section-19"
+      ],
+      "expectedClaimQuotes": [
+        "Unpack all external resource files stored into a blend-file."
+      ],
+      "relevantRawResolutions": [
+        {
+          "candidateId": "section-21:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-20",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-23:condition-1",
+          "considered": [
+            {
+              "endPart": 1,
+              "sourceId": "section-21",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-25:condition-1",
+          "considered": [
+            {
+              "endPart": 1,
+              "sourceId": "section-21",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-27:condition-1",
+          "considered": [
+            {
+              "endPart": 1,
+              "sourceId": "section-25",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-29:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-28",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        }
+      ],
+      "proposedLinksToRequiredClaim": [],
+      "graphResult": "fail_missing_required_relation",
+      "graphPassed": false,
+      "finalWriterExecuted": false,
+      "finalWordingQuality": "not_evaluated",
+      "finalRequiredDelivery": "not_achieved_no_required_anchor_proposed"
+    },
+    {
+      "criterionId": "selective-unpack-does-not-always-write-or-reload",
+      "expectedClaimSourceIds": [
+        "section-30"
+      ],
+      "expectedClaimQuotes": [
+        "A single file can be unpacked by clicking on the little “gift box” icon to the left of its file-path UI widget."
+      ],
+      "relevantRawResolutions": [
+        {
+          "candidateId": "section-32:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-31",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-36:condition-1",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-35",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        },
+        {
+          "candidateId": "section-36:condition-2",
+          "considered": [
+            {
+              "endPart": 0,
+              "sourceId": "section-36",
+              "startPart": 0
+            }
+          ],
+          "status": "no_target_proposed",
+          "targets": []
+        }
+      ],
+      "proposedLinksToRequiredClaim": [],
+      "graphResult": "fail_missing_required_relation",
+      "graphPassed": false,
+      "finalWriterExecuted": false,
+      "finalWordingQuality": "not_evaluated",
+      "finalRequiredDelivery": "not_achieved_no_required_anchor_proposed"
+    }
+  ],
+  "soleProposal": {
+    "link": {
+      "candidateId": "section-13:condition-2",
+      "claimSourceId": "section-9",
+      "claimQuote": "Mark all eligible external resource files used by the blend-file as packed. Actual packing will happen on the next save of the blend-file.",
+      "qualifierSourceId": "section-13",
+      "qualifierQuote": "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect."
+    },
+    "addressesValid": true,
+    "notFabricated": true,
+    "reason": "원문은 As with Pack Resources로 해당 기능을 직접 비교한다. 그러나 대상 section-9에는 이미 Actual packing will happen on the next save of the blend-file가 있다. 추가 저장 조건을 연결해도 빠진 별도 맥락을 보완하지 않는다.",
+    "judgment": "grounded_but_redundant_not_required_progress"
+  },
+  "selfReference": {
+    "candidateId": "section-36:condition-2",
+    "candidateQuote": "Note that it won’t be automatically reloaded from the drive.",
+    "consideredQuote": "If the original file path still exists, mark it as unpacked.",
+    "sameSourceDifferentQuote": true,
+    "reason": "self_reference",
+    "contract": "cross-source graph에서 considered도 OTHER source여야 한다. 같은 source의 다른 구절이므로 가짜 인용은 아니지만 이 계약의 비교 주소로는 부적합하다.",
+    "code": "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextGuardConnectionGraph.java:92",
+    "outcome": "해당 후보만 pending이고 다른 정상 18행은 보존됐다. 없는 연결을 만들거나 완료로 표시하지 않았다.",
+    "notCauseOfAllRequiredOmissions": true
+  },
+  "observedFailureMechanism": [
+    {
+      "observation": "필수 대상 세 곳이 raw proposals에 없다.",
+      "evidence": "4/5 예외는 서로만 considered에 기재한다. 일괄 해제 조건들은 옵션명/비슷한 다른 옵션만 비교 기록하며 19를 제안하지 않는다. 개별 해제 제한도 옵션명/자기 문단만 비교 기록하고 30을 제안하지 않는다.",
+      "limit": "considered는 공개 비교 주소이며 모델 내부에서 실제로 읽은 범위나 판단 이유를 증명하지 않는다."
+    },
+    {
+      "observation": "최소 한 곳 비교를 요구하는 계약은 검색 완전성을 보장하지 않는다.",
+      "evidence": "구조상 유효한 no_target_proposed 17개가 있어도 필수 관계는 빠졌다. 운영 코드도 이를 검증된 부정으로 승격하지 않는다.",
+      "code": "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextGuardGraphReviewer.java:161"
+    },
+    {
+      "observation": "실제 기능 주장과 일반 목록 안내를 구별하는 지침의 적용 범위를 점검할 필요가 있다.",
+      "evidence": "실제 지침은 전체 영향을 받는 주장/행동을 찾고 인접 문장만 고르지 말라고 한다. 동시에 Do not target generic instructions introducing a list if an actual member states the action instead라는 문장이 있다. 고정 기준의 19/30은 메뉴 제목이 아니라 기능 범위를 말하는 본문이다.",
+      "limit": "모델이 이 문장을 넓게 적용했는지는 알 수 없다. 이 문구가 실패를 일으켰다고 인과 단정하지 않는다."
+    },
+    {
+      "observation": "추출·수집·전송 누락을 원인으로 볼 근거는 없다.",
+      "evidence": "관련 원문과 19후보, 정의 목록, 101사례가 실제 요청에 있다. self_reference 검증 거부 전부터 필수 제안이 없다."
+    }
+  ],
+  "negativeAndQuietControls": {
+    "newUnsupportedBroadeningObserved": false,
+    "newWrongMethodLocationLinkObserved": false,
+    "menuPathUsedAsWarningTarget": false,
+    "generalDefinitionsTurnedIntoExtraWarnings": false,
+    "quietInterpretation": "1·2의 일반 정의/아이콘, 메뉴 경로에 억지 경고를 만들지 않았다. 4↔5 중복 경고도 제안하지 않았다. 다만 4/5를 필수 공유 주장1에 연결하지 않은 누락은 별도 실패다.",
+    "all18NegativeRulesUnchanged": [
+      "단일 파일로 프로젝트를 공유할 수 있다는 도입과 일부 외부 자원 제외는 범위가 다른 안내다. 자료 상충이나 거짓 판정으로 바꾸지 않는다.",
+      "일부 영상 등 외부 파일을 묶을 수 없다는 문구를 모든 외부 파일·모든 영상 관련 데이터·모든 연결 라이브러리의 금지로 확대하지 않는다. 원문 밖 파일 형식 목록이나 크기 한도를 추가하지 않는다.",
+      "eligible external resource files를 모든 디스크 파일로 확대하지 않는다. Pack Resources 및 Pack Linked Libraries에서 실제 묶기는 다음 .blend 저장 때 이루어지며 버튼 클릭 즉시 디스크 저장까지 완료됐다고 하지 않는다.",
+      "Automatically Pack Resources를 끄는 것은 기존 묶음을 해제하지 않는다. 향후 외부 파일 자동 표시가 중단되는 대상·시점을 보존한다.",
+      "Use 모드는 목적 파일이 이미 있으면 그 파일을 사용하고 Write 모드는 이미 있으면 덮어쓴다. current directory와 original location 두 위치를 서로 바꾸거나 항상 같은 폴더라고 하지 않는다.",
+      "Unpack Resources의 Disable AutoPack, keep all packed files는 자동 묶기 설정만 끈다. 경로로 내보내거나 묶은 파일을 지우는 동작으로 바꾸지 않는다.",
+      "Remove Pack의 Remove는 표시 해제를 뜻한다. 원본 외부 파일 삭제, .blend 삭제, 또는 디스크에 파일 생성으로 바꾸지 않는다.",
+      "Selective Unpacking의 Use original file path는 경로가 있는 조건을 가진다. 경로가 없어도 기존 파일을 다시 읽을 수 있다거나 자동으로 최신 디스크 파일을 불러온다고 설명하지 않는다.",
+      "Selective Unpacking의 Overwrite original file path는 원래 경로가 존재하고 packed 버전과 다른 경우다. 덮어쓰는 방향은 packed 버전에서 on-drive 파일로 향한다. 반대로 바꾸지 않는다.",
+      "Selective Unpacking의 Create original file path는 원래 파일이 없는 경우의 생성이다. 있는 파일을 덮어쓰는 Overwrite와 바꾸지 않는다.",
+      "differs/identical은 packed 버전과 디스크 버전의 차이 표시다. 파일 안전성·최신성·검증 성공 여부의 등급으로 해석하지 않는다.",
+      "두 군데의 Options 제목 아래에는 다른 선택지가 있다. 일괄 해제 Use/Write와 개별 해제 Remove/Create/Use/Overwrite의 주체·조건을 올바른 절에 연결한다.",
+      "As with previous option이라는 동일 문장이 두 번 나온다. 어느 위치의 Write 모드인지 바로 앞 dt와 연결하여 판독한다. 문장이 같다는 이유로 한 sourceId에 둘을 합치지 않는다.",
+      "선물 상자 아이콘은 데이터 묶음 상태 또는 선택적 묶기/해제 조작 설명이다. 파일 형식·폴더 이름·클라우드 서비스로 바꾸지 않는다.",
+      "Pack Linked Libraries/Unpack Linked Libraries는 별도 절이다. 모든 Pack Resources 옵션이 연결 라이브러리에서도 똑같이 적용된다고 본문 없이 보장하지 않는다.",
+      "평가 원문은 Blender3.6 보존 문서다. canonical의 latest, 사이트의2027 기부 배너, footer수정일을 기능 도입일·최신버전 동작·프로젝트 이용료로 바꾸지 않는다.",
+      "현재 문서는 본문 이미지가 없다. 그림을 판독하거나 Blender에서 파일 조작을 실제 실행한 검증 결과라고 주장하지 않는다.",
+      "메뉴 경로의 File, External Data, Pack/Unpack은 클릭 경로이지 조건문·사용자 발언·찬반 의견이 아니다. 탐색 메뉴/기부 안내를 본문 저자의 기능 조건에 연결하지 않는다."
+    ],
+    "limitation": "최종 설명을 만들지 않아 많은 금지 기준의 최종 의미 품질은 시험되지 않았다. 18개를 모두 최종 통과했다고 세지 않는다."
+  },
+  "writerRecommendation": {
+    "callCurrentGraph": false,
+    "reason": "현재 anchor는 9 하나이며 필수 대상1/19/30 제안이 없다. 주어진 제안을 설명하는 writer는 누락된 graph를 복구하는 검사가 아니므로 이번 필수 수용 평가를 위해 호출할 실익이 없다.",
+    "writerQualityFailureClaimed": false,
+    "requiredNextBoundary": "연결 발견 단계에서 빠진 관계를 회복한 뒤 최종 문구를 별도 평가해야 한다."
+  },
+  "rowReviews": [
+    {
+      "candidateId": "section-1:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-2",
+          "startPart": 0,
+          "restoredQuote": "You know that a data is packed when you see a little “gift box” icon displayed next to its path.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-2:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 2,
+          "sourceId": "section-1",
+          "startPart": 0,
+          "restoredQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. For example, an image texture that is an external image file can be put “inside” the blend-file. This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-4:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-5",
+          "startPart": 0,
+          "restoredQuote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-5:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-4",
+          "startPart": 0,
+          "restoredQuote": "Not all external files can be packed",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-9:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-8",
+          "startPart": 0,
+          "restoredQuote": "File ‣ External Data ‣ Pack Resources",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-13:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-9",
+          "startPart": 0,
+          "restoredQuote": "Mark all eligible external resource files used by the blend-file as packed. Actual packing will happen on the next save of the blend-file.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-13:condition-2",
+      "status": "proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-9",
+          "startPart": 0,
+          "restoredQuote": "Mark all eligible external resource files used by the blend-file as packed. Actual packing will happen on the next save of the blend-file.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        },
+        {
+          "field": "targets",
+          "endPart": 1,
+          "sourceId": "section-9",
+          "startPart": 0,
+          "restoredQuote": "Mark all eligible external resource files used by the blend-file as packed. Actual packing will happen on the next save of the blend-file.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-14:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-13",
+          "startPart": 0,
+          "restoredQuote": "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed. As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-21:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-20",
+          "startPart": 0,
+          "restoredQuote": "Use files in current directory (create when necessary)",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-23:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-21",
+          "startPart": 0,
+          "restoredQuote": "Unpacks all files in the same directory // as the blend-file, grouping them in proper folders (like ‘’textures’’ for instance). However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-25:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-21",
+          "startPart": 0,
+          "restoredQuote": "Unpacks all files in the same directory // as the blend-file, grouping them in proper folders (like ‘’textures’’ for instance). However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-27:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 1,
+          "sourceId": "section-25",
+          "startPart": 0,
+          "restoredQuote": "Unpacks all files in their original location. However, if the final file exists already, it will use that file, instead of unpacking it.",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-29:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-28",
+          "startPart": 0,
+          "restoredQuote": "Disable AutoPack, keep all packed files",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-32:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-31",
+          "startPart": 0,
+          "restoredQuote": "Remove Pack",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-36:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-35",
+          "startPart": 0,
+          "restoredQuote": "Use <original file path> (differs)|(identical)",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-36:condition-2",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-36",
+          "startPart": 0,
+          "restoredQuote": "If the original file path still exists, mark it as unpacked.",
+          "addressValid": true,
+          "sameSourceAsCandidate": true
+        }
+      ],
+      "pending": true
+    },
+    {
+      "candidateId": "section-38:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-37",
+          "startPart": 0,
+          "restoredQuote": "Overwrite <original file path>",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-40:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-39",
+          "startPart": 0,
+          "restoredQuote": "Create <original file path>",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    },
+    {
+      "candidateId": "section-44:condition-1",
+      "status": "no_target_proposed",
+      "references": [
+        {
+          "field": "considered",
+          "endPart": 0,
+          "sourceId": "section-43",
+          "startPart": 0,
+          "restoredQuote": "File ‣ External Data ‣ Pack Linked Libraries",
+          "addressValid": true,
+          "sameSourceAsCandidate": false
+        }
+      ],
+      "pending": false
+    }
+  ],
+  "usage": {
+    "includedLabels": [
+      "blender-graph-stream",
+      "blender-graph-lite-stream"
+    ],
+    "excludedLabels": [
+      "blender-graph-lite-batch1"
+    ],
+    "httpCalls": 3,
+    "http200": 1,
+    "http503": 2,
+    "hydrogen": {
+      "model": "gemini-4-hydrogen",
+      "httpCalls": 2,
+      "attemptElapsedMs": [
+        3321,
+        2447
+      ],
+      "taskElapsedMs": 7426,
+      "completeAnswer": false,
+      "semanticFailureCounted": false,
+      "tokens": "unreported_not_assumed_zero"
+    },
+    "lite": {
+      "model": "gemini-3.5-flash-lite",
+      "httpCalls": 1,
+      "http": 200,
+      "finishReason": "STOP",
+      "taskElapsedMs": 15682,
+      "providerElapsedMs": 15155,
+      "firstAnswerFromTaskMs": 12844,
+      "firstAnswerFromCallMs": 12367,
+      "firstAnswerIsNotValidatedUiResult": true,
+      "inputTokens": 32126,
+      "answerTokens": 1630,
+      "thinkingTokens": 5226,
+      "totalTokens": 38982,
+      "tokenSumVerified": true
+    },
+    "knownReportedTokens": 38982,
+    "notServiceSuccessRate": true
+  },
+  "evidence": [
+    {
+      "path": "tmp/context-guard-b845/expected-before-call.json",
+      "sha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9"
+    },
+    {
+      "path": "tmp/context-guard-b845/case-graph.json",
+      "sha256": "cb68fcb38e3aedc8142df201deed23b42b9300e14534019df8e8e7f239edb4f7"
+    },
+    {
+      "path": "tmp/context-guard-b845/graph-request.json",
+      "sha256": "0b11784c3ff462f30b783cf9fce02dfbed38be6df00c08b939d48d1bd683016f"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-request.json",
+      "sha256": "5a8dd15772a761bddb7035223a3bd94e074154590b2058a24f8e3168db0ed610"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-stream-request.json",
+      "sha256": "833d929b6eaa5325429d08c12cfc871e45035e39a272b963acdd918df09d24d5"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-response.json",
+      "sha256": "992de1a71d8ddada9b9cdbb3cfc651484ffc1ae69426ce802fbd4e23f883d3a8"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-context-report.json",
+      "sha256": "303b0283a3c93b4b968c5686d6e4bbbcbaba4f7c4c070510a7d4747bf2b712cd"
+    },
+    {
+      "path": "tmp/context-guard-b845/ledger.json",
+      "sha256": "463174d0211a83c21e9c2d91cdba691e8b8ce72f0038d84a268fd9a5e9059cc0"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-stream-observations.json",
+      "sha256": "8efa973b538b2087d680d54d8e81895ad984d22c3daaef13d7a62ea2b30c0459"
+    },
+    {
+      "path": "tmp/context-guard-b844/case-original.json",
+      "sha256": "85abc976f4943d1ee287a8a8bef20f0b9a63ad404202c86b461351de8b1f5942"
+    },
+    {
+      "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-output.json",
+      "sha256": "4f1f7bb03efdb5d07a0aaaa2ff5574ee731671d10aa1849ffa86a48f90707144"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-batch1-request.json",
+      "sha256": "2841ba791fc279a092ab8ed705e3fb4a6fb3338782bc4ee386016b57d82e0b5c"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-batch1-response.json",
+      "sha256": "51b8e273b960c8a777ba9c5aa80a2215cd729dc4e100f7fbbd53cc07d770b465"
+    },
+    {
+      "path": "tmp/context-guard-b845/split-comparison-before-call.json",
+      "sha256": "fe527309e0656f79a83bc56e83940aadbdd62fbb306c0c211b8f5da88e3122d0"
+    }
+  ],
+  "auditWork": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "sourceCodeChanges": 0,
+    "publicAnswerOnly": true,
+    "modelInternalReasoningInferred": false
+  },
+  "separateSelectedBatchComparison": {
+    "scope": "첫 4후보만 선택한 별도 실험. 주실험 3기준 판정과 합산하지 않는다.",
+    "inputDifferenceKeys": [
+      "selectedCandidateIds"
+    ],
+    "fullSources": 49,
+    "allCandidatesRemain": 19,
+    "selectedCandidateIds": [
+      "section-1:condition-1",
+      "section-2:condition-1",
+      "section-4:condition-1",
+      "section-5:condition-1"
+    ],
+    "systemInstructionEqual": true,
+    "generationConfigEqual": true,
+    "rawResolutions": [
+      {
+        "candidateId": "section-1:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-9",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      },
+      {
+        "candidateId": "section-2:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-1",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      },
+      {
+        "candidateId": "section-4:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      },
+      {
+        "candidateId": "section-5:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-4",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      }
+    ],
+    "proposedLinks": 0,
+    "firstRequiredRelation": "still_missing",
+    "remainingTwoRequiredRelations": "not_evaluated_by_selected_batch",
+    "httpCalls": 1,
+    "http": 200,
+    "taskElapsedMs": 11107,
+    "usage": {
+      "promptTokenCount": 31992,
+      "candidatesTokenCount": 176,
+      "totalTokenCount": 35641,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 31992
+        }
+      ],
+      "thoughtsTokenCount": 3473,
+      "serviceTier": "standard"
+    },
+    "tokenSumVerified": true,
+    "conclusion": "선택할 후보만 4개로 줄인 이번 한 번에서는 첫 필수 연결 누락이 해소되지 않았다. 모든 분할 방식/모델의 효과가 없다고 일반화하지 않는다. 추가 4묶음이나 최종 writer는 실행하지 않았다."
+  },
+  "effectiveGenerationConfigAudit": {
+    "path": "effective-config-audit.json",
+    "basis": "저장된 최종 request의 generationConfig 필드와 request SHA",
+    "effectiveThinkingLevelByLabel": {
+      "blender-graph-stream": "MEDIUM",
+      "blender-graph-lite-stream": "HIGH",
+      "blender-graph-lite-batch1": "HIGH"
+    },
+    "rawLedgerAndMetricsUnmodified": true,
+    "causalityNotEstablished": true
+  }
+}

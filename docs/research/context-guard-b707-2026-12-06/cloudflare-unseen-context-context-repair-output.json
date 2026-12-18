@@ -1,0 +1,172 @@
+{
+  "inspections" : [ {
+    "sourceId" : "section-6",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-7", "section-8" ],
+    "reason" : "캐시되는 조건의 일반적 선언으로, 구체적인 캐시 허용 조건 항목들과 연결됩니다."
+  }, {
+    "sourceId" : "section-7",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-6" ],
+    "reason" : "Cache-Control 퍼블릭 및 max-age 조건에 따른 캐시 허용을 규정하여 section-6을 구체화합니다."
+  }, {
+    "sourceId" : "section-8",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-6" ],
+    "reason" : "Expires 헤더 설정에 따른 캐시 허용을 규정하여 section-6을 구체화합니다."
+  }, {
+    "sourceId" : "section-13",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12" ],
+    "reason" : "캐시 락의 구체적인 동작 방식을 설명하여 section-12의 도입부를 구체화합니다."
+  }, {
+    "sourceId" : "section-12",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-13", "section-14" ],
+    "reason" : "동시 요청 발생 시 캐시 락 사용에 대한 도입부로, 구체적인 동작 방식 및 목적 설명과 연결됩니다."
+  }, {
+    "sourceId" : "section-14",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-12" ],
+    "reason" : "캐시 락의 목적을 설명하여 section-12의 도입부를 구체화합니다."
+  }, {
+    "sourceId" : "section-73",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82" ],
+    "reason" : "상태 코드별 기본 Edge Cache TTL 규칙의 도입부로, 구체적인 상태 코드별 TTL 값 및 기타 상태 코드 처리 규정과 연결됩니다."
+  }, {
+    "sourceId" : "section-76",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "200, 206, 301 상태 코드에 대한 TTL 규칙을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-77",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "120m TTL 값을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-78",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "302, 303 상태 코드에 대한 TTL 규칙을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-79",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "20m TTL 값을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-80",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "404, 410 상태 코드에 대한 TTL 규칙을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-81",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "3m TTL 값을 제공하여 section-73을 구체화합니다."
+  }, {
+    "sourceId" : "section-82",
+    "status" : "reviewed",
+    "finding" : "needs_link",
+    "relatedSourceIds" : [ "section-73" ],
+    "reason" : "기타 상태 코드의 캐시 여부를 규정하여 section-73을 구체화합니다."
+  } ],
+  "decisions" : [ {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "캐시되는 조건",
+      "anchor" : {
+        "sourceId" : "section-6",
+        "quote" : "Cloudflare does cache the resource when:"
+      },
+      "related" : [ {
+        "sourceId" : "section-7",
+        "quote" : "The Cache-Control header is set to public and max-age is greater than 0."
+      }, {
+        "sourceId" : "section-8",
+        "quote" : "The Expires header is set to a future date."
+      } ],
+      "explanation" : "Cloudflare가 리소스를 캐시하는 구체적인 조건들을 규정합니다. Cache-Control 헤더가 public으로 설정되고 max-age가 0보다 큰 경우, 또는 Expires 헤더가 미래 날짜로 설정된 경우에 캐시가 이루어집니다.",
+      "boundary" : "이 조건은 Cloudflare가 리소스를 캐시하는 특정 허용 상황에만 해당하며, 캐시되지 않는 예외 조건이나 커스텀 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Cloudflare",
+    "time" : "기본",
+    "scope" : "Cache-Control 헤더 설정 및 Expires 헤더 설정 조건",
+    "relation" : "앵커는 리소스가 캐시되는 일반적 상황을 선언하며, 관련 문서는 Cache-Control 헤더 설정 및 Expires 헤더 설정이라는 구체적인 캐시 허용 조건을 제공합니다."
+  }, {
+    "card" : {
+      "kind" : "condition",
+      "heading" : "캐시 락 동작 및 목적",
+      "anchor" : {
+        "sourceId" : "section-12",
+        "quote" : "When multiple requests arrive simultaneously at a single Cloudflare data center for the same asset that is not in cache (a cache miss), Cloudflare uses a cache lock"
+      },
+      "related" : [ {
+        "sourceId" : "section-13",
+        "quote" : "to avoid sending duplicate requests to your origin. Only the first request is forwarded to the origin to fetch the asset. The remaining requests wait for the first request to complete, after which the response is streamed ↗︎ to all waiting requests."
+      }, {
+        "sourceId" : "section-14",
+        "quote" : "The cache lock ensures that Cloudflare only sends one request at a time to the origin for a given asset from a single location in Cloudflare's network, preventing the origin from receiving excessive traffic."
+      } ],
+      "explanation" : "동시 요청 발생 시 캐시 락을 사용하여 오리진으로의 중복 요청을 방지하는 동작 방식과 목적을 설명합니다. 첫 번째 요청만 오리진으로 전달되고 나머지 요청은 대기한 후 응답을 스트리밍받습니다.",
+      "boundary" : "이 설명은 캐시 미스 발생 시 동시 요청을 처리하는 캐시 락 메커니즘에 한하며, 일반적인 캐시 저장 조건이나 다른 요청 처리 방식에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Cloudflare",
+    "time" : "동시 요청 발생 시 (캐시 미스)",
+    "scope" : "동일한 자산에 대한 다중 동시 요청",
+    "relation" : "앵커는 캐시 미스 시 캐시 락 사용 도입부를 선언하며, 관련 문서는 첫 번째 요청만 전달하고 나머지는 대기하는 구체적인 동작 방식과 오리진 트래픽 과부하 방지 목적을 제공합니다."
+  }, {
+    "card" : {
+      "kind" : "scope",
+      "heading" : "상태 코드별 기본 Edge Cache TTL",
+      "anchor" : {
+        "sourceId" : "section-73",
+        "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+      },
+      "related" : [ {
+        "sourceId" : "section-76",
+        "quote" : "200, 206, 301"
+      }, {
+        "sourceId" : "section-77",
+        "quote" : "120m"
+      }, {
+        "sourceId" : "section-78",
+        "quote" : "302, 303"
+      }, {
+        "sourceId" : "section-79",
+        "quote" : "20m"
+      }, {
+        "sourceId" : "section-80",
+        "quote" : "404, 410"
+      }, {
+        "sourceId" : "section-81",
+        "quote" : "3m"
+      }, {
+        "sourceId" : "section-82",
+        "quote" : "All other status codes are not cached by default."
+      } ],
+      "explanation" : "캐시 제어 헤더가 없는 경우 HTTP 상태 코드에 따라 적용되는 기본 Edge Cache TTL 규칙을 규정합니다. 200, 206, 301은 120분, 302, 303은 20분, 404, 410은 3분이며, 그 외의 상태 코드는 기본적으로 캐시되지 않습니다.",
+      "boundary" : "이 설명은 캐시 제어 헤더가 없는 상태 코드별 기본 Edge Cache TTL에만 해당하며, 명시적인 Cache-Control 또는 Expires 헤더가 있는 응답이나 캐시 규칙에는 적용되지 않습니다."
+    },
+    "verdict" : "supported",
+    "target" : "Cloudflare",
+    "time" : "기본",
+    "scope" : "HTTP 상태 코드별 (200, 206, 301, 302, 303, 404, 410 및 기타 상태 코드)",
+    "relation" : "앵커는 캐시 헤더 부재 시 상태 코드별 기본 Edge Cache TTL 적용을 선언하며, 관련 문서는 각 상태 코드별 구체적인 TTL 시간과 기타 상태 코드의 캐시 제외 규칙을 제공합니다."
+  } ]
+}

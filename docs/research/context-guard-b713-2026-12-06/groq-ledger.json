@@ -1,0 +1,41 @@
+[ {
+  "label" : "steam-qwen-repair",
+  "provider" : "groq",
+  "model" : "qwen/qwen3.8-27b",
+  "contract" : "context-repair-replay",
+  "reasoningEffort" : "high",
+  "semanticQuality" : "not_scored",
+  "caseSha256" : "273edf3f9f1428f687c7a74f332a01bfa3e6ab65324dc310ac9ec0edee920699",
+  "capturedRequestSha256" : "2dbf17c3b6f652f55445c85f4055f54a5ac928626a50911444b567fe437a5937",
+  "requestSha256" : "36adfd3352a2edaff2bd6160a787bbceafb04d6d4ec7655a358b4fad8a41fb3d",
+  "startedAt" : 1796533230831,
+  "status" : "failed",
+  "reasoningFormat" : "hidden",
+  "attempts" : [ {
+    "number" : 1,
+    "provider" : "groq",
+    "model" : "qwen/qwen3.8-27b",
+    "http" : 200,
+    "rateHeaders" : {
+      "x-ratelimit-limit-requests" : "1000",
+      "x-ratelimit-limit-tokens" : "8000",
+      "x-ratelimit-remaining-requests" : "999",
+      "x-ratelimit-remaining-tokens" : "1383",
+      "x-ratelimit-reset-requests" : "1m26.4s",
+      "x-ratelimit-reset-tokens" : "49.627s"
+    },
+    "providerUsage" : {
+      "completion_tokens" : 8296,
+      "total_tokens" : 14415,
+      "prompt_tokens" : 6119,
+      "reasoning_tokens" : 1024
+    },
+    "classification" : "HTTP_200",
+    "elapsedMs" : 17952
+  } ],
+  "resolvedModel" : "qwen/qwen3.8-27b",
+  "errorType" : "ApiFailure",
+  "httpCalls" : 1,
+  "finishedAt" : 1796533248796,
+  "elapsedMs" : 17965
+} ]

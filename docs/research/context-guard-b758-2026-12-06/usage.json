@@ -1,0 +1,10 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "status": "review_completed_not_quality_pass",
+  "usage": {
+    "outputIncludingThoughts": 11641,
+    "promptTokenCount": 6428
+  },
+  "httpCalls": 1,
+  "elapsedMs": 23888
+}

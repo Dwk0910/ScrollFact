@@ -1,0 +1,190 @@
+{
+  "status" : "graph_proposed_not_quality_proof",
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "For homes without ductwork, see www.energystar.gov/minisplit.",
+    "kind" : "condition",
+    "reason" : "Provides an alternative resource for homes lacking conventional ductwork."
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement.",
+    "kind" : "condition",
+    "reason" : "Limits drop-in replacement applicability to zones and specific replacement scenarios."
+  }, {
+    "id" : "section-14:condition-1",
+    "sourceId" : "section-14",
+    "quote" : "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house.",
+    "kind" : "condition",
+    "reason" : "Allows partial house heating and cooling under specific ductwork absence or difficulty conditions."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "Your contractor should verify the proper size system for your home using a tool called \"Manual J\" – a calculation of the amount of heating and cooling your home requires to keep you warm in the winter and cool in the summer.",
+    "kind" : "condition",
+    "reason" : "Mandates the use of the Manual J calculation tool by the contractor to determine size."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "If you have a relatively new furnace with an older central AC, or if you are planning to add a new central AC to the furnace, consider an ENERGY STAR certified heat pump.",
+    "kind" : "condition",
+    "reason" : "Sets the prerequisite equipment states for creating a dual-fuel system."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home.",
+    "kind" : "condition",
+    "reason" : "Requires consulting a contractor for unit selection when winter temperatures drop below freezing."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "testing ASHPs down to 5°F.",
+    "kind" : "limit",
+    "reason" : "Specifies the exact lower temperature limit used for ENERGY STAR certification testing."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Air-source heat pumps originally qualified for the ENERGY STAR label in April, 1995.",
+    "kind" : "attribution",
+    "reason" : "Provides historical version or eligibility origin timing."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Current Requirements effective date: January 1, 2023",
+    "kind" : "condition",
+    "reason" : "Defines the precise time restriction for the current specification version."
+  }, {
+    "id" : "section-30:condition-1",
+    "sourceId" : "section-30",
+    "quote" : "Heat pump filters should be cleaned when visibly dirty or when indicated by the filter light.",
+    "kind" : "condition",
+    "reason" : "Specifies the precise visual or mechanical trigger conditions required for performing filter maintenance."
+  }, {
+    "id" : "section-36:condition-1",
+    "sourceId" : "section-36",
+    "quote" : "PDF, 543 KB",
+    "kind" : "limit",
+    "reason" : "Provides the exact file size limitation of the downloaded document."
+  } ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-14",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-13:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-16",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-14:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-17",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-13",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "considered" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-18",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 3,
+      "sourceId" : "section-17",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-23",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-22",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-30:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-29",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-36:condition-1",
+    "considered" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-34",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  } ],
+  "selectedCandidateIds" : [ "section-2:condition-1", "section-13:condition-1", "section-14:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-18:condition-1", "section-22:condition-1", "section-23:condition-1", "section-30:condition-1", "section-36:condition-1" ],
+  "receivedCandidateIds" : [ "section-2:condition-1", "section-13:condition-1", "section-14:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-18:condition-1", "section-22:condition-1", "section-23:condition-1", "section-30:condition-1", "section-36:condition-1" ],
+  "unreviewedCandidateIds" : [ ],
+  "noTargetProposedCandidateIds" : [ "section-13:condition-1", "section-14:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-22:condition-1", "section-23:condition-1", "section-30:condition-1", "section-36:condition-1" ],
+  "unverifiedCandidateIds" : [ "section-2:condition-1", "section-13:condition-1", "section-14:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-18:condition-1", "section-22:condition-1", "section-23:condition-1", "section-30:condition-1", "section-36:condition-1" ],
+  "collectionUnreviewedSourceIds" : [ ],
+  "proposedLinks" : [ {
+    "candidateId" : "section-2:condition-1",
+    "claimSourceId" : "section-14",
+    "claimQuote" : "If your home doesn’t have existing ductwork or you are planning an addition or renovation where running ductwork will be difficult, you can still install a heat pump to heat and cool a portion of your house. Mini Split Heat Pumps, also called Ductless Heat Pumps, do not need ductwork in order to be installed—instead they are mounted directly onto an interior wall or ceiling with an accompanying outdoor unit. To learn more about Mini Split Heat Pumps, visit www.energystar.gov/minisplit.",
+    "qualifierSourceId" : "section-2",
+    "qualifierQuote" : "For homes without ductwork, see www.energystar.gov/minisplit."
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "claimSourceId" : "section-17",
+    "claimQuote" : "Many new ENERGY STAR certified ASHPs excel at providing space heating even in the coldest of climates, as they use advanced compressors and refrigerants that allow for improved low temperature performance. If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home. When you ask your contractor for an ENERGY STAR certified cold climate ASHP, you can be confident that your new AHSP system will deliver the heating performance and efficiency benefits you expect on even the coldest winter days. A good contractor will work with you to determine the size and potential integration with a back-up heating system that will work best for your home.",
+    "qualifierSourceId" : "section-18",
+    "qualifierQuote" : "testing ASHPs down to 5°F."
+  } ],
+  "rejectedReferences" : [ ]
+}

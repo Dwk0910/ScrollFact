@@ -1,0 +1,102 @@
+{
+  "runs": [
+    {
+      "label": "sync-negative-receipts",
+      "status": "context_structurally_validated",
+      "code": null,
+      "httpCalls": 1,
+      "elapsedMs": 19288,
+      "usage": {
+        "promptTokenCount": 26944,
+        "candidatesTokenCount": 4432,
+        "totalTokenCount": 35007,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 26944
+          }
+        ],
+        "thoughtsTokenCount": 3631,
+        "serviceTier": "standard"
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 18682,
+          "inputTokens": 26944,
+          "outputTokens": 4432,
+          "thinkingTokens": 3631
+        }
+      ],
+      "verifiedPromptSha256": "519874b06637dfb806e92d61406467ccb1d9ce6d04cb6d8f9e90bdce55837636",
+      "requiredLessons": "complete"
+    },
+    {
+      "label": "sync-external-targets",
+      "status": "failed",
+      "code": "provider_schema_complexity",
+      "httpCalls": 1,
+      "elapsedMs": 1766,
+      "usage": null,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 400,
+          "classification": "provider_schema_complexity",
+          "elapsedMs": 1174,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "verifiedPromptSha256": "8485e1b7da1177fef03851b2870f93d41c66ea094b346ec3450addb7ab119173",
+      "requiredLessons": "complete"
+    },
+    {
+      "label": "sync-fixed-keys",
+      "status": "failed",
+      "code": "provider_schema_complexity",
+      "httpCalls": 1,
+      "elapsedMs": 2246,
+      "usage": null,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 400,
+          "classification": "provider_schema_complexity",
+          "elapsedMs": 1625,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        }
+      ],
+      "verifiedPromptSha256": "689314547ad028e19153091c344ba8e4d5b85a593d885261683a6058face2f1a",
+      "requiredLessons": "complete"
+    }
+  ],
+  "promptAudits": [
+    {
+      "label": "sync-negative-receipts",
+      "markerCount": 1,
+      "missing": [],
+      "systemSha256": "85fec85db1effe0d78ed3e918119ca957ea820559afdf64028a4a335d9230d7d"
+    },
+    {
+      "label": "sync-external-targets",
+      "markerCount": 1,
+      "missing": [],
+      "systemSha256": "85fec85db1effe0d78ed3e918119ca957ea820559afdf64028a4a335d9230d7d"
+    },
+    {
+      "label": "sync-fixed-keys",
+      "markerCount": 1,
+      "missing": [],
+      "systemSha256": "b9fb02ec7db8dd11dc5ca5f044aabb1aaef4d008b4b364467d0f0c4a2cad8671"
+    }
+  ]
+}

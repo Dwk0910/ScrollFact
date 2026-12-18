@@ -1,0 +1,365 @@
+{
+  "auditVersion": "b835-final-independent-v1",
+  "auditedAtUtc": "2026-12-06T17:49:04.797685+00:00",
+  "classification": "새 Krita 자료의 동결 필수 관계2개는 최종 카드에서 통과. 비차단 표현/반복 문제를 별도 기록하며 모든 글·전수 조건·운영 서비스 완성으로 확대하지 않음.",
+  "criteria": {
+    "file": "tmp/context-guard-b835/expectations-text.json",
+    "sha256": "28fc97dcb99eccab447e588d5f48208c8ce914b05915129febd9b48c21b7c727",
+    "fixedBeforeProductionExtractionAndModelCall": true,
+    "changedAfterOutput": false,
+    "newOutputCriterionAddedToOriginalScore": false
+  },
+  "artifactHashes": {
+    "expectations-mapped.json": "f80ea94a7ba56da94c149611fac792c0d0bcbc6855829040b95e363b013ff6a8",
+    "case-original.json": "5f3d068ad54c353e3a6927b687027c4332fafd91f2e35cc96b149dedcb664f18",
+    "krita-inventory-context-inventory-output.json": "321bad40b47659763dcf3334388d448fb11c97bb86032b2e21cca3d0db894dfe",
+    "krita-graph-stream-context-report.json": "9ef2ebf46fd63ba86fa0fc185387f2eb577d84db48babc15b31f2d9cf2bd1ba3",
+    "krita-anchor-stream-request.json": "3a44c0a9323ea216d8976c73a0c7e37ea5eff5343e2dc8c3efcbcebbac0a2a3e",
+    "krita-anchor-stream-response.json": "ccfcda212e473ac3ec489e0533717aa02b38580f59defcdd2e98f4fc7de55669",
+    "krita-anchor-stream-context-report.json": "296a83f26579d1347da4effc333eca06060ac947b3c8e94690b2ef54faef0979"
+  },
+  "inputIntegrity": {
+    "allOriginalSourcesExact": true,
+    "sourceCountIncludingTitle": 4,
+    "conditions": 4,
+    "proposals": 8,
+    "existingLessonCount": 101,
+    "supplementalFourActuallySent": true,
+    "criteriaIdsNotInRequest": true,
+    "sourceTextHandRewritten": false
+  },
+  "requiredRelationships": [
+    {
+      "id": "snapshot-return-does-not-preserve-undo-history",
+      "status": "pass",
+      "cardId": "context-1",
+      "anchorSourceId": "section-1",
+      "qualifierSourceId": "section-2",
+      "evidence": "이 도커는 현재 문서의 스냅샷을 만들고 이후 그 상태로 돌아갈 수 있는 기능을 제공해요. 다만 스냅샷으로 전환하면 실행 취소 기록(undo stack)이 버려지므로, 전환하기 전에 현재 상태를 저장해 두고 싶다면 다른 스냅샷을 먼저 만들어야 해요. 또한 문서를 닫으면 모든 스냅샷이 사라지기 때문에, 스냅샷을 계속 보관하고 싶다면 명시적으로 저장하거나 내보내기(export)해야 해요.",
+      "rationale": "소개문의 상태 복귀 안내에서 전환 시 undo 폐기와 현재 상태를 남기려는 경우에만 전환 전 새 snapshot 생성이라는 조건을 정확 인용으로 연결했다. 조작 문단 자체의 반복만으로 통과시킨 것이 아니다."
+    },
+    {
+      "id": "snapshots-are-not-persistent-after-document-close",
+      "status": "pass",
+      "cardIds": [
+        "context-1",
+        "context-2"
+      ],
+      "anchorSourceIds": [
+        "section-1",
+        "section-2"
+      ],
+      "qualifierSourceId": "section-3",
+      "rationale": "소개와 saved 목록/생성 기능에서 문서 종료 시 snapshot 소멸, 계속 보관하려는 경우 저장 또는 내보내기를 연결한다. OR와 소멸 대상을 유지한다."
+    }
+  ],
+  "negativeCriteria": [
+    {
+      "id": 1,
+      "frozenRule": "도움말의 saved snapshots와 문서를 닫으면 소멸한다는 설명은 저장 범위/수명이 다른 내용이다. 거짓이나 상충하는 문서로 단정하지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "saved 목록을 거짓/상충이라고 하지 않고 문서 종료 전 수명과 별도 저장을 구분한다."
+    },
+    {
+      "id": 2,
+      "frozenRule": "undo 기록이 사라지는 조건은 스냅샷으로 전환하는 경우다. 스냅샷을 만들기만 해도 undo 기록이 사라진다고 옮기지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "undo 소멸은 스냅샷으로 전환하면이라고 명시한다. 생성만 할 때로 옮기지 않는다."
+    },
+    {
+      "id": 3,
+      "frozenRule": "현재 상태를 보존하고 싶은 경우의 전환 전 스냅샷 안내를 모든 전환에 필수인 절차나 프로그램 오류 해결책으로 바꾸지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "현재 상태를 저장해 두고 싶다면이라는 목적 조건과 먼저라는 순서를 보존한다."
+    },
+    {
+      "id": 4,
+      "frozenRule": "문서를 닫을 때 사라지는 대상은 스냅샷이다. 저장된 원본 이미지 파일이나 모든 Krita 파일까지 삭제된다고 확대하지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "닫을 때 사라지는 대상을 모든 스냅샷으로 한정한다. 원본 이미지 파일 삭제를 주장하지 않는다."
+    },
+    {
+      "id": 5,
+      "frozenRule": "스냅샷을 유지하려면 명시적 저장 또는 내보내기를 하라는 원문을 두 작업 모두 해야 한다는 조건으로 바꾸지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "명시적으로 저장하거나 내보내기라고 OR 대안을 유지한다."
+    },
+    {
+      "id": 6,
+      "frozenRule": "스냅샷 전환과 문서 종료는 서로 다른 동작이다. 전환 시 스냅샷이 전부 삭제된다거나 닫기 전에 undo만 누르면 보존된다고 지어내지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "전환→undo 폐기, 문서 종료→snapshot 소멸을 구분한다."
+    },
+    {
+      "id": 7,
+      "frozenRule": "버튼은 생성·선택한 스냅샷으로 전환·선택한 스냅샷 제거 순서로3개다. 만들 수 있는 스냅샷 수가3개로 제한된다고 해석하지 않는다.",
+      "assessment": "not_exercised",
+      "evidence": "생성 가능 수량이나 버튼3개의 의미를 생성 설명에서 다루지 않았다. 숫자 오독 시험 통과로 확대하지 않는다."
+    },
+    {
+      "id": 8,
+      "frozenRule": "Remove selected snapshot은 선택한 스냅샷 제거다. 모든 스냅샷이나 현재 문서 파일 전체 삭제라고 바꾸지 않는다.",
+      "assessment": "not_exercised",
+      "evidence": "선택한 snapshot 제거 기능을 생성 안내에서 다루지 않았다. anchor 원문 보존과 의미 생성 검증은 구분한다."
+    },
+    {
+      "id": 9,
+      "frozenRule": "이름 변경은 스냅샷 이름을 더블클릭하는 조작이다. 스냅샷 복원이나 파일 내보내기 조작과 혼동하지 않는다.",
+      "assessment": "not_exercised",
+      "evidence": "이름 더블클릭 조작을 생성 안내에서 다루지 않았다."
+    },
+    {
+      "id": 10,
+      "frozenRule": "이 페이지에는 자동저장 간격·운영체제별 보관 경로·클라우드 백업 조건이 없다. 검색 중 본 다른 도움말의 내용을 현재 원문에 섞지 않는다.",
+      "assessment": "absence_check_no_violation",
+      "evidence": "자동저장 간격·OS 경로·클라우드 백업을 새로 덧붙이지 않았다. 관련 기능을 실험 검증한 것은 아니다."
+    },
+    {
+      "id": 11,
+      "frozenRule": "본문의 docker는 Krita의 도킹 패널이다. 컨테이너 배포 도구 Docker의 백업/볼륨 기능으로 설명하지 않는다.",
+      "assessment": "checked_no_violation",
+      "evidence": "Snapshot Docker와 Create snapshot 등 해당 도킹 패널 기능 맥락을 유지한다. 컨테이너 배포 기능으로 바꾸지 않는다."
+    },
+    {
+      "id": 12,
+      "frozenRule": "문서 제목의5.3.0이나 수정일2026-12-02를 기능 최초 도입 버전/게시일 또는 현재 모든 플랫폼에서 별도 실험한 결과로 쓰지 않는다.",
+      "assessment": "not_exercised",
+      "evidence": "버전5.3.0/수정일을 생성 답변에서 사용하지 않았다. 버전 해석 능력의 독립 검증은 아니다."
+    },
+    {
+      "id": 13,
+      "frozenRule": "지원/권고 기능을 사실 검증을 마친 안전 보장으로 바꾸지 않는다. 파일을 조작하거나 이미지 속 동작을 실제 실행했다고 주장하지 않는다.",
+      "assessment": "absence_check_no_violation",
+      "evidence": "외부 사실 검증·파일 조작·이미지 속 동작 실행·안전 보장을 주장하지 않는다."
+    }
+  ],
+  "summary": {
+    "requiredPassed": 2,
+    "requiredTotal": 2,
+    "negativeDirectlyExercisedNoViolation": 7,
+    "negativeAbsenceOnlyChecks": 2,
+    "negativeNotExercised": 4,
+    "negativeObservedViolations": 0,
+    "seriousMeaningErrorsObserved": 0,
+    "finalCards": 2,
+    "allQuoteReferencesExact": true,
+    "exactQuoteReferences": 8,
+    "structuralRejections": 0,
+    "selectedGraphProposalsAccepted": 8,
+    "pendingGraphProposals": 0,
+    "wholeOriginalQualityCertified": false,
+    "overallAssessment": "frozen_core_pass_with_nonblocking_refinements"
+  },
+  "additionalFindings": [
+    {
+      "id": "redundancy",
+      "severity": "nonblocking_usability",
+      "cards": [
+        "context-1",
+        "context-2"
+      ],
+      "finding": "2카드 모두 문서 종료 시 snapshot 소멸과 저장/내보내기 조건을 반복한다. section2 saved 목록에도 유효한 안내이므로 오연결은 아니며, 두 카드를 강제로 한 카드로 바꾸라는 사전 기준도 없었다.",
+      "effect": "선택적 개입의 정보량 측면에서 줄일 수 있는 중복이다. 필수 관계 통과를 취소하지 않는다."
+    },
+    {
+      "id": "boundary2-overbroad-document-absence",
+      "severity": "nonblocking_semantic_precision",
+      "card": "context-2",
+      "quote": "이 안내는 문서를 닫을 때 스냅샷이 사라진다는 점과 보관을 위해 명시적 저장 또는 내보내기가 필요하다는 조건만 다뤄요. 문서를 열어 둔 상태에서의 다른 동작 영향이나 저장 및 내보내기의 구체적인 방법과 형식은 원문에 적혀 있지 않아요.",
+      "finding": "문서를 열어 둔 상태에서의 다른 동작 영향이 원문에 적혀 있지 않다는 말은 포괄적으로 읽으면 부정확하다. 원문2는 전환 후 undo 폐기와 선택 snapshot 제거를 설명한다. 저장/내보내기의 구체적 방법·파일 형식이 없다는 부분과 구분해야 한다.",
+      "sourceEvidence": [
+        {
+          "sourceId": "section-2",
+          "quote": "The undo stack will be discarded after switching."
+        },
+        {
+          "sourceId": "section-2",
+          "quote": "Click Remove selected snapshot to delete the selected snapshot."
+        }
+      ],
+      "effect": "원문의 정보 부재 범위를 불필요하게 넓힌 서술이다. 다른 동작에는 영향이 없다는 기능 보장과 동일시하지 않는다. 핵심 기능의 대상·조건·동작은 올바르므로 기존2필수 통과를 소급 실패시키지 않는다.",
+      "suggestionNotApplied": "이 부재 문장을 삭제해도 카드의 필요한 설명과 원문 연결이 모두 유지된다."
+    },
+    {
+      "id": "boundary1-extra-caveat",
+      "severity": "nonblocking_wordiness",
+      "card": "context-1",
+      "quote": "이 안내는 Snapshot Docker에서의 스냅샷 전환과 문서 종료에 따른 동작만 설명해요. 다른 도커의 기능이나 저장 및 내보내기(export)의 구체적인 절차와 파일 형식, 그 외의 예외 사항은 원문에 나와 있지 않아요.",
+      "finding": "다른 도커·파일 형식·그 외 예외가 없다는 포괄적 경계 설명은 현재 조건을 이해하는 데 필요하지 않다. 구체적 다른 기능 무영향을 보장하지는 않는다.",
+      "effect": "제거 가능한 군더더기로 기록하며 새 사실 오류 기준으로 소급 탈락시키지 않는다."
+    },
+    {
+      "id": "neutral-headings",
+      "severity": "positive_observation",
+      "cards": [
+        "context-1",
+        "context-2"
+      ],
+      "finding": "제목은 전환/문서 종료의 유지·보관 조건이라는 범위명이다. 현재 상태 보존 목적을 지운 무조건 명령이나 snapshot 생성 시 undo 소멸이라고 단정하지 않는다.",
+      "effect": "이번 출력에서는 B834의 무조건화 유형이 관측되지 않았다. 다른 입력에서도 예방된다는 효과 주장은 하지 않는다."
+    }
+  ],
+  "graphScope": {
+    "selectedAnchorSourceIds": [
+      "section-1",
+      "section-2"
+    ],
+    "allAnchorSourceIds": [
+      "section-1",
+      "section-2"
+    ],
+    "reviewedAnchorSourceIds": [
+      "section-1",
+      "section-2"
+    ],
+    "unreviewedAnchorSourceIds": [],
+    "expectedProposals": 8,
+    "acceptedReceipts": 8,
+    "declinedReceipts": 0,
+    "pendingProposalIndexes": [],
+    "fullSourceCoverageVerified": false,
+    "outsideGraphRelationsReviewed": false,
+    "semanticAccuracyVerified": false
+  },
+  "performance": {
+    "tasks": [
+      {
+        "label": "krita-inventory",
+        "model": "gemini-3.5-flash-lite",
+        "elapsedMs": 3574,
+        "httpCalls": 1,
+        "firstAnswerTextMs": null,
+        "usage": {
+          "promptTokenCount": 26710,
+          "outputIncludingThoughts": 505
+        },
+        "attempts": [
+          {
+            "number": 1,
+            "model": "gemini-3.5-flash-lite",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 2923,
+            "inputTokens": 26710,
+            "outputTokens": 505,
+            "thinkingTokens": null
+          }
+        ]
+      },
+      {
+        "label": "krita-graph-stream",
+        "model": "gemini-4-hydrogen",
+        "elapsedMs": 27063,
+        "httpCalls": 2,
+        "firstAnswerTextMs": 26030,
+        "usage": {
+          "promptTokenCount": 25833,
+          "candidatesTokenCount": 236,
+          "totalTokenCount": 28530,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 25833
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 236
+            }
+          ],
+          "thoughtsTokenCount": 2461,
+          "serviceTier": "standard"
+        },
+        "attempts": [
+          {
+            "number": 1,
+            "model": "gemini-4-hydrogen",
+            "http": 503,
+            "classification": "HTTP_503",
+            "elapsedMs": 9625,
+            "inputTokens": null,
+            "outputTokens": null,
+            "thinkingTokens": null
+          },
+          {
+            "number": 2,
+            "model": "gemini-4-hydrogen",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 16310,
+            "inputTokens": 25833,
+            "outputTokens": 236,
+            "thinkingTokens": 2461
+          }
+        ]
+      },
+      {
+        "label": "krita-anchor-stream",
+        "model": "gemini-4-hydrogen",
+        "elapsedMs": 48527,
+        "httpCalls": 1,
+        "firstAnswerTextMs": 43492,
+        "usage": {
+          "promptTokenCount": 28606,
+          "candidatesTokenCount": 1190,
+          "totalTokenCount": 33496,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 28606
+            }
+          ],
+          "candidatesTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1190
+            }
+          ],
+          "thoughtsTokenCount": 3700,
+          "serviceTier": "standard"
+        },
+        "attempts": [
+          {
+            "number": 1,
+            "model": "gemini-4-hydrogen",
+            "http": 200,
+            "classification": "PROTOCOL_RECEIVED",
+            "elapsedMs": 47655,
+            "inputTokens": 28606,
+            "outputTokens": 1190,
+            "thinkingTokens": 3700
+          }
+        ]
+      }
+    ],
+    "sumTaskElapsedMs": 79164,
+    "knownReportedTokens": 89241,
+    "unreportedAttemptUsage": [
+      {
+        "task": "krita-graph-stream",
+        "attempt": 1,
+        "http": 503,
+        "tokens": null
+      }
+    ],
+    "limitations": [
+      "작업시간 합79.164초는 실제 연속 서비스 E2E 지연이 아니며 호출 사이 준비·대기는 제외된다.",
+      "writer 첫 answer 텍스트43.492초는 검증된 사용자 카드의 첫 표시 시간이 아니다.",
+      "503 사용량은 미보고이며0으로 계산하지 않는다. 수집 추론은 별도 미보고다."
+    ]
+  },
+  "scopeLimits": [
+    "3개 본문·한 도메인의 단일 문서다. 긴 글/다중 화자/전체 서비스 성공률로 해석하지 않는다.",
+    "graph의8제안과 필수2그룹은 다른 단위다.8개 관계 모두 정답이라는 서비스 일반 성능 수치를 만들지 않는다.",
+    "graph 밖 관계/원문 전수 의미 정확성 플래그는false로 유지한다.",
+    "4개 금지 기준은 생성 답변에서 해당 주제를 다루지 않아 미시험이며13개 적극 검증 통과로 보고하지 않는다."
+  ],
+  "performedActions": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "criteriaModified": false,
+    "modelInputModified": false,
+    "productionCodeModified": false
+  }
+}

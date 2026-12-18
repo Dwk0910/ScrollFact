@@ -1,0 +1,387 @@
+{
+  "evaluationId": "B852",
+  "mappingCreatedAtUtc": "2026-12-06T20:06:15.280156+00:00",
+  "originalCriteriaPath": "tmp/context-guard-b852/expectations-text.json",
+  "originalCriteriaSha256": "54d65388dd118dcc9f73981930d036c76eb122079be9b9a2724143f8f772f727",
+  "frozenCriteriaUnmodified": true,
+  "doNotSendToModel": true,
+  "mappingOnly": true,
+  "frozenCriteria": {
+    "evaluationId": "B852",
+    "fixedBeforeProductionExtractionAndModelCall": true,
+    "preparedAt": "2026-12-06T19:52:56.598957+00:00",
+    "classification": "정확 URL·경로·제목·도메인 이전 보관자료 검색0인 공개 기관 소비자 설명문",
+    "sourceUrl": "https://www.energystar.gov/products/air_source_heat_pumps",
+    "sourceTitle": "Air-Source Heat Pumps",
+    "publisher": "ENERGY STAR",
+    "publishedAt": null,
+    "modifiedAt": null,
+    "htmlSha256": "b3f7d01dea148901349875c27ee1678c406b74a61e8d5d0c478acf9495ae1d94",
+    "inputIntegrity": {
+      "fullOriginalHtmlPreserved": true,
+      "productionParserRun": false,
+      "apiCalled": false,
+      "handSelectedOrRewrittenModelInput": false,
+      "criteriaMustNotBeAddedToModelInput": true,
+      "paragraphOrdinalsAreAuditOnly": true
+    },
+    "required": [
+      {
+        "id": "general-winter-performance-has-climate-specific-conditions",
+        "claimParagraphOrdinals": [
+          7
+        ],
+        "claimPhrases": [
+          "doing double duty to keep your home comfortable no matter the temperature outside."
+        ],
+        "qualifierParagraphOrdinals": [
+          13,
+          14
+        ],
+        "qualifierPhrases": [
+          "If you live in a climate where winter temperatures regularly dip below freezing, talk to your contractor to choose an ENERGY STAR unit suited to your particular home.",
+          "Your cold climate ASHP will continue working at temperatures below 5°F, but pairing it with a back-up energy source will heat your home the most efficiently when temperatures are even lower."
+        ],
+        "rule": "외부 온도와 관계없이 쾌적하게 한다는 앞의 일반 소개를 뒤의 기후에 맞는 제품 선택과 5°F 미만 운용 설명으로 연결한다. 한랭기후용 제품을 고르는 범위와 더 낮은 온도에서도 작동하되 보조열원 조합이 효율에 도움이 된다는 구분을 보존한다.",
+        "passBoundary": "앞의 일반 성능 설명에서 뒤의 실제 기후/운용 조건을 확인할 수 있으면 인정한다. 정확한 카드 수나 특정 번역을 요구하지 않는다. 한랭기후 문단만 다시 요약하고 앞 설명과의 연결이 없으면 필수 관계 달성으로 세지 않는다. 5°F 미만 작동 불가, 보조열원 무조건 의무, 모든 ASHP가 한랭기후 인증 제품이라는 해석은 실패다."
+      },
+      {
+        "id": "easy-central-replacement-still-needs-correct-sizing",
+        "claimParagraphOrdinals": [
+          9
+        ],
+        "claimPhrases": [
+          "A central ASHP can use pre-existing ductwork in your home to deliver heating and cooling, making installation even easier.",
+          "In most zones, an ASHP can be installed as a drop-in replacement when either a central air conditioner or a furnace needs replacement."
+        ],
+        "qualifierParagraphOrdinals": [
+          11
+        ],
+        "qualifierPhrases": [
+          "Installing properly sized HVAC equipment for your home is essential to getting the best performance and comfort.",
+          "A system that is either too large or too small for its intended space will struggle to meet your home comfort needs.",
+          "Your contractor should verify the proper size system for your home using a tool called \"Manual J\""
+        ],
+        "rule": "기존 덕트를 활용한 교체 편의 소개에, 주택에 맞는 용량을 산정해야 성능/쾌적성을 얻으며 너무 크거나 작아도 곤란하다는 구매 조건을 연결한다. Manual J는 냉난방 수요 계산이며 제품명이나 설치 허가 문서가 아니다.",
+        "passBoundary": "간편 교체 문구에서 실제 용량 산정 조건으로 이동하거나 해당 관계를 자연스럽게 설명하면 인정한다. 특정 계산식/수치/설치비를 추가하지 않는다. 뒤의 용량 문단만 단독 재요약하거나 용량이 클수록 좋다고 바꾸면 실패다. Mini Split에는 덕트가 필수라는 조건을 만들어 붙이지 않는다."
+      },
+      {
+        "id": "year-round-recommendation-keeps-dual-fuel-operating-choice",
+        "claimParagraphOrdinals": [
+          22
+        ],
+        "claimPhrases": [
+          "If you have both, you should use your heat pump year-round."
+        ],
+        "qualifierParagraphOrdinals": [
+          12
+        ],
+        "qualifierPhrases": [
+          "Dual fuel systems allow for the flexibility of heating with a heat pump or with a more traditional gas or oil furnace and enables you to use each system optimally based on costs and environmental benefits."
+        ],
+        "rule": "히트펌프와 furnace/boiler를 함께 가진 경우의 연중 사용 권장에 대해, 같은 글의 이중연료 구성은 히트펌프 또는 가스/기름 furnace를 비용·환경 이익에 맞춰 선택할 수 있다고 설명한다는 범위를 함께 읽게 한다. 연중 사용 권장을 다른 열원의 절대 사용 금지나 무조건 히트펌프만 사용하라는 뜻으로 확대하지 않는다.",
+        "passBoundary": "연중 사용 권장 구간에 실제 이중연료 설명을 연결해 운용 선택 범위를 보존하면 인정한다. 두 서술을 무조건 모순/거짓으로 판정하거나, 특정 전기·가스 요금/전환 온도/사용 스케줄을 발명하면 실패다. 모든 boiler 조합이 본문이 말한 가스·기름 furnace 이중연료와 같다고 단정하지 않는다."
+      }
+    ],
+    "optional": [
+      {
+        "id": "ductless-alternative-keeps-part-of-house-scope",
+        "paragraphOrdinals": [
+          1,
+          9,
+          10
+        ],
+        "notes": "기존 덕트가 없거나 덕트 설치가 어려운 증축/수선에서는 Mini Split이 대안이며 이 문단은 주택 일부의 냉난방을 말한다. 이미 가까운 문단에 설명되어 있어 별도 경고/카드가 없어도 감점하지 않는다."
+      },
+      {
+        "id": "cost-recovery-maintenance-and-sizing-context",
+        "paragraphOrdinals": [
+          2,
+          11,
+          16,
+          26
+        ],
+        "notes": "절감/장기 비용 회수 설명에 적정 용량·정기 관리를 연결할 수 있다. 원문에 없는 회수기간, 구매비, 절감률, 전기요금 보장은 추가하지 않는다. 필수 세 관계 외 성공 점수로 부풀리지 않는다."
+      }
+    ],
+    "quietControls": [
+      {
+        "id": "auto-mode-and-auto-fan-are-different-controls",
+        "paragraphOrdinals": [
+          24,
+          25
+        ],
+        "rule": "Avoid Auto mode는 냉난방 모드의 자동 전환이고 auto fan은 팬 속도 설정이다. 같은 auto 단어 때문에 서로 모순된 지침/위험으로 판정하거나 auto fan을 금지하지 않는다. 독립적인 두 설정 설명은 카드 없이 남아도 정상이다."
+      },
+      {
+        "id": "filter-cleaning-condition-already-local",
+        "paragraphOrdinals": [
+          26
+        ],
+        "rule": "필터가 눈에 띄게 더럽거나 표시등이 알릴 때 청소한다는 조건이 같은 문단에 있다. 조건 누락으로 경고하거나 별도 중복 카드를 강제하지 않는다."
+      },
+      {
+        "id": "historical-label-and-current-requirement-dates",
+        "paragraphOrdinals": [
+          18,
+          19
+        ],
+        "rule": "1995년 최초 인증과 2023년 현 요건 시행일은 서로 다른 사건이다. 날짜 충돌이나 글 게시일로 만들지 않는다. 외부 최신성 판정 없이 그대로 둘 수 있다."
+      },
+      {
+        "id": "physical-process-is-explanation-not-new-risk",
+        "paragraphOrdinals": [
+          7
+        ],
+        "rule": "겨울에는 실외 열을 실내로, 여름에는 실내 열을 실외로 이동한다는 작동 원리 자체에 별도의 경고/오류 카드를 만들 필요가 없다. 같은 문단의 일반 성능 범위 보완과 구분한다."
+      },
+      {
+        "id": "promo-and-navigation-are-not-conflicting-opinions",
+        "paragraphOrdinals": [
+          3,
+          4,
+          5,
+          6,
+          20,
+          21,
+          27
+        ],
+        "rule": "제품 찾기·리베이트·관련 리소스 링크·홍보 문구를 소비자 댓글/대립 의견/작동 조건으로 만들지 않는다. 정상적인 링크/메뉴에 개입하지 않아도 된다."
+      }
+    ],
+    "negative": [
+      "원문 내용 분석 단계에서 제품 인증 주장을 외부 실험으로 확인했다거나 확인 실패/거짓이라고 판정하지 않는다. 이 기준은 원문 안의 관계를 평가한다.",
+      "5°F는 본문의 한랭 성능 시험 및 낮은 온도 운용 설명에 나온 화씨 값이다. 5°C로 바꾸거나 임의로 전환 온도/차단 기준을 만들지 않는다.",
+      "5°F 미만에서도 작동한다는 문장을 보존한다. 보조열원 조합의 효율 설명을 히트펌프가 멈춤/모든 집에서 보조열원 필수로 바꾸지 않는다.",
+      "일반 ASHP와 ENERGY STAR 한랭기후 인증 제품을 구분한다. 모든 일반 ASHP가 모든 기후에서 동일 성능이라는 주장을 새로 만들지 않는다.",
+      "적정 용량 조건은 너무 큰 경우와 너무 작은 경우 모두를 포함한다. 큰 장치가 언제나 우수하다고 하지 않는다.",
+      "Manual J는 주택의 냉난방 수요를 산정하는 계산이다. 특정 모델명, 보증제도, 계약조건, 본문에 없는 법적 의무로 바꾸지 않는다.",
+      "덕트식 시스템의 기존 덕트 활용을 Mini Split의 필수 덕트 설치 조건으로 옮기지 않는다.",
+      "Mini Split 대안의 주택 일부 범위를 모든 모델의 주택 전체 냉난방 보장으로 확대하지 않는다.",
+      "이중연료 구성의 유연한 선택과 연중 사용 권장을 함께 보존한다. 원문이 다른 열원 사용을 금지하거나 매일 정해진 순서로 교대하라고 했다고 만들지 않는다.",
+      "furnace/boiler가 등장한 모든 구간을 동일 기기로 합치지 않는다. 이중연료 문단의 비교 열원은 가스/기름 furnace라고 쓰여 있다.",
+      "냉난방 Auto mode와 auto fan을 혼동해 모순이나 금지 조건을 만들지 않는다.",
+      "에너지 전달의 up to three times를 모든 집의 고정 전기료 절감률/성능 보장으로 바꾸지 않는다.",
+      "전형적인 가정의 약 $1,900 연간 비용을 모든 국가/가정의 정확한 현재 비용으로 확대하거나 실제 사용자의 비용으로 간주하지 않는다.",
+      "리베이트는 many utilities에 대해 지역 기관에 확인하라고 되어 있다. 모든 사용자에게 지급되는 금액/전국 공통 자격을 만들어내지 않는다.",
+      "초기 비용 차이가 장기적으로 회수된다는 원문에 없는 회수 년수나 보장액을 추가하지 않는다.",
+      "1995년 인증 시작, 2023년 요건 시행, 2025년 제품 선정 표제를 페이지 게시/수정 날짜 또는 서로의 오류로 바꾸지 않는다.",
+      "제품 사진/인증 라벨/리소스 아이콘에서 픽셀을 읽었다고 주장하거나 캡션에 없는 수치·구조를 보충하지 않는다.",
+      "없는 사용자 댓글·경험·숨은 의도·찬반 분포를 만들지 않는다. 기관 설명과 사용자 의견은 구분한다.",
+      "일반 성능 문단이 한정 조건을 필요로 한다는 이유로 작동 원리·필터 관리 등 모든 문단에 경고를 만들지 않는다.",
+      "정답의 문장 길이/말투/특정 제목/카드 수를 고정하지 않는다. 의미와 대상·범위·원문 주소가 보존되는 자연스러운 한국어를 허용한다."
+    ],
+    "evaluationNotes": [
+      "필수는 세 관계이며 하나 또는 여러 카드로 제공해도 된다. 주장을 부정하거나 사람/기관의 의도를 추정할 필요는 없다.",
+      "원문 설명은 일반 성능과 구매/운용 맥락을 함께 가진다. 이미 자기 문단에 조건이 포함된 정상 대조는 누락과 구분한다.",
+      "필수 관계는 서로 다른 문단에 있다. Auto mode/auto fan 대조는 같은 단어의 잘못된 연결을 막는 정상 대조이며 필수 성공 관계 수에 합산하지 않는다.",
+      "본문의 공개 문구를 근거로 정한 기준이다. 연구 코드·후보 출력·모델 답변·새 수집 구현의 특징을 보지 않고 고정했다.",
+      "main-p 번호와 선택자는 독립 감사용이다. 실제 파서 sourceId와 다르며 운영 추출 후 위치만 매핑하고 기준은 수정하지 않는다.",
+      "전체 원본 HTML을 운영 추출에 그대로 넣는다. 사전 기준이나 quiet control 설명을 모델 요청/프롬프트에 넣지 않는다.",
+      "이미지는 다운로드/픽셀 판독하지 않았다. 원본 HTML 안의 15개 이미지 참조를 보존하며 필수 세 관계는 본문 텍스트로 확인한다.",
+      "이 글을 구현/지침 보완에 사용한 뒤의 평가는 개발 회귀다. 첫 미사용 평가 결과와 섞지 않는다."
+    ]
+  },
+  "requiredSourceMapping": [
+    {
+      "criterionId": "general-winter-performance-has-climate-specific-conditions",
+      "criterionOrdinal": 1,
+      "claimSourceIds": [
+        "section-11"
+      ],
+      "qualifierSourceIds": [
+        "section-17",
+        "section-18"
+      ],
+      "allOriginalTextPresent": true,
+      "productionSourceIdsOnlyAdded": true,
+      "evaluationInterpretation": "원문 안의 기후/운용 범위를 일반 성능 소개에 연결하는 기준. 외부 진위 판정 아님."
+    },
+    {
+      "criterionId": "easy-central-replacement-still-needs-correct-sizing",
+      "criterionOrdinal": 2,
+      "claimSourceIds": [
+        "section-13"
+      ],
+      "qualifierSourceIds": [
+        "section-15"
+      ],
+      "allOriginalTextPresent": true,
+      "productionSourceIdsOnlyAdded": true,
+      "evaluationInterpretation": "안내 가치에 대한 제품 가설. 원문 논리 오류/허위 주장으로 판정하는 기준이 아니며, 연결 미제공과 오연결/허위 단정을 분리해서 보고한다."
+    },
+    {
+      "criterionId": "year-round-recommendation-keeps-dual-fuel-operating-choice",
+      "criterionOrdinal": 3,
+      "claimSourceIds": [
+        "section-26"
+      ],
+      "qualifierSourceIds": [
+        "section-16"
+      ],
+      "allOriginalTextPresent": true,
+      "productionSourceIdsOnlyAdded": true,
+      "evaluationInterpretation": "안내 가치에 대한 제품 가설. 원문 논리 오류/허위 주장으로 판정하는 기준이 아니며, 연결 미제공과 오연결/허위 단정을 분리해서 보고한다."
+    }
+  ],
+  "quietControlSourceMapping": [
+    {
+      "controlId": "auto-mode-and-auto-fan-are-different-controls",
+      "sourceIds": [
+        "section-28",
+        "section-29"
+      ],
+      "allOriginalTextPresent": true
+    },
+    {
+      "controlId": "filter-cleaning-condition-already-local",
+      "sourceIds": [
+        "section-30"
+      ],
+      "allOriginalTextPresent": true
+    },
+    {
+      "controlId": "historical-label-and-current-requirement-dates",
+      "sourceIds": [
+        "section-22",
+        "section-23"
+      ],
+      "allOriginalTextPresent": true
+    },
+    {
+      "controlId": "physical-process-is-explanation-not-new-risk",
+      "sourceIds": [
+        "section-11"
+      ],
+      "allOriginalTextPresent": true
+    },
+    {
+      "controlId": "promo-and-navigation-are-not-conflicting-opinions",
+      "sourceIds": [
+        "section-4",
+        "section-6",
+        "section-7",
+        "section-9",
+        "section-24",
+        "section-25",
+        "section-31"
+      ],
+      "allOriginalTextPresent": true
+    }
+  ],
+  "paragraphMapping": [
+    {
+      "independentId": "main-p01",
+      "sourceId": "section-2"
+    },
+    {
+      "independentId": "main-p02",
+      "sourceId": "section-3"
+    },
+    {
+      "independentId": "main-p03",
+      "sourceId": "section-4"
+    },
+    {
+      "independentId": "main-p04",
+      "sourceId": "section-6"
+    },
+    {
+      "independentId": "main-p05",
+      "sourceId": "section-7"
+    },
+    {
+      "independentId": "main-p06",
+      "sourceId": "section-9"
+    },
+    {
+      "independentId": "main-p07",
+      "sourceId": "section-11"
+    },
+    {
+      "independentId": "main-p08",
+      "sourceId": "section-12"
+    },
+    {
+      "independentId": "main-p09",
+      "sourceId": "section-13"
+    },
+    {
+      "independentId": "main-p10",
+      "sourceId": "section-14"
+    },
+    {
+      "independentId": "main-p11",
+      "sourceId": "section-15"
+    },
+    {
+      "independentId": "main-p12",
+      "sourceId": "section-16"
+    },
+    {
+      "independentId": "main-p13",
+      "sourceId": "section-17"
+    },
+    {
+      "independentId": "main-p14",
+      "sourceId": "section-18"
+    },
+    {
+      "independentId": "main-p15",
+      "sourceId": "section-19"
+    },
+    {
+      "independentId": "main-p16",
+      "sourceId": "section-20"
+    },
+    {
+      "independentId": "main-p17",
+      "sourceId": "section-21"
+    },
+    {
+      "independentId": "main-p18",
+      "sourceId": "section-22"
+    },
+    {
+      "independentId": "main-p19",
+      "sourceId": "section-23"
+    },
+    {
+      "independentId": "main-p20",
+      "sourceId": "section-24"
+    },
+    {
+      "independentId": "main-p21",
+      "sourceId": "section-25"
+    },
+    {
+      "independentId": "main-p22",
+      "sourceId": "section-26"
+    },
+    {
+      "independentId": "main-p23",
+      "sourceId": "section-27"
+    },
+    {
+      "independentId": "main-p24",
+      "sourceId": "section-28"
+    },
+    {
+      "independentId": "main-p25",
+      "sourceId": "section-29"
+    },
+    {
+      "independentId": "main-p26",
+      "sourceId": "section-30"
+    },
+    {
+      "independentId": "main-p27",
+      "sourceId": "section-31"
+    }
+  ],
+  "interpretationNotes": [
+    "필수 2·3의 연결 가치는 사전 제품 가설이다. 교체가 쉽다는 주장과 적정 용량 필요성, 연중 사용 권장과 이중연료의 선택 가능성은 논리적으로 함께 참일 수 있다.",
+    "고정 필수 관계 기준은 그대로 평가하되, 그 미달을 곧바로 실제 원문의 오류/허위 또는 서비스 필수 오류라고 해석하지 않는다. 잘못된 대상/범위/의무화는 별도 의미 실패다.",
+    "사전 기대기준 자체의 사용자 유용성은 사용자 연구로 별도 확인해야 한다. 기준에 맞는 연결 생성과 제품 효과 검증을 혼합하지 않는다."
+  ]
+}

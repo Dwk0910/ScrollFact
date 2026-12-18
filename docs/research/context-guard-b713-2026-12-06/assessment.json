@@ -1,0 +1,58 @@
+{
+  "status": "failed",
+  "semanticPass": false,
+  "datasetRole": "known_regression",
+  "httpCalls": 1,
+  "http": 200,
+  "elapsedMs": 17965,
+  "promptTokens": 6119,
+  "completionTokens": 8296,
+  "totalTokens": 14415,
+  "reasoningTokensIncludedInCompletion": 1024,
+  "proposedCards": 16,
+  "acceptedRepair": false,
+  "originalReportRetained": {
+    "cards": 0,
+    "unreviewed": 6
+  },
+  "exactQuoteMismatches": [
+    {
+      "decisionIndex": 7,
+      "sourceId": "section-5",
+      "returnedQuote": "Steam 환불은 (구매 2주 안으로 그리고 플레이어 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다.",
+      "original": "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다. 다른 구매에 대한 환불 진행을 아래서 확인할 수 있습니다."
+    },
+    {
+      "decisionIndex": 8,
+      "sourceId": "section-5",
+      "returnedQuote": "Steam 환불은 (구매 2주 안으로 그리고玩家 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 거론 및 소프트웨어를 포함합니다.",
+      "original": "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다. 다른 구매에 대한 환불 진행을 아래서 확인할 수 있습니다."
+    },
+    {
+      "decisionIndex": 9,
+      "sourceId": "section-5",
+      "returnedQuote": "Steam 환불은 (구매 2주 안으로 그리고플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다.",
+      "original": "Steam 환불은 (구매 2주 안으로 그리고 플레이 시간이 2시간 넘지 않는) Steam 상점에서 판매되는 게임 및 소프트웨어를 포함합니다. 다른 구매에 대한 환불 진행을 아래서 확인할 수 있습니다."
+    }
+  ],
+  "semanticProblems": [
+    {
+      "decisionIndex": 2,
+      "problem": "Valve 아이템 주장에 타사 아이템과 DLC 조건을 관련 근거로 연결. 다른 대상의 유사 규칙을 적용 조건처럼 취급."
+    },
+    {
+      "decisionIndex": 3,
+      "problem": "출시 전 구매의 2시간 조건 설명이 앞서 해보기의 출시 전 누적 시간과 예약 구매 구분을 충분히 전달하지 않음."
+    },
+    {
+      "decisionIndex": 14,
+      "problem": "원문 비디오가 아닌 제품을 무보수 제품으로 바꿔 예외 대상 왜곡."
+    }
+  ],
+  "languageProblems": [
+    "explanation에 另行 삽입",
+    "target에 일본어 혼입",
+    "인용문에 玩家 및 거론 등 원문에 없는 표현"
+  ],
+  "conclusion": "보완 요청으로 카드 수는 늘었지만 정확성과 사용 가능성이 확보되지 않음. 운영 모델 변경 없음."
+}

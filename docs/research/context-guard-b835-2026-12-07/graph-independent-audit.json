@@ -1,0 +1,155 @@
+{
+  "auditVersion": "b835-graph-independent-v1",
+  "auditedAtUtc": "2026-12-06T17:45:47.826684+00:00",
+  "scope": "동결 기대 기준에 의한 graph 발견 단계 독립 검토. 최종 카드/설명 평가 전이며 기준과 모델 입력을 변경하지 않았다.",
+  "artifactsSha256": {
+    "expectations-text.json": "28fc97dcb99eccab447e588d5f48208c8ce914b05915129febd9b48c21b7c727",
+    "expectations-mapped.json": "f80ea94a7ba56da94c149611fac792c0d0bcbc6855829040b95e363b013ff6a8",
+    "case-original.json": "5f3d068ad54c353e3a6927b687027c4332fafd91f2e35cc96b149dedcb664f18",
+    "krita-inventory-context-inventory-output.json": "321bad40b47659763dcf3334388d448fb11c97bb86032b2e21cca3d0db894dfe",
+    "krita-graph-stream-response.json": "16495e8284c686e3c7327f45dc0c90fa288b0849332e90fc22b12906d4517590",
+    "krita-graph-stream-context-report.json": "9ef2ebf46fd63ba86fa0fc185387f2eb577d84db48babc15b31f2d9cf2bd1ba3"
+  },
+  "summary": {
+    "candidateConditions": 4,
+    "proposedLinks": 8,
+    "distinctTargetSourceIds": [
+      "section-1",
+      "section-2"
+    ],
+    "allRestoredQuotesExact": true,
+    "observedWrongTargetLinks": 0,
+    "requiredRelationshipGroupsReachedAtProposalStage": 2,
+    "requiredRelationshipGroupsTotal": 2,
+    "finalCardsEvaluated": 0,
+    "wholePipelineSuccessClaim": false,
+    "note": "8개의 개별 제안을8개의 독립 필수 성공으로 세지 않는다. 추가 생성 조작 연결4/7은 유효 부가 대상이다."
+  },
+  "proposalAudit": [
+    {
+      "proposalIndex": 0,
+      "candidateId": "section-2:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+      "qualifierSourceId": "section-2",
+      "qualifierQuote": "The undo stack will be discarded after switching.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_return_condition",
+      "reason": "소개문의 상태 복귀에 전환 시 undo 기록 폐기라는 후속 제한을 연결한다. 생성만으로 폐기된다고 바꾸면 안 된다."
+    },
+    {
+      "proposalIndex": 1,
+      "candidateId": "section-2:condition-2",
+      "claimSourceId": "section-1",
+      "claimQuote": "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+      "qualifierSourceId": "section-2",
+      "qualifierQuote": "If you would like to save the current state, make another snapshot before switching.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_return_condition",
+      "reason": "상태 복귀 전에 현재 상태도 남기려는 경우의 별도 snapshot 절차를 연결한다. 모든 생성·전환의 필수 작업이 아니다."
+    },
+    {
+      "proposalIndex": 2,
+      "candidateId": "section-3:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "all snapshots will be gone if you close the document.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_lifetime_condition",
+      "reason": "생성·나중 복귀 기능의 수명이 문서를 닫기 전이라는 조건을 연결한다."
+    },
+    {
+      "proposalIndex": 3,
+      "candidateId": "section-3:condition-1",
+      "claimSourceId": "section-2",
+      "claimQuote": "The main part of the docker is a list of all saved snapshots. ",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "all snapshots will be gone if you close the document.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_lifetime_alternative_anchor",
+      "reason": "saved snapshots 목록과 문서를 닫으면 사라진다는 수명 조건을 연결한다. 이미 디스크에 저장된 파일 삭제가 아니다."
+    },
+    {
+      "proposalIndex": 4,
+      "candidateId": "section-3:condition-1",
+      "claimSourceId": "section-2",
+      "claimQuote": "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "all snapshots will be gone if you close the document.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "additional_valid_lifetime_target",
+      "reason": "snapshot 생성 조작도 만들어진 snapshot의 수명 제한과 관련된다. 생성 행위 자체를 문서 닫기의 전제나 금지로 바꾸면 안 된다."
+    },
+    {
+      "proposalIndex": 5,
+      "candidateId": "section-3:condition-2",
+      "claimSourceId": "section-1",
+      "claimQuote": "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "If you want to keep them, you need to explicitly save or export them.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_lifetime_condition",
+      "reason": "생성·복귀 기능에 snapshot을 계속 보존하려는 경우 명시적 저장 또는 내보내기가 필요하다는 조건을 연결한다."
+    },
+    {
+      "proposalIndex": 6,
+      "candidateId": "section-3:condition-2",
+      "claimSourceId": "section-2",
+      "claimQuote": "The main part of the docker is a list of all saved snapshots. ",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "If you want to keep them, you need to explicitly save or export them.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "required_lifetime_alternative_anchor",
+      "reason": "saved 목록이 영구 파일 저장과 같지 않음을 명시적 저장 또는 내보내기 조건으로 설명할 수 있다."
+    },
+    {
+      "proposalIndex": 7,
+      "candidateId": "section-3:condition-2",
+      "claimSourceId": "section-2",
+      "claimQuote": "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+      "qualifierSourceId": "section-3",
+      "qualifierQuote": "If you want to keep them, you need to explicitly save or export them.",
+      "exactSourceReferences": true,
+      "semanticAssessment": "valid_candidate_subject_to_conditional_wording",
+      "role": "additional_valid_lifetime_target",
+      "reason": "snapshot 생성 버튼만으로 문서 종료 후 영구 보존이 보장되는 것은 아님을 연결할 수 있다. 생성 전에 저장해야 한다는 선행 필수조건으로 바꾸면 안 된다."
+    }
+  ],
+  "pendingWriterChecks": [
+    "section1은 생성과 돌아가기를 함께 말한다. undo 폐기와 현재 상태 보존 절차는 돌아가는 동작에만 적용해야 한다.",
+    "현재 상태를 남기고 싶은 경우라는 목적 조건을 제목에서도 보존한다. 모든 전환 전에 새 snapshot을 의무화하지 않는다.",
+    "문서 종료 시 사라지는 대상은 snapshot이다. 전환 시 모든 snapshot 삭제 또는 이미지 원본 파일 삭제라고 쓰지 않는다.",
+    "저장 OR 내보내기의 대안을 유지한다. 두 가지 모두 또는 생성 전에 먼저 수행해야 한다는 절차를 지어내지 않는다.",
+    "section2 내부에서 이미 함께 설명된 전환 제한만 반복하면 section1으로 연결한 추가 성과와 구분한다.",
+    "제목은 본문의 올바른 조건을 암묵적으로 보충하지 않고 독립적으로 읽는다.",
+    "문서의 snapshot 보존이 false/contradiction이라는 판정을 내리지 않는다.",
+    "버튼3개를 snapshot3개 한도로 바꾸거나 컨테이너 Docker와 혼동하지 않는다."
+  ],
+  "contractState": {
+    "status": "graph_proposed_not_quality_proof",
+    "unreviewedCandidateIds": [],
+    "unverifiedCandidateIds": [
+      "section-2:condition-1",
+      "section-2:condition-2",
+      "section-3:condition-1",
+      "section-3:condition-2"
+    ],
+    "rejectedReferences": [],
+    "note": "주소가 모두 타당해도 graph는 검증된 최종 사용자 설명이 아니므로 unverified4를 유지하는 것이 맞다."
+  },
+  "performedActions": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "productionCodeModified": false,
+    "criteriaModified": false,
+    "modelInputModified": false
+  }
+}

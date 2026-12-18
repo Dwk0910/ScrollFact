@@ -1,0 +1,52 @@
+[ {
+  "label" : "wordpress-graph-reviewed",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796575937511,
+  "contract" : "context-graph-review",
+  "caseSha256" : "ea6418b432684fc9aced0b806ecd331bac666f8c8f267417edcc858962a26217",
+  "promptSha256" : "721aad7f28cbffd8b7bd13450fb7a5533c45a6b131d681fdb34e194a557aa680",
+  "sourceCount" : 59,
+  "bodySourceCount" : 59,
+  "commentSourceCount" : 0,
+  "sourceCharacters" : 5628,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 60000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "4b7a494b61d83bbe41d6c7d547fb33b0395f25ec897988a1833801bdf924ce22",
+  "verifiedPromptSha256" : "4b7a494b61d83bbe41d6c7d547fb33b0395f25ec897988a1833801bdf924ce22",
+  "requiredLessons" : "complete",
+  "usage" : {
+    "promptTokenCount" : 41580,
+    "candidatesTokenCount" : 10366,
+    "totalTokenCount" : 53310,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 41580
+    } ],
+    "thoughtsTokenCount" : 1364,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "partial",
+  "unreviewedSources" : 10,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 26848,
+    "inputTokens" : 41580,
+    "outputTokens" : 10366,
+    "thinkingTokens" : 1364
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796575964939,
+  "requestId" : "c0554d49-edf6-4c26-96cb-6b8fa4c2b083",
+  "elapsedMs" : 27428
+} ]

@@ -1,0 +1,1414 @@
+{
+  "expectedPairs" : 351,
+  "status" : "pair_coverage_complete_not_quality_proof",
+  "reviewedPairs" : 351,
+  "proposedLinks" : [ ],
+  "unreviewedInventorySourceIds" : [ ],
+  "inventoryCompletenessVerified" : false,
+  "decisions" : [ {
+    "id" : "p1",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p2",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p3",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p4",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p5",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p6",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p7",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p8",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p9",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p10",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p11",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p12",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p13",
+    "reason" : "제목과 본문 내용으로 직접적인 조건 종속 관계가 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p14",
+    "reason" : "A를 부가 설명하는 내용으로 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p15",
+    "reason" : "A를 부가 설명하는 내용으로 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p16",
+    "reason" : "A에 대한 세부 설명일 뿐 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p17",
+    "reason" : "A에 대한 세부 설명일 뿐 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p18",
+    "reason" : "A에 대한 세부 설명일 뿐 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p19",
+    "reason" : "A에 대한 세부 설명일 뿐 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p20",
+    "reason" : "서로 다른 방법이나 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p21",
+    "reason" : "서로 다른 방법이나 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p22",
+    "reason" : "서로 다른 주제 및 방법",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p23",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p24",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p25",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p26",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p27",
+    "reason" : "B는 A에 대한 부가적인 설명임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p28",
+    "reason" : "B는 A에 대한 구체적 사례임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p29",
+    "reason" : "B는 A에 대한 구체적 사례임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p30",
+    "reason" : "B는 A에 대한 구체적 사례임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p31",
+    "reason" : "B는 A에 대한 구체적 사례임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p32",
+    "reason" : "서로 다른 방법이나 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p33",
+    "reason" : "서로 다른 방법이나 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p34",
+    "reason" : "서로 다른 주제 및 방법",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p35",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p36",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p37",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p38",
+    "reason" : "서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p39",
+    "reason" : "B는 일반적 설명이며 A의 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p40",
+    "reason" : "B는 A의 예시나 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p41",
+    "reason" : "A와 B는 서로 다른 세부 항목이므로 종속 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p42",
+    "reason" : "A와 B는 서로 다른 세부 항목이므로 종속 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p43",
+    "reason" : "A와 B는 서로 다른 세부 항목이므로 종속 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p44",
+    "reason" : "A와 B는 서로 다른 주제와 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p45",
+    "reason" : "A와 B는 서로 다른 주제와 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p46",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p47",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p48",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p49",
+    "reason" : "A와 B는 서로 다른 주제와 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p50",
+    "reason" : "A와 B는 서로 다른 주제와 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p51",
+    "reason" : "B는 A의 상위 개념에 대한 부연 설명임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p52",
+    "reason" : "A와 B는 동일한 주제 내의 연속된 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p53",
+    "reason" : "A의 목록 항목 중 하나로 B는 개별 세부사항임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p54",
+    "reason" : "A의 목록 항목 중 하나로 B는 개별 세부사항임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p55",
+    "reason" : "A의 목록 항목 중 하나로 B는 개별 세부사항임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p56",
+    "reason" : "A의 목록 항목 중 하나로 B는 개별 세부사항임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p57",
+    "reason" : "A와 B는 서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p58",
+    "reason" : "A와 B는 서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p59",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p60",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p61",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p62",
+    "reason" : "A와 B는 서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p63",
+    "reason" : "A와 B는 서로 다른 작업을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p64",
+    "reason" : "B는 A에 대한 직접적인 조건이나 예외가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p65",
+    "reason" : "A와 B는 시크릿 모드 동작에 대한 내용으로 직접적 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p66",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p67",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p68",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p69",
+    "reason" : "A와 B는 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p70",
+    "reason" : "A와 B는 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p71",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p72",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p73",
+    "reason" : "A와 B는 서로 다른 주제를 다룸",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p74",
+    "reason" : "A와 B는 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p75",
+    "reason" : "A와 B는 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p76",
+    "reason" : "B는 A에 대한 직접적 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p77",
+    "reason" : "A와 B는 독립된 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p78",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p79",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p80",
+    "reason" : "A와 B는 독립된 세부 항목임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p81",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p82",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p83",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p84",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p85",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p86",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p87",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p88",
+    "reason" : "B는 A에 대한 추가적인 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p89",
+    "reason" : "B는 A에 대한 추가적인 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p90",
+    "reason" : "A와 B는 시크릿 모드의 서로 다른 특징을 설명합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p91",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p92",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p93",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p94",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p95",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p96",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p97",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p98",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p99",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p100",
+    "reason" : "B는 A에 대한 추가적인 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p101",
+    "reason" : "B는 A에 대한 추가적인 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p102",
+    "reason" : "A와 B는 시크릿 모드의 서로 다른 특징을 설명합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p103",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p104",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p105",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p106",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p107",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p108",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p109",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p110",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p111",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p112",
+    "reason" : "B는 A에 대한 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p113",
+    "reason" : "B는 A에 대한 배경 정보일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p114",
+    "reason" : "A와 B는 시크릿 모드의 서로 다른 특징을 설명합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p115",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p116",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p117",
+    "reason" : "A와 B는 독립된 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p118",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p119",
+    "reason" : "A와 B는 서로 다른 방법이나 작업을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p120",
+    "reason" : "A와 B는 서로 다른 주제를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p121",
+    "reason" : "B는 세션 종료에 관한 내용으로 A의 시작 조건과 직접적인 관련이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p122",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p123",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p124",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p125",
+    "reason" : "B는 시크릿 모드의 제한 사항에 대한 설명으로 A 해석에 필수적 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p126",
+    "reason" : "B는 시크릿 모드 세션에 대한 설명으로 A 해석에 필수적 조건이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p127",
+    "reason" : "B는 계정 로그인 관련 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p128",
+    "reason" : "B는 사이트 데이터 유지 관련 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p129",
+    "reason" : "B는 북마크 및 다운로드 파일 유지 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p130",
+    "reason" : "B는 시크릿 모드의 한계 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p131",
+    "reason" : "A와 B는 시크릿 모드를 여는 서로 다른 방법(메뉴 사용 vs 키보드 단축키)을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p132",
+    "reason" : "A와 B는 시크릿 모드를 여는 서로 다른 방법(메뉴 사용 vs Mac 단축키)을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p133",
+    "reason" : "B는 쿠키 허용에 관한 내용으로 A의 열기 동작과 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p134",
+    "reason" : "B는 세션 종료에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p135",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p136",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p137",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p138",
+    "reason" : "B는 시크릿 모드 설명으로 A의 메뉴 선택 동작과 직접적 관련이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p139",
+    "reason" : "B는 시크릿 모드 세션 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p140",
+    "reason" : "B는 계정 로그인 관련 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p141",
+    "reason" : "B는 사이트 데이터 유지 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p142",
+    "reason" : "B는 북마크 유지 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p143",
+    "reason" : "B는 시크릿 모드의 한계 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p144",
+    "reason" : "A와 B는 시크릿 모드를 여는 서로 다른 방법(메뉴 사용 vs 키보드 단축키)을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p145",
+    "reason" : "A와 B는 시크릿 모드를 여는 서로 다른 방법(메뉴 사용 vs Mac 단축키)을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p146",
+    "reason" : "B는 쿠키 허용에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p147",
+    "reason" : "B는 세션 종료에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p148",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p149",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p150",
+    "reason" : "B는 창 닫기에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p151",
+    "reason" : "B는 시크릿 모드 설명으로 A의 결과 상태 설명과 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p152",
+    "reason" : "B는 시크릿 모드 세션 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p153",
+    "reason" : "B는 계정 로그인 관련 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p154",
+    "reason" : "B는 사이트 데이터 유지 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p155",
+    "reason" : "B는 북마크 유지 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p156",
+    "reason" : "B는 시크릿 모드의 한계 설명으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p157",
+    "reason" : "A는 창 열림 상태이고 B는 단축키를 다루므로 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p158",
+    "reason" : "A는 창 열림 상태이고 B는 Mac 단축키를 다루므로 서로 다른 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p159",
+    "reason" : "B는 쿠키 허용에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p160",
+    "reason" : "B는 세션 종료에 관한 내용으로 A와 직접적 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p161",
+    "reason" : "서로 다른 작업이나 상황을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p162",
+    "reason" : "서로 다른 운영 체제나 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p163",
+    "reason" : "서로 다른 운영 체제나 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p164",
+    "reason" : "관련성 없는 배경 정보임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p165",
+    "reason" : "관련성 없는 배경 정보임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p166",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p167",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p168",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p169",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p170",
+    "reason" : "서로 다른 방법이나 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p171",
+    "reason" : "서로 다른 운영 체제를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p172",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p173",
+    "reason" : "시크릿 모드 종료와 열기/확인 방법은 별개의 작업임",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p174",
+    "reason" : "별개의 작업이나 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p175",
+    "reason" : "서로 다른 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p176",
+    "reason" : "서로 다른 운영 체제의 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p177",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p178",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p179",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p180",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p181",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p182",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p183",
+    "reason" : "서로 다른 단축키와 메뉴 방식을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p184",
+    "reason" : "서로 다른 운영 체제의 단축키를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p185",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p186",
+    "reason" : "시크릿 창을 여는 단축키와 닫는 방법은 별개의 작업임",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p187",
+    "reason" : "별개의 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p188",
+    "reason" : "서로 다른 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p189",
+    "reason" : "서로 다른 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p190",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p191",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p192",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p193",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p194",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p195",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p196",
+    "reason" : "서로 다른 운영 체제의 단축키를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p197",
+    "reason" : "관련성 없는 내용임",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p198",
+    "reason" : "시크릿 창 단축키와 창 닫기는 별개의 작업임",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p199",
+    "reason" : "별개의 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p200",
+    "reason" : "서로 다른 작업 단계를 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p201",
+    "reason" : "서로 다른 운영체제와 작업에 해당하여 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p202",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p203",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p204",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p205",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p206",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p207",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p208",
+    "reason" : "서로 다른 플랫폼의 단축키 방식을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p209",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p210",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p211",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p212",
+    "reason" : "서로 다른 운영체제의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p213",
+    "reason" : "서로 다른 운영체제의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p214",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p215",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p216",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p217",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p218",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p219",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p220",
+    "reason" : "서로 다른 플랫폼과 기능을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p221",
+    "reason" : "서로 다른 플랫폼의 단축키 방식을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p222",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p223",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p224",
+    "reason" : "서로 다른 플랫폼의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p225",
+    "reason" : "서로 다른 플랫폼의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p226",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p227",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p228",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p229",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p230",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p231",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p232",
+    "reason" : "서로 다른 플랫폼의 단축키 방식을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p233",
+    "reason" : "서로 다른 플랫폼의 단축키 방식을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p234",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p235",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p236",
+    "reason" : "서로 다른 운영체제의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p237",
+    "reason" : "서로 다른 운영체제의 조작 방법을 다룸",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p238",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p239",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p240",
+    "reason" : "B가 A의 해석에 필요한 조건을 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p241",
+    "reason" : "서로 다른 주제 및 방법이므로 종속성이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p242",
+    "reason" : "서로 다른 주제 및 방법이므로 종속성이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p243",
+    "reason" : "서로 다른 주제 및 방법이므로 종속성이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p244",
+    "reason" : "서로 다른 운영 체제 및 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p245",
+    "reason" : "서로 다른 운영 체제 및 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p246",
+    "reason" : "서로 다른 내용이므로 관련이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p247",
+    "reason" : "시크릿 창 닫기와 관련된 부가 설명이나 배경 정보입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p248",
+    "reason" : "서로 다른 운영 체제 및 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p249",
+    "reason" : "서로 다른 운영 체제 및 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p250",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p251",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p252",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p253",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p254",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p255",
+    "reason" : "시크릿 모드 닫기 방법과 개념 간에 직접적인 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p256",
+    "reason" : "서로 다른 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p257",
+    "reason" : "서로 다른 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p258",
+    "reason" : "서로 관련이 없는 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p259",
+    "reason" : "창 닫기 세부 동작에 대한 부가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p260",
+    "reason" : "동일한 문맥 내의 순서 및 부가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p261",
+    "reason" : "서로 다른 운영 체제의 닫기 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p262",
+    "reason" : "서로 다른 운영 체제의 닫기 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p263",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p264",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p265",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p266",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p267",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p268",
+    "reason" : "시크릿 모드 개념과 창 닫기 방법 간에 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p269",
+    "reason" : "서로 다른 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p270",
+    "reason" : "서로 다른 방법을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p271",
+    "reason" : "서로 관련이 없는 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p272",
+    "reason" : "창 닫기 동작에 대한 부가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p273",
+    "reason" : "동일한 문맥 내의 부가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p274",
+    "reason" : "운영 체제별 닫기 방법이 다르므로 구분이 필요합니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p275",
+    "reason" : "운영 체제별 닫기 방법이 다르므로 구분이 필요합니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p276",
+    "reason" : "시크릿 모드 제한 사항과 창 닫기 방법은 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p277",
+    "reason" : "시크릿 모드 제한 사항과 창 닫기 방법은 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p278",
+    "reason" : "시크릿 모드 제한 사항과 창 닫기 방법은 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p279",
+    "reason" : "시크릿 모드 제한 사항과 창 닫기 방법은 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p280",
+    "reason" : "시크릿 모드 제한 사항과 창 닫기 방법은 직접적 조건 관계가 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p281",
+    "reason" : "서로 다른 운영체제에서의 시크릿 모드 종료 방법을 다루므로 관련이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p282",
+    "reason" : "서로 다른 운영체제에서의 시크릿 모드 조작을 다루므로 관련이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p283",
+    "reason" : "서로 다른 운영체제에서의 시크릿 모드 조작을 다루므로 관련이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p284",
+    "reason" : "서로 다른 주제 및 조작 범위를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p285",
+    "reason" : "서로 다른 주제 및 조작 범위를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p286",
+    "reason" : "서로 다른 주제 및 조작 범위를 다룹니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p287",
+    "reason" : "서로 다른 운영체제에서의 시크릿 모드 종료 방법을 다루므로 관련이 없습니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p288",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p289",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p290",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p291",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p292",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p293",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p294",
+    "reason" : "서로 다른 운영체제에서의 조작 방법입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p295",
+    "reason" : "서로 다른 운영체제에서의 조작 방법입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p296",
+    "reason" : "연관성이 없는 배경 정보와 조작 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p297",
+    "reason" : "연관성이 없는 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p298",
+    "reason" : "연관성이 없는 내용입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p299",
+    "reason" : "서로 다른 운영체제에서의 조작 방법입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p300",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p301",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p302",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p303",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p304",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p305",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p306",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p307",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p308",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p309",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p310",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p311",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p312",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p313",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p314",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p315",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p316",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p317",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p318",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p319",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p320",
+    "reason" : "관련 리소스 링크일 뿐 상호 조건 관계가 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p321",
+    "reason" : "A와 B는 관련 자료(다른 주제)일 뿐 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p322",
+    "reason" : "A와 B는 관련 자료(다른 주제)일 뿐 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p323",
+    "reason" : "A와 B는 관련 자료(다른 주제)일 뿐 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p324",
+    "reason" : "A와 B는 관련 자료(다른 주제)일 뿐 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p325",
+    "reason" : "A와 B는 관련 자료(다른 주제)일 뿐 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p326",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p327",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p328",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p329",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p330",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p331",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p332",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p333",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p334",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p335",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p336",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p337",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p338",
+    "reason" : "설문(A)에 대해 B는 배경 정보 수준이므로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p339",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p340",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p341",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p342",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p343",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p344",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p345",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p346",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p347",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p348",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p349",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p350",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p351",
+    "reason" : "도움 요청 안내(A)에 대해 B는 관련 배경 설명일 뿐입니다.",
+    "verdict" : "no_dependency"
+  } ],
+  "unresolvedPairIds" : [ ]
+}

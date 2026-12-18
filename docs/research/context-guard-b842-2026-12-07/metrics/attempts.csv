@@ -1,0 +1,4 @@
+﻿label,requestedModel,model,number,http,elapsedMs,inputTokens,outputTokens,thinkingTokens,classification
+"blender-inventory","gemini-3.5-flash-lite","gemini-3.5-flash-lite","1","200","6893","29206","2377","","PROTOCOL_RECEIVED"
+"blender-inventory-hydrogen","gemini-4-hydrogen","gemini-4-hydrogen","1","503","1534","","","","HTTP_503"
+"blender-inventory-hydrogen","gemini-4-hydrogen","gemini-4-hydrogen","2","0","60019","","","","CLIENT_TIMEOUT"

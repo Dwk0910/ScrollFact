@@ -1,0 +1,34 @@
+{
+  "datasetRole": "first_seen",
+  "candidateUnchanged": true,
+  "overallQualityPass": false,
+  "scope": "Full original source mapping and initial Context Guard only",
+  "bodySegments": 39,
+  "browserMatched": 39,
+  "cards": 1,
+  "exactRestoredQuotes": 2,
+  "unreviewed": [
+    "section-32",
+    "section-33",
+    "section-35"
+  ],
+  "findings": [
+    "No cross-command condition transfer observed in the one generated card",
+    "The anchor source already contains the volume opt-in and named-volume exception; example warning repeats scope rather than supplying a missing qualifier",
+    "Declared links to default warning and second opt-in sentence remain unimplemented; coverage partial",
+    "No material omission from separate source can be concluded solely from absence of other cards; many rules are self-contained"
+  ],
+  "httpCalls": 1,
+  "elapsedMs": 21371,
+  "promptTokens": 9713,
+  "answerTokens": 2791,
+  "thoughtTokens": 7126,
+  "totalTokens": 19630,
+  "productionChanged": false,
+  "limitations": [
+    "No author-list groups in this page, so positive joint-list behavior was not tested here",
+    "Saved DOM check is not installed-extension E2E",
+    "No independent reference-free baseline for model effect",
+    "Does not establish performance across all sites"
+  ]
+}

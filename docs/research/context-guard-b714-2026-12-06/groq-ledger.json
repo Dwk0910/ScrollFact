@@ -1,0 +1,42 @@
+[ {
+  "label" : "npm-qwen-references",
+  "provider" : "groq",
+  "model" : "qwen/qwen3.8-27b",
+  "contract" : "context-quote-references",
+  "reasoningEffort" : "high",
+  "semanticQuality" : "not_scored",
+  "caseSha256" : "bbd1adccb3a74ee4635a003b6797ae7467864399cf0cc0581e9600c079e47049",
+  "capturedRequestSha256" : "9b62441e85a1190e7235beeef59799373f50827582109f37cc4df8ed1391f94a",
+  "requestSha256" : "dd1e1094b1c26490cb060fd77202d682ec07fa1f19bc7f9bcbb2b035a76a9015",
+  "startedAt" : 1796533548374,
+  "status" : "structurally_validated",
+  "reasoningFormat" : "hidden",
+  "attempts" : [ {
+    "number" : 1,
+    "provider" : "groq",
+    "model" : "qwen/qwen3.8-27b",
+    "http" : 200,
+    "rateHeaders" : {
+      "x-ratelimit-limit-requests" : "1000",
+      "x-ratelimit-limit-tokens" : "8000",
+      "x-ratelimit-remaining-requests" : "999",
+      "x-ratelimit-remaining-tokens" : "2144",
+      "x-ratelimit-reset-requests" : "1m26.4s",
+      "x-ratelimit-reset-tokens" : "43.92s"
+    },
+    "providerUsage" : {
+      "total_tokens" : 8353,
+      "completion_tokens" : 2632,
+      "prompt_tokens" : 5721,
+      "reasoning_tokens" : 1024
+    },
+    "classification" : "HTTP_200",
+    "elapsedMs" : 6049
+  } ],
+  "resolvedModel" : "qwen/qwen3.8-27b",
+  "reviewStatus" : "completed",
+  "unreviewedSources" : 0,
+  "httpCalls" : 1,
+  "finishedAt" : 1796533554444,
+  "elapsedMs" : 6070
+} ]

@@ -1,0 +1,43 @@
+{
+  "reviews" : [ {
+    "anchorAction" : "Steam을 통한 거의 모든 구매에 대해 환불 요청",
+    "cardId" : "context-1",
+    "evidenceSourceIds" : [ "section-1", "section-5" ],
+    "fidelity" : "faithful",
+    "reason" : "섹션 1의 광범위한 환불 요청 가능 규정에 대해 섹션 5의 Steam 상점 게임 및 소프트웨어에 대한 2주 및 2시간 제한 기준이 해석을 정확히 한정하고 있으며, 설명과 범위가 원문에 충실합니다.",
+    "relatedAction" : "Steam 상점 게임 및 소프트웨어의 2주 이내 및 2시간 미만 환불 범위 적용",
+    "relationship" : "changes_interpretation"
+  }, {
+    "anchorAction" : "Steam을 통한 거의 모든 구매에 대해 환불 요청",
+    "cardId" : "context-2",
+    "evidenceSourceIds" : [ "section-1", "section-19" ],
+    "fidelity" : "faithful",
+    "reason" : "섹션 1의 일반적인 환불 요청 보장에 대해 섹션 19의 악용 시 기능 차단 조건이 타당하게 제한 및 자격을 부여하며, 설명 내용도 원문과 일치합니다.",
+    "relatedAction" : "환불 기능 악용 시 사용 차단",
+    "relationship" : "changes_interpretation"
+  }, {
+    "anchorAction" : "출시일 이전 구매 게임 환불 시 플레이 시간 2시간 제한 적용",
+    "cardId" : "context-3",
+    "evidenceSourceIds" : [ "section-5", "section-8" ],
+    "fidelity" : "omitted_exception",
+    "reason" : "섹션 8 원문에는 출시 전 언제든 환불 가능한 예외나 14일 환불 기간이 출시일 기준이라는 등의 중요 세부 규정이 존재하나, 카드 설명은 일반 상점 게임 환불 기준과의 동일성만 강조하고 이러한 예외 사항을 누락했습니다. 두 섹션은 동일한 2시간 규칙을 반복하는 관계(repetition)입니다.",
+    "relatedAction" : "Steam 상점 게임 및 소프트웨어 환불 범위 및 제한 적용",
+    "relationship" : "repetition"
+  }, {
+    "anchorAction" : "취소된 구독권의 자동 갱신 중단 및 청구 주기 종료 시까지 권한 유지",
+    "cardId" : "context-4",
+    "evidenceSourceIds" : [ "section-10", "section-11" ],
+    "fidelity" : "unsupported_claim",
+    "reason" : "섹션 11의 구독 취소 및 이용 권한 유지와 섹션 10의 48시간 이내 환불 조건은 서로 다른 행위(구독 취소/권한 유지 vs 48시간 내 환불)를 다루므로 다른 행위(different_action)에 해당합니다. 또한 환불 가능 조건과 함께 적용된다는 설명은 원문의 근거가 부족한 뒷받침되지 않은 주장입니다.",
+    "relatedAction" : "결제 또는 자동 갱신 후 48시간 이내 구독 환불 요청",
+    "relationship" : "different_action"
+  }, {
+    "anchorAction" : "Steam을 통한 거의 모든 구매에 대해 환불 요청",
+    "cardId" : "context-5",
+    "evidenceSourceIds" : [ "section-1", "section-19" ],
+    "fidelity" : "faithful",
+    "reason" : "섹션 1의 광범위한 환불 보증에 대해 섹션 19의 악용 제한 및 가격 인하로 인한 재구매 예외 규정이 올바르게 해석을 한정하고 있으며, 설명과 범위가 원문에 부합합니다.",
+    "relatedAction" : "환불 기능 악용 차단 및 가격 인하 환불 후 재구매 예외 적용",
+    "relationship" : "changes_interpretation"
+  } ]
+}

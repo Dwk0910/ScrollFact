@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ScrollFact",
-  "description": "글 전체의 의견과 현재 문단의 맥락을 원문 옆에서 함께 읽습니다.",
+  "description": "같은 글, 다른 생각. 스크롤로 서로의 이유를 읽다.",
   "version": "0.2.0",
   "minimum_chrome_version": "116",
   "action": {
@@ -24,7 +24,8 @@
   "permissions": [
     "tabs",
     "activeTab",
-    "storage"
+    "storage",
+    "scripting"
   ],
   "host_permissions": [
     "http://*/*",
@@ -35,7 +36,8 @@
       "resources": [
         "src/sidepanel/index.html",
         "deductions.html",
-        "reader.html"
+        "reader.html",
+        "assets/*.js"
       ],
       "matches": [
         "http://*/*",

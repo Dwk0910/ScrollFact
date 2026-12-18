@@ -1,0 +1,30 @@
+{
+  "qualityStatus": "not_passed",
+  "httpCalls": 3,
+  "inputTokens": 27236,
+  "outputIncludingThoughtTokens": 29624,
+  "regression": {
+    "elapsedMs": 17684,
+    "cardsBefore": 3,
+    "cardsAfter": 1,
+    "finding": "무영향 단정은 사라졌으나 이전 두 관계 안내도 없어짐. 개선 인과/완전성 입증 아님."
+  },
+  "unseen": {
+    "elapsedMs": 46280,
+    "sources": 108,
+    "browserMatched": 108,
+    "initialCards": 2,
+    "initialUnreviewed": 13,
+    "repairFailure": "7개 관련 인용이 최대6개 제한에 걸려 보완 트랜잭션 거부",
+    "offlineAfterContractFix": {
+      "cards": 5,
+      "unreviewed": 0,
+      "newCalls": 0
+    },
+    "remainingErrors": [
+      "캐시 파일 크기 제한이 일반 캐시 동작에 영향 없다는 근거 없는 단정",
+      "캐시 허용 조건을 제외 조건/사용자 규칙과 무관한 것으로 읽히게 하는 boundary",
+      "원문 의미 완전성은 reviewed 목록으로 입증되지 않음"
+    ]
+  }
+}

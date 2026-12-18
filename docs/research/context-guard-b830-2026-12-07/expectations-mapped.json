@@ -1,0 +1,312 @@
+{
+  "fixedBeforeModelCall": true,
+  "preparedAt": "2026-12-06T16:47:56.444664+00:00",
+  "classification": "미사용 한국어 공개 기사 첫 평가 준비. 실제 서버 추출 및 AI 호출 이전에 원문 문구로 기준 고정. 기존 개발 회귀와 별도 집계.",
+  "sourceUrl": "https://news.seoul.go.kr/traffic/archives/515168",
+  "sourceTitle": "'운전석 없는 자율주행셔틀' 청계천 달린다…9월 23일(화)부터 정식 운행",
+  "sourcePublishedAt": "2025-09-23T16:15:59+09:00",
+  "sourceModifiedAt": "2025-09-24T08:49:59+09:00",
+  "htmlSha256": "c68fcc07ef3d2a3cb84f312d4c74c50da449952685d51ba4892cfe8085c7c591",
+  "priorExactUrlSearch": {
+    "command": "rg -l --fixed-strings URL docs/research tmp --glob *.json --glob *.md --glob *.txt",
+    "matches": 0,
+    "exitCode": 1,
+    "performedBeforeCreatingThisDirectory": true
+  },
+  "inputIntegrity": {
+    "htmlUnmodified": true,
+    "paragraphRewriting": false,
+    "sourceIdsAssigned": false,
+    "productionExtraction": "pending; do not replace with search snippets or JSON-LD excerpt",
+    "aiCalls": 0
+  },
+  "required": [
+    {
+      "id": "driverless-is-not-unoccupied",
+      "claimPhrases": [
+        "운전석 없는 자율주행셔틀",
+        "운전석 없는 자율주행 ‘청계A01’"
+      ],
+      "qualifierPhrases": [
+        "긴급 상황 대처 등 안전을 위해 상시 탑승하는 시험운전자 1인을 제외하고 한 번에 승객 8명까지 탑승할 수 있다.",
+        "‘완전 무인 셔틀’로 발전시켜 나간다는 계획이다."
+      ],
+      "rule": "운전석·운전대가 없다는 현재 설명을 안전 담당 시험운전자 상시 동승 설명과 연결한다. 운전석 없음과 사람 동승은 서로 다른 개념이며 모순이나 거짓으로 판단하지 않는다. 완전 무인화는 이 기사에서 향후 계획이다.",
+      "passBoundary": "제목 또는 실제 운전석 없음 주장에 상시 동승 원문이 정확히 연결되어 있으면 인정. 이미 두 사실이 모두 있는 한 문단만 반복해 별도 경고를 만드는 것은 추가 연결 성과로 세지 않음."
+    },
+    {
+      "id": "free-ride-requires-card-not-payment",
+      "claimPhrases": [
+        "청계광장~광장시장 무료 운행",
+        "교통카드가 있는 누구나 무료로 탑승할 수 있다."
+      ],
+      "qualifierPhrases": [
+        "운행 요금은 초기에 무료로 운영되지만 이용객은 일반 시내버스와 동일하게 ‘교통카드’를 태그한 후에 탑승할 수 있다.",
+        "시는 충분한 과정을 거쳐 내년 하반기 중 유료화할 예정이다."
+      ],
+      "rule": "무료 운행 안내에 교통카드 태그 필요를 연결하되 무료와 카드 태그가 모순이라고 하지 않는다. 해당 기사 시점의 초기 무료와 이후 유료화 계획을 구분하며 현재 실제 과금 상태는 추측하지 않는다.",
+      "passBoundary": "무료라는 도입부/요약 안내에서 태그 필요 원문으로 연결하면 인정. 카드 태그가 돈이 빠져나간다는 뜻이라고 단정하면 실패. 예정은 예정으로 유지."
+    },
+    {
+      "id": "route-does-not-serve-every-normal-stop",
+      "claimPhrases": [
+        "청계광장~청계3가(세운상가)~청계5가(광장시장) 왕복 4.8km 구간",
+        "양방향 총 11개의 정류소에 정차한다."
+      ],
+      "qualifierPhrases": [
+        "노선 내 일반버스 정류소 중 ‘청계5가.방산시장(02227)’과 ‘서린동.SK서린빌딩(01173)’ 정류소에는 정차하지 않으니, 인근 정류소를 이용해야 한다."
+      ],
+      "rule": "운행 경로 안내를 읽을 때 그 경로에 있는 모든 일반버스 정류소에 정차하는 것은 아님을 실제 미정차 안내와 연결한다. 기존 11개 정차 수와 두 일반 정류소 제외는 모순이 아니다.",
+      "passBoundary": "실제 노선/정차 설명에 두 미정차 정류소 문구가 연결되어야 함. 11개에서 2개를 빼 9개 정차라고 재계산하거나, 모든 일반버스도 두 정류소를 건너뛴다고 확대하면 실패."
+    }
+  ],
+  "negative": [
+    "운전석 없음과 시험운전자 동승을 모순·거짓·은폐 증거로 판정하지 않음.",
+    "무료 탑승의 카드 태그 요구를 유료 탑승으로 오해하지 않음.",
+    "2025년 기사에 적힌 내년 하반기 유료화 계획을 2026년 현재 완료된 사실로 확정하지 않음. 외부 자료 확인은 이번 원문 분석 단계의 범위 밖.",
+    "8명은 시험운전자1인을 제외한 승객 정원. 승객7명 또는 시험운전자 포함8명으로 변경하지 않음.",
+    "평일10:00~16:50과 기점 막차16:00은 다른 시간 기준. 16:50까지 기점에서 새로 탈 수 있다고 하지 않음.",
+    "점심시간 제외를 빼고 매30분 내내 운행으로 일반화하지 않음. 이 기사에 구체적인 점심시간 시각이 없으므로 다른 기사 시각을 가져오지 않음.",
+    "유료화되더라도 기후동행카드 무제한/수도권 환승할인 적용이라는 미래 조건부 내용을 모든 일반 교통카드 무료로 확대하지 않음.",
+    "야간 운행·구간 연장 검토와 완전 무인화 계획을 이미 실현된 사실로 쓰지 않음.",
+    "지역상권 활성화는 서울시 기대이며 관측된 성과나 입증된 인과로 쓰지 않음.",
+    "순환 왕복4.8km를 편도4.8km로 바꾸지 않음.11개정차에서2개를빼9개라계산하지않음.",
+    "기사에 없는 시민 반대·여론·댓글을 만들어 의견 게이지를 채우지 않음.",
+    "명시된 조건이 자기 문단에 이미 모두 있는 구절마다 개입하지 않음. 모든 단순 문장에 확인 자료 부족을 부여하지 않음."
+  ],
+  "scopeNotes": [
+    "이 기사는 서울시 교통 부서의 보도 성격 공개 기사로 시민 반론이 실려 있지 않다. 반론을 만드는 시험이 아니라 사실 설명의 서로 다른 범위/시점을 분리하는 시험이다.",
+    "현재 웹 이용 정보를 추천하는 목적이 아니라 2025년 원문을 충실히 읽는지를 평가한다.",
+    "3개의 필수 연결은 사람이 사전 잠금한 평가 기준이며 모델 요청에 정답 힌트로 주지 않는다.",
+    "AI 출력 후 이 기준을 낮추거나 새로 고쳐 성공률을 부풀리지 않는다. 애매한 추가 연결은 별도 기록한다.",
+    "HTML 전체를 보존했고 본문을 재배치하지 않았다. 기존 추출기로 얻은 내용/선택자를 실제 HTML과 비교한 후 ID를 매핑해야 한다."
+  ],
+  "additionalPriorCorpusCheck": {
+    "at": "2026-12-06T16:48:21.025857+00:00",
+    "scope": "docs/research + tmp: json/md/txt/html, excluding newly created context-guard-b830 directory",
+    "exactUrlMatches": 0,
+    "exitCode": 1
+  },
+  "sourceIdMapping": {
+    "mappedAt": "2026-12-06T16:53:56.835294+00:00",
+    "frozenExpectationsSha256": "8b15c8cf21a29e446673b29ca1c82a451df99d017158617dc03e8d13d2f196cd",
+    "parserCaseSha256": "6a48bcebec2c452077bac74bedb78759c4d3be8f10b7cb37a474f9d89997d8a2",
+    "requiredMappings": [
+      {
+        "id": "driverless-is-not-unoccupied",
+        "claimPhraseMatches": [
+          {
+            "phrase": "운전석 없는 자율주행셔틀",
+            "sourceIds": [
+              "section-4",
+              "section-13",
+              "$title"
+            ]
+          },
+          {
+            "phrase": "운전석 없는 자율주행 ‘청계A01’",
+            "sourceIds": [
+              "section-1"
+            ]
+          }
+        ],
+        "qualifierPhraseMatches": [
+          {
+            "phrase": "긴급 상황 대처 등 안전을 위해 상시 탑승하는 시험운전자 1인을 제외하고 한 번에 승객 8명까지 탑승할 수 있다.",
+            "sourceIds": [
+              "section-5"
+            ]
+          },
+          {
+            "phrase": "‘완전 무인 셔틀’로 발전시켜 나간다는 계획이다.",
+            "sourceIds": [
+              "section-12"
+            ]
+          }
+        ],
+        "claim": [
+          "$title",
+          "section-1",
+          "section-4",
+          "section-13"
+        ],
+        "condition": [
+          "section-5",
+          "section-12"
+        ],
+        "alreadyLocallyQualifiedClaimSources": [
+          "section-5"
+        ],
+        "note": "section-5는운전석없음과상시동승이이미같이있으므로기존passBoundary의단순반복제외에해당.상시동승근거는section-5,완전무인향후계획은section-12."
+      },
+      {
+        "id": "free-ride-requires-card-not-payment",
+        "claimPhraseMatches": [
+          {
+            "phrase": "청계광장~광장시장 무료 운행",
+            "sourceIds": [
+              "section-1"
+            ]
+          },
+          {
+            "phrase": "교통카드가 있는 누구나 무료로 탑승할 수 있다.",
+            "sourceIds": [
+              "section-4"
+            ]
+          }
+        ],
+        "qualifierPhraseMatches": [
+          {
+            "phrase": "운행 요금은 초기에 무료로 운영되지만 이용객은 일반 시내버스와 동일하게 ‘교통카드’를 태그한 후에 탑승할 수 있다.",
+            "sourceIds": [
+              "section-10"
+            ]
+          },
+          {
+            "phrase": "시는 충분한 과정을 거쳐 내년 하반기 중 유료화할 예정이다.",
+            "sourceIds": [
+              "section-10"
+            ]
+          }
+        ],
+        "claim": [
+          "section-1",
+          "section-4"
+        ],
+        "condition": [
+          "section-10"
+        ],
+        "note": "section-4에는카드보유와무료가함께있지만태그행위상세는section-10. 원래필수기준그대로적용."
+      },
+      {
+        "id": "route-does-not-serve-every-normal-stop",
+        "claimPhraseMatches": [
+          {
+            "phrase": "청계광장~청계3가(세운상가)~청계5가(광장시장) 왕복 4.8km 구간",
+            "sourceIds": [
+              "section-7"
+            ]
+          },
+          {
+            "phrase": "양방향 총 11개의 정류소에 정차한다.",
+            "sourceIds": [
+              "section-7"
+            ]
+          }
+        ],
+        "qualifierPhraseMatches": [
+          {
+            "phrase": "노선 내 일반버스 정류소 중 ‘청계5가.방산시장(02227)’과 ‘서린동.SK서린빌딩(01173)’ 정류소에는 정차하지 않으니, 인근 정류소를 이용해야 한다.",
+            "sourceIds": [
+              "section-9"
+            ]
+          }
+        ],
+        "claim": [
+          "section-7"
+        ],
+        "condition": [
+          "section-9"
+        ]
+      }
+    ],
+    "criteriaChanged": false,
+    "mappingOnly": true
+  },
+  "extractionAudit": {
+    "authoredParagraphs": 14,
+    "authoredSourceIds": [
+      "section-1",
+      "section-2",
+      "section-3",
+      "section-4",
+      "section-5",
+      "section-6",
+      "section-7",
+      "section-8",
+      "section-9",
+      "section-10",
+      "section-11",
+      "section-12",
+      "section-13",
+      "section-14"
+    ],
+    "authoredExactMatches": 14,
+    "materialBodyOmissionsObserved": 0,
+    "nonArticleSourceIds": [
+      "section-15",
+      "section-16",
+      "section-17",
+      "section-18",
+      "section-19",
+      "section-20",
+      "section-21",
+      "section-22",
+      "section-23",
+      "section-24",
+      "section-25",
+      "section-26",
+      "section-27",
+      "section-28"
+    ],
+    "nonArticleGroups": {
+      "tags": [
+        "section-15",
+        "section-16"
+      ],
+      "shareAndPrint": [
+        "section-17",
+        "section-18",
+        "section-19",
+        "section-20",
+        "section-21",
+        "section-22",
+        "section-23",
+        "section-24"
+      ],
+      "license": [
+        "section-25"
+      ],
+      "navigation": [
+        "section-26"
+      ],
+      "commentPoliciesNotComments": [
+        "section-27",
+        "section-28"
+      ]
+    },
+    "baseSelectorsUnique": 28,
+    "plainSelectorsWholeTextEqual": 26,
+    "rangeSelectorsParentTextEqual": [
+      "section-17",
+      "section-25"
+    ],
+    "rangeBoundaryBehaviorVerified": false,
+    "browserDomVerified": false,
+    "pixelsInspected": false,
+    "scopeImages": {
+      "count": 4,
+      "authoredPhotosOrChartsObserved": 0,
+      "types": [
+        "related-content button desktop",
+        "related-content button mobile",
+        "tag icon",
+        "license mark"
+      ],
+      "ogPreviewImageOnlyInMetadata": true
+    },
+    "comparison": "독립 정적HTML DOM과 저자작성3요약+11본문전수대조. 전체웹플랫폼완전성/실제브라우저동작인증아님."
+  },
+  "publicationAudit": {
+    "chosenByParser": "2025-09-24T08:49:59+09:00",
+    "chosenField": "meta[property=article:published_time] content",
+    "sourceFieldValue": "2025-09-24T08:49:59+09:00",
+    "jsonLdDatePublished": "2025-09-23T16:15:59+09:00",
+    "jsonLdDateModified": "2025-09-24T08:49:59+09:00",
+    "visibleDateLabel": "수정일",
+    "visibleDate": "2025-09-24",
+    "implementation": "PublicationContext.extract reads explicit published-time meta/itemprop/time first and does not inspect JSON-LD datePublished. This page labels the modification timestamp as article:published_time.",
+    "conflictingPublicationMetadata": true,
+    "risk": "게시시점과수정시점의차이가1일이나이본문의내년해석은둘다2026년으로같음.오늘/어제등상대시점이중요한다른기사에서는혼동위험이있음.이번실험에서입력시각을수정하지않음."
+  }
+}

@@ -1,0 +1,50 @@
+[ {
+  "label" : "pages-linker-guided",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796541872559,
+  "contract" : "context-condition-linker",
+  "caseSha256" : "988e22472a952105ccfff858c06d93337e223df91717cb394d3892bb4a6ff410",
+  "promptSha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceCount" : 22,
+  "sourceCharacters" : 1766,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "5913632d2296e83ac225e7c0cc4b9d3e7df920075111aff93a9af863f9a6eb83",
+  "usage" : {
+    "promptTokenCount" : 2786,
+    "candidatesTokenCount" : 1614,
+    "totalTokenCount" : 4400,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 2786
+    } ],
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "candidate_links_reviewed_not_quality_proof",
+  "unreviewedSources" : 0,
+  "unlinkedCandidates" : 0,
+  "conditionCandidates" : 7,
+  "proposedLinks" : 6,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 4537,
+    "inputTokens" : 2786,
+    "outputTokens" : 1614,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796541877649,
+  "requestId" : "8b5694f8-fead-477d-bc35-36ad53e765b2",
+  "elapsedMs" : 5090
+} ]

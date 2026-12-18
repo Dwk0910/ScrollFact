@@ -1,0 +1,6 @@
+{
+  "case": "r2-case-original-cloudflare.json",
+  "review": "cloudflare-unseen-context-context-review-output.json",
+  "repair": "cloudflare-unseen-context-context-repair-output.json",
+  "output": "cloudflare-offline-repaired-report.json"
+}

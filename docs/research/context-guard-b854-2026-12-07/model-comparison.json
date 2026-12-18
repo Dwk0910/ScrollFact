@@ -1,0 +1,108 @@
+{
+  "records": [
+    {
+      "label": "energystar-statement-inventory-lite",
+      "model": "gemini-3.5-flash-lite",
+      "resolvedModel": "gemini-3.5-flash-lite",
+      "status": "context_structurally_validated",
+      "code": null,
+      "reason": null,
+      "location": null,
+      "elapsedMs": 13876,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 13016,
+          "inputTokens": 34603,
+          "outputTokens": 6540,
+          "thinkingTokens": null
+        }
+      ],
+      "transportMode": "generateContent",
+      "thinkingLevel": "provider_default",
+      "requestedThinkingLevel": "unspecified",
+      "thinkingConfiguration": {},
+      "attemptMs": 45000,
+      "budgetMs": 90000,
+      "usage": {
+        "promptTokenCount": 34603,
+        "candidatesTokenCount": 6540,
+        "totalTokenCount": 41143,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 34603
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "requiredLessons": "complete",
+      "requestSha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92",
+      "requestOrderingVersion": "research-stable-v1",
+      "useCapturedThinking": true
+    },
+    {
+      "label": "energystar-statement-inventory-hydrogen",
+      "model": "gemini-4-hydrogen",
+      "resolvedModel": "gemini-4-hydrogen",
+      "status": "failed",
+      "code": "invalid_reader_output",
+      "reason": "CONTEXT_CONDITION_INVENTORY",
+      "location": "items",
+      "elapsedMs": 53851,
+      "httpCalls": 1,
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-4-hydrogen",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 53365,
+          "inputTokens": 33090,
+          "outputTokens": 3715,
+          "thinkingTokens": 9504
+        }
+      ],
+      "transportMode": "generateContent",
+      "thinkingLevel": "provider_default",
+      "requestedThinkingLevel": "unspecified",
+      "thinkingConfiguration": {},
+      "attemptMs": 90000,
+      "budgetMs": 180000,
+      "usage": {
+        "promptTokenCount": 33090,
+        "candidatesTokenCount": 3715,
+        "totalTokenCount": 46309,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 33090
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3715
+          }
+        ],
+        "thoughtsTokenCount": 9504,
+        "serviceTier": "standard"
+      },
+      "requiredLessons": "complete",
+      "requestSha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92",
+      "requestOrderingVersion": "research-stable-v1",
+      "useCapturedThinking": true
+    }
+  ],
+  "requestsIdenticalAsJson": true,
+  "liteFileSha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92",
+  "hydrogenFileSha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92",
+  "newHttpCalls": 2,
+  "reportedTotalTokens": 87452,
+  "rawThoughtsAndSignaturesStoredInThisAudit": false,
+  "qualityNotAssumedFromHttpStatus": true
+}

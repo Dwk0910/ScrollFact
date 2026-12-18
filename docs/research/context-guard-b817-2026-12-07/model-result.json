@@ -1,0 +1,39 @@
+{
+  "classification": "saved-condition diagnostic on B816 source; not fresh holdout",
+  "httpCalls": 1,
+  "elapsedMs": 10466,
+  "usage": {
+    "promptTokenCount": 30819,
+    "candidatesTokenCount": 3626,
+    "totalTokenCount": 34445,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 30819
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "initialValidation": "rejected due status/targets mismatch",
+  "offlineReplay": "partial after independent-row isolation",
+  "additionalApiCalls": 0,
+  "proposedLinks": 8,
+  "pendingCandidates": 7,
+  "rejectedRowsOrTargets": 7,
+  "requiredGroupsFoundInProposals": 2,
+  "requiredGroups": 4,
+  "passedGroups": [
+    "all-content-scope:27->47",
+    "agent-export-setting:50->54"
+  ],
+  "missingGroups": [
+    "large-export-delivery:30->31 offered but automatic delivery29 not connected",
+    "image-transfer-access:already-qualified33 targeted, broad export/import30/37/38/39 absent"
+  ],
+  "semanticErrors": [
+    "46->47 confuses provider restore after server failure with user full-backup entitlement",
+    "approximately1000 strengthened into a definite threshold in generated target description"
+  ],
+  "completeLessons": "complete",
+  "promoted": false
+}

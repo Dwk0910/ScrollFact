@@ -1,0 +1,41 @@
+[ {
+  "label" : "blender-roles-inventory",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796583261910,
+  "streamResponse" : false,
+  "transportMode" : "internal_production_stages",
+  "contract" : "production-context-review",
+  "caseSha256" : "85abc976f4943d1ee287a8a8bef20f0b9a63ad404202c86b461351de8b1f5942",
+  "promptSha256" : "35e15f1b6801c9a18fe1d1ce2e056849b29ea5941386b8f45a1f671e50874d91",
+  "sourceCount" : 48,
+  "bodySourceCount" : 48,
+  "commentSourceCount" : 0,
+  "sourceCharacters" : 3495,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 45000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestImplementation" : "ContextGuardInventoryCollector",
+  "inventoryBatchSize" : 2147483647,
+  "usage" : {
+    "promptTokenCount" : 29562,
+    "outputIncludingThoughts" : 3800
+  },
+  "status" : "inventory_collected_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 8704,
+    "inputTokens" : 29562,
+    "outputTokens" : 3800,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796583271143,
+  "requestId" : "db7a17e3-6c56-4d7e-8e23-92197cb08743",
+  "elapsedMs" : 9233
+} ]

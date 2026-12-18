@@ -1,0 +1,14 @@
+{
+  "dataEqual": true,
+  "systemInstructionsEqual": true,
+  "schemaSemanticsEqualIgnoringRequiredArrayOrder": true,
+  "strictSingleVariable": false,
+  "serializationDifferences": [
+    "JSON object key order",
+    "schema required-array order"
+  ],
+  "change": "provider default -> explicit MEDIUM",
+  "requiredLessons": "complete101",
+  "sourceCountIncludingTitle": 75,
+  "plannedHttpCalls": 1
+}

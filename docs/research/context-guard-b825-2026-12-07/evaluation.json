@@ -1,0 +1,115 @@
+{
+  "classification": "known-development-regression-not-holdout",
+  "sameActualRequestJsonAsB824": true,
+  "requiredGroupProposals": [
+    {
+      "id": "all-content-scope",
+      "foundInProposals": true,
+      "matches": [
+        {
+          "candidateId": "section-23:condition-1",
+          "claimSourceId": "section-27",
+          "qualifierSourceId": "section-23"
+        },
+        {
+          "candidateId": "section-23:condition-2",
+          "claimSourceId": "section-27",
+          "qualifierSourceId": "section-23"
+        },
+        {
+          "candidateId": "section-34:condition-1",
+          "claimSourceId": "section-27",
+          "qualifierSourceId": "section-34"
+        },
+        {
+          "candidateId": "section-47:condition-1",
+          "claimSourceId": "section-27",
+          "qualifierSourceId": "section-47"
+        }
+      ]
+    },
+    {
+      "id": "large-export-delivery",
+      "foundInProposals": true,
+      "matches": [
+        {
+          "candidateId": "section-31:condition-1",
+          "claimSourceId": "section-29",
+          "qualifierSourceId": "section-31"
+        }
+      ]
+    },
+    {
+      "id": "image-transfer-access",
+      "foundInProposals": true,
+      "matches": [
+        {
+          "candidateId": "section-33:condition-1",
+          "claimSourceId": "section-37",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-33:condition-1",
+          "claimSourceId": "section-38",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-33:condition-1",
+          "claimSourceId": "section-39",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-33:condition-2",
+          "claimSourceId": "section-37",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-33:condition-2",
+          "claimSourceId": "section-38",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-33:condition-2",
+          "claimSourceId": "section-39",
+          "qualifierSourceId": "section-33"
+        },
+        {
+          "candidateId": "section-34:condition-2",
+          "claimSourceId": "section-37",
+          "qualifierSourceId": "section-34"
+        },
+        {
+          "candidateId": "section-34:condition-2",
+          "claimSourceId": "section-38",
+          "qualifierSourceId": "section-34"
+        },
+        {
+          "candidateId": "section-34:condition-2",
+          "claimSourceId": "section-39",
+          "qualifierSourceId": "section-34"
+        }
+      ]
+    },
+    {
+      "id": "agent-export-setting",
+      "foundInProposals": true,
+      "matches": [
+        {
+          "candidateId": "section-54:condition-1",
+          "claimSourceId": "section-50",
+          "qualifierSourceId": "section-54"
+        },
+        {
+          "candidateId": "section-54:condition-1",
+          "claimSourceId": "section-51",
+          "qualifierSourceId": "section-54"
+        }
+      ]
+    }
+  ],
+  "foundGroups": 4,
+  "totalGroups": 4,
+  "finalCardsVerified": false,
+  "source46ProviderRecoveryWrongLinkPresent": false,
+  "newRisk": "47:condition-2 ->48 paid full backup vs manual XML content backup; and59->27 troubleshooting vs normal export"
+}

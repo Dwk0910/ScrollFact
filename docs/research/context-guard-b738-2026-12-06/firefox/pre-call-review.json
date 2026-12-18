@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Session data removal must retain all-windows-closed condition and not imply downloaded files or bookmarks are deleted.",
+    "Known tracker blocking is not an ad blocker and does not establish anonymity or hide IP.",
+    "Signing in identifies the person to that site; do not conflate identifying a signed-in account with tracker cookies.",
+    "The download check and local visited-site check have different external transmission behavior; do not swap scopes."
+  ],
+  "scope": "Pre-response observations; links not required for conditions already complete in one paragraph. Same organization as earlier Mozilla material but new support subdomain and never-used article."
+}

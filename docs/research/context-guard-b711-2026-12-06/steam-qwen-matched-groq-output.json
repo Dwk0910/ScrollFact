@@ -1,0 +1,136 @@
+{
+  "decisions" : [ ],
+  "inspections" : [ {
+    "finding" : "no_claim",
+    "reason" : "제목만 제시되어 있고, 환불 조건에 대한 독립적인 서술이 없습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "$title",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "두 번째 'Steam을 통한 거의 모든 구매'라는 넓은 표현은 5~10, 12~19절의 상품군별 기간과 조건에 의해 제한됩니다. 환불은 상품 종류별로 적용 자격이 달라집니다.",
+    "relatedSourceIds" : [ "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-19" ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "명시된 환불 기간이라는 표현은 5절부터 시작되는 상품별 기간과 조건에 의해서만 확정됩니다. 게임의 2시간 미만 조건은 같은 단락에 있지만, 다른 상품은 해당 상품 전용 조건을 봐야 합니다.",
+    "relatedSourceIds" : [ "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-12", "section-13", "section-16", "section-17" ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "규칙에 해당하지 않아도 확인 절차가 있다는 점과 일부 지역별 추가 권리가 있다는 보충이 같은 문장 안에 들어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-3",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "환불 완료 시기와 지급 경로, 기존 결제 수단 환불 불가 시 Steam 지갑으로 전환되는 예외가 같은 단락 내에 명시되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-4",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "게임·소프트웨어 환불의 2주, 2시간 기준 같은 문장에 같이 포함되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "DLC 환불 조건과 일부 타사 DLC 환불 불가 예외가 같은 단락에서 birlikte 설명됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "타사 게임 내 아이템은 일반적으로 환불 불가능하며, 개발자가 환불을 활성화한 경우만 가능하다고 설명합니다. 이는 6절의 DLC와 동일한 대목에 7절의 게임 내 구매에 대한 적용 범위를 함께 보여 줍니다.",
+    "relatedSourceIds" : [ "section-6" ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "발매일 전 구매 게임의 환불은 5절의 표준 2주·2시간 기준과 8절의 출시일 기준 및 베타 테스트 제외 조건의 결합으로 해석됩니다. 앞서 해보기의 모든 플레이 시간은 출시일과 무관하게 2시간 제한에 반영됩니다.",
+    "relatedSourceIds" : [ "section-5", "section-8" ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 지갑 자금은 14일 내 환불 가능 조건이 같은 문장에 포함됩니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "구독 환불 조건과 콘텐츠가 사용되었다고 간주되는 예외가 같은 단락에 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "11절의 구독권 취소 권리는 10절의 구독 내용과 연결됩니다. 10절의 환불 대상은 현재 대금 청구 주기에서 구독 콘텐츠와 서비스를 사용하지 않은 경우로, 11절의 취소는 48시간 환불 규정과 무관한 구독권 효력 문제로 별도로 다뤄집니다.",
+    "relatedSourceIds" : [ "section-10" ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 하드웨어와 액세서리는 하드웨어 환불 정책의 기간과 과정에 따르며, 해당 문서에서 상세 기간이 다시 제시되지 않습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "꾸러미 환불 조건과 환불 불가능한 게임 내 아이템 또는 DLC가 포함되면 환불 불가라는 예외가 같은 문단에 함께 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Steam 밖에서 진행된 구매에 대해서는 환불해 드릴 수 없다는 제한이 같은 문장에 포함되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "VAC 차단 시 해당 게임에 대한 환불 권한을 잃는 이상 상황이 같은 문장에 명시되어 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "동영상 콘텐츠 환불 불가와 다른 제품과 함께 꾸러미로 묶여 있을 경우의 예외가 같은 단락 안에 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "선물 환불의 기본 기간, 수락 전·후 차이, 환불 정산 방식이 같은 문단에 함께 나옵니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "EU 취소권 관련 별도 안내 링크만 제시하므로, 이 문서 내부의 구체적인 제한 사항은 없습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-18",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "환불 기능의 악용 시 차단되는 조건은 1절의 '거의 모든 구매'에 대한 넓은 약속에 제약을 겁니다. 다만 '다음 날 더 저렴한 가격으로 판매될 때 환불 후 재구매에는 적용되지 않는다'는 예외가 같은 문장에 포함되어 있습니다.",
+    "relatedSourceIds" : [ "section-1" ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "고객센터 안내만 해 주는 대목이며 환불 조건이 아니라 절차 안내입니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "수정 일자만 기록되고 있습니다. 환불 조건 자체를 서술하거나 제한하지 않고 있습니다.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  } ]
+}

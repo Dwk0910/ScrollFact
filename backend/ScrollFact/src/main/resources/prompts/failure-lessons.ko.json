@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": "1-b776-b781-b782-b818-b847",
   "purpose": "원문 의미 보존을 위한 누적 오답 교육. 전체 예시를 실제 요청에 포함하며 예시는 현 입력의 근거가 아님.",
   "examples": [
     {
@@ -908,6 +908,561 @@
       "good": "댓글에서 ‘재매이’라고 부른 대상은 한 일이 없다고 평가해요. 구체적으로 누구를 가리키는지는 제공된 원문만으로 확정하지 않아요. 관점 이름: ‘재매이’의 기여 부인",
       "boundary": "분명히 개미 투자자라고 쓴 댓글은 개인 투자자로 설명해도 된다. 구체적 신원만 불명확한 것이므로 비판하는 입장까지 분석 불가로 지우지 않는다. 별칭에 대한 새로운 정치인 이름을 추정해 붙이지 않는다.",
       "provenance": "B676 installed Whale original response: comment-1 changed 재매이 to 개미; manually compared with exact source."
+    },
+    {
+      "id": "B772-OPPOSING",
+      "title": "반대 입장을 공방이라는 한 관점으로 합치지 않기",
+      "source": "I'm using both. The files I'm talking about are correctly in zotero local storage, they used to be available in web storage. But It's not the case anymore.\n\nThe others files (those I dont use too much are in webdav)\n\nI send an screenshoot of my local zotero storage, it makes 172MB, my web storage do 0,3MB (even snapshot sync is not working) and they were always in web libray !\n다른 작성자: You can't use both. WebDAV and Zotero File Storage are alternatives. You can see in your sync settings which one you use (which is WebDAV right now).",
+      "bad": "WebDAV와 Zotero 스토리지의 동시 사용 가능 여부 공방 — 두 작성자를 같은 그룹으로 배정",
+      "why": "같은 대화 주제라는 것과 같은 입장이라는 것은 다르다. 함께 사용한다는 주장과 동시에 사용할 수 없다는 설명을 합치면 의견 차이가 사라진다.",
+      "good": "함께 사용하며 과거에는 파일이 보였다는 주장과, 두 저장소는 대안이므로 동시에 쓸 수 없다는 설명을 별도 관점으로 구분해요.",
+      "boundary": "같은 대상에 같은 입장과 같은 이유를 표현만 달리한 의견은 함께 묶어도 된다.",
+      "provenance": "B772 actual perspective group and original comments 9/10; grouping description faithfully paraphrases returned membership."
+    },
+    {
+      "id": "B772-REQUEST",
+      "title": "정보 요청과 그 정보를 제출한 응답을 같은 입장으로 묶지 않기",
+      "source": "You haven't followed step 5 correctly:\n\na) It's asking you to provide the \"URL from the web library where you're not able to access the file\" and\nb) you're providing error report IDs, not debug IDs (how to get debug is linked in the post). Also, make sure to provide the debug, as specified, for this exact operation: \"for the first sync after performing Reset File Sync History, followed by a successful opening of the file locally, and post it to the Zotero Forums.\"\n응답: Thank you for these details.\na) URL of web library https://www.zotero.org/tuessday/tags/📲/items/33HPB63C/library\n\nb) Debug ID : D200345997 (Activated just after reset File Sync History) Doing : 1 - Syncronisation, 2 ) open File in zotero deskpot\n\nI hope it's ok now\nThank you again",
+      "bad": "디버그 ID 및 웹 라이브러리 URL 제출 요구와 응답 — 두 댓글을 같은 그룹으로 배정",
+      "why": "정보를 요구하는 역할과 요청받은 정보를 제공하는 역할은 같은 입장이라는 뜻이 아니다.",
+      "good": "웹 라이브러리 URL과 디버그 ID를 요청하는 설명과, 그 정보를 제출한 응답을 구분해요.",
+      "boundary": "대화 순서를 설명할 때는 요청과 응답을 연결해 읽을 수 있지만 의견 분포의 한 입장으로 합치지는 않는다.",
+      "provenance": "B772 actual group for comments6/7; membership paraphrased."
+    },
+    {
+      "id": "B772-PURPOSE",
+      "title": "명시하지 않은 제출 목적을 이유에 채우지 않기",
+      "source": "Thank you for these details.\na) URL of web library https://www.zotero.org/tuessday/tags/📲/items/33HPB63C/library\n\nb) Debug ID : D200345997 (Activated just after reset File Sync History) Doing : 1 - Syncronisation, 2 ) open File in zotero deskpot\n\nI hope it's ok now\nThank you again",
+      "bad": "안내받은 대로 올바른 정보를 제출하기 위함이다.",
+      "why": "영수증이나 진단 정보를 제공했다는 행위만으로 그 목적을 저자가 밝힌 이유처럼 만들어서는 안 된다.",
+      "good": "요청받은 URL과 디버그 ID를 제공했어요. 별도 이유는 원문에 명시되어 있지 않아요.",
+      "boundary": "명시된 인과나 목적이 실제로 있을 때는 보존한다. 옆 문장을 자동으로 이유로 붙이지 않는다.",
+      "provenance": "B772 exact returned reason; comment comment-7"
+    },
+    {
+      "id": "B772-TWO-REQUIREMENTS",
+      "title": "두 개의 미충족 요구를 하나의 대체 관계로 바꾸지 않기",
+      "source": "You haven't followed step 5 correctly:\n\na) It's asking you to provide the \"URL from the web library where you're not able to access the file\" and\nb) you're providing error report IDs, not debug IDs (how to get debug is linked in the post). Also, make sure to provide the debug, as specified, for this exact operation: \"for the first sync after performing Reset File Sync History, followed by a successful opening of the file locally, and post it to the Zotero Forums.\"",
+      "bad": "웹 라이브러리 URL 대신 오류 보고 ID를 제공했고 디버그 ID를 제출하지 않았기 때문이다.",
+      "why": "URL을 제공하라는 요구와 오류 보고 ID가 아닌 Debug ID를 달라는 요구는 별개다. URL 대신 오류 ID를 냈다는 하나의 관계로 바꾸면 진단 내용이 달라진다.",
+      "good": "웹 라이브러리 URL이 필요하고, 오류 보고 ID와 별도로 지정된 작업의 Debug ID도 필요하다고 설명해요.",
+      "boundary": "명시된 인과나 목적이 실제로 있을 때는 보존한다. 옆 문장을 자동으로 이유로 붙이지 않는다.",
+      "provenance": "B772 exact returned reason; comment comment-6"
+    },
+    {
+      "id": "B772-RULE-CAUSE",
+      "title": "현재 설정 관찰을 일반 규칙의 이유로 바꾸지 않기",
+      "source": "You can't use both. WebDAV and Zotero File Storage are alternatives. You can see in your sync settings which one you use (which is WebDAV right now).",
+      "bad": "현재 설정에서 WebDAV를 사용하고 있음을 동기화 설정에서 확인할 수 있기 때문이다.",
+      "why": "현재 WebDAV 설정이라는 관찰이 두 저장 방식이 대안 관계라는 일반 규칙의 원인이 되는 것은 아니다.",
+      "good": "작성자는 두 저장소가 대안 관계라고 설명하고, 현재 어느 방식을 쓰는지는 동기화 설정에서 확인할 수 있다고 덧붙여요.",
+      "boundary": "명시된 인과나 목적이 실제로 있을 때는 보존한다. 옆 문장을 자동으로 이유로 붙이지 않는다.",
+      "provenance": "B772 exact returned reason; comment comment-10"
+    },
+    {
+      "id": "B773-BELIEF",
+      "title": "작성자의 추측을 기술적 확정 사실로 바꾸지 않기",
+      "source": "I believe in Python those two statements will generate the same bytecode so you're not even losing any efficiency.",
+      "bad": "비교 연산이 불리언 연산보다 우선순위가 높아 항상 먼저 수행되며, 우선순위 규칙이 복잡해 가독성과 의도 소통을 위해 괄호가 도움이 되고 파이썬에서 동일한 바이트코드를 생성하므로 효율성 저하도 없기 때문이다",
+      "why": "I believe가 붙은 바이트코드 동일성 판단을 효율성 저하가 없다는 확정 사실로 썼다. 이유 필드에서도 원문의 확신 수준을 유지해야 한다.",
+      "good": "작성자는 두 구문이 같은 바이트코드를 만들 것으로 생각하며, 그 판단에 따르면 효율성 손해도 없다고 봐요.",
+      "boundary": "원문이 확정적으로 밝힌 다른 우선순위 설명까지 모두 추측으로 낮출 필요는 없다. 문장별 확신 수준을 유지한다.",
+      "provenance": "B773 exact source sentence and returned comment1 reason."
+    },
+    {
+      "id": "B773-UNANSWERED",
+      "title": "모른다고 한 원인을 AI 지식으로 대신 답하지 않기",
+      "source": "I just met a similar question. My conditional statement is\n\n\nif count1==0 & count2==0 & count3==0:\n\n\n\nThe first result is True, the second is False, and the third is True. Intuitively, the result for this conditional statement is true. However, it's false. But the result for the following sentence is correct；\n\n\nif (count1==0) & (count2==0) & (count3==0): \n\n\n\nI still have not figured out why this happening.",
+      "bad": "연산자 우선순위 등으로 인해 직관과 다른 결과가 나오며, 괄호를 썼을 때와 결과가 달라지는 이유를 아직 파악하지 못했다",
+      "why": "원문은 결과가 달라지는 이유를 아직 모르겠다고 했다. 우선순위 때문이라는 진단은 이 작성자가 밝힌 내용이 아니다.",
+      "good": "괄호 유무에 따라 결과가 달라지는 현상을 제시하고, 그 이유는 아직 이해하지 못했다고 말해요.",
+      "boundary": "별도의 문제 해결 요청이라면 근거를 갖춰 설명할 수 있지만 원문 의견 해석에 해결책을 몰래 섞지 않는다.",
+      "provenance": "B773 exact returned comment7 position; technical diagnosis added."
+    },
+    {
+      "id": "B773-DESCRIPTION",
+      "title": "필수는 아니라는 설명에 사용 자제 권고를 덧씌우지 않기",
+      "source": "In Python and many other programming languages, parentheses are not required for every expression with multiple operators. This is because operators have a defined precedence. See the table here (Section 5.15) for information on operator precedence in Python. \n\n\n\nYou can draw an analogy to arithmetic. These expressions are equivalent:\n\n\n\n5 * 5 + 3\n\n(5 * 5) + 3\n\n\n\n\nIf you mean to add three first, then you need to use the parentheses like this:\n\n\n\n5 * (5 + 3)\n별도 답변: I was always thinking that this is part of PEP8, but apparently it's not. However in all examples you meet in PEPs, code samples and documentation you never see redundant parentheses (there is even such an inspection in PyCharm, for example).\n\n\n\nGeneral recommendation is to use parentheses only if it improves readability or you actually want to change the order of expression calculation (such as (a or b) and c).\n\n\n\nDo:\n\n\n\n  if (first_expr or second_expr) and third_expr:    \n\n  if first_expr or second_expr:\n\n\n\n\nDon't:\n\n\n\n  if ((first_expr or second_expr) and third_expr):    \n\n  if (first_expr):\n\n  if (first_expr or (second_expr and third_expr)):\n\n\n\n\nIn your code sample, parentheses are completely redundant, just use if socket.gethostname() == \"bristle\" or socket.gethostname() == \"rete\": (in production code, of course, in will be much more readable, but that's rather off-topic now)",
+      "bad": "연산자 우선순위에 따른 괄호 불필요 및 불필요한 괄호 사용 자제 권장 — 댓글4와6을 함께 배정",
+      "why": "항상 필수는 아니라는 기능 설명은 불필요한 괄호를 피하자는 문체 권고와 동일하지 않다.",
+      "good": "연산 우선순위 때문에 모든 표현식에 괄호가 필수는 아니라는 설명과, 가독성·계산 순서 변경 외의 괄호 사용을 줄이자는 권고를 구분해요.",
+      "boundary": "기능 설명과 권고가 같은 댓글에 함께 명시되어 있다면 둘 다 보존한다.",
+      "provenance": "B773 exact label and returned membership, paraphrased as a bad grouping."
+    },
+    {
+      "id": "B774-CONDITIONAL-RESULT",
+      "title": "조건이 성립하면 추적할 가치가 적다는 판단을 정상 작동 보장으로 바꾸지 않기",
+      "source": "If it is working at more typical stabilization shutter speeds (say 1/30th), it is likely not worth pursuing.",
+      "bad": "일반적인 손떨림 방지 셔터 속도에서는 문제가 되지 않을 수 있으며, 다른 VC 렌즈로 테스트하거나 매뉴얼을 확인해 볼 수 있다고 덧붙여요.",
+      "why": "일반적인 셔터 속도에서 정상 작동한다는 것은 먼저 확인해야 할 조건이다. 그 속도에서는 문제가 안 될 수 있다고 예측하는 말로 바꾸면 조건과 결과가 뒤집힌다.",
+      "good": "1/30초 같은 보통의 손떨림 보정 셔터 속도에서 정상적으로 작동한다면, 이 문제를 더 추적할 필요성은 크지 않을 수 있다고 봐요.",
+      "boundary": "원문도 추적 가치에 대한 가능성 판단이지 고장이 없다는 보증이 아니다.",
+      "provenance": "B774 exact source sentence and candidate comment1 qualification."
+    },
+    {
+      "id": "B774-EXPLICIT-REASON",
+      "title": "이유를 지어내지 말라는 규칙 때문에 실제 이유까지 지우지 않기",
+      "source": "When using a tripod you're supposed to turn VC/IS/OS/(any image stabilisation) off, with the exception of certain more expensive lenses which have a special mode for use on a tripod. This effect is pretty common and often a cause of problems like this. You should turn stabilisation off even during bright days when you have fast shutter speeds to eliminate any possibility of it interfering with the shot.\n\n\n\nI'm afraid no stabilisation is 100% perfect.",
+      "bad": "reason: \"\"",
+      "why": "원문은 촬영 간섭 가능성을 없애기 위한 권고와 안정화 기능이 완벽하지 않다는 이유를 명시한다. 이유가 없다고 표시하면 실제 설명을 지운다.",
+      "good": "삼각대용 특수 모드 렌즈는 예외로 두되, 촬영에 간섭할 가능성을 없애기 위해 안정화 기능을 끄라고 권해요.",
+      "boundary": "단순 인사·자료 제출처럼 이유가 실제로 명시되지 않은 경우에는 빈 이유가 맞다.",
+      "provenance": "B774 exact empty reason in candidate comment7; omission lesson, not a fabricated model quotation."
+    },
+    {
+      "id": "B775-MULTI-OMISSION",
+      "title": "여러 입장을 출력했다는 수량으로 조건 보존을 대신하지 않기",
+      "source": "All that said, most vendors recommend vibration control be turned off when locked down on a tripod; a few lenses may have a \"tripod mode\". If it is working at more typical stabilization shutter speeds (say 1/30th), it is likely not worth pursuing.",
+      "bad": "[누락 유형] 댓글1을 8개 입장으로 나눴지만 삼각대 모드 예외와 정상 작동 시 추가 추적 판단은 어느 입장에도 없음.",
+      "why": "배열에 입장이 많거나 원문 ID가 있어도 필요한 예외가 들어갔다는 뜻은 아니다.",
+      "good": "삼각대에 고정하면 보정 기능을 끄라는 일반 권고와, 삼각대 모드가 있는 일부 렌즈의 예외를 함께 설명해요. 일반 속도에서 정상 작동하는 경우 추가 추적 가치가 낮을 수 있다는 판단도 따로 보존해요.",
+      "boundary": "내용이 없는 감사나 반복까지 각각 입장으로 만들 필요는 없다. 필요한 조건의 보존과 출력 개수는 별개다.",
+      "provenance": "B775 human audit of actual positions for comment1. bad describes omission, not verbatim generated prose."
+    },
+    {
+      "id": "B695-PURPOSE-LIMIT",
+      "title": "이용 목적 설명을 유일한 허용 조건으로 강화하지 않기",
+      "source": "안내문은 공항으로 가는 이용 목적을 설명하고 특정 역에서는 하차 가능, 승차 불가라고 밝힌다.",
+      "bad": "출국 목적일 때만 이용할 수 있어요.",
+      "why": "이용 목적 소개에 ‘만’이라는 제한을 추가했다.",
+      "good": "안내된 역에서는 하차할 수 있지만 그 역에서 승차할 수는 없어요.",
+      "boundary": "명시된 자격 제한이 있을 때만 유일 조건으로 설명한다.",
+      "provenance": "Generalized teaching contrast based on documented B695 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B697-WRONG-EXCEPTION",
+      "title": "예외는 같은 주제가 아니라 해석이 달라지는 주장에 연결",
+      "source": "추적 방지를 위한 사이트별 격리 설명, 별도의 first-party 쿠키 기능 설명, Storage Access API 예외가 있다.",
+      "bad": "Storage Access API는 first-party 쿠키 기능의 예외예요.",
+      "why": "예외가 제한하는 격리 주장 대신 인접한 다른 기능에 붙였다.",
+      "good": "Storage Access 예외는 사이트별 격리 주장의 적용 범위와 함께 읽어요.",
+      "boundary": "기술 용어가 같거나 같은 문단 근처에 있다는 이유만으로 예외 관계를 만들지 않는다.",
+      "provenance": "Generalized teaching contrast based on documented B697/B698 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B707-NO-GUARANTEE",
+      "title": "다른 기능에는 영향이 없다는 보장을 만들지 않기",
+      "source": "원문은 캐시 가능한 파일 크기에 제한이 있다고 설명한다.",
+      "bad": "캐시 가능한 파일 크기 제한은 일반적인 캐시 동작에 영향을 미치지 않는다.",
+      "why": "특정 기능의 제한에서 다른 기능의 무영향 보장이 따라오지 않는다.",
+      "good": "파일 크기 제한을 캐시 가능성 설명과 함께 확인해야 해요. 다른 동작에 영향이 없다는 보장은 이 원문으로 확인할 수 없어요.",
+      "boundary": "그 문서가 명시적으로 무영향을 설명할 때는 그 범위만 보존한다.",
+      "provenance": "Generalized teaching contrast based on documented B707/B708 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B709-TIME-ORIGIN",
+      "title": "기간과 누적 사용량의 기준 시점을 섞지 않기",
+      "source": "환불 안내는 출시 후 신청 기간과 누적 플레이시간 한도를 별개로 설명한다.",
+      "bad": "기간과 플레이시간 두 한도 모두 출시일부터 계산해요.",
+      "why": "서로 다른 조건에 동일한 시작 시점을 붙였다.",
+      "good": "신청 기간의 기준 시점과 누적 플레이시간 계산 범위를 각각 원문대로 확인해요.",
+      "boundary": "원문에서 같은 기준 시점이라고 명시한 조건은 함께 설명할 수 있다.",
+      "provenance": "Generalized teaching contrast based on documented B709/B710 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B710-EQUALITY",
+      "title": "상한의 등호를 삭제하지 않기",
+      "source": "2시간을 넘지 않고",
+      "bad": "2시간 미만",
+      "why": "2시간을 포함하는 조건을 제외하는 조건으로 바꿨다.",
+      "good": "2시간 이하여야 해요.",
+      "boundary": "읽기 쉽게 바꾸되 미만/이하,초과/이상 경계는 유지한다.",
+      "provenance": "Generalized teaching contrast based on documented B710 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B710-REQUEST",
+      "title": "신청할 수 있음을 결과 보장으로 바꾸지 않기",
+      "source": "원문은 조건에 따라 환불을 요청할 수 있다고 설명한다.",
+      "bad": "조건을 충족하면 환불돼요.",
+      "why": "요청 가능과 최종 처리 결과는 다르다.",
+      "good": "조건에 해당하면 환불을 요청할 수 있어요.",
+      "boundary": "원문이 자동 환불을 명시한 경우에만 확정 처리로 설명한다.",
+      "provenance": "Generalized teaching contrast based on documented B710/B719 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B713-CROSS-PRODUCT",
+      "title": "다른 상품의 환불 조건을 옮기지 않기",
+      "source": "Valve 게임 내 아이템, 타사 아이템, DLC는 각각 다른 항목과 조건으로 설명된다.",
+      "bad": "판매 페이지 표시가 비슷하므로 DLC 조건을 게임 내 아이템 조건으로 연결해요.",
+      "why": "비슷한 판매 표시가 같은 상품 범위라는 근거가 아니다.",
+      "good": "각 조건이 적용되는 상품 종류와 구매 행위를 먼저 구분해요.",
+      "boundary": "동일한 상품을 명시적으로 참조하는 교차 설명은 연결할 수 있다.",
+      "provenance": "Generalized teaching contrast based on documented B713/B719 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B716-TIME-SCOPE",
+      "title": "게시 시점과 무관한 조건을 오래된 항목의 조건으로만 설명하지 않기",
+      "source": "목록은 게시 시점과 무관하게 적용되는 조건을 설명한다.",
+      "bad": "72시간이 지난 오래된 패키지에 필요한 조건이에요.",
+      "why": "일부에 적용되는 경우만 설명해 전체 적용 범위를 좁혔다.",
+      "good": "게시 시점과 무관하게 적용되는 조건이라고 원문의 범위를 밝혀요.",
+      "boundary": "그 설명이 실제로 오래된 항목에도 적용된다는 사실 자체를 허위라고 판정하지 않는다. 전달 범위의 누락과 거짓을 구분한다.",
+      "provenance": "Generalized teaching contrast based on documented B716/B721 corrected audit manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B748-ACTION",
+      "title": "시작 조작과 종료 시 삭제 조건을 혼동하지 않기",
+      "source": "시크릿 창을 여는 단축키와 시크릿 세션을 끝냈을 때 데이터가 삭제되는 조건은 별개다.",
+      "bad": "새 창 단축키는 데이터 삭제 조건이에요.",
+      "why": "같은 기능의 시작 방법이 종료·삭제 조건을 뜻하지 않는다.",
+      "good": "열기 방법, 세션 종료 정의, 종료 시 삭제·유지되는 자료를 각각 올바른 행위에 연결해요.",
+      "boundary": "시작 방법의 부연 설명 자체가 거짓은 아니지만 삭제 조건 경고로 표시하지 않는다.",
+      "provenance": "Generalized teaching contrast based on documented B748/B749 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B750-SAME-WORD",
+      "title": "쿠키 허용 규칙을 쿠키 보관 기간의 조건으로 바꾸지 않기",
+      "source": "원문에는 쿠키를 허용하는 규칙과 쿠키가 보관되는 기간 설명이 있다.",
+      "bad": "쿠키 허용 정책이 쿠키 보관 기간의 조건이에요.",
+      "why": "같은 단어를 쓰지만 동작과 적용 차원이 다르다.",
+      "good": "쿠키 허용 여부와 보관·삭제 시점을 따로 확인하고, 실제로 연결을 밝힌 경우에만 조건으로 묶어요.",
+      "boundary": "한 규칙이 다른 규칙을 명시적으로 제한한다면 연결한다.",
+      "provenance": "Generalized teaching contrast based on documented B750 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B757-ANIMAL",
+      "title": "연구 대상의 제한이 제목 밖에 있다고 자기완결로 판정하지 않기",
+      "source": "제목은 효과를 넓게 소개하지만 본문은 늙은 쥐를 대상으로 한 실험이라고 밝힌다.",
+      "bad": "제목은 자체로 완결되어 있어 연구 대상과 연결할 필요가 없어요.",
+      "why": "제목의 넓은 표현을 이해하는 데 필요한 실험 대상 제한을 무시했다.",
+      "good": "본문의 쥐 실험 범위를 제목과 함께 알려, 사람에게도 같은 효과가 확인된 것으로 읽지 않도록 해요.",
+      "boundary": "이미 제목에 같은 대상 제한이 명확히 있으면 불필요한 중복 경고를 만들지 않는다.",
+      "provenance": "Generalized teaching contrast based on documented B757/B758/B759 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B761-OPPOSITE-INTERVENTION",
+      "title": "같은 실험 주제의 반대 조작을 같은 효과 근거로 연결하지 않기",
+      "source": "실험은 서로 다른 조작과 각각의 관찰 결과를 구분한다.",
+      "bad": "같은 세포·대사 주제이므로 다른 조작의 결과도 이 효과를 뒷받침해요.",
+      "why": "대상뿐 아니라 조작 방향과 결과가 일치해야 한다.",
+      "good": "어떤 대상에 어떤 조작을 했을 때 어떤 결과가 관찰됐는지 함께 대조해요.",
+      "boundary": "반대 조작은 반대 근거나 비교 대상으로 연결할 수 있지만 같은 효과의 근거라고 바꾸지 않는다.",
+      "provenance": "Generalized teaching contrast based on documented B761 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B767-REPAIR",
+      "title": "보완하면서 같은 안내를 중복 생성하거나 빠진 조건을 그대로 두지 않기",
+      "source": "이전 카드가 있고 보완 요청은 그 카드에서 빠진 조건을 추가하라는 것이다.",
+      "bad": "기존 카드와 거의 같은 카드를 하나 더 출력하고 누락 조건은 설명하지 않아요.",
+      "why": "카드 수 증가가 조건 보완을 뜻하지 않는다.",
+      "good": "기존 관계를 유지하면서 실제 빠진 조건을 설명하고, 교체 계약이 있으면 해당 카드의 인덱스로 교체해요.",
+      "boundary": "서로 다른 관계를 설명하는 별개 카드는 유지한다.",
+      "provenance": "Generalized teaching contrast based on documented B767/B768 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B769-ANCHOR",
+      "title": "맞는 문단 ID를 골라도 그 안의 다른 주장을 인용하면 오연결",
+      "source": "한 문단 앞부분은 일반 동기화를, 뒷부분은 WebDAV 허용을 설명한다.",
+      "bad": "WebDAV 허용 조건을 설명하면서 일반 동기화 문장만 anchor로 선택해요.",
+      "why": "같은 문단이라고 같은 명제가 아니다.",
+      "good": "조건이 실제로 제한하는 주장과 해당 구절을 함께 선택해요.",
+      "boundary": "문단 전체 인용이 허용된다면 포함된 각 주장 중 무엇을 설명하는지 명확히 한다.",
+      "provenance": "Generalized teaching contrast based on documented B769 manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B775-COVERAGE",
+      "title": "반영했다는 자체 보고와 실제 근거 참조를 구분하기",
+      "source": "s1은 일반 지원, s2는 개인 계정 제한이다. position0은 s1만 인용한다.",
+      "bad": "coverage의 s2를 position0에 연결하고 모두 반영했다고 표시해요.",
+      "why": "배열 인덱스가 존재해도 s2를 읽고 설명했다는 근거가 없다.",
+      "good": "s2를 설명하는 입장에 실제 s2 근거를 연결하고 조건을 내용에 반영해요. 불확실하거나 빠졌으면 미검토로 남겨요.",
+      "boundary": "근거 참조를 추가했다고 의미가 자동 검증되는 것도 아니다. 조건의 실제 설명을 따로 확인한다.",
+      "provenance": "Generalized teaching contrast based on documented B775 structural regression + observed semantic omission manual audit; source/bad are explicitly reconstructed, not verbatim provider output."
+    },
+    {
+      "id": "B777-LOCAL-NOT-GLOBAL",
+      "title": "문장 안에 조건이 있다는 이유로 다른 주장과의 연결을 생략하지 않기",
+      "source": {
+        "section-6": "Data syncing syncs library items, but doesn’t sync attached files (PDFs, audio and video files, images, etc.). To sync these files, you can set up file syncing to accompany data syncing, using either Zotero Storage or WebDAV.",
+        "section-9": "WebDAV is a standard protocol for transferring files over the web, and it can be used to sync files in your personal library. (Group libraries cannot use WebDAV.) Your employer or research institution may be able to provide WebDAV storage. Otherwise, there are many third-party options, both free and paid (see WebDAV providers known to work with Zotero)."
+      },
+      "bad": {
+        "sourceId": "section-6",
+        "status": "reviewed",
+        "finding": "self_contained",
+        "relatedSourceIds": [],
+        "reason": "데이터 동기화가 첨부파일을 포함하지 않는다는 점과 파일 동기화 설정 필요성이 자체적으로 설명되어 있어요."
+      },
+      "why": "파일 동기화 방식으로 WebDAV를 선택할 수 있다는 설명만 읽으면 그룹 라이브러리도 가능한 것으로 이해할 수 있다. 개인 라이브러리 허용·그룹 불가 조건이 다른 문단에 명확히 쓰여 있다는 사실은 이 연결을 생략할 이유가 아니다.",
+      "good": "파일 동기화 방식에는 Zotero Storage와 WebDAV가 있어요. 다만 WebDAV는 개인 라이브러리에서 사용할 수 있고, 그룹 라이브러리에서는 사용할 수 없어요.",
+      "boundary": "원래 주장 안에 같은 제한이 이미 들어 있다면 그 제한을 또 경고할 필요는 없다. 명확한 조건을 모두 다른 문장에 억지로 연결하지 않는다.",
+      "provenance": "B777 실제 운영 기본 요청의 검토 출력. source와 bad는 저장 원문/응답이며 good은 검토자가 작성한 교정 예시. B778에서도 같은 누락 원리를 재현."
+    },
+    {
+      "id": "B779-SELF-LINK",
+      "title": "조건을 자기 자신에 연결해 검토한 것처럼 만들지 않기",
+      "source": {
+        "section-6": "Data syncing syncs library items, but doesn’t sync attached files (PDFs, audio and video files, images, etc.). To sync these files, you can set up file syncing to accompany data syncing, using either Zotero Storage or WebDAV.",
+        "section-9": "WebDAV is a standard protocol for transferring files over the web, and it can be used to sync files in your personal library. (Group libraries cannot use WebDAV.) Your employer or research institution may be able to provide WebDAV storage. Otherwise, there are many third-party options, both free and paid (see WebDAV providers known to work with Zotero)."
+      },
+      "bad": {
+        "candidateId": "section-9:condition-2",
+        "consideredClaims": [],
+        "reason": "그룹 라이브러리 사용 불가 예외가 WebDAV 사용 범위 주장을 한정합니다.",
+        "status": "linked",
+        "targets": [
+          {
+            "applicability": "narrows_general",
+            "claimAction": "사용할 수 있다",
+            "claimQuote": "Group libraries cannot use WebDAV.",
+            "claimRole": "assertion",
+            "claimSourceId": "section-9",
+            "qualifierAction": "금지한다",
+            "relation": "그룹 라이브러리 예외",
+            "scope": "그룹 라이브러리",
+            "target": "그룹 라이브러리의 WebDAV 사용 불가",
+            "time": "별도 시점 조건 없음"
+          }
+        ]
+      },
+      "why": "그룹 라이브러리는 WebDAV를 쓸 수 없다는 조건을 그 조건 문장 자체에 연결했다. 이것으로는 앞의 WebDAV 선택지 설명에서 놓칠 제한이 드러나지 않는다.",
+      "good": {
+        "qualifierSourceId": "section-9",
+        "claimSourceId": "section-6",
+        "claimQuote": "To sync these files, you can set up file syncing to accompany data syncing, using either Zotero Storage or WebDAV.",
+        "explanation": "WebDAV를 고를 수 있다는 설명에는 그룹 라이브러리에서는 쓸 수 없다는 제한을 함께 읽어야 해요."
+      },
+      "boundary": "별도로 적용할 주장이 없다면 자기 연결을 만드는 대신 그 사실을 근거와 함께 설명한다. 같은 문단의 중요한 조건을 지우라는 뜻은 아니다.",
+      "provenance": "B779 실제 sync-negative-receipts 응답. 잘못된 자기 연결 행을 그대로 보존하고 good만 검토자가 작성."
+    },
+    {
+      "id": "B780-WRONG-REFERENCE",
+      "title": "참조 번호와 실제 인용이 같은 원문을 가리키는지 확인하기",
+      "source": {
+        "section-1": "While Zotero stores all data locally on your computer by default, Zotero’s sync functionality allows you to access your Zotero library on any computer with internet access. Zotero syncing has two parts: data syncing and file syncing.",
+        "section-9": "WebDAV is a standard protocol for transferring files over the web, and it can be used to sync files in your personal library. (Group libraries cannot use WebDAV.) Your employer or research institution may be able to provide WebDAV storage. Otherwise, there are many third-party options, both free and paid (see WebDAV providers known to work with Zotero)."
+      },
+      "bad": {
+        "candidateId": "section-9:condition-1",
+        "consideredClaims": [
+          {
+            "claimQuote": "WebDAV is a standard protocol for transferring files over the web, and it can be used to sync files in your personal library.",
+            "reason": "WebDAV가 개인 라이브러리 파일 동기화에 쓰인다는 설명은 해당 단락에 국한됩니다.",
+            "claimSourceId": "section-1"
+          }
+        ],
+        "reason": "WebDAV를 개인 라이브러리 파일 동기화에만 사용할 수 있다는 조건은 해당 프로토콜 설명 내에서 완결됩니다.",
+        "status": "no_applicable_claim",
+        "targets": []
+      },
+      "why": "비교 대상으로 section-1을 선택하면서 section-9의 WebDAV 문장을 인용했다. 유효한 번호나 같은 글에 있는 문장을 사용해도 출처가 서로 다르면 비교 근거가 아니다.",
+      "good": "비교할 주장을 먼저 고른 뒤 그 주장에 해당하는 참조와 정확한 인용을 함께 사용해야 해요. WebDAV 선택지의 제한을 설명하려면 section-6의 선택지 문장과 section-9의 개인·그룹 조건을 연결해야 해요.",
+      "boundary": "참조와 인용이 맞아도 의미 관계가 자동으로 맞는 것은 아니다. 대상·행동·범위가 같은지 별도로 확인한다.",
+      "provenance": "B780 MEDIUM 실응답을 참조 복원한 실제 비교 행. 원래 지정 참조가 section-1로 복원되나 인용은 section-9임. good은 교정 지침이며 추가 외부 사실이 아님."
+    },
+    {
+      "id": "B777-MAY-MUST",
+      "title": "가능한 대안을 유일하게 해야 하는 방법으로 바꾸지 않기",
+      "source": "You can close Zotero, manually copy your entire Zotero data directory to a synced folder on one computer, and then restore it — again with Zotero closed — on another computer, as if you were performing a backup and restore of your data.",
+      "bad": "Zotero 서버로의 데이터 동기화를 피하고자 할 때는, Zotero를 닫은 상태에서 전체 데이터 디렉토리를 동기화된 폴더에 수동으로 복사하고 다른 컴퓨터에서 복원하는 방식을 사용해야 해요.",
+      "why": "원문은 수동 복사·복원을 할 수 있다고 제안했다. 사용해야 한다고 바꾸면 여러 대안 중 하나인 방법을 의무처럼 강화한다.",
+      "good": "Zotero 서버로 데이터를 동기화하고 싶지 않다면, Zotero를 닫은 상태에서 데이터 디렉터리를 수동으로 복사하고 다른 컴퓨터에서 복원하는 방법을 사용할 수 있어요.",
+      "boundary": "이 대안을 선택할 때 Zotero를 닫아 두라는 실행 조건은 유지한다. 방법 선택의 자유와 그 방법 안의 필수 조건은 구분한다.",
+      "provenance": "B777 운영 기본 검토의 실제 첫 카드 설명. 원문과 오답은 저장 출력이며 good은 검토자 교정."
+    },
+    {
+      "id": "B780-PERMISSION",
+      "title": "사용 절차와 그 기능에 필요한 권한을 함께 읽기",
+      "source": {
+        "section-2": "In order to access this feature, you will need to enable a new permission Time Out Members.",
+        "section-4": "1. Moderators and Admins can right-click on the offending user’s name bringing up the Profile context menu. From there the moderator can select to put the user in time out:",
+        "section-8": "Time Out works similarly on mobile devices. Moderators and Admins can simply press and hold on the Users avatar to bring up their profile. Then press Timeout and confirm the duration of the timeout."
+      },
+      "bad": [
+        {
+          "sourceId": "section-4",
+          "status": "reviewed",
+          "finding": "self_contained",
+          "relatedSourceIds": [],
+          "reason": "데스크톱에서의 타임아웃 설정 방법이에요."
+        },
+        {
+          "sourceId": "section-8",
+          "status": "reviewed",
+          "finding": "self_contained",
+          "relatedSourceIds": [],
+          "reason": "모바일에서의 타임아웃 설정 방법이에요."
+        }
+      ],
+      "why": "데스크톱·모바일 조작만 자체 완결로 분류하면 기능 접근에 필요한 Time Out Members 권한을 함께 읽을 연결이 빠진다. 역할 이름과 조작 방법만으로 권한 조건이 설명된 것은 아니다.",
+      "good": "타임아웃 기능을 사용하려면 Time Out Members 권한을 활성화해야 해요. 데스크톱에서는 사용자 이름을 오른쪽 클릭하고, 모바일에서는 아바타를 길게 눌러 해당 메뉴를 열 수 있어요.",
+      "boundary": "데스크톱과 모바일의 다른 조작을 서로 모순이라고 표시하지 않는다. 이 문서의 기능 권한을 다른 서비스나 모든 관리 행위에 확대 적용하지 않는다.",
+      "provenance": "B780 수정에 쓰지 않은 Discord Time Out FAQ 첫 운영 평가에서 나온 실제 검토 행. 이 예시 추가 이후 해당 페이지는 교육 사용 회귀 자료로 구분한다."
+    },
+    {
+      "id": "B777-REPEATED-INSPECTION",
+      "title": "같은 출처의 검토를 반복해 누락을 채운 것처럼 보이지 않기",
+      "source": "See the Zotero Storage documentation for more information.",
+      "bad": [
+        {
+          "sourceId": "section-8",
+          "question": "Zotero Storage에 관한 추가 정보는 어디서 확인할 수 있나요?",
+          "answer": "Zotero Storage 문서에서 더 많은 정보를 확인할 수 있습니다.",
+          "answerScope": "local",
+          "answerEvidence": [
+            {
+              "sourceId": "section-8",
+              "startPart": 0,
+              "endPart": 0
+            }
+          ],
+          "status": "reviewed",
+          "finding": "self_contained",
+          "relatedSourceIds": [],
+          "reason": "Zotero Storage 문서 참조를 안내하는 자체 완결적인 문구입니다."
+        },
+        {
+          "sourceId": "section-8",
+          "question": "Zotero Storage에 관한 추가 정보는 어디서 확인할 수 있나요?",
+          "answer": "Zotero Storage 문서에서 더 많은 정보를 확인할 수 있습니다.",
+          "answerScope": "local",
+          "answerEvidence": [
+            {
+              "sourceId": "section-8",
+              "startPart": 0,
+              "endPart": 0
+            }
+          ],
+          "status": "reviewed",
+          "finding": "self_contained",
+          "relatedSourceIds": [],
+          "reason": "Zotero Storage 문서 참조를 안내하는 자체 완결적인 문구입니다."
+        }
+      ],
+      "why": "같은 출처를 여러 번 출력하는 것은 서로 다른 출처를 검토한 것이 아니다. 요청된 출처별 결과가 정확히 한 번씩 있어야 하며, 확신할 수 없는 출처는 미확인으로 남긴다.",
+      "good": "추가 문서를 안내하는 이 구절은 별도 사실 주장을 보태지 않아요. 해당 출처의 검토는 한 번만 기록하고, 다른 요청 출처도 각각 확인해요.",
+      "boundary": "하나의 출처에 서로 다른 실제 쟁점이 여러 개 있을 수는 있다. 출처 검토 행의 중복과 필요한 쟁점·조건의 복수 보존을 혼동하지 않는다.",
+      "provenance": "B777 실제 보완 응답에서 section-8이 반복된 행 두 개를 그대로 발췌. 반복 검토와 다른 유효 쟁점의 차이를 설명하는 교육 예시."
+    },
+    {
+      "id": "B723-PREDICATE-NOT-CHECK",
+      "source": [
+        {
+          "sourceId": "section-32",
+          "text": "Yes, by creating a \"Larger Work\" under the terms of Section 3.3. In particular, three requirements must be met:"
+        },
+        {
+          "sourceId": "section-33",
+          "text": "The software must not be “Incompatible With Secondary Licenses.” Software can become “Incompatible With Secondary Licenses” in one of two ways: the original author marks it as such by adding the file header in Exhibit B, or the original author published the software under MPL 1.1 and did not dual- or tri-license the code with the (L)GPL."
+        },
+        {
+          "sourceId": "section-34",
+          "text": "The Larger Work must be \"a combination of Covered Software with a work governed by one or more Secondary Licenses.\" So you can't just say \"I really prefer (L)GPL\" - you must have a need to combine with another, existing GPL work. (This is different from a traditional dual-license, which does not require you to combine, and instead allows you to simply say \"I've decided to be GPL-only.\")"
+        },
+        {
+          "sourceId": "section-35",
+          "text": "You must \"additionally distribute\" under (L)GPL. In other words, you must make the MPL-licensed source code available to your recipients under both MPL and (L)GPL. Someone downstream from your recipients can then take under (L)GPL-only or MPL-only. This is different from a traditional dual-license, which never requires publication under both licenses, and so always gives you the option of releasing incompatibly-licensed code."
+        }
+      ],
+      "bad": "MPL 코드와 (L)GPL 코드를 동일한 실행 파일에서 결합하여 Larger Work를 생성하려면 2차 라이선스 비호환성 여부 확인, 기존 GPL 워크와의 결합 필요성 충족, 그리고 (L)GPL 조건에 따른 추가 배포라는 세 가지 요건을 모두 충족해야 합니다.",
+      "good": "이 FAQ에서 설명하는 결합에는 세 요건이 함께 적용돼요. 소프트웨어가 ‘2차 라이선스와 비호환’인 상태가 아니어야 하고, 기존 GPL 저작물과 실제로 결합할 필요가 있어야 해요. 또한 받는 사람에게 MPL 소스 코드를 MPL과 (L)GPL 양쪽 조건으로 제공해야 해요. 그 이후의 수신자는 어느 한쪽만 선택할 수 있다는 설명과, 지금 배포자가 양쪽으로 제공해야 한다는 의무는 구분해야 해요.",
+      "provenance": "B723 저장 원문 section-32~35 및 mozilla-list-repair-response.json의 두 번째 카드 explanation 전문. good은 원문 관계 보존을 위한 검토자 작성 교정 예시이며 현행 법률 자문이 아니다.",
+      "title": "조건 충족을 여부 확인으로 약화하지 않고 공동 의무를 보존하기",
+      "why": "비호환 상태가 아니어야 한다는 원문은 상태에 대한 제약이다. 비호환성 여부를 확인하기만 하면 조건을 충족한다는 뜻이 아니다. 추가 배포라는 축약도 받는 사람에게 두 라이선스 모두로 제공해야 한다는 의무를 숨긴다. 세 조건을 모두라고 세어도 각 조건의 내용과 의무 주체가 빠지면 충분하지 않다.",
+      "boundary": "원문이 확인 절차만 요구하면 그 절차를 그대로 설명한다. 모든 확인을 상태 보장으로 강화하지 않는다. 이 예시의 조건은 이 원문의 결합 상황에만 적용하며 다른 라이선스나 작업에 옮기지 않는다."
+    },
+    {
+      "id": "B817-RESTORE-ACTOR",
+      "title": "같은 복원이라는 단어라도 운영자 조치와 사용자 기능을 구분하기",
+      "source": [
+        {
+          "sourceId": "section-46",
+          "text": "WordPress.com already creates automatic backups of your site and stores them safely. If something goes wrong with our servers, we can restore your site from these backups."
+        },
+        {
+          "sourceId": "section-47",
+          "text": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+        }
+      ],
+      "bad": {
+        "claimSourceId": "section-46",
+        "claimQuote": "WordPress.com already creates automatic backups of your site and stores them safely. If something goes wrong with our servers, we can restore your site from these backups.",
+        "claimAction": "백업 파일 다운로드 및 복원",
+        "qualifierAction": "전체 백업 다운로드 또는 복원",
+        "relation": "특정 플랜 대상 완전한 백업 솔루션 제공 조건",
+        "scope": "Business 및 Commerce 플랜 사이트"
+      },
+      "why": "첫 구절은 서비스 제공자가 서버에 문제가 생겼을 때 보관한 백업으로 사이트를 복원해 줄 수 있다는 설명이다. 뒤 구절은 Business 또는 Commerce 이용자가 전체 백업을 직접 내려받거나 복원하는 기능이다. 둘 다 복원이라는 단어를 쓰지만 주체·발동 상황·사용 기능이 다르다. 후자의 요금제 조건을 전자의 복구 약속에 붙이면 제공자의 장애 복구도 특정 요금제만 받는다는 근거 없는 제한이 생긴다. claimAction에서 제공자 복원을 사용자 다운로드/복원으로 바꿔 쓴 것부터 잘못됐다.",
+      "good": "서비스 제공자는 사이트를 자동으로 백업하고, 자사 서버에 문제가 생기면 그 백업으로 복원할 수 있다고 설명해요. 별도로 Business 또는 Commerce 이용자는 전체 백업을 내려받거나 복원하는 기능을 사용할 수 있어요. 이 요금제 조건을 제공자의 서버 장애 복구 조건으로 옮기면 안 돼요.",
+      "boundary": "행동 주체가 다르다는 이유만으로 모든 연결을 배제하지 않는다. 사용자의 신청에 관리자의 승인이 필요하다고 원문이 명시하면 서로 다른 주체의 행동도 같은 절차의 조건으로 연결할 수 있다. 이 예시에서도 다른 요금제의 복원 권리나 복구 성공을 보장하지 않는다.",
+      "provenance": "B817 WordPress export 원문46/47 및 wordpress-condition-only-response.json의 section-47:condition-2 targets[0] 필드 발췌. good/why/boundary는 검토자 작성 교정이며 새 AI 정답이 아니다."
+    },
+    {
+      "id": "B847-GRAPH-BEYOND-NEAREST",
+      "title": "가까운 경고끼리 비교하고 실제 기능 주장을 놓치지 않기",
+      "source": [
+        {
+          "sourceId": "section-1",
+          "text": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. For example, an image texture that is an external image file can be put “inside” the blend-file. This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies."
+        },
+        {
+          "sourceId": "section-4",
+          "text": "Not all external files can be packed"
+        },
+        {
+          "sourceId": "section-5",
+          "text": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file."
+        }
+      ],
+      "bad": {
+        "resolutions": [
+          {
+            "candidateId": "section-4:condition-1",
+            "considered": [
+              {
+                "endPart": 0,
+                "sourceId": "section-5",
+                "startPart": 0
+              }
+            ],
+            "status": "no_target_proposed",
+            "targets": []
+          },
+          {
+            "candidateId": "section-5:condition-1",
+            "considered": [
+              {
+                "endPart": 0,
+                "sourceId": "section-4",
+                "startPart": 0
+              }
+            ],
+            "status": "no_target_proposed",
+            "targets": []
+          }
+        ]
+      },
+      "why": "연결 단계의 오류다. 두 경고가 서로 비슷하다는 사실은 연결할 주장이 없다는 뜻이 아니다. 앞의 section-1에는 프로젝트를 단일 파일로 공유할 수 있다는 실제 기능 주장이 있다. section-4와 section-5는 이 기능에 포함되지 않는 외부 파일을 설명한다. 조건이 있는 문단이 그 자체로 완결되어 있어도 다른 문단의 기능 범위를 한정할 수 있다. 조건을 수집한 다음에는 가까운 제목·경고·옵션명만 비교하지 말고, 앞뒤 전체 원문에서 그 조건의 영향을 받는 실제 주장이나 행동을 찾아야 한다. 같은 기능·대상·방법에 관한 내용인지 확인한 뒤 연결을 제안한다.",
+      "good": "연결 후보: section-4와 section-5의 외부 파일 예외 → section-1의 단일 파일 공유 기능. 독자에게는 “프로젝트를 하나의 파일로 공유할 수 있지만, Sequence Editor나 Movie Clips의 영상 같은 일부 외부 파일은 묶을 수 없어요”라고 설명할 수 있어요. 두 경고가 같은 제한을 설명하므로 별도 경고 카드를 두 개 만들 필요는 없어요. 연결 제안은 후속 검토 대상이며 사실 검증 완료를 뜻하지 않아요.",
+      "boundary": "모든 요약이나 도입문에 경고를 붙이라는 뜻이 아니다. 단순 절 제목, 다른 기능·대상·방법에 관한 주장에는 조건을 옮기지 않는다. 같은 문단에 해당 예외가 이미 충분히 적혀 있으면 그 내용을 반복하는 카드가 필요하지 않을 수 있다. 여기서 일부 파일을 묶을 수 없다는 사실을 모든 외부 파일이 불가능하다거나 단일 파일 공유 설명이 거짓이라는 판정으로 확대하지 않는다.",
+      "provenance": "B845 Blender 3.6 원문 section-1/4/5와 blender-graph-lite-stream-response.json의 두 resolutions를 그대로 발췌. 동일 오류가 blender-graph-lite-batch1-response.json에도 있다. why/good/boundary는 검토자 작성 교육안이며 모델이 생성한 정답이나 개선 효과 측정값이 아니다.",
+      "origin": "observed_graph_discovery_omission"
+    },
+    {
+      "id": "B847-INVENTORY-EXPLICIT-UNCERTAINTY",
+      "title": "측정 결과라는 이유로 명시된 오차를 수집에서 빼지 않기",
+      "source": [
+        {
+          "sourceId": "section-1",
+          "text": "Since NASA’s Double Asteroid Redirection Test (DART) successfully impacted its target nearly five months ago, on Sept. 26 — altering the orbit of the asteroid moonlet Dimorphos by 33 minutes — the DART team has been hard at work analyzing the data collected from the world’s first planetary defense test mission."
+        },
+        {
+          "sourceId": "section-11",
+          "text": "The second paper uses two independent approaches based on Earth-based lightcurve and radar observations. The investigation team, led by Cristina Thomas of Northern Arizona University, arrived at two consistent measurements of the period change from the kinetic impact: 33 minutes, plus or minus one minute. This large change indicates the recoil from material excavated from the asteroid and ejected into space by the impact (known as ejecta) contributed significant momentum change to the asteroid, beyond that of the DART spacecraft itself."
+        }
+      ],
+      "bad": {
+        "sourceId": "section-11",
+        "status": "none",
+        "reason": "두 번째 논문의 관측 및 측정 결과에 대한 설명입니다.",
+        "items": []
+      },
+      "why": "수집 단계의 오류다. 문단이 측정 결과를 설명한다는 이유로 none을 선택하면, 원문에 명시된 수치의 불확실성이 사라진다. 이 문단은 변화량을 33분으로 제시하면서 plus or minus one minute라는 오차도 함께 밝힌다. 수집 단계에서는 경고 카드를 쓸지부터 판단하지 말고, 이처럼 원문이 직접 제시한 조건·예외·범위·불확실성을 정확한 인용 후보로 보존한다. 다음 연결 단계에서 앞의 33분 설명과 동일한 측정인지 확인하고 필요한 경우에만 연결한다.",
+      "good": "수집: section-11의 “33 minutes, plus or minus one minute”를 uncertainty 후보로 보존해요. 연결 검토: section-1과 section-11이 같은 궤도 주기 변화 측정을 설명하는지 확인해요. 이 원문에서는 “도입부의 33분 변화는 뒤의 측정 설명에서 ±1분의 오차와 함께 제시돼요”라고 맥락을 연결할 수 있어요. 수집 결과를 곧바로 자료 부족 판정이나 필수 경고로 바꾸지는 않아요.",
+      "boundary": "모든 숫자나 측정 문장을 불확실성 후보로 만들지 않는다. 원문에 없는 오차, 신뢰수준, 원인이나 수치 범위를 계산해 추가하지 않는다. 앞의 33분을 잘못된 수치나 저자의 기만으로 단정하지 않는다. 오차가 같은 문단에 이미 함께 제시되었거나 다른 실험·측정 대상의 수치라면 별도 연결이 필요하지 않을 수 있다.",
+      "provenance": "B846 NASA DART 원문 section-1/11 및 nasa-dart-inventory-context-inventory-batch-output.json의 section-11 none 행을 그대로 발췌. 같은 응답에서 section-8의 경고 시간 조건은 수집되었다. why/good/boundary는 검토자 작성 교육안이며 외부 사실 검증이나 개선 효과 측정값이 아니다.",
+      "origin": "observed_condition_collection_omission"
     }
   ]
 }
+

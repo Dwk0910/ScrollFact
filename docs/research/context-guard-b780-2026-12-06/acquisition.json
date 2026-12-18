@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://support.discord.com/hc/en-us/articles/4413305239191-Time-Out-FAQ",
+    "http": 403
+  },
+  {
+    "url": "https://support.discord.com/api/v2/help_center/en-us/articles/4413305239191.json",
+    "http": 200,
+    "file": "timeout.json",
+    "sha256": "64398698b6b5a60e78ecad7db917e1245b55c86cde01feda974f74609a2b279a"
+  }
+]

@@ -21,6 +21,14 @@ public class GeminiReader {
                         @Value("${scrollfact.gemini.model:}") String model, ObjectMapper mapper) {
         this(key, model, endpoint(model), mapper, GeminiCaller.shared());
     }
+    static GeminiReader groq(String key,String model, ObjectMapper mapper) {
+        if(model==null||!model.matches("[A-Za-z0-9._/-]{1,128}"))throw new IllegalArgumentException("Invalid Groq model");
+        return new GeminiReader(key,model,URI.create("https://api.groq.com/openai/v1/chat/completions"),mapper,GeminiCaller.groq());
+    }
+    static GeminiReader nvidia(String key,ObjectMapper mapper) {
+        return new GeminiReader(key,"nvidia/nemotron-3.5-super-vl-120b-a12b",URI.create("https://integrate.api.nvidia.com/v1/chat/completions"),mapper,GeminiCaller.nvidia());
+    }
+    String candidateId(){return endpoint.getHost()+"/"+model;}
     static URI endpoint(String model) {
         if (!model.isBlank() && !model.matches("[A-Za-z0-9._-]+"))
             throw new IllegalArgumentException("SCROLLFACT_GEMINI_MODEL must be a model ID without a path");
@@ -40,17 +48,42 @@ public class GeminiReader {
         this.key = key; this.model = model; this.endpoint = endpoint;
         this.mapper = mapper.copy().enable(com.fasterxml.jackson.core.JsonParser.Feature.STRICT_DUPLICATE_DETECTION).enable(DeserializationFeature.FAIL_ON_MISSING_CREATOR_PROPERTIES, DeserializationFeature.FAIL_ON_TRAILING_TOKENS);
     }
+    ActiveReader.ResearchCall researchSession() {
+        final long deadline=System.nanoTime()+java.util.concurrent.TimeUnit.SECONDS.toNanos(60);
+        return (payload,progress)->{
+            // A new tool turn is not a retry of the previous turn. Keep the session deadline,
+            // but do not spend its entire call allowance on successful searches/reads.
+            long remaining=java.util.concurrent.TimeUnit.NANOSECONDS.toMillis(deadline-System.nanoTime());
+            var budget=new GeminiCaller.Budget(Math.min(10_000,Math.max(0,remaining)));
+            var response=caller.call(model,key,endpoint,mapper.writeValueAsBytes(payload),budget,progress);
+            var usage=response.path("usageMetadata");
+            org.slf4j.LoggerFactory.getLogger(GeminiReader.class).info("AI research requestId={} model={} calls={} inputTokens={} outputTokens={} thinkingTokens={}",budget.id,model,budget.calls,usage.path("promptTokenCount").asText("unreported"),usage.path("candidatesTokenCount").asText("unreported"),usage.path("thoughtsTokenCount").asText("unreported"));
+            return response;
+        };
+    }
+    GeminiReader recoveryReader() {
+        if(!isGroq())return this;
+        String alternative=model.equals("openai/gpt-oss-20b")?"openai/gpt-oss-120b":"openai/gpt-oss-20b";
+        return groq(key,alternative,mapper);
+    }
+    boolean isGroq(){return endpoint.getHost().equals("api.groq.com");}
+    GroqContextReader.Completion analyzeContext(EvaluationInput input)throws Exception{return GroqContextReader.analyze(key,model,endpoint,mapper,caller,input);}
+    boolean supportsImages(){return !endpoint.getHost().equals("api.groq.com");}
+    DocumentOverview.Completion analyzeOverview(EvaluationInput input)throws Exception {return DocumentOverview.analyze(key,model,endpoint,mapper,caller,input);}
     public boolean configured() { return !key.isBlank() && !model.isBlank(); }
     /** Explicit backend quality-study entry point; ordinary analyze() remains unchanged. */
     public ReadingNarrative.Completion analyzeNarrative(EvaluationInput input) throws Exception {
         return new GeminiNarrativeReader(key,model,endpoint,mapper,caller).analyze(input);
     }
     /** Two internal calls for original-comment analysis, not external verification; ordinary analyze() is unchanged. */
+    PerspectiveCompletion groupPerspectives(EvaluationInput input,PerspectiveCompletion result)throws Exception {
+        return new GeminiPerspectiveReader(key,model,endpoint,mapper,caller).group(input,result,caller.budget());
+    }
     public PerspectiveCompletion analyzePerspectives(EvaluationInput input) throws Exception {
         return new GeminiPerspectiveReader(key,model,endpoint,mapper,caller).analyze(input,caller.budget());
     }
     public Map<String, Object> status() {
-        return Map.of("provider", "Google Gemini", "configured", configured(), "model", model, "authentication", "server_api_key");
+        return Map.of("provider", endpoint.getHost().equals("api.groq.com")?"Groq":"Google Gemini", "configured", configured(), "model", model, "authentication", "server_api_key");
     }
     public Completion analyze(EvaluationInput input) throws Exception {return analyze(input,caller.budget());}
     Completion analyze(EvaluationInput input,GeminiCaller.Budget budget) throws Exception {
@@ -66,7 +99,7 @@ public class GeminiReader {
         var evidenceReferences = new GeminiEvidenceReferences(input);
         var data = new LinkedHashMap<String,Object>();
         data.put("document",input.document());data.put("blocks",references.blocks(input));data.put("sources",evidenceReferences.data());
-        if(input.context()!=null&&(!input.context().publishedAt().isBlank()||!input.context().headings().isEmpty()||!input.context().lists().isEmpty()||!input.context().quotations().isEmpty()||!input.context().sourceAuthors().isEmpty()||!input.context().tables().isEmpty()||!input.context().markup().isEmpty()))
+        if(input.context()!=null&&(!input.context().publishedAt().isBlank()||!input.context().headings().isEmpty()||!input.context().lists().isEmpty()||!input.context().quotations().isEmpty()||!input.context().sourceAuthors().isEmpty()||!input.context().tables().isEmpty()||!input.context().markup().isEmpty()||!input.context().references().isEmpty()||!input.context().definitionLists().isEmpty()))
             data.put("context",input.context().forSourceIds(new HashSet<>(input.passages().stream().map(Passage::id).toList())));
         String content = mapper.writeValueAsString(data);
         if (content.length() > 120_000) throw new ApiFailure(422, "ai_input_too_large", "본문과 근거 자료가 이번 AI 처리 범위를 초과했습니다. 일부만 잘라 분석하지 않습니다.");
@@ -95,7 +128,7 @@ public class GeminiReader {
         var body = Map.of("systemInstruction", Map.of("parts", List.of(Map.of("text", FailureLessons.appendTo(instructions)))),
             "contents", List.of(Map.of("role", "user", "parts", parts)),
             "generationConfig", Map.of("responseMimeType", "application/json", "responseJsonSchema", responseSchema, "maxOutputTokens", 16000, "candidateCount", 1));
-        var envelope = caller.call(model, key, endpoint, mapper.writeValueAsBytes(body), budget, input.progress());
+        var envelope = caller.callWithLessons(model, key, endpoint, mapper.writeValueAsBytes(body), budget, input.progress());
         var usage = envelope.path("usageMetadata");
         inputTokens += usage.path("promptTokenCount").asLong();
         outputTokens += usage.path("candidatesTokenCount").asLong() + usage.path("thoughtsTokenCount").asLong();

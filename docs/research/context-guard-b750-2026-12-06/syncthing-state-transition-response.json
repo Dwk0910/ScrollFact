@@ -1,0 +1,79 @@
+{
+  "decisions" : [ {
+    "id" : "p81",
+    "reason" : "B는 수신 전용 폴더의 전체적인 개념과 작동 방식을 정의하여 A의 이해를 뒷받침함.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p82",
+    "reason" : "B는 로컬 변경 사항을 되돌리는 'Revert Local Changes' 버튼과 그 작동을 설명하므로 A에 직접적인 조건이 아님.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p83",
+    "reason" : "B는 동기화 충돌 시 수신 전용 폴더에서의 처리 방식을 설명하며 A의 의미를 제한하지 않음.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p84",
+    "reason" : "B는 송신 전용 모드 설정에 대해 다루며 수신 전용 폴더인 A와는 대상이 다름.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p85",
+    "reason" : "B는 송신 전용 폴더의 사용 의도를 다루며 A의 동작 조건을 변경하지 않음.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p86",
+    "reason" : "B는 송신 전용 모드의 동작을 설명하므로 수신 전용 폴더에 관한 A와 관련이 없음.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p87",
+    "reason" : "B는 송신 전용 폴더의 'Override Changes' 버튼을 설명하므로 A의 조건이 아님.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p88",
+    "reason" : "B는 송신 전용 폴더의 버튼 작동을 설명하므로 A와 다른 대상을 다룸.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p89",
+    "reason" : "B는 버전 추가 정보이며 A의 의미나 조건을 변경하지 않음.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p90",
+    "reason" : "B는 수신 전용 폴더의 개념을 설명하며 A의 내용을 보완할 뿐 조건을 제공하지 않음.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p91",
+    "reason" : "B는 수신 전용 폴더의 충돌 처리 방식을 설명하며 A와 주제를 공유하지만 직접적인 조건을 제공하지 않음.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p92",
+    "reason" : "B는 송신 전용 모드 설정을 다루며 수신 전용 폴더인 A와 대상이 다름.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p93",
+    "reason" : "B는 송신 전용 폴더의 용도를 설명하므로 수신 전용 폴더인 A와 관련이 없음.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p94",
+    "reason" : "B는 송신 전용 모드의 동작 방식을 설명하며 A와 대상이 다름.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p95",
+    "reason" : "B는 송신 전용 폴더의 버튼을 다루며 A의 조건이 아님.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p96",
+    "reason" : "B는 송신 전용 폴더의 버튼 작동을 설명하므로 A와 무관함.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p97",
+    "reason" : "B는 버전 정보이며 A의 의미를 제한하거나 변경하지 않음.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p98",
+    "reason" : "B는 수신 전용 폴더의 일반적인 정의와 역할을 제공함.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p99",
+    "reason" : "B는 'Revert Local Changes' 버튼의 기능을 설명하여 A의 충돌 복사본 삭제에 대한 부가 설명을 제공함.",
+    "verdict" : "no_dependency"
+  } ]
+}

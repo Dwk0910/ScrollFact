@@ -1,0 +1,9 @@
+{
+  "tests": 1083,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 19,
+  "passed": 1064,
+  "bootJar": "success",
+  "firstRun": "Two order-dependent assertions used Set.of positions; corrected tests to assert by source ID, then entire suite rerun."
+}

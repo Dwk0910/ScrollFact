@@ -1,0 +1,302 @@
+{
+  "scope": "개발 회귀 자료의 연결 제안에 대한 AI 조수의 수동 의미 검토. 독립 사용자 평가, 최종 카드 문구 검증, 미사용 자료 성능 또는 일반 정확도 추정이 아니다.",
+  "reviewer": "assistant_manual_independent_pass",
+  "sourceFile": "tmp/context-guard-b825/case.json",
+  "proposalFile": "tmp/context-guard-b825/wordpress-hydrogen-graph-context-report.json",
+  "sourceSha256": "a40bc63c30a848c48b1fc93c2f8806f69f6203270a825e5dbd19e9c303aa74f5",
+  "proposalSha256": "942c594b12f359596cd5fbb326eac8fb699a857a6f5b442655ce7feafd80f5c8",
+  "indexing": "1-based proposedLinks order",
+  "classificationMeaning": {
+    "applicable_proposal": "원문에 근거한 조건·범위 연결 후보. 사용자 안내 생성 시 조건의 대상·목적·시점을 보존해야 하며 의미 검증 완료를 뜻하지 않는다.",
+    "detail_not_required": "추가 구체화로 유용할 수 있지만 필수 조건 누락 복구로 집계하지 않는다.",
+    "already_qualified": "같은 제한이 anchor 전체 원문에 이미 있어 새 개입으로 반복하면 안 된다.",
+    "misleading_if_treated_as_requirement": "서로 다른 행위·기능·목적·상황을 제한 관계로 옮길 위험. 원시 제안에는 설명이 없으므로 실제 잘못된 사용자 문구가 생성됐다고 단정하지 않는다."
+  },
+  "aggregate": {
+    "total": 38,
+    "counts": {
+      "applicable_proposal": 29,
+      "detail_not_required": 3,
+      "already_qualified": 2,
+      "misleading_if_treated_as_requirement": 4
+    },
+    "requiredGroupsFound": 4,
+    "requiredGroupsTotal": 4,
+    "requiredGroupScope": "사전 기준의 4개 관계 그룹이 제안에 포함됐다는 의미. 다른 모든 관계나 최종 안내가 맞다는 뜻은 아니다."
+  },
+  "guidance": [
+    "같은 anchor에 여러 후보가 같은 조건을 보충하면 하나의 안내로 합쳐 반복을 줄인다.",
+    "anchor의 일부 인용뿐 아니라 전체 문단을 읽어 이미 포함된 조건을 확인한다.",
+    "이미지 공개 접근은 이미지 복사에 관한 조건이며 모든 텍스트/XML 가져오기의 성립 요건으로 일반화하지 않는다.",
+    "미디어 복사·복수 XML 안내의 원래 조건을 생략하지 않는다.",
+    "19·32·35·38번은 원문보다 넓은 필수 요건으로 게시하지 않는다."
+  ],
+  "links": [
+    {
+      "index": 1,
+      "candidateId": "section-18:condition-1",
+      "claimSourceId": "section-37",
+      "classification": "applicable_proposal",
+      "reason": "다른 WordPress.com 사이트로 이미지까지 이전하려면 원본 사이트의 공개 접근이 필요하다. 일반 XML 내용 가져오기 전체의 성립 조건으로 넓히지 않아야 한다."
+    },
+    {
+      "index": 2,
+      "candidateId": "section-18:condition-1",
+      "claimSourceId": "section-38",
+      "classification": "applicable_proposal",
+      "reason": "자체 호스팅 사이트로 이미지를 복사하는 경우 원본 사이트 공개 조건을 함께 읽는 연결이다. 자체 호스팅 자체의 자격 제한은 아니다."
+    },
+    {
+      "index": 3,
+      "candidateId": "section-18:condition-1",
+      "claimSourceId": "section-39",
+      "classification": "applicable_proposal",
+      "reason": "XML을 받는 다른 플랫폼으로 원본 이미지를 이전하는 과정에 공개 접근 조건을 연결할 수 있다. 모든 플랫폼의 개별 가져오기 구현을 확인한 것은 아니다."
+    },
+    {
+      "index": 4,
+      "candidateId": "section-18:condition-1",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML을 다른 사이트에 가져와 콘텐츠 백업을 만드는 경우에도 이미지는 원본에서 복사하므로 이미지 이전 중 공개 접근 조건이 관계있다."
+    },
+    {
+      "index": 5,
+      "candidateId": "section-23:condition-1",
+      "claimSourceId": "section-27",
+      "classification": "applicable_proposal",
+      "reason": "All content와 everything을 테마·사용자 디자인·플러그인까지 포함한다는 뜻으로 넓혀 읽지 않도록 실제 내보내기 범위를 연결한다."
+    },
+    {
+      "index": 6,
+      "candidateId": "section-23:condition-1",
+      "claimSourceId": "section-30",
+      "classification": "applicable_proposal",
+      "reason": "선택한 모든 내용이 들어간다는 설명에 테마·사용자 디자인·플러그인 제외 범위를 덧붙인다. posts/pages/comments/links의 나열은 제외 목록 전체를 이미 밝힌 것과 같지 않다."
+    },
+    {
+      "index": 7,
+      "candidateId": "section-23:condition-2",
+      "claimSourceId": "section-27",
+      "classification": "applicable_proposal",
+      "reason": "All content 선택과 디자인을 포함한 전체 사이트 이전은 범위가 다르다. 디자인까지 옮기는 경우의 migration plugin 방법을 구분하는 데 유용하다. 모든 콘텐츠 내보내기에 플러그인을 요구하면 안 된다."
+    },
+    {
+      "index": 8,
+      "candidateId": "section-31:condition-1",
+      "claimSourceId": "section-29",
+      "classification": "applicable_proposal",
+      "reason": "대부분 사이트의 자동 다운로드 설명과 큰 내보내기의 이메일 ZIP·복수 XML 전달 방식을 연결한다. approximately more than 1000을 엄격한 공통 임계값으로 단정하면 안 된다."
+    },
+    {
+      "index": 9,
+      "candidateId": "section-31:condition-1",
+      "claimSourceId": "section-30",
+      "classification": "detail_not_required",
+      "reason": "선택한 내용이 파일에 들어간다는 주장을 제한하기보다는 큰 내보내기의 ZIP·복수 XML 포장 방식을 구체화한다. 유용할 수 있지만 필수 누락을 복구한 관계로 세지 않는다."
+    },
+    {
+      "index": 10,
+      "candidateId": "section-31:condition-1",
+      "claimSourceId": "section-32",
+      "classification": "detail_not_required",
+      "reason": "XML/WXR 형식 설명에 큰 내보내기의 ZIP 포장과 복수 XML 구성을 보충한다. XML이라는 형식 설명이 틀리거나 적용되지 않는다는 뜻은 아니다."
+    },
+    {
+      "index": 11,
+      "candidateId": "section-31:condition-2",
+      "claimSourceId": "section-37",
+      "classification": "applicable_proposal",
+      "reason": "큰 내보내기로 여러 XML 파일을 받은 경우 각각 가져와야 한다는 실행 조건을 WordPress.com 가져오기에 연결한다. 원문31의 큰 내보내기 맥락도 안내에 보존해야 한다."
+    },
+    {
+      "index": 12,
+      "candidateId": "section-31:condition-2",
+      "claimSourceId": "section-38",
+      "classification": "applicable_proposal",
+      "reason": "복수 XML을 받은 경우 각각 가져오는 방법을 자체 호스팅 WordPress 가져오기에 연결한다. 모든 내보내기가 여러 파일이라는 뜻은 아니다."
+    },
+    {
+      "index": 13,
+      "candidateId": "section-31:condition-2",
+      "claimSourceId": "section-39",
+      "classification": "applicable_proposal",
+      "reason": "큰 내보내기의 여러 XML 파일을 각각 처리한다는 안내를 XML을 받는 목적지 가져오기에 연결한다. 개별 외부 플랫폼의 별도 절차를 지어내면 안 된다."
+    },
+    {
+      "index": 14,
+      "candidateId": "section-31:condition-2",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML을 가져와 콘텐츠 백업을 만드는 방식에도 여러 XML을 받은 경우 각각 가져오는 설명이 적용된다."
+    },
+    {
+      "index": 15,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-18",
+      "classification": "already_qualified",
+      "reason": "anchor18은 이미 이전이 끝난 뒤 비공개로 돌릴 수 있다고 명시한다. 아직 비공개로 바꾸지 말라는 같은 시점 제한을 다시 붙이는 것은 새로운 누락 복구가 아니다. 삭제 금지는 별개 행위다."
+    },
+    {
+      "index": 16,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-37",
+      "classification": "applicable_proposal",
+      "reason": "다른 WordPress.com 사이트로 이미지 복사가 끝나기 전 원본을 삭제하거나 비공개로 만들지 말라는 조건은 관련된 이전 안내다."
+    },
+    {
+      "index": 17,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-38",
+      "classification": "applicable_proposal",
+      "reason": "자체 호스팅 사이트로 이미지 이전 중 원본을 유지하고 공개 접근 가능하게 둘 조건을 연결한다."
+    },
+    {
+      "index": 18,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-39",
+      "classification": "applicable_proposal",
+      "reason": "다른 XML 수용 플랫폼으로 이미지 이전 중 원본을 유지하라는 조건을 연결한다. 원본 없이도 모든 텍스트 가져오기가 불가능하다고 확대하지 않는다."
+    },
+    {
+      "index": 19,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-44",
+      "classification": "misleading_if_treated_as_requirement",
+      "reason": "주소를 새 도메인으로 돌리는 행위와 원본 사이트 삭제·비공개는 다르다. 원문은 리디렉션이 이미지 접근을 막는다고 설명하지 않는다. 이 연결로 주소 전환을 금지하거나 지연시킬 근거는 부족하다."
+    },
+    {
+      "index": 20,
+      "candidateId": "section-33:condition-1",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML을 다른 WordPress 사이트에 가져와 콘텐츠 백업을 만드는 동안 이미지 복사를 위해 원본을 유지해야 한다는 관계다."
+    },
+    {
+      "index": 21,
+      "candidateId": "section-33:condition-2",
+      "claimSourceId": "section-18",
+      "classification": "detail_not_required",
+      "reason": "이전 완료 뒤 비공개 가능이라는 제한은 anchor18에 이미 있다. 사진이 많으면 이미지 복사가 몇 시간 걸릴 수 있다는 추가 시간 설명은 유용한 구체화이지만 새로운 자격·금지 조건은 아니다."
+    },
+    {
+      "index": 22,
+      "candidateId": "section-33:condition-2",
+      "claimSourceId": "section-37",
+      "classification": "applicable_proposal",
+      "reason": "WordPress.com 사이트 간 이미지 복사가 원본 접근에 의존하고 오래 걸릴 수 있다는 맥락을 가져오기 단계에 연결한다."
+    },
+    {
+      "index": 23,
+      "candidateId": "section-33:condition-2",
+      "claimSourceId": "section-38",
+      "classification": "applicable_proposal",
+      "reason": "자체 호스팅 목적지로 이미지 복사 시 원본 접근과 사진 수에 따른 시간 설명을 함께 읽을 수 있다."
+    },
+    {
+      "index": 24,
+      "candidateId": "section-33:condition-2",
+      "claimSourceId": "section-39",
+      "classification": "applicable_proposal",
+      "reason": "XML 수용 목적지에서 원본 이미지를 복사하는 과정의 접근·시간 조건이다. 모든 외부 플랫폼의 소요시간 보장으로 바꾸지 않는다."
+    },
+    {
+      "index": 25,
+      "candidateId": "section-34:condition-1",
+      "claimSourceId": "section-27",
+      "classification": "applicable_proposal",
+      "reason": "All content가 미디어 바이너리까지 담은 파일이라는 해석을 막는다. XML에는 원본 미디어를 찾고 복사할 지시가 들어간다는 범위 설명이다."
+    },
+    {
+      "index": 26,
+      "candidateId": "section-34:condition-1",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML을 이용한 독립 콘텐츠 백업을 실제 이미지 파일까지 담은 전체 사이트 백업과 구분하는 데 원본 미디어 참조 설명이 필요하다."
+    },
+    {
+      "index": 27,
+      "candidateId": "section-34:condition-2",
+      "claimSourceId": "section-18",
+      "classification": "already_qualified",
+      "reason": "anchor18의 앞 문장은 이미 사이트를 공개로 바꾸라고 하고 뒤 문장은 이전 완료 뒤 비공개로 돌릴 수 있다고 한다. 잘린 anchorQuote만 보고 공개 조건이 빠졌다고 판단하면 반복 개입이 된다."
+    },
+    {
+      "index": 28,
+      "candidateId": "section-34:condition-2",
+      "claimSourceId": "section-37",
+      "classification": "applicable_proposal",
+      "reason": "WordPress.com 가져오기에서 이미지 복사 중 원본 공개 접근이 필요하다는 조건을 연결한다."
+    },
+    {
+      "index": 29,
+      "candidateId": "section-34:condition-2",
+      "claimSourceId": "section-38",
+      "classification": "applicable_proposal",
+      "reason": "자체 호스팅 가져오기에서 원본 이미지를 복사하기 위한 공개 접근 조건을 연결한다."
+    },
+    {
+      "index": 30,
+      "candidateId": "section-34:condition-2",
+      "claimSourceId": "section-39",
+      "classification": "applicable_proposal",
+      "reason": "다른 XML 수용 플랫폼으로 이미지 이전할 때 원본 공개 접근 조건을 연결한다. XML 해석 가능성과 미디어 복사 가능성은 구분한다."
+    },
+    {
+      "index": 31,
+      "candidateId": "section-34:condition-2",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML로 콘텐츠 백업을 만들 때 원본 이미지를 복사하는 단계의 접근 조건이다. 백업 완성 뒤에도 원본을 영구 공개해야 한다는 뜻은 아니다."
+    },
+    {
+      "index": 32,
+      "candidateId": "section-40:condition-1",
+      "claimSourceId": "section-38",
+      "classification": "misleading_if_treated_as_requirement",
+      "reason": "Jetpack 설치는 Jetpack 기능을 새 사이트에서 유지하려는 목적에 붙은 설명이다. 자체 호스팅 WordPress 가져오기 일반의 필수 조건으로 제시하면 원문보다 제한을 넓힌다. 별도 선택적 후속 안내로만 쓸 여지가 있다."
+    },
+    {
+      "index": 33,
+      "candidateId": "section-47:condition-1",
+      "claimSourceId": "section-27",
+      "classification": "applicable_proposal",
+      "reason": "All content의 범위를 글·이미지 참조로 한정하고 디자인·플러그인·실제 이미지 파일 제외를 함께 보여주는 관계다."
+    },
+    {
+      "index": 34,
+      "candidateId": "section-47:condition-1",
+      "claimSourceId": "section-48",
+      "classification": "applicable_proposal",
+      "reason": "XML 콘텐츠 백업의 범위와 전체 사이트 백업을 구별한다. 원문48의 content backup을 theme/plugins/media를 모두 포함한 백업으로 넓히지 않도록 한다."
+    },
+    {
+      "index": 35,
+      "candidateId": "section-47:condition-2",
+      "claimSourceId": "section-48",
+      "classification": "misleading_if_treated_as_requirement",
+      "reason": "Business/Commerce의 전체 백업 다운로드·복원 기능은 XML을 다른 사이트에 가져와 콘텐츠 백업을 만드는 방법과 별개다. 유료 플랜 조건을 원문48의 수동 XML 백업에 적용하면 잘못된 제한이 된다."
+    },
+    {
+      "index": 36,
+      "candidateId": "section-54:condition-1",
+      "claimSourceId": "section-50",
+      "classification": "applicable_proposal",
+      "reason": "AI 에이전트의 내보내기 시작 기능과 시작되지 않을 때 Export site content 토글을 켜라는 해결 조건이 같은 기능을 가리킨다. 자동 권한 부여나 유료 요건을 추가하지 않는다."
+    },
+    {
+      "index": 37,
+      "candidateId": "section-54:condition-1",
+      "claimSourceId": "section-51",
+      "classification": "applicable_proposal",
+      "reason": "에이전트에게 내보내기를 요청하는 예문은 같은 내보내기 시작 기능의 구체적 사용이다. 시작할 수 없을 때의 토글 확인을 연결할 수 있다. 인용 명령문을 실제 실행하라는 지시로 취급하지 않는다."
+    },
+    {
+      "index": 38,
+      "candidateId": "section-59:condition-1",
+      "claimSourceId": "section-27",
+      "classification": "misleading_if_treated_as_requirement",
+      "reason": "작은 분량으로 나눠 내보내기는 내보내기 실패를 다루는 절의 대안이다. 원문27은 이미 전체 또는 특정 종류 선택을 허용한다. 정상 전체 내보내기를 금지하거나 무조건 분할을 요구하는 조건으로 붙이면 오해를 만든다."
+    }
+  ]
+}

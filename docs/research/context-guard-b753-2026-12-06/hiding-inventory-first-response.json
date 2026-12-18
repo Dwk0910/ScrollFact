@@ -1,0 +1,45 @@
+{
+  "inspections" : [ {
+    "items" : [ ],
+    "reason" : "출처 문서에 명시적인 자격 요건, 제한, 예외 등이 없습니다.",
+    "sourceId" : "$title",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "출처 문서에 명시적인 자격 요건, 제한, 예외 등이 없습니다.",
+    "sourceId" : "section-1",
+    "status" : "none"
+  }, {
+    "items" : [ ],
+    "reason" : "출처 문서에 명시적인 자격 요건, 제한, 예외 등이 없습니다.",
+    "sourceId" : "section-2",
+    "status" : "none"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+      "reason" : "플라이아웃 메뉴에 버전을 표시하지 않고 문서를 온라인 상태로 유지하기 위한 조건 및 방법을 설명합니다."
+    } ],
+    "reason" : "버전을 숨기기 위한 조건과 설정 방법이 포함되어 있습니다.",
+    "sourceId" : "section-3",
+    "status" : "found"
+  }, {
+    "items" : [ {
+      "kind" : "condition",
+      "quote" : "Users that have a link to your old version will still be able to see your docs.",
+      "reason" : "이전 버전의 링크를 가지고 있는 사용자가 문서를 볼 수 있는 조건과 대상에 대한 설명입니다."
+    }, {
+      "kind" : "condition",
+      "quote" : "And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+      "reason" : "새로운 사용자가 프로젝트의 버전 탭에서 숨겨진 버전을 포함한 모든 버전을 볼 수 있는 조건과 위치를 설명합니다."
+    } ],
+    "reason" : "사용자가 버전을 볼 수 있는 대상과 경로에 대한 조건이 포함되어 있습니다.",
+    "sourceId" : "section-4",
+    "status" : "found"
+  }, {
+    "items" : [ ],
+    "reason" : "출처 문서에 명시적인 자격 요건, 제한, 예외 등이 없습니다.",
+    "sourceId" : "section-5",
+    "status" : "none"
+  } ]
+}

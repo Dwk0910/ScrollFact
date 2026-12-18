@@ -1,0 +1,45 @@
+{
+  "datasetRole": "known_regression",
+  "initialDraftProvider": "Groq Qwen B711 saved output",
+  "repairProvider": "Gemini3.5flashlite",
+  "pipelineScope": "Repair only using same production request and validators, not same-provider initial-to-repair E2E",
+  "httpCalls": 2,
+  "httpStatuses": [
+    503,
+    200
+  ],
+  "elapsedMs": 32624,
+  "knownUsage": {
+    "input": 9056,
+    "answer": 2601,
+    "thought": 8115,
+    "total": 19772
+  },
+  "failedAttemptUsage": null,
+  "before": {
+    "cards": 0,
+    "unreviewed": 6
+  },
+  "after": {
+    "cards": 4,
+    "unreviewed": 1
+  },
+  "restoredQuotes": 8,
+  "exactMatches": 8,
+  "semanticQualityPass": false,
+  "issues": [
+    {
+      "card": "context-2",
+      "problem": "악용 차단 안내에서 원문의 가격 인하 후 환불·재구매는 악용으로 보지 않는 예외를 인용/설명에 포함하지 않음."
+    },
+    {
+      "card": "context-3",
+      "problem": "원문에 베타 제외 및 서로 다른 시작 시점이 있지만 설명을 표준 기준과 동일하다는 비교로 축소. 관련 구절은 anchor를 실제로 한정하는 예외가 아님."
+    },
+    {
+      "card": "context-4",
+      "problem": "취소 후 이용권 유지 규칙과 환불 자격은 별도 행위인데 함께 적용된다는 모호한 연결. 구체적으로 어떤 주장을 제한하는지 설명하지 않음."
+    }
+  ],
+  "productionChangedThisTurn": false
+}

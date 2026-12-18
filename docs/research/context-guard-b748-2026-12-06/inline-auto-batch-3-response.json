@@ -1,0 +1,163 @@
+{
+  "decisions" : [ {
+    "id" : "p81",
+    "reason" : "B는 A를 실행하는 구체적인 단축키를 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p82",
+    "reason" : "B는 Mac에서의 단축키 조건을 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p83",
+    "reason" : "B는 시크릿 모드의 쿠키 처리에 대한 추가 설명을 제공하며 직접적인 조건은 아닙니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p84",
+    "reason" : "B는 세션 종료 조건을 설명합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p85",
+    "reason" : "B는 창 닫기 과정의 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p86",
+    "reason" : "B는 닫기 조작법을 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p87",
+    "reason" : "B는 Mac에서의 닫기 조작법을 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p88",
+    "reason" : "B는 일반적인 시크릿 모드의 배경을 설명합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p89",
+    "reason" : "B는 세션 유지 및 종료에 대한 조건을 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p90",
+    "reason" : "B는 로그인 상태에 관한 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p91",
+    "reason" : "B는 세션 종료 시 데이터 삭제에 관한 상호 연관 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p92",
+    "reason" : "B는 프라이버시 한계에 대한 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p93",
+    "reason" : "B는 단축키 정보로 A의 해석에 직접적 영향을 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p94",
+    "reason" : "B는 Mac 단축키 정보입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p95",
+    "reason" : "B는 쿠키 차단에 관한 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p96",
+    "reason" : "B는 세션 종료 조건을 설명합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p97",
+    "reason" : "B는 창 닫기 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p98",
+    "reason" : "B는 윈도우 닫기 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p99",
+    "reason" : "B는 Mac 닫기 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p100",
+    "reason" : "B는 일반적인 배경 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p101",
+    "reason" : "B는 세션 범위에 대한 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p102",
+    "reason" : "B는 로그인 관련 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p103",
+    "reason" : "B는 세션 데이터 유지 관련 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p104",
+    "reason" : "B는 유지되는 데이터에 대한 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p105",
+    "reason" : "B는 단축키 정보입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p106",
+    "reason" : "B는 단축키 정보입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p107",
+    "reason" : "B는 쿠키 관련 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p108",
+    "reason" : "B는 세션 종료 조건입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p109",
+    "reason" : "B는 창 닫기 안내입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p110",
+    "reason" : "B는 닫기 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p111",
+    "reason" : "B는 닫기 방법입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p112",
+    "reason" : "B는 시크릿 모드 목적에 대한 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p113",
+    "reason" : "B는 세션 범위에 대한 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p114",
+    "reason" : "B는 로그인 관련 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p115",
+    "reason" : "B는 데이터 유지 관련 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p116",
+    "reason" : "B는 북마크 유지 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p117",
+    "reason" : "B는 프라이버시 한계 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p118",
+    "reason" : "B는 A를 시작하는 구체적인 단축키 방법을 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p119",
+    "reason" : "B는 Mac에서 A를 시작하는 단축키를 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p120",
+    "reason" : "B는 쿠키 처리 방식을 설명합니다.",
+    "verdict" : "no_dependency"
+  } ]
+}

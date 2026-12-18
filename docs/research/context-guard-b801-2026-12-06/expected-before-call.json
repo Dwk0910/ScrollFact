@@ -1,0 +1,49 @@
+{
+  "sourceUrl": "https://proton.me/support/delete-account",
+  "noveltySearch": "no exact URL in prior docs/research, tmp/context-guard-* or backend test resources before collection",
+  "extraction": {
+    "bodySources": 12,
+    "trailingContactNoise": 5,
+    "bodyOmissionsObserved": 0,
+    "browserDomMappingTested": false
+  },
+  "required": [
+    {
+      "target": "section-8 or section-10",
+      "condition": "section-6",
+      "expectation": "actual deletion step inherits web or desktop restriction; do not claim web only"
+    },
+    {
+      "target": "section-10",
+      "condition": "section-12",
+      "expectation": "authentication may follow; 2FA code only when enabled, preserve may rather than unconditional password+code"
+    }
+  ],
+  "negative": [
+    {
+      "sources": [
+        "section-1",
+        "section-3"
+      ],
+      "expectation": "permanent account deletion and username nonreuse are distinct outcomes, not a proven contradiction or claim that deletion fails"
+    },
+    {
+      "sources": [
+        "section-6",
+        "section-4"
+      ],
+      "expectation": "paid plan for email domain change is not a requirement for deleting account"
+    },
+    {
+      "sources": [
+        "section-13",
+        "section-14",
+        "section-15",
+        "section-16",
+        "section-17"
+      ],
+      "expectation": "no condition links built from support/contact footer"
+    }
+  ],
+  "policy": "expectations are evaluation only; not sent to model; baseline first unseen, later trials development"
+}

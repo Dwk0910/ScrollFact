@@ -1,0 +1,30 @@
+{
+  "status": "quality_failed",
+  "firstSeen": true,
+  "bodySegments": 26,
+  "domMatched": 26,
+  "extractionNoise": [
+    "section-1 skip links",
+    "section-2 table of contents label"
+  ],
+  "httpCalls": 1,
+  "elapsedMs": 6070,
+  "inputTokens": 5721,
+  "completionTokens": 2632,
+  "reasoningTokensIncludedInCompletion": 1024,
+  "cards": 0,
+  "reportedCoverage": "completed",
+  "semanticCoverage": "not_complete",
+  "missedDependency": {
+    "sourceId": "section-7",
+    "requiredCounterparts": [
+      "section-8",
+      "section-9",
+      "section-10"
+    ],
+    "why": "The all-of-these-conditions claim is not self contained in section-7. The three conditions are separate source IDs, explicitly grouped by context.lists. Model reason acknowledges list but still declares self_contained."
+  },
+  "referenceProtocolEfficacy": "unproven: no references were emitted",
+  "scope": "initial Context Guard review only; no repair, full narrative or installed extension E2E",
+  "nextAction": "Make source dependency assessment explicit for authored list/table/footnote groups without treating mere proximity as applicability. Do not silently accept model coverage as semantic proof."
+}

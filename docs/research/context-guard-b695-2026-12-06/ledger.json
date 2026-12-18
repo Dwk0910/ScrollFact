@@ -1,0 +1,80 @@
+[ {
+  "label" : "seoul-first-review",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796528816586,
+  "contract" : "production-context-review",
+  "caseSha256" : "aa4bffaf6adf4c2ddb4404e7d7082c8d9cde3cca892bf5fda25a75babb2e3a13",
+  "promptSha256" : "148f50ef2fe422bcf555fb99f166153f3c4995db4f623fed56a7946ef91b5f24",
+  "sourceCount" : 147,
+  "sourceCharacters" : 2511,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "outputIncludingThoughts" : 12329,
+    "promptTokenCount" : 9055
+  },
+  "status" : "review_completed_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 0,
+    "classification" : "CLIENT_TIMEOUT",
+    "elapsedMs" : 30011,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  }, {
+    "number" : 2,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 25979,
+    "inputTokens" : 9055,
+    "outputTokens" : 9191,
+    "thinkingTokens" : 3138
+  } ],
+  "httpCalls" : 2,
+  "finishedAt" : 1796528873696,
+  "requestId" : "f6bd4991-a7e6-44f8-97ef-9966f0c198c5",
+  "elapsedMs" : 57110
+}, {
+  "label" : "github-first-review",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796528889715,
+  "contract" : "production-context-review",
+  "caseSha256" : "994ab9778875841ae8a0e1263a91bd41aff06828e75833633b4858ba63cc90e8",
+  "promptSha256" : "148f50ef2fe422bcf555fb99f166153f3c4995db4f623fed56a7946ef91b5f24",
+  "sourceCount" : 3,
+  "sourceCharacters" : 401,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 2,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "outputIncludingThoughts" : 1436,
+    "promptTokenCount" : 1357
+  },
+  "status" : "review_completed_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 4784,
+    "inputTokens" : 1357,
+    "outputTokens" : 344,
+    "thinkingTokens" : 1092
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796528894559,
+  "requestId" : "d387d7a6-ce49-4696-8123-f5ff978684a0",
+  "elapsedMs" : 4844
+} ]

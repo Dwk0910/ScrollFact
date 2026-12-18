@@ -1,0 +1,46 @@
+[ {
+  "label" : "pep541-simplified-repair",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796538110526,
+  "contract" : "context-list-repair-references",
+  "caseSha256" : "53cf224815256c34372ca3b7253d142aecbe0533f1886b5d026bfdd7fd071622",
+  "promptSha256" : "203136fae9228c23018bb47614ed9f89e00497ab5c6363a3a1b44d39ae549b42",
+  "sourceCount" : 123,
+  "sourceCharacters" : 12178,
+  "thinkingLevel" : "HIGH",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "25f8a5f5669c4b7e16ba88b1bd3764567646bf7fee4e0ce2796a106697268794",
+  "usage" : {
+    "promptTokenCount" : 22621,
+    "candidatesTokenCount" : 6310,
+    "totalTokenCount" : 38605,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 22621
+    } ],
+    "thoughtsTokenCount" : 9674,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "status" : "failed",
+  "errorType" : "IllegalStateException",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 32817,
+    "inputTokens" : 22621,
+    "outputTokens" : 6310,
+    "thinkingTokens" : 9674
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796538143861,
+  "requestId" : "f61cb9d2-efc2-4a9c-8578-ccaba337215a",
+  "elapsedMs" : 33335
+} ]

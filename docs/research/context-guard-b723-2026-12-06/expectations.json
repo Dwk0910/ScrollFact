@@ -1,0 +1,15 @@
+{
+  "scope": "Known B722 regression; one repair-only experiment, not unseen or full pipeline",
+  "targets": [
+    "section-20",
+    "section-21",
+    "section-22",
+    "section-23",
+    "section-32",
+    "section-33",
+    "section-34",
+    "section-35"
+  ],
+  "required": "Preserve conjunction and distinct modified-source vs Larger Work actions; no source text truncation; no forced warnings for independent license comparison list",
+  "doNotClaim": "Repairing list omissions does not fix missed non-list exceptions or prove semantic completeness"
+}

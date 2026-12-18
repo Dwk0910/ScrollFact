@@ -1,0 +1,19 @@
+{
+  "preparedRequestBytesEqualFinalRequest": false,
+  "preparedRequestSemanticallyMatchesFinalRequest": true,
+  "onlyDifferences": "object key serialization order and JSON Schema required-array order",
+  "finalRequestSha256": "958226acdb1bcd874dae29fe34533f79348255d53edaf5eb0c6571738bd42e92",
+  "thinkingConfig": null,
+  "statementInventory": {
+    "status": "receipts_complete",
+    "semanticValidated": false,
+    "expectedStatementCount": 74,
+    "receivedStatementCount": 74,
+    "completedStatementCount": 74,
+    "unreviewedStatementIds": [],
+    "issues": []
+  },
+  "candidates": 16,
+  "unreviewedSourceIds": [],
+  "semanticValidated": false
+}

@@ -1,0 +1,601 @@
+{
+  "kind": "original_html_vs_production_extraction_not_model_quality",
+  "sourceHtmlSha256": "3c0c488ae061fcf658720839056933b820ee717b49a073a5aa2ae180806c3d37",
+  "prose": [
+    {
+      "ordinal": 1,
+      "sourceIds": [
+        "section-13"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 2,
+      "sourceIds": [
+        "section-14"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 3,
+      "sourceIds": [
+        "section-15"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 4,
+      "sourceIds": [
+        "section-16"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 5,
+      "sourceIds": [
+        "section-18"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 6,
+      "sourceIds": [
+        "section-38"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 7,
+      "sourceIds": [
+        "section-39"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 8,
+      "sourceIds": [
+        "section-40"
+      ],
+      "exactTextPreserved": true
+    },
+    {
+      "ordinal": 9,
+      "sourceIds": [
+        "section-41"
+      ],
+      "exactTextPreserved": true
+    }
+  ],
+  "tables": [
+    {
+      "id": "table-1",
+      "rowsMatch": true,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "sourceIds": [
+            "section-21"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "sourceIds": [
+            "section-22"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "sourceIds": [
+            "section-23"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "sourceIds": [
+            "section-24"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "sourceIds": [
+            "section-25"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "sourceIds": [
+            "section-26"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "sourceIds": [
+            "section-27"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "sourceIds": [
+            "section-28"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "sourceIds": [
+            "section-29"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "sourceIds": [
+            "section-30"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "sourceIds": [
+            "section-31"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "sourceIds": [
+            "section-32"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "sourceIds": [
+            "section-33"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "sourceIds": [
+            "section-34"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "sourceIds": [
+            "section-35"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "sourceIds": [
+            "section-36"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        }
+      ]
+    },
+    {
+      "id": "table-2",
+      "rowsMatch": true,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "sourceIds": [
+            "section-44"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "sourceIds": [
+            "section-45"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "sourceIds": [
+            "section-46"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "sourceIds": [
+            "section-47"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "sourceIds": [
+            "section-48"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "sourceIds": [
+            "section-49"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "sourceIds": [
+            "section-50"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "sourceIds": [
+            "section-51"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "sourceIds": [
+            "section-52"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "sourceIds": [
+            "section-53"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "sourceIds": [
+            "section-54"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "sourceIds": [
+            "section-55"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "sourceIds": [
+            "section-56"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "sourceIds": [
+            "section-57"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "sourceIds": [
+            "section-58"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "sourceIds": [
+            "section-59"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "sourceIds": [
+            "section-60"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        },
+        {
+          "row": 6,
+          "column": 1,
+          "sourceIds": [
+            "section-61"
+          ],
+          "textMatches": true,
+          "rowSpanMatches": true,
+          "colSpanMatches": true
+        }
+      ]
+    }
+  ],
+  "totalExtractedSources": 79,
+  "coreAuthoredSourceIds": [
+    "section-11",
+    "section-12",
+    "section-13",
+    "section-14",
+    "section-15",
+    "section-16",
+    "section-17",
+    "section-18",
+    "section-19",
+    "section-20",
+    "section-21",
+    "section-22",
+    "section-23",
+    "section-24",
+    "section-25",
+    "section-26",
+    "section-27",
+    "section-28",
+    "section-29",
+    "section-30",
+    "section-31",
+    "section-32",
+    "section-33",
+    "section-34",
+    "section-35",
+    "section-36",
+    "section-37",
+    "section-38",
+    "section-39",
+    "section-40",
+    "section-41",
+    "section-42",
+    "section-43",
+    "section-44",
+    "section-45",
+    "section-46",
+    "section-47",
+    "section-48",
+    "section-49",
+    "section-50",
+    "section-51",
+    "section-52",
+    "section-53",
+    "section-54",
+    "section-55",
+    "section-56",
+    "section-57",
+    "section-58",
+    "section-59",
+    "section-60",
+    "section-61",
+    "section-62"
+  ],
+  "surroundingSources": [
+    {
+      "id": "section-1",
+      "text": "내 손안에 서울"
+    },
+    {
+      "id": "section-2",
+      "text": "발행일 2026.11.24. 17:01"
+    },
+    {
+      "id": "section-3",
+      "text": "수정일 2026.11.24. 17:01"
+    },
+    {
+      "id": "section-4",
+      "text": "조회 19,687"
+    },
+    {
+      "id": "section-5",
+      "text": "AI 요약 AI 도움으로 작성되었습니다."
+    },
+    {
+      "id": "section-6",
+      "text": "이 요약정보는 이용자의 편의를 위해 AI가 본문 내용을 기반으로 생성한 것입니다. AI가 요약한 내용으로 다소 부정확한 정보가 포함될 수 있으므로, 구체적인 내용은 아래 본문을 확인해 주시기 바랍니다."
+    },
+    {
+      "id": "section-7",
+      "text": "서울식물원은 11월과 12월 중 10일간 ‘서울식물원 야간개장’을 연다. 전시온실을 밤에 개방하며, 12월 야간개장 예약은 12월 1일 오전 10시부터 서울시 공공서비스예약 누리집에서 선착순 접수한다. 운영은 회차별 300명, 참가비 1인 5000원이며 36개월 미만 영유아는 무료다."
+    },
+    {
+      "id": "section-8",
+      "text": "트위터"
+    },
+    {
+      "id": "section-9",
+      "text": "페이스북"
+    },
+    {
+      "id": "section-10",
+      "text": "카카오톡"
+    },
+    {
+      "id": "section-63",
+      "text": "기사 관련 태그"
+    },
+    {
+      "id": "section-64",
+      "text": "태그"
+    },
+    {
+      "id": "section-65",
+      "text": "#서울식물원 #야간개장 #온실 #전시온실 #야간경제 #야간경제활성화 #식물원 #식물문화센터 #달빛식물탐정단 #영화감상 #보타닉시네마"
+    },
+    {
+      "id": "section-66",
+      "text": "트위터"
+    },
+    {
+      "id": "section-67",
+      "text": "페이스북"
+    },
+    {
+      "id": "section-68",
+      "text": "카카오톡"
+    },
+    {
+      "id": "section-69",
+      "text": "내 손안에 서울"
+    },
+    {
+      "id": "section-70",
+      "text": "내 손안에 서울"
+    },
+    {
+      "id": "section-71",
+      "text": "내 손안에 서울"
+    },
+    {
+      "id": "section-72",
+      "text": "내 손안에 서울"
+    },
+    {
+      "id": "section-73",
+      "text": "댓글은 자유로운 의견 공유의 장이므로 서울시에 대한 신고, 제안, 건의 등 답변이나 개선이 필요한 사항에 대해서는 전자민원 응답소 누리집을 이용하여 주시기 바랍니다."
+    },
+    {
+      "id": "section-74",
+      "text": "상업성 광고, 저작권 침해, 저속한 표현, 특정인에 대한 비방, 명예훼손, 정치적 목적, 유사한 내용의 반복적 글, 개인정보 유출,그 밖에 공익을 저해하거나 운영 취지에 맞지 않는 댓글은 서울특별시 조례 및 개인정보보호법에 의해 통보없이 삭제될 수 있습니다."
+    },
+    {
+      "id": "section-75",
+      "text": "시민기자 김윤경"
+    },
+    {
+      "id": "section-76",
+      "text": "시민기자 이정민"
+    },
+    {
+      "id": "section-77",
+      "text": "시민기자 권주경"
+    },
+    {
+      "id": "section-78",
+      "text": "시민기자 이정선"
+    },
+    {
+      "id": "section-79",
+      "text": "시민기자 신창근"
+    }
+  ],
+  "pageAiSummarySourceIds": [
+    "section-5",
+    "section-6",
+    "section-7"
+  ],
+  "summaryRoleSeparatedInContext": false,
+  "publishedAtMissingInStructuredContext": true,
+  "publishedAtPresentAsPassage": true,
+  "expectedBodyImages": 3,
+  "extractedImageCount": 15,
+  "imagePixelsInspected": false,
+  "modelApiCalls": 0,
+  "nextAction": "Resolve generic article scope and AI-summary role before semantic model evaluation. Do not remove sources by manual ID selection."
+}

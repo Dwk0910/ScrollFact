@@ -1,0 +1,63 @@
+{
+  "passages" : [ {
+    "id" : "section-1",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+    "text" : "In the anonymous mode, it is not clear how strong is this anonymity."
+  }, {
+    "id" : "section-2",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+    "text" : "Are the discourse admins able to identify the user? Are the server admins able to identify the user? Or is this untraceable?"
+  } ],
+  "context" : {
+    "publishedAt" : "",
+    "headings" : { },
+    "lists" : [ ],
+    "quotations" : [ {
+      "sourceId" : "comment-4",
+      "text" : "I usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users."
+    }, {
+      "sourceId" : "comment-5",
+      "text" : "You might want to minimize the amount of privacy that you violate"
+    } ],
+    "sourceAuthors" : {
+      "comment-6" : "RGJ",
+      "section-1" : "elopio",
+      "section-2" : "elopio",
+      "comment-1" : "ClawdiaWolf",
+      "comment-2" : "RGJ",
+      "comment-3" : "ClawdiaWolf",
+      "comment-4" : "RGJ",
+      "comment-5" : "ClawdiaWolf"
+    }
+  },
+  "document" : {
+    "url" : "https://meta.discourse.org/t/how-anonymous-is-the-anonymous-mode/229987",
+    "title" : "How anonymous is the anonymous mode?"
+  },
+  "comments" : [ {
+    "id" : "comment-1",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+    "text" : "There’s really only two ways that I know of to deanonymize an anonymous mode account, one is IP matching the accounts and the other would be checking the mapping records in the database that maps the anonymous accounts to the real user."
+  }, {
+    "id" : "comment-2",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2)",
+    "text" : "The IP address method is not reliable.\n\nYes, any admin can look it up."
+  }, {
+    "id" : "comment-3",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(4) > div:nth-of-type(2)",
+    "text" : "Sorry, a bad habit slipped in there when I replied. On a rather large instance I’m a moderator on I get yelled at for posting responses that are too detailed, so I tend to answer the question without going into too much detail. I forgot that here it’s actually okay to get into the details.\n\nThank you for posting that link, I knew I’d seen an DE query on here that could look it up with a topic and post id before but couldn’t find it when searching.\n\nI don’t usually need to do that kind of lookup so I usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users."
+  }, {
+    "id" : "comment-4",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(5) > div:nth-of-type(2)",
+    "text" : "Claudia:\n\nI usually use a query that just dumps the 20 most recent anonymous mode accounts and their associated users.\n\nYou might want to minimize the amount of privacy that you violate"
+  }, {
+    "id" : "comment-5",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(6) > div:nth-of-type(2)",
+    "text" : "Richard - Communiteq:\n\nYou might want to minimize the amount of privacy that you violate\n\nWe don’t use anonymous mode for general posting. We use it to run short story contests where the stories are posted anonymously and after voting closes the posters are revealed. The DE query we use is only used by the script that runs at the end of the contest to change the post owners to the real users."
+  }, {
+    "id" : "comment-6",
+    "selector" : "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(7) > div:nth-of-type(2)",
+    "text" : "That’s a pretty cool use case for the anonymous posting function!"
+  } ],
+  "sources" : [ ]
+}

@@ -1,0 +1,50 @@
+{
+  "url": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+  "finalUrl": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+  "status": 200,
+  "contentType": "text/html",
+  "fetchedAt": "2026-12-06T17:20:13.894758+00:00",
+  "bytes": 18849,
+  "htmlSha256": "35d6b4fa3306f7d017c88ee3c1e5f3030ced757d4b7aff1355634eacb7b6e6eb",
+  "title": "Snapshot Docker",
+  "platform": "Krita Manual (Sphinx documentation)",
+  "publisher": "Krita documentation project",
+  "voice": "기관 도움말의 단일 설명 흐름. 개인 저자 이름은 페이지에서 확인되지 않아 특정 개인 한 명이라고 주장하지 않는다.",
+  "topic": "현재 문서의 스냅샷 생성·복귀·보존 조건",
+  "contentVersionFromPageTitle": "Krita Manual 5.3.0 documentation",
+  "declaredModifiedAt": "2026-12-02T08:42:28",
+  "declaredPublishedAt": null,
+  "authoredParagraphCount": 3,
+  "authoredTextCharacters": 908,
+  "bodyImageCount": 1,
+  "imageNote": "스냅샷 패널 화면 이미지1개. 이미지 파일/픽셀은 별도 열람하지 않았으며 필수 기준은 HTML에 명시된 문장으로만 설정했다.",
+  "publicAuthenticationRequired": false,
+  "priorExactUrlSearch": {
+    "needle": "https://docs.krita.org/en/reference_manual/dockers/snapshot_docker.html",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b835"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "priorDomainSearch": {
+    "needle": "docs.krita.org",
+    "searched": [
+      "docs/research",
+      "tmp"
+    ],
+    "excluded": [
+      "tmp/context-guard-b835"
+    ],
+    "exitCode": 1,
+    "matchingFiles": [],
+    "error": ""
+  },
+  "inputIntegrity": "HTTP응답 원본 전체를 바이트 그대로 보존했다. 선택한 문단만 모델 입력으로 만들지 않았다.",
+  "sizeNote": "본문 약1천자. 조건은 기능 소개 뒤 조작 설명과 마지막 보존 안내에 나뉘어 있다. 긴 문서를 일부 잘라 분량을 맞추지 않았다."
+}

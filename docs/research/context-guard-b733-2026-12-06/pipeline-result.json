@@ -1,0 +1,100 @@
+{
+  "acceptedCandidates" : [ {
+    "id" : "qualification-1",
+    "kind" : "condition",
+    "heading" : "역방향 적용 조건 검토",
+    "anchor" : {
+      "sourceId" : "section-67",
+      "quote" : "If a candidate appears willing to continue maintenance on an abandoned project, ownership of the name is transferred when ALL of the following are met:"
+    },
+    "related" : [ {
+      "sourceId" : "section-73",
+      "quote" : "Under no circumstances will a name be reassigned against the wishes of a reachable owner."
+    } ],
+    "explanation" : "대상: abandoned project ownership transfer\n시점: anytime\n관계: section-73 adds an absolute restriction that overrides section-67, establishing that ownership cannot be transferred if the owner is reachable regardless of other conditions.",
+    "boundary" : "cases where the owner is reachable"
+  }, {
+    "id" : "qualification-2",
+    "kind" : "condition",
+    "heading" : "역방향 적용 조건 검토",
+    "anchor" : {
+      "sourceId" : "section-75",
+      "quote" : "An abandoned project can be transferred to a new owner for purposes of reusing the name when ALL of the following are met:"
+    },
+    "related" : [ {
+      "sourceId" : "section-73",
+      "quote" : "Under no circumstances will a name be reassigned against the wishes of a reachable owner."
+    } ],
+    "explanation" : "대상: abandoned project transfer for reuse\n시점: anytime\n관계: section-73 adds an absolute restriction that overrides section-75, establishing that ownership cannot be transferred if the owner is reachable regardless of other conditions.",
+    "boundary" : "cases where the owner is reachable"
+  }, {
+    "id" : "qualification-3",
+    "kind" : "condition",
+    "heading" : "역방향 적용 조건 검토",
+    "anchor" : {
+      "sourceId" : "section-67",
+      "quote" : "If a candidate appears willing to continue maintenance on an abandoned project, ownership of the name is transferred when ALL of the following are met:"
+    },
+    "related" : [ {
+      "sourceId" : "section-108",
+      "quote" : "The Packaging Workgroup has the final say in any disputes covered by this document and can decide to reassign or remove a project from the Package Index after careful consideration even when not all requirements listed here are met."
+    } ],
+    "explanation" : "대상: abandoned project ownership transfer requirements\n시점: anytime\n관계: section-108 establishes that the Packaging Workgroup can override the strict requirements of section-67 and reassign a project even when not all requirements are met.",
+    "boundary" : "cases reviewed by the Packaging Workgroup"
+  }, {
+    "id" : "qualification-4",
+    "kind" : "condition",
+    "heading" : "역방향 적용 조건 검토",
+    "anchor" : {
+      "sourceId" : "section-75",
+      "quote" : "An abandoned project can be transferred to a new owner for purposes of reusing the name when ALL of the following are met:"
+    },
+    "related" : [ {
+      "sourceId" : "section-108",
+      "quote" : "The Packaging Workgroup has the final say in any disputes covered by this document and can decide to reassign or remove a project from the Package Index after careful consideration even when not all requirements listed here are met."
+    } ],
+    "explanation" : "대상: abandoned project transfer requirements for reuse\n시점: anytime\n관계: section-108 establishes that the Packaging Workgroup can override the strict requirements of section-75 and reassign a project even when not all requirements are met.",
+    "boundary" : "cases reviewed by the Packaging Workgroup"
+  } ],
+  "status" : "audited_candidates_not_quality_proof",
+  "pendingLinks" : [ ],
+  "unreviewedSourceIds" : [ ],
+  "audit" : {
+    "flaggedCardIds" : [ ],
+    "acceptedCardIds" : [ "qualification-1", "qualification-2", "qualification-3", "qualification-4" ],
+    "status" : "audited_not_quality_proof",
+    "reviews" : [ {
+      "anchorAction" : "ownership of the name is transferred when ALL of the following are met",
+      "cardId" : "qualification-1",
+      "evidenceSourceIds" : [ "section-67", "section-73" ],
+      "fidelity" : "faithful",
+      "reason" : "section-73은 reachable 소유자의 의사에 반하여 이름이 재할당될 수 없음을 규정하므로, section-67의 소유권 이전 조건에 대한 절대적 제한을 올바르게 반영합니다.",
+      "relatedAction" : "a name be reassigned against the wishes of a reachable owner",
+      "relationship" : "changes_interpretation"
+    }, {
+      "anchorAction" : "An abandoned project can be transferred to a new owner for purposes of reusing the name when ALL of the following are met",
+      "cardId" : "qualification-2",
+      "evidenceSourceIds" : [ "section-75", "section-73" ],
+      "fidelity" : "faithful",
+      "reason" : "section-73은 도달 가능한 소유자의 의사에 반하여 이름 재할당을 금지하여 section-75의 양도 조건에 예외를 부여합니다.",
+      "relatedAction" : "a name be reassigned against the wishes of a reachable owner",
+      "relationship" : "changes_interpretation"
+    }, {
+      "anchorAction" : "ownership of the name is transferred when ALL of the following are met",
+      "cardId" : "qualification-3",
+      "evidenceSourceIds" : [ "section-67", "section-108" ],
+      "fidelity" : "faithful",
+      "reason" : "section-108은 패키징 워킹그룹이 모든 요건이 충족되지 않은 경우에도 프로젝트를 재할당할 수 있는 최종 결정권을 가짐을 명시하여 section-67을 한정합니다.",
+      "relatedAction" : "decide to reassign or remove a project from the Package Index after careful consideration even when not all requirements listed here are met",
+      "relationship" : "changes_interpretation"
+    }, {
+      "anchorAction" : "An abandoned project can be transferred to a new owner for purposes of reusing the name when ALL of the following are met",
+      "cardId" : "qualification-4",
+      "evidenceSourceIds" : [ "section-75", "section-108" ],
+      "fidelity" : "faithful",
+      "reason" : "section-108은 요건이 모두 충족되지 않아도 워킹그룹이 재할당할 수 있음을 규정하므로 section-75의 해석을 변경합니다.",
+      "relatedAction" : "decide to reassign or remove a project from the Package Index after careful consideration even when not all requirements listed here are met",
+      "relationship" : "changes_interpretation"
+    } ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "origin": "https://docs.python.org/3/library/shutil.html",
+  "capturedRun": "B862 shutil-keyed-finish-lite",
+  "passages": [
+    {
+      "id": "section-72",
+      "selector": "html > body > div:nth-of-type(3) > div:nth-of-type(1) > div > div > section > section:nth-of-type(1) > dl:nth-of-type(11) > dt",
+      "text": "shutil.rmtree(path, ignore_errors=False, onerror=None, *, onexc=None, dir_fd=None)¶"
+    },
+    {
+      "id": "section-73",
+      "selector": "html > body > div:nth-of-type(3) > div:nth-of-type(1) > div > div > section > section:nth-of-type(1) > dl:nth-of-type(11) > dd > p:nth-of-type(1)",
+      "text": "Delete an entire directory tree; path must point to a directory (but not a symbolic link to a directory). If ignore_errors is true, errors resulting from failed removals will be ignored; if false or omitted, such errors are handled by calling a handler specified by onexc or onerror or, if both are omitted, exceptions are propagated to the caller."
+    }
+  ],
+  "response": {
+    "inspections": {
+      "section-72": {
+        "status": "found",
+        "reason": "rmtree 함수의 매개변수와 기본 삭제 조건을 규정합니다.",
+        "items": [
+          {
+            "quote": "Delete an entire directory tree; path must point to a directory (but not a symbolic link to a directory). If ignore_errors is true, errors resulting from failed removals will be ignored; if false or omitted, such errors are handled by calling a handler specified by onexc or onerror or, if both are omitted, exceptions are propagated to the caller.",
+            "kind": "condition",
+            "reason": "경로는 디렉토리를 가리켜야 하며, ignore_errors가 true면 오류를 무시하고, false이거나 생략되면 onexc나 onerror 핸들러로 처리하거나 예외를 전파합니다."
+          }
+        ]
+      },
+      "section-73": {
+        "status": "found",
+        "reason": "rmtree 함수의 매개변수와 기본 삭제 조건을 규정합니다.",
+        "items": [
+          {
+            "quote": "Delete an entire directory tree; path must point to a directory (but not a symbolic link to a directory). If ignore_errors is true, errors resulting from failed removals will be ignored; if false or omitted, such errors are handled by calling a handler specified by onexc or onerror or, if both are omitted, exceptions are propagated to the caller.",
+            "kind": "condition",
+            "reason": "경로는 디렉토리를 가리켜야 하며, ignore_errors가 true면 오류를 무시하고, false이거나 생략되면 onexc나 onerror 핸들러로 처리하거나 예외를 전파합니다."
+          }
+        ]
+      }
+    }
+  }
+}

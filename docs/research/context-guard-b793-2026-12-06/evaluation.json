@@ -1,0 +1,27 @@
+{
+  "classification": "development_regression_not_holdout",
+  "httpCalls": 1,
+  "elapsedMs": 17552,
+  "usage": {
+    "promptTokenCount": 29583,
+    "candidatesTokenCount": 1899,
+    "totalTokenCount": 36734,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 29583
+      }
+    ],
+    "thoughtsTokenCount": 5252,
+    "serviceTier": "standard"
+  },
+  "requiredLessons": "complete",
+  "verifiedPromptSha256": "b6501b02bd50a4015d6a72f7e773800b6f0edaf5d8ec719f31819d18f2c4e925",
+  "acceptedCards": 2,
+  "flaggedCards": 2,
+  "expectedErrorsDetected": 2,
+  "expectedErrorsTotal": 2,
+  "normalControlsAccepted": 2,
+  "normalControlsTotal": 2,
+  "productionEnabled": false
+}

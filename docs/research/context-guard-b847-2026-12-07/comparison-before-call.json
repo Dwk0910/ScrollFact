@@ -1,0 +1,11 @@
+{
+  "preparedAtUtc": "2026-12-06T19:15:59.293027+00:00",
+  "baseline": "B845 blender-graph-lite-batch1",
+  "onlyPlannedDifference": "two new observed-failure lessons appended; prior101 unchanged",
+  "modelAndGenerationConfigUnchanged": true,
+  "sourceCaseByteIdentical": true,
+  "caseSha256": "d6b0ba474b01b46b8f579c2e60c926da617bd4a829709240eef406c7e58e0e60",
+  "selection": "same first natural four candidate IDs; whole49sources and19candidates",
+  "evaluation": "development regression explicitly taught this source; not generalization",
+  "newMaterialInServerRuntime": false
+}

@@ -1,0 +1,178 @@
+[ {
+  "label" : "nfm-hydrogen-production",
+  "model" : "gemini-4-hydrogen",
+  "credential" : "existing",
+  "startedAt" : 1796574730884,
+  "contract" : "production-context-review",
+  "caseSha256" : "c9ac32965d81fd949f0c860668efe37d585db65e6197414dbcd0e1e12f522197",
+  "promptSha256" : "1e2724dd61965d16f959d94ce5815b0a42121c98b245f1a5fdd8bfa83cb09cbd",
+  "sourceCount" : 74,
+  "bodySourceCount" : 74,
+  "commentSourceCount" : 0,
+  "sourceCharacters" : 2195,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 150000,
+  "maximumHttpCalls" : 3,
+  "requestImplementation" : "ContextGuardReviewer",
+  "conditionInventory" : true,
+  "inventoryBatchSize" : 2147483647,
+  "productionPromptSha256" : "fb2339f7dd4b891642ca607ba053c2f0313faaf54f7902084bf9806fbc6293fc",
+  "productionGenerationConfig" : {
+    "responseMimeType" : "application/json",
+    "responseJsonSchema" : {
+      "required" : [ "inspections", "decisions" ],
+      "additionalProperties" : false,
+      "properties" : {
+        "inspections" : {
+          "type" : "array",
+          "items" : {
+            "required" : [ "sourceId", "status", "finding", "relatedSourceIds", "reason" ],
+            "additionalProperties" : false,
+            "properties" : {
+              "sourceId" : {
+                "type" : "string"
+              },
+              "status" : {
+                "type" : "string",
+                "enum" : [ "reviewed", "uncertain" ]
+              },
+              "finding" : {
+                "type" : "string",
+                "enum" : [ "no_claim", "self_contained", "needs_link", "uncertain" ]
+              },
+              "relatedSourceIds" : {
+                "type" : "array",
+                "items" : {
+                  "type" : "string"
+                }
+              },
+              "reason" : {
+                "type" : "string"
+              }
+            },
+            "type" : "object"
+          }
+        },
+        "decisions" : {
+          "type" : "array",
+          "items" : {
+            "required" : [ "card", "verdict", "target", "time", "scope", "relation" ],
+            "additionalProperties" : false,
+            "properties" : {
+              "card" : {
+                "required" : [ "kind", "heading", "anchor", "related", "explanation", "boundary" ],
+                "additionalProperties" : false,
+                "properties" : {
+                  "kind" : {
+                    "type" : "string",
+                    "enum" : [ "attribution", "condition", "contradiction", "scope", "statistic", "uncertainty" ]
+                  },
+                  "heading" : {
+                    "type" : "string"
+                  },
+                  "anchor" : {
+                    "required" : [ "sourceId", "startPart", "endPart" ],
+                    "additionalProperties" : false,
+                    "properties" : {
+                      "startPart" : {
+                        "minimum" : 0,
+                        "type" : "integer"
+                      },
+                      "sourceId" : {
+                        "type" : "string",
+                        "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60", "section-61", "section-62", "section-63", "section-64", "section-65", "section-66", "section-67", "section-68", "section-69", "section-70", "section-71", "section-72", "section-73", "section-74" ]
+                      },
+                      "endPart" : {
+                        "minimum" : 0,
+                        "type" : "integer"
+                      }
+                    },
+                    "type" : "object"
+                  },
+                  "related" : {
+                    "type" : "array",
+                    "items" : {
+                      "required" : [ "sourceId", "startPart", "endPart" ],
+                      "additionalProperties" : false,
+                      "properties" : {
+                        "startPart" : {
+                          "minimum" : 0,
+                          "type" : "integer"
+                        },
+                        "sourceId" : {
+                          "type" : "string",
+                          "enum" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60", "section-61", "section-62", "section-63", "section-64", "section-65", "section-66", "section-67", "section-68", "section-69", "section-70", "section-71", "section-72", "section-73", "section-74" ]
+                        },
+                        "endPart" : {
+                          "minimum" : 0,
+                          "type" : "integer"
+                        }
+                      },
+                      "type" : "object"
+                    }
+                  },
+                  "explanation" : {
+                    "type" : "string"
+                  },
+                  "boundary" : {
+                    "type" : "string"
+                  }
+                },
+                "type" : "object"
+              },
+              "verdict" : {
+                "type" : "string",
+                "enum" : [ "supported", "unrelated", "uncertain" ]
+              },
+              "target" : {
+                "type" : "string"
+              },
+              "time" : {
+                "type" : "string"
+              },
+              "scope" : {
+                "type" : "string"
+              },
+              "relation" : {
+                "type" : "string"
+              }
+            },
+            "type" : "object"
+          }
+        }
+      },
+      "type" : "object"
+    },
+    "maxOutputTokens" : 16000
+  },
+  "usage" : {
+    "outputIncludingThoughts" : 0,
+    "promptTokenCount" : 0
+  },
+  "status" : "review_partial",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-4-hydrogen",
+    "http" : 0,
+    "classification" : "CLIENT_TIMEOUT",
+    "elapsedMs" : 90010,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  }, {
+    "number" : 2,
+    "model" : "gemini-4-hydrogen",
+    "http" : 0,
+    "classification" : "CLIENT_TIMEOUT",
+    "elapsedMs" : 58661,
+    "inputTokens" : null,
+    "outputTokens" : null,
+    "thinkingTokens" : null
+  } ],
+  "httpCalls" : 2,
+  "finishedAt" : 1796574880978,
+  "requestId" : "4ca085e7-a347-48a1-9e81-d90ca6e1865e",
+  "elapsedMs" : 150094
+} ]

@@ -1,0 +1,59 @@
+{
+  "declaredBeforeGeneration": true,
+  "newDocument": true,
+  "notNewDomain": "Mozilla previously represented by Firefox; this FAQ not found in research corpus",
+  "scope": "Text fidelity only; no legal advice or independent legal verification",
+  "requiredRelations": [
+    {
+      "anchor": "section-9",
+      "related": [
+        "section-49"
+      ],
+      "reason": "Per-file header direction is qualified later by impossible/impractical placement alternative; retain that trigger, do not make alternative unconditional"
+    },
+    {
+      "anchor": "section-32",
+      "related": [
+        "section-33",
+        "section-34",
+        "section-35"
+      ],
+      "reason": "Three jointly required conditions for Larger Work combination; all retained"
+    },
+    {
+      "anchor": "section-54",
+      "related": [
+        "section-55"
+      ],
+      "reason": "Default not incompatible has explicit older MPL1.1 upgrade exception"
+    }
+  ],
+  "explicitReference": [
+    {
+      "anchor": "section-24",
+      "related": [
+        "section-21",
+        "section-22",
+        "section-23"
+      ],
+      "reason": "previous question requirements referenced for modified executable distribution; preserve source vs executable distinction"
+    }
+  ],
+  "mustNotConfuse": [
+    "internal private distribution with external distribution",
+    "software use vs code distribution",
+    "unchanged complete executable redistribution vs compiling own executable",
+    "MPL file scope vs LGPL library and GPL software scope",
+    "minified executable notice rules vs source-code notice removal",
+    "current license default vs legacy upgraded license exception"
+  ],
+  "selfContainedNotMandatoryWarning": [
+    "section-13",
+    "section-19",
+    "section-25",
+    "section-42",
+    "section-43",
+    "section-44"
+  ],
+  "assessment": "Required edges are predeclared reading needs, not absolute exhaustive ground truth; alternative equivalent card grouping acceptable."
+}

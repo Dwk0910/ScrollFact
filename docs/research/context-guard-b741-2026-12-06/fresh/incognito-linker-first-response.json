@@ -1,0 +1,73 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "reason" : "시크릿 모드 브라우징 시 정보 저장이 제한된다는 조건은 section-2 문서 전체의 핵심 주장이며 로컬에 완벽히 포함되어 있으므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "reason" : "시크릿 세션 종료 조건을 다루며 해당 문장 자체에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-5:condition-1",
+    "reason" : "자동 로그인 제한 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "reason" : "시크릿 세션 종료 후 데이터 미유지 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-7:condition-1",
+    "reason" : "시크릿 종료 시 북마크와 다운로드 파일이 유지된다는 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "reason" : "시크릿 모드의 한계와 프라이버시 유지 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "reason" : "Windows 등에서 단축키를 사용하는 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "reason" : "Mac에서 단축키를 사용하는 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "reason" : "타사 쿠키가 기본적으로 차단된다는 조건은 해당 문장 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "reason" : "타사 쿠키가 작동하지 않을 때 임시로 허용할 수 있는 예외 조항은 해당 문장 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "reason" : "시크릿 세션을 종료하기 위해 모든 창을 닫아야 하는 필수 조건은 해당 문장 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건은 해당 문장 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "reason" : "특정 운영체제에서 창을 닫는 방법과 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "reason" : "Mac에서 창을 닫는 방법과 조건은 해당 항목 내에서 완결되므로 self_contained입니다.",
+    "status" : "self_contained",
+    "targets" : [ ]
+  } ]
+}

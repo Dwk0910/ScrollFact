@@ -1,0 +1,16 @@
+{
+  "stage": "collection_only",
+  "requiredRelationsWithCollectedInputs": 2,
+  "requiredRelations": 2,
+  "requiredQuoteSpans": 3,
+  "collectedRequiredQuoteSpans": 3,
+  "finalCardsAssessed": false,
+  "notes": [
+    "18/18 source inspections, 8 candidate quotes; semantic completeness not guaranteed",
+    "Original colleague claim remains reported speech in reason",
+    "Deletion warning keeps usually and may in exact quote",
+    "Optional minor-version consideration is omitted; not counted as a required criterion",
+    "Source report unreviewed=0 is not proof that all qualifications were found"
+  ],
+  "frozenCriteriaSha256": "415a02bcbe0d1a6ac8027df9068e495d76a119405ffafb072f850b3d4df4ee33"
+}

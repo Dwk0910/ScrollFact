@@ -1,0 +1,10 @@
+{
+  "enabledBy": "research plan crossSourceReview=true; production default false",
+  "files": {
+    "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextCrossSourceComparison.java": "fb7f08b8443a4d8fb240173276a69db63103a15f20966158964fa7dd88e04197",
+    "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextGuardReviewer.java": "1037b7406ac7d95e502a64529abe9314092122d2c37fc1a0e3bee6a024079ea5",
+    "backend/ScrollFact/src/main/resources/prompts/failure-lessons.ko.json": "afad8fb802ad6f833173b4accfaf8df4a07c4ab8233866ee139c1c5029a02439"
+  },
+  "evaluation": "B784 same source regression, not unseen",
+  "limit": "comparison receipt validation is not semantic correctness; irrelevant exact quotations can still pass"
+}

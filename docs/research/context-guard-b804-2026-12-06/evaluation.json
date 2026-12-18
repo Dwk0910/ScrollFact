@@ -1,0 +1,36 @@
+{
+  "model": "gemini-3.8-flash",
+  "contract": "context-pair-probe",
+  "thinkingLevel": "MEDIUM",
+  "requiredLessons": "complete",
+  "status": "failed",
+  "code": "provider_transport",
+  "attempts": [
+    {
+      "number": 1,
+      "model": "gemini-3.8-flash",
+      "http": 0,
+      "classification": "CLIENT_TIMEOUT",
+      "elapsedMs": 90012,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    },
+    {
+      "number": 2,
+      "model": "gemini-3.8-flash",
+      "http": 0,
+      "classification": "CLIENT_TIMEOUT",
+      "elapsedMs": 28519,
+      "inputTokens": null,
+      "outputTokens": null,
+      "thinkingTokens": null
+    }
+  ],
+  "httpCalls": 2,
+  "elapsedMs": 120011,
+  "actualRequestEquivalentToBaseline": true,
+  "qualityEvaluated": false,
+  "reportedTokenUsage": null,
+  "productionEnabled": false
+}

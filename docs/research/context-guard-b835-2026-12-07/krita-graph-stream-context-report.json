@@ -1,0 +1,137 @@
+{
+  "status" : "graph_proposed_not_quality_proof",
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "The undo stack will be discarded after switching.",
+    "kind" : "limit",
+    "reason" : "선택한 스냅샷으로 전환하면 실행 취소(undo) 스택이 폐기됩니다."
+  }, {
+    "id" : "section-2:condition-2",
+    "sourceId" : "section-2",
+    "quote" : "If you would like to save the current state, make another snapshot before switching.",
+    "kind" : "condition",
+    "reason" : "현재 상태를 유지하려면 전환하기 전에 다른 스냅샷을 만들어야 합니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "all snapshots will be gone if you close the document.",
+    "kind" : "condition",
+    "reason" : "문서를 닫으면 모든 스냅샷이 사라집니다."
+  }, {
+    "id" : "section-3:condition-2",
+    "sourceId" : "section-3",
+    "quote" : "If you want to keep them, you need to explicitly save or export them.",
+    "kind" : "condition",
+    "reason" : "스냅샷을 유지하려면 명시적으로 저장하거나 내보내야 합니다."
+  } ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-2:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    }, {
+      "endPart" : 2,
+      "sourceId" : "section-2",
+      "startPart" : 2
+    } ]
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    }, {
+      "endPart" : 2,
+      "sourceId" : "section-2",
+      "startPart" : 2
+    } ]
+  } ],
+  "selectedCandidateIds" : [ "section-2:condition-1", "section-2:condition-2", "section-3:condition-1", "section-3:condition-2" ],
+  "receivedCandidateIds" : [ "section-2:condition-1", "section-2:condition-2", "section-3:condition-1", "section-3:condition-2" ],
+  "unreviewedCandidateIds" : [ ],
+  "noTargetProposedCandidateIds" : [ ],
+  "unverifiedCandidateIds" : [ "section-2:condition-1", "section-2:condition-2", "section-3:condition-1", "section-3:condition-2" ],
+  "collectionUnreviewedSourceIds" : [ ],
+  "proposedLinks" : [ {
+    "candidateId" : "section-2:condition-1",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-2",
+    "qualifierQuote" : "The undo stack will be discarded after switching."
+  }, {
+    "candidateId" : "section-2:condition-2",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-2",
+    "qualifierQuote" : "If you would like to save the current state, make another snapshot before switching."
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document."
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "The main part of the docker is a list of all saved snapshots. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document."
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "all snapshots will be gone if you close the document."
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-1",
+    "claimQuote" : "A docker that allows you to create snapshots (copies) of the current document, and to return to these states afterwards.",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them."
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "The main part of the docker is a list of all saved snapshots. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them."
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "claimSourceId" : "section-2",
+    "claimQuote" : "You can create a snapshot from the current state of the document by clicking Create snapshot. ",
+    "qualifierSourceId" : "section-3",
+    "qualifierQuote" : "If you want to keep them, you need to explicitly save or export them."
+  } ],
+  "rejectedReferences" : [ ]
+}

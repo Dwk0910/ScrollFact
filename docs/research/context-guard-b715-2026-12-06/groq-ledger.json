@@ -1,0 +1,41 @@
+[ {
+  "label" : "npm-list-audit",
+  "provider" : "groq",
+  "model" : "qwen/qwen3.8-27b",
+  "contract" : "context-list-references",
+  "reasoningEffort" : "high",
+  "semanticQuality" : "not_scored",
+  "caseSha256" : "bbd1adccb3a74ee4635a003b6797ae7467864399cf0cc0581e9600c079e47049",
+  "capturedRequestSha256" : "1188082099725b3e68d27d3963cce85fbe62de9094b2ea9f97dc753ac30ba6c0",
+  "requestSha256" : "16b7a126093e37b28804bbe9afca6eed78244ff8c8ce7a7c5f11efafc5912d8a",
+  "startedAt" : 1796533794795,
+  "status" : "failed",
+  "reasoningFormat" : "hidden",
+  "attempts" : [ {
+    "number" : 1,
+    "provider" : "groq",
+    "model" : "qwen/qwen3.8-27b",
+    "http" : 429,
+    "rateHeaders" : {
+      "x-ratelimit-limit-requests" : "1000",
+      "x-ratelimit-limit-tokens" : "8000",
+      "x-ratelimit-remaining-requests" : "1000",
+      "x-ratelimit-remaining-tokens" : "8000",
+      "x-ratelimit-reset-requests" : "1ms",
+      "x-ratelimit-reset-tokens" : "1ms"
+    },
+    "providerErrorCode" : "rate_limit_exceeded",
+    "rateLimitKind" : "OTPM",
+    "rateLimit" : 1000,
+    "rateRequested" : 3819,
+    "rateRequestTooLarge" : true,
+    "classification" : "HTTP_429",
+    "retrySuppressedReason" : "SINGLE_REQUEST_EXCEEDS_LIMIT",
+    "elapsedMs" : 384
+  } ],
+  "errorType" : "Failure",
+  "reason" : "HTTP_429",
+  "httpCalls" : 1,
+  "finishedAt" : 1796533795185,
+  "elapsedMs" : 390
+} ]

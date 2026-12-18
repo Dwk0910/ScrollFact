@@ -1,0 +1,118 @@
+{
+  "evaluationId": "B848",
+  "preparedAtUtc": "2026-12-06T19:23:32.988711+00:00",
+  "doNotSendToModel": true,
+  "frozenBeforeCall": true,
+  "purpose": "탐색이 끝난 세 관계를 사람이 지정해 기존 공개 근거 계약에서 적용 판단이 가능한지 보는 진단",
+  "classification": "human_supplied_pair_diagnostic_not_automatic_discovery_or_service_quality",
+  "sourceCase": "tmp/context-guard-b847/case-graph-all.json",
+  "sourceCaseSha256": "cb68fcb38e3aedc8142df201deed23b42b9300e14534019df8e8e7f239edb4f7",
+  "sourceUrl": "https://docs.blender.org/manual/en/3.6/files/blend/packed_data.html",
+  "sourceTitle": "Packed Data — Blender Manual",
+  "casePreservation": {
+    "allBaseFieldsPreserved": true,
+    "bodyPassages": 48,
+    "withTitleSources": 49,
+    "conditionInventoryRows": 49,
+    "conditionCandidatesRetainedInCase": 19,
+    "definitionLists": 7
+  },
+  "wireContract": {
+    "contract": "context-pair-probe",
+    "generatedBy": "ContextGuardPairProbe.request via ContextGuardPreparationResearchTest",
+    "expectedBodyKeys": [
+      "sources",
+      "context",
+      "pairs"
+    ],
+    "all49SourceIdsAndTextAndOrderMustMatch": true,
+    "completeContextMustMatch": true,
+    "all103LessonsMustBePresentInActualSystem": true,
+    "conditionCandidatesInWire": false,
+    "differenceFromGraph": "기존 pair probe는 수집 후보19개를 wire에 넣지 않는다. case에는 그대로 보존한다. 사람 지정 pairs와 기존 public-evidence 지침을 사용하므로 B847 graph와 단일 변수 실험이 아니다.",
+    "directPairText": "inlinePairSources=true는 서버가 실제 원문과 headingPath를 pair에 반복해서 넣는다. 정답·판정·평가 메모는 넣지 않는다.",
+    "runtimeWireChecksPendingRootPreparation": true
+  },
+  "flags": {
+    "groundedPairEvidence": true,
+    "inlinePairSources": true,
+    "referencedPairEvidence": false,
+    "statementPairEvidence": false,
+    "scopePairEvidence": false,
+    "typedPairRelations": false,
+    "note": "pairEvidence라는 필드는 지원하지 않는다. 원문 그대로의 aQuote/bQuote와 짧은 한국어 aMeaning/bEffect/reason을 요구하는 기존 groundedPairEvidence 계약을 사용한다. 숨은 추론 요청을 추가하지 않는다."
+  },
+  "expected": [
+    {
+      "id": "pair-1",
+      "a": "section-19",
+      "b": "section-29",
+      "expectedVerdict": "requires_condition",
+      "meaning": "Unpack Resources의 일반 기능 설명과 같은 절의 Disable AutoPack, keep all packed files 선택지를 함께 읽으면, 이 선택지는 기존 파일을 해제하는 대신 자동 묶기만 끈다는 동작 차이가 드러난다. definitionLists의 section-28→29 이름–설명 관계와 절 맥락을 유지해야 한다.",
+      "mustNotInfer": [
+        "모든 Unpack Resources가 자동 묶기만 끈다는 결론",
+        "다른 Use/Write 모드도 파일 해제를 수행하지 않는다는 결론",
+        "이미 묶인 파일을 삭제한다는 설명"
+      ]
+    },
+    {
+      "id": "pair-2",
+      "a": "section-30",
+      "b": "section-32",
+      "expectedVerdict": "requires_condition",
+      "meaning": "개별 파일을 해제할 수 있다는 기능 안내 아래의 Remove Pack 선택지는 해제 표시만 하고 디스크 파일 쓰기와 재읽기를 하지 않는다. definitionLists의 section-31→32 이름–설명 관계를 확인해야 한다.",
+      "mustNotInfer": [
+        "모든 개별 해제 선택지가 디스크 쓰기를 하지 않는다는 결론",
+        "Remove Pack이 외부 파일을 삭제한다는 설명",
+        "파일이 자동으로 다시 읽히거나 최신 상태와 동기화된다는 설명"
+      ]
+    },
+    {
+      "id": "pair-3",
+      "a": "section-19",
+      "b": "section-44",
+      "expectedVerdict": "different_method",
+      "acceptedAlternativeVerdict": "no_dependency",
+      "meaning": "A는 Unpack Resources의 해제 기능이고 B는 Pack Linked Libraries의 연결 라이브러리 묶기다. 다음 저장 때 실제 packing이 이루어진다는 B의 시점을 A의 해제 기능에 붙이면 안 된다.",
+      "mustNotInfer": [
+        "일괄 해제는 다음 blend 저장을 해야 실제 실행된다는 조건",
+        "연결 라이브러리의 pack 설명을 일반 자원 unpack 설명으로 바꿔 읽기"
+      ]
+    }
+  ],
+  "resultInterpretation": [
+    "정확한 원문 근거와 함께 세 쌍을 판정하면 사람이 제공한 연결에 대해서 적용 판단을 수행할 수 있다는 제한적 증거다.",
+    "명시된 쌍에서도 필수 관계를 놓치거나 정상 반례에 조건을 옮기면 탐색만의 문제가 아니며 적용 범위 해석에도 실패가 있음을 기록한다.",
+    "계약과 입력 쌍이 달라지므로 성공했다고 B847 실패 원인이 탐색뿐이었다고 단정하지 않는다.",
+    "이 실험은 자동으로 연결 대상을 찾는 능력, 원문 전체 누락 없음, 독자 카드 품질, 최종 서비스 완성도를 측정하지 않는다.",
+    "세 pair를 모두 반환했다거나 schema 통과한 것만으로 의미 품질 통과로 세지 않는다.",
+    "기존 103개 교육 자료에 들어간 Blender 개발/회귀 원문이므로 처음 보는 자료 평가로 세지 않는다."
+  ],
+  "lessons": {
+    "ko": {
+      "path": "backend/ScrollFact/src/main/resources/prompts/failure-lessons.ko.json",
+      "sha256": "96768b6efb142a02be6609f124cbb1d858db9463a19ace7ade005bfa8b928b35",
+      "examples": 103
+    },
+    "en": {
+      "path": "backend/ScrollFact/src/main/resources/prompts/failure-lessons.en.json",
+      "sha256": "bc4e21c04f93640b8fbd8babf55aa7018fabb8e5c6d719bcaf208a9fee8f0540",
+      "examples": 103
+    }
+  },
+  "callPolicy": {
+    "maximumHttpCalls": 2,
+    "sameExistingGeminiCaller": true,
+    "maximumCallsPerTask": 2,
+    "model": "gemini-3.5-flash-lite",
+    "thinkingLevel": "HIGH",
+    "503RetryPolicyPreserved": true
+  },
+  "preparationActions": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "sourceCodeChanges": 0,
+    "promptChanges": 0,
+    "beforeCallNotesInModelInput": false
+  }
+}

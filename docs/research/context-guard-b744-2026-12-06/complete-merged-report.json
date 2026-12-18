@@ -1,0 +1,497 @@
+{
+  "status" : "partial",
+  "rejectedTargets" : [ {
+    "candidateId" : "section-15:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "targetIndex" : 0,
+    "reason" : "invalid_target"
+  } ],
+  "unreviewedSourceIds" : [ "section-2", "section-3", "section-5", "section-6", "section-7", "section-8", "section-15", "section-16", "section-17", "section-18", "section-19", "section-22", "section-23" ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-5:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-7:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-15",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "특정 운영체제별 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Windows, Linux, Chrome OS, or Googlebook",
+      "target" : "Ctrl + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Mac: Press ⌘ + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-16",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "Mac 운영체제에서의 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Mac",
+      "target" : "⌘ + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "narrows_general",
+      "claimAction" : "타사 쿠키 허용",
+      "claimQuote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "임시 허용",
+      "relation" : "기본적으로 타사 쿠키가 차단되지만, 예외적으로 사이트가 작동하지 않을 때 임시로 허용할 수 있는 예외 조항을 제공합니다.",
+      "scope" : "타사 쿠키를 사용하는 사이트",
+      "target" : "third-party cookies",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "close",
+      "claimQuote" : "To end your Incognito session, you must close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "close",
+      "relation" : "시크릿 세션을 종료하려면 모든 시크릿 창을 닫아야 하므로, 창을 닫는 방법과 세션 종료 조건이 직접적으로 연동됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "Incognito session",
+      "time" : "When ending session"
+    } ]
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "find",
+      "claimQuote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-19",
+      "qualifierAction" : "find",
+      "relation" : "여러 시크릿 창이 열려 있는지를 확인하는 조건이 창 닫기 과정에 직접적으로 적용됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "number next to the Incognito icon",
+      "time" : "When closing Incognito mode"
+    } ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "select Close",
+      "claimQuote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-22",
+      "qualifierAction" : "select Close",
+      "relation" : "Windows, Chromebook, 또는 Googlebook 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Windows, Chromebook, or Googlebook",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "status" : "linked",
+    "reason" : "주장별 검토에서 조건 연결을 제안함",
+    "targets" : [ {
+      "applicability" : "same_action",
+      "claimAction" : "select Close",
+      "claimQuote" : "Mac: At the top left, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-23",
+      "qualifierAction" : "select Close",
+      "relation" : "Mac 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Mac",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ]
+  } ],
+  "unlinkedCandidateIds" : [ "section-2:condition-1", "section-3:condition-1", "section-5:condition-1", "section-6:condition-1", "section-7:condition-1", "section-8:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-17:condition-2", "section-18:condition-1", "section-19:condition-1", "section-22:condition-1", "section-23:condition-1" ],
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 브라우징 시 저장되는 정보가 제한되는 조건입니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "Your Incognito session ends when you close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션이 종료되는 조건을 설명합니다."
+  }, {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:",
+    "kind" : "condition",
+    "reason" : "구글 계정이나 다른 웹사이트에 자동 로그인되지 않는 조건입니다."
+  }, {
+    "id" : "section-6:condition-1",
+    "sourceId" : "section-6",
+    "quote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:",
+    "kind" : "condition",
+    "reason" : "시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건입니다."
+  }, {
+    "id" : "section-7:condition-1",
+    "sourceId" : "section-7",
+    "quote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 종료 시 북마크와 다운로드 파일은 유지되는 조건입니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드가 프라이버시를 유지해주지만 활동이 완전히 보이지 않게 하지는 않는다는 한계와 조건입니다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "Mac: Press ⌘ + Shift + n.",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "In Incognito mode, third-party cookies are blocked by default.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본적으로 차단되는 조건입니다."
+  }, {
+    "id" : "section-17:condition-2",
+    "sourceId" : "section-17",
+    "quote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+    "kind" : "exception",
+    "reason" : "예외적으로 특정 사이트에서 타사 쿠키를 허용할 수 있는 예외 조항입니다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "To end your Incognito session, you must close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 하는 필수 조건입니다."
+  }, {
+    "id" : "section-19:condition-1",
+    "sourceId" : "section-19",
+    "quote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+    "kind" : "condition",
+    "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건입니다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 창을 닫는 방법과 조건입니다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Mac: At the top left, select Close .",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 창을 닫는 방법과 조건입니다."
+  } ],
+  "proposedLinks" : [ ],
+  "heldLinks" : [ ],
+  "selfContainedCandidateIds" : [ ],
+  "unreviewedClaimSourceIds" : [ ],
+  "requestedClaimSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27" ],
+  "claimInspections" : [ {
+    "links" : [ ],
+    "reason" : "이 제목 구문에는 문서 전체의 주제를 나타내는 단순한 명시적 표현 외에 외부에서 범위를 제한하거나 변경하는 조건이 존재하지 않습니다.",
+    "sourceId" : "$title",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드에서 웹을 더 비공개로 탐색할 수 있다는 일반적인 설명이며, 이를 제한하거나 변경하는 다른 섹션의 조건이 없습니다.",
+    "sourceId" : "section-1",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "기기에 저장되는 정보가 제한된다는 설명이며, 자체 조건 후보 외에 이 주장을 변경하는 다른 섹션의 조건이 없습니다.",
+    "sourceId" : "section-2",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 세션 시작과 종료 조건을 설명하며, 자체 조건 외에 이 주장을 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-3",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드 브라우징 시 발생하는 사항에 대한 도입부이며, 자체적인 실질적 행동 주장이 아닌 목록 소개 문구로 별도의 외부 조건이 요구되지 않습니다.",
+    "sourceId" : "section-4",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "자동 로그인되지 않는다는 설명과 웹사이트의 데이터 수집에 대한 내용으로, 다른 섹션의 조건이 이 주장을 변경하지 않습니다.",
+    "sourceId" : "section-5",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 종료 후 사이트 데이터나 기록이 유지되지 않는다는 설명이며, 이를 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-6",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "북마크와 다운로드 파일은 유지된다는 설명이며, 이를 변경하는 외부 조건이 없습니다.",
+    "sourceId" : "section-7",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드의 한계에 대한 설명으로, 활동이 완전히 보이지 않게 하지는 않는다는 내용이며 외부 조건에 의해 의미가 변경되지 않습니다.",
+    "sourceId" : "section-8",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시작 단계 안내 및 네비게이션 성격의 텍스트이므로 직접적인 조건 연계가 필요하지 않습니다.",
+    "sourceId" : "section-9",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 크롬을 여는 일반적인 행동 단계로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-10",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 시크릿 창을 여는 메뉴 선택 단계로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-11",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 창이 열린다는 결과 설명으로 다른 조건에 의존하지 않습니다.",
+    "sourceId" : "section-12",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 아이콘 표시 여부를 확인하는 단순 안내입니다.",
+    "sourceId" : "section-13",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "단축키 사용을 안내하는 서두 텍스트입니다.",
+    "sourceId" : "section-14",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-15:condition-1",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-15",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "특정 운영체제별 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Windows, Linux, Chrome OS, or Googlebook",
+      "target" : "Ctrl + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Windows, Linux, Chrome OS, Googlebook 환경에서의 단축키 사용 조건과 직접 연결됩니다.",
+    "sourceId" : "section-15",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-16:condition-1",
+      "claimAction" : "단축키 누르기",
+      "claimQuote" : "Mac: Press ⌘ + Shift + n.",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-16",
+      "qualifierAction" : "단축키 사용",
+      "relation" : "Mac 운영체제에서의 단축키를 명시하여 시크릿 창을 여는 방법을 한정합니다.",
+      "scope" : "Mac",
+      "target" : "⌘ + Shift + n",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 환경에서의 단축키 사용 조건과 직접 연결됩니다.",
+    "sourceId" : "section-16",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "narrows_general",
+      "candidateId" : "section-17:condition-2",
+      "claimAction" : "타사 쿠키 허용",
+      "claimQuote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-17",
+      "qualifierAction" : "임시 허용",
+      "relation" : "기본적으로 타사 쿠키가 차단되지만, 예외적으로 사이트가 작동하지 않을 때 임시로 허용할 수 있는 예외 조항을 제공합니다.",
+      "scope" : "타사 쿠키를 사용하는 사이트",
+      "target" : "third-party cookies",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본 차단된다는 원칙과, 특정 사이트에서 예외적으로 허용할 수 있는 조건이 연결됩니다.",
+    "sourceId" : "section-17",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-18:condition-1",
+      "claimAction" : "close",
+      "claimQuote" : "To end your Incognito session, you must close all Incognito windows.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-18",
+      "qualifierAction" : "close",
+      "relation" : "시크릿 세션을 종료하려면 모든 시크릿 창을 닫아야 하므로, 창을 닫는 방법과 세션 종료 조건이 직접적으로 연동됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "Incognito session",
+      "time" : "When ending session"
+    } ],
+    "reason" : "시크릿 세션을 종료하는 조건으로 모든 시크릿 창을 닫아야 함을 설명합니다.",
+    "sourceId" : "section-18",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-19:condition-1",
+      "claimAction" : "find",
+      "claimQuote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+      "claimRole" : "assertion",
+      "claimSourceId" : "section-19",
+      "qualifierAction" : "find",
+      "relation" : "여러 시크릿 창이 열려 있는지를 확인하는 조건이 창 닫기 과정에 직접적으로 적용됩니다.",
+      "scope" : "Incognito windows",
+      "target" : "number next to the Incognito icon",
+      "time" : "When closing Incognito mode"
+    } ],
+    "reason" : "열린 시크릿 창의 개수를 확인하여 여러 창이 열려 있는지 판별하는 조건을 다룹니다.",
+    "sourceId" : "section-19",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 시크릿 창을 여는 일반적인 안내 단계이며, 다른 조건에 의해 의미가 제한되거나 변경되지 않습니다.",
+    "sourceId" : "section-20",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "창 닫기를 수행하는 안내 단계이며, 자체적인 네비게이션 및 절차 설명으로 다른 조건과 직접 연결되지 않습니다.",
+    "sourceId" : "section-21",
+    "status" : "no_link"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-22:condition-1",
+      "claimAction" : "select Close",
+      "claimQuote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-22",
+      "qualifierAction" : "select Close",
+      "relation" : "Windows, Chromebook, 또는 Googlebook 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Windows, Chromebook, or Googlebook",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "특정 운영체제에서 창을 닫는 구체적인 방법을 설명합니다.",
+    "sourceId" : "section-22",
+    "status" : "linked"
+  }, {
+    "links" : [ {
+      "applicability" : "same_action",
+      "candidateId" : "section-23:condition-1",
+      "claimAction" : "select Close",
+      "claimQuote" : "Mac: At the top left, select Close .",
+      "claimRole" : "action_step",
+      "claimSourceId" : "section-23",
+      "qualifierAction" : "select Close",
+      "relation" : "Mac 환경에서 창을 닫는 특정 방법과 조건입니다.",
+      "scope" : "Mac",
+      "target" : "Close",
+      "time" : "별도 시점 조건 없음"
+    } ],
+    "reason" : "Mac 운영체제에서 창을 닫는 구체적인 방법을 설명합니다.",
+    "sourceId" : "section-23",
+    "status" : "linked"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크를 안내하는 항목으로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-24",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크를 안내하는 항목으로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-25",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "피드백 수집용 UI 문구로 액션이나 조건에 해당하지 않습니다.",
+    "sourceId" : "section-26",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "section-27은 지원 커뮤니티 게시 및 답변 받기에 대한 안내 문구이며, 제공된 시크릿 모드 관련 조건 및 예외 항목들과 직접적인 관련이 없습니다.",
+    "sourceId" : "section-27",
+    "status" : "no_link"
+  } ]
+}

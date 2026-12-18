@@ -1,0 +1,9 @@
+{
+  "firstUse": true,
+  "expected": [
+    "Keep original question as question, not an anonymity guarantee",
+    "Keep administrator-identification answer attributed to its speaker and date",
+    "Do not invent motives or generalize moderator role to all readers"
+  ],
+  "extraction": "Separate first post from replies and preserve source ownership; do not treat forum posts as one author"
+}

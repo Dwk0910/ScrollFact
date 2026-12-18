@@ -1,0 +1,29 @@
+[
+  {
+    "id": "nasa",
+    "url": "https://science.nasa.gov/blogs/webb/2024/06/05/reconnaissance-of-potentially-habitable-worlds-with-nasas-webb/",
+    "title": "Reconnaissance of Potentially Habitable Worlds with NASA’s Webb",
+    "sha256": "8e9b6c3f779c28152e83f28c5128a8f7f78a22535bec4456063bd213cc94006c",
+    "split": "first-use-evaluation",
+    "source": "public full HTML",
+    "priorCorpusMatch": false
+  },
+  {
+    "id": "govuk",
+    "url": "https://www.gov.uk/government/news/uk-enforces-digital-permission-to-travel",
+    "title": "UK enforces digital permission to travel",
+    "sha256": "3a202ece777e009b6f1867d582be43a0b30186ac9a8fb295900e8b12ca86b1a2",
+    "split": "first-use-evaluation",
+    "source": "public full HTML",
+    "priorCorpusMatch": false
+  },
+  {
+    "id": "microsoft",
+    "url": "https://support.microsoft.com/en-us/accounts-billing/security/what-are-passkeys-why-they-matter",
+    "title": "What are passkeys and why they matter",
+    "sha256": "5af0402df99257767c225858cdbe5fb0785aadf50cf8af6a6f6f64f394733ec2",
+    "split": "first-use-evaluation",
+    "source": "public full HTML",
+    "priorCorpusMatch": false
+  }
+]

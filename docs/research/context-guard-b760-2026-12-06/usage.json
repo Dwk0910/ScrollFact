@@ -1,0 +1,42 @@
+[
+  {
+    "label": "protein-scope40",
+    "model": "gemini-3.5-flash-lite",
+    "status": "failed",
+    "finishReason": "MAX_TOKENS",
+    "usage": {
+      "promptTokenCount": 11649,
+      "candidatesTokenCount": 11983,
+      "totalTokenCount": 23632,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11649
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "httpCalls": 1,
+    "elapsedMs": 24328
+  },
+  {
+    "label": "protein-scope-first10",
+    "model": "gemini-3.5-flash-lite",
+    "status": "context_structurally_validated",
+    "finishReason": "STOP",
+    "usage": {
+      "promptTokenCount": 6872,
+      "candidatesTokenCount": 3068,
+      "totalTokenCount": 9940,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6872
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "httpCalls": 1,
+    "elapsedMs": 7910
+  }
+]

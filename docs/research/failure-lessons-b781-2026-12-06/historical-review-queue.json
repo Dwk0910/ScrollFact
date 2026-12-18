@@ -1,0 +1,728 @@
+{
+  "scope": "research README files containing failure-related Korean terms; heuristic discovery, not an exhaustive semantic audit",
+  "coverageClaim": "none",
+  "documents": [
+    {
+      "document": "docs/research/attribute-question-result-b541-2026-12-04/README.md",
+      "sha256": "5804886b404f0a253654687ff40aecaad7125cee52c0ad4018fba40234ea3127",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/attributed-reference-b581-2026-12-05/README.md",
+      "sha256": "4c472e557bd5260b7d14289a3c11228bc90233b6fdd3fad860835ca5742f9e4b",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/attribution-controls-b578-2026-12-05/README.md",
+      "sha256": "af72eb631f44d54e2693816fd40301577690dadcedd103df93049af944ef2cf5",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/cluster-exemplars-b470-2026-12-04/README.md",
+      "sha256": "a3c509982b72e710e46dbc061ca0ad03d6733e545b99f6b245e9f7fa62007e84",
+      "matchedLessonIds": [
+        "B470-E01-1",
+        "B470-E01-2",
+        "B470-E01-3",
+        "B470-E02-1",
+        "B470-E02-2",
+        "B470-E02-3"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b691-2026-12-06/README.md",
+      "sha256": "b6c9a13a2d9828cf71fe4796fe4ac6e7713391379d5f8b93bb64b9bde0cec6b5",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b693-2026-12-06/README.md",
+      "sha256": "f691c6ea96bbcd6cf3ffb82b2885e296bdc76c1db963293397bf1691a59f85f6",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b695-2026-12-06/README.md",
+      "sha256": "dbb7afc49fedea5cdf0eb19bdfe653ad6b44a24d3f9855bc8ded2d5ae576df96",
+      "matchedLessonIds": [
+        "B695-PURPOSE-LIMIT"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b697-2026-12-06/README.md",
+      "sha256": "2396dc27fda0588a64bb178ae54e9d4315f4a74408318ca97a16c655575192ab",
+      "matchedLessonIds": [
+        "B697-WRONG-EXCEPTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b698-2026-12-06/README.md",
+      "sha256": "983559f61f695ac0f30e7addecb18ead5b8c42e58892354df23195bec995d77b",
+      "matchedLessonIds": [
+        "B697-WRONG-EXCEPTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b701-2026-12-06/README.md",
+      "sha256": "166ef0aaff341cfc3f20133c99971718f71306330d90d0a4455ecb6d8db3ebd5",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b702-2026-12-06/README.md",
+      "sha256": "0cdba5d01cddca740cf64e6916247b6d6a5e76ccf34f68264c947e7fc202b2fb",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b704-2026-12-06/README.md",
+      "sha256": "b913c158104a3b902b48ed4bb81ec4725a352ecc8a79cb1bb9efee1b57a83c7f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b706-2026-12-06/README.md",
+      "sha256": "4ffc24f9163512df51b20cbd527567e9b8d972e817a7dce5ba4a303e0f2131f0",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b708-2026-12-06/README.md",
+      "sha256": "4faf2b4209b8be3adbeb197289c4658063e52e59f9b63a540c7afb0f67209699",
+      "matchedLessonIds": [
+        "B707-NO-GUARANTEE"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b709-2026-12-06/README.md",
+      "sha256": "fdca25b57ccc6e326d9a33f7d21e0bf290247e98192c9706994543d5ac9c1271",
+      "matchedLessonIds": [
+        "B709-TIME-ORIGIN"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b710-2026-12-06/README.md",
+      "sha256": "d0a81631950b75bbf994f3822185b57bc8142bce2646b91586f1ecc1ff073126",
+      "matchedLessonIds": [
+        "B709-TIME-ORIGIN",
+        "B710-EQUALITY",
+        "B710-REQUEST"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b711-2026-12-06/README.md",
+      "sha256": "96dd98810a90ae2193145e002165e4e8c33a078eeb14249e98f90cc7cbd959cc",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b712-2026-12-06/README.md",
+      "sha256": "8465159083d8aa554d74e36aee99b9bb7519195f9cdb3d155d4a3ecfdecc2248",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b713-2026-12-06/README.md",
+      "sha256": "f5ec34bc4f1419ce645d98da76ec162d29d8afe91ba0926dda3ab577d1276a87",
+      "matchedLessonIds": [
+        "B713-CROSS-PRODUCT"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b714-2026-12-06/README.md",
+      "sha256": "4dcf7ebf7087c07d32e51a1fd685900ae37c3639bb0524c55f0f526f7b2f586f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b715-2026-12-06/README.md",
+      "sha256": "8dacfd5fa10054b0b57acdd3792071d185664cb10cfcc8b4b4db6e0871f077d2",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b716-2026-12-06/README.md",
+      "sha256": "b17587de794822e8e86cfa82732527e3b52c54be110d64779fd234fbeb620349",
+      "matchedLessonIds": [
+        "B716-TIME-SCOPE"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b717-2026-12-06/README.md",
+      "sha256": "6335c0cbeecd38d86a2e7f81634ae941cecb26c745de235628fe8a4aae057286",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b718-2026-12-06/README.md",
+      "sha256": "1d740fff22e27e0b559bdb837525f1b9e760ef3266ebec930889fd832e05841c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b719-2026-12-06/README.md",
+      "sha256": "2e546e36e2719d86426e5520e029a8e87be18fe24ccb9a549d3ecad7e5f539f1",
+      "matchedLessonIds": [
+        "B710-REQUEST",
+        "B713-CROSS-PRODUCT"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b720-2026-12-06/README.md",
+      "sha256": "a07612fa2ce3cb470ac32974a3039fd9bfa199dd94b4ea71661e9aa41d5050d6",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b721-2026-12-06/README.md",
+      "sha256": "3972acd4409c13cef75bcf6be2cb1719b873e37488ebfe4ddcff223a7f7d5385",
+      "matchedLessonIds": [
+        "B716-TIME-SCOPE"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b722-2026-12-06/README.md",
+      "sha256": "41f5c6317f917ba7fc9ec516825cf0bd77eacfca7dbdb2af01bbe6cad3bfc0ae",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b723-2026-12-06/README.md",
+      "sha256": "bdafa492bc9f87935bad0cc2b189b1e3c89d3a47dc4110d423b425168326e8fa",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending",
+      "manualAudit": {
+        "iteration": "B782",
+        "scope": "README full read; B723 second-card raw response and sections 32-35 also checked",
+        "status": "partially_addressed",
+        "note": "B723-PREDICATE-NOT-CHECK 추가. 상태 조건→확인 절차 약화와 양쪽 라이선스 공동 의무 누락을 실제 원문·응답으로 반영. 첫 카드의 질문 범위 누락은 추가 검토 필요."
+      }
+    },
+    {
+      "document": "docs/research/context-guard-b724-2026-12-06/README.md",
+      "sha256": "03dc7a507bbeccd092ae35c4daf39c6ab2fb21b3ed6e01c9b1e817906f6fc49f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b725-2026-12-06/README.md",
+      "sha256": "c884b7ab26d273737ad2ce2d3c945a23673672429690639431059013a46770ef",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending",
+      "manualAudit": {
+        "iteration": "B782",
+        "scope": "README full read; B723 second-card raw response and sections 32-35 also checked",
+        "status": "technical_extraction_fix",
+        "note": "각주 추출/참조 복구 및 기존 문서 회귀 기록. AI 오답 예시로 변환하지 않음. 의미적 완전성은 별개."
+      }
+    },
+    {
+      "document": "docs/research/context-guard-b726-2026-12-06/README.md",
+      "sha256": "37097c195e1d68436b92900d2c95189f5efa4f36e641093bcf23d5d78fee5a93",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending",
+      "manualAudit": {
+        "iteration": "B782",
+        "scope": "README full read; B723 second-card raw response and sections 32-35 also checked",
+        "status": "semantic_failures_pending",
+        "note": "자료 안내 링크를 필수 조건으로 만든 오답은 추가 원응답 대조 필요. 조건 누락과 불필요 반복 및 영향 없음 보장도 기록됨. 감사 완료 아님."
+      }
+    },
+    {
+      "document": "docs/research/context-guard-b727-2026-12-06/README.md",
+      "sha256": "3f897b3ffad67c1ef6b51d247f3fa256c3f12511551b0da005a933068a03548c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b728-2026-12-06/README.md",
+      "sha256": "6de3f94c1569d0a3031d6948d4c15328217bb91b7e3049ddba868dd975486f26",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b729-2026-12-06/README.md",
+      "sha256": "3c3558bb15f1a25c140054d575bb9406f16e555f5da4a9c6c0faf204bc1e1792",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b730-2026-12-06/README.md",
+      "sha256": "a2347550929554d294fe909ba29fe4163d1ab2b5aca9c2980835d777d9b50dc6",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b731-2026-12-06/README.md",
+      "sha256": "23b407b0938d8f5b7653245d614a7bace6757fd1496c7ea68b88b73222614e0f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b732-2026-12-06/README.md",
+      "sha256": "ba8cef1b6326ebfa2a12264536f2b123fe4a685d86ac05befc324d75d470da1a",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b733-2026-12-06/README.md",
+      "sha256": "8087bebcb0b19fd43fe4245227b33142577a75a6a714284cc846fbf616a403bb",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b734-2026-12-06/README.md",
+      "sha256": "4a7243254f789dfc97f47ed7f7e052e2181038a5ba0cdb33fbfe7f72e031f0a8",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b735-2026-12-06/README.md",
+      "sha256": "c062223a68f3a0f5a7a042a8cfde3ba669ee391e44fca8edad7ee81c5f56789a",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b736-2026-12-06/README.md",
+      "sha256": "d561906538e170b949698f1ef4320f0264f0a68fb3cf98f93cfe930033907755",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b737-2026-12-06/README.md",
+      "sha256": "3b9196b068ddb5e1b8eee9b44bed571465ec016013181049335e9f8a5fe4c45c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b738-2026-12-06/README.md",
+      "sha256": "f6b442cf35ba69ed3b2b0fe52833b41e454ef961b281228364b014e1a97f28d0",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b739-2026-12-06/README.md",
+      "sha256": "62f1b6f77acd2a191e9960422a94b2093b9f17b8df87435a807f8d3852aaaf3b",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b740-2026-12-06/README.md",
+      "sha256": "d2db99628b3286fbf15bee3473114a14c69457d4f15333682d6b7df3c02d5387",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b741-2026-12-06/README.md",
+      "sha256": "0d7c6c5cda83fd8edb655d659f79332f3a6b770c55de0324e35fa6d8597f4950",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b742-2026-12-06/README.md",
+      "sha256": "cd08d70e325464d1ba6f2f5feed96f4a01e329a5bf966a0041fb7d6574b6a604",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b743-2026-12-06/README.md",
+      "sha256": "b7ddd2a1cdd6ba7cacb5e72a333b56b5caa68643151f20d8183ac0f3836a9927",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b744-2026-12-06/README.md",
+      "sha256": "6a506511f74651a64e2fea1aa62679c4248c74250a45f1b4eb3596a126049e74",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b745-2026-12-06/README.md",
+      "sha256": "fc9dd165d9ea49ac1c86d0ba7d22c6f76cdaeed5c96bede109eed2c16a28a398",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b746-2026-12-06/README.md",
+      "sha256": "631c4a923b9eda2c70ce2e6a0dbe254e695d26a2ffcfec8bb24480f0a78d56cd",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b747-2026-12-06/README.md",
+      "sha256": "0af992acf69dde35391a861e012e1ab9577f943d68350fa249e22705a0a6a33d",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b748-2026-12-06/README.md",
+      "sha256": "ed8fd49f83e1dad3deaa1840ac758e8a57d7e32078de06815e08e3f6421c7787",
+      "matchedLessonIds": [
+        "B748-ACTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b749-2026-12-06/README.md",
+      "sha256": "9d816814adc5ca40bae74c7535f8eaeac4100831af6255dd745646df3b8131d4",
+      "matchedLessonIds": [
+        "B748-ACTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b750-2026-12-06/README.md",
+      "sha256": "7945ec15f1ead4a4a11ecc9f23da4c945b8018a9b14a35e40be0121e22eb4561",
+      "matchedLessonIds": [
+        "B750-SAME-WORD"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b751-2026-12-06/README.md",
+      "sha256": "2c972382b7d1c05df0b282686e7cb8154054980944ffd53d070a2edd9034c81f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b752-2026-12-06/README.md",
+      "sha256": "f82c68ce6bbacabed1b553aa0aa5d94b9d729206ef53f8797589bc009fecbdac",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b753-2026-12-06/README.md",
+      "sha256": "12ad794955dbc1169ddda0212801b2e508942a7c981d6ce156f4a72a0195dffe",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b754-2026-12-06/README.md",
+      "sha256": "1d92a7ac52602e0420b23091bad96b8dc6c7e569c1679ad82d6e2ad825615669",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b755-2026-12-06/README.md",
+      "sha256": "13d9ab26029368acb410a0b5b892e504e4405e24c5e46d78cabec82ce94e43c7",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b756-2026-12-06/README.md",
+      "sha256": "2cdfccb9fe5d3b5cd1aa9b66cb80fb7d5f09b7561db904040634201fbc950635",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b757-2026-12-06/README.md",
+      "sha256": "6f29564db06fe9b012d5d46f59ec7ba17ad1446eec2bc727c9fc8bcb64b1e374",
+      "matchedLessonIds": [
+        "B757-ANIMAL"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b758-2026-12-06/README.md",
+      "sha256": "57b40af6bc9158ad0257931bc2d3fce092d2f064baeda9c9917e9ea9dba89be0",
+      "matchedLessonIds": [
+        "B757-ANIMAL"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b759-2026-12-06/README.md",
+      "sha256": "b5668d19b5b7d208d43d38f6977f152d86a4b8ef6d9cc6164b1838c8f610309c",
+      "matchedLessonIds": [
+        "B757-ANIMAL"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b760-2026-12-06/README.md",
+      "sha256": "05c464ea3493e077478bce65e2405f00d5a2b579853191bebabffc7ef51372a4",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b761-2026-12-06/README.md",
+      "sha256": "df8a7342c471e6ec6fb105773737cc858c0f66a201d8c0c3818c83ee01f2abd5",
+      "matchedLessonIds": [
+        "B761-OPPOSITE-INTERVENTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b763-2026-12-06/README.md",
+      "sha256": "94899af6bee71e3ba2c7993f97558ec979c46fc34ad70810492a11cf0656c5cd",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b764-2026-12-06/README.md",
+      "sha256": "bf2993baed93a4a2b4fa09d508b4c3d6806085bcd4978cbc280ccb8eb6ac743d",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b765-2026-12-06/README.md",
+      "sha256": "77ff8a842006797537ff656a73c2819877bed64121f91e1c3837b98c6a2e9f5f",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b766-2026-12-06/README.md",
+      "sha256": "3468cff5eacbf6c5bd70eee555160d98166f07c11e353bf3fada8d988ef4a6d0",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b767-2026-12-06/README.md",
+      "sha256": "4ac814effe69d3828e4787791fa80d95f03d26bfd8d350ea4ca48d48bd51a305",
+      "matchedLessonIds": [
+        "B767-REPAIR"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b768-2026-12-06/README.md",
+      "sha256": "0f6f34c56fbed54ed4fcf98b77700d2dd66310f0937577d9cac6eaa279ef00cd",
+      "matchedLessonIds": [
+        "B767-REPAIR"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b769-2026-12-06/README.md",
+      "sha256": "20d5cb7600444c9565cb789b1e36bb88370cf137a59c53dac801ad0e274b5864",
+      "matchedLessonIds": [
+        "B769-ANCHOR"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b770-2026-12-06/README.md",
+      "sha256": "41ab867d1315d59c692e067205a218a7b86987a6aac41478813a8a3db43e7a8c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b771-2026-12-06/README.md",
+      "sha256": "bd6e7f97cb730cafdce936a405d336cae0ecef2652396b6be95fb413b6050ea7",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b772-2026-12-06/README.md",
+      "sha256": "4af8b94ff27e1e8dd96358a4740690db8ae50800c21add3392aabf5ca7b8d571",
+      "matchedLessonIds": [
+        "B772-OPPOSING",
+        "B772-REQUEST",
+        "B772-PURPOSE",
+        "B772-TWO-REQUIREMENTS",
+        "B772-RULE-CAUSE"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b773-2026-12-06/README.md",
+      "sha256": "3d890277d9d75c1e6fbfc9503cecbced1e82a25758e9e587399571d4ef06f388",
+      "matchedLessonIds": [
+        "B773-BELIEF",
+        "B773-UNANSWERED",
+        "B773-DESCRIPTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b774-2026-12-06/README.md",
+      "sha256": "68384077043ae62b8e9f0cf858616db10bac676a9e9bac3d7ef0434d1c234b8b",
+      "matchedLessonIds": [
+        "B774-CONDITIONAL-RESULT",
+        "B774-EXPLICIT-REASON"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b777-2026-12-06/README.md",
+      "sha256": "abe735c4c9be5960e653716a188404559ebee4d4e79ec34e9bcf570671022cc0",
+      "matchedLessonIds": [
+        "B777-LOCAL-NOT-GLOBAL",
+        "B777-MAY-MUST",
+        "B777-REPEATED-INSPECTION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b778-2026-12-06/README.md",
+      "sha256": "258e8cbfb21ed94338861e5c10e17df97613ffe1acc5268069bf21c68b37d731",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/context-guard-b779-2026-12-06/README.md",
+      "sha256": "a944980d1b55db7dea8f76b970ddf35f5285ec87476303c3939d13fb948efd32",
+      "matchedLessonIds": [
+        "B779-SELF-LINK"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/context-guard-b780-2026-12-06/README.md",
+      "sha256": "01fb6ca9d2d5da2ecd77324dc0546b9910f1b5a6816f442da7fa2f19e77000b1",
+      "matchedLessonIds": [
+        "B780-WRONG-REFERENCE",
+        "B780-PERMISSION"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/coverage-axis-b523-2026-12-04/README.md",
+      "sha256": "1cf5f6c09a63e9384c38cd059ac673bdaf4e79238d81e0e78b86295cd0a5ae03",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/exemplar-pack-b468-2026-12-04/README.md",
+      "sha256": "3ef8bb2e7de1764dabb58db4aab9f1b9dfd224a30d454ebd504a3e2572daef11",
+      "matchedLessonIds": [
+        "B468-N01",
+        "B468-N02",
+        "B468-N03",
+        "B468-N04",
+        "B468-N05",
+        "B468-N06",
+        "B468-O01",
+        "B468-O02",
+        "B468-O03",
+        "B468-C01",
+        "B468-C02",
+        "B468-C03"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/gemini-503-audit-2026-12-04/README.md",
+      "sha256": "1e20052ae475452e2be451d3e4fa806fc123a8e240f0f3cd2258bc1b029f8eb8",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/gemini-retelling-review-b550-2026-12-04/README.md",
+      "sha256": "5f527049418523a802e71a724f8476aa7519ac993992c2e13cbb43d40f2ab58e",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/model-options-b537-2026-12-04/README.md",
+      "sha256": "60542693f4f8e5c194b2bce9644522c358a9044a4f5952e2f8cc93d015235ad4",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/multi-position-audit-b473-2026-12-04/README.md",
+      "sha256": "7d8e4aa51867544214a77c0c01abbf06c7e7b0c300d24387ed0f79d8a6bcd652",
+      "matchedLessonIds": [
+        "B473-1",
+        "B473-2",
+        "B473-3",
+        "B473-4"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/narrative-service-style-2026-12-04/README.md",
+      "sha256": "bd13c474b243935857de1709f5f25f3664c2d42fe8c6230b618ea1caf027cf37",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/narrator-role-b580-2026-12-05/README.md",
+      "sha256": "a3a5c4ff3dbadc2b6b5d2342ea7fa3b20978af8f3091759046026f4d24fa1bef",
+      "matchedLessonIds": [
+        "F51"
+      ],
+      "status": "reference_match_only_not_audited"
+    },
+    {
+      "document": "docs/research/provider-retelling-b546-b547-2026-12-04/README.md",
+      "sha256": "b06ee23eaae27b1688d14576949233c0fe648d9a565651ecbddf52a05944327d",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/question-probe-bridge-b535-2026-12-04/README.md",
+      "sha256": "7a6fbc61435b47eb5f56e165a517bd906b64f68b90a8f15ccbf7af2aefdc5600",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/real-draft-refs-b539-2026-12-04/README.md",
+      "sha256": "fbfbc2d4e26b92f92a5e5f27148a97e231c634fd2f35209dfd32a2ef29a6f38e",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/real-output-review-b566-2026-12-04/README.md",
+      "sha256": "09f712627267168989ed8e0965ad49172484a2f5b306ac314026d5601eacc1f5",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/recent-model-cost-b532-2026-12-04/README.md",
+      "sha256": "eb62ed140fe702137a291e718b29ded0180c7a0db655afa2b6df57579e928f0d",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/reference-retelling-b524-2026-12-04/README.md",
+      "sha256": "aa367b083edfae1a64c1429a41dc5bbfd07d053d34b76705bf4dc225ba52cd4c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/relation-controls-b521-2026-12-04/README.md",
+      "sha256": "994e233b461d25480e73da8ce29195bfd899fb6a69af814d4c7ce078549797e4",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/relational-explanation-b574-2026-12-05/README.md",
+      "sha256": "b7dcf6efade06e0a2b314f7bd35057a3a059e84f42052573ec8daff662dcfa14",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/source-author-metadata-b579-2026-12-05/README.md",
+      "sha256": "aa8cb1060746e1756d770016b85653be4fecfbe064a03dc6a74c593a2ebec55c",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/source-question-route-b533-2026-12-04/README.md",
+      "sha256": "7165a5208934a56a2aa9814835543a2d19eaaa782c75bd80375d8769f6ff36b3",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    },
+    {
+      "document": "docs/research/style-result-b554-2026-12-04/README.md",
+      "sha256": "ff69aac8346be818cc1be830c3eef94ba30f1a48ecaf421f4b08e039f81f41e4",
+      "matchedLessonIds": [],
+      "status": "manual_review_pending"
+    }
+  ]
+}

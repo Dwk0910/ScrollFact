@@ -1,0 +1,49 @@
+[ {
+  "label" : "dropbox-grounded-target",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796540934342,
+  "contract" : "context-qualification-audit",
+  "caseSha256" : "a9dd7336010711a8a19766639d1b127cf3787f9ef68ffdab02137a5e641e4906",
+  "promptSha256" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "sourceCount" : 110,
+  "sourceCharacters" : 7520,
+  "thinkingLevel" : "MEDIUM",
+  "schemaMode" : "constrained",
+  "attemptMs" : 90000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 1,
+  "requestOrderingVersion" : "research-stable-v1",
+  "requestSha256" : "48c1ae250b445a8a07f75ce3432fd16e8ce2f8ff19f1cd0e146d56c413249042",
+  "usage" : {
+    "promptTokenCount" : 6612,
+    "candidatesTokenCount" : 3335,
+    "totalTokenCount" : 12903,
+    "promptTokensDetails" : [ {
+      "modality" : "TEXT",
+      "tokenCount" : 6612
+    } ],
+    "thoughtsTokenCount" : 2956,
+    "serviceTier" : "standard"
+  },
+  "resolvedModel" : "gemini-3.5-flash-lite",
+  "finishReason" : "STOP",
+  "status" : "context_structurally_validated",
+  "reviewStatus" : "inspected_not_quality_proof",
+  "unreviewedSources" : 0,
+  "proposedLinks" : 2,
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 14089,
+    "inputTokens" : 6612,
+    "outputTokens" : 3335,
+    "thinkingTokens" : 2956
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796540948915,
+  "requestId" : "8a72d4ab-e2b5-4df6-bad1-cb1ab5da9f58",
+  "elapsedMs" : 14573
+} ]

@@ -1,0 +1,8 @@
+{
+  "purpose": "Freeze candidate before next unseen evaluation",
+  "sha256": {
+    "backend/ScrollFact/src/test/java/org/onamhs/scrollfact/analysis/ContextGuardListReview.java": "f4d1936bc818808788e9af8a46a4034147058f34739976353095209440b7ac54",
+    "backend/ScrollFact/src/test/java/org/onamhs/scrollfact/analysis/ContextGuardQuoteReferences.java": "01ac154fd97d9042659f5d7e8cd80d7c01d0a57d2705eec27c9545b752f91a38",
+    "backend/ScrollFact/src/main/resources/prompts/context-guard-review.ko.txt": "ace55fa59c8236e18d176cf0107b7d859116de7f5777788052b44099e89b5353"
+  }
+}

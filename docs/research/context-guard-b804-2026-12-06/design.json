@@ -1,0 +1,14 @@
+{
+  "baseline": "B800 3.5 Flash-Lite",
+  "change": "model only to gemini-3.8-flash",
+  "maximumHttpCalls": 2,
+  "unchanged": [
+    "same8pairs",
+    "alloriginalsources",
+    "all100lessons",
+    "typedrelationprompt/schema",
+    "MEDIUM"
+  ],
+  "freeTierSource": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+  "legacy25FlashNotIndependent": "https://aistudio.google.com/docs/models#gemini-25-flash"
+}

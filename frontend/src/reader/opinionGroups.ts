@@ -21,7 +21,7 @@ export function opinionGroups(result: ReaderResult | null): ReaderResult['perspe
     entries: missing.map(comment => ({
       blockId: comment.id,
       quote: comment.text,
-      reason: 'AI가 이 댓글의 관점을 분류하지 않았어요. 입장을 임의로 정하지 않고 원문을 남겨 두었어요. 다시 분석하면 새 분류 지침이 적용돼요.',
+      reason: 'AI가 이 댓글의 관점을 분류하지 않았어요. 입장을 임의로 정하지 않고 원문을 남겨 두었어요.',
     })),
   })
   return groups

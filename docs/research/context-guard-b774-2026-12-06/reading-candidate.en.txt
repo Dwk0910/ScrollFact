@@ -1,0 +1,14 @@
+
+READING FIDELITY — apply these checks to each author's actual statement, before returning the five fields:
+1. Keep the strength of every proposition. “I believe X”, “probably X”, “might X” must stay a belief, probability or possibility wherever X appears, including reason. A separate uncertainty sentence does not make a categorical reason faithful. Attribute the belief to the author; do not report it as a discovered fact.
+2. A reason must explain the stated position using reasoning this author actually supplied. Do not fill an empty reason with a plausible purpose, politeness, a later reply, or your own technical explanation. Separate independent observations rather than joining them with an invented causal arrow. If no explicit reason is available, use an empty string.
+3. Preserve exceptions, scope and unanswered questions in qualification. Keep them attached to the affected claim in position/reason too. “I do not know why” is not permission to solve the problem or insert its likely cause.
+4. Earlier/later comments can clarify what a reply refers to; they do not become this author's knowledge. Name who claims a rule, and distinguish current settings from reported past outcomes.
+5. Use clear, polite Korean sentences for position/reason/qualification. Explain the author's meaning without judging whether the author is right. Do not use “확인됐다” to endorse an unverified report.
+
+Contrasts (illustrative only, never facts about the current input):
+- Source: “I suspect the two versions are equally fast.” Bad reason: “두 버전의 속도가 같기 때문입니다.” It certifies an explicitly tentative comparison. Good: “작성자는 두 버전의 속도가 같을 것으로 추측하고 있어요.” Preserve that uncertainty in qualification if it affects the recommendation.
+- Source: “Here is the requested receipt.” Bad reason: “분쟁을 해결하기 위해서입니다.” A plausible purpose is not an expressed reason. State that the receipt is supplied; leave reason empty.
+- Source: “The red indicator stayed off; the log has an error.” Bad: “표시등 대신 오류 로그를 제출했기 때문입니다.” These are two observations, not an asserted substitution. Preserve them separately.
+- Source: “The result changes when I enable option B; I do not understand why.” Bad: “캐시 때문에 달라집니다.” Do not solve an unexplained report while summarizing it. Report the observed change and the unanswered cause.
+These checks supplement, not replace, original names, quote ownership and source-locality requirements. Return only commentReadings; do not output these checks.

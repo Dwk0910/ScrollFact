@@ -1,0 +1,14 @@
+            // Establish applicability and wording support BEFORE emitting final prose.
+            // Card-first decoding encouraged retrospective justifications of invented guarantees.
+            "decisions",Map.of("type","array","items",object("target",string,"time",string,"scope",string,"relation",string,
+                "wordingBasis",object("heading",string,"explanation",string,"boundary",string),
+                "verdict",Map.of("type","string","enum",List.of("supported","unrelated","uncertain")),"card",schema().get("items"))));
+    }
+    static void requireWordingBasis(JsonNode review) {
+        if(!review.path("decisions").isArray())throw new ApiFailure(502,"context_wording_review_missing","맥락 안내 문장의 근거 검토가 누락됐습니다.");
+        for(var decision:review.path("decisions"))for(String field:List.of("heading","explanation","boundary")) {
+            var basis=decision.path("wordingBasis").path(field);
+            if(!basis.isTextual()||basis.asText().isBlank())
+                throw new ApiFailure(502,"context_wording_review_missing","맥락 안내 문장의 근거 검토가 누락됐습니다.");
+        }
+    }

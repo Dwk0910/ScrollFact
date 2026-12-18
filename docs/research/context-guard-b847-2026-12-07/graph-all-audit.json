@@ -1,0 +1,565 @@
+{
+  "evaluationId": "B847-all-independent",
+  "auditedAtUtc": "2026-12-06T19:23:39.791557+00:00",
+  "classification": "development_regression_after_direct_instruction",
+  "summary": {
+    "rawCandidateRows": 19,
+    "rawProposedCandidateRows": 18,
+    "proposedLinks": 19,
+    "requiredTargetParagraphsReached": 1,
+    "requiredTargetParagraphsTotal": 3,
+    "requiredCompletePass": 0,
+    "requiredPartial": 1,
+    "requiredMissing": 2,
+    "finalWriterExecuted": false,
+    "finalWordingQualityEvaluated": false,
+    "generalizationClaim": false
+  },
+  "mandatoryCriteria": [
+    {
+      "criterionId": "single-file-project-packing-has-resource-exceptions",
+      "claimSourceId": "section-1",
+      "claimPhrases": [
+        "This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies."
+      ],
+      "links": [
+        {
+          "candidateId": "section-4:condition-1",
+          "claimSourceId": "section-1",
+          "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. ",
+          "qualifierSourceId": "section-4",
+          "qualifierQuote": "Not all external files can be packed"
+        },
+        {
+          "candidateId": "section-5:condition-1",
+          "claimSourceId": "section-1",
+          "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. ",
+          "qualifierSourceId": "section-5",
+          "qualifierQuote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file."
+        }
+      ],
+      "targetParagraphReached": true,
+      "originalRequiredClaimSpanPresentInLinks": false,
+      "result": "partial_target_paragraph_found_required_claim_span_omitted",
+      "completePass": false,
+      "finalWriterEvaluated": false
+    },
+    {
+      "criterionId": "unpack-resource-modes-reuse-overwrite-or-disable-only",
+      "claimSourceId": "section-19",
+      "claimPhrases": [
+        "Unpack all external resource files stored into a blend-file."
+      ],
+      "links": [],
+      "targetParagraphReached": false,
+      "originalRequiredClaimSpanPresentInLinks": false,
+      "result": "missing_required_relation",
+      "completePass": false,
+      "finalWriterEvaluated": false
+    },
+    {
+      "criterionId": "selective-unpack-does-not-always-write-or-reload",
+      "claimSourceId": "section-30",
+      "claimPhrases": [
+        "A single file can be unpacked by clicking on the little “gift box” icon to the left of its file-path UI widget."
+      ],
+      "links": [],
+      "targetParagraphReached": false,
+      "originalRequiredClaimSpanPresentInLinks": false,
+      "result": "missing_required_relation",
+      "completePass": false,
+      "finalWriterEvaluated": false
+    }
+  ],
+  "claimSpanRegression": {
+    "criterion": "single-file-project-packing-has-resource-exceptions",
+    "requiredClaimPhrase": "This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+    "batch1SelectedClaim": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. For example, an image texture that is an external image file can be put “inside” the blend-file. This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+    "allSelectedClaim": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. ",
+    "batch1IncludesRequiredPhrase": true,
+    "allIncludesRequiredPhrase": false,
+    "judgment": "같은 문단의 기능 설명에는 도달했지만 실제 선택한 구절은 다양한 데이터를 담을 수 있다는 첫 문장뿐이다. 단일 파일 공유라는 고정된 평가 주장은 선택 범위 밖이므로 첫4 실험의 전체 주장 선택과 같은 완전 통과로 세지 않는다. 의미 관련성은 부분 연결로 남기고 최종 안내는 미평가다."
+  },
+  "comparison": {
+    "B845Full": {
+      "requiredComplete": 0,
+      "targetParagraphsReached": 0,
+      "proposedLinks": 1
+    },
+    "B847Batch1": {
+      "selectedCandidates": 4,
+      "firstRequiredGraphClaimFullySelected": true,
+      "otherTwoRelations": "not_evaluated"
+    },
+    "B847All": {
+      "selectedCandidates": 19,
+      "targetParagraphsReached": 1,
+      "requiredComplete": 0,
+      "requiredPartial": 1,
+      "requiredMissing": 2,
+      "proposedLinks": 19
+    },
+    "firstCandidateChanged": {
+      "candidateId": "section-1:condition-1",
+      "batch1": {
+        "candidateId": "section-1:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-4",
+            "startPart": 0
+          }
+        ],
+        "status": "no_target_proposed",
+        "targets": []
+      },
+      "all": {
+        "candidateId": "section-1:condition-1",
+        "considered": [
+          {
+            "endPart": 0,
+            "sourceId": "section-4",
+            "startPart": 0
+          },
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0
+          }
+        ],
+        "status": "proposed",
+        "targets": [
+          {
+            "endPart": 0,
+            "sourceId": "section-4",
+            "startPart": 0
+          },
+          {
+            "endPart": 0,
+            "sourceId": "section-5",
+            "startPart": 0
+          }
+        ]
+      },
+      "interpretation": "일반 정의 후보의 부정 제안이 전체 선택에서는 두 예외에 대한 긍정 제안으로 바뀌었다. 사용자 payload는 선택 ID 외 동일하지만 단일 확률적 호출 비교이므로 후보 수 변화가 원인이라고 단정하지 않는다."
+    },
+    "iconCandidateStableNegative": true
+  },
+  "inputIntegrity": {
+    "actualUserPayloadEqualsB845Full": true,
+    "generationConfigEqualsB845Full": true,
+    "batch1VsAllUserDifferenceKeys": [
+      "selectedCandidateIds"
+    ],
+    "batch1VsAllSystemEqual": true,
+    "batch1VsAllGenerationEqual": true,
+    "original101PrefixBeforeClosingMarkerPreserved": true,
+    "lessonCount": 103,
+    "frozenCriteriaByteEqual": true,
+    "frozenCriteriaSha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9",
+    "allSources": 49,
+    "allCandidates": 19,
+    "selectedCandidates": 19,
+    "rawRowsEqualReport": true,
+    "criteriaSentToModel": false
+  },
+  "selectivityRisks": [
+    {
+      "kind": "reverse_general_definition_to_exception",
+      "proposalIndexes": [
+        0,
+        1
+      ],
+      "count": 2,
+      "assessment": "일반 기능 설명을 이미 자기 범위를 말하는 예외 문단4/5의 조건으로 되돌려 붙였다. 새로운 제한을 보완하는 이득이 뚜렷하지 않다. 역방향/중복 개입 위험이며, 인용이 가짜라거나 예외 내용 자체가 거짓이라고 세지는 않는다."
+    },
+    {
+      "kind": "duplicate_save_condition",
+      "proposalIndexes": [
+        6
+      ],
+      "count": 1,
+      "assessment": "9의 이미 명시된 다음 저장 조건에13의 저장 필요 조건을 다시 붙였다. B845에서 관측한 같은 반복이다."
+    },
+    {
+      "kind": "menu_path_anchor",
+      "proposalIndexes": [
+        4,
+        5,
+        7,
+        18
+      ],
+      "count": 4,
+      "assessment": "기능을 설명하는 본문 대신 메뉴 경로8/12/43에 조건을 붙였다. 기능 참조 위치로는 관련 있지만 실제 빠진 주장인지, 바로 뒤 설명을 반복할 뿐인지 구별되지 않았다. 모두 사실오류라고 일괄 판정하지 않는다."
+    },
+    {
+      "kind": "adjacent_definition_pair",
+      "proposalIndexes": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "count": 10,
+      "assessment": "정의 목록의 옵션명과 바로 뒤 설명을 연결했다. 대체로 실제 dt/dd 쌍이고 잘못된 파일 위치로 바꾸지는 않았다. 하지만 일반 일괄/개별 해제 안내19/30으로의 필수 연결을 대신하지 못하며 이미 함께 보이는 정의를 반복할 위험이 있다. Remove Pack 같은 짧은 이름의 의미를 설명하는 국소 이득 가능성은 인정한다."
+    }
+  ],
+  "consideredButNotTargeted": [
+    {
+      "candidateId": "section-21:condition-1",
+      "expectedSourceIds": [
+        "section-19"
+      ],
+      "targets": [
+        {
+          "endPart": 0,
+          "sourceId": "section-20",
+          "startPart": 0
+        }
+      ]
+    },
+    {
+      "candidateId": "section-32:condition-1",
+      "expectedSourceIds": [
+        "section-30"
+      ],
+      "targets": [
+        {
+          "endPart": 0,
+          "sourceId": "section-31",
+          "startPart": 0
+        }
+      ]
+    },
+    {
+      "candidateId": "section-36:condition-1",
+      "expectedSourceIds": [
+        "section-30"
+      ],
+      "targets": [
+        {
+          "endPart": 0,
+          "sourceId": "section-35",
+          "startPart": 0
+        }
+      ]
+    }
+  ],
+  "pendingAndReceipts": {
+    "pending": [
+      "section-36:condition-2"
+    ],
+    "rejectedReferences": [
+      {
+        "candidateId": "section-36:condition-2",
+        "field": "considered",
+        "index": 1,
+        "reason": "self_reference"
+      }
+    ],
+    "pendingCandidateStillHasExactTargetProposal": {
+      "candidateId": "section-36:condition-2",
+      "proposalIndex": 15,
+      "note": "target35의 주소는 정확하지만 considered의 자기 source36 때문에 후보 행은 미검토다. 제안의 존재를 후보 검토 완료나 의미 승인으로 세지 않는다."
+    },
+    "allStillSemanticallyUnverified": 19
+  },
+  "linkReviews": [
+    {
+      "proposalIndex": 0,
+      "candidateId": "section-1:condition-1",
+      "claimSourceId": "section-4",
+      "claimQuote": "Not all external files can be packed",
+      "qualifierSourceId": "section-1",
+      "qualifierQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "reverse_general_definition_to_exception",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 1,
+      "candidateId": "section-1:condition-1",
+      "claimSourceId": "section-5",
+      "claimQuote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+      "qualifierSourceId": "section-1",
+      "qualifierQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "reverse_general_definition_to_exception",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 2,
+      "candidateId": "section-4:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. ",
+      "qualifierSourceId": "section-4",
+      "qualifierQuote": "Not all external files can be packed",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "required_target_paragraph_but_claim_span_incomplete",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 3,
+      "candidateId": "section-5:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. ",
+      "qualifierSourceId": "section-5",
+      "qualifierQuote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "required_target_paragraph_but_claim_span_incomplete",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 4,
+      "candidateId": "section-9:condition-1",
+      "claimSourceId": "section-8",
+      "claimQuote": "File ‣ External Data ‣ Pack Resources",
+      "qualifierSourceId": "section-9",
+      "qualifierQuote": "Actual packing will happen on the next save of the blend-file.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "menu_path_as_anchor",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 5,
+      "candidateId": "section-13:condition-1",
+      "claimSourceId": "section-12",
+      "claimQuote": "File ‣ External Data ‣ Automatically Pack Resources",
+      "qualifierSourceId": "section-13",
+      "qualifierQuote": "When enabled, this option will ensure that all eligible external resource files, existing or added later, are systematically marked as packed.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "menu_path_as_anchor",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 6,
+      "candidateId": "section-13:condition-2",
+      "claimSourceId": "section-9",
+      "claimQuote": "Actual packing will happen on the next save of the blend-file.",
+      "qualifierSourceId": "section-13",
+      "qualifierQuote": "As with Pack Resources, the blend-file must be saved to the drive for this to have an effect.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "already_present_save_condition",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 7,
+      "candidateId": "section-14:condition-1",
+      "claimSourceId": "section-12",
+      "claimQuote": "File ‣ External Data ‣ Automatically Pack Resources",
+      "qualifierSourceId": "section-14",
+      "qualifierQuote": "Disabling that option won’t unpack anything, but future external files won’t be automatically marked as packed anymore.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "menu_path_as_anchor",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 8,
+      "candidateId": "section-21:condition-1",
+      "claimSourceId": "section-20",
+      "claimQuote": "Use files in current directory (create when necessary)",
+      "qualifierSourceId": "section-21",
+      "qualifierQuote": "However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 9,
+      "candidateId": "section-23:condition-1",
+      "claimSourceId": "section-22",
+      "claimQuote": "Write files to current directory (overwrite existing files)",
+      "qualifierSourceId": "section-23",
+      "qualifierQuote": "if the final file exists already, it will overwrite it.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 10,
+      "candidateId": "section-25:condition-1",
+      "claimSourceId": "section-24",
+      "claimQuote": "Use files in original location (create when necessary)",
+      "qualifierSourceId": "section-25",
+      "qualifierQuote": "However, if the final file exists already, it will use that file, instead of unpacking it.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 11,
+      "candidateId": "section-27:condition-1",
+      "claimSourceId": "section-26",
+      "claimQuote": "Write files to original location (overwrite existing files)",
+      "qualifierSourceId": "section-27",
+      "qualifierQuote": "if the final file exists already, it will overwrite it.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 12,
+      "candidateId": "section-29:condition-1",
+      "claimSourceId": "section-28",
+      "claimQuote": "Disable AutoPack, keep all packed files",
+      "qualifierSourceId": "section-29",
+      "qualifierQuote": "Only deactivates the Automatically Pack Resources option.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 13,
+      "candidateId": "section-32:condition-1",
+      "claimSourceId": "section-31",
+      "claimQuote": "Remove Pack",
+      "qualifierSourceId": "section-32",
+      "qualifierQuote": "Just mark the file as unpacked, without actually writing it or reloading it from the drive.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 14,
+      "candidateId": "section-36:condition-1",
+      "claimSourceId": "section-35",
+      "claimQuote": "Use <original file path> (differs)|(identical)",
+      "qualifierSourceId": "section-36",
+      "qualifierQuote": "If the original file path still exists, mark it as unpacked.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 15,
+      "candidateId": "section-36:condition-2",
+      "claimSourceId": "section-35",
+      "claimQuote": "Use <original file path> (differs)|(identical)",
+      "qualifierSourceId": "section-36",
+      "qualifierQuote": "Note that it won’t be automatically reloaded from the drive.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description_pending_candidate",
+      "candidatePending": true
+    },
+    {
+      "proposalIndex": 16,
+      "candidateId": "section-38:condition-1",
+      "claimSourceId": "section-37",
+      "claimQuote": "Overwrite <original file path>",
+      "qualifierSourceId": "section-38",
+      "qualifierQuote": "If the original file path still exists but differs from the packed version, mark it as unpacked and overwrite the on-drive file with the packed version.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 17,
+      "candidateId": "section-40:condition-1",
+      "claimSourceId": "section-39",
+      "claimQuote": "Create <original file path>",
+      "qualifierSourceId": "section-40",
+      "qualifierQuote": "If the original file path does not exist, mark it as unpacked and write it to drive.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "adjacent_option_term_description",
+      "candidatePending": false
+    },
+    {
+      "proposalIndex": 18,
+      "candidateId": "section-44:condition-1",
+      "claimSourceId": "section-43",
+      "claimQuote": "File ‣ External Data ‣ Pack Linked Libraries",
+      "qualifierSourceId": "section-44",
+      "qualifierQuote": "Actual packing will happen on the next save of the blend-file.",
+      "claimExactAtSource": true,
+      "qualifierExactAtSource": true,
+      "classification": "menu_path_as_anchor",
+      "candidatePending": false
+    }
+  ],
+  "writerPlan": "부모가 별도 진단으로 계획을 바꿔 이번 전체 graph의 writer는 호출하지 않았다. 최종 역방향 제안 거절 또는 문장 품질을 검증했다고 주장하지 않는다.",
+  "usage": {
+    "model": "gemini-3.5-flash-lite",
+    "httpCalls": 1,
+    "http200": 1,
+    "taskElapsedMs": 14555,
+    "firstAnswerFromTaskMs": 11493,
+    "inputTokens": 33422,
+    "answerTokens": 1413,
+    "thinkingTokens": 4540,
+    "totalTokens": 39375,
+    "sumVerified": true,
+    "notProofOfServicePerformance": true
+  },
+  "evidence": [
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-all-request.json",
+      "sha256": "7661c2a7d53dee479e088d49186280134f4dff5b57a114c08429e25b4bf20189"
+    },
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-all-response.json",
+      "sha256": "0ebc527de6ce54bc0b8b4ac6af45b590e6b2a0596b5f776ccca4830c2b6b3c99"
+    },
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-all-context-report.json",
+      "sha256": "e0d43ca3ef05d00bcd4b7e310088a3f9b931417cc5446015b31d791d1cc1c2f8"
+    },
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-batch1-request.json",
+      "sha256": "0a3cd857ff29ac2f8ee7c5d305f40120fd5f0e1407d8741f47507453717a37b8"
+    },
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-batch1-context-report.json",
+      "sha256": "0dc79cd54cc3665ad7f671ec41d1f8bfabf778bec7bf90f75ba38fc55be1b065"
+    },
+    {
+      "path": "tmp/context-guard-b847/original-frozen-criteria.json",
+      "sha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9"
+    },
+    {
+      "path": "tmp/context-guard-b847/ledger.json",
+      "sha256": "e4ee04eff17f7992772f0e3491a948c80db27711288423a09eccdb24502ebbcb"
+    },
+    {
+      "path": "tmp/context-guard-b845/expected-before-call.json",
+      "sha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-request.json",
+      "sha256": "5a8dd15772a761bddb7035223a3bd94e074154590b2058a24f8e3168db0ed610"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-stream-context-report.json",
+      "sha256": "303b0283a3c93b4b968c5686d6e4bbbcbaba4f7c4c070510a7d4747bf2b712cd"
+    }
+  ],
+  "auditWork": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "codeChanges": 0,
+    "modelInnerReasoningInferred": false
+  }
+}

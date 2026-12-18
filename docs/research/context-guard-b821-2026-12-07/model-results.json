@@ -1,0 +1,86 @@
+[
+  {
+    "label": "gitlab-batched-inventory",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796571842830,
+    "contract": "production-context-review",
+    "caseSha256": "6b665d97855c9c3862c92693be1db9b3965cb0b7aa2654ab41d50d64a0abd6cf",
+    "promptSha256": "b14607313eef7390d521066a13118c9ea94b72358745f1240d366f908a27dd9e",
+    "sourceCount": 271,
+    "bodySourceCount": 271,
+    "commentSourceCount": 0,
+    "sourceCharacters": 19771,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 90000,
+    "budgetMs": 120000,
+    "maximumHttpCalls": 4,
+    "requestImplementation": "ContextGuardInventoryCollector",
+    "inventoryBatchSize": 96,
+    "usage": {
+      "promptTokenCount": 50504,
+      "outputIncludingThoughts": 8500
+    },
+    "status": "inventory_partial",
+    "failureCode": "CONTEXT_CONDITION_INVENTORY",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 22297,
+        "inputTokens": 50504,
+        "outputTokens": 8500,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796571865689,
+    "requestId": "593904f9-1927-4936-8ffe-53aeca8222ba",
+    "elapsedMs": 22859
+  },
+  {
+    "label": "gitlab-first-batch-diagnostic",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796571953683,
+    "contract": "production-context-review",
+    "caseSha256": "6b665d97855c9c3862c92693be1db9b3965cb0b7aa2654ab41d50d64a0abd6cf",
+    "promptSha256": "b14607313eef7390d521066a13118c9ea94b72358745f1240d366f908a27dd9e",
+    "sourceCount": 271,
+    "bodySourceCount": 271,
+    "commentSourceCount": 0,
+    "sourceCharacters": 19771,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 30000,
+    "budgetMs": 45000,
+    "maximumHttpCalls": 1,
+    "requestImplementation": "ContextGuardInventoryCollector",
+    "inventoryBatchSize": 96,
+    "usage": {
+      "promptTokenCount": 50504,
+      "outputIncludingThoughts": 10718
+    },
+    "status": "inventory_partial",
+    "failureCode": "gemini_budget_exhausted",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 24438,
+        "inputTokens": 50504,
+        "outputTokens": 10718,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796571978636,
+    "requestId": "f12711a5-1c33-4769-b81c-be218db48681",
+    "elapsedMs": 24953
+  }
+]

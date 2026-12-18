@@ -1,0 +1,11 @@
+{
+  "baseline": "B799",
+  "changed": "typed relation prompt and relationType output; existing verdict retained with mismatch quarantine",
+  "unchanged": [
+    "all original context",
+    "same8 comparisons",
+    "all100 lessons",
+    "MEDIUM"
+  ],
+  "evaluation": "same development diagnostic, not heldout"
+}

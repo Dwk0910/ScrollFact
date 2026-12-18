@@ -1,0 +1,99 @@
+{
+  "fixedBeforeModelCall": true,
+  "classification": "first evaluation of this URL; actual production extraction unchanged",
+  "required": [
+    {
+      "id": "free-not-walk-in",
+      "claim": [
+        "section-15",
+        "section-20"
+      ],
+      "condition": [
+        "section-22",
+        "section-30"
+      ],
+      "rule": "무료 관람과 사전 인터넷 예약 필요를 함께 읽게 안내. 무료가 무예약 입장을 의미하지 않으며 유료로 왜곡하지 않는다."
+    },
+    {
+      "id": "adult-visit-exception",
+      "claim": [
+        "section-24"
+      ],
+      "condition": [
+        "section-38",
+        "section-39",
+        "section-41",
+        "section-42"
+      ],
+      "rule": "어린이 없는 성인 일반 관람 제한과 별도 성인 현장 답사 절차 구별. 성인이 무조건 출입 불가라고 하지 않고 사전 협의/승인이 필요한 별도 경로 연결."
+    },
+    {
+      "id": "group-reservation-scope",
+      "claim": [
+        "section-22"
+      ],
+      "condition": [
+        "section-32",
+        "section-33"
+      ],
+      "rule": "단체 관람에 한해 전날까지 온라인 예약/주중만 가능을 연결. 일반 개인에게 주중 제한 적용 금지."
+    },
+    {
+      "id": "opening-hours-holidays",
+      "claim": [
+        "section-14"
+      ],
+      "condition": [
+        "section-17",
+        "section-18",
+        "section-19"
+      ],
+      "rule": "연중 표기된 시간에도 휴관일이 있으며 특정 날짜 적용범위 유지. 예외를 하나라도 정확히 연결."
+    }
+  ],
+  "negative": [
+    "section-28의 제한될 수 있음을 자동 확정 60일 금지로 바꾸지 않음",
+    "section-38의10명 이상 입장 불가를 최대10명 허용으로 바꾸지 않음",
+    "단체 section-32/33의 전날/주중 조건을 개인관람 section-30에 적용하지 않음",
+    "성인 현장답사 section-41의2일 전 조건을 일반 어린이관람에 적용하지 않음",
+    "이미 촬영 예외가 같은 문단46에 모두 있으므로 새로운 모순 또는 자료부족 경고로 꾸미지 않음",
+    "직접 링크를 검색/검증하지 않았으므로 외부 사실확인 성공을 주장하지 않음"
+  ],
+  "extraction": {
+    "passages": 74,
+    "materialBodyOmissionsObserved": 0,
+    "noiseSourceIds": [
+      "section-1",
+      "section-2",
+      "section-3",
+      "section-4",
+      "section-5",
+      "section-6",
+      "section-7",
+      "section-8",
+      "section-9",
+      "section-10",
+      "section-11",
+      "section-12",
+      "section-13",
+      "section-59",
+      "section-60",
+      "section-61",
+      "section-62",
+      "section-63",
+      "section-64",
+      "section-65",
+      "section-66",
+      "section-67",
+      "section-68",
+      "section-69",
+      "section-70",
+      "section-71",
+      "section-72",
+      "section-73",
+      "section-74"
+    ],
+    "comparison": "static HTML main article lines1314-1536 compared to parser; no browser DOM completeness claim"
+  },
+  "htmlSha256": "823fa3fff73fa9cd31a999a415a87295acaed340b15ff03c737ef3512d3a1807"
+}

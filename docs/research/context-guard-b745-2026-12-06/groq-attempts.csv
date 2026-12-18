@@ -1,0 +1,3 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+"incognito-gptoss120b","groq","openai/gpt-oss-120b","context-condition-claim-review","medium","failed","","not_scored","1","200","10812","HTTP_200","","","","8000","4319","27.607s","3497","4697","8194","1582"
+"incognito-gptoss120b-diagnostic","groq","openai/gpt-oss-120b","context-condition-claim-review","medium","failed","HTTP_400","not_scored","1","400","10853","HTTP_400","json_validate_failed","","","8000","4111","29.167s","","","",""

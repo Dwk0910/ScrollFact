@@ -1,0 +1,17 @@
+{
+  "status": "prepared_and_audited",
+  "sources": 18,
+  "bodyPassages": 15,
+  "comments": 2,
+  "sourceTextsExact": true,
+  "ownersExact": true,
+  "lessonExamples": 103,
+  "commentCharacters": {
+    "comment-1": 2961,
+    "comment-2": 1073
+  },
+  "requestSha256": "4e084ec7cedb82c2331be297a4b90006ee70aa62f9b2752d1c6058547a65a0d7",
+  "externalAiCalls": 0,
+  "qualityAssessed": false,
+  "scope": "development regression of B855, not unseen semantic success"
+}

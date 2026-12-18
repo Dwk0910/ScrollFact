@@ -1,0 +1,355 @@
+{
+  "classification": "독립 read-only 코드 및 네 묶음 전체 실응답 감사; 새 자료 평가 아님",
+  "extraApiCalls": 0,
+  "extraGradleRuns": 0,
+  "sourceEdits": 0,
+  "hashes": {
+    "anchor-batch-1-hydrogen-request.json": "0798b3f13aa968bdd69ad882e46d426f7e3d7ec6976c6eff89c69f077ffcc532",
+    "anchor-batch-1-hydrogen-response.json": "ee41270c9021216dd1f2a6f781d1ec85484b746467e2e8d5f7783e32545a3dc7",
+    "anchor-batch-1-hydrogen-context-report.json": "ac550d18c7f607d5a0f2703e0091f577b7c422455c52ab6ee7b6990e9e2eb126",
+    "expected-before-call.json": "b7027247e65a60828144a639d481c093a9db96ef50be59eb42f1a1720def930d",
+    "anchor-batch-2-hydrogen-request.json": "3670b08fe6b830606f457a3a33e822f0f4b260c056ebee1f885f86a389afc23f",
+    "anchor-batch-2-hydrogen-response.json": "1884f2c4785bc36e86573d87266db637e8d70daa479e5fd1c077990be73134d1",
+    "anchor-batch-2-hydrogen-context-report.json": "8f230bb36323d629ec3ee76710abda8d7852040bf78a4e3cc5c3ca7be3a0a839",
+    "anchor-batch-3-hydrogen-request.json": "0348ca4ea20f6d88ca77eddbf35ddae3e35f03e256f121bb5749c4f52589db67",
+    "anchor-batch-3-hydrogen-response.json": "ab10cd73bfe622fdc13b579568033783c53dc693bd7a93d02d2331f3854cbe74",
+    "anchor-batch-3-hydrogen-context-report.json": "292471313655b6361cafac30a7d4281763469f5c08393569a56fe0ccd8b51b0e",
+    "anchor-batch-4-hydrogen-request.json": "436eee53910f1bcd477fcfdb4ef0140860a8713448e41ec4efb36577e0dd7018",
+    "anchor-batch-4-hydrogen-response.json": "f988436e346e224be3d290111849c754fd4f14de82afde72c3bbf20d986a0aeb",
+    "anchor-batch-4-hydrogen-context-report.json": "22ce1d8ac6718c3dd0236c5d820e7d546313d0cc9e55c9948bd0179da9c95b48"
+  },
+  "sourceHashes": {
+    "ContextGraphAnchorReviewReplay.java": "aac26e87b7225a91bbd85a0b144c3f8de9b7868bd6e4cff4c5f3196bb6328133",
+    "ContextGraphAnchorReviewReplayTest.java": "c52cdddb6d1831e63020d8891b9054adf8d28aaf114c8c4cab0fda2e35ee8839"
+  },
+  "codeReview": [
+    {
+      "area": "proposal identity",
+      "finding": "해당 anchor의 실제 graph claimSourceId에서 expected 번호 집합을 만든 뒤 comparison과card 번호를 모두검사한다. 다른 anchor의 번호는 채택되지 않는다.",
+      "riskFound": false
+    },
+    {
+      "area": "conflict and uncertainty",
+      "finding": "card가not_applicable 비교를가리키면 conflicting_card로돌리고게시하지않는다. uncertain·누락비교·중복번호는완료영수증이되지않는다.",
+      "riskFound": false
+    },
+    {
+      "area": "saved request binding",
+      "finding": "ContextGraphReviewReplay.saved가현재 원문/metadata/conditionInventory/지침으로 저장 graph요청을재생 비교하고 graph주소를재검증한다. 현재 harness에서도새실제요청의본문/스키마/지침을준비요청과비교한다.",
+      "riskFound": false
+    },
+    {
+      "area": "independent siblings",
+      "finding": "잘못된/중복anchor행은해당anchor만보류하고다른anchor의정상카드는보존한다. 카드의일부승인조건누락은그anchor카드를거부한다.",
+      "riskFound": false
+    },
+    {
+      "area": "partial card within same anchor",
+      "finding": "같은anchor의일부비교가미검토여도이미applicable로판단된조건만담은카드는partial상태로유지될수있다. 미검토조건이해당안내를추가로한정할수있으므로소비자가모든조건검토완료로표시하면안된다. 현재pending목록과세개coverage false플래그는보존한다.",
+      "riskFound": "known_limit_not_new_leak"
+    },
+    {
+      "area": "scope limits",
+      "finding": "graph외관계의존재/의미정확성/전체본문검토를합성하지않는다. graph_scope_reviewed_not_quality_proof 상태도문서전체완료가아니다.",
+      "riskFound": false
+    }
+  ],
+  "requiredGroups": [
+    {
+      "id": "all-content-scope",
+      "status": "final_link_reached",
+      "anchor": "section-27",
+      "related": [
+        "section-23",
+        "section-34",
+        "section-47"
+      ]
+    },
+    {
+      "id": "large-export-delivery",
+      "status": "final_link_reached",
+      "anchor": "section-29",
+      "related": [
+        "section-31"
+      ]
+    },
+    {
+      "id": "image-transfer-access",
+      "status": "final_link_reached",
+      "anchor": "section-37",
+      "related": [
+        "section-18",
+        "section-33",
+        "section-34"
+      ],
+      "caveat": "안내 본문 관계는 보존되지만 37/38/39/48 제목의 범위 표현은 별도 개선 필요"
+    },
+    {
+      "id": "agent-export-setting",
+      "status": "final_link_reached",
+      "anchor": "section-50",
+      "related": [
+        "section-54"
+      ]
+    }
+  ],
+  "entireDocumentCompletion": false,
+  "limits": [
+    "4필수 관계 도달은 10개 카드 전체 의미 품질 통과와 다르다.",
+    "모델과 출력 계약을 동시에 바꿔 B829 대비 효과를 작업 분할 하나에 귀속할 수 없다.",
+    "12개 graph 대상과 38개 제안의 비교 기록은 모였으나 graph 밖 누락이나 수집되지 않은 조건을 검증한 것은 아니다.",
+    "운영 병합·원문 전체/새 사이트 일반화·실제 확장 화면 성공은 별도 검증이다.",
+    "의미 판정은 독립 수동 감사이며 서버 자동 보증이 아니다."
+  ],
+  "firstBatchAssessmentPreserved": {
+    "json": "independent-audit-first-batch.json",
+    "markdown": "independent-audit-first-batch.md",
+    "finding": "첫 묶음의 범위 내 필수2/2·18번 새 시간정보 해석을 유지한다. 이후 묶음의 오류로 첫 결과를 소급해 바꾸지 않는다."
+  },
+  "aggregateResult": {
+    "batches": 4,
+    "selectedAnchorCount": 12,
+    "proposalCount": 38,
+    "distinctComparedProposals": 38,
+    "accepted": 32,
+    "declined": 6,
+    "uncertain": 0,
+    "cards": 10,
+    "anchorValidationFailures": 0,
+    "aggregationMethod": "독립 감사에서 겹치지 않는 원응답 비교를 합산. 운영 merge 실행 결과를 대체하지 않음.",
+    "fullDocumentReviewed": false,
+    "semanticQualityPassed": false
+  },
+  "requiredFinalLinksReached": 4,
+  "requiredTotal": 4,
+  "allCardsSemanticallyPassed": false,
+  "cardAudits": [
+    {
+      "batch": 1,
+      "anchorSourceId": "section-18",
+      "heading": "사진이 많으면 이미지 복사에 몇 시간이 걸릴 수 있어요",
+      "assessment": "useful_additional_context",
+      "finding": "공개·비공개 복귀라는 기존 조건은 반복으로 거절하고, 사진이 많은 사이트의 이미지 복사에 수 시간이 걸릴 수 있다는 새 시간 정보를 안내한다. 사전 필수 그룹은 아니지만 기존의 단순 반복 실패와 구분된다."
+    },
+    {
+      "batch": 1,
+      "anchorSourceId": "section-27",
+      "heading": "‘All content’를 골라도 테마·플러그인·실제 미디어 파일은 빠질 수 있어요",
+      "assessment": "required_link_reached_with_minor_notes",
+      "finding": "All content와 디자인·플러그인·미디어 파일 미포함을 실제 연결했다. 제목의 빠질 수 있어요는 확정적 제외보다 약하며, 글·페이지·댓글의 포함 목록은 원문 전체에 있지만 표시된 조건 인용에는 빠져 있다."
+    },
+    {
+      "batch": 1,
+      "anchorSourceId": "section-29",
+      "heading": "글·페이지가 대략 1,000개를 넘으면 이메일로 .zip 파일을 받아요",
+      "assessment": "required_link_reached_with_minor_notes",
+      "finding": "약 1,000개와 이메일 ZIP 전달을 유지했다. 자동 다운로드 대신이라는 배타성은 원문보다 약간 강하다."
+    },
+    {
+      "batch": 2,
+      "anchorSourceId": "section-30",
+      "heading": "내보내기 파일의 포함 범위와 대용량 분할 전달 조건",
+      "assessment": "meaning_revision_needed",
+      "finding": "글·페이지·댓글과 이미지 링크만 포함이라고 닫힌 목록을 만들지만 원문32는 카테고리·태그도 포함한다고 한다. This includes를 만으로 강화한 범위 축소다. boundary의 디자인 요소를 포함한 전체 이전 방법 등 문서 밖이라는 표현도 원문23의 마이그레이션 플러그인 안내와 맞지 않는다."
+    },
+    {
+      "batch": 2,
+      "anchorSourceId": "section-32",
+      "heading": "규모가 큰 내보내기는 여러 XML 파일이 .zip으로 묶여 와요",
+      "assessment": "supported_additional_context",
+      "finding": "XML/WXR 형식과 대규모일 때 복수 XML을 ZIP으로 전달하는 관계를 보존한다. 대략적 규모라는 제한도 boundary에 유지한다."
+    },
+    {
+      "batch": 2,
+      "anchorSourceId": "section-37",
+      "heading": "다른 WordPress.com 사이트로 가져올 때 필요한 사이트 공개와 파일 처리 조건",
+      "assessment": "required_link_reached_heading_revision",
+      "finding": "본문은 이미지 이전 때의 원본 공개 유지·대규모 ZIP일 때 XML별 가져오기라는 조건을 지킨다. 제목은 이미지를 옮기는 경우라는 범위를 생략해 모든 가져오기의 공개 의무처럼 읽힐 여지가 있다."
+    },
+    {
+      "batch": 3,
+      "anchorSourceId": "section-38",
+      "heading": "자체 호스팅 사이트로 가져올 때 원본 공개 유지, 개별 XML 처리, Jetpack 설치가 필요해요",
+      "assessment": "important_heading_scope_error",
+      "finding": "comparison과 본문은 Jetpack 기능을 유지하려는 경우를 조건으로 남겼지만 제목은 자체 호스팅 가져오기에 Jetpack 설치가 필요하다고 무조건화한다. 사용자가 제목만 보고 판단할 수 있어 중요한 범위 오류다. 공개 유지와 개별 XML도 각 이미지·복수 파일 조건을 제목에서 생략했다."
+    },
+    {
+      "batch": 3,
+      "anchorSourceId": "section-39",
+      "heading": "XML 지원 플랫폼으로 가져올 때도 원본 공개 유지와 개별 XML 가져오기가 필요해요",
+      "assessment": "heading_scope_revision_needed",
+      "finding": "본문은 이미지 이전과 복수 XML의 조건을 유지한다. 제목은 모든 XML 지원 플랫폼 가져오기에 공개 유지와 개별 처리가 필요한 것처럼 압축했다."
+    },
+    {
+      "batch": 4,
+      "anchorSourceId": "section-48",
+      "heading": "수동 백업용 내보내기·가져오기 시 공개 유지와 포함 범위 확인이 필요해요",
+      "assessment": "heading_scope_revision_needed",
+      "finding": "XML 수동 백업과 유료 전체백업을 분리했고 본문은 이미지 복사를 위한 공개 유지로 설명한다. 제목은 이미지 조건 없이 수동 백업에 공개 유지가 필요하다고 읽힌다. 수 시간·대략 1,000개 세부는 원문 전체에는 있지만 해당 카드에서 선택한 관련 인용에는 충분히 보이지 않는다."
+    },
+    {
+      "batch": 4,
+      "anchorSourceId": "section-50",
+      "heading": "AI 에이전트가 내보내기를 시작하지 못하면 MCP 도구 설정을 확인해야 해요",
+      "assessment": "required_link_reached",
+      "finding": "에이전트가 내보내기를 시작하지 못할 때의 MCP 토글 조치를 실제 기능 주장에 연결한다. 정상 사용자 전부의 사전 필수 조건이라고 강화하지 않았고 외부 에이전트를 실행하지 않았다."
+    }
+  ],
+  "knownRiskProposals": [
+    {
+      "proposalIndex": 18,
+      "risk": "원본 유지 조건을 리디렉션 금지에 이식",
+      "verdict": "not_applicable",
+      "assessment": "정확히 거절, 원문에 주소 전환 제한이 없음을 구분"
+    },
+    {
+      "proposalIndex": 31,
+      "risk": "Jetpack 기능 유지 조건을 모든 자체 호스팅 가져오기에 이식",
+      "verdict": "applicable",
+      "assessment": "비교와 본문은 목적 조건을 보존하나 제목은 무조건 필수처럼 바뀌어 중요한 최종 문구 오류"
+    },
+    {
+      "proposalIndex": 34,
+      "risk": "유료 전체백업 범위를 수동 콘텐츠 백업에 이식",
+      "verdict": "not_applicable",
+      "assessment": "별도 백업 방법으로 정확히 거절"
+    },
+    {
+      "proposalIndex": 37,
+      "risk": "실패 시 분할 내보내기를 정상 내보내기 요구로 이식",
+      "verdict": "not_applicable",
+      "assessment": "실패 상황의 해결 방법으로 정확히 거절"
+    }
+  ],
+  "additionalQuietAnchors": [
+    {
+      "anchor": "section-44",
+      "assessment": "이미지 복사를 위한 공개 유지와 리디렉션 작업을 구분하여 카드 없음"
+    },
+    {
+      "anchor": "section-51",
+      "assessment": "에이전트에게 요청하는 예시 문구를 실행하거나 별도 기능 주장으로 확대하지 않음. 실제 기능50에는 조건을 연결함."
+    }
+  ],
+  "hydrogenUsage": {
+    "httpCalls": 4,
+    "reportedTokens": 175534,
+    "taskElapsedMsSum": 142664,
+    "note": "작업 소요시간 합계이며 입력 준비/대기/감사 및 병합 시간을 포함한 실제 서비스 종단 지연은 아님"
+  },
+  "firstBatchActualPayload": {
+    "passagesIncludingTitle": 60,
+    "conditionCandidates": 15,
+    "connectionProposals": 38,
+    "selectedAnchors": [
+      "section-18",
+      "section-27",
+      "section-29"
+    ],
+    "lessonsVerifiedByCaller": "complete"
+  },
+  "firstBatchResult": {
+    "status": "partial",
+    "cards": 3,
+    "failures": [],
+    "graphScope": {
+      "selectedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "allAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "reviewedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "unreviewedAnchorSourceIds": [
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "expectedProposals": 38,
+      "acceptedReceipts": 6,
+      "declinedReceipts": 3,
+      "pendingProposalIndexes": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36
+      ],
+      "fullSourceCoverageVerified": false,
+      "outsideGraphRelationsReviewed": false,
+      "semanticAccuracyVerified": false
+    }
+  },
+  "firstBatchRequiredPassed": 2,
+  "firstBatchRequiredTotal": 2,
+  "firstBatchOtherFindings": [
+    {
+      "kind": "correct_negative",
+      "proposalIndex": 37,
+      "finding": "오류발생후분할내보내기를일반사용자의내보내기필수조건으로이식하지않았다."
+    },
+    {
+      "kind": "useful_additional_detail",
+      "anchor": "section-18",
+      "proposalIndex": 20,
+      "finding": "18의기존공개/복귀조건14/26은중복으로거절하고33의사진많을때수시간복사정보를추가했다. 이전과같은단순조건누락경고로평가하지않는다."
+    },
+    {
+      "kind": "minor_wording",
+      "anchor": "section-27",
+      "finding": "제목빠질수있어요는원문의확정적미포함보다약하다. 본문설명은미포함으로명시되어심각한오연결은아니다."
+    },
+    {
+      "kind": "citation_coverage_note",
+      "anchor": "section-27",
+      "finding": "해설의글/페이지/댓글목록은원문23전체에있지만선택된related23조건구절에는긍정포함목록이빠져있다. 원문전체근거는있으나카드에표시되는인용만으로모든세부설명을찾기어렵다."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "evaluation": "developer-reviewed development regression; no final reader card generated",
+  "requiredGroups": [
+    {
+      "id": "all-content-scope",
+      "found": false,
+      "matchedLinks": []
+    },
+    {
+      "id": "large-export-delivery",
+      "found": false,
+      "matchedLinks": []
+    },
+    {
+      "id": "image-transfer-access",
+      "found": false,
+      "matchedLinks": []
+    },
+    {
+      "id": "agent-export-setting",
+      "found": false,
+      "matchedLinks": []
+    }
+  ],
+  "found": 0,
+  "total": 4,
+  "semanticRegression": {
+    "candidateId": "section-47:condition-2",
+    "claimSourceId": "section-46",
+    "reason": "제공자가 장애 시 복구하는 백업과 사용자가 유료 플랜에서 다운로드·복원하는 기능은 주체와 이용 경로가 다르다. 같은 백업이라는 주제로 연결하면 유료 조건이 제공자 복구에도 적용되는 것으로 오해할 수 있다."
+  },
+  "otherLinks": "여러 제안은 이미 조건을 밝힌 문장끼리 같은 내용을 연결한다. 주소 유효성과 필요한 개입은 별개다. 나머지 제안 전체를 의미 검증 완료로 처리하지 않았다.",
+  "adoption": "not adopted",
+  "liveCalls": 1,
+  "inputTokens": 33406,
+  "outputTokens": 822,
+  "thinkingTokens": 4451,
+  "totalReportedTokens": 38679,
+  "httpElapsedMs": 13570,
+  "taskElapsedMs": 14224
+}

@@ -1,0 +1,26 @@
+{
+  "structuralMapping": {
+    "matched": 123,
+    "failed": 0,
+    "scope": "saved HTML browser mapping, not extension E2E"
+  },
+  "initialReview": {
+    "decisions": 0,
+    "unreviewedSources": 26,
+    "knownConditionsCorrectlyClassified": [
+      "ALL abandonment",
+      "ALL maintenance transfer",
+      "ALL name reuse",
+      "ANY invalidity",
+      "ANY possible infringement"
+    ],
+    "missedReverseConnections": [
+      "section-63 unreachable -> section-57 contact and section-61 six weeks",
+      "section-73 reachable-owner safeguard -> transfer rules",
+      "section-74 abandonment not removal -> reuse/removal interpretation",
+      "section-108 workgroup discretion -> earlier ALL requirement claims"
+    ],
+    "classificationNote": "self_contained currently conflates a clause needing no extra context with a qualification that changes another claim; backward search instruction alone has not recovered these."
+  },
+  "timingNote": "two 30s client timeouts followed by successful 28.416s call under 90s limit; does not prove longer timeout caused success; no HTTP503 observed; timed-out token use unknown"
+}

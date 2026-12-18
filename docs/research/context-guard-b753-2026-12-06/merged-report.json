@@ -1,0 +1,206 @@
+{
+  "status" : "partial",
+  "expectedPairs" : 10,
+  "unresolvedPairIds" : [ "p5", "p6" ],
+  "decisions" : [ {
+    "aMeaning" : "문서를 온라인에 유지하면서 버전을 숨기는 방법 안내 문서 제목",
+    "aQuote" : "How to hide a version and keep its documentation online — Read the Docs user documentation",
+    "bEffect" : "버전을 비활성화하거나 숨겨서 메뉴에서 보이지 않게 하는 방법 설명",
+    "bObservations" : [ {
+      "effect" : "문서 제거를 위해 비활성화할 수 있음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 처리를 통해 메뉴에서 제외하면서 문서를 유지할 수 있음을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 활성화하는 구체적인 경로와 방법을 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "id" : "p1",
+    "reason" : "제목과 본문의 일반적인 내용으로 직접적인 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "문서를 온라인에 유지하면서 버전을 숨기는 방법 안내 문서 제목",
+    "aQuote" : "How to hide a version and keep its documentation online — Read the Docs user documentation",
+    "bEffect" : "숨겨진 버전이라도 링크나 버전 탭을 통해 접근할 수 있음을 설명",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자도 버전 탭에서 숨겨진 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "id" : "p2",
+    "reason" : "제목과 본문의 추가 정보 제공 관계로 직접적인 조건 한정이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전이 많을 때 플라이아웃 메뉴가 혼란스러워진다는 문제 상황 설명",
+    "aQuote" : "If you manage a project with a lot of versions, the version (flyout) menu of your docs can be easily overwhelmed and hard to navigate.",
+    "bEffect" : "버전을 숨겨서 메뉴를 정리하는 방법 설명",
+    "bObservations" : [ {
+      "effect" : "문서 제거를 위해 비활성화할 수 있음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 처리를 통해 메뉴에서 제외하면서 문서를 유지할 수 있음을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 활성화하는 구체적인 경로와 방법을 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "id" : "p3",
+    "reason" : "A는 문제 상황을 설명하고 B는 해결 방법을 제시하나 직접적인 조건 한정 관계는 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전이 많을 때 플라이아웃 메뉴가 혼란스러워진다는 문제 상황 설명",
+    "aQuote" : "If you manage a project with a lot of versions, the version (flyout) menu of your docs can be easily overwhelmed and hard to navigate.",
+    "bEffect" : "숨겨진 버전이라도 여전히 접근 가능함을 설명",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자도 버전 탭에서 숨겨진 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "id" : "p4",
+    "reason" : "서로 다른 주제와 내용을 다루어 상호 의존성이 없음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "복잡해진 플라이아웃 메뉴에 대한 섹션 제목",
+    "aQuote" : "Overwhelmed flyout menu\u0010",
+    "bEffect" : "버전을 숨겨서 메뉴를 정리하는 방법 설명",
+    "bObservations" : [ {
+      "effect" : "문서 제거를 위해 비활성화할 수 있음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 처리를 통해 메뉴에서 제외하면서 문서를 유지할 수 있음을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 활성화하는 구체적인 경로와 방법을 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "id" : "p5",
+    "reason" : "제목과 본문의 일반적인 연결 관계임",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "복잡해진 플라이아웃 메뉴에 대한 섹션 제목",
+    "aQuote" : "Overwhelmed flyout menu\u0010",
+    "bEffect" : "숨겨진 버전의 접근성에 대해 설명",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자도 버전 탭에서 숨겨진 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "id" : "p6",
+    "reason" : "제목과 본문의 일반적인 연결 관계임",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전을 숨겨서 메뉴에서 내리는 방법 설명",
+    "aQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "bEffect" : "숨겨진 버전이라도 링크가 있거나 버전 탭에서 여전히 접근 가능함을 설명",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "requires_condition"
+    }, {
+      "effect" : "새로운 사용자도 버전 탭에서 숨겨진 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "requires_condition"
+    } ],
+    "bQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "id" : "p7",
+    "reason" : "B는 A에서 숨긴 버전의 문서가 여전히 접근 가능하다는 예외적 범위와 상태를 설명하여 A의 범위를 한정함",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "숨겨진 버전이라도 링크나 버전 탭을 통해 접근 가능함을 설명",
+    "aQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "bEffect" : "버전을 숨기는 방법 설명",
+    "bObservations" : [ {
+      "effect" : "문서 제거를 위해 비활성화할 수 있음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 처리를 통해 메뉴에서 제외하면서 문서를 유지할 수 있음을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 활성화하는 구체적인 경로와 방법을 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "id" : "p8",
+    "reason" : "A의 상태에 대해 B가 직접적인 조건이나 예외를 제공하지 않음",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인 안내",
+    "aQuote" : "Check the docs about versions’ states for more information.",
+    "bEffect" : "버전을 숨기는 방법 설명",
+    "bObservations" : [ {
+      "effect" : "문서 제거를 위해 비활성화할 수 있음을 설명",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 처리를 통해 메뉴에서 제외하면서 문서를 유지할 수 있음을 설명",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 활성화하는 구체적인 경로와 방법을 안내",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "You can deactivate the version to remove its docs, but removing its docs isn’t always an option. To not list a version in the flyout menu while keeping its docs online, you can mark it as hidden. Go to your project’s Versions tab, open the dot menu for the version, select Configure version, and toggle the Hidden option.",
+    "id" : "p9",
+    "reason" : "참조 안내 문구와 구체적 방법 설명으로 직접적인 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인 안내",
+    "aQuote" : "Check the docs about versions’ states for more information.",
+    "bEffect" : "숨겨진 버전의 접근성에 대해 설명",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음을 설명",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새로운 사용자도 버전 탭에서 숨겨진 버전을 볼 수 있음을 설명",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bQuote" : "Users that have a link to your old version will still be able to see your docs. And new users can see all your versions (including hidden versions) in the versions tab of your project at https://app.readthedocs.org/projects/<your-project>/versions/",
+    "id" : "p10",
+    "reason" : "참조 안내 문구와 추가 정보 설명으로 직접적인 조건 관계가 아님",
+    "verdict" : "no_dependency"
+  } ],
+  "inventoryCompletenessVerified" : false,
+  "unreviewedInventorySourceIds" : [ ],
+  "proposedLinks" : [ {
+    "id" : "p7",
+    "a" : "section-3",
+    "b" : "section-4",
+    "candidateIds" : [ "section-4:condition-1", "section-4:condition-2" ],
+    "reason" : "B는 A에서 숨긴 버전의 문서가 여전히 접근 가능하다는 예외적 범위와 상태를 설명하여 A의 범위를 한정함"
+  } ],
+  "reviewedPairs" : 10
+}

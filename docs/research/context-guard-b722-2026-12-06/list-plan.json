@@ -1,0 +1,20 @@
+{
+  "freeTierConfirmed": true,
+  "maximumHttpCalls": 2,
+  "maximumCallsPerTask": 2,
+  "attemptMs": 30000,
+  "budgetMs": 90000,
+  "database": "/Users/dongwan/Documents/Coding/personal/ScrollFact/backend/ScrollFact/scrollfact.db",
+  "tasks": [
+    {
+      "label": "mozilla-list-references",
+      "model": "gemini-3.5-flash-lite",
+      "credential": "existing",
+      "contract": "context-list-references",
+      "case": "mozilla.json",
+      "request": "list-request.json",
+      "prompt": "unused.txt",
+      "thinkingLevel": "HIGH"
+    }
+  ]
+}

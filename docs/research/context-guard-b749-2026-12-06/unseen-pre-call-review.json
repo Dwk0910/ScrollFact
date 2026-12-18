@@ -1,0 +1,10 @@
+{
+  "scope": "Unseen full document; fixed prompt before source inspection",
+  "expected": [
+    "송신전용/수신전용/기본모드의 규칙을 서로의 예외로 전이하지 않는다",
+    "수신전용 로컬변경 보존에는 명시적 되돌리기와 원격 후속수정 충돌 처리의 제한이 있다",
+    "폴더 자신과 다른 장치에 보이는 out-of-sync 상태를 구분한다",
+    "송신전용 Override와 수신전용 Revert의 적용 대상·효과를 섞지 않는다"
+  ],
+  "notClaimed": "외부 사실검증이나 실제 파일 작업 수행이 아님"
+}

@@ -25,6 +25,18 @@ dependencies {
 
 test {
     useJUnitPlatform()
+    // Explicit research reads changing plans/snapshots and writes observations outside
+    // Gradle's ordinary test outputs. This also applies to offline replays and extraction.
+    // A cache hit must never masquerade as executing the selected research plan.
+    def researchRequested = {
+        ['SCROLLFACT_QUALITY_PLAN', 'SCROLLFACT_GROQ_PLAN',
+         'SCROLLFACT_CONTEXT_PREPARE', 'SCROLLFACT_CONTEXT_REPLAY',
+         'SCROLLFACT_CONTEXT_PRODUCTION_REPLAY', 'SCROLLFACT_INVENTORY_ISOLATION_REPLAY',
+         'SCROLLFACT_CORPUS_ROOT', 'SCROLLFACT_REPLY_GUARD_LIVE',
+         'SCROLLFACT_REPLY_GUARD_ATTRIBUTION_LIVE'].any { System.getenv(it) }
+    }
+    outputs.upToDateWhen { !researchRequested() }
+    outputs.cacheIf { !researchRequested() }
 }
 
 tasks.withType(JavaCompile).configureEach {

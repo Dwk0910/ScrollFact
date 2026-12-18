@@ -1,0 +1,40 @@
+{
+  "qualityPass": false,
+  "scope": "first semantic call on CC; parser was already debugged against source, not unseen pipeline test",
+  "candidateFrozen": true,
+  "first": {
+    "cards": 5,
+    "unreviewed": 1,
+    "correct": "supplied qualifier retained; 4.0 prior modifications retained; no observed transfer of pre4 title duty or pre3 derivative-only rule",
+    "missing": [
+      "freedoms3/4/5 to joint conditions6/7",
+      "conditions6/7 to public domain/applicable exception8"
+    ],
+    "overlink": "section6 declares Marking guide(section22) a needed link"
+  },
+  "repair": {
+    "cards": 6,
+    "unreviewed": 0,
+    "badRecovery": "adds condition-kind resource link card rather than withdrawing unsupported required relationship",
+    "preservation": "existing headings/explanations/boundaries retained; two related quotes extended to full version comparison, three old cards byte-equivalent",
+    "remaining": "same ungenerated condition/exception relationships remain; repeated unsupported no-effect boundaries"
+  },
+  "listAuditLimitation": "only navigation list3 audited; heading-led terms list has no preceding source ID and is excluded from groups; not joint-list repair success",
+  "usage": {
+    "httpCalls": 2,
+    "input": 14835,
+    "answer": 4535,
+    "thought": 8823,
+    "total": 28193,
+    "elapsedMs": [
+      18334,
+      13023
+    ]
+  },
+  "next": [
+    "represent heading-led list relationship to actual source assertions without fabricated IDs",
+    "distinguish resource links from semantic qualification; do not blindly classify all linked prose as navigation",
+    "test changes on regressions then fresh sources"
+  ],
+  "server": "B725 unchanged"
+}

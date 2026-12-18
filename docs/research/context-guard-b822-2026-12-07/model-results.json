@@ -1,0 +1,97 @@
+[
+  {
+    "label": "gitlab-resume-inventory",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796572269425,
+    "contract": "production-context-review",
+    "caseSha256": "6b665d97855c9c3862c92693be1db9b3965cb0b7aa2654ab41d50d64a0abd6cf",
+    "promptSha256": "9f2be9d8aa44dc68d4cbddf4fb78591222d89660a9f5dd57a105dbeab2d482a7",
+    "sourceCount": 271,
+    "bodySourceCount": 271,
+    "commentSourceCount": 0,
+    "sourceCharacters": 19771,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 30000,
+    "budgetMs": 90000,
+    "maximumHttpCalls": 2,
+    "requestImplementation": "ContextGuardInventoryCollector",
+    "inventoryBatchSize": 96,
+    "checkpointValidated": true,
+    "usage": {
+      "promptTokenCount": 50607,
+      "outputIncludingThoughts": 6855
+    },
+    "status": "inventory_partial",
+    "failureCode": "gemini_budget_exhausted",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 5636,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 16540,
+        "inputTokens": 50607,
+        "outputTokens": 6855,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 2,
+    "finishedAt": 1796572293027,
+    "requestId": "b07171ff-3269-4614-a35f-619a2b178f29",
+    "elapsedMs": 23602
+  },
+  {
+    "label": "gitlab-final-inventory",
+    "model": "gemini-3.5-flash-lite",
+    "credential": "existing",
+    "startedAt": 1796572359470,
+    "contract": "production-context-review",
+    "caseSha256": "6b665d97855c9c3862c92693be1db9b3965cb0b7aa2654ab41d50d64a0abd6cf",
+    "promptSha256": "9f2be9d8aa44dc68d4cbddf4fb78591222d89660a9f5dd57a105dbeab2d482a7",
+    "sourceCount": 271,
+    "bodySourceCount": 271,
+    "commentSourceCount": 0,
+    "sourceCharacters": 19771,
+    "thinkingLevel": "provider_default",
+    "schemaMode": "constrained",
+    "attemptMs": 30000,
+    "budgetMs": 90000,
+    "maximumHttpCalls": 2,
+    "requestImplementation": "ContextGuardInventoryCollector",
+    "inventoryBatchSize": 96,
+    "checkpointValidated": true,
+    "usage": {
+      "promptTokenCount": 50515,
+      "outputIncludingThoughts": 2619
+    },
+    "status": "inventory_collected_not_quality_pass",
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 9482,
+        "inputTokens": 50515,
+        "outputTokens": 2619,
+        "thinkingTokens": null
+      }
+    ],
+    "httpCalls": 1,
+    "finishedAt": 1796572369599,
+    "requestId": "86090484-5dab-4f57-93af-aa71a2d98109",
+    "elapsedMs": 10129
+  }
+]

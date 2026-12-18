@@ -1,0 +1,516 @@
+{
+  "auditedAt": "2026-12-06T17:13:58.107895+00:00",
+  "case": "B832 new-community-python-memory",
+  "sourceUrl": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642",
+  "method": "생산 파서의 최초 결과를 보존된 raw HTML의 게시글 3개와 전수 대조했다. Jsoup으로 원본 DOM selector를 검사하고, 각 게시글의 직접 자식 블록과 코드 내부 공백을 별도로 확인했다. 브라우저 실동작·AI 해석 검사는 하지 않았다.",
+  "sourceIntegrity": {
+    "rawHtmlSha256": "a1de4706da3b5c2f13b3876224ff425e69224848449701b0e5df0171285ab779",
+    "matchesFrozenHash": true,
+    "rawHtmlOrProductionResultEdited": false
+  },
+  "summary": {
+    "authoredPosts": 3,
+    "bodySourceCount": 7,
+    "commentSourceCount": 2,
+    "bodyCharacters": 1713,
+    "commentCharacters": 1666,
+    "allThreePostsPreservedAfterWhitespaceNormalization": true,
+    "authoredBlocksChecked": 16,
+    "authoredBlocksMissing": 0,
+    "observedMissingAuthoredText": [],
+    "uniqueResolvingSelectors": 9,
+    "selectorsChecked": 9,
+    "selectorsWithNormalizedExactText": 9,
+    "codeBlocksRetainingIndentationAndInternalNewlines": 2,
+    "duplicateWholeSources": [],
+    "extractionVerdict": "본문/답글로 나눠진 결과를 합치면 질문과 답글 원문은 모두 보존됐다. 이번 결과를 본문 누락 오류로 판정하지 않는다."
+  },
+  "postRoles": [
+    {
+      "postNumber": 1,
+      "domId": "post_1",
+      "role": "원 질문",
+      "author": "calestyo",
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "parserCollection": "passages",
+      "authorMappingCorrect": true,
+      "sourceTextPreserved": true,
+      "note": "코드와 사용 환경, 메모리 고갈 관찰 및 버그인지 묻는 질문을 보존했다. 질문은 검증된 사실 단정이나 답변자의 실험 결과가 아니다."
+    },
+    {
+      "postNumber": 2,
+      "domId": "post_2",
+      "role": "질문자의 후속 답글",
+      "author": "calestyo",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "parserCollection": "comments",
+      "authorMappingCorrect": true,
+      "sourceTextPreserved": true,
+      "note": "외부 Stack Overflow 질문 링크를 소개한다. 같은 작성자지만 새로운 독립 의견이나 외부 답변 원문은 아니다."
+    },
+    {
+      "postNumber": 3,
+      "domId": "post_3",
+      "role": "다른 참여자의 기술 답변",
+      "author": "kknechtel",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "parserCollection": "comments",
+      "authorMappingCorrect": true,
+      "sourceTextPreserved": true,
+      "note": "재현 조건, 다른 실행 방식의 관찰, GC 기전 설명 및 wrapper4 재현 코드를 보존했다. 질문자 자신의 검증 결과로 승격하지 않는다."
+    }
+  ],
+  "whitespaceAndCode": {
+    "prosePolicy": "문단/댓글의 줄바꿈과 공백은 정규화돼 있지만 단어·기호·순서는 보존됐다. 단순 공백 차이를 누락으로 세지 않았다.",
+    "bodyElementTextExactlyEqualCount": 7,
+    "bodyElementTextChecks": 7,
+    "rawWholeTextDifferences": [
+      "section-4는 원본 pre 끝의 개행이 제거됐다. 코드 내부 들여쓰기와 개행은 그대로다.",
+      "section-7의 Thanks,<br>Chris.는 Thanks, Chris.로 합쳐졌다.",
+      "comment-1/comment-2는 블록 경계의 빈줄을 보존하는 댓글 추출 형식으로 저장돼 Jsoup 단일 text()와 바이트가 다르다. 공백 정규화 후 게시글 전체와 같고 코드 들여쓰기는 별도 확인했다."
+    ],
+    "codeChecks": [
+      {
+        "postNumber": 1,
+        "originalWholeText": "#!/usr/bin/python3\n\nimport timeit\nimport argparse\n\n\nparser = argparse.ArgumentParser(allow_abbrev=False)\nparser.add_argument(\"-n\", \"--iterations\", type=int, default=1)\nargs = parser.parse_args()\n\n\n\nclass MyModuleError(Exception):\n    pass\n\ndef foo():\n    try:\n        f = 1/0\n    except (ValueError, ZeroDivisionError) as e:\n        raise MyModuleError from e\n\ndef wrapper1():\n    try:\n        foo()\n    except MyModuleError as e:\n        t = type(e.__cause__)\n        if t is ZeroDivisionError:\n            pass\n        elif t is OSError:\n            pass\n        else:\n           raise\n\ndef wrapper2():\n    try:\n        foo()\n    except MyModuleError as e:\n        if isinstance(e.__cause__, ZeroDivisionError):\n            pass\n        elif isinstance(e.__cause__, OSError):\n            pass\n        else:\n           raise\n\ndef wrapper3():\n    try:\n        foo()\n    except MyModuleError as e:\n        try:\n            raise e.__cause__\n        except ZeroDivisionError:\n            pass\n        except OSError:\n            pass\n        except:\n           raise e    #which should be the \"outer\" exception\n\n\n\nt = timeit.timeit(wrapper1, number=args.iterations)\nprint(f\"wrapper1: {t}\")\nt = timeit.timeit(wrapper2, number=args.iterations)\nprint(f\"wrapper2: {t}\")\nt = timeit.timeit(wrapper3, number=args.iterations)\nprint(f\"wrapper3: {t}\")\n",
+        "matchingSourceIds": [
+          "section-4"
+        ],
+        "allIndentationAndInternalNewlinesRetained": true
+      },
+      {
+        "postNumber": 3,
+        "originalWholeText": "def wrapper4():\n    try:\n        foo()\n    except MyModuleError as e:\n        f = e\n",
+        "matchingSourceIds": [
+          "comment-2"
+        ],
+        "allIndentationAndInternalNewlinesRetained": true
+      }
+    ],
+    "codeExecuted": false
+  },
+  "quotationAndPreview": {
+    "formalBlockquotes": 0,
+    "externalLinkPreviewBlocks": 2,
+    "previews": [
+      {
+        "postNumber": 2,
+        "url": "https://stackoverflow.com/questions/76684195/how-to-best-filter-exceptions-on-their-cause-or-context",
+        "title": "how to best filter exceptions on their __cause__ (or __context)?",
+        "text": "stackoverflow.com how to best filter exceptions on their __cause__ (or __context)? python, python-3.x, exception asked by calestyo on 01:34AM - 14 Jul 23 UTC",
+        "normalizedFullPreviewPresent": true
+      },
+      {
+        "postNumber": 3,
+        "url": "https://stackoverflow.com/questions/24271752/why-do-i-get-a-nameerror-or-unboundlocalerror-from-using-a-named-exception",
+        "title": "Why do I get a `NameError` (or `UnboundLocalError`) from using a named exception after the `except` block?",
+        "text": "stackoverflow.com Why do I get a `NameError` (or `UnboundLocalError`) from using a named exception after the `except` block? python, python-3.x, scope, try-except asked by Niklas R on 07:21PM - 17 Jun 14 UTC",
+        "normalizedFullPreviewPresent": true
+      }
+    ],
+    "wholeSourceDuplicatePairs": [],
+    "contextQuotationsCount": 0,
+    "finding": "HTML에는 정식 blockquote가 없고 외부 질문의 onebox 미리보기 2개가 있다. 각 미리보기는 해당 댓글 안에 한 번씩 보존됐으며 독립 답글로 중복 추출되지 않았다. 본문에서 링크한 질문 URL과 comment-1의 미리보기 URL은 같지만 동일 답변을 두 번 추출한 것은 아니다.",
+    "remainingRoleLimit": "sourceAuthors는 댓글 전체의 작성자를 정확히 표시하지만, 미리보기 내부의 외부 작성자·제목·작성일을 별도 quotation 관계로 구조화하지 않았다. 원문 asked by 정보는 텍스트에 남아 있다. 이를 실제 AI의 오인으로 주장하지 않으며 후속 대화 분석에서 구분해야 한다.",
+    "externalPagesFetched": false
+  },
+  "dates": {
+    "productionContextPublishedAt": "",
+    "originalDateMarkup": [
+      {
+        "tag": "meta",
+        "itemprop": "datePublished",
+        "date": "2023-07-14T02:16:03Z",
+        "postDomId": ""
+      },
+      {
+        "tag": "meta",
+        "itemprop": "datePublished",
+        "date": "2023-07-14T02:16:03Z",
+        "postDomId": ""
+      },
+      {
+        "tag": "time",
+        "itemprop": "",
+        "date": "2023-07-14T02:16:03Z",
+        "postDomId": "post_1"
+      },
+      {
+        "tag": "time",
+        "itemprop": "datePublished",
+        "date": "2023-07-14T02:31:40Z",
+        "postDomId": "post_2"
+      },
+      {
+        "tag": "time",
+        "itemprop": "datePublished",
+        "date": "2023-07-14T18:03:32Z",
+        "postDomId": "post_3"
+      }
+    ],
+    "perPostDates": [
+      {
+        "postNumber": 1,
+        "publicAuthorHandle": "calestyo",
+        "publishedAt": "2023-07-14T02:16:03.768Z",
+        "modifiedAt": "2023-07-14T02:16:03.867Z",
+        "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/1",
+        "type": "Question",
+        "jsonLdTextCharacters": 1483
+      },
+      {
+        "postNumber": 2,
+        "publicAuthorHandle": "calestyo",
+        "publishedAt": "2023-07-14T02:31:40.794Z",
+        "modifiedAt": "2023-07-14T02:31:40.804Z",
+        "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/2",
+        "type": "Answer",
+        "jsonLdTextCharacters": 190
+      },
+      {
+        "postNumber": 3,
+        "publicAuthorHandle": "kknechtel",
+        "publishedAt": "2023-07-14T18:03:32.976Z",
+        "modifiedAt": "2023-07-14T18:03:32.991Z",
+        "permalink": "https://discuss.python.org/t/any-idea-why-this-seems-to-have-a-memory-leak/29642/3",
+        "type": "Answer",
+        "jsonLdTextCharacters": 1445
+      }
+    ],
+    "contextPerSourceDatesPresent": false,
+    "finding": "원본에는 질문 게시일과 각 답글 시각이 있지만 결과 context.publishedAt은 빈 값이며 source별 날짜 필드도 없다. 날짜 정보가 텍스트 원문에서 빠진다는 주장과 별개로, 분석 입력의 시간 메타데이터 보존에는 한계가 있다. 공통 날짜 하나로 서로 다른 답글 시간을 합치지 않아야 한다.",
+    "rootCauseClaimed": false
+  },
+  "pathScopeAssessment": {
+    "status": "evaluation_scope_mismatch_no_model_call",
+    "frozenCriteriaScope": "질문과 다른 참여자의 답변을 함께 읽는 전체 대화 관계",
+    "currentContextGuardScope": "본문과 제목. 댓글 의견은 별도 분석 경로로 처리하는 현재 설계.",
+    "codeEvidence": [
+      {
+        "file": "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextGuardQuoteReferences.java",
+        "symbol": "sources(EvaluationInput)",
+        "observation": "제목과 ReadingNarrative.body(input.passages())만 원문 참조 목록에 넣고 input.comments()는 추가하지 않는다."
+      },
+      {
+        "file": "backend/ScrollFact/src/main/java/org/onamhs/scrollfact/analysis/ContextGuardReviewer.java",
+        "symbol": "request source construction",
+        "observation": "검토 입력 sources도 ReadingNarrative.body(input.passages())에서 구성한다."
+      }
+    ],
+    "requiredQualifiersLocatedIn": [
+      "comment-2"
+    ],
+    "bodyOnlyExpectedResult": "두 필수 기준의 질문 구절은 본문에 있지만 답변 조건은 댓글에 있다. 별도 대화 경로 없이 현재 본문 전용 입력만 호출하면 조건이 전송되지 않아 이 평가의 의미가 달라진다. 이를 곧바로 본문 추출 실패나 모델 누락 성능으로 계산해서는 안 된다.",
+    "unsafeShortcutToAvoid": "작성자가 다른 답글을 기사/질문 저자의 사실 조건으로 무단 승격하거나 comments를 수동으로 passages에 옮겨 성공을 만들지 않는다.",
+    "nextScope": "참여자·질문/답변 역할·reply 관계·시점을 유지하는 전체 대화 분석 경로를 별도로 검토해야 한다.",
+    "modelCallPerformed": false
+  },
+  "limits": [
+    "정적 HTML snapshot과 같은 라이브러리의 DOM selector 검증이다. 실제 브라우저에서 동적 갱신 후 하이라이트/스크롤을 검증한 것은 아니다.",
+    "sourceId mapping은 저장된 최초 파서 결과에 대한 평가 자료다. 모델에게 전달할 정답 힌트나 생산 입력을 수정한 결과가 아니다.",
+    "이번 API 평가는 보류한다. 필수 기준을 통과 또는 실패로 점수화하지 않는다."
+  ],
+  "domEvidenceFile": "static-source-audit-dom.json",
+  "selectorChecks": [
+    {
+      "sourceId": "section-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(1)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": true,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-2",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": true,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-3",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(3)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": true,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-4",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > pre",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": false,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-5",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(4)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": true,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-6",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(5)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": true,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "section-7",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(6)",
+      "matches": 1,
+      "postDomId": "post_1",
+      "elementTextExact": true,
+      "wholeTextExact": false,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "comment-1",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+      "matches": 1,
+      "postDomId": "post_2",
+      "elementTextExact": false,
+      "wholeTextExact": false,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    },
+    {
+      "sourceId": "comment-2",
+      "selector": "html > body > div > div:nth-of-type(2) > div > div:nth-of-type(3) > div:nth-of-type(2)",
+      "matches": 1,
+      "postDomId": "post_3",
+      "elementTextExact": false,
+      "wholeTextExact": false,
+      "collapsedWhitespaceEqual": true,
+      "wholeTextCollapsedWhitespaceEqual": true
+    }
+  ],
+  "postBlockChecks": [
+    {
+      "postNumber": 1,
+      "domId": "post_1",
+      "schemaType": "",
+      "author": "calestyo",
+      "publishedAt": "2023-07-14T02:16:03Z",
+      "sourceIds": [
+        "section-1",
+        "section-2",
+        "section-3",
+        "section-4",
+        "section-5",
+        "section-6",
+        "section-7"
+      ],
+      "domCollapsedTextChars": 1422,
+      "extractedChars": 1719,
+      "fullTextEqualAfterWhitespaceNormalization": true,
+      "blocks": [
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "Hey.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-1"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "When writing a question on stackoverflow I noticed that one variant of my code causes my Python to get OOM killed by the kernel.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-2"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "This is the code:",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-3"
+          ]
+        },
+        {
+          "tag": "pre",
+          "class": "",
+          "domText": "#!/usr/bin/python3\n\nimport timeit\nimport argparse\n\n\nparser = argparse.ArgumentParser(allow_abbrev=False)\nparser.add_argument(\"-n\", \"--iterations\", type=int, default=1)\nargs = parser.parse_args()\n\n\n\nclass MyModuleError(Exception):\n    pass\n\ndef foo():\n    try:\n        f = 1/0\n    except (ValueError, ZeroDivisionError) as e:\n        raise MyModuleError from e\n\ndef wrapper1():\n    try:\n        foo()\n    except MyModuleError as e:\n        t = type(e.__cause__)\n        if t is ZeroDivisionError:\n            pass\n        elif t is OSError:\n            pass\n        else:\n           raise\n\ndef wrapper2():\n    try:\n        foo()\n    except MyModuleError as e:\n        if isinstance(e.__cause__, ZeroDivisionError):\n            pass\n        elif isinstance(e.__cause__, OSError):\n            pass\n        else:\n           raise\n\ndef wrapper3():\n    try:\n        foo()\n    except MyModuleError as e:\n        try:\n            raise e.__cause__\n        except ZeroDivisionError:\n            pass\n        except OSError:\n            pass\n        except:\n           raise e    #which should be the \"outer\" exception\n\n\n\nt = timeit.timeit(wrapper1, number=args.iterations)\nprint(f\"wrapper1: {t}\")\nt = timeit.timeit(wrapper2, number=args.iterations)\nprint(f\"wrapper2: {t}\")\nt = timeit.timeit(wrapper3, number=args.iterations)\nprint(f\"wrapper3: {t}\")",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-4"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "Using a sufficiently high -n (on my 64GB system it’s 100000000) the python process eats up “all” memory until it gets killed.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-5"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "Is this a bug in CPython (running 3.11.4 from Debian sid) or is there a reason for it?",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-6"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "Thanks, Chris.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "section-7"
+          ]
+        }
+      ]
+    },
+    {
+      "postNumber": 2,
+      "domId": "post_2",
+      "schemaType": "https://schema.org/Answer",
+      "author": "calestyo",
+      "publishedAt": "2023-07-14T02:31:40Z",
+      "sourceIds": [
+        "comment-1"
+      ],
+      "domCollapsedTextChars": 191,
+      "extractedChars": 195,
+      "fullTextEqualAfterWhitespaceNormalization": true,
+      "blocks": [
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "An answer may have been given at:",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-1"
+          ]
+        },
+        {
+          "tag": "aside",
+          "class": "onebox stackexchange",
+          "domText": "stackoverflow.com how to best filter exceptions on their __cause__ (or __context)? python, python-3.x, exception asked by calestyo on 01:34AM - 14 Jul 23 UTC",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-1"
+          ]
+        }
+      ]
+    },
+    {
+      "postNumber": 3,
+      "domId": "post_3",
+      "schemaType": "https://schema.org/Answer",
+      "author": "kknechtel",
+      "publishedAt": "2023-07-14T18:03:32Z",
+      "sourceIds": [
+        "comment-2"
+      ],
+      "domCollapsedTextChars": 1437,
+      "extractedChars": 1471,
+      "fullTextEqualAfterWhitespaceNormalization": true,
+      "blocks": [
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "Interesting.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "The problem is specifically with wrapper3, and specifically using timeit. I could not reproduce a memory leak on my system with the other wrappers at all, nor with simply running wrapper3 repeatedly in a simple loop. Rather than simply leading to a MemoryError or OOM kill, my computer became unresponsive and I had to fight my way to a terminal to kill the process myself.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "timeit’s internal logic will temporarily disable garbage collection during the trial. If I try doing that (with a smaller iteration count!) I can clearly see the memory “leak” with wrapper3 (not with the others). So, this somehow creates objects that are not garbage-collected by the ordinary reference-counting system, but are, immediately collected by the cycle-detecting garbage collector.",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "As noted in the comments on your Stack Overflow question, this cycle is between the exception and the corresponding stack frame; this is why, in 3.x, the name binding in except blocks gets deleted afterward (adding support for chained exceptions caused the reference cycle to appear):",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "aside",
+          "class": "onebox stackexchange",
+          "domText": "stackoverflow.com Why do I get a `NameError` (or `UnboundLocalError`) from using a named exception after the `except` block? python, python-3.x, scope, try-except asked by Niklas R on 07:21PM - 17 Jun 14 UTC",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "p",
+          "class": "",
+          "domText": "And as we’ve seen here, re-raising the exception defeats that scheme. We can reproduce this more simply:",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        },
+        {
+          "tag": "pre",
+          "class": "",
+          "domText": "def wrapper4():\n    try:\n        foo()\n    except MyModuleError as e:\n        f = e",
+          "allContentPresentAfterWhitespaceNormalization": true,
+          "matchingSourceIds": [
+            "comment-2"
+          ]
+        }
+      ]
+    }
+  ],
+  "noGradleOrApiOrProductionCodeChanges": true
+}

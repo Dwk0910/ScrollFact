@@ -55,7 +55,9 @@ assert.deepEqual(mismatch.unmatchedIds,['bad']);
 await panel.getByRole('button',{name:'다시 분석',exact:true}).click();
 await panel.getByText('서버 수신 완료 · 3개 문단',{exact:true}).waitFor();
 await page.locator('#one').evaluate(el=>el.textContent='원문 내용이 변경되었습니다.');
-await panel.getByText('원문이 변경되었습니다. 현재 페이지를 다시 보내 주세요.',{exact:true}).waitFor();
+await page.waitForTimeout(300);
+await panel.getByText('서버 수신 완료 · 3개 문단',{exact:true}).waitFor();
+assert.equal(await panel.getByText('원문이 변경되었습니다. 현재 페이지를 다시 보내 주세요.',{exact:true}).count(),0);
 // Tight final paragraphs cannot all be centered at the bottom of a page.
 // Explicit navigation must win over the automatic 45%-of-viewport tracker.
 await page.locator('article').evaluate(el => {
@@ -81,5 +83,5 @@ await page.waitForFunction(() => document.querySelector('#short-11').classList.c
 await page.mouse.move(200,400);
 await page.mouse.wheel(0,-100);
 await page.waitForFunction(() => !document.querySelector('#short-11').classList.contains('scrollfact-active') && document.querySelectorAll('.scrollfact-active').length===1);
-console.log('PASS: real HTTP gzip upload, 3 server passages, source navigation, scrubbed input/script text, stale text rejection, mutation invalidation. Chrome messaging bridged for test; not a loaded extension.');
+console.log('PASS: real HTTP gzip upload, 3 server passages, source navigation, scrubbed input/script text, stale text rejection, result retention after mutation. Chrome messaging bridged for test; not a loaded extension.');
 } finally {await browser.close()}

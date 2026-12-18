@@ -13,13 +13,18 @@ import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 @EnabledIfEnvironmentVariable(named="SCROLLFACT_QUALITY_PLAN",matches=".+")
 class QualityResearchRunnerTest {
     private final ObjectMapper mapper=new ObjectMapper().enable(com.fasterxml.jackson.core.JsonParser.Feature.STRICT_DUPLICATE_DETECTION).enable(DeserializationFeature.FAIL_ON_TRAILING_TOKENS);
-    // Free-tier availability checked against the official pricing table on 2026-12-03.
+    // Free-tier availability checked on 2026-12-03; Hydrogen added 2026-12-07
+    // after checking https://aistudio.google.com/docs/pricing#gemini-4-hydrogen.
     // Use only user-confirmed free projects; a free model name does not imply free billing.
     private static final Set<String> FREE_MODELS=Set.of("gemini-2.5-flash","gemini-3.5-flash-lite","gemini-3.1-flash-lite",
-        "gemini-3.8-flash","gemini-3.6-flash","gemma-4-31b-it","gemma-4-26b-a4b-it");
+        "gemini-3.8-flash","gemini-3.6-flash","gemini-4-hydrogen","gemma-4-31b-it","gemma-4-26b-a4b-it");
+    static boolean researchThinkingModel(String model) {
+        return model.startsWith("gemini-3") || model.equals("gemini-4-hydrogen");
+    }
     @Test void executeExplicitPlan() throws Exception {
         Path planPath=Path.of(System.getenv("SCROLLFACT_QUALITY_PLAN")).toAbsolutePath();
         var plan=mapper.readTree(Files.readAllBytes(planPath));Path root=planPath.getParent();
+        ResearchStreamObservations.enabled(plan,mapper.createObjectNode());
         if (!plan.path("freeTierConfirmed").asBoolean()) throw new IllegalStateException("Free tier confirmation required");
         int maximum=plan.path("maximumHttpCalls").asInt(0);
         if(maximum<1 || maximum>30) throw new IllegalStateException("Research batch must have 1..30 HTTP calls");
@@ -31,6 +36,7 @@ class QualityResearchRunnerTest {
         ResearchMetrics.write(root,ledger,mapper);
         var callers=new HashMap<String,GeminiCaller>();var unavailable=new HashSet<String>();int used=0;
         for(var task:plan.path("tasks")) {
+            boolean streamResponse=ResearchStreamObservations.enabled(plan,task);
             String label=task.path("label").asText(),model=task.path("model").asText(),credential=task.path("credential").asText("existing");
             if(!label.matches("[A-Za-z0-9._-]{1,80}") || !FREE_MODELS.contains(model)) throw new IllegalStateException("Unapproved research task/model");
             if(credential.equals("research-3")) throw new IllegalStateException("Research-3 requires separate exhausted-project fallback plan");
@@ -52,7 +58,7 @@ class QualityResearchRunnerTest {
                 caseData=SourceFidelityResearch.sentenceInput(caseData,mapper);
                 Files.writeString(root.resolve(label+"-review-input.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsString(caseData));
             }
-            List<Passage> passages=new ArrayList<>();for(var p:caseData.path("passages")) passages.add(mapper.treeToValue(p,Passage.class));
+            List<Passage> passages=ResearchPassages.read(caseData,mapper);
             var prompt=Files.readString(root.resolve(task.path("prompt").asText()));
             boolean propositionStances=task.path("contract").asText().equals("proposition-stances");
             boolean commentActions=task.path("contract").asText().equals("comment-actions");
@@ -92,7 +98,20 @@ class QualityResearchRunnerTest {
             boolean productionSources=task.path("contract").asText().equals("production-sources");
             boolean productionOriginal=task.path("contract").asText().equals("production-original");
             if (productionOriginal) ResearchCallBudget.remainingAfterNormalStages(reserve, passages);
+            boolean contextCaptured=Set.of("context-quote-references","context-list-references","context-repair-references","context-list-repair-references","context-card-audit","context-qualification-audit","context-condition-inventory","context-condition-claim-review","context-pair-probe","context-condition-linker","context-connection-graph","context-graph-review","context-graph-anchor-review","context-claim-audit").contains(task.path("contract").asText());
+            boolean productionContextReview=task.path("contract").asText().equals("production-context-review");
+            boolean useCapturedThinking=ResearchCapturedThinking.enabled(task,contextCaptured);
+            if(task.has("connectionGraphReview")&&(!task.path("connectionGraphReview").isBoolean()||!productionContextReview))
+                throw new IllegalArgumentException("connectionGraphReview requires a boolean on production-context-review");
+            if(task.path("connectionGraphReview").asBoolean()&&task.path("inventoryOnly").asBoolean())
+                throw new IllegalArgumentException("connectionGraphReview cannot be combined with inventoryOnly");
+            if(task.path("connectionGraphReview").asBoolean()&&task.has("conditionInventory")
+                &&(!task.path("conditionInventory").isBoolean()||!task.path("conditionInventory").asBoolean()))
+                throw new IllegalArgumentException("connectionGraphReview always collects conditionInventory");
             boolean productionNarrative=task.path("contract").asText().equals("production-narrative");
+            boolean internalProductionStages=productionContextReview||productionNarrative||productionReader||productionSources||productionPerspectives||productionOriginal;
+            if(streamResponse&&internalProductionStages)
+                throw new IllegalArgumentException("streamResponse is supported for direct research calls, not internal production-stage calls");
             if(anchorRelations) prompt+=ReadingAnchorRelationsResearch.SELECTION_INSTRUCTIONS;
             boolean assignments=task.path("contract").asText().startsWith("assignment-");
             boolean contextReader=Set.of("context-reader","assignment-context-reader").contains(task.path("contract").asText());
@@ -103,7 +122,7 @@ class QualityResearchRunnerTest {
             boolean listBoundaryNarrative=task.path("contract").asText().startsWith("list-boundary-narrative");
             boolean enforceListBoundary=!task.path("contract").asText().endsWith("-soft");
             boolean referenceReader=commentPositions||commentReadOnly||commentCluster||Set.of("reference-reader","assignment-reader").contains(task.path("contract").asText());
-            var readerInput=(readingReplay||clusterReplay||semanticGroups||listBoundaryNarrative||referenceReader||productionNarrative||productionReader||productionSources||productionPerspectives||productionOriginal||contextReader)?ReferenceReaderResearch.input(caseData,passages,mapper):null;
+            var readerInput=(readingReplay||clusterReplay||semanticGroups||listBoundaryNarrative||referenceReader||productionContextReview||productionNarrative||productionReader||productionSources||productionPerspectives||productionOriginal||contextReader)?ReferenceReaderResearch.input(caseData,passages,mapper):null;
             if(contextReader) prompt=ContextReadingResearch.prompt(prompt);
             if(referenceReader) prompt=(task.path("replaceInstructions").asBoolean()?"":ReaderContract.INSTRUCTIONS)+(commentPositions ? "" : GeminiQuoteReferences.INSTRUCTIONS)+prompt;
             if(assignments) prompt+=CommentAssignmentsResearch.INSTRUCTIONS;
@@ -303,7 +322,7 @@ class QualityResearchRunnerTest {
             }
             String thinking=task.path("thinkingLevel").asText("");
             if(!thinking.isEmpty()) {
-                if(!Set.of("LOW","MEDIUM","HIGH").contains(thinking)||!model.startsWith("gemini-3")) throw new IllegalStateException("Unsupported research thinking configuration");
+                if(!Set.of("LOW","MEDIUM","HIGH").contains(thinking)||!researchThinkingModel(model)) throw new IllegalStateException("Unsupported research thinking configuration");
                 generation.put("thinkingConfig",Map.of("thinkingLevel",thinking));
             }
             var body=mapper.writeValueAsBytes(Map.of("systemInstruction",Map.of("parts",List.of(Map.of("text",prompt))),
@@ -332,18 +351,41 @@ class QualityResearchRunnerTest {
                 if(contextDetails)((ObjectNode)replay.path("generationConfig")).set("responseJsonSchema",ContextDetailResearch.schema(caseData,mapper));
                 body=mapper.writeValueAsBytes(replay);
             }
+            if(contextCaptured) {
+                var captured=mapper.readTree(Files.readAllBytes(GroqResearchRunnerTest.local(root,task.path("request").asText())));
+                GroqResearchReplay.validateCaptured(task.path("contract").asText(),caseData,captured,passages,mapper);
+                // Provider configuration differs; original, instructions and schema do not.
+                captured=ResearchCapturedThinking.configure(captured,model,thinking,useCapturedThinking,mapper);
+                body=mapper.writeValueAsBytes(captured);
+            }
             body=ResearchRequestOrder.normalize(body,mapper);
             var caller=callers.computeIfAbsent(credential,k->new GeminiCaller(new GeminiCallPolicy(Math.min(2,reserve),reserve,attemptMs,budgetMs,4,1500,180000,1)));
             var budget=caller.budget();var record=mapper.createObjectNode().put("label",label).put("model",model).put("credential",credential).put("startedAt",System.currentTimeMillis());
+            var stream=streamResponse?ResearchStreamObservations.start(record.path("startedAt").asLong()):null;
+            record.put("streamResponse",streamResponse).put("transportMode",internalProductionStages?"internal_production_stages":streamResponse?"streamGenerateContent_sse":"generateContent");
             record.put("contract",task.path("contract").asText());
+            if(contextCaptured)record.put("useCapturedThinking",useCapturedThinking);
             record.put("caseSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(Files.readAllBytes(root.resolve(task.path("case").asText())))));
             record.put("promptSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(prompt.getBytes(java.nio.charset.StandardCharsets.UTF_8))));
             record.put("sourceCount",passages.size());
+            record.put("bodySourceCount",ReadingNarrative.body(passages).size());
+            record.put("commentSourceCount",passages.stream().filter(p->p.id().startsWith("comment-")).count());
             record.put("sourceCharacters",passages.stream().mapToLong(p -> p.text().length()).sum());
-            record.put("thinkingLevel",thinking.isEmpty()?"provider_default":thinking);
+            var thinkingMetadata=new ResearchThinkingMetadata(record,thinking,
+                productionContextReview||productionNarrative||productionPerspectives);
+            if(!internalProductionStages)thinkingMetadata.finalRequest(body,mapper);
             record.put("schemaMode",schemaMode);
             record.put("attemptMs",attemptMs).put("budgetMs",budgetMs);
             record.put("maximumHttpCalls",reserve);
+            if(task.path("contract").asText().equals("context-graph-anchor-review")) {
+                var prepared=mapper.readTree(mapper.readTree(body).at("/contents/0/parts/0/text").asText());
+                record.put("generationScope","selected_graph_anchors");
+                record.set("selectedAnchorSourceIds",prepared.path("selectedAnchorSourceIds").deepCopy());
+                record.put("selectedAnchorCount",prepared.path("selectedAnchorSourceIds").size());
+                record.put("graphAnchorCount",prepared.path("allAnchorSourceIds").size());
+                record.put("graphProposalCount",prepared.path("connectionProposals").size());
+                record.put("presentationFidelity",caseData.path("presentationFidelity").asBoolean());
+            }
             if (productionOriginal) {
                 record.put("minimumStageHttpCalls", ResearchCallBudget.originalMinimum(passages));
                 record.put("additionalCallAllowance", ResearchCallBudget.remainingAfterNormalStages(reserve, passages));
@@ -351,7 +393,7 @@ class QualityResearchRunnerTest {
             if(task.has("temperature")) record.put("temperature",task.path("temperature").asDouble());
             if(referenceReader) record.put("judgmentOrder",task.path("judgmentOrder").asText("production_default"));
             // Request body contains the authorized research input and schema, never authentication headers.
-            if(!productionNarrative&&!productionReader&&!productionSources&&!productionPerspectives&&!productionOriginal) {
+            if(!productionContextReview&&!productionNarrative&&!productionReader&&!productionSources&&!productionPerspectives&&!productionOriginal) {
                 Files.write(root.resolve(label+"-request.json"),body);
                 record.put("requestOrderingVersion","research-stable-v1");
                 record.put("requestSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(body)));
@@ -359,12 +401,80 @@ class QualityResearchRunnerTest {
             ledger.add(record);Files.writeString(ledgerPath,mapper.writerWithDefaultPrettyPrinter().writeValueAsString(ledger));
             try {
                 String key=key(root,credential,plan);
+                if(productionContextReview) {
+                    record.put("requestImplementation","ContextGuardReviewer");
+                    var stageCounts=new HashMap<String,Integer>();
+                    java.util.function.BiConsumer<String,JsonNode> observeContext=(stage,data)->{
+                        try {
+                            thinkingMetadata.productionEvent(stage,data);
+                            byte[] snapshot=mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data);
+                            Files.write(root.resolve(label+"-"+stage+".json"),snapshot);
+                            int sequence=stageCounts.merge(stage,1,Integer::sum);
+                            Files.write(root.resolve(label+"-"+stage+"-"+sequence+".json"),snapshot);
+                            if(stage.equals("context-review-request")) {
+                                record.put("productionPromptSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(data.at("/systemInstruction/parts/0/text").asText().getBytes(java.nio.charset.StandardCharsets.UTF_8))));
+                                record.set("productionGenerationConfig",data.path("generationConfig"));
+                            }
+                        } catch(java.security.NoSuchAlgorithmException failure){throw new IllegalStateException(failure);}
+                        catch(java.io.IOException failure){throw new java.io.UncheckedIOException(failure);}
+                    };
+                    JsonNode checkpoint=null;
+                    if(task.has("inventoryCheckpoint")) {
+                        checkpoint=mapper.readTree(Files.readAllBytes(GroqResearchRunnerTest.local(root,task.path("inventoryCheckpoint").asText())));
+                        if(task.has("inventoryCheckpointRequest")) {
+                            var savedRequest=mapper.readTree(Files.readAllBytes(GroqResearchRunnerTest.local(root,task.path("inventoryCheckpointRequest").asText())));
+                            checkpoint=ContextInventoryCheckpoint.fromRecordedRequest(savedRequest,checkpoint,readerInput,mapper);
+                        }
+                        ContextInventoryCheckpoint.checked(checkpoint,readerInput,mapper);
+                        record.put("checkpointValidated",true);
+                    }
+                    if(task.path("inventoryOnly").asBoolean()) {
+                        int batchSize=task.path("inventoryBatchSize").asInt(ContextGuardInventoryCollector.DEFAULT_MAX_INSPECTIONS_PER_CALL);
+                        record.put("requestImplementation","ContextGuardInventoryCollector");
+                        record.put("inventoryBatchSize",batchSize);
+                        var collected=new ContextGuardInventoryCollector(mapper,caller,batchSize)
+                            .collect(readerInput,key,model,GeminiReader.endpoint(model),budget,observeContext,checkpoint);
+                        record.set("usage",mapper.valueToTree(Map.of("promptTokenCount",collected.inputTokens(),"outputIncludingThoughts",collected.outputTokens())));
+                        record.put("status",collected.failureCode()==null?"inventory_collected_not_quality_pass":"inventory_partial");
+                        if(collected.failureCode()!=null)record.put("failureCode",collected.failureCode());
+                        continue;
+                    }
+                    var reviewer=new ContextGuardReviewer(key,model,GeminiReader.endpoint(model),mapper,caller,observeContext);
+                    if(task.path("connectionGraphReview").asBoolean()) {
+                        if(task.has("presentationFidelity")&&!task.path("presentationFidelity").isBoolean())
+                            throw new IllegalArgumentException("presentationFidelity must be a boolean");
+                        reviewer.withConnectionGraphReview(task.path("presentationFidelity").asBoolean(true));
+                        record.put("requestImplementation","ContextGuardGraphReviewer").put("connectionGraphReview",true);
+                    }
+                    boolean collectConditions=task.path("conditionInventory").asBoolean(true);
+                    record.put("conditionInventory",collectConditions);
+                    if(collectConditions) {
+                        int batchSize=task.path("inventoryBatchSize").asInt(ContextGuardInventoryCollector.DEFAULT_MAX_INSPECTIONS_PER_CALL);
+                        record.put("inventoryBatchSize",batchSize);
+                        reviewer.withConditionInventory(batchSize);
+                    }
+                    if(task.path("taskPromptLast").asBoolean()) {reviewer.withTaskPromptLast();record.put("taskPromptLast",true);}
+                    if(task.path("wholeParagraphAnchor").asBoolean()) {reviewer.withWholeParagraphAnchor();record.put("wholeParagraphAnchor",true);}
+                    if(task.path("questionReview").asBoolean()) {reviewer.withQuestionReview();record.put("questionReview",true);}
+                    if(task.path("readingPathReview").asBoolean()) {reviewer.withReadingPathReview();record.put("readingPathReview",true);}
+                    if(task.path("crossSourceReview").asBoolean()) {
+                        reviewer.withCrossSourceReview();record.put("crossSourceReview",true);
+                    }
+                    if(task.path("inspectionEvidence").asBoolean()) {
+                        reviewer.withInspectionEvidence();record.put("inspectionEvidence",true);
+                    }
+                    var candidates=ContextGuard.read(caseData.has("candidateCards")?caseData.path("candidateCards"):mapper.createArrayNode(),readerInput);
+                    var result=reviewer.review(readerInput,candidates,budget,checkpoint);
+                    Files.write(root.resolve(label+"-review-report.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(result.report()));
+                    record.set("usage",mapper.valueToTree(Map.of("promptTokenCount",result.inputTokens(),"outputIncludingThoughts",result.outputTokens())));
+                    record.put("status",result.report().status().equals("completed")?"review_completed_not_quality_pass":"review_partial");continue;
+                }
                 if(productionOriginal) {
                     // Same coordinator and providers as HTTP original. The experiment shares a stricter
                     // whole-task HTTP budget instead of granting each stage a fresh production budget.
                     var reader=new GeminiReader(key,model,GeminiReader.endpoint(model),mapper,caller);
                     java.util.function.BiConsumer<String,JsonNode> observe=(stage,data)->{
-                        try {Files.write(root.resolve(label+"-"+stage+".json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data));}
+                        try {thinkingMetadata.productionEvent(stage,data);Files.write(root.resolve(label+"-"+stage+".json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data));}
                         catch(java.io.IOException failure){throw new java.io.UncheckedIOException(failure);}
                     };
                     var original=new OriginalContentAnalysis(in->{
@@ -390,7 +500,7 @@ class QualityResearchRunnerTest {
                 if(productionPerspectives) {
                     record.put("requestImplementation","GeminiPerspectiveReader");
                     var reader=new GeminiPerspectiveReader(key,model,GeminiReader.endpoint(model),mapper,caller,(stage,data)->{
-                        try {Files.write(root.resolve(label+"-"+stage+".json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data));}
+                        try {thinkingMetadata.productionEvent(stage,data);Files.write(root.resolve(label+"-"+stage+".json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(data));}
                         catch(java.io.IOException failure){throw new java.io.UncheckedIOException(failure);}
                     });
                     var completion=reader.analyze(readerInput,budget);
@@ -421,13 +531,13 @@ class QualityResearchRunnerTest {
                     },readerInput.context());
                     var reader=new GeminiNarrativeReader(key,model,GeminiReader.endpoint(model),mapper,caller,(stage,data)->{
                         try {
+                            thinkingMetadata.productionEvent(stage,data);
                             byte[] observed=mapper.writeValueAsBytes(data);
                             Files.write(root.resolve(label+"-"+stage+".json"),observed);
                             if(stage.equals("initial-request") || (task.has("replayNarrativeDraft") && (stage.equals("repair-request")||stage.equals("boundary-repair-request")))) {
                                 Files.write(root.resolve(label+"-request.json"),observed);
                                 record.put("actualSystemInstructionSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(
                                     data.at("/systemInstruction/parts/0/text").asText().getBytes(java.nio.charset.StandardCharsets.UTF_8))));
-                                record.put("thinkingLevel",data.at("/generationConfig/thinkingConfig/thinkingLevel").asText("provider_default"));
                                 record.put("requestSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(observed)));
                                 // Comparison only: do not change the actual production request or its captured bytes.
                                 record.put("normalizedRequestSha256",HexFormat.of().formatHex(java.security.MessageDigest.getInstance("SHA-256").digest(ResearchRequestOrder.normalize(observed,mapper))));
@@ -456,14 +566,42 @@ class QualityResearchRunnerTest {
                     continue;
                 }
 
-                var envelope=caller.call(model,key,GeminiReader.endpoint(model),body,budget,p->{});
-                Files.write(resultPath,mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(envelope));
+                record.put("verifiedPromptSha256",FailureLessons.verifyPayload(body));
+                record.put("requiredLessons","complete");
+                if(stream!=null)stream.begin();
+                var envelope=caller.callWithLessons(model,key,GeminiReader.endpoint(model),body,budget,
+                    p->{if(stream!=null)stream.progress(p);},stream==null?null:stream::accept);
+                if(stream!=null)stream.transportCompleted();
+                if(!contextCaptured)Files.write(resultPath,mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(envelope));
                 record.set("usage",envelope.path("usageMetadata"));
                 record.put("resolvedModel",envelope.path("modelVersion").asText());
                 var candidate=envelope.path("candidates").path(0);
-                if(!candidate.path("finishReason").asText().equals("STOP")) throw new IllegalStateException("Incomplete response");
+                String finish=candidate.path("finishReason").asText();
+                record.put("finishReason",Set.of("STOP","MAX_TOKENS","SAFETY","RECITATION","OTHER","BLOCKLIST","PROHIBITED_CONTENT","SPII","MALFORMED_FUNCTION_CALL","UNEXPECTED_TOOL_CALL").contains(finish)?finish:"UNKNOWN");
                 StringBuilder text=new StringBuilder();for(var part:candidate.path("content").path("parts")) if(!part.path("thought").asBoolean()) text.append(part.path("text").asText());
+                if(!finish.equals("STOP")) {
+                    if(contextCaptured)Files.writeString(root.resolve(label+"-incomplete-output.txt"),text.toString());
+                    throw new ApiFailure(502,"gemini_incomplete_response","Provider response did not finish normally");
+                }
                 var output=mapper.readTree(text.toString());
+                if(contextCaptured) {
+                    Files.write(resultPath,mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(output));
+                    var checked=GroqResearchReplay.validateOutput(task.path("contract").asText(),output,caseData,passages,mapper);
+                    Files.write(root.resolve(label+"-context-report.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(checked));
+                    record.put("status","context_structurally_validated").put("reviewStatus",checked.path("status").asText());
+                    if(checked.has("graphScope")) {
+                        record.put("reviewedAnchorCount",checked.at("/graphScope/reviewedAnchorSourceIds").size());
+                        record.put("pendingGraphProposalCount",checked.at("/graphScope/pendingProposalIndexes").size());
+                        record.put("renderableCardCount",checked.path("cards").size());
+                    }
+                    if(checked.has("coverage"))record.put("unreviewedSources",checked.path("coverage").path("unreviewedSourceIds").size());
+                    if(checked.has("unreviewedSourceIds"))record.put("unreviewedSources",checked.path("unreviewedSourceIds").size());
+                    if(checked.has("unlinkedCandidateIds"))record.put("unlinkedCandidates",checked.path("unlinkedCandidateIds").size());
+                    if(checked.has("candidates"))record.put("conditionCandidates",checked.path("candidates").size());
+                    if(checked.has("proposedLinks"))record.put("proposedLinks",checked.path("proposedLinks").size());
+                    if(checked.has("acceptedCardIds"))record.put("acceptedCards",checked.path("acceptedCardIds").size()).put("flaggedCards",checked.path("flaggedCardIds").size());
+                    continue;
+                }
                 if(contextObservationReplay) {
                     var restored=contextDetails?ContextDetailResearch.restore(output,caseData,mapper):ContextObservationResearch.restore(output,caseData,mapper);
                     Files.write(root.resolve(label+"-assessments.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsBytes(restored));
@@ -716,6 +854,8 @@ class QualityResearchRunnerTest {
                 }
                 if(e instanceof ReaderValidationFailure v) record.put("reason",v.reason).put("location",v.location);
             } finally {
+                if(stream!=null)try{stream.save(root,label,record,budget.attempts(),mapper);}
+                catch(Exception observationFailure){record.put("streamObservationError",observationFailure.getClass().getSimpleName());}
                 record.set("attempts",mapper.valueToTree(budget.attempts()));
                 used+=budget.calls;record.put("httpCalls",budget.calls).put("finishedAt",System.currentTimeMillis());
                 record.put("requestId",budget.id);

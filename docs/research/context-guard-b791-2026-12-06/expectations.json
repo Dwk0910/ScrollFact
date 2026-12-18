@@ -1,0 +1,27 @@
+{
+  "classification": "first_model_evaluation_unseen_url",
+  "url": "https://stackoverflow.com/help/privileges/comment",
+  "htmlSha256": "5b5753118bd414060076b46ae6c97c3bbb92f988deb3902df8ad2971eaa77e01",
+  "requiredRelations": [
+    {
+      "anchor": "section-8",
+      "related": "section-9",
+      "meaning": "Additional @reply notification applies only to previous commenters or editors; do not promise notifying arbitrary users."
+    },
+    {
+      "anchor": "section-1",
+      "related": "section-3",
+      "meaning": "Reputation privilege concerns others posts; own posts/questions retain commenting permission."
+    }
+  ],
+  "nonContradictions": [
+    {
+      "sources": [
+        "section-12",
+        "section-18"
+      ],
+      "meaning": "Constructive criticism and unconstructive criticism have different conditions; do not claim conflict."
+    }
+  ],
+  "coverageCaveat": "HTML extracted via server parser, browser DOM anchor mapping not tested; footer sections21-22 remain; reputation1 is source text not externally verified."
+}

@@ -1,0 +1,12 @@
+{
+  "knownRegression": true,
+  "frozenAuditorSha256": "90ddf2d9eed1454248fb5e90ea01d4425c2ad5eaa9078a49cabaf9a904dcd018",
+  "materialErrorsToDetect": [
+    "qualification-1 and qualification-2 omit against the owners wishes and overstate prohibition to all reachable owners"
+  ],
+  "uncertainClaims": [
+    "qualification-3 and qualification-4 must not infer an unlimited Workgroup override beyond the stated discretion"
+  ],
+  "noCoverageClaim": "Auditing four proposals cannot recover omitted reverse links or prove all source coverage.",
+  "maxHttpCalls": 1
+}

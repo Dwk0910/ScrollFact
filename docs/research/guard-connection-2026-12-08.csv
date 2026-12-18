@@ -1,0 +1,13 @@
+provider,model,case,variant,elapsed_ms,first_json_content_ms,attempts,http,input_tokens,output_tokens
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,context-article,v2-nvidia-nemotron-3.5-super-vl-120b-a12b-context-article-response.json,21094,537,1,200,4338,3219
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,context-article,nvidia-nemotron-3.5-super-vl-120b-a12b-repeat-context-article-response.json,25655,429,1,200,4496,3436
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,context-article,v1-nvidia-nemotron-3.5-super-vl-120b-a12b-context-article-response.json,21259,612,1,200,4222,2787
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,context-clean,nvidia-nemotron-3.5-super-vl-120b-a12b-context-clean-response.json,4012,424,1,200,2545,246
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,context-article,nvidia-nemotron-3.5-super-vl-120b-a12b-context-article-response.json,21600,515,1,200,4496,3348
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,reply-irony,production ReplyGuard,2353,,1,200,2823,254
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,reply-experience,production ReplyGuard,1816,,1,200,2799,63
+nvidia,nvidia/nemotron-3.5-super-vl-120b-a12b,reply-heldout,production ReplyGuard,1359,,1,200,2806,169
+groq,openai/gpt-oss-20b,context-article,before-groq-production-context.json,3881,,1,200,4403,2546
+groq,openai/gpt-oss-20b,context-article,before-clause-groq-production-context.json,3340,,1,200,4431,2021
+groq,openai/gpt-oss-20b,context-article,groq-production-context.json,3688,,1,200,4601,1879
+groq,openai/gpt-oss-20b,context-article-pairs,rejected focused candidate,4821,,1,200,1891,471

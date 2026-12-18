@@ -1,0 +1,155 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "캐시되지 않는 조건",
+    "anchor" : {
+      "sourceId" : "section-2",
+      "quote" : "Cloudflare does not cache the resource when:"
+    },
+    "related" : [ {
+      "sourceId" : "section-3",
+      "quote" : "The Cache-Control header is set to private, no-store, no-cache, or max-age=0."
+    }, {
+      "sourceId" : "section-4",
+      "quote" : "The Set-Cookie header exists."
+    }, {
+      "sourceId" : "section-5",
+      "quote" : "The HTTP request method is anything other than a GET."
+    } ],
+    "explanation" : "Cloudflare가 리소스를 캐시하지 않는 구체적인 예외 조건들을 규정합니다. Cache-Control 헤더 설정, Set-Cookie 헤더 존재 여부, HTTP 요청 메서드가 GET이 아닌 경우에 캐시가 이루어지지 않습니다.",
+    "boundary" : "이 조건은 Cloudflare가 캐시를 생성하지 않는 특정 상황에만 해당하며, 캐시가 허용되는 조건이나 TTL 설정에는 적용되지 않습니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "scope",
+    "heading" : "캐시 가능한 파일 크기 제한",
+    "anchor" : {
+      "sourceId" : "section-105",
+      "quote" : "Cloudflare cacheable file limits:"
+    },
+    "related" : [ {
+      "sourceId" : "section-106",
+      "quote" : "Free, Pro and Business customers have a limit of 512 MB."
+    }, {
+      "sourceId" : "section-107",
+      "quote" : "For Enterprise customers the default maximum cacheable file size is 5 GB. Contact your account team or Cloudflare Support to request a limit increase."
+    } ],
+    "explanation" : "Cloudflare의 캐시 가능한 파일 크기 제한은 요금제에 따라 다르게 적용됩니다. 무료, 프로, 비즈니스 요금제 사용자는 512MB 제한이 적용되며, 엔터프라이즈 사용자는 기본 5GB 제한이 적용됩니다.",
+    "boundary" : "이 설명은 요금제별 캐시 가능한 파일 크기 제한에 한하며, 최대 업로드 크기 제한이나 일반적인 캐시 동작에는 영향을 미치지 않습니다."
+  }, {
+    "id" : "context-3",
+    "kind" : "condition",
+    "heading" : "캐시되는 조건",
+    "anchor" : {
+      "sourceId" : "section-6",
+      "quote" : "Cloudflare does cache the resource when:"
+    },
+    "related" : [ {
+      "sourceId" : "section-7",
+      "quote" : "The Cache-Control header is set to public and max-age is greater than 0."
+    }, {
+      "sourceId" : "section-8",
+      "quote" : "The Expires header is set to a future date."
+    } ],
+    "explanation" : "Cloudflare가 리소스를 캐시하는 구체적인 조건들을 규정합니다. Cache-Control 헤더가 public으로 설정되고 max-age가 0보다 큰 경우, 또는 Expires 헤더가 미래 날짜로 설정된 경우에 캐시가 이루어집니다.",
+    "boundary" : "이 조건은 Cloudflare가 리소스를 캐시하는 특정 허용 상황에만 해당하며, 캐시되지 않는 예외 조건이나 커스텀 캐시 규칙에는 적용되지 않습니다."
+  }, {
+    "id" : "context-4",
+    "kind" : "condition",
+    "heading" : "캐시 락 동작 및 목적",
+    "anchor" : {
+      "sourceId" : "section-12",
+      "quote" : "When multiple requests arrive simultaneously at a single Cloudflare data center for the same asset that is not in cache (a cache miss), Cloudflare uses a cache lock"
+    },
+    "related" : [ {
+      "sourceId" : "section-13",
+      "quote" : "to avoid sending duplicate requests to your origin. Only the first request is forwarded to the origin to fetch the asset. The remaining requests wait for the first request to complete, after which the response is streamed ↗︎ to all waiting requests."
+    }, {
+      "sourceId" : "section-14",
+      "quote" : "The cache lock ensures that Cloudflare only sends one request at a time to the origin for a given asset from a single location in Cloudflare's network, preventing the origin from receiving excessive traffic."
+    } ],
+    "explanation" : "동시 요청 발생 시 캐시 락을 사용하여 오리진으로의 중복 요청을 방지하는 동작 방식과 목적을 설명합니다. 첫 번째 요청만 오리진으로 전달되고 나머지 요청은 대기한 후 응답을 스트리밍받습니다.",
+    "boundary" : "이 설명은 캐시 미스 발생 시 동시 요청을 처리하는 캐시 락 메커니즘에 한하며, 일반적인 캐시 저장 조건이나 다른 요청 처리 방식에는 적용되지 않습니다."
+  }, {
+    "id" : "context-5",
+    "kind" : "scope",
+    "heading" : "상태 코드별 기본 Edge Cache TTL",
+    "anchor" : {
+      "sourceId" : "section-73",
+      "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+    },
+    "related" : [ {
+      "sourceId" : "section-76",
+      "quote" : "200, 206, 301"
+    }, {
+      "sourceId" : "section-77",
+      "quote" : "120m"
+    }, {
+      "sourceId" : "section-78",
+      "quote" : "302, 303"
+    }, {
+      "sourceId" : "section-79",
+      "quote" : "20m"
+    }, {
+      "sourceId" : "section-80",
+      "quote" : "404, 410"
+    }, {
+      "sourceId" : "section-81",
+      "quote" : "3m"
+    }, {
+      "sourceId" : "section-82",
+      "quote" : "All other status codes are not cached by default."
+    } ],
+    "explanation" : "캐시 제어 헤더가 없는 경우 HTTP 상태 코드에 따라 적용되는 기본 Edge Cache TTL 규칙을 규정합니다. 200, 206, 301은 120분, 302, 303은 20분, 404, 410은 3분이며, 그 외의 상태 코드는 기본적으로 캐시되지 않습니다.",
+    "boundary" : "이 설명은 캐시 제어 헤더가 없는 상태 코드별 기본 Edge Cache TTL에만 해당하며, 명시적인 Cache-Control 또는 Expires 헤더가 있는 응답이나 캐시 규칙에는 적용되지 않습니다."
+  }, {
+    "id" : "context-6",
+    "kind" : "condition",
+    "heading" : "오리진 캐시 헤더 존중 및 Edge Cache TTL 규칙",
+    "anchor" : {
+      "sourceId" : "section-1",
+      "quote" : "Cloudflare respects the origin web server’s cache headers in the following order unless an Edge Cache TTL cache rule overrides the headers. Refer to the Edge TTL section for details on default TTL behavior."
+    },
+    "related" : [ {
+      "sourceId" : "section-73",
+      "quote" : "By default, Cloudflare caches certain HTTP response codes with the following Edge Cache TTL when a cache-control directive or expires response header are not present."
+    } ],
+    "explanation" : "Cloudflare가 오리진 웹 서버의 캐시 헤더를 존중하는 기본 원칙과, Edge Cache TTL 캐시 규칙이나 기본 TTL 설정이 이를 오버라이드하거나 보완하는 관계를 설명합니다. 헤더가 없는 경우 상태 코드별 기본 TTL이 적용됩니다.",
+    "boundary" : "이 설명은 오리진 캐시 헤더와 Edge Cache TTL 규칙 간의 관계 및 기본 TTL 적용에 한하며, 개별 캐시 규칙 설정이나 요금제별 제한에는 적용되지 않습니다."
+  }, {
+    "id" : "context-7",
+    "kind" : "condition",
+    "heading" : "클라이언트 범위 요청 및 요구사항",
+    "anchor" : {
+      "sourceId" : "section-10",
+      "quote" : "Clients can use the HTTP Range header to request part of a file. Cloudflare can serve these requests from complete or partial cached files. Response behavior depends on the request method, range syntax, conditional headers, content encoding, and cache eligibility."
+    },
+    "related" : [ {
+      "sourceId" : "section-11",
+      "quote" : "For complete response and origin requirements, refer to Range request behavior."
+    } ],
+    "explanation" : "클라이언트가 Range 헤더로 파일의 일부를 요청할 때의 응답 동작 원리와, 완전한 응답 및 오리진 요구사항을 위해 Range request behavior를 참조해야 하는 조건을 설명합니다.",
+    "boundary" : "이 설명은 HTTP Range 헤더를 이용한 범위 요청과 관련 요구사항에 한하며, 일반적인 캐시 저장 조건이나 요금제별 업로드 제한에는 영향을 미치지 않습니다."
+  }, {
+    "id" : "context-8",
+    "kind" : "condition",
+    "heading" : "Range request 요구사항 및 범위 요청 동작",
+    "anchor" : {
+      "sourceId" : "section-11",
+      "quote" : "For complete response and origin requirements, refer to Range request behavior."
+    },
+    "related" : [ {
+      "sourceId" : "section-10",
+      "quote" : "Clients can use the HTTP Range header to request part of a file. Cloudflare can serve these requests from complete or partial cached files. Response behavior depends on the request method, range syntax, conditional headers, content encoding, and cache eligibility."
+    } ],
+    "explanation" : "완전한 응답 및 오리진 요구사항을 충족하기 위해 Range request behavior를 참조해야 하는 조건과, 이를 뒷받침하는 클라이언트 범위 요청의 기본 동작 방식을 설명합니다.",
+    "boundary" : "이 설명은 Range request 요구사항과 범위 요청 동작에 한하며, 일반적인 캐시 규칙이나 다른 헤더 조건에는 적용되지 않습니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-73", "section-76", "section-77", "section-78", "section-79", "section-80", "section-81", "section-82", "section-105", "section-106", "section-107", "section-108" ],
+    "unreviewedSourceIds" : [ "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60", "section-61", "section-62", "section-63", "section-64", "section-65", "section-66", "section-67", "section-68", "section-69", "section-70", "section-71", "section-72", "section-74", "section-75", "section-83", "section-84", "section-85", "section-86", "section-87", "section-88", "section-89", "section-90", "section-91", "section-92", "section-93", "section-94", "section-95", "section-96", "section-97", "section-98", "section-99", "section-100", "section-101", "section-102", "section-103", "section-104" ]
+  }
+}

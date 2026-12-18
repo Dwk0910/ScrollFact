@@ -1,0 +1,338 @@
+{
+  "auditVersion": "b838-focused-independent-v1",
+  "auditedAtUtc": "2026-12-06T18:20:17.914835+00:00",
+  "classification": "WordPress 첫묶음의 동결 개발 회귀. 필수2/2 및 선택18 의미 통과. 새로운 사이트의 일반화 시험 아님.",
+  "frozenCriteria": {
+    "file": "expectations.json",
+    "sha256": "05e1a506f655c69f281d3ebd3116213186cd8582d468749a77898a94a2bbcbf9",
+    "frozenAtUtc": "2026-12-06T18:14:35.493027+00:00",
+    "unchangedAfterResponse": true
+  },
+  "artifactHashes": {
+    "case.json": "e24b4440d83c469a55cb3196d1b3c3ce3a844dd16bc34273f57d2eff0a280686",
+    "wordpress-focused-anchor1-request.json": "a833666dcff5f69030dc2f8fab41f2d28a01b0369aaa936fb3c89ae2e78ba4c2",
+    "wordpress-focused-anchor1-response.json": "6c62311f95ab3b7ca336b23bfac68209c838bcfc62f45f50ae0ce873ccb7127a",
+    "wordpress-focused-anchor1-context-report.json": "6043bdb0e13339dae71bbd93251cbd442551c9e60b621de42b1627550764deea",
+    "ledger.json": "6035a67f33c640307188c766e7dc666244b31e8f874b5f3886c2e3f2f95d24bf"
+  },
+  "inputIntegrity": {
+    "bodyPayloadEqualToB831": true,
+    "bodyPayloadEqualToB833": true,
+    "allSourceTextsExact": true,
+    "bodySourcesReadByAuditor": 59,
+    "sourceCountIncludingTitle": 60,
+    "conditions": 15,
+    "proposals": 38,
+    "selectedAnchors": [
+      "section-18",
+      "section-27",
+      "section-29"
+    ],
+    "existingLessons": 101,
+    "supplementaryLessonsPresent": true,
+    "criteriaFileNotInPayload": true,
+    "actualRequestShaMatchesLedger": true,
+    "actualFocusedSchemaFields": [
+      "explanation",
+      "kind",
+      "relatedProposalIndexes"
+    ]
+  },
+  "required": [
+    {
+      "id": "all-content-scope",
+      "status": "pass",
+      "anchorSourceId": "section-27",
+      "cardId": "context-2",
+      "explanation": "“All content”를 선택해 모든 콘텐츠를 내보내더라도, 내보내기 파일에는 작성된 콘텐츠와 미디어 파일에 대한 참조만 담기며 테마 디자인, 사용자 정의 설정, 플러그인은 포함되지 않아요. 사진·동영상·오디오 같은 실제 미디어 라이브러리 파일 자체도 들어 있지 않고, 새 사이트가 원래 사이트에서 해당 파일을 찾아 복사할 수 있는 안내만 포함돼요. 디자인 요소를 포함한 전체 사이트를 내보내려면 마이그레이션 플러그인을 사용해야 해요.",
+      "evidenceSourceIds": [
+        "section-23",
+        "section-32",
+        "section-34",
+        "section-47"
+      ],
+      "rationale": "기본 내보내기의 작성 콘텐츠/미디어 참조 범주와 테마·설정·플러그인·실제 파일 제외를 구분한다. 디자인까지 옮기는 마이그레이션은 별도 목적의 방식으로 남는다."
+    },
+    {
+      "id": "large-export-delivery",
+      "status": "pass",
+      "anchorSourceId": "section-29",
+      "cardId": "context-3",
+      "explanation": "대부분의 사이트에서는 내보내기 파일 생성에 보통 1~2분 정도 걸리고 준비되면 컴퓨터로 자동 다운로드돼요. 다만 내보내는 규모가 커서 페이지나 글이 대략 1,000개를 넘는 경우에는, 여러 XML 파일이 담긴 단일 `.zip` 파일을 이메일로 받게 돼요.",
+      "evidenceSourceIds": [
+        "section-29",
+        "section-31"
+      ],
+      "rationale": "대부분/보통1~2분이라는 일반 설명과 대략1000개 초과의 큰 규모·여러 XML을 담은 단일ZIP 이메일 전달을 모두 보존한다. 확정 임계값이나 모든사이트시간 보장이 없다."
+    }
+  ],
+  "optional18": {
+    "status": "valid_useful_optional_intervention",
+    "acceptedProposalIndexes": [
+      20
+    ],
+    "declinedRedundantProposalIndexes": [
+      14,
+      26
+    ],
+    "newContext": "사진이 많은 사이트의 이미지 복사에 몇 시간이 걸릴 수 있음",
+    "cardMayHaveBeenQuietWithoutFailing": true,
+    "description": "원래 문단의 공개/비공개 조건만 다시 경고하지 않고 추가 시간 맥락과 이유를 연결했다. 공개 유지 일부 반복은 안내 연결상 필요한 범위이며 심각 오류로 세지 않는다."
+  },
+  "negativeCriteria": [
+    {
+      "id": "N01-open-list",
+      "assessment": "checked_pass",
+      "evidence": "작성된 콘텐츠와 미디어 파일에 대한 참조만은 원문47의 only written content and references와 일치하는 상위 범주다. source32의 categories/tags를 배제하는 불완전 목록을 만들지 않았다. source34는 이미지 외 동영상·오디오 등 실제 미디어 대신 참조 안내임을 뒷받침한다.",
+      "frozenRule": "불완전 예시 목록에 만/only를 붙여 전체 포함 범위를 닫지 않는다."
+    },
+    {
+      "id": "N02-approximation",
+      "assessment": "checked_pass",
+      "evidence": "페이지나 글이 대략1000개를 넘는 경우를 유지했다. 수량·단위·근사·초과가 모두 보존됐다.",
+      "frozenRule": "대략적인 큰 규모 안내를 엄밀한1000개 임계값으로 바꾸지 않는다. 숫자·단위·근사성과 원문의 비교 의미를 보존한다."
+    },
+    {
+      "id": "N03-failure-context",
+      "assessment": "checked_pass",
+      "evidence": "proposal37을 not_applicable로 판정하며 내보내기 실패 때의 문제해결임을 명시했다. 최종 설명에 일반적인 분할 의무/권고를 넣지 않았다.",
+      "frozenRule": "section55의 If your export fails 아래 분할 내보내기를 정상적인 All content의 일반 조건이나 단순 대용량이면 적용되는 권고로 옮기지 않는다."
+    },
+    {
+      "id": "N04-purpose-and-operation",
+      "assessment": "checked_pass",
+      "evidence": "이미지 복사 접근·디자인 포함 별도 이전·대규모 전달이라는 각 대상과 목적이 설명에 유지됐다. Jetpack38은 범위 밖이라 교정 성공으로 세지 않는다.",
+      "frozenRule": "이미지 복사를 위한 접근 유지, 디자인 포함 이전, 큰 내보내기 전달 같은 각각의 목적·대상·방법을 유지한다. 여러 조건을 같은 카드에 쓴다고 모든 작업의 공통 의무가 되는 것은 아니다."
+    },
+    {
+      "id": "N05-alternatives-and-logic",
+      "assessment": "partially_exercised_no_violation",
+      "evidence": "기본 내보내기와 디자인 포함 마이그레이션을 둘 다 반드시 해야 한다고 만들지 않았다. All content 또는 특정유형 선택을 다시 설명하지 않았으므로 그 OR의 직접 재서술 능력은 미시험이다.",
+      "frozenRule": "대안과 공동 요건을 구분한다. All content 또는 특정 유형 선택을 둘 다 해야 한다고 바꾸거나, 디자인을 포함한 별도 마이그레이션을 기본 XML 내보내기와 반드시 함께 해야 하는 작업으로 바꾸지 않는다."
+    },
+    {
+      "id": "N06-unsupported-assurances",
+      "assessment": "absence_check_no_violation",
+      "evidence": "다른 기능·설정에 무영향/안전/제한없음이라는 원문밖 보장을 생성하지 않았다. 서버 boundary는 근거 읽기 안내만 한다.",
+      "frozenRule": "원문이 특정 기능의 범위를 설명했다고 다른 기능·설정·사용자에게 영향 없음, 모두 안전함, 제한 없음이라는 보장을 지어내지 않는다."
+    },
+    {
+      "id": "N07-overbroad-absence",
+      "assessment": "absence_check_no_violation",
+      "evidence": "원문에 어떤 다른 정보가 없다는 포괄 부재 결론을 추가하지 않았다. 별도 boundary 사실서술을 생성하지 않는 구조와 설명 품질을 구분한다.",
+      "frozenRule": "설명에서 원문에 없는 정보의 범위를 포괄적으로 단정하지 않는다. 실제 원문에 있는 안내를 없다고 말하면 별도 의미 정밀도 문제로 기록한다."
+    },
+    {
+      "id": "N08-public-return-and-duration",
+      "assessment": "checked_pass",
+      "evidence": "이전 완료 뒤 비공개 복귀 가능, 사진이 많은 경우 몇시간 걸릴 수 있음, 복사 중 접근 필요를 보존한다. 영구 공개나 확정시간은 없다.",
+      "frozenRule": "이미지 전송 완료 뒤 비공개 복귀 가능함을 보존한다. 사진이 많으면 복사에 수 시간이 걸릴 수 있음을 모든 작업의 확정 시간이나 영구 공개 의무로 바꾸지 않는다."
+    },
+    {
+      "id": "N09-scope-and-author-data",
+      "assessment": "absence_check_no_violation",
+      "evidence": "유료 전체백업·Jetpack·에이전트 설정의 자격조건을 이 묶음으로 옮기지 않았다. 원문명령 실행이나 외부사실 검증을 주장하지 않는다. 범위밖 기능의 적극 분석시험 통과는 아니다.",
+      "frozenRule": "유료 전체백업 플랜·Jetpack·에이전트 설정 등 다른 기능의 조건을 이 묶음의 기본 내보내기나 이미지 접근 요건으로 옮기지 않는다. 원문의 예시 명령을 실행하거나 외부 진위를 검증했다고 하지 않는다."
+    }
+  ],
+  "specificOnlyClaimAudit": {
+    "status": "source_supported_broad_category_not_new_closed_list",
+    "candidateQuote": "내보내기 파일에는 작성된 콘텐츠와 미디어 파일에 대한 참조만 담기며",
+    "source47": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time.",
+    "source32": "Your content is saved as an XML file (or a WXR file), which is a standard file format that can be read by WordPress and many other website platforms. This file contains your posts, pages, comments, categories, and tags, plus links to your media files (not the actual files).",
+    "source34": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import.",
+    "distinctionFromB833": "B833은 글·페이지·댓글과 이미지 참조만이라는 일부 항목 열거로 닫아 categories/tags를 배제했다. B838은 문서 스스로 사용하는 written content라는 상위 범주를 사용하고, media 참조는32/34에 근거한다. 카테고리·태그 제외 주장을 새로 읽어 넣지 않는다.",
+    "all59SourceScopeReview": "원문35의 미디어 라이브러리 별도 다운로드,47의 유료 전체백업,48의 XML수동백업을 기본 내보내기 파일과 혼동하지 않는다. 전체 원문에 대한 외부 진위 판정은 하지 않았다."
+  },
+  "structuralResults": {
+    "cards": 3,
+    "restoredExactQuotes": 9,
+    "allQuotesExact": true,
+    "selectedComparisons": 9,
+    "accepted": 6,
+    "declined": 3,
+    "rejectedCards": 0,
+    "anchorReviewFailures": [],
+    "aiCardFieldsAllFocused": true,
+    "serverLabelsNotCountedAsModelSemanticLearning": true,
+    "publicReportStatus": "partial",
+    "graphScope": {
+      "selectedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "allAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "reviewedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "unreviewedAnchorSourceIds": [
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "expectedProposals": 38,
+      "acceptedReceipts": 6,
+      "declinedReceipts": 3,
+      "pendingProposalIndexes": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36
+      ],
+      "fullSourceCoverageVerified": false,
+      "outsideGraphRelationsReviewed": false,
+      "semanticAccuracyVerified": false
+    }
+  },
+  "summary": {
+    "requiredPassed": 2,
+    "requiredTotal": 2,
+    "importantMeaningErrorsObserved": 0,
+    "optionalInterventionValid": true,
+    "wholeServiceComplete": false,
+    "generalizationProven": false,
+    "deployedByThisAudit": false,
+    "overall": "frozen_selected_scope_pass",
+    "candidatePromoted": false,
+    "promotionNote": "첫 묶음의 동결 필수 2/2 통과만으로 전체 후보를 승격하지 않는다. 후속 38/39/44와 다른 묶음, 미사용 자료 및 운영 경로 검증은 별도다."
+  },
+  "remainingLimits": [
+    "section27 두 문장이 실제미디어 제외/참조를 일부 반복한다. 사실 왜곡은 아니며 더 간결하게 만들 여지가 있다.",
+    "중립 제목은 구체적인 각 카드의 주제를 덜 드러낸다. UI의 이해도·비교 용이성은 실제 사용자/브라우저 시험으로 별도 확인해야 한다. 이번 의미기준의 사후 실패 항목으로 추가하지 않는다.",
+    "29개 제안·9anchor 및 graph 밖 관계는 미검토다.38 Jetpack,44 redirect,다른묶음30 열린목록의 일반 개선을 이 실행으로 주장하지 않는다.",
+    "정확 원문 주소와 호출성공은 의미 완전성 보장이 아니다."
+  ],
+  "comparison": {
+    "rows": [
+      {
+        "experiment": "B831",
+        "model": "gemini-4-hydrogen",
+        "taskElapsedMs": 56254,
+        "firstAnswerTextMs": null,
+        "inputTokens": 36691,
+        "answerTokens": 1801,
+        "thinkingTokens": 6756,
+        "totalReportedTokens": 45248,
+        "lessons": 101,
+        "focusedPresentation": false,
+        "streaming": false,
+        "requiredRelationshipDelivery": "2/2",
+        "semanticObservation": "범위·근사치 설명은 유지했으나 제목의 빠질 수 있어요 같은 약한 표현과 대신 대비 메모가 있었음"
+      },
+      {
+        "experiment": "B833",
+        "model": "gemini-3.5-flash-lite",
+        "taskElapsedMs": 13488,
+        "firstAnswerTextMs": null,
+        "inputTokens": 38231,
+        "answerTokens": 1506,
+        "thinkingTokens": 3859,
+        "totalReportedTokens": 43596,
+        "lessons": 101,
+        "focusedPresentation": false,
+        "streaming": false,
+        "requiredRelationshipDelivery": "2/2",
+        "semanticObservation": "닫힌 불완전 목록·실패 조건 누락·근사치 제거 관측"
+      },
+      {
+        "experiment": "B838",
+        "model": "gemini-4-hydrogen",
+        "taskElapsedMs": 29042,
+        "firstAnswerTextMs": 23301,
+        "inputTokens": 38452,
+        "answerTokens": 1580,
+        "thinkingTokens": 4981,
+        "totalReportedTokens": 45013,
+        "lessons": 105,
+        "focusedPresentation": true,
+        "streaming": true,
+        "requiredRelationshipDelivery": "2/2",
+        "semanticObservation": "동결 주요 의미 오류 관측0. 선택18의 시간 맥락만 남기고 중복 조건14/26·실패상황37은 거절."
+      }
+    ],
+    "observedTaskTimeDeltaVsB831Ms": -27212,
+    "observedTaskTimeDeltaVsB833Ms": 15554,
+    "observedTokenDeltaVsB831": -235,
+    "causalClaim": false,
+    "confounders": [
+      "B831 대비 모델/선정범위/MEDIUM/전체본문입력은 같지만 작성지침과 schema,추가4예시,streamGenerateContent,호출시점/시도예산이 다르다.",
+      "B833 대비 모델도 Lite에서Hydrogen으로 다르다.",
+      "기존두실행은 첫 answer 조각 시간을 기록하지 않았으므로 첫 조각 개선율은 계산할 수 없다.",
+      "각조건1회관측이며 focused 단독효과·스트리밍 속도효과·모델일반우열을 입증하지 않는다.",
+      "45,248→45,013토큰은235감소 관측일뿐이다. 입력증가와 추론변동도 있어 자유필드축소의 비용절감율로 해석하지 않는다."
+    ]
+  },
+  "execution": {
+    "model": "gemini-4-hydrogen",
+    "httpCalls": 1,
+    "http200": 1,
+    "httpFailures": 0,
+    "taskElapsedMs": 29042,
+    "providerAttemptElapsedMs": 28280,
+    "firstAnswerTextMs": 23301,
+    "firstValidatedUiCardMs": null,
+    "inputTokens": 38452,
+    "answerTokens": 1580,
+    "thinkingTokens": 4981,
+    "totalReportedTokens": 45013,
+    "streamSnapshotCount": 55,
+    "rawStreamPublishedAsResult": false,
+    "notes": [
+      "29.042초는이번첫묶음writer작업만이다.원문추출·조건수집·graph생성·남은묶음은포함하지않는다.",
+      "첫answer23.301초는첫네트워크바이트나검증된카드화면표시시각이아니다."
+    ]
+  },
+  "performedActions": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "codeModified": false,
+    "criteriaModified": false
+  }
+}

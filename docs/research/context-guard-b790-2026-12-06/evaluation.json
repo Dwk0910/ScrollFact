@@ -1,0 +1,35 @@
+{
+  "classification": "regression_not_holdout",
+  "productionEnabled": false,
+  "httpCalls": 1,
+  "elapsedMs": 7327,
+  "usage": {
+    "promptTokenCount": 28707,
+    "candidatesTokenCount": 2479,
+    "totalTokenCount": 31186,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 28707
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "thinkingTokens": "not_reported_not_assumed_zero",
+  "requiredLessons": "complete",
+  "verifiedPromptSha256": "6e8d35e092781473ce3ebd659e598dbd2a2bad1c3a78267002c99d0d265ccee2",
+  "structuralFailure": "candidate_coverage",
+  "expectedProblemFields": [
+    "field-3",
+    "field-6"
+  ],
+  "rawProblemVerdicts": {
+    "field-3": [
+      "supported"
+    ],
+    "field-6": [
+      "supported"
+    ]
+  },
+  "semanticPass": false
+}

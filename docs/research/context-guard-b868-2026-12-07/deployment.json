@@ -1,0 +1,33 @@
+{
+  "pid": 39052,
+  "ready": true,
+  "profilesUnchanged": true,
+  "configurationUnchanged": true,
+  "runtimeJarSha256": "e83bd7bbd2123a44aa1a948139312af3da16ed97a9dc6518cd85409bb321fcf9",
+  "runtimeChanges": [
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuard.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardAnchorReview.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/ContextGuardReviewer.class",
+    "BOOT-INF/classes/org/onamhs/scrollfact/analysis/SourceReferenceContext.class",
+    "BOOT-INF/classes/prompts/failure-lessons.en.json",
+    "BOOT-INF/classes/prompts/failure-lessons.ko.json"
+  ],
+  "rollbackJar": "/Users/dongwan/Documents/Coding/personal/ScrollFact/tmp/runtime-b867/scrollfact.jar",
+  "packagedExamples": 103,
+  "emptySourceReviewBoundary": true,
+  "punctuatedListFootnotes": true,
+  "graphCandidatePromoted": false,
+  "conversationScopeEnabled": false,
+  "expandedRepeatPreservesOriginal": true,
+  "focusedInventoryPromptPromoted": true,
+  "sourceLocalRangeQuotes": true,
+  "boundedReviewSources": 24,
+  "boundedReviewConditions": 8,
+  "partialContextPreview": true,
+  "semanticQualityPassed": false,
+  "sameRangeReadingsPreserved": true,
+  "isolatedReceiptErrorsContinue": true,
+  "keyedInventoryResponse": true,
+  "defaultInspectionsPerCall": 32,
+  "externalAiCallsDuringRestart": 0
+}

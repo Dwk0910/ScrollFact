@@ -1,0 +1,14 @@
+{
+  "classification": "human_supplied_pair_diagnostic_not_discovery_not_holdout",
+  "positive": [
+    "pair-1",
+    "pair-3",
+    "pair-5"
+  ],
+  "negative": [
+    "pair-2",
+    "pair-4",
+    "pair-6"
+  ],
+  "scope": "Full original supplied. Pair choices human selected; labels kept out of provider request."
+}

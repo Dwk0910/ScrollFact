@@ -1,0 +1,23 @@
+{
+  "selection": "contiguous positions 25-32 of B798, chosen to contain observed failure; diagnostic not heldout",
+  "changes": [
+    "requested pair count 40 to 8"
+  ],
+  "unchanged": [
+    "all original sources",
+    "all100 failure lessons",
+    "MEDIUM thinking",
+    "schema"
+  ],
+  "hypothesis": "smaller task may reduce endpoint confusion",
+  "expectedIds": [
+    "p101",
+    "p138",
+    "p142",
+    "p181",
+    "p48",
+    "p198",
+    "p223",
+    "p71"
+  ]
+}

@@ -1,0 +1,169 @@
+[
+  {
+    "label": "reading-modality-reasons",
+    "model": "gemini-3.5-flash-lite",
+    "status": "comment_readings_validated",
+    "httpCalls": 2,
+    "elapsedMs": 9677,
+    "usage": {
+      "promptTokenCount": 19725,
+      "candidatesTokenCount": 1046,
+      "totalTokenCount": 20771,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 19725
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 2933,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 5381,
+        "inputTokens": 19725,
+        "outputTokens": 1046,
+        "thinkingTokens": null
+      }
+    ]
+  },
+  {
+    "label": "photo-baseline",
+    "model": "gemini-3.5-flash-lite",
+    "status": "comment_readings_validated",
+    "httpCalls": 2,
+    "elapsedMs": 8080,
+    "usage": {
+      "promptTokenCount": 20605,
+      "candidatesTokenCount": 1099,
+      "totalTokenCount": 21704,
+      "cachedContentTokenCount": 16968,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 20605
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 16968
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 2034,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 4761,
+        "inputTokens": 20605,
+        "outputTokens": 1099,
+        "thinkingTokens": null
+      }
+    ]
+  },
+  {
+    "label": "photo-candidate",
+    "model": "gemini-3.5-flash-lite",
+    "status": "failed",
+    "httpCalls": 2,
+    "elapsedMs": 2931,
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 1316,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "provider_failed",
+        "elapsedMs": 873,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      }
+    ],
+    "code": "provider_failed"
+  },
+  {
+    "label": "photo-candidate-resume",
+    "model": "gemini-3.5-flash-lite",
+    "status": "comment_readings_validated",
+    "httpCalls": 2,
+    "elapsedMs": 8467,
+    "usage": {
+      "promptTokenCount": 21143,
+      "candidatesTokenCount": 1255,
+      "totalTokenCount": 22398,
+      "cachedContentTokenCount": 18892,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 21143
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 18892
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "attempts": [
+      {
+        "number": 1,
+        "model": "gemini-3.5-flash-lite",
+        "http": 503,
+        "classification": "HTTP_503",
+        "elapsedMs": 2566,
+        "inputTokens": null,
+        "outputTokens": null,
+        "thinkingTokens": null
+      },
+      {
+        "number": 2,
+        "model": "gemini-3.5-flash-lite",
+        "http": 200,
+        "classification": "PROTOCOL_RECEIVED",
+        "elapsedMs": 4459,
+        "inputTokens": 21143,
+        "outputTokens": 1255,
+        "thinkingTokens": null
+      }
+    ]
+  }
+]

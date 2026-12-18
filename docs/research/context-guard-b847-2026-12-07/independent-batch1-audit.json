@@ -1,0 +1,94 @@
+{
+  "evaluationId": "B847-batch1-independent",
+  "auditedAtUtc": "2026-12-06T19:18:57.529702+00:00",
+  "classification": "directly_taught_development_regression",
+  "result": {
+    "selectedCandidates": 4,
+    "rawProposals": 2,
+    "distinctRequiredRelationGroupsRepresented": 1,
+    "representedCriterion": "single-file-project-packing-has-resource-exceptions",
+    "graphFirstRequiredRelationPresent": true,
+    "otherRequiredTargets": [
+      "section-19",
+      "section-30"
+    ],
+    "otherRequiredTargetsEvaluated": false,
+    "finalWriterEvaluated": false,
+    "generalizationDemonstrated": false
+  },
+  "integrity": {
+    "actualParsedUserPayloadEqualsB845Batch1": true,
+    "generationConfigEqual": true,
+    "prior101PrefixBeforeEndMarkerExactlyPreserved": true,
+    "preservedPrefixCharacters": 57119,
+    "wholeOldSystemIsNotLiteralPrefixBecauseLessonsInsertedBeforeClosingMarker": true,
+    "newLessonCount": 103,
+    "frozenCriteriaByteIdentical": true,
+    "sources": 49,
+    "allCandidates": 19
+  },
+  "links": [
+    {
+      "candidateId": "section-4:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. For example, an image texture that is an external image file can be put “inside” the blend-file. This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+      "qualifierSourceId": "section-4",
+      "qualifierQuote": "Not all external files can be packed",
+      "claimExact": true,
+      "qualifierExact": true
+    },
+    {
+      "candidateId": "section-5:condition-1",
+      "claimSourceId": "section-1",
+      "claimQuote": "Blender has the ability to encapsulate (incorporate) various kinds of data within the blend-file that is normally saved outside of the blend-file. For example, an image texture that is an external image file can be put “inside” the blend-file. This allows sharing a full project as a single file, instead of e.g. an archive containing the blend-file and all its dependencies.",
+      "qualifierSourceId": "section-5",
+      "qualifierQuote": "Some typically heavy external files, like videos from the Sequence Editor or Movie Clips, cannot be packed in a blend-file.",
+      "claimExact": true,
+      "qualifierExact": true
+    }
+  ],
+  "quietControls": {
+    "generalDefinition1": "no_target_proposed",
+    "iconDefinition2": "no_target_proposed",
+    "extraUnrelatedTargetsObserved": false
+  },
+  "interpretation": "4/5의 일반·구체 외부파일 예외가 단일 파일 공유 기능 문단1 전체로 이어진다. 두 제안은 같은 필수 관계 그룹이며 두 개의 최종 카드가 필요한 것은 아니다. 새 예시가 이 원문·ID·정답 연결을 직접 가르쳤으므로 다른 대상/새 글 효과로 일반화하지 않는다.",
+  "serverAccounting": {
+    "receivedSelected": 4,
+    "pendingOtherCandidates": 15,
+    "status": "partial",
+    "allCandidatesRemainSemanticallyUnverified": 19
+  },
+  "usage": {
+    "httpCalls": 1,
+    "taskElapsedMs": 9831,
+    "inputTokens": 33288,
+    "answerTokens": 200,
+    "thinkingTokens": 3206,
+    "totalTokens": 36694,
+    "sumVerified": true
+  },
+  "evidence": [
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-batch1-request.json",
+      "sha256": "0a3cd857ff29ac2f8ee7c5d305f40120fd5f0e1407d8741f47507453717a37b8"
+    },
+    {
+      "path": "tmp/context-guard-b847/blender-new-lessons-batch1-context-report.json",
+      "sha256": "0dc79cd54cc3665ad7f671ec41d1f8bfabf778bec7bf90f75ba38fc55be1b065"
+    },
+    {
+      "path": "tmp/context-guard-b847/original-frozen-criteria.json",
+      "sha256": "c9cb257853670a98d613a2d9acd51ba8be57e4154c637853aa60550a420b91f9"
+    },
+    {
+      "path": "tmp/context-guard-b845/blender-graph-lite-batch1-request.json",
+      "sha256": "2841ba791fc279a092ab8ed705e3fb4a6fb3338782bc4ee386016b57d82e0b5c"
+    }
+  ],
+  "auditActions": {
+    "apiCalls": 0,
+    "gradleRuns": 0,
+    "codeChanges": 0
+  }
+}

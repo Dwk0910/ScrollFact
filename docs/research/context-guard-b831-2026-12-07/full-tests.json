@@ -1,0 +1,1256 @@
+{
+  "totals": {
+    "tests": 842,
+    "skipped": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  "classes": [
+    {
+      "name": "org.onamhs.scrollfact.analysis.SkipContentRootTest",
+      "tests": "10",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiReaderTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.DocumentPipelineTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceLineLayoutResearchTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PerspectiveClusterReplayTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiStreamingTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.QualityResearchRunnerTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.TemplateExampleHintsResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionPairResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.AnalysisEventsTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentLineReferencesTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchRequestOrderTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ConditionRepairReplayTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.OpenAiReaderTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingQuestionFocusTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextReadingResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeHintReferencesTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceReviewResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionClusterRevisionTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ArticleScopeTest",
+      "tests": "17",
+      "skipped": "2",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CodeQuoteBoundariesTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiConnectionTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchCallBudgetTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionClaimReviewTest",
+      "tests": "8",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardRepairTest",
+      "tests": "15",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceAuthorsResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionTargetResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroqResearchReplayTest",
+      "tests": "20",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceReferenceContextTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.StructuredContentRootTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionInventoryTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingQuestionResearchTest",
+      "tests": "9",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingAnchorRelationsResearchTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardSourceGroupsTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchQuotaClassificationTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardTest",
+      "tests": "15",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SvgMetadataContextTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ProviderFailureSchemaTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchQualityReviewsTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiRateGateTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NavigationChromeTest",
+      "tests": "10",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiQuoteReferencesTest",
+      "tests": "32",
+      "skipped": "2",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentActionsResearchTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextDetailResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ProfileServiceTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingRelationWordSpansTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiTokenReservationTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceReviewReferencesTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.LiteralReviewResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentPositionClausesTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceSupportResearchTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentCoverageResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionGroupPairAuditTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroqResearchRunnerTest",
+      "tests": "1",
+      "skipped": "1",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardReplayResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentParentContextTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeUnitRepairResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardQualificationAuditTest",
+      "tests": "10",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeEditSpansTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentQualificationReferencesTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentWindowResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionLinkerTest",
+      "tests": "13",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionClusterResearchTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceMarkupTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeTemporalScopeResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReviewPartitionResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SecretProtectorTest",
+      "tests": "1",
+      "skipped": "1",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroqResearchCooldownTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextCrossSourceComparisonTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardPairProbeTest",
+      "tests": "18",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingPlanTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeHintScopeTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeReviewSnapshotTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardClaimAuditTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiLimitsTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardPairCoverageTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeApiTest",
+      "tests": "8",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.OriginalContentAnalysisTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentPositionRowsTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiEvidenceReferencesTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGraphAnchorReviewReplayTest",
+      "tests": "24",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PropositionStanceResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeTemporalDiffResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeEditTargetsTest",
+      "tests": "8",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingQuestionReferencesTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceAuthorContextTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingUnitResearchPlanTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiNarrativeReaderTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentOwnershipTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ListContextTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardCardAuditTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardListReviewTest",
+      "tests": "12",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReplyGuardTest",
+      "tests": "7",
+      "skipped": "2",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.FixedTargetGroupsResearchTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeEditResearchTest",
+      "tests": "12",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConnectionGraphTest",
+      "tests": "11",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentExplanationResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiTemporalContractTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingUnitAuditTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentPositionsResearchTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardReviewerTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextParagraphAnchorTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeLineDetailsResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.FailureLessonsTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchMetricsTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContainerSecretProtectorTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.QuestionPlanCoverageResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.OriginalContentScopeTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.FidelityEvidenceReferencesTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ForumMarkupTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceFidelityResearchTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeContextTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PositionPairReferencesTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.FidelityCommitmentResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeReadingResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiRetryTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentReadingResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiCommentPlanTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReaderValidationDiagnosticsTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ProfilePersistenceTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardQuoteReferencesTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.HiddenOriginalBodyTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReaderSchemaOrderTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SemanticGroupResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGraphReviewReplayTest",
+      "tests": "18",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.HttpEvaluatorTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentAssignmentsResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReaderPreservationTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextObservationResearchTest",
+      "tests": "8",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ResearchPassagesTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentPerspectiveContractTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardAtomicAuditTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceCoverageResearchTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.MainLandmarkScopeTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroupedReadingResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextInspectionEvidenceTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingRelationsResearchTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.JobFailureTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingUnitContractTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.AnalysisApiTest",
+      "tests": "13",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiCallerTest",
+      "tests": "22",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeRevisionResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceInspectionContractTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeLiteralAuditTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReaderSettingsTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.QuestionMicrodataTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardPreparationResearchTest",
+      "tests": "1",
+      "skipped": "1",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextQuestionReviewTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardQualificationCardsTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextInventoryCheckpointTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroqResearchContractTest",
+      "tests": "9",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ListBoundaryNarrativeResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardConditionReviewTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceOnlyGroupInputTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeDetailsResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PageExtractionResearchTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReaderMaterialsTest",
+      "tests": "5",
+      "skipped": "1",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardReferenceIntegrationTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingRelationReferencesTest",
+      "tests": "5",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ContextGuardInventoryCollectorTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.PublicationContextTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.FigureCaptionContextTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GroqResearchCallerTest",
+      "tests": "11",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeHintReviewResearchTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ClaimFrameResearchTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.QuotedTextContextTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingNarrativeRepairTest",
+      "tests": "9",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.GeminiPerspectiveReaderTest",
+      "tests": "7",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.WorkProgressTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.DeclaredBodyScopeTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.NarrativeSnapshotTest",
+      "tests": "1",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.TableContextTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CommentLayoutTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.CodeContextTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.SourceRelationCoverageResearchTest",
+      "tests": "3",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReferencedFooterNotesTest",
+      "tests": "4",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.JointNarrativeResearchTest",
+      "tests": "2",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    },
+    {
+      "name": "org.onamhs.scrollfact.analysis.ReadingNarrativeTest",
+      "tests": "6",
+      "skipped": "0",
+      "failures": "0",
+      "errors": "0"
+    }
+  ]
+}

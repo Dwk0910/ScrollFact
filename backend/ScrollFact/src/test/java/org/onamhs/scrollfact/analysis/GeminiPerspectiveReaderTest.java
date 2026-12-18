@@ -11,6 +11,104 @@ import static org.assertj.core.api.Assertions.*;
 import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 
 class GeminiPerspectiveReaderTest {
+    @Test void overviewWirePreserves75OriginalCommentsWithoutDuplicatingGeneratedInterpretations()throws Exception {
+        var gs=new ArrayList<ReaderModels.Perspective>();
+        for(int i=0;i<25;i++){
+            var es=new ArrayList<ReaderModels.Entry>();
+            for(int j=0;j<3;j++)es.add(new ReaderModels.Entry("comment-"+(i*3+j),"주말 학습실을 확대하면 평일에 방문하기 어려운 학생도 이용할 수 있겠어요. 의견 "+(i*3+j),"DO_NOT_RESEND_GENERATED_INTERPRETATION_"+"해석".repeat(60)));
+            gs.add(new ReaderModels.Perspective("세부 관점 "+i,es));
+        }
+        var previous=new ReaderModels.PerspectiveCompletion(gs,"saved",0,0);
+        var captured=new java.util.concurrent.atomic.AtomicReference<JsonNode>();var stop=new RuntimeException("capture only");
+        var caller=new GeminiCaller(new GeminiCallPolicy(1,1,1000,1000,30,0,8000,1),true);
+        var reader=new GeminiPerspectiveReader("unused","openai/gpt-oss-120b",URI.create("http://127.0.0.1:1"),mapper,caller,(stage,request)->{captured.set(request);throw stop;});
+        var budget=caller.budget();
+        assertThatThrownBy(()->reader.group(input,previous,budget)).isSameAs(stop);assertThat(budget.calls).isZero();
+        var request=captured.get();var data=mapper.readTree(request.at("/contents/0/parts/0/text").asText());
+        assertThat(data.toString()).doesNotContain("DO_NOT_RESEND_GENERATED_INTERPRETATION");
+        var quotes=new ArrayList<String>();data.path("groups").forEach(g->g.path("comments").forEach(q->quotes.add(q.asText())));
+        assertThat(quotes).containsExactlyElementsOf(gs.stream().flatMap(g->g.entries().stream()).map(ReaderModels.Entry::quote).toList());
+        assertThat(data.path("article").get(0).asText()).isEqualTo(input.passages().get(0).text());
+        assertThat(request.at("/generationConfig/responseJsonSchema/properties/groups/additionalProperties/type").asText()).isEqualTo("string");
+        var wire=GroqProtocol.request(request,"openai/gpt-oss-120b",false,mapper);long bytes=mapper.writeValueAsBytes(wire).length;
+        assertThat((bytes+3)/4+Math.min(768,wire.path("max_completion_tokens").asLong())).isLessThan(8000);
+    }
+    @Test void groupingAndReadingReceiveExactParentsWithoutCountingThemAgain()throws Exception {
+        var passages=List.of(new Passage("section-1","p","주말 학습실 개방을 검토합니다."),
+            new Passage("comment-1","c1","운영 근거를 공개해야 한다."),
+            new Passage("comment-2","c2","그럴 필요 없죠."),new Passage("comment-3","c3","왜 없어요?"));
+        var context=new DocumentContext("",Map.of(),List.of(),List.of(),Map.of(),Map.of("comment-2","comment-1","comment-3","comment-2"));
+        var threaded=new EvaluationInput(input.document(),passages,List.of(),List.of(),p->{},context);
+        var previous=new ReaderModels.PerspectiveCompletion(List.of(new ReaderModels.Perspective("근거 요구",List.of(new ReaderModels.Entry("comment-3","왜 없어요?","해석")))),"saved",0,0);
+        var captured=new java.util.concurrent.atomic.AtomicReference<JsonNode>();var stop=new RuntimeException("capture only");
+        var caller=new GeminiCaller(new GeminiCallPolicy(1,1,1000,1000,30,0,8000,1),true);
+        var reader=new GeminiPerspectiveReader("unused","openai/gpt-oss-120b",URI.create("http://127.0.0.1:1"),mapper,caller,(stage,request)->{captured.set(request);throw stop;});
+        var budget=caller.budget();
+        assertThatThrownBy(()->reader.group(threaded,previous,budget)).isSameAs(stop);
+        var data=mapper.readTree(captured.get().at("/contents/0/parts/0/text").asText());
+        assertThat(data.path("groups")).hasSize(1);
+        assertThat(data.at("/groups/0/sourceId").asText()).isEqualTo("comment-3");
+        assertThat(data.at("/threadContext/commentParents/comment-3").asText()).isEqualTo("comment-2");
+        assertThat(data.at("/threadContext/parentComments/comment-2").asText()).isEqualTo("그럴 필요 없죠.");
+        assertThat(data.at("/threadContext/parentComments/comment-1").asText()).isEqualTo("운영 근거를 공개해야 한다.");
+        assertThatThrownBy(()->reader.analyze(threaded,budget)).isSameAs(stop);
+        var reading=mapper.readTree(captured.get().at("/contents/0/parts/0/text").asText());
+        assertThat(reading.path("threadContext")).isEqualTo(data.path("threadContext"));
+        assertThat(budget.calls).isZero();
+        var absent=new EvaluationInput(input.document(),passages.subList(2,4),List.of(),List.of(),p->{},context);
+        assertThat(mapper.valueToTree(GeminiPerspectiveReader.threadContext(absent)).at("/parentComments/comment-1").isMissingNode()).isTrue();
+    }
+
+    @Test void undeterminedIsSeparateFromQuestionsAndDoesNotBecomeOffTopic()throws Exception {
+        var previous=new ReaderModels.PerspectiveCompletion(List.of(new ReaderModels.Perspective("짧은 반응",List.of(new ReaderModels.Entry("comment-1","음...","입장 불명확")))),"saved",0,0);
+        var output=mapper.readTree("{\"target\":\"운영 시간\",\"categories\":{},\"offTopicSubjects\":{},\"groups\":{\"g0\":\"undetermined\"}}");
+        var group=GeminiPerspectiveReader.regroup(output,previous,"group",0,0).perspectives().get(0);
+        assertThat(group.overview()).isEqualTo("판단 보류");assertThat(group.stance()).isNull();
+        assertThat(group.entries()).containsExactlyElementsOf(previous.perspectives().get(0).entries());
+        assertThat(mapper.readValue(mapper.writeValueAsString(group),ReaderModels.Perspective.class)).isEqualTo(group);
+    }
+
+    @Test void compactWireKeepsAllRequiredCommentIdsAndRestorationValidation() throws Exception {
+        var schema=(com.fasterxml.jackson.databind.node.ObjectNode)GeminiCommentPlan.schema(
+            new GeminiQuoteReferences(input).schema(mapper,input),input,mapper);
+        var before=schema.at("/properties/commentAssignments/required").deepCopy();
+        GeminiPerspectiveReader.compactAssignments(schema,mapper);
+        var assignment=schema.at("/properties/commentAssignments");
+        assertThat(assignment.path("required")).isEqualTo(before);
+        assertThat(assignment.path("propertyNames").path("enum")).isEqualTo(before);
+        assertThat(assignment.has("properties")).isFalse();
+        assertThat(assignment.path("additionalProperties").path("required").size()).isEqualTo(2);
+        assertThat(assignment.at("/additionalProperties/properties/quoteRef/enum").isMissingNode()).isTrue();
+    }
+    @Test void compactRestoresWholeCommentWithoutGeneratedQuoteReferences()throws Exception {
+        var raw=mapper.readTree("{\"perspectiveGroups\":[{\"groupId\":\"g\",\"label\":\"입장\"}],\"commentAssignments\":{\"comment-1\":{\"groupId\":\"g\",\"reason\":\"공부 공간 필요\"},\"comment-2\":{\"groupId\":\"g\",\"reason\":\"개방 제안에 반대해요.\"}}}");
+        var result=GeminiPerspectiveReader.restoreCompact(raw,input,mapper);
+        assertThat(result.at("/perspectives/0/entries/0/quote").asText()).isEqualTo(input.passages().get(1).text());
+        assertThat(result.at("/perspectives/0/entries/1/reason").asText()).isEqualTo("개방 제안에 반대해요.");
+        ((com.fasterxml.jackson.databind.node.ObjectNode)raw.path("commentAssignments")).remove("comment-2");
+        assertThatThrownBy(()->GeminiPerspectiveReader.restoreCompact(raw,input,mapper)).isInstanceOf(ApiFailure.class);
+    }
+
+    @Test void dynamicOverviewPreservesEveryCommentAndSplitsAnOldMixedGroup()throws Exception {
+        var a=new ReaderModels.Entry("comment-1","원문 A","해석 A");var b=new ReaderModels.Entry("comment-2","원문 B","해석 B");
+        var previous=new ReaderModels.PerspectiveCompletion(List.of(new ReaderModels.Perspective("옛 묶음",List.of(a,b))),"model",10,20);
+        var output=mapper.readTree("{\"target\":\"운영 시간\",\"categories\":{\"a\":\"주말 개방 요구\",\"b\":\"인력 확보 우선\"},\"groups\":{\"g0\":\"a\",\"g1\":\"b\"}}");
+        var result=GeminiPerspectiveReader.regroup(output,previous,"group-model",3,4);
+        assertThat(result.perspectives()).hasSize(2);assertThat(result.perspectives().get(0).entries()).containsExactly(a);assertThat(result.perspectives().get(1).entries()).containsExactly(b);
+        assertThat(result.perspectives().get(0).overview()).isEqualTo("주말 개방 요구");assertThat(result.perspectives().get(0).stance()).isNull();assertThat(result.inputTokens()).isEqualTo(13);
+        assertThat(mapper.readValue(mapper.writeValueAsString(result.perspectives().get(0)),ReaderModels.Perspective.class)).isEqualTo(result.perspectives().get(0));
+        var missing=output.deepCopy();((com.fasterxml.jackson.databind.node.ObjectNode)missing.path("groups")).remove("g1");
+        assertThatThrownBy(()->GeminiPerspectiveReader.regroup(missing,previous,"m",0,0)).isInstanceOf(ApiFailure.class);
+        var unknown=output.deepCopy();((com.fasterxml.jackson.databind.node.ObjectNode)unknown.path("groups")).set("g0",mapper.getNodeFactory().textNode("support"));
+        assertThatThrownBy(()->GeminiPerspectiveReader.regroup(unknown,previous,"m",0,0)).isInstanceOf(ApiFailure.class);
+        var off=output.deepCopy();((com.fasterxml.jackson.databind.node.ObjectNode)off.path("groups")).set("g0",mapper.getNodeFactory().textNode("off_topic"));
+        assertThat(GeminiPerspectiveReader.regroup(off,previous,"m",0,0).perspectives().get(0).stance()).isEqualTo("off_topic");
+        ((com.fasterxml.jackson.databind.node.ObjectNode)off).set("offTopicSubjects",mapper.createObjectNode());
+        assertThatThrownBy(()->GeminiPerspectiveReader.regroup(off,previous,"m",0,0)).isInstanceOf(ApiFailure.class);
+        ((com.fasterxml.jackson.databind.node.ObjectNode)off.path("offTopicSubjects")).put("g0","오늘 저녁 메뉴");
+        assertThat(GeminiPerspectiveReader.regroup(off,previous,"m",0,0).perspectives().get(0).stance()).isEqualTo("off_topic");
+    }
+
     @Test void htmlCodeReferenceInCommentRequestMatchesServerRestoration() throws Exception {
         String code="value ? left : right";
         var passages=new ArrayList<>(input.passages());
@@ -36,7 +134,13 @@ class GeminiPerspectiveReaderTest {
         var qualified=readings.replace("\"qualification\":\"\",\"ownQuoteRef\":\"all\"",
             "\"qualification\":\"다른 대안도 허용\",\"ownQuoteRef\":\"all\"");
         var completion=run(List.of(new Reply(200,qualified),new Reply(200,groups)),requests);
-        requests.forEach(request -> FailureLessonsTest.assertAllLessons(request.at("/systemInstruction/parts/0/text").asText()));
+        FailureLessonsTest.assertAllLessons(requests.get(0).at("/systemInstruction/parts/0/text").asText());
+        // Both stages receive every accumulated lesson exactly once, as requested.
+        try(var stream=getClass().getResourceAsStream("/prompts/perspective-clustering.en.txt")) {
+            assertThat(requests.get(1).at("/systemInstruction/parts/0/text").asText())
+                .isEqualTo(FailureLessons.appendTo(new String(stream.readAllBytes(),java.nio.charset.StandardCharsets.UTF_8)));
+            FailureLessonsTest.assertAllLessons(requests.get(1).at("/systemInstruction/parts/0/text").asText());
+        }
         assertThat(completion.commentInterpretations()).hasSize(2);
         assertThat(completion.commentInterpretations().get(0).blockId()).isEqualTo("comment-1");
         assertThat(completion.commentInterpretations().get(0).qualification()).isEqualTo("다른 대안도 허용");
@@ -91,7 +195,10 @@ class GeminiPerspectiveReaderTest {
         });
         server.start();
         try {
-            var caller = new GeminiCaller(new GeminiCallPolicy(2, 4, 3000, 15000, 1000, 0, 100000, 1));
+            // This fixture tests retry/aggregation, not TPM throttling. Full teaching material
+            // reserves tokens on a simulated 503; keep fixture capacity out of its way.
+            // Production limits and GeminiRateGate limit tests remain unchanged.
+            var caller = new GeminiCaller(new GeminiCallPolicy(2, 4, 3000, 15000, 1000, 0, 1_000_000, 1));
             var reader = new GeminiPerspectiveReader("fake-key", "test-model",
                 URI.create("http://127.0.0.1:" + server.getAddress().getPort() + "/generate"), mapper, caller, observer);
             return reader.analyze(input, caller.budget());
@@ -113,7 +220,7 @@ class GeminiPerspectiveReaderTest {
         assertThat(first.has("commentReadings")).isFalse();
         assertThat(second.path("commentReadings").size()).isEqualTo(2);
         assertThat(requests.get(3).at("/systemInstruction/parts/0/text").asText())
-            .contains("label은 한국어로 작성", "판단 대상을 제목에 명시", "허용을 선호나 의무로 바꾸지 않는다");
+            .contains("Write group labels in Korean", "Name the judgment target in each label", "Do not turn permission into preference or obligation");
         assertThat(first.toString()).doesNotContain("#c1", "외부 근거는", "이미지 비전 입력 제외");
     }
 
@@ -138,7 +245,10 @@ class GeminiPerspectiveReaderTest {
     }
 
     @Test void noCommentsProducesNoOpinionsAndMakesNoNetworkCall() throws Exception {
-        var caller = new GeminiCaller(new GeminiCallPolicy(2, 4, 3000, 15000, 1000, 0, 100000, 1));
+        // This fixture tests retry/aggregation, not TPM throttling. Full teaching material
+            // reserves tokens on a simulated 503; keep fixture capacity out of its way.
+            // Production limits and GeminiRateGate limit tests remain unchanged.
+            var caller = new GeminiCaller(new GeminiCallPolicy(2, 4, 3000, 15000, 1000, 0, 1_000_000, 1));
         var reader = new GeminiPerspectiveReader("fake-key", "test-model", URI.create("http://127.0.0.1:1"), mapper, caller);
         var budget = caller.budget();
         var bodyOnly = new EvaluationInput(input.document(), List.of(input.passages().get(0)), List.of());

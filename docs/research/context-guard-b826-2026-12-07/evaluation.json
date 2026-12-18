@@ -1,0 +1,12 @@
+{
+  "status": "not_evaluable_no_model_output",
+  "httpCalls": 2,
+  "clientTimeouts": 2,
+  "elapsedMs": 150094,
+  "meaningfulQualityScore": null,
+  "reportedUsage": null,
+  "reportedUsageNote": "Aggregate0 in runner outcome is no received usage, not provider-reported zero. Per-attempt unknown preserved.",
+  "followup": "One same-input MEDIUM diagnostic under separateB827, no repeatedHIGH trials.",
+  "firstURLUsed": true,
+  "existingRepositoryExactURLMatchesBeforeCall": 0
+}

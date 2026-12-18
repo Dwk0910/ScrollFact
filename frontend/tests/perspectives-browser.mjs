@@ -1,0 +1,47 @@
+import assert from 'node:assert/strict';
+import {mkdir} from 'node:fs/promises';
+const {chromium}=await import(process.env.SCROLLFACT_PLAYWRIGHT_MODULE||'playwright');
+const browser=await chromium.launch({headless:true,executablePath:process.env.SCROLLFACT_BROWSER_PATH});
+const output='/private/tmp/scrollfact-perspectives';await mkdir(output,{recursive:true});
+try{
+ const page=await browser.newPage({viewport:{width:420,height:850}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.route('**/opinions-fixture',r=>r.fulfill({contentType:'text/html',body:'<!doctype html><meta charset="UTF-8"><main class="analysis-section" style="margin:0;border:0;border-radius:0;padding:22px"><h2 style="font-size:18px;margin:0 0 20px">댓글에서 모은 관점</h2><div id="root"></div></main>'}));
+ await page.goto('http://127.0.0.1:5177/opinions-fixture');
+ await page.evaluate(async()=>{
+  const {default:R}=await import('/@react-refresh');R.injectIntoGlobalHook(window);window.$RefreshReg$=()=>{};window.$RefreshSig$=()=>type=>type;window.__vite_plugin_react_preamble_installed__=true;
+  const {default:React}=await import('/node_modules/.vite/deps/react.js'),{default:DOM}=await import('/node_modules/.vite/deps/react-dom_client.js');
+  const {default:Perspectives}=await import('/src/reader/Perspectives.tsx');
+  await import('/src/reader/style.css');await import('/src/reader/design.css');await import('/src/reader/reading.css');await import('/src/theme/dark.css');await import('/src/reader/theme.css');
+  const target='학교 방과 후 학습실 운영 확대';
+  const comments=Array.from({length:99},(_,i)=>({id:'comment-'+i,text:`학습실 운영에 관한 댓글 ${i+1}`}));
+  let offset=0;const specs=[['off_topic',12],['support',10],['support',8],['support',7],['support',5],['oppose',9],['skeptical',7],['skeptical',5],['other',8],['other',4]];
+  const perspectives=specs.map(([stance,count],i)=>({target,stance:stance==='off_topic'?stance:undefined,overview:({support:'주말·야간 개방 확대',oppose:'현재 운영 유지',skeptical:'운영 인력 확보 우선',other:'이용 방법과 조건 문의'})[stance],label:stance==='off_topic'?'주제와 무관':`구체적인 의견 ${i}`,entries:Array.from({length:count},()=>{const c=comments[offset++];return{blockId:c.id,quote:c.text,reason:'학습 공간이 필요한 학생들이 더 이용할 수 있기를 바라고 있어요.'}})}));
+  DOM.createRoot(document.querySelector('#root')).render(React.createElement(Perspectives,{analysis:{comments,perspectives,blocks:[],commentAreaDetected:true},opinionStatus:'partial',labels:{},jump:id=>{window.jumped=id}}));
+ });
+ await page.locator('.perspective-row').first().waitFor();
+ assert.match(await page.locator('.perspective-coverage').innerText(),/99개.*75개/);
+ assert.match(await page.locator('.stance-denominator').innerText(),/63개/);
+ assert.match(await page.locator('.opinion-axis').innerText(),/학교 방과 후 학습실 운영 확대/);
+ assert.match(await page.locator('.stance-section h3').first().innerText(),/주말·야간 개방 확대\s*30개/);
+ assert.match(await page.locator('.off-topic summary').innerText(),/12개/);
+ assert.match(await page.locator('.perspective-pending').last().innerText(),/24개/);
+ assert.equal(await page.locator('.perspective-track').count(),0);
+ assert.equal(await page.locator('.stance-gauge button').count(),4);
+ await page.screenshot({path:output+'/overview-light.png'});
+ await page.locator('.stance-legend button').filter({hasText:'운영 인력 확보 우선'}).click();
+ assert.equal(await page.locator('.stance-section').count(),1);
+ assert.match(await page.locator('.stance-section h3').innerText(),/운영 인력 확보 우선/);
+ await page.getByRole('button',{name:'전체 보기',exact:true}).click();
+ assert.equal(await page.locator('.stance-section').count(),4);
+ await page.locator('.perspective-more').click();assert.equal(await page.locator('.perspective-row').count(),9);
+ await page.locator('.perspective-row summary').first().click();await page.getByText('이 댓글의 입장',{exact:true}).first().waitFor({state:'visible'});
+ await page.locator('.source-link').first().click();assert.ok(await page.evaluate(()=>window.jumped));
+ await page.locator('.perspective-row summary').first().click();
+ await page.locator('.off-topic summary').click();assert.equal(await page.locator('.off-topic blockquote').count(),12);
+ await page.locator('.off-topic summary').click();
+ await page.setViewportSize({width:320,height:850});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.screenshot({path:output+'/overview-narrow.png'});
+ await page.evaluate(()=>document.documentElement.classList.add('dark-mode'));
+ await page.screenshot({path:output+'/overview-dark.png'});
+ assert.deepEqual(errors,[]);console.log('PASS 99 comments: 75 assigned, 63 related denominator, 12 off-topic at bottom, 24 pending; stance filter, details, source links, 320px and dark mode');
+}finally{await browser.close()}

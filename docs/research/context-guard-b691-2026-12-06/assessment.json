@@ -1,0 +1,205 @@
+[
+  {
+    "case": "nasa",
+    "split": "first-use-evaluation",
+    "httpJobStatus": "failed",
+    "elapsedSeconds": 6.299,
+    "qualityEvaluable": false,
+    "passResult": false,
+    "failure": "Gemini HTTP 503 · UNAVAILABLE: 제공자가 일시적으로 요청을 처리하지 못했습니다. 잠시 후 다시 분석해 주세요. 총 2회 시도했습니다. (오류 번호 76c34788-2177-41f7-8650-e3a81a216aa9)"
+  },
+  {
+    "case": "govuk",
+    "split": "first-use-evaluation",
+    "httpJobStatus": "completed",
+    "elapsedSeconds": 66.532,
+    "qualityEvaluable": true,
+    "passResult": false,
+    "extractedPassages": 25,
+    "coverageSentinels": {
+      "British and Irish": true,
+      "whichever is sooner": true,
+      "passport control": true,
+      "Certificates of Entitlement": true,
+      "3 working days": true
+    },
+    "coverageNote": "키워드 존재 확인은 전체 의미 보존 증명이 아님",
+    "guard": {
+      "status": "partial",
+      "cards": [],
+      "rejected": 0,
+      "coverage": {
+        "method": "model_review",
+        "reviewedSourceIds": [
+          "section-1",
+          "section-2",
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-6",
+          "section-7",
+          "section-8",
+          "section-9",
+          "section-10",
+          "section-11",
+          "section-12",
+          "section-13",
+          "section-14",
+          "section-15",
+          "section-16",
+          "section-17",
+          "section-18",
+          "section-19",
+          "section-20",
+          "section-21",
+          "section-22",
+          "section-23",
+          "section-24",
+          "section-25"
+        ],
+        "unreviewedSourceIds": [
+          "$title"
+        ]
+      }
+    },
+    "inputTokens": 44225,
+    "outputTokens": 11458,
+    "manualFindings": [
+      "제목 검토 기록 누락을 partial로 식별함",
+      "본문 일반 ETA 요구와 시민 예외 연결을 표시하지 못함",
+      "메타데이터와 공유 링크가 본문에 남는 추출 잡음 있음"
+    ]
+  },
+  {
+    "case": "microsoft",
+    "split": "first-use-evaluation",
+    "httpJobStatus": "completed",
+    "elapsedSeconds": 60.437,
+    "qualityEvaluable": true,
+    "passResult": false,
+    "extractedPassages": 75,
+    "coverageSentinels": {
+      "device-bound": true,
+      "Windows 10": true,
+      "Windows 11": true,
+      "Edge v142": true,
+      "personal profile": true,
+      "organization": true
+    },
+    "coverageNote": "키워드 존재 확인은 전체 의미 보존 증명이 아님",
+    "guard": {
+      "status": "partial",
+      "cards": [
+        {
+          "id": "context-1",
+          "kind": "scope",
+          "heading": "Microsoft Authenticator의 패스키 요구 버전은 일반 OS 요구 사항과 달라요",
+          "anchor": {
+            "sourceId": "section-51",
+            "quote": "iOS 16 and newer. Passkeys in Microsoft Authenticator require iOS 17 and newer."
+          },
+          "related": [
+            {
+              "sourceId": "section-52",
+              "quote": "Android 9 and newer. Passkeys in Microsoft Authenticator require Android 14 and newer."
+            }
+          ],
+          "explanation": "기기 전체의 기본 시스템 요구 사항은 iOS 16과 Android 9 이상이지만, Microsoft Authenticator 앱 안에서 패스키를 이용하려면 각각 iOS 17과 Android 14 이상이 필요해요.",
+          "boundary": "기기 OS 버전이 기본 요구 사항을 만족하더라도 특정 앱 기능에는 더 높은 버전이 필요할 수 있어요."
+        }
+      ],
+      "rejected": 0,
+      "coverage": {
+        "method": "model_review",
+        "reviewedSourceIds": [
+          "section-1",
+          "section-2",
+          "section-3",
+          "section-4",
+          "section-5",
+          "section-6",
+          "section-7",
+          "section-8",
+          "section-9",
+          "section-10",
+          "section-11",
+          "section-12",
+          "section-13",
+          "section-14",
+          "section-15",
+          "section-16",
+          "section-17",
+          "section-18",
+          "section-19",
+          "section-20",
+          "section-21",
+          "section-22",
+          "section-23",
+          "section-24",
+          "section-25",
+          "section-26",
+          "section-27",
+          "section-28",
+          "section-29",
+          "section-30",
+          "section-31",
+          "section-32",
+          "section-33",
+          "section-34",
+          "section-35",
+          "section-36",
+          "section-37",
+          "section-38",
+          "section-39",
+          "section-40",
+          "section-41",
+          "section-42",
+          "section-43",
+          "section-44",
+          "section-45",
+          "section-46",
+          "section-47",
+          "section-48",
+          "section-49",
+          "section-50",
+          "section-51",
+          "section-52",
+          "section-53",
+          "section-54",
+          "section-55",
+          "section-56",
+          "section-57",
+          "section-58",
+          "section-59",
+          "section-60",
+          "section-61",
+          "section-62",
+          "section-63",
+          "section-64",
+          "section-65",
+          "section-66",
+          "section-67",
+          "section-68",
+          "section-69",
+          "section-70",
+          "section-71",
+          "section-72",
+          "section-73",
+          "section-74",
+          "section-75"
+        ],
+        "unreviewedSourceIds": [
+          "$title"
+        ]
+      }
+    },
+    "inputTokens": 54902,
+    "outputTokens": 21638,
+    "manualFindings": [
+      "제목 검토 기록 누락을 partial로 식별함",
+      "모든 기기 사용 표현과 기기귀속·동기화 구분 연결 누락",
+      "Password Manager 범위와 Edge v142·개인 프로필 조건 연결 누락",
+      "iOS와 Android는 각각 자체 조건이 명시된 항목: 카드 내용 자체는 정확하지만 별도 연결 필요성이 부족함"
+    ]
+  }
+]

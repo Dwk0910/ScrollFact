@@ -1,0 +1,52 @@
+{
+  "status" : "completed",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "condition",
+    "heading" : "보조 라이선스와의 호환성 예외 규정",
+    "anchor" : {
+      "sourceId" : "section-54",
+      "quote" : "It is not considered Incompatible with Secondary Licenses. "
+    },
+    "related" : [ {
+      "sourceId" : "section-55",
+      "quote" : "The only exception is if the code used to be straight MPL 1.1 and was upgraded to MPL 2, in which case it would be Incompatible with Secondary Licenses (Sec. 1.5 b)."
+    } ],
+    "explanation" : "일반적으로 코드가 보조 라이선스와 호환되지 않는(Incompatible with Secondary Licenses) 것으로 간주되지 않지만, 과거 MPL 1.1이었던 코드가 MPL 2로 업그레이드된 경우에는 예외적으로 보조 라이선스와 호환되지 않을 수 있습니다.",
+    "boundary" : "이 설명은 기본 코드 상태에 대한 예외 사항이며 다른 라이선스 규칙이나 호환성 여부에는 적용되지 않아요."
+  }, {
+    "id" : "context-2",
+    "kind" : "scope",
+    "heading" : "라이선스 고지사항 부착 위치와 권장 사항",
+    "anchor" : {
+      "sourceId" : "section-49",
+      "quote" : "In cases where putting it in the file is impossible or impractical, that requirement can be fulfilled by putting the notice somewhere that a recipient \"would be likely to look for such a notice,\" such as a LICENSE file in the same directory as the file. "
+    },
+    "related" : [ {
+      "sourceId" : "section-50",
+      "quote" : "While the license permits putting the header somewhere other than the file itself, individual files often end up being distributed on their own, without the rest of the software they were authored with. As a result, putting the license notice in the file is the surest way to ensure that recipients are always notified."
+    } ],
+    "explanation" : "라이선스 고지를 각 파일에 넣는 것이 불가능하거나 비현실적인 경우 다른 곳에 둘 수 있지만, 파일이 단독으로 배포될 수 있으므로 각 파일 내에 고지를 포함하는 것이 수신자에게 알리는 가장 확실한 방법입니다.",
+    "boundary" : "이 설명은 라이선스 고지 위치를 정하는 요건과 안전한 방법 범위에 한정되며 다른 배포 조건에는 영향을 주지 않아요."
+  }, {
+    "id" : "context-3",
+    "kind" : "condition",
+    "heading" : "프로그램 수령 시 준수 의무와 부분 배포 예외",
+    "anchor" : {
+      "sourceId" : "section-15",
+      "quote" : "As long as the people who distributed the program to you have complied with the MPL, typically nothing. "
+    },
+    "related" : [ {
+      "sourceId" : "section-16",
+      "quote" : "If you are only distributing libraries, or are only distributing some parts of the program as you received it, it could be that you need to take extra steps to make sure that users of your program are appropriately informed of their rights, as required by section 3.2(a)."
+    } ],
+    "explanation" : "배포자가 MPL을 준수했다면 수령인은 일반적으로 추가 조치가 필요 없지만, 라이브러리나 프로그램의 일부만 배포하는 경우에는 수령인의 권리를 알리기 위해 추가 조치를 취해야 할 수 있습니다.",
+    "boundary" : "이 조건은 라이브러리나 일부 부품 배포 시 수령인 권리 고지 의무에 한정되며 전체 프로그램 배포에는 다르게 적용될 수 있어요."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-13", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41", "section-42", "section-43", "section-44", "section-45", "section-46", "section-47", "section-48", "section-49", "section-50", "section-51", "section-52", "section-53", "section-54", "section-55", "section-56", "section-57", "section-58", "section-59", "section-60" ],
+    "unreviewedSourceIds" : [ ]
+  }
+}

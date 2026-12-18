@@ -1,0 +1,317 @@
+{
+  "restoredEvidence" : [ ],
+  "status" : "diagnostic_not_document_coverage",
+  "unresolvedPairIds" : [ "p1", "p2", "p3", "p4", "p5", "p6", "p7", "p8", "p9", "p10" ],
+  "decisions" : [ {
+    "aMeaning" : "문서 제목으로 버전을 숨기고 온라인에 유지하는 방법을 안내함",
+    "aReference" : {
+      "endPart" : 90,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 설정하는 방법을 설명함",
+    "bObservations" : [ {
+      "effect" : "문서를 제거하지 않고 버전을 비활성화하거나 숨길 수 있음",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "플라이아웃 메뉴에서 제외하고 온라인에 유지하기 위해 숨김 처리함",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 토글하는 구체적인 경로를 안내함",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "id" : "p1",
+    "reason" : "B는 제목이 가리키는 버전 숨기기 작업의 구체적인 방법을 제공하므로 연관성 없음이 아님",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "문서 제목으로 버전을 숨기고 온라인에 유지하는 방법을 안내함",
+    "aReference" : {
+      "endPart" : 90,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전도 링크나 버전을 통해 접근 가능함을 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새 사용자는 버전 탭에서 숨겨진 버전을 볼 수 있음",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "id" : "p2",
+    "reason" : "B는 숨겨진 버전의 가시성에 대한 추가 정보를 제공함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전이 많아 메뉴가 복잡해지는 문제를 언급함",
+    "aReference" : {
+      "endPart" : 134,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 설정하는 방법을 설명함",
+    "bObservations" : [ {
+      "effect" : "문서를 제거하지 않고 버전을 비활성화하거나 숨길 수 있음",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "플라이아웃 메뉴에서 제외하고 온라인에 유지하기 위해 숨김 처리함",
+      "statementId" : "section-3:s2",
+      "verdict" : "requires_condition"
+    }, {
+      "effect" : "숨김 옵션을 토글하는 구체적인 경로를 안내함",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "id" : "p3",
+    "reason" : "B는 A에서 언급한 복잡한 메뉴 문제를 해결하기 위한 구체적인 조건과 방법을 제시함",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "버전이 많아 메뉴가 복잡해지는 문제를 언급함",
+    "aReference" : {
+      "endPart" : 134,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전도 여전히 접근 가능함을 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새 사용자는 버전 탭에서 숨겨진 버전을 볼 수 있음",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "id" : "p4",
+    "reason" : "B는 단순히 버전 가시성에 대한 부가 설명을 제공함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "복잡한 플라이아웃 메뉴 섹션 제목을 나타냄",
+    "aReference" : {
+      "endPart" : 24,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 설정하는 방법을 설명함",
+    "bObservations" : [ {
+      "effect" : "문서를 제거하지 않고 버전을 비활성화하거나 숨길 수 있음",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "플라이아웃 메뉴에서 제외하고 온라인에 유지하기 위해 숨김 처리함",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 토글하는 구체적인 경로를 안내함",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "id" : "p5",
+    "reason" : "B는 제목이 지칭하는 문제에 대한 해결 방법을 설명함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "복잡한 플라이아웃 메뉴 섹션 제목을 나타냄",
+    "aReference" : {
+      "endPart" : 24,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전도 여전히 접근 가능함을 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새 사용자는 버전 탭에서 숨겨진 버전을 볼 수 있음",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "id" : "p6",
+    "reason" : "B는 제목 내용과 관련된 추가적인 세부 사항을 제공함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전을 숨기고 온라인에 유지하는 방법을 설명함",
+    "aReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 접근성과 가시성에 대해 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음",
+      "statementId" : "section-4:s1",
+      "verdict" : "requires_condition"
+    }, {
+      "effect" : "새 사용자는 버전 탭에서 숨겨진 버전을 볼 수 있음",
+      "statementId" : "section-4:s2",
+      "verdict" : "requires_condition"
+    } ],
+    "bReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "id" : "p7",
+    "reason" : "B는 A에서 설명한 숨기기 기능의 예외 및 결과적 제한 사항(범위)을 제공함",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "숨겨진 버전의 접근성과 가시성에 대해 설명함",
+    "aReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 설정하는 방법을 설명함",
+    "bObservations" : [ {
+      "effect" : "문서를 제거하지 않고 버전을 비활성화하거나 숨길 수 있음",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "플라이아웃 메뉴에서 제외하고 온라인에 유지하기 위해 숨김 처리함",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 토글하는 구체적인 경로를 안내함",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "id" : "p8",
+    "reason" : "B는 A의 상태에 이르게 된 선행 작업이나 방법을 설명함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인을 안내함",
+    "aReference" : {
+      "endPart" : 59,
+      "startPart" : 0
+    },
+    "bEffect" : "버전을 숨기거나 설정하는 방법을 설명함",
+    "bObservations" : [ {
+      "effect" : "문서를 제거하지 않고 버전을 비활성화하거나 숨길 수 있음",
+      "statementId" : "section-3:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "플라이아웃 메뉴에서 제외하고 온라인에 유지하기 위해 숨김 처리함",
+      "statementId" : "section-3:s2",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "숨김 옵션을 토글하는 구체적인 경로를 안내함",
+      "statementId" : "section-3:s3",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 321,
+      "startPart" : 0
+    },
+    "id" : "p9",
+    "reason" : "B는 A가 언급하는 내용의 구체적인 세부 사항 중 일부를 제공함",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "버전 상태에 대한 추가 문서 확인을 안내함",
+    "aReference" : {
+      "endPart" : 59,
+      "startPart" : 0
+    },
+    "bEffect" : "숨겨진 버전의 접근성과 가시성에 대해 설명함",
+    "bObservations" : [ {
+      "effect" : "링크가 있는 사용자는 여전히 문서를 볼 수 있음",
+      "statementId" : "section-4:s1",
+      "verdict" : "no_dependency"
+    }, {
+      "effect" : "새 사용자는 버전 탭에서 숨겨진 버전을 볼 수 있음",
+      "statementId" : "section-4:s2",
+      "verdict" : "no_dependency"
+    } ],
+    "bReference" : {
+      "endPart" : 248,
+      "startPart" : 0
+    },
+    "id" : "p10",
+    "reason" : "B는 A가 언급하는 내용의 구체적인 예시나 보충 정보를 제공함",
+    "verdict" : "no_dependency"
+  } ],
+  "rejectedEvidence" : [ {
+    "id" : "p1",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p1",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p2",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p2",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p3",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p3",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p4",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p4",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p5",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p5",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p6",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p6",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p7",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p7",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p8",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p8",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p9",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p9",
+    "reason" : "reference_b"
+  }, {
+    "id" : "p10",
+    "reason" : "reference_a"
+  }, {
+    "id" : "p10",
+    "reason" : "reference_b"
+  } ]
+}

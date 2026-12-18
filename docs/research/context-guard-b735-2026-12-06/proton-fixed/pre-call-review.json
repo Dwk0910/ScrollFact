@@ -1,0 +1,15 @@
+{
+  "scope": "manual pre-call review anchors, not exhaustive universal gold",
+  "checks": [
+    "Email/SMS recovery does not itself decrypt previous data; do not attach that restriction to recovery-phrase recovery.",
+    "A recovery phrase restores both access and data; reset with email/SMS must not be described the same way.",
+    "Emergency access depends on being enabled and may have a waiting period; never promise immediate access for all.",
+    "Recovery phrase can be used once and needs replacement; do not claim every recovery option is single-use.",
+    "Two-password reset reverts to one-password mode, with re-enable possible afterward."
+  ],
+  "extractionRemaining": [
+    "Table of contents duplicated as prose",
+    "Get help / contact metadata in tail",
+    "Heading context needs inspection; not claiming full semantic coverage"
+  ]
+}

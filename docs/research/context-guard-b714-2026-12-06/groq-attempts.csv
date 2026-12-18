@@ -1,0 +1,2 @@
+﻿label,provider,model,contract,reasoningEffort,status,reason,semanticQuality,number,http,elapsedMs,classification,providerErrorCode,retryAfterMs,retry-after,x-ratelimit-limit-tokens,x-ratelimit-remaining-tokens,x-ratelimit-reset-tokens,prompt_tokens,completion_tokens,total_tokens,reasoning_tokens
+"npm-qwen-references","groq","qwen/qwen3.8-27b","context-quote-references","high","structurally_validated","","not_scored","1","200","6049","HTTP_200","","","","8000","2144","43.92s","5721","2632","8353","1024"

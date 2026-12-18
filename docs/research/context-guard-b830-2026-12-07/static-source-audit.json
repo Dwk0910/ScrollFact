@@ -1,0 +1,245 @@
+{
+  "method" : "Jsoup static snapshot DOM; no browser or live network verification",
+  "selectors" : [ {
+    "sourceId" : "section-1",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-2",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-3",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-4",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-5",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-6",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-7",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-8",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-9",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-10",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-11",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-12",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-13",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-14",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-15",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-16",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-17",
+    "matches" : 1,
+    "rangeSelector" : true,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-18",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-19",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-20",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-21",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-22",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-23",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-24",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-25",
+    "matches" : 1,
+    "rangeSelector" : true,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-26",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-27",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  }, {
+    "sourceId" : "section-28",
+    "matches" : 1,
+    "rangeSelector" : false,
+    "wholeTextEquals" : true,
+    "parentContainsNormalizedText" : true
+  } ],
+  "authoredTextComparisons" : [ {
+    "authorOrder" : 1,
+    "text" : "- 운전석 없는 자율주행 ‘청계A01’, 9월 23일(화) 13시부터 청계광장~광장시장 무료 운행",
+    "matchingSourceIds" : [ "section-1" ]
+  }, {
+    "authorOrder" : 2,
+    "text" : "- 시범 운행 거쳐 내년 하반기 유료화… 승객 8인(시험운전자 1인 제외)까지 탑승 가능",
+    "matchingSourceIds" : [ "section-2" ]
+  }, {
+    "authorOrder" : 3,
+    "text" : "- 시 “지속적인 자율주행기술 고도화로 더 편리하고 쾌적한 교통서비스 제공해 나갈 것”",
+    "matchingSourceIds" : [ "section-3" ]
+  }, {
+    "authorOrder" : 4,
+    "text" : "□ 2025.9.23.(화)부터 운전석 없는 자율주행셔틀 ‘청계A01’ 노선이 서울의 대표 관광명소인 청계천을 달린다. 서울시는 충분한 시범 운행을 거쳐 내년 하반기 중 유료화할 예정으로, ‘청계A01’는 23일(화) 13시부터 교통카드가 있는 누구나 무료로 탑승할 수 있다.",
+    "matchingSourceIds" : [ "section-4" ]
+  }, {
+    "authorOrder" : 5,
+    "text" : "□ 시험운전자가 운전대에 앉아 운행하는 기존의 자율주행버스와 달리 운전석과 운전대가 아예 없는 자율주행셔틀은 서울 시내 첫 운행 사례로, 긴급 상황 대처 등 안전을 위해 상시 탑승하는 시험운전자 1인을 제외하고 한 번에 승객 8명까지 탑승할 수 있다.",
+    "matchingSourceIds" : [ "section-5" ]
+  }, {
+    "authorOrder" : 6,
+    "text" : "○ 차량은 국내 자율주행 대표기업인 ‘오토노머스에이투지(Autonomous A2Z)가 순수 국내기술로 개발·제작한 ROii가 투입되며, 내부에는 ▴자율주행 상태·운행정보 안내용 대형 디스플레이 ▴휠체어 탑승 리프트 등 다양한 편의시설도 갖춰져 있다.",
+    "matchingSourceIds" : [ "section-6" ]
+  }, {
+    "authorOrder" : 7,
+    "text" : "□ ‘청계A01’은 청계광장~청계3가(세운상가)~청계5가(광장시장) 왕복 4.8km 구간을 차량 2대가 순환 운행하며, 양방향 총 11개의 정류소에 정차한다. 평일 10:00~16:50(기점 기준 16:00 막차 출발)으로, 1일 11회·30분 간격(점심시간 제외)으로 운행한다.",
+    "matchingSourceIds" : [ "section-7" ]
+  }, {
+    "authorOrder" : 8,
+    "text" : "○ 정류소 버스정보안내단말기(BIT)에 실시간 운행 정보가 안내되고, 네이버·카카오 등 포털 지도에서도 ‘청계A01’ 노선을 검색해 실시간 운행 상황을 확인할 수 있다.",
+    "matchingSourceIds" : [ "section-8" ]
+  }, {
+    "authorOrder" : 9,
+    "text" : "○ 다만, 노선 내 일반버스 정류소 중 ‘청계5가.방산시장(02227)’과 ‘서린동.SK서린빌딩(01173)’ 정류소에는 정차하지 않으니, 인근 정류소를 이용해야 한다.",
+    "matchingSourceIds" : [ "section-9" ]
+  }, {
+    "authorOrder" : 10,
+    "text" : "□ 운행 요금은 초기에 무료로 운영되지만 이용객은 일반 시내버스와 동일하게 ‘교통카드’를 태그한 후에 탑승할 수 있다. 시는 충분한 과정을 거쳐 내년 하반기 중 유료화할 예정이다.",
+    "matchingSourceIds" : [ "section-10" ]
+  }, {
+    "authorOrder" : 11,
+    "text" : "○ 유료화 되더라도 ‘기후동행카드’로 무제한 이용할 수 있으며 지하철·시내버스와 마찬가지로 수도권 환승할인도 적용된다.",
+    "matchingSourceIds" : [ "section-11" ]
+  }, {
+    "authorOrder" : 12,
+    "text" : "□ 시는 2025년 8월부터 시험 운행 및 전문가 안전 운행 검증 등을 거쳐 안전성을 충분히 검증한 후 정식 운행에 들어가기로 했으며 앞으로도 기술을 지속적으로 고도화해 야간 운행과 함께 운행구간도 연장도 검토, ‘완전 무인 셔틀’로 발전시켜 나간다는 계획이다.",
+    "matchingSourceIds" : [ "section-12" ]
+  }, {
+    "authorOrder" : 13,
+    "text" : "□ 시는 청계천 운전석 없는 자율주행셔틀이 시민에게 미래 대중교통을 미리 만나볼 수 있는 즐거움을 선사함과 동시에, 청계천 대표 관광상품으로 발돋움하여 지역 상권 활성화까지 이끌 것으로 기대하고 있다.",
+    "matchingSourceIds" : [ "section-13" ]
+  }, {
+    "authorOrder" : 14,
+    "text" : "□ 여장권 서울시 교통실장은 “서울 도심 명소인 청계천에서 한층 진보된 국내 자율주행 기술을 만나볼 수 있을 것”이라며 “앞으로도 서울시 곳곳에서 고도화된 자율주행 서비스를 선보이면서, 국내 자율주행 기술의 세계적 경쟁력을 입증할 수 있도록 최선을 다하겠다”고 밝혔다.",
+    "matchingSourceIds" : [ "section-14" ]
+  } ],
+  "authoredParagraphs" : 14,
+  "scopeImages" : [ {
+    "src" : "https://news.seoul.go.kr/welfare/wp-content/mobile-themes/seoul/images/ico/icon-link-pc.png",
+    "alt" : "내 손안에 서울 관련 컨텐츠 보러가기→"
+  }, {
+    "src" : "https://news.seoul.go.kr/welfare/wp-content/mobile-themes/seoul/images/ico/icon-link-mo.png",
+    "alt" : "내 손안에 서울 관련 컨텐츠 보러가기→"
+  }, {
+    "src" : "https://news.seoul.go.kr/wp-content/themes/seoul/images/common/icon_tag.gif",
+    "alt" : "태그"
+  }, {
+    "src" : "https://news.seoul.go.kr/traffic/wp-content/plugins/seoul-ccl/images/img_opentype04.png",
+    "alt" : "제4유형:출처표시+상업적 이용금지+변경금지"
+  } ],
+  "imagePixelsInspected" : false,
+  "browserDomInspected" : false
+}

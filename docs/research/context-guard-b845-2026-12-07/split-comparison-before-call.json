@@ -1,0 +1,12 @@
+{
+  "preparedAtUtc": "2026-12-06T19:04:38.353272+00:00",
+  "baseline": "blender-graph-lite-stream",
+  "onlyIntendedModelInputChange": "selectedCandidateIds: first four in production order",
+  "fullOriginalAndAllCandidatesPreserved": true,
+  "fixedCriteriaUnchanged": true,
+  "classification": "development_regression_task_decomposition",
+  "newSystemInstructions": false,
+  "firstBatchContainsQuietAndRequiredCandidates": true,
+  "notFullDocumentSuccess": true,
+  "runOnlyFirstNaturalBatchBeforeDecidingFurtherCalls": true
+}

@@ -1,0 +1,201 @@
+{
+  "classification": "독립 read-only 코드 및 첫 묶음 실응답 감사",
+  "extraApiCalls": 0,
+  "extraGradleRuns": 0,
+  "sourceEdits": 0,
+  "hashes": {
+    "anchor-batch-1-hydrogen-request.json": "0798b3f13aa968bdd69ad882e46d426f7e3d7ec6976c6eff89c69f077ffcc532",
+    "anchor-batch-1-hydrogen-response.json": "ee41270c9021216dd1f2a6f781d1ec85484b746467e2e8d5f7783e32545a3dc7",
+    "anchor-batch-1-hydrogen-context-report.json": "ac550d18c7f607d5a0f2703e0091f577b7c422455c52ab6ee7b6990e9e2eb126",
+    "expected-before-call.json": "b7027247e65a60828144a639d481c093a9db96ef50be59eb42f1a1720def930d"
+  },
+  "sourceHashes": {
+    "ContextGraphAnchorReviewReplay.java": "aac26e87b7225a91bbd85a0b144c3f8de9b7868bd6e4cff4c5f3196bb6328133",
+    "ContextGraphAnchorReviewReplayTest.java": "c52cdddb6d1831e63020d8891b9054adf8d28aaf114c8c4cab0fda2e35ee8839"
+  },
+  "codeReview": [
+    {
+      "area": "proposal identity",
+      "finding": "해당 anchor의 실제 graph claimSourceId에서 expected 번호 집합을 만든 뒤 comparison과card 번호를 모두검사한다. 다른 anchor의 번호는 채택되지 않는다.",
+      "riskFound": false
+    },
+    {
+      "area": "conflict and uncertainty",
+      "finding": "card가not_applicable 비교를가리키면 conflicting_card로돌리고게시하지않는다. uncertain·누락비교·중복번호는완료영수증이되지않는다.",
+      "riskFound": false
+    },
+    {
+      "area": "saved request binding",
+      "finding": "ContextGraphReviewReplay.saved가현재 원문/metadata/conditionInventory/지침으로 저장 graph요청을재생 비교하고 graph주소를재검증한다. 현재 harness에서도새실제요청의본문/스키마/지침을준비요청과비교한다.",
+      "riskFound": false
+    },
+    {
+      "area": "independent siblings",
+      "finding": "잘못된/중복anchor행은해당anchor만보류하고다른anchor의정상카드는보존한다. 카드의일부승인조건누락은그anchor카드를거부한다.",
+      "riskFound": false
+    },
+    {
+      "area": "partial card within same anchor",
+      "finding": "같은anchor의일부비교가미검토여도이미applicable로판단된조건만담은카드는partial상태로유지될수있다. 미검토조건이해당안내를추가로한정할수있으므로소비자가모든조건검토완료로표시하면안된다. 현재pending목록과세개coverage false플래그는보존한다.",
+      "riskFound": "known_limit_not_new_leak"
+    },
+    {
+      "area": "scope limits",
+      "finding": "graph외관계의존재/의미정확성/전체본문검토를합성하지않는다. graph_scope_reviewed_not_quality_proof 상태도문서전체완료가아니다.",
+      "riskFound": false
+    }
+  ],
+  "actualPayload": {
+    "passagesIncludingTitle": 60,
+    "conditionCandidates": 15,
+    "connectionProposals": 38,
+    "selectedAnchors": [
+      "section-18",
+      "section-27",
+      "section-29"
+    ],
+    "lessonsVerifiedByCaller": "complete"
+  },
+  "result": {
+    "status": "partial",
+    "cards": 3,
+    "failures": [],
+    "graphScope": {
+      "selectedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "allAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29",
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "reviewedAnchorSourceIds": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "unreviewedAnchorSourceIds": [
+        "section-30",
+        "section-32",
+        "section-37",
+        "section-38",
+        "section-39",
+        "section-44",
+        "section-48",
+        "section-50",
+        "section-51"
+      ],
+      "expectedProposals": 38,
+      "acceptedReceipts": 6,
+      "declinedReceipts": 3,
+      "pendingProposalIndexes": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        33,
+        34,
+        35,
+        36
+      ],
+      "fullSourceCoverageVerified": false,
+      "outsideGraphRelationsReviewed": false,
+      "semanticAccuracyVerified": false
+    }
+  },
+  "requiredGroups": [
+    {
+      "id": "all-content-scope",
+      "status": "passed_selected_batch",
+      "anchor": "section-27",
+      "related": [
+        "section-23",
+        "section-34",
+        "section-47"
+      ],
+      "reason": "All content를선택해도테마/플러그인/실제미디어는기본내보내기에포함되지않음을최종카드에서연결한다."
+    },
+    {
+      "id": "large-export-delivery",
+      "status": "passed_selected_batch_with_minor_wording_note",
+      "anchor": "section-29",
+      "related": [
+        "section-31"
+      ],
+      "reason": "큰규모의이메일ZIP전달과대략1000의표현을유지한다. 자동다운로드대신이라는배타성은원문보다약간강하다."
+    },
+    {
+      "id": "image-transfer-access",
+      "status": "not_in_selected_batch"
+    },
+    {
+      "id": "agent-export-setting",
+      "status": "not_in_selected_batch"
+    }
+  ],
+  "selectedRequiredPassed": 2,
+  "selectedRequiredTotal": 2,
+  "entireDocumentCompletion": false,
+  "otherFindings": [
+    {
+      "kind": "correct_negative",
+      "proposalIndex": 37,
+      "finding": "오류발생후분할내보내기를일반사용자의내보내기필수조건으로이식하지않았다."
+    },
+    {
+      "kind": "useful_additional_detail",
+      "anchor": "section-18",
+      "proposalIndex": 20,
+      "finding": "18의기존공개/복귀조건14/26은중복으로거절하고33의사진많을때수시간복사정보를추가했다. 이전과같은단순조건누락경고로평가하지않는다."
+    },
+    {
+      "kind": "minor_wording",
+      "anchor": "section-27",
+      "finding": "제목빠질수있어요는원문의확정적미포함보다약하다. 본문설명은미포함으로명시되어심각한오연결은아니다."
+    },
+    {
+      "kind": "citation_coverage_note",
+      "anchor": "section-27",
+      "finding": "해설의글/페이지/댓글목록은원문23전체에있지만선택된related23조건구절에는긍정포함목록이빠져있다. 원문전체근거는있으나카드에표시되는인용만으로모든세부설명을찾기어렵다."
+    }
+  ],
+  "limits": [
+    "모델과출력계약을동시에변경하여개선원인을분할에단독귀속할수없다.",
+    "첫3anchor만실행했으며29제안과9anchor는미검토다.",
+    "Jetpack/유료백업/리디렉션/agent실행문구는이번선택범위밖이라통과로계산하지않는다.",
+    "새글일반화,설치확장종단,전체문서정확도를입증하지않는다.",
+    "문구의의미정확성은사람수준독립수동검토이며서버자동검증이아니다."
+  ]
+}

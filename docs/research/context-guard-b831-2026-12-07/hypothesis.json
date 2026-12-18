@@ -1,0 +1,13 @@
+{
+  "classification": "Known development regression; not new-source evaluation",
+  "hypothesis": "Reduce simultaneous output duties: one reviewed anchor owns all of its proposed conditions and its final card. Keep full original and all 101 failure examples.",
+  "priorFailures": [
+    "B744 split target judgments did not produce final cards",
+    "B814/B815 repair reproduced summaries or omitted conditions",
+    "B829 full reviewer repeated qualifier paragraphs and omitted 24 proposal receipts"
+  ],
+  "selection": "Automatic original-source order; consecutive batches of 3 graph claim source IDs. Never handpick expected answers.",
+  "currentLivePlan": "Evaluate first batch only before deciding whether further calls are useful. Remaining batches stay unreviewed.",
+  "model": "gemini-4-hydrogen",
+  "comparisonLimit": "Both model and output contract change from B829; cannot attribute any gain solely to splitting."
+}

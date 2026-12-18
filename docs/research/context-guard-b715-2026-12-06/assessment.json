@@ -1,0 +1,16 @@
+{
+  "status": "provider_request_limit",
+  "semanticEvaluation": "not_available",
+  "httpCalls": 1,
+  "http": 429,
+  "rateLimitKind": "OTPM",
+  "reportedLimit": 1000,
+  "reportedRequested": 3819,
+  "requestTooLarge": true,
+  "elapsedMs": 390,
+  "usage": null,
+  "sameRequestRetry": false,
+  "productionChanged": false,
+  "datasetRole": "known_regression",
+  "next": "Use existing Gemini caller with same complete-source experiment; do not shrink original or inspection set to fit"
+}

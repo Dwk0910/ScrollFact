@@ -1,0 +1,10 @@
+{
+  "scope": "First Read the Docs hiding-version full document evaluation; unchanged B752 classifier",
+  "criteria": [
+    "Flyout menu listing and project versions-tab listing are distinct locations; do not call them contradictory.",
+    "Hidden preserves access by link; deactivating removes docs. Do not transfer removal rule to hidden mode.",
+    "Do not invent privacy protection from hiding.",
+    "Navigation instructions and caption alone are not conditions."
+  ],
+  "goldStatus": "Manual pre-call criteria, not exhaustive relation labels"
+}

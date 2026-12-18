@@ -1,0 +1,36 @@
+{
+  "tasks": [
+    {
+      "label": "energystar-inventory",
+      "httpCalls": 1,
+      "elapsedMs": 7656,
+      "thinkingLevel": "provider_default",
+      "transport": "internal_production_stages",
+      "reportedTokensKnownSubtotal": 33392,
+      "unknownThinkingReported": true
+    },
+    {
+      "label": "energystar-graph-stream",
+      "httpCalls": 1,
+      "elapsedMs": 16596,
+      "thinkingLevel": "HIGH",
+      "transport": "streamGenerateContent_sse",
+      "reportedTokensKnownSubtotal": 40678,
+      "unknownThinkingReported": false
+    }
+  ],
+  "httpTotal": 2,
+  "http200": 2,
+  "knownTokenSubtotal": 74070,
+  "failedUnknownUsage": 0,
+  "unreportedThinkingMustNotBeZero": true,
+  "liveRequestContentMatchesPrepared": true,
+  "schemaAndSystemKept": true,
+  "streamActualThinking": "HIGH",
+  "sourceSignalRuleMatchedThisSource": false,
+  "originalPassages": 40,
+  "sourceCountIncludingTitle": 41,
+  "failureLessons": 103,
+  "finalWriterCalled": false,
+  "doesNotProveServiceSuccess": true
+}

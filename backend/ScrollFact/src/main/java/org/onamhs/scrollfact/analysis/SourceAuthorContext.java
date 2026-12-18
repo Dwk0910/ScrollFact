@@ -6,7 +6,7 @@ import static org.onamhs.scrollfact.analysis.AnalysisModels.*;
 
 /** Explicit local bylines/microdata only. Authors identify a source, not speakers inside quotes. */
 final class SourceAuthorContext {
-    private static final String SCOPES=CommentExtractor.ROOTS+",article,[itemtype$=/Article],[itemtype$=/NewsArticle],[itemtype$=/BlogPosting]";
+    private static final String SCOPES=CommentExtractor.ROOTS+",[itemtype$=/Question],article,[itemtype$=/Article],[itemtype$=/NewsArticle],[itemtype$=/BlogPosting]";
     private static final String AUTHORS="[itemprop~=(^|\\s)author(\\s|$)],[rel~=(?i)(^|\\s)author(\\s|$)],[data-comment-author]";
     static Map<String,String> extract(Element document,List<Passage> body,List<Passage> comments) {
         var result=new LinkedHashMap<String,String>();

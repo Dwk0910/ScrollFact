@@ -1,0 +1,23 @@
+{
+  "decisions" : [ {
+    "id" : "r1",
+    "verdict" : "requires_condition",
+    "reason" : "B가 세션 종료 조건을 설명해 A의 “세션이 끝난 후” 의미를 명확히 함."
+  }, {
+    "id" : "r2",
+    "verdict" : "no_dependency",
+    "reason" : "B는 다른 OS용 단축키를 제시할 뿐 A의 내용에 영향을 주지 않음."
+  }, {
+    "id" : "r3",
+    "verdict" : "requires_condition",
+    "reason" : "B는 북마크·파일 등 저장 제한의 예외를 제시해 A를 정확히 이해하도록 함."
+  }, {
+    "id" : "r4",
+    "verdict" : "requires_condition",
+    "reason" : "B는 Mac에서 창을 닫는 방법을 알려 세션 종료(데이터 삭제)의 전제 조건을 제공함."
+  }, {
+    "id" : "r5",
+    "verdict" : "requires_condition",
+    "reason" : "B는 Incognito가 완전한 은폐가 아님을 밝히며 A의 프라이버시 주장에 조건을 추가함."
+  } ]
+}

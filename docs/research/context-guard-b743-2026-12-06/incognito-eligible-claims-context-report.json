@@ -1,0 +1,307 @@
+{
+  "unlinkedCandidateIds" : [ "section-2:condition-1", "section-3:condition-1", "section-5:condition-1", "section-6:condition-1", "section-7:condition-1", "section-8:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-17:condition-2", "section-18:condition-1", "section-19:condition-1", "section-22:condition-1", "section-23:condition-1" ],
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-5:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-6:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-7:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-8:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-15:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-16:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-17:condition-2",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-18:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-19:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-22:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "status" : "unresolved",
+    "reason" : "주장 검토에서 연결을 찾지 못함; 자체 완결이나 누락 없음으로 확정하지 않음",
+    "targets" : [ ]
+  } ],
+  "unreviewedSourceIds" : [ "section-2", "section-3", "section-5", "section-6", "section-7", "section-8", "section-15", "section-16", "section-17", "section-18", "section-19", "section-22", "section-23" ],
+  "rejectedTargets" : [ ],
+  "status" : "partial",
+  "selfContainedCandidateIds" : [ ],
+  "heldLinks" : [ ],
+  "proposedLinks" : [ ],
+  "candidates" : [ {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "When you’re browsing in Incognito, Chrome limits the information that’s saved to your device.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 브라우징 시 저장되는 정보가 제한되는 조건입니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "Your Incognito session ends when you close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션이 종료되는 조건을 설명합니다."
+  }, {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "Chrome doesn’t automatically sign you into your Google Account or other websites:",
+    "kind" : "condition",
+    "reason" : "구글 계정이나 다른 웹사이트에 자동 로그인되지 않는 조건입니다."
+  }, {
+    "id" : "section-6:condition-1",
+    "sourceId" : "section-6",
+    "quote" : "After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited:",
+    "kind" : "condition",
+    "reason" : "시크릿 세션 종료 후 사이트 데이터나 기록을 유지하지 않는 조건입니다."
+  }, {
+    "id" : "section-7:condition-1",
+    "sourceId" : "section-7",
+    "quote" : "Chrome retains bookmarks that you save and files that you download when you exit Incognito:",
+    "kind" : "condition",
+    "reason" : "시크릿 모드 종료 시 북마크와 다운로드 파일은 유지되는 조건입니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "While Incognito can help keep your browsing private on your device, it doesn’t make you invisible.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드가 프라이버시를 유지해주지만 활동이 완전히 보이지 않게 하지는 않는다는 한계와 조건입니다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "Windows, Linux, Chrome OS, or Googlebook: Press Ctrl + Shift + n.",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "Mac: Press ⌘ + Shift + n.",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 단축키를 사용하는 조건입니다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "In Incognito mode, third-party cookies are blocked by default.",
+    "kind" : "condition",
+    "reason" : "시크릿 모드에서 타사 쿠키가 기본적으로 차단되는 조건입니다."
+  }, {
+    "id" : "section-17:condition-2",
+    "sourceId" : "section-17",
+    "quote" : "If a site that relies on third-party cookies doesn’t work as expected, you can try temporarily allowing them for that site.",
+    "kind" : "exception",
+    "reason" : "예외적으로 특정 사이트에서 타사 쿠키를 허용할 수 있는 예외 조항입니다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "To end your Incognito session, you must close all Incognito windows.",
+    "kind" : "condition",
+    "reason" : "시크릿 세션을 종료하기 위해 모든 시크릿 창을 닫아야 하는 필수 조건입니다."
+  }, {
+    "id" : "section-19:condition-1",
+    "sourceId" : "section-19",
+    "quote" : "If you find a number, at the top right, next to the Incognito icon, you have multiple Incognito windows open.",
+    "kind" : "condition",
+    "reason" : "여러 시크릿 창이 열려 있는지를 판별하는 조건입니다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "Windows, Chromebook, or Googlebook: At the top right, select Close .",
+    "kind" : "condition",
+    "reason" : "특정 운영체제에서 창을 닫는 방법과 조건입니다."
+  }, {
+    "id" : "section-23:condition-1",
+    "sourceId" : "section-23",
+    "quote" : "Mac: At the top left, select Close .",
+    "kind" : "condition",
+    "reason" : "Mac 운영체제에서 창을 닫는 방법과 조건입니다."
+  } ],
+  "unreviewedClaimSourceIds" : [ ],
+  "claimInspections" : [ {
+    "links" : [ ],
+    "reason" : "타 조건이 해당 제목의 포괄적 의미를 실질적으로 변경하지 않으므로 연결이 필요 없습니다.",
+    "sourceId" : "$title",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드에 대한 일반적인 설명으로 다른 조건이 본질적인 내용을 바꾸지 않습니다.",
+    "sourceId" : "section-1",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "저장 제한에 대한 일반적 설명으로 다른 조건이 이 진술을 직접적으로 한정하지 않습니다.",
+    "sourceId" : "section-2",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 시작에 대한 설명으로 다른 조건에 의해 내용이 크게 달라지지 않습니다.",
+    "sourceId" : "section-3",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 모드 브라우징 중 발생하는 상황의 목록을 도입하는 문장이므로 추가 조건이 필요 없습니다.",
+    "sourceId" : "section-4",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "자동 로그인 제한에 대한 독립적인 설명입니다.",
+    "sourceId" : "section-5",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 종료 후 데이터 미유지에 대한 설명입니다.",
+    "sourceId" : "section-6",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "종료 시 북마크와 다운로드 파일 유지에 대한 설명입니다.",
+    "sourceId" : "section-7",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "프라이버시의 한계에 대한 설명으로 다른 조건이 의미를 변경하지 않습니다.",
+    "sourceId" : "section-8",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "세션 시작 방법 안내의 도입부입니다.",
+    "sourceId" : "section-9",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 크롬을 여는 안내 단계입니다.",
+    "sourceId" : "section-10",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "메뉴에서 새 시크릿 창을 선택하는 안내 단계입니다.",
+    "sourceId" : "section-11",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "새 창이 열리는 결과에 대한 설명입니다.",
+    "sourceId" : "section-12",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 아이콘 표시 확인에 대한 설명입니다.",
+    "sourceId" : "section-13",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "키보드 단축키 안내의 도입부입니다.",
+    "sourceId" : "section-14",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "특정 운영체제 단축키 사용 안내입니다.",
+    "sourceId" : "section-15",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "Mac 운영체제 단축키 사용 안내입니다.",
+    "sourceId" : "section-16",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "타사 쿠키 차단에 관한 독립된 설명입니다.",
+    "sourceId" : "section-17",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "시크릿 세션 종료 방법에 대한 설명입니다.",
+    "sourceId" : "section-18",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "열린 창 개수 확인에 대한 설명입니다.",
+    "sourceId" : "section-19",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "컴퓨터에서 시크릿 창을 여는 단계입니다.",
+    "sourceId" : "section-20",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "창 닫기 안내의 도입부입니다.",
+    "sourceId" : "section-21",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "특정 운영체제에서 창을 닫는 방법입니다.",
+    "sourceId" : "section-22",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "Mac에서 창을 닫는 방법입니다.",
+    "sourceId" : "section-23",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내입니다.",
+    "sourceId" : "section-24",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "관련 리소스 링크 안내입니다.",
+    "sourceId" : "section-25",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "피드백 수집 안내입니다.",
+    "sourceId" : "section-26",
+    "status" : "no_link"
+  }, {
+    "links" : [ ],
+    "reason" : "추가 도움말 안내입니다.",
+    "sourceId" : "section-27",
+    "status" : "no_link"
+  } ]
+}

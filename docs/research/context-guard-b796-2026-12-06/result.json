@@ -1,0 +1,115 @@
+{
+  "decisions" : [ {
+    "aMeaning" : "조직원 수동 삭제 과정 중 선택한 멤버를 조직에서 제거하는 단계를 설명해요.",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "조직 소유자(Organization owners)만 조직에서 멤버를 제거할 수 있다는 권한 범위를 설명해요.",
+    "bReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "id" : "pair-1",
+    "reason" : "조직 소유자만 멤버를 제거할 수 있다는 권한 및 수행 주체 조건이 수동 제거 단계에 적용돼요.",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "조직에서 멤버를 제거할 때 프라이빗 포크에 대한 접근 권한 상실 및 로컬 복사본 동기화 불가 등의 영향과 책임에 대해 설명해요.",
+    "aReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "bEffect" : "볼륨 라이선스 청구 방식을 사용할 때 유료 라이선스 수가 자동으로 다운그레이드되지 않는다는 요금 관련 안내를 제공해요.",
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "pair-2",
+    "reason" : "멤버 제거에 따른 리포지토리 접근 영향과 볼륨 라이선스 청구 및 라이선스 수 감소 절차는 서로 다른 주제로 직접적인 조건 관계가 없어요.",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "조직 멤버가 제거되면 조직의 프라이빗 리포지토리의 프라이빗 포크에 대한 접근 권한을 잃는다고 설명해요.",
+    "aReference" : {
+      "endPart" : 2,
+      "startPart" : 0
+    },
+    "bEffect" : "프라이빗 리포지토리가 다른 조직으로 포크된 경우, 해당 조직을 통해 포크 네트워크에 대한 접근 권한을 유지할 수 있는 예외 상황을 설명해요.",
+    "bReference" : {
+      "endPart" : 1,
+      "startPart" : 0
+    },
+    "id" : "pair-3",
+    "reason" : "프라이빗 리포지토리가 다른 조직으로 포크된 경우 접근 권한을 유지할 수 있다는 예외 상황이 프라이빗 포크 접근 상실 일반 규칙을 한정해요.",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "제거된 멤버가 보낸 미수락 조직 초대장이 취소되어 접근할 수 없게 된다는 제거의 영향을 설명해요.",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "SCIM 연동으로 관리되지 않는 조직 멤버의 경우 수동으로 조직에서 제거할 수 있다는 제거 방법을 안내해요.",
+    "bReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "id" : "pair-4",
+    "reason" : "제거된 멤버가 보낸 미수락 초대장 취소와 수동 제거 방식 적용 여부는 별개의 사항으로 서로 영향을 주지 않아요.",
+    "verdict" : "no_dependency"
+  }, {
+    "aMeaning" : "멤버 목록 위에서 선택된 멤버 드롭다운 메뉴를 통해 조직에서 제거를 클릭하는 수동 제거 절차의 한 단계를 설명해요.",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "SCIM 연동으로 멤버십이 관리되지 않는 경우에만 사용자가 수동으로 조직에서 제거될 수 있다는 적용 조건을 설명해요.",
+    "bReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "id" : "pair-5",
+    "reason" : "SCIM 연동으로 관리되지 않는 계정에 한해 수동 제거를 수행할 수 있다는 조건이 수동 제거 절차에 적용돼요.",
+    "verdict" : "requires_condition"
+  }, {
+    "aMeaning" : "멤버 목록 위에서 선택된 멤버 드롭다운 메뉴를 통해 조직에서 제거를 클릭하는 수동 제거 절차를 설명해요.",
+    "aReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "bEffect" : "팀에서 조직 멤버 제거와 관련된 추가 읽을거리 링크 제목을 제공해요.",
+    "bReference" : {
+      "endPart" : 0,
+      "startPart" : 0
+    },
+    "id" : "pair-6",
+    "reason" : "수동 제거 절차와 팀 내 조직원 제거에 관한 추가 읽을거리 링크는 단순 참고 관계일 뿐 조건 관계가 없어요.",
+    "verdict" : "no_dependency"
+  } ],
+  "unresolvedPairIds" : [ ],
+  "status" : "diagnostic_not_document_coverage",
+  "restoredEvidence" : [ {
+    "id" : "pair-1",
+    "aQuote" : "Above the list of members, select the X members selected... dropdown menu, and click Remove from organization.",
+    "bQuote" : "Organization owners can remove members from an organization."
+  }, {
+    "id" : "pair-2",
+    "aQuote" : "Removed members will lose access to private forks of your organization's private repositories, but they may still have local copies. However, they cannot sync local copies with your organization's repositories. Ultimately, you are responsible for ensuring that people who have lost access to a repository delete any confidential information or intellectual property.",
+    "bQuote" : "If you use volume license billing, the paid license count does not automatically downgrade. To pay for fewer licenses after removing users from your organization, follow the steps in Downgrading your account's plan."
+  }, {
+    "id" : "pair-3",
+    "aQuote" : "Removed members will lose access to private forks of your organization's private repositories, but they may still have local copies. However, they cannot sync local copies with your organization's repositories. Ultimately, you are responsible for ensuring that people who have lost access to a repository delete any confidential information or intellectual property.",
+    "bQuote" : "When private repositories are forked to other organizations, those organizations are able to control access to the fork network. This means users may retain access to the forks even after losing access to the original organization because they will still have explicit access via a fork."
+  }, {
+    "id" : "pair-4",
+    "aQuote" : "Any organization invitations sent by a removed member, that have not been accepted, are canceled and will not be accessible.",
+    "bQuote" : "If the user's organization membership is not managed with by a SCIM integration, you can remove the user from an organization manually."
+  }, {
+    "id" : "pair-5",
+    "aQuote" : "Above the list of members, select the X members selected... dropdown menu, and click Remove from organization.",
+    "bQuote" : "If the user's organization membership is not managed with by a SCIM integration, you can remove the user from an organization manually."
+  }, {
+    "id" : "pair-6",
+    "aQuote" : "Above the list of members, select the X members selected... dropdown menu, and click Remove from organization.",
+    "bQuote" : "Removing organization members from a team"
+  } ],
+  "rejectedEvidence" : [ ]
+}

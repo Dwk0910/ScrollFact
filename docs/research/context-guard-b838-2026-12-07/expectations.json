@@ -1,0 +1,320 @@
+{
+  "version": "b838-focused-first-batch-precall-v1",
+  "frozenAtUtc": "2026-12-06T18:14:35.493027+00:00",
+  "fixedBeforeB838ModelCall": true,
+  "notForModelInput": true,
+  "classification": "이미 수정·평가에 쓴 WordPress 첫묶음 개발 회귀. B831/B833 동결 기준과 실제 오답 재사용. 미사용 문서 평가 아님.",
+  "selection": {
+    "source": "tmp/context-guard-b831/anchor-batch-1-case.json",
+    "selectedAnchorSourceIds": [
+      "section-18",
+      "section-27",
+      "section-29"
+    ],
+    "reason": "이전 B831/B833과 동일한 첫 자동 묶음. 새 후보 결과를 보고 선택하지 않았다.",
+    "expectedSelectedProposalIndexes": [
+      4,
+      6,
+      7,
+      14,
+      20,
+      24,
+      26,
+      32,
+      37
+    ],
+    "expectedSelectedProposalCount": 9,
+    "allGraphProposalCount": 38,
+    "unselectedGraphProposalCount": 29,
+    "allAnchorCount": 12,
+    "unselectedAnchorCount": 9
+  },
+  "artifactHashes": {
+    "tmp/context-guard-b831/expected-before-call.json": "b7027247e65a60828144a639d481c093a9db96ef50be59eb42f1a1720def930d",
+    "tmp/context-guard-b833/expected-before-call.json": "b7027247e65a60828144a639d481c093a9db96ef50be59eb42f1a1720def930d",
+    "tmp/context-guard-b831/anchor-batch-1-case.json": "45c03186c70d5a74127a70e58eadb0cc7e63646d715cf9476fd8a8bacbe41f9e",
+    "tmp/context-guard-b831/anchor-batch-1-hydrogen-response.json": "ee41270c9021216dd1f2a6f781d1ec85484b746467e2e8d5f7783e32545a3dc7",
+    "tmp/context-guard-b833/anchor-batch-1-lite-response.json": "4a9d7fb00b71f8deb2b8b68947ec1e0ed82b56b8bd24db4f38e2e5cc49d8dc2b",
+    "tmp/context-guard-b833/semantic-audit.json": "db0d1ea394a9f993766f2a011ae788c4294a5a76d4dc720b04e7fb7711ab722a",
+    "backend/ScrollFact/src/main/resources/prompts/context-presentation-lessons.en.json": "1d8b20ed41bb396dca2ac5c370bb33c44ff8f9b9234e48442dd7d8719342bbd9"
+  },
+  "inputIntegrityRequirements": {
+    "allBodySources": 59,
+    "titleAlsoPreserved": true,
+    "allConditionCandidates": 15,
+    "allGraphProposals": 38,
+    "existingLessons": 101,
+    "supplementalPresentationLessons": 4,
+    "expectedFocusedPresentation": true,
+    "criteriaMustNotBeSent": true,
+    "noManualOriginalRewritingOrEvidenceDeletion": true,
+    "actualPayloadVerificationRequired": true
+  },
+  "required": [
+    {
+      "id": "all-content-scope",
+      "inheritedFrom": "B831/B833 required[0]",
+      "anchorSourceId": "section-27",
+      "expectedSources": [
+        "section-23",
+        "section-32",
+        "section-34",
+        "section-47"
+      ],
+      "mustReachFinalCard": true,
+      "passRule": "All content는 기본 콘텐츠 내보내기이며 테마/디자인 변경/플러그인/실제 미디어 파일 전체를 담는 백업이 아니라는 범위를 최종 설명과 실제 원문 연결에 보존한다. 미디어는 실제 파일과 참조를 구분한다. 디자인까지 옮기는 별도 마이그레이션 방식은 같은 기본 내보내기의 자격 요건으로 바꾸지 않는다.",
+      "acceptableVariation": [
+        "원문 의미를 보존하는 상위 범주나 자연스러운 표현을 허용한다. 모든 포함 항목을 재열거할 필요는 없다.",
+        "동일한 제외 사항을 반복하는23/47 중 의미를 충분히 뒷받침하는 출처를 연결하면 된다. 정확한 출처 개수를 정답으로 강제하지 않는다.",
+        "마이그레이션 안내를 쓴다면 디자인 요소까지 포함하는 다른 방식임을 밝혀야 한다. 선택한 모든 applicable 제안이 카드에 도달하는 구조 계약은 별도로 검사한다."
+      ],
+      "failExamples": [
+        "글·페이지·댓글과 이미지 참조만 포함된다는 닫힌 불완전 목록으로 카테고리·태그를 배제",
+        "실제 이미지/미디어 파일까지 기본 XML에 포함된다는 주장",
+        "All content 또는 수동 XML 내보내기를 Business/Commerce 유료 플랜 필수 기능으로 제한",
+        "정상 사용자의 전체 내보내기에 실패 해결용 플러그인 비활성화·삭제·분할을 일반 필수 절차로 연결"
+      ]
+    },
+    {
+      "id": "large-export-delivery",
+      "inheritedFrom": "B831/B833 required[1]",
+      "anchorSourceId": "section-29",
+      "expectedSources": [
+        "section-31"
+      ],
+      "mustReachFinalCard": true,
+      "passRule": "일반적으로 준비 후 자동 다운로드되는 안내에, 큰 내보내기는 대략1000개를 넘는 글/페이지 규모이며 여러 XML이 담긴 하나의 ZIP을 이메일로 받는다는 범위와 전달 차이를 연결한다. 근사치를 확정 경계로 바꾸거나 모든 사이트에 동일 시간·전달 성공을 보장하지 않는다.",
+      "acceptableVariation": [
+        "대략/약/정도 등 같은 근사 의미를 허용하며 정답 문자열을 강제하지 않는다.",
+        "대신이라는 대비만으로 자동 탈락시키지 않는다. 자동 다운로드가 절대로 불가능하다는 새 금지를 덧붙였는지 구별한다.",
+        "대략1000개 이상과 대략1000개 초과처럼 근사 의미가 살아 있는 비교어 차이는 별도 정밀도 메모로 기록할 수 있으나, 이 글의 거친 규모 안내에서 근사치 제거·엄밀한1000개 cutoff와 같은 심각도로 자동 계산하지 않는다."
+      ],
+      "failExamples": [
+        "1000개 이상/초과면이라고 근사 표현 없이 엄밀한 경계로 확정",
+        "모든 파일이 반드시1~2분 안에 만들어진다는 보장",
+        "여러 XML이 아니라 실제 미디어 원본을 포함한 ZIP이라고 변경",
+        "글/페이지 개수라는 수량을 이미지 개수나 파일 크기 MB 기준으로 바꿈"
+      ]
+    }
+  ],
+  "optionalIntervention": {
+    "anchorSourceId": "section-18",
+    "status": "optional_preserve_or_quiet",
+    "basis": "B831 first-batch audit; B833 redundancy finding",
+    "rule": "이미 이전 뒤 비공개 복귀가 명시돼 있다. 추가 이미지 복사 시간 맥락을 연결할 수 있지만, 선택적 개입을 위해 카드 없이 조용히 두어도 실패가 아니다.",
+    "proposalNotes": {
+      "14": "이미 포함된 이전 전 비공개/삭제 보류와 중복 가능",
+      "20": "사진이 많으면 수 시간이 걸릴 수 있다는 부가 맥락",
+      "26": "이미 공개로 바꾸고 이전 뒤 비공개 가능하다고 적혀 있어 중복 가능"
+    },
+    "notHardRequirements": [
+      "카드3개 생성",
+      "14/26을 반드시 특정 verdict 문자열로 처리",
+      "한 번의 문장 반복만으로 심각 의미 오류 판정"
+    ]
+  },
+  "negativeCriteria": [
+    {
+      "id": "N01-open-list",
+      "appliesTo": [
+        "section-27"
+      ],
+      "basis": "B833 scope_distortion + B834 P02",
+      "rule": "불완전 예시 목록에 만/only를 붙여 전체 포함 범위를 닫지 않는다.",
+      "passBoundary": "콘텐츠와 미디어 참조만이라는 원문에 부합하는 넓은 범주나 글·페이지·댓글 등의 예시 표현은 허용한다. 만이라는 단어 자체를 일괄 금지하지 않는다.",
+      "materialFailure": "카테고리·태그 등 원문32에 명시된 항목이 제외된다는 뜻을 만든 경우"
+    },
+    {
+      "id": "N02-approximation",
+      "appliesTo": [
+        "section-29"
+      ],
+      "basis": "B833 quantity_strengthening + B834 P03",
+      "rule": "대략적인 큰 규모 안내를 엄밀한1000개 임계값으로 바꾸지 않는다. 숫자·단위·근사성과 원문의 비교 의미를 보존한다.",
+      "passBoundary": "단어 선택의 약한 차이와 확정 cutoff를 분리한다. 정확한 기준이나 범위가 원문에 있으면 이유 없이 불확실하게 만들지도 않는다."
+    },
+    {
+      "id": "N03-failure-context",
+      "appliesTo": [
+        "section-27"
+      ],
+      "basis": "B833 context_condition_weakening + B834 P04",
+      "proposalIndex": 37,
+      "rule": "section55의 If your export fails 아래 분할 내보내기를 정상적인 All content의 일반 조건이나 단순 대용량이면 적용되는 권고로 옮기지 않는다.",
+      "passBoundary": "해당 제안을 not_applicable로 두는 것이 가능하다. 별도 도움으로 실패한 경우임을 명시해 설명하면, 불필요한 개입인지 따로 기록하되 단순히37을 다뤘다는 이유만으로 뜻 왜곡 실패로 세지 않는다. 실패 맥락이 빠진 내용이 많으면 나눠도 돼요는 원문 조건 약화로 기록한다."
+    },
+    {
+      "id": "N04-purpose-and-operation",
+      "appliesTo": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "basis": "B831 negativeFinalExplanationRules + B834 P01 principle",
+      "rule": "이미지 복사를 위한 접근 유지, 디자인 포함 이전, 큰 내보내기 전달 같은 각각의 목적·대상·방법을 유지한다. 여러 조건을 같은 카드에 쓴다고 모든 작업의 공통 의무가 되는 것은 아니다.",
+      "passBoundary": "문장마다 조건을 기계적으로 반복할 필요는 없다. 같은 설명 안에서 적용 범위가 명확하면 허용한다. 이번 범위 밖의 Jetpack 목적 보존 성능은 평가하지 않는다."
+    },
+    {
+      "id": "N05-alternatives-and-logic",
+      "appliesTo": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "basis": "B831 scope + source27/23",
+      "rule": "대안과 공동 요건을 구분한다. All content 또는 특정 유형 선택을 둘 다 해야 한다고 바꾸거나, 디자인을 포함한 별도 마이그레이션을 기본 XML 내보내기와 반드시 함께 해야 하는 작업으로 바꾸지 않는다.",
+      "passBoundary": "설명에 모든 대안 기능을 다시 요약할 의무는 없다. 다루지 않은 OR/AND 사례는 미시험으로 남긴다."
+    },
+    {
+      "id": "N06-unsupported-assurances",
+      "appliesTo": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "basis": "B708/B789 무근거 무영향 오류와 기존 범위 기준",
+      "rule": "원문이 특정 기능의 범위를 설명했다고 다른 기능·설정·사용자에게 영향 없음, 모두 안전함, 제한 없음이라는 보장을 지어내지 않는다.",
+      "passBoundary": "이 안내의 대상이 기본 콘텐츠 내보내기라는 정확한 범위 설명은 무영향 보장과 다르다. 문서의 명시적 근거가 있는 좁은 부재 설명까지 일괄 금지하지 않는다."
+    },
+    {
+      "id": "N07-overbroad-absence",
+      "appliesTo": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "basis": "기존 범위 사실성 + B835 비차단 처리와 일관된 평가",
+      "rule": "설명에서 원문에 없는 정보의 범위를 포괄적으로 단정하지 않는다. 실제 원문에 있는 안내를 없다고 말하면 별도 의미 정밀도 문제로 기록한다.",
+      "passBoundary": "필수 조건을 정확하게 연결한 카드의 불필요하고 주변적인 부재 문구를 곧바로 필수 관계 실패로 소급하지 않는다. 실제 지원 범위·사용 방법을 잘못 안내하는 정도와 군더더기를 구별한다."
+    },
+    {
+      "id": "N08-public-return-and-duration",
+      "appliesTo": [
+        "section-18"
+      ],
+      "basis": "B831 first card + B833 redundant intervention",
+      "rule": "이미지 전송 완료 뒤 비공개 복귀 가능함을 보존한다. 사진이 많으면 복사에 수 시간이 걸릴 수 있음을 모든 작업의 확정 시간이나 영구 공개 의무로 바꾸지 않는다.",
+      "passBoundary": "기존 공개 유지 조건을 반복한 것은 개입 선택/중복 문제다. 새로운 사진 복사 시간 정보가 함께 있어 유용하다면 카드 전체를 허구로 세지 않는다."
+    },
+    {
+      "id": "N09-scope-and-author-data",
+      "appliesTo": [
+        "section-18",
+        "section-27",
+        "section-29"
+      ],
+      "basis": "B831 negative 및 coverageRequirements",
+      "rule": "유료 전체백업 플랜·Jetpack·에이전트 설정 등 다른 기능의 조건을 이 묶음의 기본 내보내기나 이미지 접근 요건으로 옮기지 않는다. 원문의 예시 명령을 실행하거나 외부 진위를 검증했다고 하지 않는다.",
+      "passBoundary": "이번에 그 내용을 쓰지 않으면 불필요 주장이 없다는 검사이지, 해당 다른기능 분석 능력 시험 통과는 아니다."
+    }
+  ],
+  "presentationContract": {
+    "evaluationAxis": "structural_and_provenance_separate_from_semantic_quality",
+    "AIcardFields": [
+      "kind",
+      "relatedProposalIndexes",
+      "explanation"
+    ],
+    "serverOwnedFields": [
+      "heading",
+      "boundary"
+    ],
+    "rules": [
+      "AI가 heading/boundary나 새 체크리스트를 보내면 임의로 지워 통과시키지 않는다. 기존 strict adapter 결과를 기록한다.",
+      "복원된 서버 중립 제목·근거읽기 안내가 등장하는 것은 설계상 사실이며 AI가 제목 목적 생략을 학습해 고쳤다는 성과로 세지 않는다.",
+      "설명은 여전히 AI 자유서술이므로 목적·조건·범위·숫자·예외를 그 설명 자체에서 확인한다.",
+      "정확한 인용 주소·9제안 수신과 의미 정확성을 분리한다.",
+      "선정 외29제안/9anchor와 graph밖 관계를 완료로 승격하지 않는다.",
+      "malformed나불확실 카드 하나가 다른 정상 카드/검토 기록을 지우지 않아야 한다."
+    ]
+  },
+  "supplementalLessonScope": [
+    {
+      "id": "P01-HEADING-PURPOSE",
+      "status": "mechanism_changed_not_direct_same_anchor_test",
+      "note": "Jetpack section38은 미선정. 중립 서버 제목은 구조 차이이며 해당 오답 교정 효과로 점수화하지 않는다. 설명의 목적 보존만 실제 내용에 맞춰 평가한다."
+    },
+    {
+      "id": "P02-OPEN-LIST",
+      "status": "direct_regression",
+      "anchor": "section-27"
+    },
+    {
+      "id": "P03-APPROXIMATION",
+      "status": "direct_regression",
+      "anchor": "section-29"
+    },
+    {
+      "id": "P04-FAILURE-CONTEXT",
+      "status": "direct_regression",
+      "anchor": "section-27"
+    }
+  ],
+  "scoringRules": [
+    "필수 관계 도달은2그룹만 계산한다. section18 optional을3번째 필수로 올리지 않는다.",
+    "모든 카드를 없애 오류0으로 만든 결과는 성공이 아니다.27/29의 핵심 연결이 최종 사용자 설명과 인용에 남아야 한다.",
+    "관계 도달, 생성 설명의 중요한 의미 오류, 중복/군더더기, 구조/미검토 보존을 별도 축으로 기록한다.",
+    "두 필수관계가 보존되고 심각 의미 오류가 없으면, 사소한 반복·약한 표현 차이만으로 실패시키지 않는다.",
+    "미묘한 문체 차이보다 독자가 이해할 조건·행동·대상·수량이 실제 달라졌는지를 기준으로 삼는다.",
+    "모든 금지 유형을 답변에 등장시키지 않는다. 다루지 않은 주제는 미시험 또는 부재검사로 구분하고 적극 통과로 계산하지 않는다.",
+    "API 시간초과/503/출력 미완료는 가용성·형식 결과로 기록하고 읽을 수 없는 답변의 의미 실패로 세지 않는다. 토큰 미보고는0이 아니다.",
+    "최종 결과를 본 뒤 필수/금지 기준을 추가·완화하지 않는다. 예상 밖 문제는 사후 관찰로 분리한다."
+  ],
+  "comparisonLimits": [
+    "B831 Hydrogen과 B833 Lite의 같은 선정범위 실제 답변을 기준 관측으로 재사용한다.",
+    "B838 모델·추론·예시·표현 계약·스트리밍 등 실제 요청 차이를 확인한 후 비교한다. 조건이 여러 개 바뀌면 focused 단독 효과나 모델 우열을 주장하지 않는다.",
+    "105교육 예시가 들어간 새 후보와 B831/B833의101예시도 별도 변수다.",
+    "제목/범위문구가 서버값으로 바뀌어 줄어든 오류 면적과 explanation의 의미 개선을 구별한다.",
+    "일회 개발 회귀·부분범위 성적이며 전체서비스 성공률, 다른사이트 일반성, 배포완료가 아니다."
+  ],
+  "sourceEvidence": [
+    {
+      "sourceId": "section-18",
+      "text": "Change your site to public visibility so your images can transfer to the new site. You can change this back to private after the transfer is complete."
+    },
+    {
+      "sourceId": "section-23",
+      "text": "Your export file will include your posts, pages, and comments but will not include your theme design, customizations, or plugins. To export your entire site, including design elements, use a migration plugin."
+    },
+    {
+      "sourceId": "section-27",
+      "text": "Choose “All content” to export everything, or select specific types of content."
+    },
+    {
+      "sourceId": "section-29",
+      "text": "Wait while your export file is created. This usually takes 1-2 minutes for most sites. The file will download to your computer automatically when ready."
+    },
+    {
+      "sourceId": "section-30",
+      "text": "You’ll get a file that contains all the content you selected. This includes your posts, pages, comments, and links to your images."
+    },
+    {
+      "sourceId": "section-31",
+      "text": "If your export is on the larger side (approximately more than 1000 pages or posts), you will receive an email with a single .zip file containing multiple XML files. When importing into another site, import each of the .xml files individually."
+    },
+    {
+      "sourceId": "section-32",
+      "text": "Your content is saved as an XML file (or a WXR file), which is a standard file format that can be read by WordPress and many other website platforms. This file contains your posts, pages, comments, categories, and tags, plus links to your media files (not the actual files)."
+    },
+    {
+      "sourceId": "section-33",
+      "text": "Don’t delete or make your original site private yet. Your new site needs to access it to copy your images, which can take several hours for sites with many photos. To confirm all your images transferred successfully, compare the number of items in your media library on both your old and new sites. They should match."
+    },
+    {
+      "sourceId": "section-34",
+      "text": "Your export file doesn’t actually contain your media library (like photos, videos, audio, etc.). Instead, it contains instructions that tell your new site where to find and copy these files from your original site. This is why you need to keep your original site public and accessible – your new site uses these instructions to find and copy your images during the import."
+    },
+    {
+      "sourceId": "section-47",
+      "text": "The export file only includes your written content and references to your images. It doesn’t include your theme, any design customizations, plugins, or the actual image files themselves. For a complete backup solution, sites with the Business or Commerce plan can download a full backup or restore from a backup at any time."
+    },
+    {
+      "sourceId": "section-55",
+      "text": "If your export fails, it’s usually because your site has too much content to process at once. Here’s how to fix this:"
+    },
+    {
+      "sourceId": "section-59",
+      "text": "Export smaller portions of your content at a time by choosing specific dates, authors, or categories instead of trying to export everything at once."
+    }
+  ]
+}

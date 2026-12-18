@@ -1,0 +1,33 @@
+{
+  "qualityPassed": false,
+  "scope": "Two fixed regression batches, not unseen evaluation",
+  "chrome": {
+    "pairs": 40,
+    "validPositive": [
+      "p84"
+    ],
+    "wrongPositive": [
+      {
+        "id": "p83",
+        "reason": "Cookie acceptance policy does not qualify cookie retention lifetime; shared cookie topic is insufficient."
+      }
+    ],
+    "previousWrongLinksRemoved": [
+      "p81",
+      "p82",
+      "p92",
+      "p104",
+      "p116",
+      "p117"
+    ]
+  },
+  "syncthing": {
+    "pairs": 19,
+    "missed": [
+      "p82",
+      "p83"
+    ],
+    "positiveLinks": 0
+  },
+  "nextAction": "Require exact source-grounded state/effect observations before relation verdict; validate quotes and do not confuse receipt completion with semantic coverage."
+}

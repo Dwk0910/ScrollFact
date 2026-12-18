@@ -1,0 +1,945 @@
+{
+  "schemaVersion": "1.0",
+  "auditedAtUtc": "2026-12-06T19:31:36.081621+00:00",
+  "auditType": "saved_final_request_generation_config_vs_unmodified_ledger",
+  "fieldPath": "generationConfig.thinkingConfig.thinkingLevel",
+  "auditActions": {
+    "providerApiCalls": 0,
+    "gradleRuns": 0,
+    "applicationCodeChanges": 0,
+    "rawLedgerEdits": 0
+  },
+  "evidenceLimits": [
+    "실행기가 보관한 최종 request 필드값을 확인했다. 네트워크 패킷이나 제공자 내부의 적용 상태를 별도로 관측한 것은 아니다.",
+    "thinkingConfig 미지정은 wire_unspecified로 기록한다. 제공자 내부의 기본값이나 추론 유무를 추정하지 않는다.",
+    "원시 ledger와 metrics는 보존하며 정정은 별도 감사 문서에 기록한다.",
+    "원시 thoughts·signatures·비밀키·프롬프트 본문을 출력하거나 첨부하지 않는다."
+  ],
+  "scope": "B834–B844의 현재 저장 request와 같은 실행 폴더 ledger. B833 이전, 저장되지 않은 요청, 다른 실행 경로는 범위 밖.",
+  "summary": {
+    "savedRequestArtifactCount": 30,
+    "executedTaskCount": 11,
+    "recordedHttpCalls": 13,
+    "mismatchedTaskCount": 0,
+    "explicitMediumTasks": 8,
+    "wireUnspecifiedTasks": 3,
+    "unassociatedSavedArtifacts": 15
+  },
+  "conclusion": "B834–B844에서 추가 HIGH/provider_default 불일치는 발견되지 않았다. 명시적 MEDIUM 8작업과 production inventory 미지정 3작업은 원장과 일치한다.",
+  "batches": [
+    {
+      "batch": "B834",
+      "savedRequestArtifactCount": 7,
+      "executedTaskCount": 3,
+      "recordedHttpCalls": 3,
+      "effectiveThinkingTaskCounts": {
+        "MEDIUM": 3
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b834/ledger.json",
+        "sha256": "b249fba2615a47da3e48b71e77f3ee3915f26effe680a58255b9c5a2a46ff49e"
+      },
+      "executions": [
+        {
+          "label": "anchor-batch-3-fidelity",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-request.json",
+            "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "anchor-batch-3-fidelity",
+              "anchor-batch-3-fidelity-lite",
+              "anchor-batch-3-fidelity-stream"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "ledgerRequestSha256Matches": true
+        },
+        {
+          "label": "anchor-batch-3-fidelity-lite",
+          "model": "gemini-3.5-flash-lite",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 1,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-lite-request.json",
+            "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "anchor-batch-3-fidelity",
+              "anchor-batch-3-fidelity-lite",
+              "anchor-batch-3-fidelity-stream"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "ledgerRequestSha256Matches": true
+        },
+        {
+          "label": "anchor-batch-3-fidelity-stream",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 2,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-stream-request.json",
+            "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "anchor-batch-3-fidelity",
+              "anchor-batch-3-fidelity-lite",
+              "anchor-batch-3-fidelity-stream"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "ledgerRequestSha256Matches": true
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-1-request.json",
+          "sha256": "cd7f6a5e8a76011baf5c839d4b176e61d4ce3914de1d9a766573115fa49e76e0",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-2-request.json",
+          "sha256": "0fb2205bcaaea2f05fbc7f82df63e86a2ddcd26257d40fb8b3503ec99c474afd",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-lite-request.json",
+          "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "anchor-batch-3-fidelity",
+            "anchor-batch-3-fidelity-lite",
+            "anchor-batch-3-fidelity-stream"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-request.json",
+          "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "anchor-batch-3-fidelity",
+            "anchor-batch-3-fidelity-lite",
+            "anchor-batch-3-fidelity-stream"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-3-fidelity-stream-request.json",
+          "sha256": "65c5bbde64e17b83e022a280ce24db635d0d280a4a905020e0e329d636022aa6",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "anchor-batch-3-fidelity",
+            "anchor-batch-3-fidelity-lite",
+            "anchor-batch-3-fidelity-stream"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-3-request.json",
+          "sha256": "e805c4708461582a5ac7a76de7b058f95916cf134c5a5fc13e8913f15d7a7341",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b834/anchor-batch-4-request.json",
+          "sha256": "6675cb9a3d0ac896cdf0a22c141a67b0e00030c47db10c14929307d2b9eb5b80",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        }
+      ]
+    },
+    {
+      "batch": "B835",
+      "savedRequestArtifactCount": 6,
+      "executedTaskCount": 3,
+      "recordedHttpCalls": 4,
+      "effectiveThinkingTaskCounts": {
+        "wire_unspecified": 1,
+        "MEDIUM": 2
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b835/ledger.json",
+        "sha256": "c3a1535645b9fd96492dc9760086c87f3afe9f8a949b08ac61c9b2fa8aed5a69"
+      },
+      "executions": [
+        {
+          "label": "krita-inventory",
+          "model": "gemini-3.5-flash-lite",
+          "contract": "production-context-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "provider_default",
+          "effectiveRequestThinkingLevel": "wire_unspecified",
+          "comparison": "matches_wire_unspecified",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b835/krita-inventory-context-inventory-request.json",
+            "sha256": "03f2bab3e884de429d0d5a15429cfdd8c0cb55ad094f7b485fefd9f6807c546e",
+            "thinkingConfigPresent": false,
+            "thinkingLevel": null,
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "krita-inventory"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "production_capture_label_and_stage",
+          "ledgerRequestSha256": null,
+          "ledgerRequestSha256Matches": null,
+          "productionCaptureEvidence": [
+            {
+              "path": "tmp/context-guard-b835/krita-inventory-context-inventory-request-1.json",
+              "sha256": "03f2bab3e884de429d0d5a15429cfdd8c0cb55ad094f7b485fefd9f6807c546e"
+            },
+            {
+              "path": "tmp/context-guard-b835/krita-inventory-context-inventory-finish-1.json",
+              "sha256": "b4a63b7d82d37c99cb03b27426829545760da862883d80843f5d069b937e527a"
+            }
+          ],
+          "associationLimitation": "원장에 requestSha256은 없다. 실행 label·stage의 저장 request/finish와 동일 내용의 번호 붙은 request로 대응했다."
+        },
+        {
+          "label": "krita-graph-stream",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-connection-graph",
+          "httpCalls": 2,
+          "ledgerRowIndex": 1,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b835/krita-graph-stream-request.json",
+            "sha256": "63423a36d33870b4f9f1b064b7d43092b73024b39690c9643860f3e8e4e1ab1a",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "krita-graph-stream"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "63423a36d33870b4f9f1b064b7d43092b73024b39690c9643860f3e8e4e1ab1a",
+          "ledgerRequestSha256Matches": true
+        },
+        {
+          "label": "krita-anchor-stream",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 2,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b835/krita-anchor-stream-request.json",
+            "sha256": "3a44c0a9323ea216d8976c73a0c7e37ea5eff5343e2dc8c3efcbcebbac0a2a3e",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "krita-anchor-stream"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "3a44c0a9323ea216d8976c73a0c7e37ea5eff5343e2dc8c3efcbcebbac0a2a3e",
+          "ledgerRequestSha256Matches": true
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b835/anchor-batch-1-request.json",
+          "sha256": "2ff4e6ef21623ec16bdc697558a863defb62c2b1c750e0a15d9ed4f489fe2ed1",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b835/graph-request.json",
+          "sha256": "0bbcd3051bb927d1ee82b48d797311b4b97e73ea231e524ca63c661551e85447",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b835/krita-anchor-stream-request.json",
+          "sha256": "3a44c0a9323ea216d8976c73a0c7e37ea5eff5343e2dc8c3efcbcebbac0a2a3e",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "krita-anchor-stream"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b835/krita-graph-stream-request.json",
+          "sha256": "63423a36d33870b4f9f1b064b7d43092b73024b39690c9643860f3e8e4e1ab1a",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "krita-graph-stream"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b835/krita-inventory-context-inventory-request-1.json",
+          "sha256": "03f2bab3e884de429d0d5a15429cfdd8c0cb55ad094f7b485fefd9f6807c546e",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "krita-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b835/krita-inventory-context-inventory-request.json",
+          "sha256": "03f2bab3e884de429d0d5a15429cfdd8c0cb55ad094f7b485fefd9f6807c546e",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "krita-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        }
+      ]
+    },
+    {
+      "batch": "B836",
+      "savedRequestArtifactCount": 0,
+      "executedTaskCount": 0,
+      "recordedHttpCalls": 0,
+      "effectiveThinkingTaskCounts": {},
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": null,
+      "executions": [],
+      "savedRequestArtifacts": []
+    },
+    {
+      "batch": "B837",
+      "savedRequestArtifactCount": 4,
+      "executedTaskCount": 0,
+      "recordedHttpCalls": 0,
+      "effectiveThinkingTaskCounts": {},
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": null,
+      "executions": [],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b837/anchor-batch-1-request.json",
+          "sha256": "bf7516bff2beef6722534c7df1f63e30bcde439a9709e7e96f5cc61c0a580dc5",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b837/anchor-batch-2-request.json",
+          "sha256": "7be226febe60519230253f4eb5e7c82245a728480bc92fe41edbbf4408b32f66",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b837/anchor-batch-3-request.json",
+          "sha256": "b8466119cbd7cf06110121ba6742c37e12f13eae8fad87a291367907f3ed3d96",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b837/anchor-batch-4-request.json",
+          "sha256": "69a81f3f2ab8eff068377a82f8668131c825a2cacff6a393fb455dde85b04c23",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        }
+      ]
+    },
+    {
+      "batch": "B838",
+      "savedRequestArtifactCount": 5,
+      "executedTaskCount": 1,
+      "recordedHttpCalls": 1,
+      "effectiveThinkingTaskCounts": {
+        "MEDIUM": 1
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b838/ledger.json",
+        "sha256": "6035a67f33c640307188c766e7dc666244b31e8f874b5f3886c2e3f2f95d24bf"
+      },
+      "executions": [
+        {
+          "label": "wordpress-focused-anchor1",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b838/wordpress-focused-anchor1-request.json",
+            "sha256": "a833666dcff5f69030dc2f8fab41f2d28a01b0369aaa936fb3c89ae2e78ba4c2",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "wordpress-focused-anchor1"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "a833666dcff5f69030dc2f8fab41f2d28a01b0369aaa936fb3c89ae2e78ba4c2",
+          "ledgerRequestSha256Matches": true
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b838/anchor-batch-1-request.json",
+          "sha256": "b29e9b8d151731ea05d18466a0684bd3b4372b5ec93b6e6197a234b0916a167f",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b838/anchor-batch-2-request.json",
+          "sha256": "f2c14d71ad713c66bd1c9178a8cde7e65392beebac214926db9eafeb7ee8a5f2",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b838/anchor-batch-3-request.json",
+          "sha256": "6066850921a00d9f296fd72626234370776ceba89f98adac60e51aa9dad7c33a",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b838/anchor-batch-4-request.json",
+          "sha256": "4fa9140632a5cd8a01b8328f10d4a15d6a6bd59c073dac6cff02c30225ed59e6",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b838/wordpress-focused-anchor1-request.json",
+          "sha256": "a833666dcff5f69030dc2f8fab41f2d28a01b0369aaa936fb3c89ae2e78ba4c2",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "wordpress-focused-anchor1"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        }
+      ]
+    },
+    {
+      "batch": "B839",
+      "savedRequestArtifactCount": 0,
+      "executedTaskCount": 0,
+      "recordedHttpCalls": 0,
+      "effectiveThinkingTaskCounts": {},
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": null,
+      "executions": [],
+      "savedRequestArtifacts": []
+    },
+    {
+      "batch": "B840",
+      "savedRequestArtifactCount": 0,
+      "executedTaskCount": 0,
+      "recordedHttpCalls": 0,
+      "effectiveThinkingTaskCounts": {},
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": null,
+      "executions": [],
+      "savedRequestArtifacts": []
+    },
+    {
+      "batch": "B841",
+      "savedRequestArtifactCount": 2,
+      "executedTaskCount": 1,
+      "recordedHttpCalls": 1,
+      "effectiveThinkingTaskCounts": {
+        "MEDIUM": 1
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b841/ledger.json",
+        "sha256": "a905f92b14cd45693fa04cc6e52a0b902c20a652626084cb56afa018ac7acae0"
+      },
+      "executions": [
+        {
+          "label": "wordpress-focused-anchor3",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-graph-anchor-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b841/wordpress-focused-anchor3-request.json",
+            "sha256": "973cab8fd23ebc7dd9518c36e63d5dfec72d851d0467285b5ba62e80c08d0f7d",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "wordpress-focused-anchor3"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "973cab8fd23ebc7dd9518c36e63d5dfec72d851d0467285b5ba62e80c08d0f7d",
+          "ledgerRequestSha256Matches": true
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b841/anchor-batch-3-request.json",
+          "sha256": "6066850921a00d9f296fd72626234370776ceba89f98adac60e51aa9dad7c33a",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [],
+          "artifactClassification": "not_associated_with_local_ledger_execution_not_counted_as_call"
+        },
+        {
+          "path": "tmp/context-guard-b841/wordpress-focused-anchor3-request.json",
+          "sha256": "973cab8fd23ebc7dd9518c36e63d5dfec72d851d0467285b5ba62e80c08d0f7d",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "wordpress-focused-anchor3"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        }
+      ]
+    },
+    {
+      "batch": "B842",
+      "savedRequestArtifactCount": 4,
+      "executedTaskCount": 2,
+      "recordedHttpCalls": 3,
+      "effectiveThinkingTaskCounts": {
+        "wire_unspecified": 1,
+        "MEDIUM": 1
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b842/ledger.json",
+        "sha256": "bd1c7895517c8bd51600f12af7e622c75076ed03cfbebbb6dd7484202976bb46"
+      },
+      "executions": [
+        {
+          "label": "blender-inventory",
+          "model": "gemini-3.5-flash-lite",
+          "contract": "production-context-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "provider_default",
+          "effectiveRequestThinkingLevel": "wire_unspecified",
+          "comparison": "matches_wire_unspecified",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b842/blender-inventory-context-inventory-request.json",
+            "sha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902",
+            "thinkingConfigPresent": false,
+            "thinkingLevel": null,
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "blender-inventory"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "production_capture_label_and_stage",
+          "ledgerRequestSha256": null,
+          "ledgerRequestSha256Matches": null,
+          "productionCaptureEvidence": [
+            {
+              "path": "tmp/context-guard-b842/blender-inventory-context-inventory-request-1.json",
+              "sha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902"
+            },
+            {
+              "path": "tmp/context-guard-b842/blender-inventory-context-inventory-finish-1.json",
+              "sha256": "6861ba6f3580a0e5a79b91881fdb677685131ef0a34189ab24997bed74929aea"
+            }
+          ],
+          "associationLimitation": "원장에 requestSha256은 없다. 실행 label·stage의 저장 request/finish와 동일 내용의 번호 붙은 request로 대응했다."
+        },
+        {
+          "label": "blender-inventory-hydrogen",
+          "model": "gemini-4-hydrogen",
+          "contract": "context-condition-inventory",
+          "httpCalls": 2,
+          "ledgerRowIndex": 1,
+          "recordedThinkingLevel": "MEDIUM",
+          "effectiveRequestThinkingLevel": "MEDIUM",
+          "comparison": "matches_explicit_value",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b842/blender-inventory-hydrogen-request.json",
+            "sha256": "72bcc72694b96515dc5bf2ef4a6b0ff07f83caeef5643bd9a56855d56c0f1691",
+            "thinkingConfigPresent": true,
+            "thinkingLevel": "MEDIUM",
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "blender-inventory-hydrogen"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "ledger_request_sha256",
+          "ledgerRequestSha256": "72bcc72694b96515dc5bf2ef4a6b0ff07f83caeef5643bd9a56855d56c0f1691",
+          "ledgerRequestSha256Matches": true
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b842/blender-inventory-context-inventory-request-1.json",
+          "sha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b842/blender-inventory-context-inventory-request.json",
+          "sha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b842/blender-inventory-hydrogen-request.json",
+          "sha256": "72bcc72694b96515dc5bf2ef4a6b0ff07f83caeef5643bd9a56855d56c0f1691",
+          "thinkingConfigPresent": true,
+          "thinkingLevel": "MEDIUM",
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-inventory-hydrogen"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b842/inventory-captured-request.json",
+          "sha256": "c13f7e10a8ffa776a918fd2da861fdbdfbf8dd4e7f714c955d026d06a4cd4902",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        }
+      ]
+    },
+    {
+      "batch": "B843",
+      "savedRequestArtifactCount": 0,
+      "executedTaskCount": 0,
+      "recordedHttpCalls": 0,
+      "effectiveThinkingTaskCounts": {},
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": null,
+      "executions": [],
+      "savedRequestArtifacts": []
+    },
+    {
+      "batch": "B844",
+      "savedRequestArtifactCount": 2,
+      "executedTaskCount": 1,
+      "recordedHttpCalls": 1,
+      "effectiveThinkingTaskCounts": {
+        "wire_unspecified": 1
+      },
+      "mismatchedTaskCount": 0,
+      "rawLedgerEvidence": {
+        "path": "tmp/context-guard-b844/ledger.json",
+        "sha256": "af8be776ebba9d436b636d8dcb3e414933343687254bfb019a707df56807b9a1"
+      },
+      "executions": [
+        {
+          "label": "blender-roles-inventory",
+          "model": "gemini-3.5-flash-lite",
+          "contract": "production-context-review",
+          "httpCalls": 1,
+          "ledgerRowIndex": 0,
+          "recordedThinkingLevel": "provider_default",
+          "effectiveRequestThinkingLevel": "wire_unspecified",
+          "comparison": "matches_wire_unspecified",
+          "requestEvidence": {
+            "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-request.json",
+            "sha256": "b07eaaeccdfa52dfeeecb8070a2dd6d7100740a8496ab643745d44ead98b68a1",
+            "thinkingConfigPresent": false,
+            "thinkingLevel": null,
+            "maxOutputTokens": 16000,
+            "responseMimeType": "application/json",
+            "associatedExecutionLabels": [
+              "blender-roles-inventory"
+            ],
+            "artifactClassification": "executed_request_or_identical_copy"
+          },
+          "executionAssociation": "production_capture_label_and_stage",
+          "ledgerRequestSha256": null,
+          "ledgerRequestSha256Matches": null,
+          "productionCaptureEvidence": [
+            {
+              "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-request-1.json",
+              "sha256": "b07eaaeccdfa52dfeeecb8070a2dd6d7100740a8496ab643745d44ead98b68a1"
+            },
+            {
+              "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-finish-1.json",
+              "sha256": "e93905fa8f7dbb9ad15adabcb18cedd26a4b35a94cb560a0fc67a15d9828b237"
+            }
+          ],
+          "associationLimitation": "원장에 requestSha256은 없다. 실행 label·stage의 저장 request/finish와 동일 내용의 번호 붙은 request로 대응했다."
+        }
+      ],
+      "savedRequestArtifacts": [
+        {
+          "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-request-1.json",
+          "sha256": "b07eaaeccdfa52dfeeecb8070a2dd6d7100740a8496ab643745d44ead98b68a1",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-roles-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        },
+        {
+          "path": "tmp/context-guard-b844/blender-roles-inventory-context-inventory-request.json",
+          "sha256": "b07eaaeccdfa52dfeeecb8070a2dd6d7100740a8496ab643745d44ead98b68a1",
+          "thinkingConfigPresent": false,
+          "thinkingLevel": null,
+          "maxOutputTokens": 16000,
+          "responseMimeType": "application/json",
+          "associatedExecutionLabels": [
+            "blender-roles-inventory"
+          ],
+          "artifactClassification": "executed_request_or_identical_copy"
+        }
+      ]
+    }
+  ],
+  "rawArtifactsPreserved": [
+    {
+      "path": "tmp/context-guard-b834/ledger.json",
+      "sha256": "b249fba2615a47da3e48b71e77f3ee3915f26effe680a58255b9c5a2a46ff49e"
+    },
+    {
+      "path": "tmp/context-guard-b834/metrics/research-metrics.json",
+      "sha256": "7cc176ab0b67c9d3d79ac476d0c903cace3dede2193a93efb3f1e91e1eebfcbf"
+    },
+    {
+      "path": "docs/research/context-guard-b834-2026-12-07/ledger.json",
+      "sha256": "b249fba2615a47da3e48b71e77f3ee3915f26effe680a58255b9c5a2a46ff49e"
+    },
+    {
+      "path": "docs/research/context-guard-b834-2026-12-07/metrics/research-metrics.json",
+      "sha256": "7cc176ab0b67c9d3d79ac476d0c903cace3dede2193a93efb3f1e91e1eebfcbf"
+    },
+    {
+      "path": "tmp/context-guard-b835/ledger.json",
+      "sha256": "c3a1535645b9fd96492dc9760086c87f3afe9f8a949b08ac61c9b2fa8aed5a69"
+    },
+    {
+      "path": "tmp/context-guard-b835/metrics/research-metrics.json",
+      "sha256": "68157c0246283c65c583968f2133cdecad07c65790186bc6ec0ea80d637fa268"
+    },
+    {
+      "path": "docs/research/context-guard-b835-2026-12-07/ledger.json",
+      "sha256": "c3a1535645b9fd96492dc9760086c87f3afe9f8a949b08ac61c9b2fa8aed5a69"
+    },
+    {
+      "path": "docs/research/context-guard-b835-2026-12-07/metrics/research-metrics.json",
+      "sha256": "68157c0246283c65c583968f2133cdecad07c65790186bc6ec0ea80d637fa268"
+    },
+    {
+      "path": "tmp/context-guard-b838/ledger.json",
+      "sha256": "6035a67f33c640307188c766e7dc666244b31e8f874b5f3886c2e3f2f95d24bf"
+    },
+    {
+      "path": "tmp/context-guard-b838/metrics/research-metrics.json",
+      "sha256": "dc85a0d67a4e88d0f799051032aea0ba7db59545ae497f9e5bfe502dbad019b9"
+    },
+    {
+      "path": "docs/research/context-guard-b838-2026-12-07/ledger.json",
+      "sha256": "6035a67f33c640307188c766e7dc666244b31e8f874b5f3886c2e3f2f95d24bf"
+    },
+    {
+      "path": "docs/research/context-guard-b838-2026-12-07/metrics/research-metrics.json",
+      "sha256": "dc85a0d67a4e88d0f799051032aea0ba7db59545ae497f9e5bfe502dbad019b9"
+    },
+    {
+      "path": "tmp/context-guard-b841/ledger.json",
+      "sha256": "a905f92b14cd45693fa04cc6e52a0b902c20a652626084cb56afa018ac7acae0"
+    },
+    {
+      "path": "tmp/context-guard-b841/metrics/research-metrics.json",
+      "sha256": "231b578a42694dc3dec7edc522359f742d35a664bbcf5809031015870b691c51"
+    },
+    {
+      "path": "docs/research/context-guard-b841-2026-12-07/ledger.json",
+      "sha256": "a905f92b14cd45693fa04cc6e52a0b902c20a652626084cb56afa018ac7acae0"
+    },
+    {
+      "path": "docs/research/context-guard-b841-2026-12-07/metrics/research-metrics.json",
+      "sha256": "231b578a42694dc3dec7edc522359f742d35a664bbcf5809031015870b691c51"
+    },
+    {
+      "path": "tmp/context-guard-b842/ledger.json",
+      "sha256": "bd1c7895517c8bd51600f12af7e622c75076ed03cfbebbb6dd7484202976bb46"
+    },
+    {
+      "path": "tmp/context-guard-b842/metrics/research-metrics.json",
+      "sha256": "3212ab2a861de0fd3c6149b3fbdac3bb18567a557adf3c761236e1615769a3cb"
+    },
+    {
+      "path": "docs/research/context-guard-b842-2026-12-07/ledger.json",
+      "sha256": "bd1c7895517c8bd51600f12af7e622c75076ed03cfbebbb6dd7484202976bb46"
+    },
+    {
+      "path": "docs/research/context-guard-b842-2026-12-07/metrics/research-metrics.json",
+      "sha256": "3212ab2a861de0fd3c6149b3fbdac3bb18567a557adf3c761236e1615769a3cb"
+    },
+    {
+      "path": "tmp/context-guard-b844/ledger.json",
+      "sha256": "af8be776ebba9d436b636d8dcb3e414933343687254bfb019a707df56807b9a1"
+    },
+    {
+      "path": "tmp/context-guard-b844/metrics/research-metrics.json",
+      "sha256": "bee38ef5cf4704a855b10ce0da7480a2a4d825473dcc255c97eee575d205865f"
+    },
+    {
+      "path": "docs/research/context-guard-b844-2026-12-07/ledger.json",
+      "sha256": "af8be776ebba9d436b636d8dcb3e414933343687254bfb019a707df56807b9a1"
+    },
+    {
+      "path": "docs/research/context-guard-b844-2026-12-07/metrics/research-metrics.json",
+      "sha256": "bee38ef5cf4704a855b10ce0da7480a2a4d825473dcc255c97eee575d205865f"
+    }
+  ]
+}

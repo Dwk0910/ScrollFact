@@ -1,0 +1,110 @@
+{
+  "tasks": [
+    {
+      "batch": "b693",
+      "label": "microsoft-inventory",
+      "status": "review_partial",
+      "httpCalls": 1,
+      "elapsedMs": 22751,
+      "usage": {
+        "outputIncludingThoughts": 11347,
+        "promptTokenCount": 3775
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 22282,
+          "inputTokens": 3775,
+          "outputTokens": 4782,
+          "thinkingTokens": 6565
+        }
+      ]
+    },
+    {
+      "batch": "b694",
+      "label": "microsoft-no-candidate",
+      "status": "review_partial",
+      "httpCalls": 1,
+      "elapsedMs": 25572,
+      "usage": {
+        "outputIncludingThoughts": 11984,
+        "promptTokenCount": 3602
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 25024,
+          "inputTokens": 3602,
+          "outputTokens": 5361,
+          "thinkingTokens": 6623
+        }
+      ]
+    },
+    {
+      "batch": "b695",
+      "label": "seoul-first-review",
+      "status": "review_completed_not_quality_pass",
+      "httpCalls": 2,
+      "elapsedMs": 57110,
+      "usage": {
+        "outputIncludingThoughts": 12329,
+        "promptTokenCount": 9055
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 0,
+          "classification": "CLIENT_TIMEOUT",
+          "elapsedMs": 30011,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 25979,
+          "inputTokens": 9055,
+          "outputTokens": 9191,
+          "thinkingTokens": 3138
+        }
+      ]
+    },
+    {
+      "batch": "b695",
+      "label": "github-first-review",
+      "status": "review_completed_not_quality_pass",
+      "httpCalls": 1,
+      "elapsedMs": 4844,
+      "usage": {
+        "outputIncludingThoughts": 1436,
+        "promptTokenCount": 1357
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 4784,
+          "inputTokens": 1357,
+          "outputTokens": 344,
+          "thinkingTokens": 1092
+        }
+      ]
+    }
+  ],
+  "totalHttpCalls": 5,
+  "totalInputTokens": 17789,
+  "totalOutputIncludingThoughts": 37096,
+  "note": "제공자가 사용량을 반환한 응답만 합산. 시간초과 첫 시도 사용량은 알 수 없음. Gradle 캐시로 생략된 실행은 호출에 포함하지 않음."
+}

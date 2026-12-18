@@ -1,0 +1,424 @@
+{
+  "expectedPairs" : 99,
+  "status" : "pair_coverage_complete_not_quality_proof",
+  "reviewedPairs" : 99,
+  "proposedLinks" : [ {
+    "id" : "p46",
+    "a" : "section-5",
+    "b" : "section-6",
+    "candidateIds" : [ "section-6:condition-1" ],
+    "reason" : "B가 A에 언급된 버튼의 동작을 정의합니다."
+  }, {
+    "id" : "p54",
+    "a" : "section-6",
+    "b" : "section-5",
+    "candidateIds" : [ "section-5:condition-1" ],
+    "reason" : "B가 A에서 다루는 버튼의 등장 배경과 정의를 제공합니다."
+  }, {
+    "id" : "p99",
+    "a" : "section-11",
+    "b" : "section-10",
+    "candidateIds" : [ "section-10:condition-1" ],
+    "reason" : "B는 'Revert Local Changes' 버튼의 동작을 정의하며, A에서 언급된 충돌 처리 및 삭제 조건을 구체화합니다."
+  } ],
+  "unreviewedInventorySourceIds" : [ ],
+  "inventoryCompletenessVerified" : false,
+  "decisions" : [ {
+    "id" : "p1",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p2",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p3",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p4",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p5",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p6",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p7",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p8",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p9",
+    "reason" : "제목과 본문 내용으로, B는 추가 배경 정보를 제공합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p10",
+    "reason" : "서로 다른 폴더 유형(Send & Receive vs Send Only)을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p11",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p12",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p13",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p14",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p15",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p16",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p17",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p18",
+    "reason" : "서로 다른 폴더 유형을 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p19",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p20",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p21",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p22",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p23",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p24",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p25",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p26",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p27",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p28",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p29",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p30",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p31",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p32",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p33",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p34",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p35",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p36",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p37",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p38",
+    "reason" : "동일한 Send Only 폴더 내의 추가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p39",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p40",
+    "reason" : "Send Only와 Receive Only로 서로 다른 폴더 유형입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p41",
+    "reason" : "서로 다른 폴더 모드(송신 전용과 수신 전용)를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p42",
+    "reason" : "서로 다른 폴더 모드에 대한 설명입니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p43",
+    "reason" : "단순 배경 설명으로 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p44",
+    "reason" : "단순 배경 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p45",
+    "reason" : "단순 부가 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p46",
+    "reason" : "B가 A에 언급된 버튼의 동작을 정의합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p47",
+    "reason" : "버전 정보는 직접적인 의미 변화를 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p48",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p49",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p50",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p51",
+    "reason" : "단순 배경 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p52",
+    "reason" : "단순 배경 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p53",
+    "reason" : "단순 배경 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p54",
+    "reason" : "B가 A에서 다루는 버튼의 등장 배경과 정의를 제공합니다.",
+    "verdict" : "requires_condition"
+  }, {
+    "id" : "p55",
+    "reason" : "버전 정보는 의미 변화를 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p56",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p57",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p58",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p59",
+    "reason" : "버전 정보와 설정 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p60",
+    "reason" : "버전 정보와 의도 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p61",
+    "reason" : "버전 정보와 모드 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p62",
+    "reason" : "버전 정보와 버튼 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p63",
+    "reason" : "버전 정보와 동작 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p64",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p65",
+    "reason" : "버전 정보와 다른 기능 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p66",
+    "reason" : "버전 정보와 충돌 해결 설명 간 직접적인 종속성이 없습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p67",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p68",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p69",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p70",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p71",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p72",
+    "reason" : "버전 정보는 의미 변화를 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p73",
+    "reason" : "같은 수신 전용 모드 내의 별개 기능 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p74",
+    "reason" : "같은 수신 전용 모드 내의 별개 상황 설명입니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p75",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p76",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p77",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p78",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p79",
+    "reason" : "서로 다른 폴더 모드를 다룹니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p80",
+    "reason" : "버전 정보는 의미 변화를 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p81",
+    "reason" : "B는 수신 전용 폴더의 개념과 작동 방식을 설명하여 A의 맥락을 형성합니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p82",
+    "reason" : "B는 로컬 변경 사항을 되돌리는 방법을 설명하며 A를 한정하거나 수정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p83",
+    "reason" : "B는 동기화 충돌 처리 방식을 추가로 설명하지만 A의 의미를 조건 짓지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p84",
+    "reason" : "A는 수신 전용 폴더에 관한 것이고 B는 전송 전용 폴더 설정에 관한 것이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p85",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 사용 목적을 다루므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p86",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더 모드에 관한 것이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p87",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 재설정 버튼에 관한 것이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p88",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 덮어쓰기 동작이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p89",
+    "reason" : "B는 버전 추가 정보일 뿐 A의 의미에 직접적 영향을 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p90",
+    "reason" : "B는 수신 전용 폴더의 개념 설명이며 A의 의미를 제한하거나 조건화하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p91",
+    "reason" : "B는 수신 전용 폴더의 충돌 처리 설명을 보완할 뿐 A를 조건화하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p92",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더 설정이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p93",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 목적이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p94",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더 모드이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p95",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 버튼에 관한 것이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p96",
+    "reason" : "A는 수신 전용 폴더이고 B는 전송 전용 폴더의 동작이므로 대상이 다릅니다.",
+    "verdict" : "different_method"
+  }, {
+    "id" : "p97",
+    "reason" : "B는 버전 정보에 불과하므로 A의 의미에 영향을 주지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p98",
+    "reason" : "B는 수신 전용 폴더의 기본 정의를 제공하며 A의 의미를 한정하지 않습니다.",
+    "verdict" : "no_dependency"
+  }, {
+    "id" : "p99",
+    "reason" : "B는 'Revert Local Changes' 버튼의 동작을 정의하며, A에서 언급된 충돌 처리 및 삭제 조건을 구체화합니다.",
+    "verdict" : "requires_condition"
+  } ],
+  "unresolvedPairIds" : [ ]
+}

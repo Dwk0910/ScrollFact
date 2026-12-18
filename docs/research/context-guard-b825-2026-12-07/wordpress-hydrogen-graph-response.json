@@ -1,0 +1,238 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-18:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-37",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-39",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-27",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-30",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-23:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-27",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-31:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-29",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-30",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-32",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-31:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-37",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-39",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-33:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 1
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-37",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-39",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-44",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-33:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 1
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-37",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-39",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-27",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-34:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-18",
+      "startPart" : 1
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-37",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-39",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-40:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-38",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-27",
+      "startPart" : 0
+    }, {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-47:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 1,
+      "sourceId" : "section-48",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-54:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-50",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-51",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-55:condition-1",
+    "considered" : [ {
+      "endPart" : 2,
+      "sourceId" : "section-29",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-53",
+      "startPart" : 0
+    } ],
+    "status" : "no_target_proposed",
+    "targets" : [ ]
+  }, {
+    "candidateId" : "section-59:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-27",
+      "startPart" : 0
+    } ]
+  } ]
+}

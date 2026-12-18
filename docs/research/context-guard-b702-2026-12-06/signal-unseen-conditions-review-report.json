@@ -1,0 +1,69 @@
+{
+  "status" : "partial",
+  "cards" : [ {
+    "id" : "context-1",
+    "kind" : "scope",
+    "heading" : "연락처에 저장된 상대방에게는 전화번호가 계속 표시됨",
+    "anchor" : {
+      "sourceId" : "section-4",
+      "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+    } ],
+    "explanation" : "전화번호가 기본적으로 숨겨지지만, 상대방의 연락처에 이미 번호가 저장되어 있는 경우에는 전화번호가 계속 표시됩니다.",
+    "boundary" : "대화 상대의 전화번호부에 번호가 저장된 기존 관계에 한하며, 번호가 저장되지 않은 사용자에게는 적용되지 않습니다."
+  }, {
+    "id" : "context-2",
+    "kind" : "condition",
+    "heading" : "최신 버전 앱 사용 필요",
+    "anchor" : {
+      "sourceId" : "section-4",
+      "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+    },
+    "related" : [ {
+      "sourceId" : "section-11",
+      "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them."
+    } ],
+    "explanation" : "신규 프라이버시 기능이 모든 사용자에게 적용되더라도, 대화 상대와 본인 모두 최신 버전의 Signal 앱을 사용해야 해당 기능을 이용할 수 있습니다.",
+    "boundary" : "Signal 앱 최신 버전 사용 조건에 국한됩니다."
+  }, {
+    "id" : "context-3",
+    "kind" : "condition",
+    "heading" : "최신 버전 앱 사용 필요",
+    "anchor" : {
+      "sourceId" : "section-4",
+      "quote" : "New default: Your phone number will no longer be visible to everyone in Signal"
+    },
+    "related" : [ {
+      "sourceId" : "section-11",
+      "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+    } ],
+    "explanation" : "신규 프라이버시 기능이 모든 사용자에게 적용되더라도, 대화 상대와 본인 모두 최신 버전의 Signal 앱을 사용해야 해당 기능을 이용할 수 있습니다.",
+    "boundary" : "Signal 앱 최신 버전 사용 조건에 국한됩니다."
+  }, {
+    "id" : "context-4",
+    "kind" : "scope",
+    "heading" : "최신 버전 사용 및 연락처 저장 여부에 따른 전화번호 표시 제한",
+    "anchor" : {
+      "sourceId" : "section-13",
+      "quote" : "Once these features roll out, your phone number will no longer be visible in Signal to anyone running the latest version of Signal who doesn’t already have it saved in their phone’s contacts."
+    },
+    "related" : [ {
+      "sourceId" : "section-5",
+      "quote" : "People who have your number saved in their phone’s contacts will still see your phone number since they already know it."
+    }, {
+      "sourceId" : "section-11",
+      "quote" : "Note that even once these features reach everyone, both you and the people you are chatting with on Signal will need to be using the most updated version of the app to take advantage of them.1"
+    } ],
+    "explanation" : "새로운 기능이 도입되면 최신 버전을 실행하고 연락처에 번호가 없는 사람에게는 전화번호가 보이지 않지만, 연락처에 번호가 있거나 최신 버전이 아닌 경우에 대한 예외와 조건이 적용됩니다.",
+    "boundary" : "최신 앱 버전 사용 및 대화 상대의 연락처 저장 상태에 따른 조건부 적용 범위입니다."
+  } ],
+  "rejected" : 0,
+  "coverage" : {
+    "method" : "model_review",
+    "reviewedSourceIds" : [ "$title", "section-1", "section-2", "section-3", "section-4", "section-5", "section-6", "section-7", "section-8", "section-9", "section-10", "section-11", "section-12", "section-14", "section-15", "section-16", "section-17", "section-18", "section-19", "section-20", "section-21", "section-22", "section-23", "section-24", "section-25", "section-26", "section-27", "section-28", "section-29", "section-30", "section-31", "section-32", "section-33", "section-34", "section-35", "section-36", "section-37", "section-38", "section-39", "section-40", "section-41" ],
+    "unreviewedSourceIds" : [ "section-13" ]
+  }
+}

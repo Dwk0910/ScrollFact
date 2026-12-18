@@ -23,7 +23,26 @@ final class ResearchMetrics {
             }
         }
         report.put("modelContracts",rows);
-        report.put("schemaVersion","1.1");
+        var configurations=new LinkedHashMap<List<String>,com.fasterxml.jackson.databind.node.ArrayNode>();
+        for(var task:ledger) {
+            var key=List.of(textOr(task,"contract","unknown"),textOr(task,"thinkingLevel","unknown"),
+                textOr(task,"thinkingLevelProvenance","legacy_unverified"),textOr(task,"thinkingObservationScope","unknown"),
+                task.path("thinkingConfiguration").isObject()?task.path("thinkingConfiguration").toString():"unknown");
+            configurations.computeIfAbsent(key,k->com.fasterxml.jackson.databind.node.JsonNodeFactory.instance.arrayNode()).add(task);
+        }
+        var configurationRows=new ArrayList<Map<String,Object>>();
+        for(var group:configurations.entrySet()) {
+            @SuppressWarnings("unchecked") var models=(List<Map<String,Object>>)totals(group.getValue()).get("models");
+            for(var model:models) {
+                var row=new LinkedHashMap<String,Object>();var key=group.getKey();
+                row.put("contract",key.get(0));row.put("thinkingLevel",key.get(1));
+                row.put("thinkingLevelProvenance",key.get(2));row.put("thinkingObservationScope",key.get(3));
+                row.put("thinkingConfiguration",key.get(4));
+                row.putAll(model);configurationRows.add(row);
+            }
+        }
+        report.put("modelThinkingConfigurations",configurationRows);
+        report.put("schemaVersion","1.2");
         return report;
     }
     private static Map<String,Object> totals(JsonNode ledger) {
@@ -32,15 +51,25 @@ final class ResearchMetrics {
         for(var task:ledger) {
             String model=task.path("model").asText("unknown"),status=task.path("status").asText("pending");
             var stats=models.computeIfAbsent(model,k->new Stats());stats.tasks++;
-            boolean terminal=status.equals("failed")||status.equals("validated")||status.endsWith("_validated");
-            if(terminal)stats.completed++;if(status.equals("validated")||status.endsWith("_validated"))stats.validated++;
+            boolean validated=status.equals("validated")||status.endsWith("_validated")
+                ||Set.of("review_completed_not_quality_pass","inventory_collected_not_quality_pass").contains(status);
+            // Completed partial/timeout tasks must remain in latency and outcome denominators.
+            // Excluding them would make the slowest unsuccessful service calls disappear.
+            boolean terminal=number(task,"finishedAt")!=null||status.equals("failed")||validated
+                ||Set.of("review_partial","inventory_partial").contains(status);
+            if(terminal)stats.completed++;if(validated)stats.validated++;
             Long calls=number(task,"httpCalls");if(calls!=null)stats.declaredCalls+=calls;
             if(calls!=null&&calls>1)stats.multiCallTasks++;
             if(terminal&&number(task,"elapsedMs")!=null)stats.taskTimes.add(number(task,"elapsedMs"));
             var row=new LinkedHashMap<String,Object>();
-            for(String key:List.of("label","model","resolvedModel","contract","caseSha256","promptSha256","requestSha256","requestOrderingVersion","generationScope","replayDraftSha256","thinkingLevel","schemaMode","status","code","reason","location","errorType","providerStatus"))
+            for(String key:List.of("label","model","resolvedModel","contract","caseSha256","promptSha256","requestSha256","requestOrderingVersion","transportMode","generationScope","replayDraftSha256","thinkingLevel","requestedThinkingLevel","thinkingLevelProvenance","thinkingObservationScope","schemaMode","status","reviewStatus","code","reason","location","errorType","providerStatus"))
                 row.put(key,task.path(key).isTextual()?task.path(key).asText():null);
-            for(String key:List.of("startedAt","finishedAt","elapsedMs","httpCalls","attemptMs","budgetMs","sourceCount","sourceCharacters","providerHttp","maximumHttpCalls"))row.put(key,number(task,key));
+            for(String key:List.of("startedAt","finishedAt","elapsedMs","httpCalls","attemptMs","budgetMs","sourceCount","sourceCharacters","providerHttp","maximumHttpCalls","selectedAnchorCount","graphAnchorCount","graphProposalCount","reviewedAnchorCount","pendingGraphProposalCount","renderableCardCount",
+                "streamFirstContentAt","streamFirstContentMs","streamFirstContentFromCallMs","streamTransportCompletedAt","streamTransportElapsedMs","streamCompletedAt","streamElapsedMs","streamAttemptCount","streamValidSnapshotCount","streamResetCount","streamLastSnapshotCharacters","streamPartialTextAttempt"))row.put(key,number(task,key));
+            row.put("streamResponse",task.path("streamResponse").isBoolean()?task.path("streamResponse").asBoolean():null);
+            row.put("thinkingObservationComplete",task.path("thinkingObservationComplete").isBoolean()?task.path("thinkingObservationComplete").asBoolean():null);
+            row.put("thinkingRequestCount",task.path("thinkingRequests").isArray()?task.path("thinkingRequests").size():null);
+            row.put("thinkingConfiguration",task.path("thinkingConfiguration").isObject()?task.path("thinkingConfiguration").toString():null);
             row.put("semanticQuality","not_scored");tasks.add(row);
             int recorded=0;
             for(var attempt:task.path("attempts")) {
@@ -79,12 +108,14 @@ final class ResearchMetrics {
                 "Token sums include only per-attempt provider-reported usage; unknown is not zero. Task-level usage is not added to avoid double counting.",
                 "outputTokens means candidate tokens; thinkingTokens is separate. No cost estimate or free-tier assertion is inferred.",
                 "Multiple-call tasks may contain planned stages or repair as well as retries. Do not label this count retry rate.",
-                "Latency percentiles use nearest rank. Missing historical attempt records are not imputed."));
+                "Latency percentiles use nearest rank. Missing historical attempt records are not imputed.",
+                "Thinking configuration is observed request configuration, not provider-internal execution. Unobserved stages and legacy entries remain distinct; requestedThinkingLevel is only the research plan's choice. Request observations do not count HTTP retries.",
+                "Stream first-content timing observes unvalidated answer-text snapshots, not first network byte or final UI publication. No-output timings remain null; transport completion and task completion are separate."));
     }
     static void write(Path root,JsonNode ledger,ObjectMapper mapper) throws Exception {
         var report=report(ledger);var dir=root.resolve("metrics");Files.createDirectories(dir);
         atomic(dir.resolve("research-metrics.json"),mapper.writerWithDefaultPrettyPrinter().writeValueAsString(report));
-        for(String key:List.of("models","modelContracts","tasks","attempts")) {
+        for(String key:List.of("models","modelContracts","modelThinkingConfigurations","tasks","attempts")) {
             @SuppressWarnings("unchecked") var rows=(List<Map<String,Object>>)report.get(key);
             atomic(dir.resolve(key+".csv"),csv(rows));
         }
@@ -104,6 +135,7 @@ final class ResearchMetrics {
         for(var row:rows){var values=new ArrayList<String>();for(var key:keys){Object value=row.get(key);String text=value==null?"":value.toString();if(value instanceof String&&text.matches("^[=+@\\-].*"))text="'"+text;values.add("\""+text.replace("\"","\"\"")+"\"");}out.append(String.join(",",values)).append('\n');}return out.toString();
     }
     private static Long number(JsonNode node,String key){var v=node.path(key);return v.isIntegralNumber()&&v.canConvertToLong()&&v.asLong()>=0?v.asLong():null;}
+    private static String textOr(JsonNode node,String key,String fallback){var value=node.path(key);return value.isTextual()&&!value.asText().isBlank()?value.asText():fallback;}
     private static Double ratio(long n,long d){return d==0?null:(double)n/d;}
     private static Long percentile(List<Long> values,double p){if(values.isEmpty())return null;var sorted=new ArrayList<>(values);Collections.sort(sorted);return sorted.get((int)Math.ceil(p*sorted.size())-1);}
     private static class Stats {long tasks,completed,validated,declaredCalls,recordedCalls,http2xx,http503,missingAttemptRecords,tasksWithoutAttempts,multiCallTasks;long[] tokenSums=new long[3],tokenKnown=new long[3];List<Long> taskTimes=new ArrayList<>(),callTimes=new ArrayList<>();}

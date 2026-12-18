@@ -1,0 +1,18 @@
+[ {
+  "case" : "discourse-trust",
+  "htmlSha256" : "69eda4577df82c842af6db550c0a54c3a311bf206c306694fb8aba0008387eaf",
+  "elapsedMillis" : 187,
+  "status" : "extracted_not_quality_verified",
+  "publishedAt" : "2018-06-25T12:00:00.000Z",
+  "headings" : 115,
+  "images" : 10,
+  "passages" : 123,
+  "comments" : 0,
+  "sourceLinks" : 7,
+  "sourceCharactersUtf16" : 11441,
+  "staticSelectorTextMismatches" : [ ],
+  "staticSelectorUnauditedIds" : [ ],
+  "staticMainParagraphsNotFound" : [ ],
+  "staticAuditBoundary" : "Whitespace-insensitive static DOM text comparison; dynamic content, image pixels and semantic completeness are not verified.",
+  "qualityStatus" : "not_scored"
+} ]

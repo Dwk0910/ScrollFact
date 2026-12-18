@@ -1,0 +1,200 @@
+{
+  "actualHttpAttempts": 15,
+  "reportedInputTokens": 593541,
+  "reportedOutputIncludingThoughts": 50573,
+  "runs": [
+    {
+      "label": "qualified-inventory-lite",
+      "model": "gemini-3.5-flash-lite",
+      "status": "inventory_partial",
+      "failureCode": "CONTEXT_CONDITION_INVENTORY",
+      "elapsedMs": 29824,
+      "httpCalls": 4,
+      "usage": {
+        "outputIncludingThoughts": 10362,
+        "promptTokenCount": 155679
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 6967,
+          "inputTokens": 39266,
+          "outputTokens": 2368,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8015,
+          "inputTokens": 38403,
+          "outputTokens": 3236,
+          "thinkingTokens": null
+        },
+        {
+          "number": 3,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 8086,
+          "inputTokens": 38959,
+          "outputTokens": 2897,
+          "thinkingTokens": null
+        },
+        {
+          "number": 4,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5831,
+          "inputTokens": 39051,
+          "outputTokens": 1861,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "qualified-v2-inventory-lite",
+      "model": "gemini-3.5-flash-lite",
+      "status": "inventory_collected_not_quality_pass",
+      "failureCode": null,
+      "elapsedMs": 30223,
+      "httpCalls": 4,
+      "usage": {
+        "promptTokenCount": 156587,
+        "outputIncludingThoughts": 9754
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7952,
+          "inputTokens": 39493,
+          "outputTokens": 2494,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 6125,
+          "inputTokens": 38630,
+          "outputTokens": 2026,
+          "thinkingTokens": null
+        },
+        {
+          "number": 3,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 9653,
+          "inputTokens": 39186,
+          "outputTokens": 3718,
+          "thinkingTokens": null
+        },
+        {
+          "number": 4,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5738,
+          "inputTokens": 39278,
+          "outputTokens": 1516,
+          "thinkingTokens": null
+        }
+      ]
+    },
+    {
+      "label": "fresh-wikipedia-review-lite",
+      "model": "gemini-3.5-flash-lite",
+      "status": "review_partial",
+      "failureCode": null,
+      "elapsedMs": 115696,
+      "httpCalls": 7,
+      "usage": {
+        "promptTokenCount": 281275,
+        "outputIncludingThoughts": 30457
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 7880,
+          "inputTokens": 37969,
+          "outputTokens": 2332,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 6412,
+          "inputTokens": 36329,
+          "outputTokens": 1658,
+          "thinkingTokens": null
+        },
+        {
+          "number": 3,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 3426,
+          "inputTokens": 35057,
+          "outputTokens": 957,
+          "thinkingTokens": null
+        },
+        {
+          "number": 4,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 17709,
+          "inputTokens": 43015,
+          "outputTokens": 2278,
+          "thinkingTokens": 5548
+        },
+        {
+          "number": 5,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 19158,
+          "inputTokens": 43030,
+          "outputTokens": 3567,
+          "thinkingTokens": 4468
+        },
+        {
+          "number": 6,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 16296,
+          "inputTokens": 42976,
+          "outputTokens": 2325,
+          "thinkingTokens": 5109
+        },
+        {
+          "number": 7,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 5807,
+          "inputTokens": 42899,
+          "outputTokens": 863,
+          "thinkingTokens": 1352
+        }
+      ]
+    }
+  ],
+  "measurementBoundary": "Research stage time; not user end-to-end UI latency. No more generated requests after these runs."
+}

@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {preparePrimaryDomainEvidence as check} from '../src/primary-domain-evidence.mjs';
+const make=(question,url)=>({messages:[{role:'user',content:question},{role:'assistant',tool_calls:[{id:'read1',function:{name:'read_page',arguments:JSON.stringify({url})}}]},{role:'tool',tool_call_id:'read1',content:JSON.stringify({url,text:'Documented API behavior'})}],tools:[{type:'function',function:{name:'mcp__gemini_web_read_page'}}]});
+const answer=url=>({choices:[{message:{content:'Result [source]('+url+')'}}]});
+test('runtime official evidence cannot be replaced by another publisher',()=>{const u='https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams';assert.ok(check(make('Node.js API 공식 문서 확인',u),answer(u)));});
+test('retrieved cited maintainer source passes; general web-standard questions are unrestricted',()=>{const u='https://nodejs.org/api/url.html';assert.equal(check(make('Node.js API 공식 문서 확인',u),answer(u)),null);const m='https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams';assert.equal(check(make('URLSearchParams 설명',m),answer(m)),null);});

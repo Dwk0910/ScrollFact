@@ -1,0 +1,19 @@
+{
+  "before": {
+    "sources": 116,
+    "unmatchedIds": [
+      "section-2",
+      "section-4",
+      "section-12",
+      "section-32",
+      "section-57",
+      "section-69"
+    ]
+  },
+  "after": {
+    "sources": 110,
+    "matched": 110,
+    "failed": 0
+  },
+  "scope": "saved HTML and production source mapping in Chrome; not installed extension E2E"
+}

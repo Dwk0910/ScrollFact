@@ -1,19 +1,19 @@
-import logo from '../../../assets/branding/scrollfact-logo.png'
+import ReaderHeader from './ReaderHeader'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import ProfileAccount from './ProfileAccount'
 import type { Profile } from './profile'
 import AiConnection from './AiConnection'
 import GeminiLimits from './GeminiLimits'
-import { ChevronLeft, ChevronRight, X, Cpu, SlidersHorizontal, Check } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Cpu, SlidersHorizontal, Check } from 'lucide-react'
 
-type Preferences = { dark: boolean; select: boolean; server: string; follow: boolean; mode: 'reader' | 'diagnostic' }
-type Props = { initialPage?: Page; profile: Profile | null; updateProfile: (p: Profile | null) => void; preferences: Preferences; change: (next: Partial<Preferences>) => void; busy: boolean; checking: boolean; connection: string; saveNotice: string; checkConnection: () => Promise<void>; close: () => void }
+type Preferences = { dark: boolean; syncTheme: boolean; select: boolean; server: string; follow: boolean; mode: 'reader' | 'diagnostic' }
+type Props = { onBack: () => void; initialPage?: Page; profile: Profile | null; updateProfile: (p: Profile | null) => void; preferences: Preferences; change: (next: Partial<Preferences>) => void; busy: boolean; checking: boolean; connection: string; saveNotice: string; checkConnection: () => Promise<void> }
 type Page = 'home' | 'account' | 'ai' | 'advanced' | 'limits'
 const titles: Record<Page, string> = { home: '설정', account: '계정', ai: 'AI 연결', advanced: '고급 설정', limits: 'Gemini 호출 한도' }
 function Row({ icon, title, value, onClick }: { icon: ReactNode; title: string; value: string; onClick: () => void }) {
   return <button className="settings-nav-row" onClick={onClick}><span className="settings-row-icon">{icon}</span><span>{title}</span><span className="settings-value">{value}</span><ChevronRight size={15} aria-hidden="true" /></button>
 }
-export default function SettingsPanel({ initialPage = 'home', profile, updateProfile, preferences, change, busy, checking, connection, saveNotice, checkConnection, close }: Props) {
+export default function SettingsPanel({ onBack, initialPage = 'home', profile, updateProfile, preferences, change, busy, checking, connection, saveNotice, checkConnection }: Props) {
   const [page, setPage] = useState<Page>(initialPage)
   const [server, setServer] = useState(preferences.server)
   const [error, setError] = useState('')
@@ -27,10 +27,10 @@ export default function SettingsPanel({ initialPage = 'home', profile, updatePro
     } catch { setError('http:// 또는 https://로 시작하는 서버 주소를 입력해 주세요.') }
   }
   return <div className="settings-page">
-    <header className={page === 'home' ? "settings-header settings-home" : "settings-header"}>
-      {page !== 'home' ? <button className="icon-button" aria-label="설정으로 돌아가기" onClick={() => setPage('home')}><ChevronLeft size={20} /></button> : <img className="brand-logo-svg" src={logo} alt="ScrollFact"/>}
-      <h2 ref={title} tabIndex={-1}>{titles[page]}</h2><button className="icon-button" aria-label="닫기" onClick={close}><X size={18} /></button>
-    </header>
+    {page === 'home' ? <ReaderHeader title="설정" dark={preferences.dark} titleRef={title}><button className="icon-button" aria-label="문맥 분석으로 돌아가기" onClick={onBack}><ChevronLeft size={20} /></button></ReaderHeader> : <header className="settings-header">
+      <button className="icon-button" aria-label="설정으로 돌아가기" onClick={() => setPage('home')}><ChevronLeft size={20} /></button>
+      <h2 ref={title} tabIndex={-1}>{titles[page]}</h2>
+    </header>}
     <div className="settings-body">
       {page === 'limits' && profile?.id && <GeminiLimits key={`${profile.id}:${profile.model}`} server={preferences.server} profileId={profile.id} disabled={busy} />}
       {page === 'home' && <><p className="settings-section-label">읽기 동작</p>
@@ -39,9 +39,11 @@ export default function SettingsPanel({ initialPage = 'home', profile, updatePro
           <label className="settings-toggle-row">문장 선택 기능<input className="switch" type="checkbox" role="switch" checked={preferences.select} onChange={e=>change({select:e.target.checked})}/></label>
         </div><p className="settings-footnote">분석이 열려 있을 때 원문을 누르면 해당 문단으로 이동해요. 문장 선택을 켜면 패널을 접어 둔 상태에서도 열 수 있어요.</p>
         <p className="settings-section-label">화면</p><div className="settings-group">
-          <label className="settings-toggle-row">다크 모드<input className="switch" type="checkbox" role="switch" checked={preferences.dark} onChange={e=>change({dark:e.target.checked})}/></label>
+          <label className="settings-toggle-row">시스템 테마와 동기화<input className="switch" type="checkbox" role="switch" checked={preferences.syncTheme} onChange={e=>change({syncTheme:e.target.checked})}/></label>
+          {!preferences.syncTheme && <label className="settings-toggle-row">다크 모드<input className="switch" type="checkbox" role="switch" checked={preferences.dark} onChange={e=>change({dark:e.target.checked})}/></label>}
         </div><p className="settings-section-label">계정 및 실행 환경</p><div className="settings-group">
         <Row icon={<Cpu size={17} />} title="계정" value={profile?.id || '로그인'} onClick={() => setPage('account')} />
+         {globalThis.chrome?.runtime?.id && <Row icon={<SlidersHorizontal size={17} />} title="Pico 다이얼" value="USB 연결" onClick={()=>void chrome.tabs.create({url:chrome.runtime.getURL('pico.html')})} />}
         <Row icon={<Cpu size={17} />} title="AI 연결" value="제공자 · 모델" onClick={() => setPage('ai')} />
         {profile?.hasKey && profile.provider === 'gemini' && <Row icon={<SlidersHorizontal size={17} />} title="Gemini 호출 한도" value="RPM · TPM" onClick={() => setPage('limits')} />}
         <Row icon={<SlidersHorizontal size={17} />} title="고급 설정" value={preferences.mode === 'reader' ? 'AI 분석' : '전송 점검'} onClick={() => setPage('advanced')} />

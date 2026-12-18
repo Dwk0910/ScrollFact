@@ -1,0 +1,22 @@
+/* React-only surfaces mapped to the frontend's shared dark theme.
+   Keep secondary text and semantic badge colours; do not recolour every child. */
+html.dark-mode :is(.sheet,.settings-header,.analysis-section,.loading-card,.loading-counts,.ai-form input,.ai-form select) {
+  color:var(--color-text);background:var(--color-card);border-color:var(--color-border);
+}
+html.dark-mode :is(.results,.settings-page) {background:var(--color-bg)}
+html.dark-mode :is(.settings-nav-row,.settings-toggle-row,.settings-info-row,.settings-action-row,.settings-radio-row) {
+  color:var(--color-text);background:var(--color-card);border-color:var(--color-border);
+}
+html.dark-mode :is(.settings-value,.settings-info-row>span:last-child) {color:#9eacbd}
+html.dark-mode :is(.settings-row-icon,.settings-nav-row>svg,.settings-save-notice,.ai-form label,.loading small,.loading p,.empty-copy) {color:#97a4b5}
+html.dark-mode :is(.settings-server input,.settings-header h2,.brand,.section-title h2) {color:var(--color-text)}
+html.dark-mode :is(.settings-guide,.section-title,.analysis-section,.receipt,.settings-group>*+*) {border-color:var(--color-border)}
+html.dark-mode :is(.settings-action-row,.settings-server button,.source-link,.context-source) {color:var(--color-accent)}
+html.dark-mode .settings-nav-row:hover:not(:disabled) {background:var(--color-accent-soft)}
+html.dark-mode .settings-error {color:#f0a4aa}
+html.dark-mode .settings-header .icon-button {color:var(--color-text)}
+html.dark-mode .reader-markdown mark {color:inherit}
+html.dark-mode .context-guard {--guard-soft:var(--color-bg);--guard-line:var(--color-border)}
+html.dark-mode .context-guard :is(.guard-source>div,.guard-navigation,.guard-map summary,.guard-details>summary,.guard-footnote,.guard-status,.guard-quiet p) {color:#9eacbd}
+html.dark-mode .context-guard :is(.guard-kind,.guard-source>div button,.guard-next,.guard-navigation button) {color:#60a5fa}
+html.dark-mode .context-guard .guard-source blockquote {background:transparent}

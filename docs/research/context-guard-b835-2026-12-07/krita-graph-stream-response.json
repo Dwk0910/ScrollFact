@@ -1,0 +1,55 @@
+{
+  "resolutions" : [ {
+    "candidateId" : "section-2:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-2:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    } ]
+  }, {
+    "candidateId" : "section-3:condition-1",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    }, {
+      "endPart" : 2,
+      "sourceId" : "section-2",
+      "startPart" : 2
+    } ]
+  }, {
+    "candidateId" : "section-3:condition-2",
+    "considered" : [ ],
+    "status" : "proposed",
+    "targets" : [ {
+      "endPart" : 0,
+      "sourceId" : "section-1",
+      "startPart" : 0
+    }, {
+      "endPart" : 0,
+      "sourceId" : "section-2",
+      "startPart" : 0
+    }, {
+      "endPart" : 2,
+      "sourceId" : "section-2",
+      "startPart" : 2
+    } ]
+  } ]
+}

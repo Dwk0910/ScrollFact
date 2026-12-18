@@ -1,0 +1,24 @@
+[
+  {
+    "label": "protein-production-first",
+    "model": "gemini-3.5-flash-lite",
+    "status": "review_completed_not_quality_pass",
+    "usage": {
+      "outputIncludingThoughts": 4818,
+      "promptTokenCount": 6223
+    },
+    "elapsedMs": 12023,
+    "httpCalls": 1
+  },
+  {
+    "label": "protein-content-check-comparison",
+    "model": "gemini-3.5-flash-lite",
+    "status": "review_completed_not_quality_pass",
+    "usage": {
+      "promptTokenCount": 6487,
+      "outputIncludingThoughts": 7573
+    },
+    "elapsedMs": 17432,
+    "httpCalls": 1
+  }
+]

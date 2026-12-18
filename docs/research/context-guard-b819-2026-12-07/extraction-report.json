@@ -1,0 +1,11 @@
+[ {
+  "case" : "gitlab-export",
+  "htmlSha256" : "6bcb5f4c0a60307a5cf067a278adec0a09dc14da304fbd86a3cba064570ae842",
+  "elapsedMillis" : 776,
+  "status" : "extraction_failed",
+  "code" : "document_too_complex",
+  "diagnosticScope" : "html > body > main",
+  "diagnosticSegments" : 271,
+  "diagnosticCharacters" : 19771,
+  "diagnosticEnds" : [ "Tier: Free, Premium, Ultimate", "Offering: GitLab.com, GitLab Self-Managed, GitLab Dedicated", "File exports give you a portable package of your GitLab data that works in offline environments. This migration method preserves most project data, including repositories, issues, merge requests, and comments.", "Use file exports to:", "Migrate between offline environments.", "Project import and export administration Rake tasks", "Migrating GitLab groups", "Group import and export API", "Migrate groups by direct transfer", "Was this page helpful?" ]
+} ]

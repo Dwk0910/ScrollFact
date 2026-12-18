@@ -1,0 +1,10 @@
+{
+  "preparedAtUtc": "2026-12-06T19:18:07.182912+00:00",
+  "baseline": "B845 blender-graph-lite-stream, full19",
+  "sameCaseSha256": "cb68fcb38e3aedc8142df201deed23b42b9300e14534019df8e8e7f239edb4f7",
+  "onlyIntendedChange": "two new failure lessons appended to prior101",
+  "fixedRubric": "original-frozen-criteria.json",
+  "targets19And30NotDirectlyInNewLesson": true,
+  "knownArticleAndDevelopmentRegression": true,
+  "notUnseenOrCausalProof": true
+}

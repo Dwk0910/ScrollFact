@@ -1,0 +1,101 @@
+{
+  "requestAudits": [
+    {
+      "request": "default-sync-full-lessons-context-review-request.json",
+      "examples": 93,
+      "missing": [],
+      "markerCount": 1,
+      "systemSha256": "406f42131535f9c06526b832cba51786f5ddc22b8a652fdf5d1cb8341affc1bd"
+    },
+    {
+      "request": "question-sync-full-lessons-context-repair-request.json",
+      "examples": 93,
+      "missing": [],
+      "markerCount": 1,
+      "systemSha256": "c59bf2946d02be2db5b2d1afb9e102ddeba8229385fdbfcdae6cb86efc879106"
+    },
+    {
+      "request": "question-sync-full-lessons-context-review-request.json",
+      "examples": 93,
+      "missing": [],
+      "markerCount": 1,
+      "systemSha256": "bf34df76027d1426e238f0b9379ffa37761049172eb643008a1ce468767e3dc7"
+    }
+  ],
+  "runs": [
+    {
+      "label": "question-sync-full-lessons",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "production-context-review",
+      "questionReview": true,
+      "status": "review_partial",
+      "httpCalls": 2,
+      "elapsedMs": 43067,
+      "usage": {
+        "promptTokenCount": 60717,
+        "outputIncludingThoughts": 20218
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 22880,
+          "inputTokens": 28435,
+          "outputTokens": 4870,
+          "thinkingTokens": 5944
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 19626,
+          "inputTokens": 32282,
+          "outputTokens": 4043,
+          "thinkingTokens": 5361
+        }
+      ],
+      "caseSha256": "d89a89d373549bda7eed7b92440ccfc3ab45c8102220f1dbf0efb36a784f5dab",
+      "productionPromptSha256": "bf34df76027d1426e238f0b9379ffa37761049172eb643008a1ce468767e3dc7"
+    },
+    {
+      "label": "default-sync-full-lessons",
+      "model": "gemini-3.5-flash-lite",
+      "contract": "production-context-review",
+      "questionReview": null,
+      "status": "review_completed_not_quality_pass",
+      "httpCalls": 2,
+      "elapsedMs": 35818,
+      "usage": {
+        "outputIncludingThoughts": 9652,
+        "promptTokenCount": 28031
+      },
+      "attempts": [
+        {
+          "number": 1,
+          "model": "gemini-3.5-flash-lite",
+          "http": 503,
+          "classification": "HTTP_503",
+          "elapsedMs": 12638,
+          "inputTokens": null,
+          "outputTokens": null,
+          "thinkingTokens": null
+        },
+        {
+          "number": 2,
+          "model": "gemini-3.5-flash-lite",
+          "http": 200,
+          "classification": "PROTOCOL_RECEIVED",
+          "elapsedMs": 21764,
+          "inputTokens": 28031,
+          "outputTokens": 2468,
+          "thinkingTokens": 7184
+        }
+      ],
+      "caseSha256": "d89a89d373549bda7eed7b92440ccfc3ab45c8102220f1dbf0efb36a784f5dab",
+      "productionPromptSha256": "406f42131535f9c06526b832cba51786f5ddc22b8a652fdf5d1cb8341affc1bd"
+    }
+  ]
+}

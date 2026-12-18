@@ -1,0 +1,28 @@
+{
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "토론의 제목으로, 본문의 핵심 질문 주제를 제시하는 내비게이션 성격의 문구이며 별도의 사실 주장이 포함되어 있지 않음."
+  }, {
+    "sourceId" : "section-1",
+    "status" : "reviewed",
+    "finding" : "no_claim",
+    "relatedSourceIds" : [ ],
+    "reason" : "질문 주제임을 나타내는 단순 레이블 성격의 구절임."
+  }, {
+    "sourceId" : "section-2",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "작성자가 포크를 비공개로 만드는 방법을 찾지 못해 불가능할 것으로 예상한다는 독립적인 개인의 생각을 나타냄."
+  }, {
+    "sourceId" : "section-3",
+    "status" : "reviewed",
+    "finding" : "self_contained",
+    "relatedSourceIds" : [ ],
+    "reason" : "공개 저장소 포크를 비공개로 만들 수 있는지에 대한 질문과, 작업 중인 상태(WIP)에서 코드가 깨져 불만이 제기되었던 배경을 설명하는 자립적인 내용임."
+  } ],
+  "decisions" : [ ]
+}

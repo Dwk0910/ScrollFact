@@ -1,0 +1,15 @@
+{
+  "baseline": "B842",
+  "candidate": "B844",
+  "onlyParsedUserInputDifference": "context.definitionLists",
+  "sourceTextIdsOrderAndOtherContextUnchanged": true,
+  "systemInstructionsExactlyEqual": true,
+  "generationConfigEqual": true,
+  "sourceUnitsIncludingTitle": 49,
+  "inspectionIdsExactlyEqual": true,
+  "definitionLists": 7,
+  "definitionEntries": 15,
+  "evaluationCriteriaNotSent": true,
+  "providerReturnedStop": true,
+  "reasoning": "raw output reviewed separately from improved post-validation; one sample cannot establish causal effect or reproduction rate"
+}

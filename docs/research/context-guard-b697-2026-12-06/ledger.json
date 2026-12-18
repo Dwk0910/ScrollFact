@@ -1,0 +1,36 @@
+[ {
+  "label" : "firefox-unseen",
+  "model" : "gemini-3.5-flash-lite",
+  "credential" : "existing",
+  "startedAt" : 1796529567735,
+  "contract" : "production-context-review",
+  "caseSha256" : "771e27ea6311d2fe5e9dd831cff7d2712ad3cd0744e20618be801b09f73164d8",
+  "promptSha256" : "9d00576241609751392c3a6b2c300a78d38f35edfd319f24dff1002b1ccdf358",
+  "sourceCount" : 22,
+  "sourceCharacters" : 5026,
+  "thinkingLevel" : "provider_default",
+  "schemaMode" : "constrained",
+  "attemptMs" : 30000,
+  "budgetMs" : 90000,
+  "maximumHttpCalls" : 3,
+  "requestImplementation" : "ContextGuardReviewer",
+  "usage" : {
+    "promptTokenCount" : 2801,
+    "outputIncludingThoughts" : 7031
+  },
+  "status" : "review_completed_not_quality_pass",
+  "attempts" : [ {
+    "number" : 1,
+    "model" : "gemini-3.5-flash-lite",
+    "http" : 200,
+    "classification" : "PROTOCOL_RECEIVED",
+    "elapsedMs" : 16627,
+    "inputTokens" : 2801,
+    "outputTokens" : 2393,
+    "thinkingTokens" : 4638
+  } ],
+  "httpCalls" : 1,
+  "finishedAt" : 1796529584892,
+  "requestId" : "96692924-e4ff-4112-b7dd-824fccded1b9",
+  "elapsedMs" : 17157
+} ]

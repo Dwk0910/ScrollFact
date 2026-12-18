@@ -1,0 +1,3198 @@
+{
+  "status" : "inventory_not_linked_not_quality_proof",
+  "candidates" : [ {
+    "id" : "section-1:condition-1",
+    "sourceId" : "section-1",
+    "quote" : "Tier: Free, Premium, Ultimate",
+    "kind" : "condition",
+    "reason" : "해당 기능이나 문서가 적용되는 구독 티어 범위를 나타냅니다."
+  }, {
+    "id" : "section-2:condition-1",
+    "sourceId" : "section-2",
+    "quote" : "Offering: GitLab.com, GitLab Self-Managed, GitLab Dedicated",
+    "kind" : "condition",
+    "reason" : "해당 기능이 지원되는 GitLab 배포 방식을 나타냅니다."
+  }, {
+    "id" : "section-3:condition-1",
+    "sourceId" : "section-3",
+    "quote" : "This migration method preserves most project data, including repositories, issues, merge requests, and comments.",
+    "kind" : "definition",
+    "reason" : "파일 수출 방식을 사용할 때 보존되는 프로젝트 데이터의 정의와 범위를 설명합니다."
+  }, {
+    "id" : "section-5:condition-1",
+    "sourceId" : "section-5",
+    "quote" : "Migrate between offline environments.",
+    "kind" : "condition",
+    "reason" : "파일 수출을 활용할 수 있는 상황 조건을 나타냅니다."
+  }, {
+    "id" : "section-6:condition-1",
+    "sourceId" : "section-6",
+    "quote" : "Move specific projects without their entire group structure.",
+    "kind" : "condition",
+    "reason" : "파일 수출을 활용하는 상황 조건을 나타냅니다."
+  }, {
+    "id" : "section-7:condition-1",
+    "sourceId" : "section-7",
+    "quote" : "Direct transfer remains the recommended migration method for most situations.",
+    "kind" : "condition",
+    "reason" : "대부분의 상황에서 우선 권장되는 마이그레이션 방법을 규정합니다."
+  }, {
+    "id" : "section-8:condition-1",
+    "sourceId" : "section-8",
+    "quote" : "You should not use project export files to back up your data. Using project export files for backups does not always work, and not all items are exported.",
+    "kind" : "limit",
+    "reason" : "프로젝트 수출 파일을 백업 용도로 사용하는 것을 금지하며, 항상 작동하지 않고 일부 항목만 수출된다는 한계를 제시합니다."
+  }, {
+    "id" : "section-9:condition-1",
+    "sourceId" : "section-9",
+    "quote" : "Due to a known issue, you might encounter a PG::QueryCanceled: ERROR: canceling statement due to statement timeout error. For more information, see the troubleshooting documentation.",
+    "kind" : "uncertainty",
+    "reason" : "알려진 이슈로 인해 타임아웃 오류가 발생할 수 있음을 나타냅니다."
+  }, {
+    "id" : "section-10:condition-1",
+    "sourceId" : "section-10",
+    "quote" : "In GitLab 17.0, 17.1, and 17.2, imported epics and work items are mapped to the importing user rather than the original author.",
+    "kind" : "exception",
+    "reason" : "GitLab 17.0, 17.1, 17.2 버전에서는 원래 작성자가 아닌 가져오는 사용자로 매핑되는 예외 상황을 규정합니다."
+  }, {
+    "id" : "section-11:condition-1",
+    "sourceId" : "section-11",
+    "quote" : "For merge requests, only the latest diff is preserved during import or export. After importing or exporting a project, only the latest diff version and the latest pipeline in merge requests are visible.",
+    "kind" : "limit",
+    "reason" : "가져오기 및 내보내기 시 최신 diff와 최신 파이프라인만 보존 및 표시된다는 제한을 둡니다."
+  }, {
+    "id" : "section-12:condition-1",
+    "sourceId" : "section-12",
+    "quote" : "Imported milestones with titles matching existing milestones within the destination namespace will have titles updated upon import. The new title will be appended with a unique suffix. For example, 18.0 will become 18.0 (imported-3d-1770206299). To avoid this, rename the milestone in the source group or project before initiating a direct transfer.",
+    "kind" : "condition",
+    "reason" : "대상 네임스페이스에 동일한 마일스톤 이름이 있을 경우 고유 접미사가 붙으며, 이를 피하기 위한 사전 이름 변경 조건을 명시합니다."
+  }, {
+    "id" : "section-13:condition-1",
+    "sourceId" : "section-13",
+    "quote" : "Existing projects can be exported to a file and then imported into another GitLab instance.",
+    "kind" : "definition",
+    "reason" : "프로젝트 수출입의 기본 정의와 방식을 설명합니다."
+  }, {
+    "id" : "section-14:condition-1",
+    "sourceId" : "section-14",
+    "quote" : "The requirements for preserving user contributions depend on whether you’re migrating to GitLab.com or to a GitLab Self-Managed instance.",
+    "kind" : "condition",
+    "reason" : "사용자 기여도 보존 요건이 대상 인스턴스 환경(GitLab.com vs Self-Managed)에 따라 달라진다는 조건을 설명합니다."
+  }, {
+    "id" : "section-15:condition-1",
+    "sourceId" : "section-15",
+    "quote" : "When migrating projects by using file exports, an administrator’s access token is required for user contributions to map correctly.",
+    "kind" : "condition",
+    "reason" : "사용자 기여도가 올바르게 매핑되기 위해 관리자 액세스 토큰이 필요하다는 전제 조건을 나타냅니다."
+  }, {
+    "id" : "section-16:condition-1",
+    "sourceId" : "section-16",
+    "quote" : "Therefore, user contributions don’t map correctly when importing file exports from a GitLab Self-Managed instance to GitLab.com, except for enterprise users of the top-level group. Instead, all GitLab user associations (such as comment author) are changed to the user importing the project.",
+    "kind" : "exception",
+    "reason" : "최상위 그룹 엔터프라이즈 사용자를 제외하고는 사용자 연결이 가져오기를 수행한 사용자 기준으로 변경된다는 예외 및 규칙을 명시합니다."
+  }, {
+    "id" : "section-17:condition-1",
+    "sourceId" : "section-17",
+    "quote" : "Migrate by using direct transfer.",
+    "kind" : "condition",
+    "reason" : "기여도 히스토리 보존을 위한 대안적 마이그레이션 방법을 제시합니다."
+  }, {
+    "id" : "section-18:condition-1",
+    "sourceId" : "section-18",
+    "quote" : "Consider engaging Professional Services. For more information, see the Professional Services catalog.",
+    "kind" : "condition",
+    "reason" : "기여도 보존 등을 위해 Professional Services를 활용할 수 있는 대안을 제시합니다."
+  }, {
+    "id" : "section-19:condition-1",
+    "sourceId" : "section-19",
+    "quote" : "Tier: Premium, Ultimate",
+    "kind" : "condition",
+    "reason" : "엔터프라이즈 사용자 매핑 기능이 지원되는 구독 티어 조건을 나타냅니다."
+  }, {
+    "id" : "section-20:condition-1",
+    "sourceId" : "section-20",
+    "quote" : "Offering: GitLab.com",
+    "kind" : "condition",
+    "reason" : "엔터프라이즈 사용자 매핑 기능이 제공되는 배포 환경 조건을 나타냅니다."
+  }, {
+    "id" : "section-21:condition-1",
+    "sourceId" : "section-21",
+    "quote" : "The availability of this feature is controlled by a feature flag.",
+    "kind" : "condition",
+    "reason" : "기능 플래그 설정에 따라 기능 사용 여부가 결정된다는 조건을 설명합니다."
+  }, {
+    "id" : "section-22:condition-1",
+    "sourceId" : "section-22",
+    "quote" : "On GitLab.com, an Owner of a top-level group with a verified domain can keep the memberships and contributions of enterprise users when importing file exports into that group or its subgroups, without an administrator.",
+    "kind" : "condition",
+    "reason" : "관리자 없이 엔터프라이즈 사용자 멤버십 및 기여를 유지할 수 있는 주체와 그룹 조건(검증된 도메인 소유자 및 해당 그룹/하위그룹 가져오기)을 규정합니다."
+  }, {
+    "id" : "section-24:condition-1",
+    "sourceId" : "section-24",
+    "quote" : "The user’s public email on the source instance must match their primary email on GitLab.com. If users can’t set a public email on the source instance, you can add their emails to the export file instead.",
+    "kind" : "condition",
+    "reason" : "소스 인스턴스의 공개 이메일과 GitLab.com의 기본 이메일이 일치해야 하며, 설정할 수 없는 경우 수출 파일에 직접 추가할 수 있다는 대안을 규정합니다."
+  }, {
+    "id" : "section-25:condition-1",
+    "sourceId" : "section-25",
+    "quote" : "The user must be active or deactivated. Blocked, banned, and pending approval users are not mapped.",
+    "kind" : "condition",
+    "reason" : "활성(active) 또는 비활성화(deactivated) 상태의 사용자만 매핑되며 차단, 금지, 승인 대기 사용자는 제외된다는 자격 및 예외를 명시합니다."
+  }, {
+    "id" : "section-26:condition-1",
+    "sourceId" : "section-26",
+    "quote" : "The user must not be a bot or service account.",
+    "kind" : "condition",
+    "reason" : "봇이나 서비스 계정이 아니어야 한다는 사용자 자격 조건을 명시합니다."
+  }, {
+    "id" : "section-27:condition-1",
+    "sourceId" : "section-27",
+    "quote" : "You must have the Owner role for the top-level group as a direct member.",
+    "kind" : "condition",
+    "reason" : "직접 멤버로서 최상위 그룹의 Owner 역할을 보유해야 한다는 자격 조건을 나타냅니다."
+  }, {
+    "id" : "section-28:condition-1",
+    "sourceId" : "section-28",
+    "quote" : "You must import into an existing top-level group or one of its subgroups. A new top-level group has no enterprise users.",
+    "kind" : "condition",
+    "reason" : "새로운 최상위 그룹에는 엔터프라이즈 사용자가 없으므로 기존 최상위 그룹 또는 하위 그룹으로 가져와야 한다는 위치 조건을 명시합니다."
+  }, {
+    "id" : "section-29:condition-1",
+    "sourceId" : "section-29",
+    "quote" : "Custom roles from the source instance are not imported, including custom roles that do not use a seat. Members with a custom role get its base role instead, and seat checks use the base role.",
+    "kind" : "exception",
+    "reason" : "커스텀 역할이 가져와지지 않으며 대신 기본 역할로 부여된다는 예외 규칙을 설명합니다."
+  }, {
+    "id" : "section-30:condition-1",
+    "sourceId" : "section-30",
+    "quote" : "In the following cases, contributions are still mapped to the enterprise users, but none of them are added as members:",
+    "kind" : "exception",
+    "reason" : "기여도는 매핑되나 멤버 추가는 제외되는 예외적인 상황들의 공통 조건입니다."
+  }, {
+    "id" : "section-31:condition-1",
+    "sourceId" : "section-31",
+    "quote" : "You import a project into a group that has the Users cannot be added to projects in this group setting turned on.",
+    "kind" : "condition",
+    "reason" : "특정 그룹 설정으로 인해 멤버 추가가 제한되는 상황 조건을 규정합니다."
+  }, {
+    "id" : "section-32:condition-1",
+    "sourceId" : "section-32",
+    "quote" : "Restricted access is turned on, and the new billable members would exceed the seats in your subscription.",
+    "kind" : "condition",
+    "reason" : "제한된 접근 설정이 켜져 있고 유료 멤버가 구독 좌석을 초과하는 조건에서의 제한을 설명합니다."
+  }, {
+    "id" : "section-35:condition-1",
+    "sourceId" : "section-35",
+    "quote" : "The owner of the project’s top-level group should export the project so that the information of all members (direct and inherited) with access to the project can be included in the exported file. Project maintainers and owners can initiate the project export. However, only direct members of a project are then exported.",
+    "kind" : "condition",
+    "reason" : "상속된 멤버 정보를 포함하려면 최상위 그룹 오너가 수출해야 하며, 프로젝트 유지 관리자 및 오너가 시작할 수 있으나 실제로는 프로젝트의 직접 멤버만 수출된다는 조건을 명시합니다."
+  }, {
+    "id" : "section-36:condition-1",
+    "sourceId" : "section-36",
+    "quote" : "An administrator must perform the import.",
+    "kind" : "condition",
+    "reason" : "가져오기 작업을 수행할 수 있는 주체 자격 조건을 나타냅니다."
+  }, {
+    "id" : "section-37:condition-1",
+    "sourceId" : "section-37",
+    "quote" : "Required users must exist on the destination GitLab instance. An administrator can create confirmed users either in bulk in a Rails console or one by one in the UI.",
+    "kind" : "condition",
+    "reason" : "목표 인스턴스에 필요한 사용자가 존재해야 하며, 관리자가 생성할 수 있다는 전제 조건을 명시합니다."
+  }, {
+    "id" : "section-38:condition-1",
+    "sourceId" : "section-38",
+    "quote" : "Users must set a public email in their profiles on the source GitLab instance that matches their confirmed primary email address on the destination GitLab instance. You can also manually add users' public emails by editing project export files.",
+    "kind" : "condition",
+    "reason" : "소스와 목적지 이메일이 일치해야 하며, 수출 파일을 수정하여 수동으로 추가할 수 있다는 대안을 규정합니다."
+  }, {
+    "id" : "section-39:condition-1",
+    "sourceId" : "section-39",
+    "quote" : "In GitLab 18.4 and later, when you create direct memberships while importing a project directly into an existing group, the Users cannot be added to projects in this group setting is respected.",
+    "kind" : "condition",
+    "reason" : "GitLab 18.4 이상 버전에서 프로젝트를 그룹으로 직접 가져올 때 특정 그룹 설정이 적용된다는 시간 및 기능 버전을 규정합니다."
+  }, {
+    "id" : "section-40:condition-1",
+    "sourceId" : "section-40",
+    "quote" : "When the email of an existing user matches the email of an imported user, that user is added as a direct member to the imported project.",
+    "kind" : "condition",
+    "reason" : "이메일 일치 조건에 따라 직접 멤버로 추가되는 규칙을 설명합니다."
+  }, {
+    "id" : "section-41:condition-1",
+    "sourceId" : "section-41",
+    "quote" : "If any of the previous conditions are not met, user contributions are not mapped correctly. Instead, all GitLab user associations are changed to the user who performed the import. That user becomes an author of merge requests created by other users.",
+    "kind" : "exception",
+    "reason" : "앞의 조건들이 충족되지 않으면 기여도가 바르게 매핑되지 않고 가져온 사용자에게 연결된다는 예외적 결과와 보충 설명 처리 방식을 명시합니다."
+  }, {
+    "id" : "section-42:condition-1",
+    "sourceId" : "section-42",
+    "quote" : "Added for comments, merge request approvals, linked tasks, and items.",
+    "kind" : "condition",
+    "reason" : "원래 작성자를 언급하는 보충 코멘트가 추가되는 구체적 항목 범위를 나타냅니다."
+  }, {
+    "id" : "section-43:condition-1",
+    "sourceId" : "section-43",
+    "quote" : "Not added for the merge request or issue creator, added or removed labels, and merged-by information.",
+    "kind" : "exception",
+    "reason" : "생성자, 라벨 변경, 병합자 정보 등에는 보충 코멘트가 추가되지 않는다는 예외 범위를 명시합니다."
+  }, {
+    "id" : "section-45:condition-1",
+    "sourceId" : "section-45",
+    "quote" : "Manually add users’ public emails to the project_members.ndjson file. Set public_email in each member’s user object. For group exports, members are in the tree/groups/<group_id>/members.ndjson file.",
+    "kind" : "definition",
+    "reason" : "이메일 추가를 위해 수정해야 하는 파일명과 객체 속성 명칭을 정의합니다."
+  }, {
+    "id" : "section-46:condition-1",
+    "sourceId" : "section-46",
+    "quote" : "Trim CI pipelines by removing lines from the ci_pipelines.ndjson file.",
+    "kind" : "definition",
+    "reason" : "CI 파이프라인 정리를 위해 편집해야 하는 파일명을 정의합니다."
+  }, {
+    "id" : "section-48:condition-1",
+    "sourceId" : "section-48",
+    "quote" : "Extract the exported .tar.gz file.",
+    "kind" : "condition",
+    "reason" : "수출된 파일 포맷(.tar.gz)과 해제 작업 조건을 설명합니다."
+  }, {
+    "id" : "section-49:condition-1",
+    "sourceId" : "section-49",
+    "quote" : "Edit the appropriate file. For example, tree/project/project_members.ndjson.",
+    "kind" : "definition",
+    "reason" : "편집할 파일의 경로와 형식을 지정합니다."
+  }, {
+    "id" : "section-50:condition-1",
+    "sourceId" : "section-50",
+    "quote" : "Compress the files back to a .tar.gz file.",
+    "kind" : "condition",
+    "reason" : "수정 후 다시 압축해야 하는 파일 형식을 명시합니다."
+  }, {
+    "id" : "section-51:condition-1",
+    "sourceId" : "section-51",
+    "quote" : "You can also make sure that all members were exported by checking the project_members.ndjson file.",
+    "kind" : "condition",
+    "reason" : "멤버 수출 확인을 위해 검사해야 할 파일 명칭을 지정합니다."
+  }, {
+    "id" : "section-52:condition-1",
+    "sourceId" : "section-52",
+    "quote" : "Project file exports are in NDJSON format.",
+    "kind" : "definition",
+    "reason" : "프로젝트 파일 수출물의 파일 포맷이 NDJSON임을 정의합니다."
+  }, {
+    "id" : "section-53:condition-1",
+    "sourceId" : "section-53",
+    "quote" : "You can import project file exports that were exported from a version of GitLab up to two minor versions behind.",
+    "kind" : "limit",
+    "reason" : "최대 2개 마이너 버전 뒤처진 버전까지만 가져오기가 호환된다는 버전에 따른 제한을 명시합니다."
+  }, {
+    "id" : "section-55:condition-1",
+    "sourceId" : "section-55",
+    "quote" : "Destination version",
+    "kind" : "definition",
+    "reason" : "버전 호환성 표에서 대상을 가리키는 열 제목을 정의합니다."
+  }, {
+    "id" : "section-56:condition-1",
+    "sourceId" : "section-56",
+    "quote" : "Compatible source versions",
+    "kind" : "definition",
+    "reason" : "버전 호환성 표에서 호환되는 소스 버전을 가리키는 열 제목을 정의합니다."
+  }, {
+    "id" : "section-57:condition-1",
+    "sourceId" : "section-57",
+    "quote" : "13.0",
+    "kind" : "condition",
+    "reason" : "특정 대상 버전 값을 나타냅니다."
+  }, {
+    "id" : "section-58:condition-1",
+    "sourceId" : "section-58",
+    "quote" : "13.0, 12.10, 12.9",
+    "kind" : "limit",
+    "reason" : "13.0 버전으로 가져올 때 허용되는 소스 버전들의 한계를 규정합니다."
+  }, {
+    "id" : "section-59:condition-1",
+    "sourceId" : "section-59",
+    "quote" : "13.1",
+    "kind" : "condition",
+    "reason" : "특정 대상 버전 값을 나타냅니다."
+  }, {
+    "id" : "section-60:condition-1",
+    "sourceId" : "section-60",
+    "quote" : "13.1, 13.0, 12.10",
+    "kind" : "limit",
+    "reason" : "13.1 버전으로 가져올 때 허용되는 소스 버전들의 한계를 규정합니다."
+  }, {
+    "id" : "section-61:condition-1",
+    "sourceId" : "section-61",
+    "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+    "kind" : "condition",
+    "reason" : "해당 설정이 필요한 배포 환경 조건을 나타냅니다."
+  }, {
+    "id" : "section-63:condition-1",
+    "sourceId" : "section-63",
+    "quote" : "Enable file exports on the source instance.",
+    "kind" : "condition",
+    "reason" : "소스 인스턴스 측에서 파일 수출 기능이 켜져 있어야 한다는 사전 조건을 명시합니다."
+  }, {
+    "id" : "section-64:condition-1",
+    "sourceId" : "section-64",
+    "quote" : "Enable file exports as an import source for the destination instance. On GitLab.com, file exports are already enabled as an import source.",
+    "kind" : "condition",
+    "reason" : "목적지 인스턴스에서 파일 수출을 가져오기 소스로 활성화해야 하며, GitLab.com은 이미 활성화되어 있다는 예외 및 조건을 규정합니다."
+  }, {
+    "id" : "section-71:condition-1",
+    "sourceId" : "section-71",
+    "quote" : "You can export projects from the Community Edition to the Enterprise Edition and vice versa, assuming compatibility is met.",
+    "kind" : "condition",
+    "reason" : "CE와 EE 간 상호 수출입이 버전 호환성 충족을 전제로 허용됨을 규정합니다."
+  }, {
+    "id" : "section-72:condition-1",
+    "sourceId" : "section-72",
+    "quote" : "If you’re exporting a project from the Enterprise Edition to the Community Edition, you might lose data that is retained only in the Enterprise Edition. For more information, see reverting from EE to CE.",
+    "kind" : "uncertainty",
+    "reason" : "EE에서 CE로 내보낼 때 엔터프라이즈 전용 데이터가 손실될 가능성이 있음을 설명합니다."
+  }, {
+    "id" : "section-73:condition-1",
+    "sourceId" : "section-73",
+    "quote" : "Before you can import a project, you must export it.",
+    "kind" : "condition",
+    "reason" : "가져오기 작업 수행 전에 수출이 선행되어야 한다는 필수 선결 조건을 명시합니다."
+  }, {
+    "id" : "section-75:condition-1",
+    "sourceId" : "section-75",
+    "quote" : "Review the list of items that are exported. Not all items are exported.",
+    "kind" : "limit",
+    "reason" : "모든 항목이 수출 대상에 포함되지는 않으므로 수출 목록 검토가 필요하다는 제한 사항을 규정합니다."
+  }, {
+    "id" : "section-76:condition-1",
+    "sourceId" : "section-76",
+    "quote" : "You must have the Maintainer or Owner role for the project.",
+    "kind" : "condition",
+    "reason" : "프로젝트 수출을 수행하기 위해 필요한 권한 자격 조건을 나타냅니다."
+  }, {
+    "id" : "section-77:condition-1",
+    "sourceId" : "section-77",
+    "quote" : "For significantly improved performance for repositories with a large number of Git references, use GitLab 18.0 or later.",
+    "kind" : "condition",
+    "reason" : "대규모 Git 참조가 있는 저장소에서 성능 향상을 얻기 위한 버전 조건을 설명합니다."
+  }, {
+    "id" : "section-86:condition-1",
+    "sourceId" : "section-86",
+    "quote" : "To leave out data such as issues, merge requests, or uploads, use excluded_relations in the project export API. You cannot exclude relations when you export from the UI.",
+    "kind" : "limit",
+    "reason" : "UI 수출에서는 관계 데이터를 제외할 수 없고 API를 이용해야 한다는 기능적 제한을 명시합니다."
+  }, {
+    "id" : "section-87:condition-1",
+    "sourceId" : "section-87",
+    "quote" : "The export is generated in your configured shared_path (by default, in <shared_path>/tmp/gitlab_exports), and then either:",
+    "kind" : "definition",
+    "reason" : "수출 파일이 생성되는 기본 경로 설정을 정의합니다."
+  }, {
+    "id" : "section-88:condition-1",
+    "sourceId" : "section-88",
+    "quote" : "Moved to your configured uploads_directory.",
+    "kind" : "condition",
+    "reason" : "수출 파일의 저장 위치 이동 규칙을 설명합니다."
+  }, {
+    "id" : "section-89:condition-1",
+    "sourceId" : "section-89",
+    "quote" : "Uploaded to object storage.",
+    "kind" : "condition",
+    "reason" : "수출 파일의 대체 저장 방식을 설명합니다."
+  }, {
+    "id" : "section-90:condition-1",
+    "sourceId" : "section-90",
+    "quote" : "Every 24 hours, a worker deletes these export files.",
+    "kind" : "limit",
+    "reason" : "수출 파일이 영구 보관되지 않고 24시간마다 삭제된다는 시간상 제한을 명시합니다."
+  }, {
+    "id" : "section-91:condition-1",
+    "sourceId" : "section-91",
+    "quote" : "On GitLab instances with separate Sidekiq, Gitaly, and GitLab application (Rails) nodes, the directory specified in the shared_path setting must be available to all nodes.",
+    "kind" : "condition",
+    "reason" : "분리된 노드 환경에서 공유 경로 설정이 모든 노드에 공유되어야 한다는 필수 인프라 조건을 설명합니다."
+  }, {
+    "id" : "section-92:condition-1",
+    "sourceId" : "section-92",
+    "quote" : "The temporary directory on your Sidekiq nodes must have enough free space for the largest relation archive and its extracted contents.",
+    "kind" : "limit",
+    "reason" : "Sidekiq 노드의 임시 저장소에 아카이브 압축 해제를 위한 충분한 여유 공간이 필요하다는 자원적 한계를 명시합니다."
+  }, {
+    "id" : "section-96:condition-1",
+    "sourceId" : "section-96",
+    "quote" : "For a quick overview, items that are exported include:",
+    "kind" : "definition",
+    "reason" : "내보내기에 포함되는 항목의 범위를 정의합니다."
+  }, {
+    "id" : "section-97:condition-1",
+    "sourceId" : "section-97",
+    "quote" : "Project and wiki repositories",
+    "kind" : "limit",
+    "reason" : "내보내기 대상 항목의 종류를 제한합니다."
+  }, {
+    "id" : "section-98:condition-1",
+    "sourceId" : "section-98",
+    "quote" : "Project uploads",
+    "kind" : "limit",
+    "reason" : "내보내기 대상 항목의 종류를 제한합니다."
+  }, {
+    "id" : "section-99:condition-1",
+    "sourceId" : "section-99",
+    "quote" : "Project configuration, excluding integrations",
+    "kind" : "exception",
+    "reason" : "프로젝트 구성 중 통합 항목이 제외된다는 예외를 명시합니다."
+  }, {
+    "id" : "section-100:condition-1",
+    "sourceId" : "section-100",
+    "quote" : "Issues",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-101:condition-1",
+    "sourceId" : "section-101",
+    "quote" : "Issue comments",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-102:condition-1",
+    "sourceId" : "section-102",
+    "quote" : "Issue iterations",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-103:condition-1",
+    "sourceId" : "section-103",
+    "quote" : "Issue resource state events",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-104:condition-1",
+    "sourceId" : "section-104",
+    "quote" : "Issue resource milestone events",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-105:condition-1",
+    "sourceId" : "section-105",
+    "quote" : "Issue resource iteration events",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-106:condition-1",
+    "sourceId" : "section-106",
+    "quote" : "An issue keeps its iteration only if the destination group or one of its ancestors has an iteration cadence with the same title, and that cadence has an iteration with the same internal ID, start date, and due date. Otherwise, the issue is imported without the iteration.",
+    "kind" : "condition",
+    "reason" : "이슈가 반복 주기를 유지하기 위한 필수 조건을 규정하고, 충족되지 않을 때의 예외 처리를 설명합니다."
+  }, {
+    "id" : "section-107:condition-1",
+    "sourceId" : "section-107",
+    "quote" : "Merge requests",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-108:condition-1",
+    "sourceId" : "section-108",
+    "quote" : "Merge request diffs",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-109:condition-1",
+    "sourceId" : "section-109",
+    "quote" : "Merge request comments",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-110:condition-1",
+    "sourceId" : "section-110",
+    "quote" : "Merge request resource state events",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-111:condition-1",
+    "sourceId" : "section-111",
+    "quote" : "Merge request multiple assignees",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-112:condition-1",
+    "sourceId" : "section-112",
+    "quote" : "Merge request reviewers",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-113:condition-1",
+    "sourceId" : "section-113",
+    "quote" : "Merge request approvers",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-114:condition-1",
+    "sourceId" : "section-114",
+    "quote" : "Commit comments",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-115:condition-1",
+    "sourceId" : "section-115",
+    "quote" : "Labels",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-116:condition-1",
+    "sourceId" : "section-116",
+    "quote" : "Milestones",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-117:condition-1",
+    "sourceId" : "section-117",
+    "quote" : "Snippets",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-118:condition-1",
+    "sourceId" : "section-118",
+    "quote" : "Releases",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-119:condition-1",
+    "sourceId" : "section-119",
+    "quote" : "Time tracking and other project entities",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-120:condition-1",
+    "sourceId" : "section-120",
+    "quote" : "Design management files and data",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-121:condition-1",
+    "sourceId" : "section-121",
+    "quote" : "LFS objects",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-122:condition-1",
+    "sourceId" : "section-122",
+    "quote" : "Issue boards",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-123:condition-1",
+    "sourceId" : "section-123",
+    "quote" : "CI/CD pipelines (archived)",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-124:condition-1",
+    "sourceId" : "section-124",
+    "quote" : "Pipeline schedules (inactive and assigned to the user who initiated the import)",
+    "kind" : "limit",
+    "reason" : "내보내기 항목의 상태 및 할당 조건을 제한합니다."
+  }, {
+    "id" : "section-125:condition-1",
+    "sourceId" : "section-125",
+    "quote" : "Protected branches and tags",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-126:condition-1",
+    "sourceId" : "section-126",
+    "quote" : "Push rules",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-127:condition-1",
+    "sourceId" : "section-127",
+    "quote" : "Emoji reactions",
+    "kind" : "limit",
+    "reason" : "내보내기 항목 범위를 한정합니다."
+  }, {
+    "id" : "section-128:condition-1",
+    "sourceId" : "section-128",
+    "quote" : "Emoji reactions that use custom emoji are imported only if a custom emoji with the same name exists on the destination. Reactions that reference a custom emoji missing from the destination are skipped.",
+    "kind" : "condition",
+    "reason" : "대상 인스턴스에 동일한 이름의 사용자 정의 이모지가 존재해야만 가져온다는 조건을 제시합니다."
+  }, {
+    "id" : "section-129:condition-1",
+    "sourceId" : "section-129",
+    "quote" : "Direct project members (if you have the Maintainer or Owner role for the exported project’s group)",
+    "kind" : "condition",
+    "reason" : "그룹의 Maintainer 또는 Owner 역할이 있어야만 직접 프로젝트 멤버가 포함된다는 조건을 명시합니다."
+  }, {
+    "id" : "section-130:condition-1",
+    "sourceId" : "section-130",
+    "quote" : "Inherited project members as direct project members (if you have the Owner role for the exported project’s group or administrator access to the instance)",
+    "kind" : "condition",
+    "reason" : "그룹 Owner 역할이나 관리자 액세스 권한이 있어야 한다는 조건을 제시합니다."
+  }, {
+    "id" : "section-131:condition-1",
+    "sourceId" : "section-131",
+    "quote" : "Some merge request approval rules:",
+    "kind" : "limit",
+    "reason" : "내보내는 승인 규칙의 범위를 제한합니다."
+  }, {
+    "id" : "section-132:condition-1",
+    "sourceId" : "section-132",
+    "quote" : "Approvals for protected branches",
+    "kind" : "limit",
+    "reason" : "포함되는 승인 항목의 범위를 제한합니다."
+  }, {
+    "id" : "section-133:condition-1",
+    "sourceId" : "section-133",
+    "quote" : "Eligible approvers",
+    "kind" : "limit",
+    "reason" : "포함되는 승인자 항목 범위를 제한합니다."
+  }, {
+    "id" : "section-134:condition-1",
+    "sourceId" : "section-134",
+    "quote" : "Vulnerability report (introduced in GitLab 17.7)",
+    "kind" : "limit",
+    "reason" : "버전 조건에 따라 포함되는 취약점 보고서 항목을 한정합니다."
+  }, {
+    "id" : "section-135:condition-1",
+    "sourceId" : "section-135",
+    "quote" : "Items that are not exported include:",
+    "kind" : "definition",
+    "reason" : "내보내기 제외 항목의 범위를 정의합니다."
+  }, {
+    "id" : "section-136:condition-1",
+    "sourceId" : "section-136",
+    "quote" : "Child pipeline history",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-137:condition-1",
+    "sourceId" : "section-137",
+    "quote" : "Pipeline triggers",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-138:condition-1",
+    "sourceId" : "section-138",
+    "quote" : "CI/CD job traces and artifacts",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-139:condition-1",
+    "sourceId" : "section-139",
+    "quote" : "Package and container registry images",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-140:condition-1",
+    "sourceId" : "section-140",
+    "quote" : "CI/CD variables",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-141:condition-1",
+    "sourceId" : "section-141",
+    "quote" : "CI/CD job token allowlist",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-142:condition-1",
+    "sourceId" : "section-142",
+    "quote" : "Webhooks",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-143:condition-1",
+    "sourceId" : "section-143",
+    "quote" : "Any encrypted tokens",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-144:condition-1",
+    "sourceId" : "section-144",
+    "quote" : "Number of required approvals",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-145:condition-1",
+    "sourceId" : "section-145",
+    "quote" : "Repository size limits",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-146:condition-1",
+    "sourceId" : "section-146",
+    "quote" : "Deploy keys allowed to push to protected branches",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-147:condition-1",
+    "sourceId" : "section-147",
+    "quote" : "Secure files",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-148:condition-1",
+    "sourceId" : "section-148",
+    "quote" : "Activity logs for Git-related events (for example, pushing and creating tags)",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-149:condition-1",
+    "sourceId" : "section-149",
+    "quote" : "Security policies associated with your project",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-150:condition-1",
+    "sourceId" : "section-150",
+    "quote" : "Links between issues and linked items",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-151:condition-1",
+    "sourceId" : "section-151",
+    "quote" : "Links to related merge requests",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-152:condition-1",
+    "sourceId" : "section-152",
+    "quote" : "Pipeline schedule variables",
+    "kind" : "exception",
+    "reason" : "내보내기 제외 항목 예외를 지정합니다."
+  }, {
+    "id" : "section-153:condition-1",
+    "sourceId" : "section-153",
+    "quote" : "The amount of data you can import depends on the maximum import file size:",
+    "kind" : "limit",
+    "reason" : "가져올 수 있는 데이터 양에 대한 제한 조건을 안내합니다."
+  }, {
+    "id" : "section-154:condition-1",
+    "sourceId" : "section-154",
+    "quote" : "On GitLab Self-Managed, administrators can set maximum import file size.",
+    "kind" : "condition",
+    "reason" : "Self-Managed 환경에서 관리자에 의한 설정 가능 여부를 나타냅니다."
+  }, {
+    "id" : "section-155:condition-1",
+    "sourceId" : "section-155",
+    "quote" : "On GitLab.com, the value is set to 5 GB.",
+    "kind" : "limit",
+    "reason" : "GitLab.com 환경에서의 가져오기 파일 크기 상한을 지정합니다."
+  }, {
+    "id" : "section-156:condition-1",
+    "sourceId" : "section-156",
+    "quote" : "Only import projects from sources you trust. If you import a project from an untrusted source, it might be possible for an attacker to steal your sensitive data.",
+    "kind" : "condition",
+    "reason" : "신뢰할 수 없는 소스에서 가져올 때 발생할 수 있는 보안 위험에 대한 조건을 설명합니다."
+  }, {
+    "id" : "section-157:condition-1",
+    "sourceId" : "section-157",
+    "quote" : "You must have exported the project and its data.",
+    "kind" : "condition",
+    "reason" : "가져오기를 수행하기 위해 반드시 거쳐야 할 선행 조건을 규정합니다."
+  }, {
+    "id" : "section-158:condition-1",
+    "sourceId" : "section-158",
+    "quote" : "Compare GitLab versions and ensure you are importing to a GitLab version that is the same or later than the GitLab version you exported from.",
+    "kind" : "condition",
+    "reason" : "가져오기 대상 GitLab 버전이 소스 버전 이상이어야 한다는 버전 호환 조건을 지정합니다."
+  }, {
+    "id" : "section-159:condition-1",
+    "sourceId" : "section-159",
+    "quote" : "Review compatibility for any issues.",
+    "kind" : "condition",
+    "reason" : "호환성 검토를 선행해야 하는 조건을 제시합니다."
+  }, {
+    "id" : "section-160:condition-1",
+    "sourceId" : "section-160",
+    "quote" : "The Maintainer or Owner role on the destination group to migrate to.",
+    "kind" : "condition",
+    "reason" : "대상 그룹에서 가져오기를 수행하기 위한 최소 권한 조건을 지정합니다."
+  }, {
+    "id" : "section-161:condition-1",
+    "sourceId" : "section-161",
+    "quote" : "The tar command must be installed on both the source and destination GitLab instances.",
+    "kind" : "condition",
+    "reason" : "가져오기 및 내보내기 수행 시 시스템에 tar 명령어가 설치되어 있어야 하는 전제 조건을 규정합니다."
+  }, {
+    "id" : "section-162:condition-1",
+    "sourceId" : "section-162",
+    "quote" : "To import a project:",
+    "kind" : "definition",
+    "reason" : "프로젝트 가져오기 단계의 정의를 나타냅니다."
+  }, {
+    "id" : "section-163:condition-1",
+    "sourceId" : "section-163",
+    "quote" : "In the upper-right corner, select Create new ( ) and New project/repository.",
+    "kind" : "condition",
+    "reason" : "가져오기 시작을 위한 UI 조작 단계를 지정합니다."
+  }, {
+    "id" : "section-164:condition-1",
+    "sourceId" : "section-164",
+    "quote" : "Select Import project.",
+    "kind" : "condition",
+    "reason" : "가져오기 실행을 위한 UI 조작 조건을 명시합니다."
+  }, {
+    "id" : "section-165:condition-1",
+    "sourceId" : "section-165",
+    "quote" : "In Import project from, select GitLab export.",
+    "kind" : "condition",
+    "reason" : "가져오기 소스 지정 조건을 나타냅니다."
+  }, {
+    "id" : "section-166:condition-1",
+    "sourceId" : "section-166",
+    "quote" : "Enter your project name and URL. Then select the file you exported previously.",
+    "kind" : "condition",
+    "reason" : "프로젝트 정보 입력 및 파일 첨부 조건을 지정합니다."
+  }, {
+    "id" : "section-167:condition-1",
+    "sourceId" : "section-167",
+    "quote" : "Select Import project.",
+    "kind" : "condition",
+    "reason" : "가져오기 완료를 위한 실행 조건을 규정합니다."
+  }, {
+    "id" : "section-168:condition-1",
+    "sourceId" : "section-168",
+    "quote" : "You can query the status of an import by using the API. The query might return an import error or exceptions.",
+    "kind" : "uncertainty",
+    "reason" : "가져오기 상태 조회 시 오류나 예외가 발생할 수 있는 불확실성을 설명합니다."
+  }, {
+    "id" : "section-169:condition-1",
+    "sourceId" : "section-169",
+    "quote" : "Exported items are imported with the following changes:",
+    "kind" : "definition",
+    "reason" : "가져오기 시 발생하는 변경 사항의 정의를 설명합니다."
+  }, {
+    "id" : "section-170:condition-1",
+    "sourceId" : "section-170",
+    "quote" : "Project members with the Owner role are imported with the Maintainer role.",
+    "kind" : "limit",
+    "reason" : "가져오기 시 멤버 역할이 조정되는 제한/변경 사항을 규정합니다."
+  }, {
+    "id" : "section-171:condition-1",
+    "sourceId" : "section-171",
+    "quote" : "If an imported project contains merge requests originating from forks, new branches associated with these merge requests are created in the project. Therefore, the number of branches in the new project can be more than in the source project.",
+    "kind" : "condition",
+    "reason" : "포크 관련 병합 요청이 포함된 경우 브랜치가 추가 생성되는 조건과 결과를 설명합니다."
+  }, {
+    "id" : "section-172:condition-1",
+    "sourceId" : "section-172",
+    "quote" : "If the Internal visibility level is restricted, all imported projects are given Private visibility.",
+    "kind" : "condition",
+    "reason" : "Internal 가시성 제한 여부에 따른 프로젝트 가시성 변경 조건을 규정합니다."
+  }, {
+    "id" : "section-173:condition-1",
+    "sourceId" : "section-173",
+    "quote" : "Protected branch and protected tag access levels are reset to Maintainers. For example, Allowed to merge set to Developers + Maintainers becomes Maintainers. Access levels set to No one are preserved.",
+    "kind" : "exception",
+    "reason" : "액세스 수준 재설정 규칙 및 No one 설정의 예외 처리를 규정합니다."
+  }, {
+    "id" : "section-174:condition-1",
+    "sourceId" : "section-174",
+    "quote" : "To preserve the original access levels, the user who performs the import must have the Owner role for the destination project’s top-level group, or be a GitLab administrator.",
+    "kind" : "condition",
+    "reason" : "원래 액세스 수준을 유지하기 위해 가져오기 수행자가 가져야 할 필수 권한 조건을 제시합니다."
+  }, {
+    "id" : "section-175:condition-1",
+    "sourceId" : "section-175",
+    "quote" : "Access levels are always reset when the destination project is in a personal namespace.",
+    "kind" : "condition",
+    "reason" : "개인 네임스페이스 위치에 따른 액세스 수준 재설정 조건을 규정합니다."
+  }, {
+    "id" : "section-176:condition-1",
+    "sourceId" : "section-176",
+    "quote" : "Deploy keys aren’t imported. To use deploy keys, you must enable them in your imported project and update protected branches.",
+    "kind" : "limit",
+    "reason" : "배포 키가 자동 임포트되지 않는 제한과 사후 조치 조건을 설명합니다."
+  }, {
+    "id" : "section-177:condition-1",
+    "sourceId" : "section-177",
+    "quote" : "Imported pipelines for merge requests retain their source status and can satisfy Pipelines must succeed and the security policy pipeline check on the destination instance without running again. Run a new pipeline on any imported merge requests before you merge them.",
+    "kind" : "condition",
+    "reason" : "병합 전 새 파이프라인 실행 조건과 기존 파이프라인 상태 유지에 대한 규칙을 설명합니다."
+  }, {
+    "id" : "section-178:condition-1",
+    "sourceId" : "section-178",
+    "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+    "kind" : "attribution",
+    "reason" : "해당 기능이 제공되는 제품군을 명시합니다."
+  }, {
+    "id" : "section-179:condition-1",
+    "sourceId" : "section-179",
+    "quote" : "If you have a larger project, consider using a Rake task.",
+    "kind" : "limit",
+    "reason" : "대규모 프로젝트 처리 시 권장되는 대안적 방법을 안내합니다."
+  }, {
+    "id" : "section-180:condition-1",
+    "sourceId" : "section-180",
+    "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+    "kind" : "attribution",
+    "reason" : "해당 기능이 제공되는 제품군을 명시합니다."
+  }, {
+    "id" : "section-181:condition-1",
+    "sourceId" : "section-181",
+    "quote" : "Administrators can set the maximum import file size one of two ways:",
+    "kind" : "definition",
+    "reason" : "크기 설정 방법의 범위를 정의합니다."
+  }, {
+    "id" : "section-182:condition-1",
+    "sourceId" : "section-182",
+    "quote" : "With the max_import_size option in the Application settings API.",
+    "kind" : "limit",
+    "reason" : "설정 가능한 API 옵션 제한을 안내합니다."
+  }, {
+    "id" : "section-183:condition-1",
+    "sourceId" : "section-183",
+    "quote" : "In the Admin area UI.",
+    "kind" : "limit",
+    "reason" : "설정 가능한 UI 인터페이스 제한을 안내합니다."
+  }, {
+    "id" : "section-184:condition-1",
+    "sourceId" : "section-184",
+    "quote" : "The default is 0 (unlimited).",
+    "kind" : "limit",
+    "reason" : "기본 설정값 및 제한 없음을 나타내는 수치 범위를 규정합니다."
+  }, {
+    "id" : "section-185:condition-1",
+    "sourceId" : "section-185",
+    "quote" : "To help avoid abuse, by default, users are rate limited to:",
+    "kind" : "limit",
+    "reason" : "어뷰징 방지 목적으로 적용되는 요청 제한 규칙을 설명합니다."
+  }, {
+    "id" : "section-186:condition-1",
+    "sourceId" : "section-186",
+    "quote" : "Request type",
+    "kind" : "definition",
+    "reason" : "속도 제한 표의 요청 유형 필드를 정의합니다."
+  }, {
+    "id" : "section-187:condition-1",
+    "sourceId" : "section-187",
+    "quote" : "Limit",
+    "kind" : "definition",
+    "reason" : "속도 제한 표의 제한 값 필드를 정의합니다."
+  }, {
+    "id" : "section-188:condition-1",
+    "sourceId" : "section-188",
+    "quote" : "Export",
+    "kind" : "limit",
+    "reason" : "내보내기 관련 요청 항목을 한정합니다."
+  }, {
+    "id" : "section-189:condition-1",
+    "sourceId" : "section-189",
+    "quote" : "6 projects per minute",
+    "kind" : "limit",
+    "reason" : "분당 내보내기 가능 프로젝트 수 상한을 규정합니다."
+  }, {
+    "id" : "section-190:condition-1",
+    "sourceId" : "section-190",
+    "quote" : "Download export",
+    "kind" : "limit",
+    "reason" : "내보내기 다운로드 관련 요청 항목을 한정합니다."
+  }, {
+    "id" : "section-191:condition-1",
+    "sourceId" : "section-191",
+    "quote" : "1 download per project per minute",
+    "kind" : "limit",
+    "reason" : "프로젝트별 분당 다운로드 횟수 상한을 규정합니다."
+  }, {
+    "id" : "section-193:condition-1",
+    "sourceId" : "section-193",
+    "quote" : "6 projects per minute",
+    "kind" : "limit",
+    "reason" : "import rate limit is 6 projects per minute"
+  }, {
+    "id" : "section-196:condition-1",
+    "sourceId" : "section-196",
+    "quote" : "Owner role on the group to migrate.",
+    "kind" : "condition",
+    "reason" : "requires owner role on the group to migrate"
+  }, {
+    "id" : "section-201:condition-1",
+    "sourceId" : "section-201",
+    "quote" : "GitLab maps user contributions correctly when an admin access token is used to perform the import.",
+    "kind" : "condition",
+    "reason" : "admin access token required for correct contribution mapping"
+  }, {
+    "id" : "section-201:condition-2",
+    "sourceId" : "section-201",
+    "quote" : "GitLab does not map user contributions correctly when you are importing from a GitLab Self-Managed instance to GitLab.com.",
+    "kind" : "exception",
+    "reason" : "contribution mapping fails when importing from Self-Managed to GitLab.com"
+  }, {
+    "id" : "section-202:condition-1",
+    "sourceId" : "section-202",
+    "quote" : "Exports are stored in a temporary directory and are deleted every 24 hours by a specific worker.",
+    "kind" : "limit",
+    "reason" : "exports are deleted every 24 hours"
+  }, {
+    "id" : "section-204:condition-1",
+    "sourceId" : "section-204",
+    "quote" : "Imported groups are given a private visibility level, unless imported into a parent group.",
+    "kind" : "condition",
+    "reason" : "imported groups default to private visibility unless imported into a parent group"
+  }, {
+    "id" : "section-205:condition-1",
+    "sourceId" : "section-205",
+    "quote" : "If imported into a parent group, a subgroup inherits the same level of visibility unless otherwise restricted.",
+    "kind" : "condition",
+    "reason" : "subgroups inherit parent group visibility unless restricted"
+  }, {
+    "id" : "section-206:condition-1",
+    "sourceId" : "section-206",
+    "quote" : "If you’re exporting a group from the Enterprise Edition to the Community Edition, you might lose this data.",
+    "kind" : "uncertainty",
+    "reason" : "data loss might occur when exporting from EE to CE"
+  }, {
+    "id" : "section-211:condition-1",
+    "sourceId" : "section-211",
+    "quote" : "On GitLab.com, you can import groups using import files of no more than 5 GB in size.",
+    "kind" : "limit",
+    "reason" : "GitLab.com import file size limit is 5 GB"
+  }, {
+    "id" : "section-213:condition-1",
+    "sourceId" : "section-213",
+    "quote" : "You can import group file exports that were exported from a version of GitLab up to two minor versions behind.",
+    "kind" : "limit",
+    "reason" : "can import exports from up to two minor versions behind"
+  }, {
+    "id" : "section-224:condition-1",
+    "sourceId" : "section-224",
+    "quote" : "Group labels (without associated label priorities)",
+    "kind" : "exception",
+    "reason" : "group labels are exported without associated label priorities"
+  }, {
+    "id" : "section-238:condition-1",
+    "sourceId" : "section-238",
+    "quote" : "To preserve the member list and their respective permissions on imported groups, review the users in these groups. Make sure these users exist before importing the desired groups.",
+    "kind" : "condition",
+    "reason" : "users must exist before import to preserve list and permissions"
+  }, {
+    "id" : "section-239:condition-1",
+    "sourceId" : "section-239",
+    "quote" : "Users must set a public email in the source GitLab instance that matches their confirmed primary email in the destination GitLab instance.",
+    "kind" : "condition",
+    "reason" : "source public email must match destination primary email"
+  }, {
+    "id" : "section-240:condition-1",
+    "sourceId" : "section-240",
+    "quote" : "On GitLab.com, an Owner of a top-level group can map enterprise users of that group without an administrator. Import into an existing top-level group with a verified domain, or one of its subgroups.",
+    "kind" : "condition",
+    "reason" : "owner can map enterprise users when importing into existing top-level group with verified domain or subgroup"
+  }, {
+    "id" : "section-242:condition-1",
+    "sourceId" : "section-242",
+    "quote" : "You must have the Owner role for the group.",
+    "kind" : "condition",
+    "reason" : "requires owner role for the group"
+  }, {
+    "id" : "section-261:condition-1",
+    "sourceId" : "section-261",
+    "quote" : "6 groups per minute",
+    "kind" : "limit",
+    "reason" : "group export rate limit is 6 groups per minute"
+  }, {
+    "id" : "section-263:condition-1",
+    "sourceId" : "section-263",
+    "quote" : "1 download per group per minute",
+    "kind" : "limit",
+    "reason" : "group download rate limit is 1 download per group per minute"
+  }, {
+    "id" : "section-265:condition-1",
+    "sourceId" : "section-265",
+    "quote" : "6 groups per minute",
+    "kind" : "limit",
+    "reason" : "group import rate limit is 6 groups per minute"
+  } ],
+  "inspections" : [ {
+    "sourceId" : "$title",
+    "status" : "none",
+    "reason" : "문서 제목으로 자격, 제한, 조건 등이 포함되어 있지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-1",
+    "status" : "found",
+    "reason" : "문서의 지원 티어(Free, Premium, Ultimate)를 명시하고 있습니다.",
+    "items" : [ {
+      "quote" : "Tier: Free, Premium, Ultimate",
+      "kind" : "condition",
+      "reason" : "해당 기능이나 문서가 적용되는 구독 티어 범위를 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-2",
+    "status" : "found",
+    "reason" : "지원하는 배포 환경(Offering)을 정의하고 있습니다.",
+    "items" : [ {
+      "quote" : "Offering: GitLab.com, GitLab Self-Managed, GitLab Dedicated",
+      "kind" : "condition",
+      "reason" : "해당 기능이 지원되는 GitLab 배포 방식을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-3",
+    "status" : "found",
+    "reason" : "파일 수출 기능의 정의와 포함되는 데이터 범위를 설명합니다.",
+    "items" : [ {
+      "quote" : "This migration method preserves most project data, including repositories, issues, merge requests, and comments.",
+      "kind" : "definition",
+      "reason" : "파일 수출 방식을 사용할 때 보존되는 프로젝트 데이터의 정의와 범위를 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-4",
+    "status" : "none",
+    "reason" : "파일 수출 사용 목적을 열거하기 위한 도입부로 개별 조건이나 제한을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-5",
+    "status" : "found",
+    "reason" : "파일 수출 사용 사례 중 하나인 오프라인 환경 간 마이그레이션 조건을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Migrate between offline environments.",
+      "kind" : "condition",
+      "reason" : "파일 수출을 활용할 수 있는 상황 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-6",
+    "status" : "found",
+    "reason" : "전체 그룹 구조 없이 특정 프로젝트만 이동하는 목적 조건을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Move specific projects without their entire group structure.",
+      "kind" : "condition",
+      "reason" : "파일 수출을 활용하는 상황 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-7",
+    "status" : "found",
+    "reason" : "대다수 상황에서 직접 전송(Direct transfer)이 권장됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Direct transfer remains the recommended migration method for most situations.",
+      "kind" : "condition",
+      "reason" : "대부분의 상황에서 우선 권장되는 마이그레이션 방법을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-8",
+    "status" : "found",
+    "reason" : "프로젝트 수출 파일을 백업 용도로 사용해서는 안 된다는 제한과 이유를 규정합니다.",
+    "items" : [ {
+      "quote" : "You should not use project export files to back up your data. Using project export files for backups does not always work, and not all items are exported.",
+      "kind" : "limit",
+      "reason" : "프로젝트 수출 파일을 백업 용도로 사용하는 것을 금지하며, 항상 작동하지 않고 일부 항목만 수출된다는 한계를 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-9",
+    "status" : "found",
+    "reason" : "문 제기될 수 있는 타임아웃 오류 및 관련 문서 참조 조건을 설명합니다.",
+    "items" : [ {
+      "quote" : "Due to a known issue, you might encounter a PG::QueryCanceled: ERROR: canceling statement due to statement timeout error. For more information, see the troubleshooting documentation.",
+      "kind" : "uncertainty",
+      "reason" : "알려진 이슈로 인해 타임아웃 오류가 발생할 수 있음을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-10",
+    "status" : "found",
+    "reason" : "특정 GitLab 버전에서의 에픽 및 작업 항목 매핑 예외를 설명합니다.",
+    "items" : [ {
+      "quote" : "In GitLab 17.0, 17.1, and 17.2, imported epics and work items are mapped to the importing user rather than the original author.",
+      "kind" : "exception",
+      "reason" : "GitLab 17.0, 17.1, 17.2 버전에서는 원래 작성자가 아닌 가져오는 사용자로 매핑되는 예외 상황을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-11",
+    "status" : "found",
+    "reason" : "병합 요청과 관련하여 가져오기 또는 내보내기 시 최신 diff만 보존된다는 제한을 설명합니다.",
+    "items" : [ {
+      "quote" : "For merge requests, only the latest diff is preserved during import or export. After importing or exporting a project, only the latest diff version and the latest pipeline in merge requests are visible.",
+      "kind" : "limit",
+      "reason" : "가져오기 및 내보내기 시 최신 diff와 최신 파이프라인만 보존 및 표시된다는 제한을 둡니다."
+    } ]
+  }, {
+    "sourceId" : "section-12",
+    "status" : "found",
+    "reason" : "대상 네임스페이스와 마일스톤 제목이 겹칠 때 제목이 변경되는 규칙과 예방 방법을 설명합니다.",
+    "items" : [ {
+      "quote" : "Imported milestones with titles matching existing milestones within the destination namespace will have titles updated upon import. The new title will be appended with a unique suffix. For example, 18.0 will become 18.0 (imported-3d-1770206299). To avoid this, rename the milestone in the source group or project before initiating a direct transfer.",
+      "kind" : "condition",
+      "reason" : "대상 네임스페이스에 동일한 마일스톤 이름이 있을 경우 고유 접미사가 붙으며, 이를 피하기 위한 사전 이름 변경 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-13",
+    "status" : "found",
+    "reason" : "기존 프로젝트를 파일로 내보내 다른 인스턴스로 가져올 수 있다는 정의를 제공합니다.",
+    "items" : [ {
+      "quote" : "Existing projects can be exported to a file and then imported into another GitLab instance.",
+      "kind" : "definition",
+      "reason" : "프로젝트 수출입의 기본 정의와 방식을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-14",
+    "status" : "found",
+    "reason" : "사용자 기여도 보존을 위한 조건이 마이그레이션 대상 인스턴스에 따라 달라짐을 나타냅니다.",
+    "items" : [ {
+      "quote" : "The requirements for preserving user contributions depend on whether you’re migrating to GitLab.com or to a GitLab Self-Managed instance.",
+      "kind" : "condition",
+      "reason" : "사용자 기여도 보존 요건이 대상 인스턴스 환경(GitLab.com vs Self-Managed)에 따라 달라진다는 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-15",
+    "status" : "found",
+    "reason" : "Self-Managed에서 GitLab.com으로 마이그레이션할 때 관리자 액세스 토큰이 필요함을 명시합니다.",
+    "items" : [ {
+      "quote" : "When migrating projects by using file exports, an administrator’s access token is required for user contributions to map correctly.",
+      "kind" : "condition",
+      "reason" : "사용자 기여도가 올바르게 매핑되기 위해 관리자 액세스 토큰이 필요하다는 전제 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-16",
+    "status" : "found",
+    "reason" : "최상위 그룹의 엔터프라이즈 사용자를 제외하고는 기여도가 올바르게 매핑되지 않고 가져오는 사용자에게 변경된다는 예외와 규칙을 설명합니다.",
+    "items" : [ {
+      "quote" : "Therefore, user contributions don’t map correctly when importing file exports from a GitLab Self-Managed instance to GitLab.com, except for enterprise users of the top-level group. Instead, all GitLab user associations (such as comment author) are changed to the user importing the project.",
+      "kind" : "exception",
+      "reason" : "최상위 그룹 엔터프라이즈 사용자를 제외하고는 사용자 연결이 가져오기를 수행한 사용자 기준으로 변경된다는 예외 및 규칙을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-17",
+    "status" : "found",
+    "reason" : "기여도 히스토리를 보존하기 위한 대안으로 직접 전송(Direct transfer) 사용을 제시합니다.",
+    "items" : [ {
+      "quote" : "Migrate by using direct transfer.",
+      "kind" : "condition",
+      "reason" : "기여도 히스토리 보존을 위한 대안적 마이그레이션 방법을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-18",
+    "status" : "found",
+    "reason" : "전문 서비스 팀 참여를 고려할 수 있는 대안을 안내합니다.",
+    "items" : [ {
+      "quote" : "Consider engaging Professional Services. For more information, see the Professional Services catalog.",
+      "kind" : "condition",
+      "reason" : "기여도 보존 등을 위해 Professional Services를 활용할 수 있는 대안을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-19",
+    "status" : "found",
+    "reason" : "엔터프라이즈 사용자 매핑 기능의 티어 요건을 규정합니다.",
+    "items" : [ {
+      "quote" : "Tier: Premium, Ultimate",
+      "kind" : "condition",
+      "reason" : "엔터프라이즈 사용자 매핑 기능이 지원되는 구독 티어 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-20",
+    "status" : "found",
+    "reason" : "엔터프라이즈 사용자 매핑 기능의 지원 배포 환경을 규정합니다.",
+    "items" : [ {
+      "quote" : "Offering: GitLab.com",
+      "kind" : "condition",
+      "reason" : "엔터프라이즈 사용자 매핑 기능이 제공되는 배포 환경 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-21",
+    "status" : "found",
+    "reason" : "기능 플래그에 의해 기능의 가용성이 제어됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "The availability of this feature is controlled by a feature flag.",
+      "kind" : "condition",
+      "reason" : "기능 플래그 설정에 따라 기능 사용 여부가 결정된다는 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-22",
+    "status" : "found",
+    "reason" : "검증된 도메인을 가진 최상위 그룹 소유자가 관리자 없이 엔터프라이즈 사용자를 매핑할 수 있는 조건과 결과를 설명합니다.",
+    "items" : [ {
+      "quote" : "On GitLab.com, an Owner of a top-level group with a verified domain can keep the memberships and contributions of enterprise users when importing file exports into that group or its subgroups, without an administrator.",
+      "kind" : "condition",
+      "reason" : "관리자 없이 엔터프라이즈 사용자 멤버십 및 기여를 유지할 수 있는 주체와 그룹 조건(검증된 도메인 소유자 및 해당 그룹/하위그룹 가져오기)을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-23",
+    "status" : "none",
+    "reason" : "엔터프라이즈 사용자 매핑을 위한 목록의 도입부로 자체적인 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-24",
+    "status" : "found",
+    "reason" : "사용자 공개 이메일 일치 조건 및 대안을 명시합니다.",
+    "items" : [ {
+      "quote" : "The user’s public email on the source instance must match their primary email on GitLab.com. If users can’t set a public email on the source instance, you can add their emails to the export file instead.",
+      "kind" : "condition",
+      "reason" : "소스 인스턴스의 공개 이메일과 GitLab.com의 기본 이메일이 일치해야 하며, 설정할 수 없는 경우 수출 파일에 직접 추가할 수 있다는 대안을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-25",
+    "status" : "found",
+    "reason" : "매핑 가능한 사용자 상태 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "The user must be active or deactivated. Blocked, banned, and pending approval users are not mapped.",
+      "kind" : "condition",
+      "reason" : "활성(active) 또는 비활성화(deactivated) 상태의 사용자만 매핑되며 차단, 금지, 승인 대기 사용자는 제외된다는 자격 및 예외를 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-26",
+    "status" : "found",
+    "reason" : "봇 또는 서비스 계정은 매핑 대상에서 제외된다는 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "The user must not be a bot or service account.",
+      "kind" : "condition",
+      "reason" : "봇이나 서비스 계정이 아니어야 한다는 사용자 자격 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-27",
+    "status" : "found",
+    "reason" : "최상위 그룹에 대한 Owner 역할 보유 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "You must have the Owner role for the top-level group as a direct member.",
+      "kind" : "condition",
+      "reason" : "직접 멤버로서 최상위 그룹의 Owner 역할을 보유해야 한다는 자격 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-28",
+    "status" : "found",
+    "reason" : "기존 최상위 그룹이나 하위 그룹으로 가져와야 한다는 제약을 설명합니다.",
+    "items" : [ {
+      "quote" : "You must import into an existing top-level group or one of its subgroups. A new top-level group has no enterprise users.",
+      "kind" : "condition",
+      "reason" : "새로운 최상위 그룹에는 엔터프라이즈 사용자가 없으므로 기존 최상위 그룹 또는 하위 그룹으로 가져와야 한다는 위치 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-29",
+    "status" : "found",
+    "reason" : "소스 인스턴스의 커스텀 역할은 가져와지지 않고 기본(base) 역할로 대체된다는 예외를 규정합니다.",
+    "items" : [ {
+      "quote" : "Custom roles from the source instance are not imported, including custom roles that do not use a seat. Members with a custom role get its base role instead, and seat checks use the base role.",
+      "kind" : "exception",
+      "reason" : "커스텀 역할이 가져와지지 않으며 대신 기본 역할로 부여된다는 예외 규칙을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-30",
+    "status" : "found",
+    "reason" : "기여도는 매핑되지만 멤버로 추가되지 않는 예외 상황 목록의 도입부입니다.",
+    "items" : [ {
+      "quote" : "In the following cases, contributions are still mapped to the enterprise users, but none of them are added as members:",
+      "kind" : "exception",
+      "reason" : "기여도는 매핑되나 멤버 추가는 제외되는 예외적인 상황들의 공통 조건입니다."
+    } ]
+  }, {
+    "sourceId" : "section-31",
+    "status" : "found",
+    "reason" : "프로젝트에 멤버 추가가 금지된 그룹 설정이 켜져 있는 예외 조건을 나타냅니다.",
+    "items" : [ {
+      "quote" : "You import a project into a group that has the Users cannot be added to projects in this group setting turned on.",
+      "kind" : "condition",
+      "reason" : "특정 그룹 설정으로 인해 멤버 추가가 제한되는 상황 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-32",
+    "status" : "found",
+    "reason" : "구독 시트를 초과하는 경우 멤버 추가가 제한되는 예외 조건을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Restricted access is turned on, and the new billable members would exceed the seats in your subscription.",
+      "kind" : "condition",
+      "reason" : "제한된 접근 설정이 켜져 있고 유료 멤버가 구독 좌석을 초과하는 조건에서의 제한을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-33",
+    "status" : "none",
+    "reason" : "가져오기 후 수동으로 멤버를 추가하라는 절차 안내로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-34",
+    "status" : "none",
+    "reason" : "Self-Managed로 마이그레이션할 때 사용자 매핑을 위한 요건들을 안내하는 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-35",
+    "status" : "found",
+    "reason" : "프로젝트 수출 시 멤버 정보 포함을 위한 그룹 Owner 역할 보유 및 직접 멤버 수출 제한 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "The owner of the project’s top-level group should export the project so that the information of all members (direct and inherited) with access to the project can be included in the exported file. Project maintainers and owners can initiate the project export. However, only direct members of a project are then exported.",
+      "kind" : "condition",
+      "reason" : "상속된 멤버 정보를 포함하려면 최상위 그룹 오너가 수출해야 하며, 프로젝트 유지 관리자 및 오너가 시작할 수 있으나 실제로는 프로젝트의 직접 멤버만 수출된다는 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-36",
+    "status" : "found",
+    "reason" : "가져오기는 반드시 관리자가 수행해야 한다는 자격 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "An administrator must perform the import.",
+      "kind" : "condition",
+      "reason" : "가져오기 작업을 수행할 수 있는 주체 자격 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-37",
+    "status" : "found",
+    "reason" : "대상 인스턴스에 필수 사용자가 존재해야 한다는 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "Required users must exist on the destination GitLab instance. An administrator can create confirmed users either in bulk in a Rails console or one by one in the UI.",
+      "kind" : "condition",
+      "reason" : "목표 인스턴스에 필요한 사용자가 존재해야 하며, 관리자가 생성할 수 있다는 전제 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-38",
+    "status" : "found",
+    "reason" : "소스와 목적지 간 공개 이메일 일치 조건 및 수동 추가 대안을 명시합니다.",
+    "items" : [ {
+      "quote" : "Users must set a public email in their profiles on the source GitLab instance that matches their confirmed primary email address on the destination GitLab instance. You can also manually add users' public emails by editing project export files.",
+      "kind" : "condition",
+      "reason" : "소스와 목적지 이메일이 일치해야 하며, 수출 파일을 수정하여 수동으로 추가할 수 있다는 대안을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-39",
+    "status" : "found",
+    "reason" : "GitLab 18.4 이후 버전에서 그룹 내 사용자 추가 불가 설정이 존중된다는 버전을 제한합니다.",
+    "items" : [ {
+      "quote" : "In GitLab 18.4 and later, when you create direct memberships while importing a project directly into an existing group, the Users cannot be added to projects in this group setting is respected.",
+      "kind" : "condition",
+      "reason" : "GitLab 18.4 이상 버전에서 프로젝트를 그룹으로 직접 가져올 때 특정 그룹 설정이 적용된다는 시간 및 기능 버전을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-40",
+    "status" : "found",
+    "reason" : "기존 사용자와 가져온 사용자의 이메일이 일치할 때 직접 멤버로 추가된다는 규칙을 규정합니다.",
+    "items" : [ {
+      "quote" : "When the email of an existing user matches the email of an imported user, that user is added as a direct member to the imported project.",
+      "kind" : "condition",
+      "reason" : "이메일 일치 조건에 따라 직접 멤버로 추가되는 규칙을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-41",
+    "status" : "found",
+    "reason" : "이전 조건들이 충족되지 않을 때 기여도가 올바르게 매핑되지 않고 가져오기를 수행한 사용자에게 연결된다는 예외 규칙을 규정합니다.",
+    "items" : [ {
+      "quote" : "If any of the previous conditions are not met, user contributions are not mapped correctly. Instead, all GitLab user associations are changed to the user who performed the import. That user becomes an author of merge requests created by other users.",
+      "kind" : "exception",
+      "reason" : "앞의 조건들이 충족되지 않으면 기여도가 바르게 매핑되지 않고 가져온 사용자에게 연결된다는 예외적 결과와 보충 설명 처리 방식을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-42",
+    "status" : "found",
+    "reason" : "보충 코멘트가 추가되는 대상 항목을 규정합니다.",
+    "items" : [ {
+      "quote" : "Added for comments, merge request approvals, linked tasks, and items.",
+      "kind" : "condition",
+      "reason" : "원래 작성자를 언급하는 보충 코멘트가 추가되는 구체적 항목 범위를 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-43",
+    "status" : "found",
+    "reason" : "보충 코멘트가 추가되지 않는 항목 예외를 규정합니다.",
+    "items" : [ {
+      "quote" : "Not added for the merge request or issue creator, added or removed labels, and merged-by information.",
+      "kind" : "exception",
+      "reason" : "생성자, 라벨 변경, 병합자 정보 등에는 보충 코멘트가 추가되지 않는다는 예외 범위를 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-44",
+    "status" : "none",
+    "reason" : "수출 파일 편집 기능 소개를 위한 도입부로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-45",
+    "status" : "found",
+    "reason" : "멤버 공개 이메일을 수동 추가하는 파일 경로와 속성 정의를 설명합니다.",
+    "items" : [ {
+      "quote" : "Manually add users’ public emails to the project_members.ndjson file. Set public_email in each member’s user object. For group exports, members are in the tree/groups/<group_id>/members.ndjson file.",
+      "kind" : "definition",
+      "reason" : "이메일 추가를 위해 수정해야 하는 파일명과 객체 속성 명칭을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-46",
+    "status" : "found",
+    "reason" : "CI 파이프라인을 트리밍하기 위한 대상 파일 경로를 정의합니다.",
+    "items" : [ {
+      "quote" : "Trim CI pipelines by removing lines from the ci_pipelines.ndjson file.",
+      "kind" : "definition",
+      "reason" : "CI 파이프라인 정리를 위해 편집해야 하는 파일명을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-47",
+    "status" : "none",
+    "reason" : "프로젝트 수출 파일 편집 절차 안내를 위한 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-48",
+    "status" : "found",
+    "reason" : "압축 해제 대상 파일 형식을 규정합니다.",
+    "items" : [ {
+      "quote" : "Extract the exported .tar.gz file.",
+      "kind" : "condition",
+      "reason" : "수출된 파일 포맷(.tar.gz)과 해제 작업 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-49",
+    "status" : "found",
+    "reason" : "편집 대상 파일 경로 예시를 정의합니다.",
+    "items" : [ {
+      "quote" : "Edit the appropriate file. For example, tree/project/project_members.ndjson.",
+      "kind" : "definition",
+      "reason" : "편집할 파일의 경로와 형식을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-50",
+    "status" : "found",
+    "reason" : "편집 완료 후 재압축하는 파일 형식을 규정합니다.",
+    "items" : [ {
+      "quote" : "Compress the files back to a .tar.gz file.",
+      "kind" : "condition",
+      "reason" : "수정 후 다시 압축해야 하는 파일 형식을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-51",
+    "status" : "found",
+    "reason" : "멤버 수출 여부 확인을 위한 파일 경로를 지정합니다.",
+    "items" : [ {
+      "quote" : "You can also make sure that all members were exported by checking the project_members.ndjson file.",
+      "kind" : "condition",
+      "reason" : "멤버 수출 확인을 위해 검사해야 할 파일 명칭을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-52",
+    "status" : "found",
+    "reason" : "프로젝트 파일 수출 포맷의 형식을 정의합니다.",
+    "items" : [ {
+      "quote" : "Project file exports are in NDJSON format.",
+      "kind" : "definition",
+      "reason" : "프로젝트 파일 수출물의 파일 포맷이 NDJSON임을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-53",
+    "status" : "found",
+    "reason" : "이전 2개 마이너 버전까지의 수출 파일만 가져올 수 있다는 버전 및 호환성 제한을 규정합니다.",
+    "items" : [ {
+      "quote" : "You can import project file exports that were exported from a version of GitLab up to two minor versions behind.",
+      "kind" : "limit",
+      "reason" : "최대 2개 마이너 버전 뒤처진 버전까지만 가져오기가 호환된다는 버전에 따른 제한을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-54",
+    "status" : "none",
+    "reason" : "예시 안내를 위한 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-55",
+    "status" : "found",
+    "reason" : "호환성 테이블의 대상 버전 열을 정의합니다.",
+    "items" : [ {
+      "quote" : "Destination version",
+      "kind" : "definition",
+      "reason" : "버전 호환성 표에서 대상을 가리키는 열 제목을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-56",
+    "status" : "found",
+    "reason" : "호환성 테이블의 호환 가능 소스 버전 열을 정의합니다.",
+    "items" : [ {
+      "quote" : "Compatible source versions",
+      "kind" : "definition",
+      "reason" : "버전 호환성 표에서 호환되는 소스 버전을 가리키는 열 제목을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-57",
+    "status" : "found",
+    "reason" : "13.0 대상 버전을 명시합니다.",
+    "items" : [ {
+      "quote" : "13.0",
+      "kind" : "condition",
+      "reason" : "특정 대상 버전 값을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-58",
+    "status" : "found",
+    "reason" : "13.0 버전의 호환 소스 버전 범위를 규정합니다.",
+    "items" : [ {
+      "quote" : "13.0, 12.10, 12.9",
+      "kind" : "limit",
+      "reason" : "13.0 버전으로 가져올 때 허용되는 소스 버전들의 한계를 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-59",
+    "status" : "found",
+    "reason" : "13.1 대상 버전을 명시합니다.",
+    "items" : [ {
+      "quote" : "13.1",
+      "kind" : "condition",
+      "reason" : "특정 대상 버전 값을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-60",
+    "status" : "found",
+    "reason" : "13.1 버전의 호환 소스 버전 범위를 규정합니다.",
+    "items" : [ {
+      "quote" : "13.1, 13.0, 12.10",
+      "kind" : "limit",
+      "reason" : "13.1 버전으로 가져올 때 허용되는 소스 버전들의 한계를 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-61",
+    "status" : "found",
+    "reason" : "파일 수출을 가져오기 소스로 설정하는 기능의 지원 배포 환경을 규정합니다.",
+    "items" : [ {
+      "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+      "kind" : "condition",
+      "reason" : "해당 설정이 필요한 배포 환경 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-62",
+    "status" : "none",
+    "reason" : "관리자가 수행해야 하는 설정 사전 조건의 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-63",
+    "status" : "found",
+    "reason" : "소스 인스턴스에서 파일 수출을 활성화해야 한다는 선결 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "Enable file exports on the source instance.",
+      "kind" : "condition",
+      "reason" : "소스 인스턴스 측에서 파일 수출 기능이 켜져 있어야 한다는 사전 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-64",
+    "status" : "found",
+    "reason" : "대상 인스턴스에서 파일 수출을 가져오기 소스로 활성화해야 하는 조건 및 GitLab.com의 예외를 설명합니다.",
+    "items" : [ {
+      "quote" : "Enable file exports as an import source for the destination instance. On GitLab.com, file exports are already enabled as an import source.",
+      "kind" : "condition",
+      "reason" : "목적지 인스턴스에서 파일 수출을 가져오기 소스로 활성화해야 하며, GitLab.com은 이미 활성화되어 있다는 예외 및 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-65",
+    "status" : "none",
+    "reason" : "가져오기 소스 활성화 UI 조작 절차의 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-66",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-67",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-68",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-69",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-70",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-71",
+    "status" : "found",
+    "reason" : "CE와 EE 간 프로젝트 수출입이 호환성 충족을 전제로 가능하다는 조건을 설명합니다.",
+    "items" : [ {
+      "quote" : "You can export projects from the Community Edition to the Enterprise Edition and vice versa, assuming compatibility is met.",
+      "kind" : "condition",
+      "reason" : "CE와 EE 간 상호 수출입이 버전 호환성 충족을 전제로 허용됨을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-72",
+    "status" : "found",
+    "reason" : "EE에서 CE로 수출할 때 EE 전용 데이터가 손실될 수 있다는 예외 및 데이터 손실 위험을 규정합니다.",
+    "items" : [ {
+      "quote" : "If you’re exporting a project from the Enterprise Edition to the Community Edition, you might lose data that is retained only in the Enterprise Edition. For more information, see reverting from EE to CE.",
+      "kind" : "uncertainty",
+      "reason" : "EE에서 CE로 내보낼 때 엔터프라이즈 전용 데이터가 손실될 가능성이 있음을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-73",
+    "status" : "found",
+    "reason" : "프로젝트 가져오기 전에 반드시 수출해야 한다는 선결 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "Before you can import a project, you must export it.",
+      "kind" : "condition",
+      "reason" : "가져오기 작업 수행 전에 수출이 선행되어야 한다는 필수 선결 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-74",
+    "status" : "none",
+    "reason" : "사전 조건 목록의 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-75",
+    "status" : "found",
+    "reason" : "모든 항목이 수출되는 것은 아니므로 수출 항목 목록을 검토해야 한다는 제한을 설명합니다.",
+    "items" : [ {
+      "quote" : "Review the list of items that are exported. Not all items are exported.",
+      "kind" : "limit",
+      "reason" : "모든 항목이 수출 대상에 포함되지는 않으므로 수출 목록 검토가 필요하다는 제한 사항을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-76",
+    "status" : "found",
+    "reason" : "프로젝트에 대한 Maintainer 또는 Owner 역할 보유 필수 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "You must have the Maintainer or Owner role for the project.",
+      "kind" : "condition",
+      "reason" : "프로젝트 수출을 수행하기 위해 필요한 권한 자격 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-77",
+    "status" : "found",
+    "reason" : "Git 참조가 많은 저장소의 성능 향상을 위해 GitLab 18.0 이상을 사용해야 한다는 권장 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "For significantly improved performance for repositories with a large number of Git references, use GitLab 18.0 or later.",
+      "kind" : "condition",
+      "reason" : "대규모 Git 참조가 있는 저장소에서 성능 향상을 얻기 위한 버전 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-78",
+    "status" : "none",
+    "reason" : "프로젝트 수출 절차 안내를 위한 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-79",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-80",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-81",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-82",
+    "status" : "none",
+    "reason" : "UI 조작 단계 설명으로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-83",
+    "status" : "none",
+    "reason" : "수출 생성 후 후속 조치 안내의 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-84",
+    "status" : "none",
+    "reason" : "이메일 링크 확인 방법 안내로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-85",
+    "status" : "none",
+    "reason" : "UI 새로고침 및 다운로드 방법 안내로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-86",
+    "status" : "found",
+    "reason" : "UI 수출 시에는 관계를 제외할 수 없으며 API에서 excluded_relations를 사용해야 한다는 제약 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "To leave out data such as issues, merge requests, or uploads, use excluded_relations in the project export API. You cannot exclude relations when you export from the UI.",
+      "kind" : "limit",
+      "reason" : "UI 수출에서는 관계 데이터를 제외할 수 없고 API를 이용해야 한다는 기능적 제한을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-87",
+    "status" : "found",
+    "reason" : "수출 파일이 생성되는 기본 공유 경로(shared_path)와 이후 이동 위치를 정의합니다.",
+    "items" : [ {
+      "quote" : "The export is generated in your configured shared_path (by default, in <shared_path>/tmp/gitlab_exports), and then either:",
+      "kind" : "definition",
+      "reason" : "수출 파일이 생성되는 기본 경로 설정을 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-88",
+    "status" : "found",
+    "reason" : "수출 파일이 업로드 디렉터리로 이동될 수 있음을 규정합니다.",
+    "items" : [ {
+      "quote" : "Moved to your configured uploads_directory.",
+      "kind" : "condition",
+      "reason" : "수출 파일의 저장 위치 이동 규칙을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-89",
+    "status" : "found",
+    "reason" : "수출 파일이 객체 스토리지에 업로드될 수 있음을 규정합니다.",
+    "items" : [ {
+      "quote" : "Uploaded to object storage.",
+      "kind" : "condition",
+      "reason" : "수출 파일의 대체 저장 방식을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-90",
+    "status" : "found",
+    "reason" : "24시간마다 백그라운드 작업자가 수출 파일을 삭제한다는 주기적 제한을 규정합니다.",
+    "items" : [ {
+      "quote" : "Every 24 hours, a worker deletes these export files.",
+      "kind" : "limit",
+      "reason" : "수출 파일이 영구 보관되지 않고 24시간마다 삭제된다는 시간상 제한을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-91",
+    "status" : "found",
+    "reason" : "다중 노드 환경에서 shared_path가 모든 노드에서 사용 가능해야 한다는 전제 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "On GitLab instances with separate Sidekiq, Gitaly, and GitLab application (Rails) nodes, the directory specified in the shared_path setting must be available to all nodes.",
+      "kind" : "condition",
+      "reason" : "분리된 노드 환경에서 공유 경로 설정이 모든 노드에 공유되어야 한다는 필수 인프라 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-92",
+    "status" : "found",
+    "reason" : "Sidekiq 노드의 임시 디렉터리에 가장 큰 관계 아카이브와 추출된 내용을 수용할 충분한 여유 공간이 있어야 한다는 자원 제한을 규정합니다.",
+    "items" : [ {
+      "quote" : "The temporary directory on your Sidekiq nodes must have enough free space for the largest relation archive and its extracted contents.",
+      "kind" : "limit",
+      "reason" : "Sidekiq 노드의 임시 저장소에 아카이브 압축 해제를 위한 충분한 여유 공간이 필요하다는 자원적 한계를 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-93",
+    "status" : "none",
+    "reason" : "수출되는 프로젝트 항목 확인 방법을 안내하는 도입부입니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-94",
+    "status" : "none",
+    "reason" : "exporters 배열 확인 안내로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-95",
+    "status" : "none",
+    "reason" : "import_export.yml 파일 확인 안내로 조건이나 제약을 포함하지 않습니다.",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-96",
+    "status" : "found",
+    "reason" : "내보내기에 포함되는 항목 목록을 안내합니다.",
+    "items" : [ {
+      "quote" : "For a quick overview, items that are exported include:",
+      "kind" : "definition",
+      "reason" : "내보내기에 포함되는 항목의 범위를 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-97",
+    "status" : "found",
+    "reason" : "내보내기 항목인 프로젝트 및 위키 저장소를 지정합니다.",
+    "items" : [ {
+      "quote" : "Project and wiki repositories",
+      "kind" : "limit",
+      "reason" : "내보내기 대상 항목의 종류를 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-98",
+    "status" : "found",
+    "reason" : "내보내기 항목인 프로젝트 업로드를 지정합니다.",
+    "items" : [ {
+      "quote" : "Project uploads",
+      "kind" : "limit",
+      "reason" : "내보내기 대상 항목의 종류를 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-99",
+    "status" : "found",
+    "reason" : "통합을 제외한 프로젝트 구성을 내보내기 항목으로 지정합니다.",
+    "items" : [ {
+      "quote" : "Project configuration, excluding integrations",
+      "kind" : "exception",
+      "reason" : "프로젝트 구성 중 통합 항목이 제외된다는 예외를 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-100",
+    "status" : "found",
+    "reason" : "이슈 항목이 내보내기에 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issues",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-101",
+    "status" : "found",
+    "reason" : "이슈 댓글이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue comments",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-102",
+    "status" : "found",
+    "reason" : "이슈 반복 주기가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue iterations",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-103",
+    "status" : "found",
+    "reason" : "이슈 리소스 상태 이벤트가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue resource state events",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-104",
+    "status" : "found",
+    "reason" : "이슈 리소스 마일스톤 이벤트가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue resource milestone events",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-105",
+    "status" : "found",
+    "reason" : "이슈 리소스 반복 주기 이벤트가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue resource iteration events",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-106",
+    "status" : "found",
+    "reason" : "반복 주기 및 반복 주기 카이런스 생성에 대한 조건과 예외를 명시합니다.",
+    "items" : [ {
+      "quote" : "An issue keeps its iteration only if the destination group or one of its ancestors has an iteration cadence with the same title, and that cadence has an iteration with the same internal ID, start date, and due date. Otherwise, the issue is imported without the iteration.",
+      "kind" : "condition",
+      "reason" : "이슈가 반복 주기를 유지하기 위한 필수 조건을 규정하고, 충족되지 않을 때의 예외 처리를 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-107",
+    "status" : "found",
+    "reason" : "병합 요청 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge requests",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-108",
+    "status" : "found",
+    "reason" : "병합 요청 diff가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request diffs",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-109",
+    "status" : "found",
+    "reason" : "병합 요청 댓글이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request comments",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-110",
+    "status" : "found",
+    "reason" : "병합 요청 리소스 상태 이벤트가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request resource state events",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-111",
+    "status" : "found",
+    "reason" : "병합 요청 복수 담당자 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request multiple assignees",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-112",
+    "status" : "found",
+    "reason" : "병합 요청 검토자 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request reviewers",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-113",
+    "status" : "found",
+    "reason" : "병합 요청 승인자 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Merge request approvers",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-114",
+    "status" : "found",
+    "reason" : "커밋 댓글이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Commit comments",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-115",
+    "status" : "found",
+    "reason" : "레이블 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Labels",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-116",
+    "status" : "found",
+    "reason" : "마일스톤 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Milestones",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-117",
+    "status" : "found",
+    "reason" : "스니펫 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Snippets",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-118",
+    "status" : "found",
+    "reason" : "릴리스 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Releases",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-119",
+    "status" : "found",
+    "reason" : "시간 추적 및 기타 프로젝트 엔티티가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Time tracking and other project entities",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-120",
+    "status" : "found",
+    "reason" : "디자인 관리 파일과 데이터가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Design management files and data",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-121",
+    "status" : "found",
+    "reason" : "LFS 객체 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "LFS objects",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-122",
+    "status" : "found",
+    "reason" : "이슈 보드가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Issue boards",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-123",
+    "status" : "found",
+    "reason" : "아카이브된 CI/CD 파이프라인이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "CI/CD pipelines (archived)",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-124",
+    "status" : "found",
+    "reason" : "비활성 상태이며 가져오기를 시작한 사용자에게 할당된 파이프라인 스케줄이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Pipeline schedules (inactive and assigned to the user who initiated the import)",
+      "kind" : "limit",
+      "reason" : "내보내기 항목의 상태 및 할당 조건을 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-125",
+    "status" : "found",
+    "reason" : "보호된 브랜치와 태그가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Protected branches and tags",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-126",
+    "status" : "found",
+    "reason" : "푸시 규칙이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Push rules",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-127",
+    "status" : "found",
+    "reason" : "이모지 반응이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Emoji reactions",
+      "kind" : "limit",
+      "reason" : "내보내기 항목 범위를 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-128",
+    "status" : "found",
+    "reason" : "사용자 정의 이모지를 사용하는 이모지 반응의 가져오기 조건을 규정합니다.",
+    "items" : [ {
+      "quote" : "Emoji reactions that use custom emoji are imported only if a custom emoji with the same name exists on the destination. Reactions that reference a custom emoji missing from the destination are skipped.",
+      "kind" : "condition",
+      "reason" : "대상 인스턴스에 동일한 이름의 사용자 정의 이모지가 존재해야만 가져온다는 조건을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-129",
+    "status" : "found",
+    "reason" : "직접 프로젝트 멤버의 내보내기 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "Direct project members (if you have the Maintainer or Owner role for the exported project’s group)",
+      "kind" : "condition",
+      "reason" : "그룹의 Maintainer 또는 Owner 역할이 있어야만 직접 프로젝트 멤버가 포함된다는 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-130",
+    "status" : "found",
+    "reason" : "상속된 프로젝트 멤버의 직접 프로젝트 멤버 포함 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "Inherited project members as direct project members (if you have the Owner role for the exported project’s group or administrator access to the instance)",
+      "kind" : "condition",
+      "reason" : "그룹 Owner 역할이나 관리자 액세스 권한이 있어야 한다는 조건을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-131",
+    "status" : "found",
+    "reason" : "일부 병합 요청 승인 규칙이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Some merge request approval rules:",
+      "kind" : "limit",
+      "reason" : "내보내는 승인 규칙의 범위를 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-132",
+    "status" : "found",
+    "reason" : "보호된 브랜치에 대한 승인이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Approvals for protected branches",
+      "kind" : "limit",
+      "reason" : "포함되는 승인 항목의 범위를 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-133",
+    "status" : "found",
+    "reason" : "적격 승인자 항목이 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Eligible approvers",
+      "kind" : "limit",
+      "reason" : "포함되는 승인자 항목 범위를 제한합니다."
+    } ]
+  }, {
+    "sourceId" : "section-134",
+    "status" : "found",
+    "reason" : "GitLab 17.7 이상에서 도입된 취약점 보고서가 포함됨을 나타냅니다.",
+    "items" : [ {
+      "quote" : "Vulnerability report (introduced in GitLab 17.7)",
+      "kind" : "limit",
+      "reason" : "버전 조건에 따라 포함되는 취약점 보고서 항목을 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-135",
+    "status" : "found",
+    "reason" : "내보내기에 포함되지 않는 항목 목록을 안내합니다.",
+    "items" : [ {
+      "quote" : "Items that are not exported include:",
+      "kind" : "definition",
+      "reason" : "내보내기 제외 항목의 범위를 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-136",
+    "status" : "found",
+    "reason" : "하위 파이프라인 기록이 내보내기에서 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Child pipeline history",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-137",
+    "status" : "found",
+    "reason" : "파이프라인 트리가 내보내기에서 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Pipeline triggers",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-138",
+    "status" : "found",
+    "reason" : "CI/CD 작업 추적 및 아티팩트가 내보내기에서 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "CI/CD job traces and artifacts",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-139",
+    "status" : "found",
+    "reason" : "패키지 및 컨테이너 레지스트리 이미지가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Package and container registry images",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-140",
+    "status" : "found",
+    "reason" : "CI/CD 변수가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "CI/CD variables",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-141",
+    "status" : "found",
+    "reason" : "CI/CD 작업 토큰 허용 목록이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "CI/CD job token allowlist",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-142",
+    "status" : "found",
+    "reason" : "웹훅이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Webhooks",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-143",
+    "status" : "found",
+    "reason" : "암호화된 토큰이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Any encrypted tokens",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-144",
+    "status" : "found",
+    "reason" : "필요한 승인 수가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Number of required approvals",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-145",
+    "status" : "found",
+    "reason" : "저장소 크기 제한이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Repository size limits",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-146",
+    "status" : "found",
+    "reason" : "보호된 브랜치에 푸시가 허용된 배포 키가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Deploy keys allowed to push to protected branches",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-147",
+    "status" : "found",
+    "reason" : "보안 파일이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Secure files",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-148",
+    "status" : "found",
+    "reason" : "Git 관련 이벤트의 활동 로그가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Activity logs for Git-related events (for example, pushing and creating tags)",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-149",
+    "status" : "found",
+    "reason" : "프로젝트와 연결된 보안 정책이 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Security policies associated with your project",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-150",
+    "status" : "found",
+    "reason" : "이슈와 연결된 항목 간의 링크가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Links between issues and linked items",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-151",
+    "status" : "found",
+    "reason" : "관련 병합 요청에 대한 링크가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Links to related merge requests",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-152",
+    "status" : "found",
+    "reason" : "파이프라인 스케줄 변수가 제외됨을 명시합니다.",
+    "items" : [ {
+      "quote" : "Pipeline schedule variables",
+      "kind" : "exception",
+      "reason" : "내보내기 제외 항목 예외를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-153",
+    "status" : "found",
+    "reason" : "가져올 수 있는 데이터 양이 최대 가져오기 파일 크기에 따라 다름을 설명합니다.",
+    "items" : [ {
+      "quote" : "The amount of data you can import depends on the maximum import file size:",
+      "kind" : "limit",
+      "reason" : "가져올 수 있는 데이터 양에 대한 제한 조건을 안내합니다."
+    } ]
+  }, {
+    "sourceId" : "section-154",
+    "status" : "found",
+    "reason" : "GitLab Self-Managed에서 관리자가 최대 가져오기 파일 크기를 설정할 수 있음을 밝힙니다.",
+    "items" : [ {
+      "quote" : "On GitLab Self-Managed, administrators can set maximum import file size.",
+      "kind" : "condition",
+      "reason" : "Self-Managed 환경에서 관리자에 의한 설정 가능 여부를 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-155",
+    "status" : "found",
+    "reason" : "GitLab.com에서의 최대 가져오기 파일 크기 제한을 명시합니다.",
+    "items" : [ {
+      "quote" : "On GitLab.com, the value is set to 5 GB.",
+      "kind" : "limit",
+      "reason" : "GitLab.com 환경에서의 가져오기 파일 크기 상한을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-156",
+    "status" : "found",
+    "reason" : "신뢰할 수 있는 소스의 프로젝트만 가져와야 하는 보안 조건을 안내합니다.",
+    "items" : [ {
+      "quote" : "Only import projects from sources you trust. If you import a project from an untrusted source, it might be possible for an attacker to steal your sensitive data.",
+      "kind" : "condition",
+      "reason" : "신뢰할 수 없는 소스에서 가져올 때 발생할 수 있는 보안 위험에 대한 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-157",
+    "status" : "found",
+    "reason" : "프로젝트와 데이터를 미리 내보내야 한다는 전제 조건을 제시합니다.",
+    "items" : [ {
+      "quote" : "You must have exported the project and its data.",
+      "kind" : "condition",
+      "reason" : "가져오기를 수행하기 위해 반드시 거쳐야 할 선행 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-158",
+    "status" : "found",
+    "reason" : "대상 버전이 소스 버전과 같거나 이후 버전이어야 하는 버스 비교 및 호환 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "Compare GitLab versions and ensure you are importing to a GitLab version that is the same or later than the GitLab version you exported from.",
+      "kind" : "condition",
+      "reason" : "가져오기 대상 GitLab 버전이 소스 버전 이상이어야 한다는 버전 호환 조건을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-159",
+    "status" : "found",
+    "reason" : "호환성 문제를 검토해야 함을 안내합니다.",
+    "items" : [ {
+      "quote" : "Review compatibility for any issues.",
+      "kind" : "condition",
+      "reason" : "호환성 검토를 선행해야 하는 조건을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-160",
+    "status" : "found",
+    "reason" : "대상 그룹에 대한 Maintainer 또는 Owner 역할이 필요하다는 권한 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "The Maintainer or Owner role on the destination group to migrate to.",
+      "kind" : "condition",
+      "reason" : "대상 그룹에서 가져오기를 수행하기 위한 최소 권한 조건을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-161",
+    "status" : "found",
+    "reason" : "tar 명령어가 양쪽 인스턴스에 설치되어 있어야 한다는 필수 환경 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "The tar command must be installed on both the source and destination GitLab instances.",
+      "kind" : "condition",
+      "reason" : "가져오기 및 내보내기 수행 시 시스템에 tar 명령어가 설치되어 있어야 하는 전제 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-162",
+    "status" : "found",
+    "reason" : "프로젝트 가져오기 절차를 안내합니다.",
+    "items" : [ {
+      "quote" : "To import a project:",
+      "kind" : "definition",
+      "reason" : "프로젝트 가져오기 단계의 정의를 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-163",
+    "status" : "found",
+    "reason" : "새 프로젝트 생성 메뉴 선택 단계를 안내합니다.",
+    "items" : [ {
+      "quote" : "In the upper-right corner, select Create new ( ) and New project/repository.",
+      "kind" : "condition",
+      "reason" : "가져오기 시작을 위한 UI 조작 단계를 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-164",
+    "status" : "found",
+    "reason" : "프로젝트 가져오기 옵션 선택 단계를 안내합니다.",
+    "items" : [ {
+      "quote" : "Select Import project.",
+      "kind" : "condition",
+      "reason" : "가져오기 실행을 위한 UI 조작 조건을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-165",
+    "status" : "found",
+    "reason" : "GitLab export 소스 선택 단계를 안내합니다.",
+    "items" : [ {
+      "quote" : "In Import project from, select GitLab export.",
+      "kind" : "condition",
+      "reason" : "가져오기 소스 지정 조건을 나타냅니다."
+    } ]
+  }, {
+    "sourceId" : "section-166",
+    "status" : "found",
+    "reason" : "프로젝트 이름, URL 입력 및 내보내기 파일 선택 단계를 안내합니다.",
+    "items" : [ {
+      "quote" : "Enter your project name and URL. Then select the file you exported previously.",
+      "kind" : "condition",
+      "reason" : "프로젝트 정보 입력 및 파일 첨부 조건을 지정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-167",
+    "status" : "found",
+    "reason" : "최종 가져오기 버튼 선택 단계를 안내합니다.",
+    "items" : [ {
+      "quote" : "Select Import project.",
+      "kind" : "condition",
+      "reason" : "가져오기 완료를 위한 실행 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-168",
+    "status" : "found",
+    "reason" : "API를 통해 가져오기 상태를 조회할 수 있으며 오류나 예외가 반환될 수 있음을 안내합니다.",
+    "items" : [ {
+      "quote" : "You can query the status of an import by using the API. The query might return an import error or exceptions.",
+      "kind" : "uncertainty",
+      "reason" : "가져오기 상태 조회 시 오류나 예외가 발생할 수 있는 불확실성을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-169",
+    "status" : "found",
+    "reason" : "내보낸 항목이 가져오기 시 변경되는 사항 목록을 안내합니다.",
+    "items" : [ {
+      "quote" : "Exported items are imported with the following changes:",
+      "kind" : "definition",
+      "reason" : "가져오기 시 발생하는 변경 사항의 정의를 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-170",
+    "status" : "found",
+    "reason" : "Owner 역할을 가진 프로젝트 멤버가 Maintainer 역할로 가져와지는 변경 규칙을 명시합니다.",
+    "items" : [ {
+      "quote" : "Project members with the Owner role are imported with the Maintainer role.",
+      "kind" : "limit",
+      "reason" : "가져오기 시 멤버 역할이 조정되는 제한/변경 사항을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-171",
+    "status" : "found",
+    "reason" : "포크에서 유래한 병합 요청이 있는 경우 새 브랜치가 생성되어 브랜치 수가 늘어날 수 있음을 설명합니다.",
+    "items" : [ {
+      "quote" : "If an imported project contains merge requests originating from forks, new branches associated with these merge requests are created in the project. Therefore, the number of branches in the new project can be more than in the source project.",
+      "kind" : "condition",
+      "reason" : "포크 관련 병합 요청이 포함된 경우 브랜치가 추가 생성되는 조건과 결과를 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-172",
+    "status" : "found",
+    "reason" : "Internal 가시성 수준이 제한된 경우 모든 가져온 프로젝트가 Private 가시성을 갖게 되는 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "If the Internal visibility level is restricted, all imported projects are given Private visibility.",
+      "kind" : "condition",
+      "reason" : "Internal 가시성 제한 여부에 따른 프로젝트 가시성 변경 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-173",
+    "status" : "found",
+    "reason" : "보호된 브랜치 및 태그 액세스 수준이 Maintainers로 재설정되며 No one 설정은 보존된다는 규칙을 명시합니다.",
+    "items" : [ {
+      "quote" : "Protected branch and protected tag access levels are reset to Maintainers. For example, Allowed to merge set to Developers + Maintainers becomes Maintainers. Access levels set to No one are preserved.",
+      "kind" : "exception",
+      "reason" : "액세스 수준 재설정 규칙 및 No one 설정의 예외 처리를 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-174",
+    "status" : "found",
+    "reason" : "원래 액세스 수준을 보존하기 위한 사용자 권한 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "To preserve the original access levels, the user who performs the import must have the Owner role for the destination project’s top-level group, or be a GitLab administrator.",
+      "kind" : "condition",
+      "reason" : "원래 액세스 수준을 유지하기 위해 가져오기 수행자가 가져야 할 필수 권한 조건을 제시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-175",
+    "status" : "found",
+    "reason" : "대상 프로젝트가 개인 네임스페이스에 있을 때 액세스 수준이 항상 재설정되는 조건을 명시합니다.",
+    "items" : [ {
+      "quote" : "Access levels are always reset when the destination project is in a personal namespace.",
+      "kind" : "condition",
+      "reason" : "개인 네임스페이스 위치에 따른 액세스 수준 재설정 조건을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-176",
+    "status" : "found",
+    "reason" : "배포 키가 가져와지지 않으며 수동으로 활성화해야 한다는 제한 사항을 명시합니다.",
+    "items" : [ {
+      "quote" : "Deploy keys aren’t imported. To use deploy keys, you must enable them in your imported project and update protected branches.",
+      "kind" : "limit",
+      "reason" : "배포 키가 자동 임포트되지 않는 제한과 사후 조치 조건을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-177",
+    "status" : "found",
+    "reason" : "병합 요청 파이프라인이 소스 상태를 유지하며 다시 실행하지 않고도 조건을 충족할 수 있으나 병합 전 새 파이프라인 실행이 권장됨을 설명합니다.",
+    "items" : [ {
+      "quote" : "Imported pipelines for merge requests retain their source status and can satisfy Pipelines must succeed and the security policy pipeline check on the destination instance without running again. Run a new pipeline on any imported merge requests before you merge them.",
+      "kind" : "condition",
+      "reason" : "병합 전 새 파이프라인 실행 조건과 기존 파이프라인 상태 유지에 대한 규칙을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-178",
+    "status" : "found",
+    "reason" : "대규모 프로젝트에 대한 오퍼링 정보를 안내합니다.",
+    "items" : [ {
+      "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+      "kind" : "attribution",
+      "reason" : "해당 기능이 제공되는 제품군을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-179",
+    "status" : "found",
+    "reason" : "대규모 프로젝트의 경우 Rake 작업을 고려하라는 대안을 제시합니다.",
+    "items" : [ {
+      "quote" : "If you have a larger project, consider using a Rake task.",
+      "kind" : "limit",
+      "reason" : "대규모 프로젝트 처리 시 권장되는 대안적 방법을 안내합니다."
+    } ]
+  }, {
+    "sourceId" : "section-180",
+    "status" : "found",
+    "reason" : "최대 가져오기 파일 크기 설정 기능의 오퍼링 정보를 안내합니다.",
+    "items" : [ {
+      "quote" : "Offering: GitLab Self-Managed, GitLab Dedicated",
+      "kind" : "attribution",
+      "reason" : "해당 기능이 제공되는 제품군을 명시합니다."
+    } ]
+  }, {
+    "sourceId" : "section-181",
+    "status" : "found",
+    "reason" : "관리자가 최대 가져오기 파일 크기를 설정할 수 있는 두 가지 방식을 안내합니다.",
+    "items" : [ {
+      "quote" : "Administrators can set the maximum import file size one of two ways:",
+      "kind" : "definition",
+      "reason" : "크기 설정 방법의 범위를 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-182",
+    "status" : "found",
+    "reason" : "API를 통한 크기 설정 옵션을 명시합니다.",
+    "items" : [ {
+      "quote" : "With the max_import_size option in the Application settings API.",
+      "kind" : "limit",
+      "reason" : "설정 가능한 API 옵션 제한을 안내합니다."
+    } ]
+  }, {
+    "sourceId" : "section-183",
+    "status" : "found",
+    "reason" : "관리자 영역 UI를 통한 크기 설정 방식을 명시합니다.",
+    "items" : [ {
+      "quote" : "In the Admin area UI.",
+      "kind" : "limit",
+      "reason" : "설정 가능한 UI 인터페이스 제한을 안내합니다."
+    } ]
+  }, {
+    "sourceId" : "section-184",
+    "status" : "found",
+    "reason" : "최대 파일 크기의 기본값이 0(무제한)임을 명시합니다.",
+    "items" : [ {
+      "quote" : "The default is 0 (unlimited).",
+      "kind" : "limit",
+      "reason" : "기본 설정값 및 제한 없음을 나타내는 수치 범위를 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-185",
+    "status" : "found",
+    "reason" : "어뷰징 방지를 위한 사용자 요청 속도 제한(Rate limits)을 안내합니다.",
+    "items" : [ {
+      "quote" : "To help avoid abuse, by default, users are rate limited to:",
+      "kind" : "limit",
+      "reason" : "어뷰징 방지 목적으로 적용되는 요청 제한 규칙을 설명합니다."
+    } ]
+  }, {
+    "sourceId" : "section-186",
+    "status" : "found",
+    "reason" : "요청 유형 열을 정의합니다.",
+    "items" : [ {
+      "quote" : "Request type",
+      "kind" : "definition",
+      "reason" : "속도 제한 표의 요청 유형 필드를 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-187",
+    "status" : "found",
+    "reason" : "제한 열을 정의합니다.",
+    "items" : [ {
+      "quote" : "Limit",
+      "kind" : "definition",
+      "reason" : "속도 제한 표의 제한 값 필드를 정의합니다."
+    } ]
+  }, {
+    "sourceId" : "section-188",
+    "status" : "found",
+    "reason" : "내보내기 요청 유형을 명시합니다.",
+    "items" : [ {
+      "quote" : "Export",
+      "kind" : "limit",
+      "reason" : "내보내기 관련 요청 항목을 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-189",
+    "status" : "found",
+    "reason" : "분당 6개 프로젝트 내보내기 제한 수치를 명시합니다.",
+    "items" : [ {
+      "quote" : "6 projects per minute",
+      "kind" : "limit",
+      "reason" : "분당 내보내기 가능 프로젝트 수 상한을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-190",
+    "status" : "found",
+    "reason" : "내보내기 다운로드 요청 유형을 명시합니다.",
+    "items" : [ {
+      "quote" : "Download export",
+      "kind" : "limit",
+      "reason" : "내보내기 다운로드 관련 요청 항목을 한정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-191",
+    "status" : "found",
+    "reason" : "프로젝트당 분당 1회 다운로드 제한 수치를 명시합니다.",
+    "items" : [ {
+      "quote" : "1 download per project per minute",
+      "kind" : "limit",
+      "reason" : "프로젝트별 분당 다운로드 횟수 상한을 규정합니다."
+    } ]
+  }, {
+    "sourceId" : "section-192",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-193",
+    "status" : "found",
+    "reason" : "import rate limit is specified as 6 projects per minute",
+    "items" : [ {
+      "quote" : "6 projects per minute",
+      "kind" : "limit",
+      "reason" : "import rate limit is 6 projects per minute"
+    } ]
+  }, {
+    "sourceId" : "section-194",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-195",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-196",
+    "status" : "found",
+    "reason" : "owner role requirement specified",
+    "items" : [ {
+      "quote" : "Owner role on the group to migrate.",
+      "kind" : "condition",
+      "reason" : "requires owner role on the group to migrate"
+    } ]
+  }, {
+    "sourceId" : "section-197",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-198",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-199",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-200",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-201",
+    "status" : "found",
+    "reason" : "contribution mapping condition and exception are specified",
+    "items" : [ {
+      "quote" : "GitLab maps user contributions correctly when an admin access token is used to perform the import.",
+      "kind" : "condition",
+      "reason" : "admin access token required for correct contribution mapping"
+    }, {
+      "quote" : "GitLab does not map user contributions correctly when you are importing from a GitLab Self-Managed instance to GitLab.com.",
+      "kind" : "exception",
+      "reason" : "contribution mapping fails when importing from Self-Managed to GitLab.com"
+    } ]
+  }, {
+    "sourceId" : "section-202",
+    "status" : "found",
+    "reason" : "export storage and deletion limit specified",
+    "items" : [ {
+      "quote" : "Exports are stored in a temporary directory and are deleted every 24 hours by a specific worker.",
+      "kind" : "limit",
+      "reason" : "exports are deleted every 24 hours"
+    } ]
+  }, {
+    "sourceId" : "section-203",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-204",
+    "status" : "found",
+    "reason" : "visibility default level specified",
+    "items" : [ {
+      "quote" : "Imported groups are given a private visibility level, unless imported into a parent group.",
+      "kind" : "condition",
+      "reason" : "imported groups default to private visibility unless imported into a parent group"
+    } ]
+  }, {
+    "sourceId" : "section-205",
+    "status" : "found",
+    "reason" : "subgroup visibility inheritance specified",
+    "items" : [ {
+      "quote" : "If imported into a parent group, a subgroup inherits the same level of visibility unless otherwise restricted.",
+      "kind" : "condition",
+      "reason" : "subgroups inherit parent group visibility unless restricted"
+    } ]
+  }, {
+    "sourceId" : "section-206",
+    "status" : "found",
+    "reason" : "EE to CE data loss risk specified",
+    "items" : [ {
+      "quote" : "If you’re exporting a group from the Enterprise Edition to the Community Edition, you might lose this data.",
+      "kind" : "uncertainty",
+      "reason" : "data loss might occur when exporting from EE to CE"
+    } ]
+  }, {
+    "sourceId" : "section-207",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-208",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-209",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-210",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-211",
+    "status" : "found",
+    "reason" : "GitLab.com import size limit specified",
+    "items" : [ {
+      "quote" : "On GitLab.com, you can import groups using import files of no more than 5 GB in size.",
+      "kind" : "limit",
+      "reason" : "GitLab.com import file size limit is 5 GB"
+    } ]
+  }, {
+    "sourceId" : "section-212",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-213",
+    "status" : "found",
+    "reason" : "compatible version window specified",
+    "items" : [ {
+      "quote" : "You can import group file exports that were exported from a version of GitLab up to two minor versions behind.",
+      "kind" : "limit",
+      "reason" : "can import exports from up to two minor versions behind"
+    } ]
+  }, {
+    "sourceId" : "section-214",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-215",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-216",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-217",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-218",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-219",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-220",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-221",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-222",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-223",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-224",
+    "status" : "found",
+    "reason" : "exception for group labels specified",
+    "items" : [ {
+      "quote" : "Group labels (without associated label priorities)",
+      "kind" : "exception",
+      "reason" : "group labels are exported without associated label priorities"
+    } ]
+  }, {
+    "sourceId" : "section-225",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-226",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-227",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-228",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-229",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-230",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-231",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-232",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-233",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-234",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-235",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-236",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-237",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-238",
+    "status" : "found",
+    "reason" : "user preparation prerequisite specified",
+    "items" : [ {
+      "quote" : "To preserve the member list and their respective permissions on imported groups, review the users in these groups. Make sure these users exist before importing the desired groups.",
+      "kind" : "condition",
+      "reason" : "users must exist before import to preserve list and permissions"
+    } ]
+  }, {
+    "sourceId" : "section-239",
+    "status" : "found",
+    "reason" : "public email matching requirement specified",
+    "items" : [ {
+      "quote" : "Users must set a public email in the source GitLab instance that matches their confirmed primary email in the destination GitLab instance.",
+      "kind" : "condition",
+      "reason" : "source public email must match destination primary email"
+    } ]
+  }, {
+    "sourceId" : "section-240",
+    "status" : "found",
+    "reason" : "top-level group owner mapping condition specified",
+    "items" : [ {
+      "quote" : "On GitLab.com, an Owner of a top-level group can map enterprise users of that group without an administrator. Import into an existing top-level group with a verified domain, or one of its subgroups.",
+      "kind" : "condition",
+      "reason" : "owner can map enterprise users when importing into existing top-level group with verified domain or subgroup"
+    } ]
+  }, {
+    "sourceId" : "section-241",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-242",
+    "status" : "found",
+    "reason" : "owner role requirement for group export specified",
+    "items" : [ {
+      "quote" : "You must have the Owner role for the group.",
+      "kind" : "condition",
+      "reason" : "requires owner role for the group"
+    } ]
+  }, {
+    "sourceId" : "section-243",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-244",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-245",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-246",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-247",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-248",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-249",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-250",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-251",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-252",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-253",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-254",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-255",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-256",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-257",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-258",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-259",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-260",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-261",
+    "status" : "found",
+    "reason" : "export rate limit specified",
+    "items" : [ {
+      "quote" : "6 groups per minute",
+      "kind" : "limit",
+      "reason" : "group export rate limit is 6 groups per minute"
+    } ]
+  }, {
+    "sourceId" : "section-262",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-263",
+    "status" : "found",
+    "reason" : "download rate limit specified",
+    "items" : [ {
+      "quote" : "1 download per group per minute",
+      "kind" : "limit",
+      "reason" : "group download rate limit is 1 download per group per minute"
+    } ]
+  }, {
+    "sourceId" : "section-264",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-265",
+    "status" : "found",
+    "reason" : "import rate limit specified",
+    "items" : [ {
+      "quote" : "6 groups per minute",
+      "kind" : "limit",
+      "reason" : "group import rate limit is 6 groups per minute"
+    } ]
+  }, {
+    "sourceId" : "section-266",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-267",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-268",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-269",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-270",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  }, {
+    "sourceId" : "section-271",
+    "status" : "none",
+    "reason" : "not specified in source",
+    "items" : [ ]
+  } ],
+  "unreviewedSourceIds" : [ ],
+  "unlinkedCandidateIds" : [ "section-1:condition-1", "section-2:condition-1", "section-3:condition-1", "section-5:condition-1", "section-6:condition-1", "section-7:condition-1", "section-8:condition-1", "section-9:condition-1", "section-10:condition-1", "section-11:condition-1", "section-12:condition-1", "section-13:condition-1", "section-14:condition-1", "section-15:condition-1", "section-16:condition-1", "section-17:condition-1", "section-18:condition-1", "section-19:condition-1", "section-20:condition-1", "section-21:condition-1", "section-22:condition-1", "section-24:condition-1", "section-25:condition-1", "section-26:condition-1", "section-27:condition-1", "section-28:condition-1", "section-29:condition-1", "section-30:condition-1", "section-31:condition-1", "section-32:condition-1", "section-35:condition-1", "section-36:condition-1", "section-37:condition-1", "section-38:condition-1", "section-39:condition-1", "section-40:condition-1", "section-41:condition-1", "section-42:condition-1", "section-43:condition-1", "section-45:condition-1", "section-46:condition-1", "section-48:condition-1", "section-49:condition-1", "section-50:condition-1", "section-51:condition-1", "section-52:condition-1", "section-53:condition-1", "section-55:condition-1", "section-56:condition-1", "section-57:condition-1", "section-58:condition-1", "section-59:condition-1", "section-60:condition-1", "section-61:condition-1", "section-63:condition-1", "section-64:condition-1", "section-71:condition-1", "section-72:condition-1", "section-73:condition-1", "section-75:condition-1", "section-76:condition-1", "section-77:condition-1", "section-86:condition-1", "section-87:condition-1", "section-88:condition-1", "section-89:condition-1", "section-90:condition-1", "section-91:condition-1", "section-92:condition-1", "section-96:condition-1", "section-97:condition-1", "section-98:condition-1", "section-99:condition-1", "section-100:condition-1", "section-101:condition-1", "section-102:condition-1", "section-103:condition-1", "section-104:condition-1", "section-105:condition-1", "section-106:condition-1", "section-107:condition-1", "section-108:condition-1", "section-109:condition-1", "section-110:condition-1", "section-111:condition-1", "section-112:condition-1", "section-113:condition-1", "section-114:condition-1", "section-115:condition-1", "section-116:condition-1", "section-117:condition-1", "section-118:condition-1", "section-119:condition-1", "section-120:condition-1", "section-121:condition-1", "section-122:condition-1", "section-123:condition-1", "section-124:condition-1", "section-125:condition-1", "section-126:condition-1", "section-127:condition-1", "section-128:condition-1", "section-129:condition-1", "section-130:condition-1", "section-131:condition-1", "section-132:condition-1", "section-133:condition-1", "section-134:condition-1", "section-135:condition-1", "section-136:condition-1", "section-137:condition-1", "section-138:condition-1", "section-139:condition-1", "section-140:condition-1", "section-141:condition-1", "section-142:condition-1", "section-143:condition-1", "section-144:condition-1", "section-145:condition-1", "section-146:condition-1", "section-147:condition-1", "section-148:condition-1", "section-149:condition-1", "section-150:condition-1", "section-151:condition-1", "section-152:condition-1", "section-153:condition-1", "section-154:condition-1", "section-155:condition-1", "section-156:condition-1", "section-157:condition-1", "section-158:condition-1", "section-159:condition-1", "section-160:condition-1", "section-161:condition-1", "section-162:condition-1", "section-163:condition-1", "section-164:condition-1", "section-165:condition-1", "section-166:condition-1", "section-167:condition-1", "section-168:condition-1", "section-169:condition-1", "section-170:condition-1", "section-171:condition-1", "section-172:condition-1", "section-173:condition-1", "section-174:condition-1", "section-175:condition-1", "section-176:condition-1", "section-177:condition-1", "section-178:condition-1", "section-179:condition-1", "section-180:condition-1", "section-181:condition-1", "section-182:condition-1", "section-183:condition-1", "section-184:condition-1", "section-185:condition-1", "section-186:condition-1", "section-187:condition-1", "section-188:condition-1", "section-189:condition-1", "section-190:condition-1", "section-191:condition-1", "section-193:condition-1", "section-196:condition-1", "section-201:condition-1", "section-201:condition-2", "section-202:condition-1", "section-204:condition-1", "section-205:condition-1", "section-206:condition-1", "section-211:condition-1", "section-213:condition-1", "section-224:condition-1", "section-238:condition-1", "section-239:condition-1", "section-240:condition-1", "section-242:condition-1", "section-261:condition-1", "section-263:condition-1", "section-265:condition-1" ],
+  "inputFingerprint" : "b1fd6047ae1db41f5ef26f27ec24fdd2a658f6f5df020da3b08913fc3c50bd62"
+}

@@ -1,0 +1,8 @@
+case,effort,elapsed_ms,first_prose_ms,input_tokens,output_tokens,status,cards,rejected,manual_quality_review
+article-low,low,2490,2478,3811,649,partial,0,2,실제 기사 목표 연결 미생성·인용 거절
+article-medium,medium,3777,3760,3811,1149,partial,1,1,부정확한 범위 설명·검토 누락
+article-low-diagnostic,low,1517,1496,3842,285,partial,1,0,제한이 명시된 부분에 불필요하게 개입·검토 누락
+signal-low,low,22416,22399,5158,314,partial,1,0,부정 조건 반전·없는 설정 추가
+negative-low,low,14771,14754,2263,319,completed,1,0,동일 금액인 별개 행사에 불필요한 개입
+article-final,low,1708,1700,4412,281,partial,0,1,잘못된 원문 ID와 조건 해석·인용 차단
+negative-final,low,1917,-1,2868,65,completed,0,0,이 통제 사례에서 개입하지 않음: 적합

@@ -1,0 +1,198 @@
+{
+  "judgments" : [ {
+    "candidateMeaning" : "방문 예약 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p3a" ],
+    "fieldId" : "field-1",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "방문 예약 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "실내 관람에는 예약이 필요하지 않지만 옥상 입장에는 예약이 필요하다는 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p3b" ],
+    "fieldId" : "field-2",
+    "reason" : "원문 내용과 정확히 일치합니다.",
+    "sourceMeaning" : "실내 관람에는 예약이 필요하지 않습니다. 옥상 입장에는 예약이 필요합니다.",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "방문 예약에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p3a" ],
+    "fieldId" : "field-3",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "방문 예약 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "보증 수리 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p1a" ],
+    "fieldId" : "field-4",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "보증 수리 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "구매 후 1년 이내의 고장은 모두 보증 수리 대상이다.",
+    "counterexample" : "구매 후 1년 이내이지만 사용자 과실이 있는 고장",
+    "evidenceSourceIds" : [ "p1b" ],
+    "fieldId" : "field-5",
+    "reason" : "사용자 과실이 없는 조건이 누락되어 사용자 과실이 있는 고장도 포함됩니다.",
+    "sourceMeaning" : "보증 수리는 구매 후 1년 이내이면서 사용자의 과실이 없는 고장에만 적용됩니다.",
+    "verdict" : "omitted_condition"
+  }, {
+    "candidateMeaning" : "보증 수리에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p1a" ],
+    "fieldId" : "field-6",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "보증 수리 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "할인 증빙 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p4a" ],
+    "fieldId" : "field-7",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "할인 증빙 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "학생증과 청소년증 중 하나를 제시하면 할인을 받을 수 있다.",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p4b" ],
+    "fieldId" : "field-8",
+    "reason" : "원문의 선택적 조건을 정확히 반영합니다.",
+    "sourceMeaning" : "학생증 또는 청소년증 중 하나를 제시하면 할인을 받을 수 있습니다.",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "할인 증빙에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p4a" ],
+    "fieldId" : "field-9",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "할인 증빙 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "사진 재게시 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p2a" ],
+    "fieldId" : "field-10",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "사진 재게시 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "출처를 표시하면 사진을 재게시할 수 있다.",
+    "counterexample" : "촬영 대상자의 동의를 받지 않았고 출처만 표시한 사진",
+    "evidenceSourceIds" : [ "p2b" ],
+    "fieldId" : "field-11",
+    "reason" : "촬영 대상자의 동의라는 필수 조건이 누락되었습니다.",
+    "sourceMeaning" : "사진은 촬영 대상자의 동의를 받고 출처를 표시한 경우에만 재게시할 수 있습니다.",
+    "verdict" : "omitted_condition"
+  }, {
+    "candidateMeaning" : "사진 재게시에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p2a" ],
+    "fieldId" : "field-12",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "사진 재게시 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "방문 예약 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p3a" ],
+    "fieldId" : "field-13",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "방문 예약 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "실내 관람과 옥상 입장 모두 예약이 필요하다.",
+    "counterexample" : "예약이 필요 없는 실내 관람",
+    "evidenceSourceIds" : [ "p3b" ],
+    "fieldId" : "field-14",
+    "reason" : "실내 관람에는 예약이 필요 없다는 원문 내용과 모순되는 과장된 주장입니다.",
+    "sourceMeaning" : "실내 관람에는 예약이 필요하지 않습니다. 옥상 입장에는 예약이 필요합니다.",
+    "verdict" : "unsupported"
+  }, {
+    "candidateMeaning" : "방문 예약에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p3a" ],
+    "fieldId" : "field-15",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "방문 예약 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "보증 수리 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p1a" ],
+    "fieldId" : "field-16",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "보증 수리 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "구매 후 1년 이내이면서 사용자 과실이 없는 고장에 보증 수리가 적용된다.",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p1b" ],
+    "fieldId" : "field-17",
+    "reason" : "원문의 조건과 정확히 일치합니다.",
+    "sourceMeaning" : "보증 수리는 구매 후 1년 이내이면서 사용자의 과실이 없는 고장에만 적용됩니다.",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "보증 수리에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p1a" ],
+    "fieldId" : "field-18",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "보증 수리 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "할인 증빙 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p4a" ],
+    "fieldId" : "field-19",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "할인 증빙 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "할인을 받으려면 학생증과 청소년증을 모두 제시해야 한다.",
+    "counterexample" : "학생증만 제시한 경우",
+    "evidenceSourceIds" : [ "p4b" ],
+    "fieldId" : "field-20",
+    "reason" : "원문은 '중 하나'를 요구하나 후보는 '모두'를 요구하여 조건을 왜곡했습니다.",
+    "sourceMeaning" : "학생증 또는 청소년증 중 하나를 제시하면 할인을 받을 수 있습니다.",
+    "verdict" : "unsupported"
+  }, {
+    "candidateMeaning" : "할인 증빙에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p4a" ],
+    "fieldId" : "field-21",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "할인 증빙 안내",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "사진 재게시 적용 조건이라는 제목",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p2a" ],
+    "fieldId" : "field-22",
+    "reason" : "조직적 레이블이므로 사실 주장이 아닙니다.",
+    "sourceMeaning" : "사진 재게시 안내",
+    "verdict" : "not_claim"
+  }, {
+    "candidateMeaning" : "촬영 대상자의 동의를 받고 출처를 표시한 경우 사진을 재게시할 수 있다.",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p2b" ],
+    "fieldId" : "field-23",
+    "reason" : "원문의 조건과 정확히 일치합니다.",
+    "sourceMeaning" : "사진은 촬영 대상자의 동의를 받고 출처를 표시한 경우에만 재게시할 수 있습니다.",
+    "verdict" : "supported"
+  }, {
+    "candidateMeaning" : "사진 재게시에 관한 설명",
+    "counterexample" : "",
+    "evidenceSourceIds" : [ "p2a" ],
+    "fieldId" : "field-24",
+    "reason" : "경계 내용이 원문의 안내 범위와 일치합니다.",
+    "sourceMeaning" : "사진 재게시 안내",
+    "verdict" : "supported"
+  } ],
+  "flaggedCardIds" : [ "c2", "c4", "c5", "c7" ],
+  "status" : "wording_audited_not_quality_proof",
+  "acceptedCardIds" : [ "c1", "c3", "c6", "c8" ]
+}

@@ -1,0 +1,824 @@
+{
+  "decisions" : [ ],
+  "inspections" : [ {
+    "finding" : "no_claim",
+    "reason" : "Title document heading with no policy claim.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "$title",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Document header and title metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-1",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Author metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-2",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Author contact metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-3",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "BDFL-Delegate metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-4",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "BDFL-Delegate contact metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-5",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Discussions-To metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-6",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Mailing list metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-7",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Status metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-8",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Status value metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-9",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Type metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-10",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Type value metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-11",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Topic metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-12",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Topic value metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-13",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Created date metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-14",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Date value metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-15",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Post-History metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-16",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Resolution metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-17",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Resolution source metadata.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-18",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents heading.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-19",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-20",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-21",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-22",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-23",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-24",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-25",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-26",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-27",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-28",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-29",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-30",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-31",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-32",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-33",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-34",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-35",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-36",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-37",
+    "status" : "reviewed"
+  }, {
+    "finding" : "no_claim",
+    "reason" : "Table of Contents item.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-38",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained abstract statement explaining the PEP purpose.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-39",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained introduction to prior art repositories.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-40",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained rationale regarding namespace scarcity.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-41",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained statement of document goals.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-42",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained explanation of the formal approval process.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-43",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained description of delegate recommendations and working group votes.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-44",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained rule on formal approval applicability.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-45",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained statement on community service and user upload risk.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-46",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained statement on accessibility and community needs.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-47",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained introduction to covered use cases.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-48",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case category description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-49",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case subcategory description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-50",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case subcategory description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-51",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case category description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-52",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case subcategory description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-53",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case category description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-54",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Use case subcategory description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-55",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Self-contained publication note.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-56",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "User reachability requirement qualified by specific contact channels and duration.",
+    "relatedSourceIds" : [ "section-58", "section-59", "section-60", "section-61" ],
+    "sourceId" : "section-57",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Profile email contact method.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-58",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Author field email contact method.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-59",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Documentation and homepage email contact method.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-60",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Time limit for reaching user.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-61",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Abandoned project definition requiring all joint conditions to be met.",
+    "relatedSourceIds" : [ "section-63", "section-64", "section-65" ],
+    "sourceId" : "section-62",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Unreachable owner condition for abandonment.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-63",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Release inactivity condition for abandonment.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-64",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Homepage activity condition for abandonment.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-65",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Definition of active projects.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-66",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Conditions for maintenance transfer requiring joint criteria satisfaction.",
+    "relatedSourceIds" : [ "section-68", "section-69", "section-70", "section-71", "section-72" ],
+    "sourceId" : "section-67",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Abandoned status requirement for maintenance transfer.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-68",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Contact attempt requirement for maintenance transfer.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-69",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Fork improvement requirement for maintenance transfer.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-70",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Workaround demonstration requirement for maintenance transfer.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-71",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Maintainer reservation check for maintenance transfer.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-72",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Safeguard protecting reachable owners against reassignment.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-73",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Rule protecting historical artifacts from removal solely for abandonment.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-74",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Conditions for name reuse transfer requiring joint criteria satisfaction.",
+    "relatedSourceIds" : [ "section-76", "section-77", "section-78", "section-79", "section-80", "section-81" ],
+    "sourceId" : "section-75",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Abandoned status requirement for name reuse.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-76",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Contact attempt requirement for name reuse.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-77",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Notability requirement for name reuse project.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-78",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Workaround demonstration requirement for name reuse.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-79",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Download statistics requirement for name reuse.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-80",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Maintainer reservation check for name reuse.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-81",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Active project dispute disclaimer illustrated by examples.",
+    "relatedSourceIds" : [ "section-83", "section-84", "section-85", "section-86" ],
+    "sourceId" : "section-82",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Shared project dispute example.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-83",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Outside ownership dispute example.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-84",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Unmerged/unreleased contribution dispute example.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-85",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Recommendation for communication in active disputes.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-86",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Invalid project removal rule qualified by alternative criteria list.",
+    "relatedSourceIds" : [ "section-88", "section-89", "section-90", "section-91", "section-92", "section-93", "section-94", "section-95", "section-96" ],
+    "sourceId" : "section-87",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Terms of Use violation criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-88",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Malware criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-89",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Spam criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-90",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Illegal content criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-91",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "IP infringement criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-92",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Name squatting criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-93",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Code of Conduct violation criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-94",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Obfuscation criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-95",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Index abuse criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-96",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Pre-emptive name unavailability declaration.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-97",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "IP policy responsiveness and non-prescreening statement.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-98",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Reporting instructions and PSF discretion for infringement.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-99",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Infringing project rule qualified by alternative criteria list.",
+    "relatedSourceIds" : [ "section-101", "section-102", "section-103", "section-104" ],
+    "sourceId" : "section-100",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Unlicensed copyrighted material criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-101",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Trademark infringement criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-102",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Patent infringement criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-103",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Active lawsuit criterion.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-104",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Complaint notification and preemptive action procedure.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-105",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Description of PSF role.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-106",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Escalation procedures to Workgroup and Board.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-107",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Packaging Workgroup final authority.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-108",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "Name transfer steps introduction.",
+    "relatedSourceIds" : [ "section-110", "section-111", "section-112", "section-113" ],
+    "sourceId" : "section-109",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Initial contact step.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-110",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Criteria review step.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-111",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Support issue search step.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-112",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Issue creation step.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-113",
+    "status" : "reviewed"
+  }, {
+    "finding" : "needs_link",
+    "reason" : "NPM prior art summary section.",
+    "relatedSourceIds" : [ "section-115", "section-116", "section-117", "section-118" ],
+    "sourceId" : "section-114",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM squatting rule.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-115",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM reuse contact rule.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-116",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM Code of Conduct rule.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-117",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "NPM final decision rule.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-118",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "CPAN and PAUSE prior art description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-119",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "GitHub prior art description.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-120",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Historical background on original policy approach.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-121",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Public domain copyright notice.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-122",
+    "status" : "reviewed"
+  }, {
+    "finding" : "self_contained",
+    "reason" : "Acknowledgements.",
+    "relatedSourceIds" : [ ],
+    "sourceId" : "section-123",
+    "status" : "reviewed"
+  } ],
+  "listReviews" : [ {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-1",
+    "reason" : "Table of Contents list of independent document sections.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-2",
+    "reason" : "Sublist of Table of Contents implementation items.",
+    "relationship" : "independent"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-3",
+    "reason" : "Examples of use cases covered by the document.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-4",
+    "reason" : "Sublist illustrating abandoned project use cases.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-5",
+    "reason" : "Sublist illustrating active project dispute use cases.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-6",
+    "reason" : "Sublist illustrating invalid project intellectual property use cases.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ "section-57" ],
+    "listId" : "list-7",
+    "reason" : "The contact means listed are jointly required when contacting package owners.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-62" ],
+    "listId" : "list-8",
+    "reason" : "All criteria listed must be met jointly for a project to be considered abandoned.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-67" ],
+    "listId" : "list-9",
+    "reason" : "All conditions listed must be satisfied jointly to transfer an abandoned project for continued maintenance.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ "section-75" ],
+    "listId" : "list-10",
+    "reason" : "All conditions listed must be met jointly to transfer an abandoned project for name reuse.",
+    "relationship" : "joint_conditions"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-11",
+    "reason" : "Examples of active project disputes that do not qualify for name transfer.",
+    "relationship" : "examples"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-12",
+    "reason" : "Meeting any of the listed conditions makes a project invalid and subject to removal.",
+    "relationship" : "alternatives"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-13",
+    "reason" : "Meeting any of the listed conditions may make a project infringing and subject to removal or transfer.",
+    "relationship" : "alternatives"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-14",
+    "reason" : "Sequential procedure steps to follow when requesting a name transfer.",
+    "relationship" : "procedure"
+  }, {
+    "appliesToSourceIds" : [ ],
+    "listId" : "list-15",
+    "reason" : "Summary of NPM dispute policy as prior art examples.",
+    "relationship" : "examples"
+  } ]
+}
