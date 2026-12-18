@@ -4,6 +4,7 @@ import test from 'node:test'
 import vm from 'node:vm'
 import ts from 'typescript'
 import * as React from 'react'
+import * as ReactDOM from 'react-dom'
 import * as jsxRuntime from 'react/jsx-runtime'
 import {renderToStaticMarkup} from 'react-dom/server'
 import * as icons from 'lucide-react'
@@ -21,13 +22,14 @@ function component(name){
  const require=id=>{
   if(id==='../shared/judgments')return {judgments:{unchecked:{label:'확인하지 않음',color:'#8b95a5'}}}
   if(id==='./useResearch')return {researchKey:(id,quote)=>JSON.stringify([id,quote])}
-  if(id==='./opinionGroups'||id==='./contextGroups'||id==='./opinionOverview'||id==='./contextPresentation'){
-   const source=readFileSync(new URL(`../src/reader/${id.slice(2)}.ts`,import.meta.url),'utf8')
+  if(['./opinionGroups','./contextGroups','./opinionOverview','./contextPresentation','../pico/protocol'].includes(id)){
+   const source=readFileSync(new URL(`../src/reader/${id}.ts`,import.meta.url),'utf8')
    const nested={exports:{}}
    vm.runInNewContext(ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022}}).outputText,{module:nested,exports:nested.exports})
    return nested.exports
   }
   if(id==='react')return React
+  if(id==='react-dom')return ReactDOM
   if(id==='react/jsx-runtime')return jsxRuntime
   if(id==='lucide-react')return icons
   if(id==='react-markdown')return {__esModule:true,default:Markdown}

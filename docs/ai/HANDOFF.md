@@ -1,3 +1,8 @@
+## 2026-12-18 dong-UI 병합
+
+- 현재 확장 화면과 API를 유지하고 Google 인증 모듈에 PKCE와 state 검사를 반영했다. 구버전 클라이언트는 비교용으로 `frontend/archive/dong-ui/`에 d42cd4c6의 frontend 트리 그대로 보관하며 현재 앱의 lint 대상에서 제외했다.
+- 인증 정보가 들어 있는 연구용 HTML 원본 8개는 로컬에만 남기고 경로를 `.gitignore`에 등록했다.
+
 ## 2026-12-17 분석 연동 가변 걸림과 LED 회전
 
 - 현재 Pico는 [ScrollFactAdaptive](../../firmware/ScrollFactAdaptive/README.md) SF2로 교체했다. 이전 SF1은 보존. USB만 연결한 상태에서 업로드 후 RETRY 1+3, EN=0 확인. 정지 후 이동 카운터 1348이 4회 동일했다. 드라이버 전원 연결 후 축을 비우고 1+3으로 보정해야 한다.
